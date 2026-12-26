@@ -1,5 +1,8 @@
 /* The Field Manual's new pages. The wheel (wheel.ts) sets its height upright, --pitch, from one notch to the next, and --turned, how far it has turned. */
 
+/* What is hidden stays hidden, whatever display a rule below gives it: the plate hides its canvas until there is a model to draw. */
+:is(.mn-page, .mn-live, .mn-wheel)[hidden], :is(.mn-page, .mn-live, .mn-wheel) [hidden] { display: none !important; }
+
 .mn-wheel { --face: #efe3c4; --ink: #1c130a; --red: #a8241f; --edge: #8d682c;
   position: relative; flex: none; overflow: hidden; background: var(--face); color: var(--ink); outline: 3px solid var(--edge); cursor: grab;
   font-family: 'TeX Gyre Termes', 'Times', 'Times New Roman', serif; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
@@ -66,7 +69,7 @@
 .mn-mount.is-sealed { font-style: italic; }
 .mn-mount > .mn-live { cursor: grab; }
 .mn-mount > .mn-live:active { cursor: grabbing; }
-.mn-caption { margin-top: 14px !important; font-size: 15px; text-align: center; }
+.mn-page .mn-caption { margin-top: 14px; font-size: 15px; text-align: center; }
 
 .mn-figs { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 8px; margin-top: 14px; }
 .mn-page .mn-fig { display: flex; flex-direction: column; align-items: center; gap: 5px; width: 94px; min-height: 44px; padding: 3px 0; font-size: 13px; font-style: italic; line-height: 1.1; }
@@ -103,7 +106,6 @@
 .mn-hab-cell.is-sealed { border-color: #b9b6ae; background: repeating-linear-gradient(135deg, transparent 0 2px, #cfcdc6 2px 4px); }
 .mn-pop { position: absolute; z-index: 4; display: grid; gap: 4px; width: max-content; max-width: min(240px, 100%); padding: 8px 10px; background: #18171f; color: #ebe6d6; border: 1px solid #46505f; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
   font-size: 14px; line-height: 1.3; pointer-events: none; }
-.mn-pop[hidden] { display: none; }
 .mn-pop > i { color: #b9c7d6; }
 
 /* The stamp and what is pencilled under it, a little off, as by hand. */

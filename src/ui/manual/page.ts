@@ -5,7 +5,8 @@ import { sound } from '../../audio/sound';
 import { enforce } from '../../core/enforce';
 import { STACK_ORDER, type LayerId } from '../../core/layers';
 import { castKeyOf, MANUAL_RARITIES, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
-import { isListed, layerName, manTag, ratePer } from '../../game/manual-book';
+import { layerName, manTag, ratePer } from '../../game/manual-book';
+import { inOrder, visible } from '../../game/manual-file';
 import { formatRate, shownRate } from '../../game/rarity';
 import { LAYER_ART } from '../../layers';
 import { reducedMotion } from '../../looks';
@@ -279,14 +280,18 @@ export class ManualPage {
     return out;
   }
 
-  /** Only pages the manual holds: an old one that no room has, and nobody has logged, has no page to go to. */
+  /**
+   * Links to the pages it refers to: what is found by its tag, in the order written. Of the rest, those with a card in some drawer, all
+   * alike and in the drawers' order, so that nothing tells which they are.
+   */
   private seeAlso(e: ManualEntry): (Node | string)[] {
     const others = (e.seeAlso ?? []).map((id) => {
       const other = manualEntryById(id);
       enforce(other, `Field Manual: ${e.id} sees also unknown entry ${id}`);
       return other;
     });
-    return others.filter((x) => isListed(x, (id) => manualStore.isFound(id))).flatMap((x, i) => [i ? ', ' : '', button('mn-link', () => this.o.go(x.id), manTag(x))]);
+    const isFound = (x: ManualEntry) => manualStore.isFound(x.id), rest = others.filter((x) => !isFound(x) && visible(x, manualStore)).sort(inOrder(manualStore));
+    return [...others.filter(isFound), ...rest].flatMap((x, i) => [i ? ', ' : '', button('mn-link', () => this.o.go(x.id), isFound(x) ? manTag(x) : text('cabinet.page.not-found'))]);
   }
 
   /** The whole stack, a cell for each layer: a picture, with a name and a note for the mouse. A layer not reached looks the same whether or not it lives there. */

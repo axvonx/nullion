@@ -106,10 +106,17 @@ Bugs
 
 ## cabinet.page.see-also
 where: a page in the Field Manual, section heading over links to other pages
-when: viewing the page of something logged that refers to others
+when: viewing the page of something logged that refers to others the player has found or could find
 status: draft
 
 See also
+
+## cabinet.page.not-found
+where: a page in the Field Manual, a link under See also, in place of a name
+when: the page refers to something not logged yet that lives in a layer the player has reached
+status: draft
+
+Not found yet
 
 ## cabinet.page.lives-in
 where: the strip of layers on a page in the Field Manual, read out by a screen reader
