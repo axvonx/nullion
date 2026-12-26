@@ -1,0 +1,36 @@
+/* The Field Manual's new pages. The wheel (wheel.ts) sets --pitch, from one notch to the next, and --turned, how far it has turned. */
+
+.mn-wheel { --face: #efe3c4; --ink: #1c130a; --red: #a8241f; --edge: #8d682c;
+  position: relative; flex: none; overflow: hidden; background: var(--face); color: var(--ink); outline: 3px solid var(--edge); cursor: grab;
+  font-family: 'TeX Gyre Termes', 'Times', 'Times New Roman', serif; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.mn-wheel-across { width: 100%; height: 64px; }
+/* As long as leaves 44 px to tap of the second notch from the middle. */
+.mn-wheel-upright { width: 100%; height: 300px; }
+.mn-wheel.is-held { cursor: grabbing; }
+.mn-wheel:focus-visible { outline-color: var(--signal); }
+
+/* Milled edges, which turn with it, and the shade that makes it round. */
+.mn-wheel::before, .mn-wheel::after { content: ''; position: absolute; inset: 0; pointer-events: none; }
+.mn-wheel::before { opacity: 0.5; }
+.mn-wheel-across::before { background: repeating-linear-gradient(90deg, rgba(120, 80, 20, 0.6) 0 2px, transparent 2px 10px) var(--turned) 0; mask: linear-gradient(#000 7px, transparent 7px calc(100% - 7px), #000 calc(100% - 7px)); }
+.mn-wheel-upright::before { background: repeating-linear-gradient(0deg, rgba(120, 80, 20, 0.6) 0 2px, transparent 2px 10px) 0 var(--turned); mask: linear-gradient(90deg, #000 7px, transparent 7px calc(100% - 7px), #000 calc(100% - 7px)); }
+.mn-wheel-across::after { background: linear-gradient(90deg, rgba(40, 18, 0, 0.6), transparent 26% 74%, rgba(40, 18, 0, 0.6)); }
+.mn-wheel-upright::after { background: linear-gradient(rgba(40, 18, 0, 0.6), transparent 26% 74%, rgba(40, 18, 0, 0.6)); }
+
+.mn-wheel-band { position: absolute; inset: 0; pointer-events: none; }
+.mn-wheel-cell { position: absolute; display: flex; align-items: center; justify-content: center; }
+.mn-wheel-across .mn-wheel-cell, .mn-wheel-across .mn-wheel-lens { top: 0; bottom: 0; left: 50%; width: var(--pitch); margin-left: calc(var(--pitch) / -2); }
+.mn-wheel-upright .mn-wheel-cell, .mn-wheel-upright .mn-wheel-lens { left: 0; right: 0; top: 50%; height: var(--pitch); margin-top: calc(var(--pitch) / -2); }
+.mn-wheel-across .mn-wheel-cell { flex-direction: column; padding: 0 9px; text-align: center; }
+.mn-wheel-upright .mn-wheel-cell { justify-content: flex-start; gap: 8px; padding: 0 26px 0 14px; }
+
+.mn-wheel-no { flex: none; font: 700 13px/1 'Courier Prime', ui-monospace, monospace; color: var(--red); }
+.mn-wheel-name { min-width: 0; font-size: 17px; line-height: 1.03; }
+.is-on > .mn-wheel-name { font-weight: 700; }
+.mn-wheel-cell.is-sealed { color: #6b5a42; }
+.mn-wheel-cell.is-sealed > .mn-wheel-no { color: inherit; }
+.mn-wheel-cell.is-blank { background: #000; }
+.mn-wheel-new { position: absolute; right: 10px; top: 9px; width: 9px; height: 9px; border-radius: 50%; background: #d3281f; }
+
+/* The notch it stops at. */
+.mn-wheel-lens { position: absolute; z-index: 1; border: 3px solid #b3322b; pointer-events: none; }
