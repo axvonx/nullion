@@ -1,8 +1,13 @@
-/* The Field Manual's frame (manual.ts), there from the start of the game: its paper and ink, and the layer it lies on. What lies in it is styled
-   by manual.css, which comes with it. Bond paper and toner; stamp red and blue pencil only for what the player adds. */
+/* The Field Manual's frame (manual.ts), there from the start of the game: its colours, and the layer it lies on. What lies in it is styled by
+   manual.css, which comes with it. Oak and brass for the cabinet, card for what lies in its drawers, bond paper and toner for a page; stamp red and
+   blue pencil only for what the player adds. One light, from the upper left. */
 .mn {
   --bond: #f1f0ec; --toner: #19191d; --toner-dim: #6d6c72; --rule2: #cfcdc6;
   --slate: #4a5462; --stamp: #b3322b; --pencil: #3e5a9a;
+  --card: #fffaf0; --card-edge: #a08a5c; --navy: #33405c; --oak: #6d431f; --gap: rgba(20, 8, 0, 0.7); --lit: rgba(255, 214, 150, 0.28);
+  --brass: linear-gradient(160deg, #fbecc4, #e6c47a 45%, #cfa04c); --brass-dull: linear-gradient(160deg, #cfa95f, #ba8e45 50%, #ad823c); --brass-ink: #2b1905;
+  --plate: inset 1px 1px 0 rgba(255, 250, 225, 0.65), inset -1px -1px 0 rgba(80, 45, 5, 0.55), 0 0 0 1px #5e4013, 1px 3px 4px rgba(20, 8, 0, 0.55);
+  --ring: #b4ccff; /* the focus, on oak; on paper it is --pencil */
   --serif: 'TeX Gyre Termes', 'Times', 'Times New Roman', serif;
   --mono: 'Courier Prime', 'Courier New', monospace;
   --hand: 'Caveat', cursive;
@@ -12,20 +17,20 @@
 /* What is hidden stays hidden, whatever display a rule here or in manual.css gives it: the plate hides its canvas until there is a model to draw. */
 .mn[hidden], .mn [hidden] { display: none !important; }
 
-.mn-box { position: relative; width: 100%; height: 100%; max-height: var(--vvh, calc(100dvh / var(--ui, 1))); background: var(--bond); overflow: hidden; }
+.mn-box { position: relative; width: 100%; height: 100%; max-height: var(--vvh, calc(100dvh / var(--ui, 1))); background: var(--oak); overflow: hidden; }
 .mn.is-opening .mn-box { animation: mn-open 160ms ease-out; }
 @keyframes mn-open { from { opacity: 0; transform: translateY(10px); } }
 
-.mn-close { position: absolute; top: 0; right: 0; z-index: 6; width: 52px; height: 52px; padding: 0; border: 0; background: none; color: inherit; font: 30px/1 var(--serif); cursor: pointer; }
+.mn-close { position: absolute; top: 4px; right: 4px; z-index: 6; width: 44px; height: 44px; padding: 0; border: 0; background: var(--brass); box-shadow: var(--plate); color: var(--brass-ink); font: 700 28px/1 var(--serif); cursor: pointer; }
 .mn-close { transition: transform 60ms steps(2); }
 .mn-close:active { transform: translateY(2px); }
 .mn.is-still .mn-close { transition: none; }
 .mn.is-still .mn-close:active { transform: none; }
-.mn-close:hover { color: var(--stamp); }
-.mn-close:focus-visible { outline: 3px solid var(--pencil); outline-offset: -5px; }
+.mn-close:hover { color: #7d1512; }
+.mn-close:focus-visible { outline: 3px solid var(--pencil); outline-offset: -4px; }
 
 /* A line to search it by, at its head and in the finder. 16px at the least, or an iPhone zooms in on it. */
-.mn-search { flex: 1; width: 100%; min-width: 0; height: 46px; box-sizing: border-box; padding: 0 12px; border: 1px solid var(--toner); border-radius: 0; background: #fbfaf6; color: inherit; font: 18px/1 var(--serif); }
+.mn-search { flex: 1; width: 100%; min-width: 0; height: 46px; box-sizing: border-box; padding: 0 12px; border: 1px solid var(--toner); border-radius: 0; background: var(--card); color: inherit; font: 18px/1 var(--serif); }
 .mn-search::placeholder { color: var(--toner-dim); opacity: 1; }
 .mn-search:focus-visible { outline: 3px solid var(--pencil); outline-offset: -2px; }
 
@@ -38,12 +43,12 @@
 .mn-finder.is-opening > .mn-slip { animation: mn-open 160ms ease-out; }
 
 /* Said only when there is something to wait for. */
-.mn-wait { position: absolute; inset: 0; margin: auto; height: fit-content; padding: 0 32px; text-align: center; font-style: italic; }
+.mn-wait { position: absolute; inset: 0; margin: auto; height: fit-content; padding: 0 32px; text-align: center; font-style: italic; color: #f7ecd2; }
 .mn-wait:not(.is-missing) { animation: mn-late 200ms 400ms both; }
 @keyframes mn-late { from { opacity: 0; } }
 
 @media (min-width: 901px) and (min-height: 521px) {
   .mn-slip { margin-top: 72px; max-height: min(560px, var(--vvh, calc(100dvh / var(--ui, 1))) - 96px); }
   .mn-slip > .mn-search { height: 54px; font-size: 22px; }
-  .mn-box { position: absolute; inset: 0; margin: auto; width: min(1120px, 100% - 48px); height: min(800px, 100% - 40px); }
+  .mn-box { position: absolute; inset: 0; margin: auto; width: min(1120px, 100% - 48px); height: min(800px, 100% - 40px); box-shadow: 0 18px 44px rgba(0, 0, 0, 0.6); }
 }
