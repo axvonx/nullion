@@ -33,3 +33,106 @@
 
 /* The notch it stops at. */
 .mn-wheel-lens { position: absolute; z-index: 1; border: 3px solid #b3322b; pointer-events: none; }
+
+/* ---- A page (page.ts): bond paper and toner; stamp red and blue pencil only for what the player adds. */
+
+/* One column that scrolls as a whole, for a phone; two leaves come below. */
+.mn-page { --bond: #f1f0ec; --toner: #19191d; --toner-dim: #6d6c72; --rule2: #cfcdc6; --stamp: #b3322b; --pencil: #3e5a9a; --slate: #4a5462;
+  --mono: 'Courier Prime', 'Courier New', monospace; --hand: 'Caveat', cursive;
+  position: relative; width: 100%; height: 100%; overflow-y: auto; overscroll-behavior: contain; background: var(--bond); color: var(--toner); color-scheme: light;
+  font: 18px/1.32 'TeX Gyre Termes', 'Times', 'Times New Roman', serif; overflow-wrap: break-word; }
+.mn-page :is(h3, p) { margin: 0; }
+.mn-page canvas { display: block; image-rendering: pixelated; }
+.mn-page button { font: inherit; color: inherit; background: none; border: 0; border-radius: 0; padding: 0; cursor: pointer; }
+.mn-page :is(button, .mn-live):focus-visible { outline: 3px solid var(--pencil); outline-offset: 2px; }
+
+.mn-page .mn-back { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0 18px;
+  background: var(--bond); border-bottom: 1px solid var(--rule2); font: 700 16px/1 var(--mono); text-align: left; }
+.mn-page .mn-back:focus-visible { outline-offset: -3px; }
+.mn-back > span { font-size: 11px; }
+
+.mn-leaf { padding: 10px 18px 0; }
+.mn-words { padding-bottom: 28px; }
+.mn-head { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 10px; font-size: 14px; }
+.mn-words > .mn-head { display: none; } /* one is enough over one column */
+
+.mn-mount { position: relative; display: grid; place-items: center; height: 230px; overflow: hidden; outline: 1px solid var(--rule2); outline-offset: 3px; margin: 3px; }
+/* The rooms' stills have a dark outline: slate behind them, so that it shows. */
+.mn-mount.is-room, .mn-fig.is-room > .mn-fig-box { background: var(--slate); }
+.mn-mount.is-drawn, .mn-fig.is-drawn > .mn-fig-box { background: #121116; }
+.mn-mount.is-ghost { outline: 0; }
+.mn-mount.is-ghost > canvas { opacity: 0.22; }
+.mn-mount.is-sealed, .mn-fig.is-sealed > .mn-fig-box { background: repeating-linear-gradient(135deg, #dddbd5 0 4px, #cfcdc6 4px 8px); }
+.mn-mount.is-sealed { font-style: italic; }
+.mn-mount > .mn-live { cursor: grab; }
+.mn-mount > .mn-live:active { cursor: grabbing; }
+.mn-caption { margin-top: 14px !important; font-size: 15px; text-align: center; }
+
+.mn-figs { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 8px; margin-top: 14px; }
+.mn-page .mn-fig { display: flex; flex-direction: column; align-items: center; gap: 5px; width: 94px; min-height: 44px; padding: 3px 0; font-size: 13px; font-style: italic; line-height: 1.1; }
+.mn-page .mn-fig:disabled { cursor: default; color: var(--toner-dim); }
+.mn-fig-box { display: grid; place-items: center; width: 68px; height: 50px; overflow: hidden; outline: 1px solid var(--rule2); outline-offset: 1px; }
+.mn-fig.is-unseen > .mn-fig-box { background: #dddbd5; }
+.mn-fig[aria-pressed='true'] > .mn-fig-box { outline: 2px solid var(--pencil); }
+
+/* Pencil, and the highlighter over a rarity. */
+.mn-pencil { font-family: var(--hand); font-size: 24px; line-height: 1.15; color: var(--pencil); }
+.mn-page .mn-rarity { margin: 16px 0 4px; text-align: center; transform: rotate(-1deg); }
+.mn-hl { position: relative; isolation: isolate; padding: 0 3px; }
+.mn-hl::before { content: ''; position: absolute; z-index: -1; left: -2px; right: -4px; top: 32%; bottom: 8%; border-radius: 3px 8px 4px 10px; transform: skew(-8deg) rotate(-1.5deg); opacity: 0.55; background: var(--mark); }
+.mn-hl.is-common { --mark: #b9c7d6; } .mn-hl.is-uncommon { --mark: #8fd9a8; } .mn-hl.is-rare { --mark: #d3a8f5; } .mn-hl.is-epic { --mark: #8fc4f5; }
+.mn-hl.is-legendary { --mark: #7fdcd0; } .mn-hl.is-mythic { --mark: #f59fb9; }
+/* Error is no highlighter's colour: the word is inked out and written back in white. */
+.mn-hl.is-error { --mark: var(--toner); color: var(--bond); } .mn-hl.is-error::before { opacity: 0.88; }
+
+.mn-page .mn-sec { margin-top: 12px; font-size: 16px; font-weight: 700; letter-spacing: 0.02em; }
+.mn-said { padding-left: 1.2em; }
+.mn-behav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 3px; }
+.mn-behav > span { border: 1px solid var(--toner); padding: 0 6px; font-size: 15px; }
+.mn-page .mn-link { display: inline-block; min-width: 44px; min-height: 44px; font-weight: 700; text-align: left; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.mn-page .mn-blank { margin: 26px 0 10px; text-align: center; font-style: italic; }
+.mn-page .mn-rumour { margin-top: 18px; text-align: center; text-wrap: balance; transform: rotate(-1.5deg); }
+
+/* The stack as a strip. On a phone two rows of 17, where a cell has no room for its code and colour says it. */
+.mn-hab-wrap { position: relative; margin: 5px 0 0 -1.2em; }
+.mn-hab { display: grid; grid-template-columns: repeat(17, minmax(0, 1fr)); gap: 5px 3px; }
+.mn-hab-cell { display: grid; place-items: center; height: 15px; border: 1px solid color-mix(in srgb, var(--accent) 62%, #7a7682); border-radius: 1px; color: #14131a; }
+.mn-hab-cell > svg { display: none; }
+.mn-hab-cell:is(.is-home, .is-shown) { background: var(--accent); border-color: color-mix(in srgb, var(--accent) 55%, #14131a); }
+.mn-hab-cell.is-shown { box-shadow: 0 0 0 1px var(--bond), 0 0 0 3px var(--pencil); }
+.mn-hab-cell.is-sealed { border-color: #b9b6ae; background: repeating-linear-gradient(135deg, transparent 0 2px, #cfcdc6 2px 4px); }
+.mn-pop { position: absolute; z-index: 4; display: grid; gap: 4px; width: max-content; max-width: min(240px, 100%); padding: 8px 10px; background: #18171f; color: #ebe6d6; border: 1px solid #46505f; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  font-size: 14px; line-height: 1.3; pointer-events: none; }
+.mn-pop[hidden] { display: none; }
+.mn-pop > i { color: #b9c7d6; }
+
+/* The stamp and what is pencilled under it, a little off, as by hand. */
+.mn-foot { display: flex; flex-direction: column; align-items: center; margin-top: 24px; padding: 0 12px; text-align: center; }
+.mn-stamp { border: 2px solid var(--stamp); padding: 4px 10px; color: var(--stamp); font: 700 16px/1.3 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap;
+  transform: translateX(var(--x)) rotate(var(--r)); opacity: 0.72; mix-blend-mode: multiply; }
+.mn-stamp.is-wet { opacity: 1; color: #d2271c; border-color: #d2271c; text-shadow: 0 0 1px rgba(210, 39, 28, 0.5), 1px 1px 0 rgba(255, 255, 255, 0.35); box-shadow: inset 0 0 6px rgba(210, 39, 28, 0.25); }
+.mn-stamp.is-thunk { animation: mn-thunk 300ms steps(4) both; }
+@keyframes mn-thunk {
+  0% { transform: translateX(var(--x)) rotate(var(--r)) scale(1.6); opacity: 0; }
+  60% { transform: translateX(var(--x)) rotate(var(--r)) scale(0.94); opacity: 1; }
+}
+.mn-page .mn-found { margin-top: 16px; text-wrap: balance; transform: translateX(var(--x)) rotate(var(--r)); }
+
+/* Two leaves side by side, each scrolling by itself, and the way back above them. Not on a phone lying on its side. */
+@media (min-width: 901px) and (min-height: 521px) {
+  .mn-page { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 1fr); gap: 10px 2px; max-width: 1040px; max-height: 780px; margin: auto; overflow: visible; background: none; font-size: 17px; }
+  .mn-page .mn-back { position: static; grid-column: 1 / -1; justify-self: start; width: auto; border: 0; }
+  .mn-page .mn-back:focus-visible { outline-offset: 2px; }
+  .mn-leaf { min-height: 0; overflow-y: auto; scrollbar-width: thin; padding: 14px 24px 18px; background: var(--bond); }
+  .mn-plate { box-shadow: inset -14px 0 14px -14px rgba(25, 25, 29, 0.35); }
+  .mn-words { box-shadow: inset 14px 0 14px -14px rgba(25, 25, 29, 0.35); }
+  .mn-words > .mn-head { display: flex; }
+  .mn-mount { height: 320px; }
+  .mn-said { padding-left: 2.4em; }
+  .mn-hab-wrap { margin-left: 0; }
+  .mn-hab { grid-template-columns: repeat(auto-fill, 29px); gap: 3px; }
+  .mn-hab-cell > svg { display: block; }
+  .mn-hab-cell.is-home { background: none; }
+  .mn-hab-cell:not(.is-home, .is-shown) > svg { opacity: 0; }
+  .mn-hab-cell:not(.is-home, .is-shown):hover > svg { opacity: 0.52; }
+}
