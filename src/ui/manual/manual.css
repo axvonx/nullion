@@ -22,11 +22,14 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
 .mn-switch { display: inline-flex; }
 .mn-switch > button { min-width: 44px; min-height: 44px; padding: 0 14px; border: 0; color: inherit; font: 16px/1 var(--serif); white-space: nowrap; cursor: pointer; }
 .mn-desk :is(button, .mn-live):focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
-.mn-desk :is(.mn-card, .mn-line) :is(button, .mn-live):focus-visible { outline-color: var(--pencil); outline-offset: 1px; }
+.mn-desk :is(.mn-card :is(button, .mn-live), .mn-line button:not(.mn-fresh)):focus-visible { outline-color: var(--pencil); outline-offset: 1px; }
 .mn-switch > button:focus-visible { position: relative; }
 /* Brass plates let into the oak; the one pressed is polished, and lies deeper. */
 .mn-filing { gap: 7px; }
-.mn-filing > button { background: var(--brass-dull); box-shadow: var(--plate); color: var(--brass-ink); font-weight: 700; }
+.mn-filing > button { background: var(--brass-dull); box-shadow: var(--plate); color: var(--brass-ink); font-weight: 700; transition: transform 60ms steps(2); }
+.mn-filing > button:active { transform: translateY(2px); }
+.mn.is-still .mn-filing > button { transition: none; }
+.mn.is-still .mn-filing > button:active { transform: none; }
 .mn-filing > button[aria-pressed='true'] { background: var(--brass); box-shadow: inset 1px 2px 3px rgba(80, 45, 5, 0.6), 0 0 0 1px #5e4013, 0 0 0 3px var(--lit); }
 
 /* The front of the drawer, with its name on a card in a brass holder. */
@@ -48,6 +51,8 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
 .mn-it { position: relative; display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 4px 2px 0; border: 0; border-bottom: 4px solid var(--mark, transparent); background: linear-gradient(150deg, #fffdf7, #f7eedb) border-box; color: var(--toner);
   font: 14px/1.08 var(--serif); text-align: center; cursor: pointer; box-shadow: 0 1px 0 #cdb98f, 1px 3px 5px rgba(15, 5, 0, 0.65); touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .mn .mn-it.is-common { --mark: transparent; }
+/* Its rarity in ink: the highlighter's colours (.mn-hl) are too pale for a line this thin. */
+.mn .mn-it.is-uncommon { --mark: #3fae68; } .mn .mn-it.is-rare { --mark: #9a5fd0; } .mn .mn-it.is-epic { --mark: #3f8fd8; } .mn .mn-it.is-legendary { --mark: #1fae9d; } .mn .mn-it.is-mythic { --mark: #e0527f; }
 .mn-it-pic { flex: none; display: grid; place-items: center; width: 100%; height: 72px; }
 .mn-it-pic > :is(img, canvas) { display: block; image-rendering: pixelated; }
 .mn-it-pic.is-drawn > canvas { outline: 3px solid #121116; background: #121116; }
@@ -121,6 +126,8 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
 .mn.is-still .mn-card-keys > button { transition: none; }
 .mn.is-still .mn-card-keys > button:active { transform: none; box-shadow: 0 3px 0 var(--foot, #8b7547); }
 
+/* On a short phone, enough of the drawer stays in sight to see which card it was. */
+@media (max-width: 900px) and (min-height: 521px) and (max-height: 720px) { .mn-card-pic { height: 124px; } }
 /* On a low screen, a phone on its side, the picture goes beside the words. */
 @media (max-height: 520px) {
   .mn-card { grid-template: auto auto / 180px minmax(0, 1fr); }
@@ -145,7 +152,7 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
   position: relative; flex: none; overflow: hidden; background: var(--face); color: var(--ink); cursor: grab;
   box-shadow: 0 0 0 1px var(--edge), 0 0 0 3px #d3aa59, -1px -1px 0 3px #f6e2ae, 0 0 0 5px #5e4013, 1px 5px 9px 4px rgba(15, 5, 0, 0.6); /* its brass rim */
   font-family: 'TeX Gyre Termes', 'Times', 'Times New Roman', serif; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
-.mn-wheel-across { z-index: 2; width: 100%; height: 64px; }
+.mn-wheel-across { z-index: 4; /* over the lifted card, which rises from behind it */ width: 100%; height: 64px; }
 .mn-wheel-upright { width: 100%; } /* its height is wheel.ts's */
 .mn-wheel.is-held { cursor: grabbing; }
 .mn-wheel:focus-visible { outline: 3px solid var(--pencil); outline-offset: -3px; }

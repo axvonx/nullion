@@ -45,6 +45,7 @@
 /* Said only when there is something to wait for. */
 .mn-wait { position: absolute; inset: 0; margin: auto; height: fit-content; padding: 0 32px; text-align: center; font-style: italic; color: #f7ecd2; }
 .mn-wait:not(.is-missing) { animation: mn-late 200ms 400ms both; }
+.mn.is-still .mn-wait:not(.is-missing) { animation-duration: 1ms; }
 @keyframes mn-late { from { opacity: 0; } }
 
 @media (min-width: 901px) and (min-height: 521px) {

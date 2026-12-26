@@ -34,7 +34,7 @@ It replaced the ring binder. Design and the owner's decisions: `docs/superpowers
   - Page: bond (`#f1f0ec`), toner ink, slate, as before; no oak and no brass on it but the close key.
   - Stamp red and blue pencil mark only what the player adds, what is new and what is chosen. One light, from the upper left.
   - The oak is drawn by `scripts/field-manual/oak.py` (`src/assets/manual/oak.webp`), tiles both ways and has no licence. Brass is gradients in
-    `src/ui/manual/shell.css`, which holds every colour.
+    `src/ui/manual/shell.css`, which holds the shared colours.
 - **Type.** Body TeX Gyre Termes (GUST Font License), stamps and card keys Courier Prime, pencil Caveat; smooth text, pixel pictures at whole-number scale.
 - **Drawers** (`src/game/manual-file.ts`, `src/ui/manual/drawer.ts`). The plates at the head file everything by Layer, A to Z or Rarity; it always opens
   by Layer. In a drawer: found things first, by name or rarest first, then a "?" for each unfound one. Letters down the side run along it. A thing of
@@ -48,13 +48,13 @@ It replaced the ring binder. Design and the owner's decisions: `docs/superpowers
 - **Finding** (`src/game/manual-search.ts`): the line at the head, and the finder over the game (/ or Ctrl/⌘ + K). `docs/gameplay-ui.md`, "Finding a page".
 - **Opening** (`FieldManual.open(entryId?, layer?)`): at an entry's page; in play, at the drawer of the layer the player is at; else where it was left
   (`manual.spread`, `src/ui/manual/place.ts`, which still reads the binder's places).
-- **Motion.** Short and stepped, and none under reduced motion.
+- **Motion.** Keys and the stamp move in steps; a card rises in 200 ms; the wheel and a turned creature coast. None of it under reduced motion.
 - **Loading.** Only the frame is in the first load; drawers, styles and oak come when it is first opened, three.js and a layer's models when something 3D
   is first shown (below, "Creatures you can turn").
 
 ## Structure
 
-- **Drawers are layers**, in stack order, Daily and Endless in one cabinet. A man tag's number is its home layer's (`LOCK-NESS(4)`): Daily's are 1 … 10;
+- **Drawers are layers**, in stack order, Daily and Endless in one cabinet. A man tag's number is its home layer's (`LOCK-NESS(5)`): Daily's are 1 … 10;
   Endless's are lettered beside their Daily neighbour (`0a`, `5b`) and `11`–`17` below Ring −3 (`src/game/manual-book.ts`).
 - **An entry's home** is its shallowest Daily layer, else its shallowest layer. It sets the number, and whether the rate reads "of days" or "of runs".
 - **`intro(7)`**, how to read this manual, is the first card of the first drawer.

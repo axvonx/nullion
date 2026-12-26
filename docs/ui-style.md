@@ -188,7 +188,7 @@ The round history pages with `◀ ▶` `.ui-key--quiet` buttons around the shown
 - Body font: `VT323 17px`, optional kicker: `Silkscreen 9px`.
 
 ### 9.6 Field Manual Chrome Polish (`src/ui/manual/manual.css`)
-Every colour is a variable in `shell.css`: oak, brass, card and navy for the cabinet; bond, toner, slate, stamp red and blue pencil for the pages. A brass plate, a card key and the close key travel 2px down when pressed, in steps and not under reduced motion; the plate that is on is polished, the others dull. The focus ring is pale blue on oak (`--ring`) and blue pencil on paper.
+The colours shared are variables in `shell.css`: oak, brass, card and navy for the cabinet; bond, toner, slate, stamp red and blue pencil for the pages. A brass plate, a card key and the close key travel 2px down when pressed, in steps and not under reduced motion; the plate that is on is polished, the others dull. The focus ring is pale blue on oak (`--ring`) and blue pencil on paper.
 
 ---
 
