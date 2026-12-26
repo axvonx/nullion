@@ -44,6 +44,7 @@ export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountO
     acts: { want: (keys) => sound.wantActs(keys), play: (key, at) => sound.playAct(key, at), hush: () => sound.hushActs() },
     goal: () => scene.goal,
     stillOnly: still,
+    touch: window.matchMedia('(pointer: coarse)').matches,
     onGiveUp: (why, slow) => {
       console.warn(`world: still pictures from here on: ${why}`);
       if (slow) o.onSlow?.();

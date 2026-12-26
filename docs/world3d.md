@@ -21,9 +21,9 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 
 - **Living rooms and stills.** Every room has a still picture of its whole height. It shows until the room itself stands, and
   whenever a fall passes a room that isn't built. The 2D world never shows in the daily.
-- **Which rooms stand:** the one you're in, where you're going, and the next few (3 on wide screens, 2 on phones), at most 5
-  and 4; built one at a time, and a long step waits until nobody types, no reaction or fall plays and the reveal has had 1.5 s to open (`quiet`, `LANDED_MS`; the finer steps inside the page ask it too,
-  `SP_REST`; a room's file leaves its long sums in `SP_AHEAD`, as generators, and they are worked off 6 ms at a time before it is built). In a phone's fall the flat critters (`SP_HOLD`) and the shadows stand still (`heldIn`; the shadows not on a one-off way down). A fall whose room is not there yet shows its still, and the usual fall in place of the one-off.
+- **Which rooms stand:** the one you're in and those ahead: every room the rarest answer could pass from here (`reach`), at least 3 on wide
+  screens and 2 on phones. At most 5 stand on wide screens and 4 on phones, on a computer up to 7 where an answer of Endless goes that far (`MOST_AHEAD`); built one at a time, and a long step waits until nobody types, no reaction or fall plays and the reveal has had 1.5 s to open (`quiet`, `LANDED_MS`; the finer steps inside the page ask it too,
+  `SP_REST`; a room's file leaves its long sums in `SP_AHEAD`, as generators, and they are worked off 6 ms at a time before it is built). In a phone's fall the flat critters (`SP_HOLD`) and the shadows stand still (`heldIn`; the shadows not on a one-off way down). A room that is not there yet when a dive sets off is passed by the usual fall, over its still; the other rooms keep their one-offs.
 - **Machines that can't:** no hardware WebGL 2, two rooms that fail, or a middle picture over 100 ms: stills only. For a slow
   machine that is remembered for 7 days (`world.still`) or until the game's next version, then tried again.
 - **Sinking within a room (owner, 2026-12-25):** one arrives at the approved picture, and each frame of depth drops the
@@ -33,9 +33,17 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
   `src/render/cursor-geom.ts`, driven by `Dive.sink()`) and eases back up across crossings into the next room. Whole
   depths always rest inside one room.
 - **The usual fall** (`blend`): both rooms slide up, their colours drift together, the new one comes through along a wide
-  uneven front, its lit things last. **One-offs** play only as the last crossing of a fall, and only if the room below is warm.
+  uneven front, its lit things last.
+- **A dive plays the one-off into every room it passes** (owner, 2026-12-26: "I want dives that go through multiple layers to show the
+  transition animations for every layer they pass through, not just the last, since those dives are accompanied by rare answers that would
+  warrant a longer animation as a 'reward'"), if that room is warm. Until then only the last crossing had its own. **Nothing is hurried**
+  ("let them play out at regular speed, same for the time spent in the layers"): a one-off takes the seconds it was made for whatever the
+  dive, and a room or a usual fall on the way takes what it takes in a dive that ends in the next room (`pace` in `dive.ts`). So the daily's longest dive, a Bit Flip
+  from depth 2 to Kernel, falls for 10.4 s through four one-offs, and Endless's longest for 25 s. Every dive a computer can be asked for finds its rooms standing, once they had the time
+  to be built. An upright phone's three rooms ahead (its memory) are one short for a single dive of the daily, that same Bit Flip, and for a Bit Flip
+  from about a quarter of Endless's depths. `dive.test.ts` pins all of this. A camera that only follows the cursor (scrolling, the debug menu) still takes a one-off only into the room it is going to.
 - **One clock** (`Dive.plan`): when the cursor sets off, the camera works out its whole way and how long it takes; the cursor's
-  depth, the layer's crossing sound, the landing and the reveal all follow it, so the reveal never opens before the room is
+  depth, each layer's crossing sound, the landing and the reveal all follow it, so the reveal never opens before the room is
   there (owner, 2026-12-25). `dive.test.ts` pins this from every depth for every tier.
 - **The camera never waits** for a stopped clock (Ring −2's, or a reaction's): a fall that stopped would leave two rooms
   half dissolved.

@@ -373,7 +373,7 @@ export const SHOTS = {
       const { c, A, at } = f;
       worldLines(f);
       faint(c, 1 - seg(t, 0.3, 0.42), () => corners(c, seated(A, travel(around(A, at.prompt), at.mark, t, 0.32, 0.1), at.mark), thick(A)));
-      const dim = smooth(seg(t, 1.2, 2.25));
+      const dim = smooth(seg(t, DIM_AT, 2.25));
       if (!dim) return;
       const [x, y] = middle(at.mark);
       const g = c.createRadialGradient(x, y, 0, x, y, Math.max(A.W, A.H) * mix(0.9, 0.12, dim));
@@ -464,6 +464,8 @@ export const SHOTS = {
 } satisfies Record<string, Omit<Shot, 'id'>>;
 export type ShotId = keyof typeof SHOTS;
 
+/** Seconds into `fall` at which the screen begins to dim; the film stands here while the dive has further to go (intro.ts). */
+export const DIM_AT = 1.2;
 /** The film in order; `skipped` and `still` stand apart. */
 export const ORDER: readonly ShotId[] = ['type', 'zoom', 'run', 'prompts', 'race', 'light', 'prompt', 'fall', 'rarer', 'flip', 'ready', 'start'];
 /** When each letter of the example answer goes in, seconds into `prompt`. */

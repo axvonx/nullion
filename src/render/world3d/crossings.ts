@@ -1,8 +1,8 @@
 import type { LayerId } from '../../core/layers';
 
 /**
- * Ways down made for one room (owner, 2026-12-24: the usual fall everywhere, one-offs for the big moments, only as the
- * last crossing of a fall, and going down rather than zooming in). Each is real 3D standing in the arriving room's own
+ * Ways down made for one room (owner, 2026-12-24: going down rather than zooming in). A dive plays the one into every room it
+ * passes (owner, 2026-12-26; until then only the last), each at the length it was made at. Each is real 3D standing in the arriving room's own
  * scene, built in .lavish/fidelity/dive/ways/<room>.js, so that room's lights and materials are on it. It belongs to the
  * room it leads into, whatever is above: Endless comes into the daily's rooms by the daily's ways.
  */

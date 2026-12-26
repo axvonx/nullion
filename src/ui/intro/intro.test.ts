@@ -38,6 +38,7 @@ class FakeWorld {
   diving = false;
   fx = { jiggle: 0, freeze: false, hang: false, flip: 'none' as const };
   dives: unknown[][] = [];
+  diveLeft = 0;
   returns = 0;
   markCss = () => ({ top: 250, bottom: 320, left: 490, right: 534 });
   bracketsCss = () => ({ top: 260, bottom: 310, left: 500, right: 524 });
@@ -144,6 +145,25 @@ describe('the first-run intro', () => {
     expect(h.root.style.cssText).not.toContain('--intro');
     h.step(READ_MS / 1000);
     expect([h.game.phase.kind, h.input.disabled, h.input.value]).toEqual(['answering', false, '']);
+  });
+
+  it('stays with the fall until its dive is about to land, and dims over the last of it', () => {
+    const shot = (ms: number) => {
+      const h = setup();
+      let left = 0;
+      Object.defineProperty(h.world, 'diveLeft', { get: () => left });
+      h.until(() => h.world.dives.length > 0, 'the dive');
+      let s = 0;
+      for (left = ms; h.world.returns === 0; left = Math.max(0, left - 1000 / 30)) {
+        h.step(1 / 30);
+        s += 1 / 30;
+        expect(h.hud.worldShows || left < 200, `${left} ms left`).toBe(true); // the black never comes before the landing
+      }
+      h.key('Escape');
+      h.step(1);
+      return s;
+    };
+    expect(shot(5800) - shot(0)).toBeCloseTo(5.8 - 2.3, 0);
   });
 
   it('each key types the next letter, sooner than the rest would by itself', () => {

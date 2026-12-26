@@ -1,6 +1,6 @@
 # The first-run intro
 
-About 20 seconds, live in the game, once per browser, before a new player's first title screen (built 2026-12-23 from
+About 24 seconds, live in the game, once per browser, before a new player's first title screen (built 2026-12-23 from
 the owner's storyboard). It ends on "Ready to play?"; Ready starts the day's first prompt directly. Skip (Esc, or
 the key in the corner) goes to the title screen instead, because starting a timed round on someone who pressed Esc would
 be unfair.
@@ -34,12 +34,13 @@ provide only these:
 - `bracketsCss()`: the cursor's brackets exactly as drawn now (the light starts there, and the intro's own brackets leave
   from them and land on them; any difference shows as doubled corners);
 - `sunk`: how far the world has slid up, so the two lines stay fixed to it as the cursor falls;
-- `diveTo(depth, tier, frames)` and `returnToTop()`.
+- `diveTo(depth, tier, frames)`, `diveLeft` and `returnToTop()`.
 
 What is timed by hand against the world, and so worth looking at after a big change:
 
 - `fall` in `film.ts`: the screen dims from 1.2 to 2.25 s after Enter, while the Heisenbug's dive passes Runtime into
-  Libraries (its lead is `LEAD_MS`, its length `diveMs`). A slower or longer dive needs a longer shot.
+  Libraries (its lead is `LEAD_MS`). The dive is as long as the ways down on it, about 4.7 s, so the film stands still just before it dims
+  (`DIM_AT`) until only the dive's last stretch is left (`IntroWorld.diveLeft`): the shot takes about 6 s, or 2.3 s where the rooms aren't standing yet.
 - The two lines sit above the cursor, with a black edge so any background works (`lineY`, `edged`).
 - `WARM_FRAMES`: the world draws a few frames behind the opening black, so its slow first frame isn't seen. A 3D world
   that loads models may need to finish loading there.

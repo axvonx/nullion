@@ -15,6 +15,7 @@ import type { WorldSpecV4 } from './v4/world';
 import { quantizeRow, snapColor } from './palettes';
 import { LAYER_ART } from '../layers';
 import { SPRITES, drawSprite, type Sprite } from './sprites';
+import { DiveSounds } from './dive-sounds';
 import { LEAD_MS, bufferBlock, NO_REACTION, REACTION_MS, WOMM, FLICKER_FLOOR_MS, LANDING_GRACE_MS, reactionAlive, reactionFrame, roomReaction, type ReactionFrame, type RoomReaction } from './reaction-fx';
 import { drawNullionBanner } from './nullion-banner';
 import { ReactionPaint } from './reaction-paint';
@@ -114,12 +115,21 @@ export interface BackdropHit {
 
 /** A first sighting, a known thing new to this layer, one logged here before, and the now-and-then hint at one that isn't. */
 export type Cheer = 'found' | 'new-layer' | 'again' | 'hint';
+/** One change of rooms in a dive: when it begins, is half over (the next layer is entered) and ends, in ms from the dive's start. */
+export interface PassageCrossing {
+  readonly into: LayerId;
+  /** The way down made for that room; undefined for the usual fall. */
+  readonly id: string | undefined;
+  readonly begins: number;
+  readonly mid: number;
+  readonly ends: number;
+}
 /** A dive as the backdrop's camera takes it, worked out before it starts: the one clock of the cursor, the room, the landing and the reveal. */
 export interface Passage {
   /** How long it takes. */
   readonly ms: number;
-  /** The way down made for the last pair of rooms it passes, if it takes one: which, and when it is half over and when it begins (ms from the start). */
-  readonly crossing?: { readonly id: string; readonly begins: number; readonly mid: number } | undefined;
+  /** Every change of rooms on the way, in order. */
+  readonly crossings: readonly PassageCrossing[];
   /** The depth the camera is at, `p` of the way through (0 to 1): a layer's first frame once its room is the one in view. */
   depth(p: number): number;
 }
@@ -130,7 +140,7 @@ export interface Backdrop {
   readonly entering: boolean;
   /** At rest, with a picture of where it stands (not one from the way there). */
   readonly arrived: boolean;
-  /** Work out a dive to a depth, `least` ms long or longer. */
+  /** Work out a dive to a depth, `least` ms long or longer unless a way down sets its length. */
   plan(to: number, least: number): Passage;
   /** Where its props and critters stand in the picture, in scene pixels: what a tier reaction acts on. */
   things(): readonly Box[];
@@ -165,10 +175,6 @@ interface Reaction {
   start: number;
 }
 
-
-/** A way down that begins later than this (ms) has a fall of its own before it. */
-const FALL_BEFORE_MS = 350;
-
 /** How long a dive of `frames` takes: bigger tiers dive farther, faster and for longer. */
 export function diveMs(frames: number, fast = false): number {
   return fast ? 260 + 120 * Math.sqrt(frames) : 650 + 330 * Math.sqrt(frames);
@@ -194,8 +200,8 @@ interface Dive {
   moving?: boolean;
   /** The backdrop's camera sets this dive's length and pace. */
   way?: Passage;
-  /** The way down it takes is heard as a recording, landing included: the layer it comes down into. */
-  heard?: LayerId;
+  /** What is heard of it on the way, once it moves. */
+  sounds?: DiveSounds;
   pop?: { text: string; tier: TierId };
 }
 
@@ -1148,7 +1154,7 @@ export class Scene {
 
   /** Glide to a depth (scroll mode, debug). Cancels any dive or sequence in progress. */
   setTarget(depth: number, immediate = false) {
-    if (this.dive?.heard) sound.stopReactions();
+    if (this.dive?.sounds?.heard.size) sound.stopReactions();
     this.dive = undefined;
     this.queue = [];
     this.onQueueDone = undefined;
@@ -1294,6 +1300,12 @@ export class Scene {
     return this.dive !== undefined || this.queue.length > 0;
   }
 
+  /** Milliseconds until the dive under way lands (0: none is). Known for sure once the cursor has set off. */
+  get diveLeft(): number {
+    const d = this.dive;
+    return d ? Math.max(0, d.start + d.dur - performance.now()) : 0;
+  }
+
   get sequencePlaying() {
     return this.onQueueDone !== undefined;
   }
@@ -1337,12 +1349,8 @@ export class Scene {
     }
     if (d.react) {
       const from = layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id;
-      const own = d.way?.crossing;
       // from when the dive was due, which a slow frame may have passed already
-      if (own && sound.playWay(own.id, (own.mid - (performance.now() - d.start)) / 1000)) d.heard = layersFor(this.stackMode)[layerIndexAt(d.to, this.stackMode)]!.id;
-      // a recording has its own setting off, landing and note; only a fall through other rooms before it still has the plunge
-      if (!d.heard) sound.playDive(Math.round(d.to - d.from), d.react, from, d.dur);
-      else if (own && own.begins > FALL_BEFORE_MS) sound.playDive(Math.round(d.to - d.from), d.react, from, own.begins);
+      d.sounds = new DiveSounds(sound, d.way?.crossings ?? [], { frames: Math.round(d.to - d.from), tier: d.react, from, dur: d.dur }, performance.now() - d.start);
     }
   }
 
@@ -1353,10 +1361,10 @@ export class Scene {
       this.landThudStart = now;
       this.landThudMag = d.to - d.from >= 10 ? 3 : 2;
     }
-    if (d.react && !d.heard) sound.playLand(Math.round(d.to - d.from), d.react, layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
-    // Landing in a new layer: its arrival flourish waits until the player unwinds back to the world (`arrive`).
     const layers = layersFor(this.stackMode);
     const to = layers[layerIndexAt(d.to, this.stackMode)]!.id;
+    if (d.react && !d.sounds?.heard.has(to)) sound.playLand(Math.round(d.to - d.from), d.react, to);
+    // Landing in a new layer: its arrival flourish waits until the player unwinds back to the world (`arrive`).
     this.pendingArrival = d.react && to !== layers[layerIndexAt(d.from, this.stackMode)]!.id ? to : null;
     if (d.react === 'leak') this.paint.leakAtLanding();
     if (d.react) this.reactionLandedAt = now;
@@ -1447,6 +1455,7 @@ export class Scene {
       // The lead: the tier's notable part plays where the cursor is, before it sinks.
     } else if (dv) {
       if (!dv.moving) this.beginMoving(dv);
+      else dv.sounds?.tick(performance.now() - dv.start);
       const p = Math.min(1, (now - dv.start) / dv.dur);
       // WOMM forces a rigid linear-ish scroll with no playful overshoot.
       const ease = dv.react === 'womm' || reduced ? easeOutCubic(p) : easeOutBack(p);
@@ -1492,7 +1501,7 @@ export class Scene {
         }
       }
       this.lastLayer = layerIdx;
-      if (this.dive?.heard === layer.id) sound.setLayer(layer.id);
+      if (this.dive?.sounds?.heard.has(layer.id)) sound.setLayer(layer.id);
       else sound.playLayerCross(layer.id);
     }
   }
@@ -1944,7 +1953,7 @@ export class Scene {
     if (form !== this.lastForm) {
       if (this.lastForm !== undefined) {
         if (!reduced) this.morphStart = now;
-        if (this.dive?.heard !== layerId) sound.playMorph(layerId);
+        if (!this.dive?.sounds?.heard.has(layerId)) sound.playMorph(layerId);
       }
       this.lastForm = form;
     }

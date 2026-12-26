@@ -9,7 +9,7 @@ import { NUDGE_MAX_X, pixelScale } from '../../render/cursor-geom';
 import { text } from '../../text';
 import { toCss, uiZoom } from '../ui-scale';
 import { panelTall, type Box } from './cells';
-import { ANSWER_AT, NAME, ORDER, SHOTS, buttonTop, layoutFor, type Layout, type Shot, type ShotId, type Stage, type Words } from './film';
+import { ANSWER_AT, DIM_AT, NAME, ORDER, SHOTS, buttonTop, layoutFor, type Layout, type Shot, type ShotId, type Stage, type Words } from './film';
 
 /**
  * The first-run intro, live (docs/intro.md): film.ts draws its shots on a canvas above the game, and this runs the
@@ -29,6 +29,8 @@ export interface IntroWorld {
   /** How far the world has slid up from the top of the stack, in scene px. */
   readonly sunk: number;
   diveTo(depth: number, tier: TierId, frames: number): void;
+  /** Milliseconds until that dive lands. */
+  readonly diveLeft: number;
   /** Back to the top at once and at rest, as if nothing had happened. */
   returnToTop(): void;
 }
@@ -194,6 +196,8 @@ export class Intro {
     }
     const from = this.t;
     this.t += dt;
+    // the screen dims over the fall's last stretch: the dive takes as long as its ways down do, and the film waits for it
+    if (this.shot === 'fall' && this.t > DIM_AT && this.host.world.diveLeft > (this.def.sec - DIM_AT) * 1000) this.t = Math.max(from, DIM_AT);
     if (this.shot === 'type') {
       while (this.typed.length < NAME.length && this.t >= this.typeNextAt) {
         this.letter();

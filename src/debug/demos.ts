@@ -2,7 +2,6 @@ import type { Question } from '../core/answers';
 import { enforce } from '../core/enforce';
 import { LAYERS } from '../core/layers';
 import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
-import { diveLeadMs, diveMs } from '../render/scene';
 import { LAYER_ART } from '../layers';
 import { FORM_IDS, type FormId } from '../ui/forms';
 import { REVEAL_MS } from '../ui/reveal';
@@ -47,12 +46,21 @@ enforce(TC.checking.length && TC.accept.length && TC.reject.length, 'writing/deb
 export function makeDemos(h: DebugHooks) {
   // Only one demo at a time: starting another cancels the pending steps of the last.
   let timers: number[] = [];
+  let turn = 0;
   const cancel = () => {
+    turn++;
     for (const t of timers) clearTimeout(t);
     timers = [];
     h.hud.watchdogOverride = undefined;
   };
   const later = (ms: number, fn: () => void) => timers.push(window.setTimeout(fn, ms));
+  /** Dive, then go on once it has landed: it takes as long as the ways down on it do. */
+  const dive = (to: number, tier: TierId, frames: number, react: boolean, landed: () => void) => {
+    const mine = turn;
+    h.scene.diveTo(to, tier, frames, react, () => {
+      if (mine === turn) landed();
+    });
+  };
 
   /** The live game's prompt for round `i` (a game that has not started borrows its set's prompts). */
   function promptAt(i: number): Question {
@@ -129,16 +137,12 @@ export function makeDemos(h: DebugHooks) {
     sink() {
       cancel();
       h.scene.setTarget(0, true);
-      let depth = 0;
-      let t = 300;
-      for (let k = 0; k < 7; k++) {
-        later(t, () => {
-          depth += 13;
-          h.scene.diveTo(depth, 'bitflip', 13, false);
+      const go = (depth: number) =>
+        dive(depth, 'bitflip', 13, false, () => {
+          if (depth < 7 * 13) later(500, () => go(depth + 13));
+          else later(1500, () => h.scene.setTarget(0));
         });
-        t += diveMs(13) + 500;
-      }
-      later(t + 1000, () => h.scene.setTarget(0));
+      later(300, () => go(13));
     },
 
     /** Seven real answers, dives, reactions, then the end-of-day card. */
@@ -147,17 +151,17 @@ export function makeDemos(h: DebugHooks) {
       h.scene.setTarget(0, true);
       const day = sampleDay();
       h.hud.demoBegin(day[0]!.q.prompt);
-      let depth = 0;
-      let t = 900;
-      for (const { tier, name } of day) {
+      const go = (k: number, depth: number) => {
+        const next = day[k];
+        if (!next) return showSampleEndCard(day, depth);
+        const { tier, name } = next;
         const f = TIERS[tier].frames;
-        later(t, () => {
-          depth += f;
-          h.scene.diveTo(depth, tier, f, true, () => h.hud.demoReveal(tier, name, f));
+        dive(depth + f, tier, f, true, () => {
+          h.hud.demoReveal(tier, name, f);
+          later(REVEAL_MS + 600, () => go(k + 1, depth + f));
         });
-        t += diveLeadMs(tier) + diveMs(f) + REVEAL_MS + 600;
-      }
-      later(t, () => showSampleEndCard(day, depth));
+      };
+      later(900, () => go(0, 0));
     },
 
     /** The sample day's end card straight away (also `?endcard=1`). */

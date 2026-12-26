@@ -8,6 +8,10 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- World: a dive through several layers plays the way down into every one of them, each at its own length and with its own sound, instead of only the last; the landing, the reveal and the intro's fall wait for it. Rarer answers fall for longer: up to 10 s in the daily and 25 s in Endless. (minor)
+- World, on computers: every room the next answer could pass is built ahead, and on phones and tablets one more than before within the same memory. (patch)
+- Endless: a way down no longer plays slower than it was made because the answer pushed many frames. (patch)
+
 ## 0.38.1-alpha — 2026-12-26
 
 - World: sinking through a layer drops the camera toward the floor and tilts it up so the name sign stays in view alongside the floor, while the cursor descends through the middle of the screen with it. (patch)

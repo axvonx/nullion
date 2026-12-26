@@ -168,7 +168,8 @@ describe('the camera', () => {
         const least = 650 + 330 * Math.sqrt(Math.min(13, frames));
         const way = d.plan(to, least);
         expect(way.ms, name).toBeGreaterThanOrEqual(least);
-        expect(way.ms, name).toBeLessThan(5200);
+        expect(way.crossings.map((c) => c.into), name).toEqual(layersFor(mode).slice(layerIndexAt(from, mode) + 1, layerIndexAt(to, mode) + 1).map((l) => l.id));
+        expect(way.ms, name).toBeLessThan(Math.max(least, 700 + 850 * way.crossings.length) + 1);
         let at = d.at;
         for (let p = 0; p <= 1; p += 1 / 40) {
           const now = way.depth(p);
@@ -311,5 +312,143 @@ describe('what Race condition will need in the room below', () => {
     inside.falling = true;
     inside.act('race');
     expect(asked).toHaveLength(below.length * 2);
+  });
+});
+
+describe('a dive through several rooms', () => {
+  /** What the way down into each room was asked to draw, in order. */
+  type Shown = { into: string; t: number; at: number }[];
+  /** A dive's camera with a room standing in every layer (or all but some): no graphics, only what it is asked for. */
+  function standing(goal: () => number, mode: StackMode, missing: readonly string[] = []) {
+    const d = new Dive({ mode, day: 1, goal, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} });
+    const shown: Shown = [];
+    const clock = { ms: 0 };
+    const places = (d as unknown as { place(i: number): { live: unknown } });
+    layersFor(mode).forEach((l, i) => {
+      if (missing.includes(l.id)) return;
+      const room = {
+        id: l.id, ready: true, failed: undefined, warm: true, pic: document.createElement('canvas'), picTop: 0, gone: 0, want: {}, seen: [], way: undefined as { name: string; t: number } | undefined,
+        draw() {
+          if (this.way) shown.push({ into: this.way.name.split('/')[0]!, t: this.way.t, at: clock.ms });
+        },
+        shows: () => true, enter() {}, sounds() {}, belowFrom: () => undefined, drawBelow() {}, close() {},
+      };
+      places.place(i).live = room;
+    });
+    return { d, shown, clock };
+  }
+  const canvas = () => document.createElement('canvas').getContext('2d')!;
+  const least = (frames: number) => (frames ? 650 + 330 * Math.sqrt(frames) : 0);
+  /** Every dive of every tier: all depths of the daily, every seventh of Endless. */
+  function* dives(mode: StackMode) {
+    for (let from = 0; from < FLOOR[mode as 'daily']; from += mode === 'daily' ? 1 : 7) {
+      for (const tier of TIERS) {
+        const frames = rulesFor(mode).framesFor(tier, from);
+        yield { from, frames, to: Math.min(FLOOR[mode as 'daily'], from + frames), name: `${mode} ${from} ${tier}` };
+      }
+    }
+  }
+  /** A dive planned with every room standing. */
+  const plan = (mode: StackMode, from: number, to: number, frames: number, missing: readonly string[] = []) => {
+    const { d } = standing(() => to, mode, missing);
+    d.at = (d as unknown as { spot(depth: number): number }).spot(from);
+    return d.plan(to, least(frames));
+  };
+
+  it.each(STACKS)('in %s, takes the way made for every room it passes, each for exactly as long as it was made, whatever the dive', (mode) => {
+    let most = 0;
+    for (const { from, to, frames, name } of dives(mode)) {
+      const { crossings } = plan(mode, from, to, frames);
+      const passed = layersFor(mode).slice(layerIndexAt(from, mode) + 1, layerIndexAt(to, mode) + 1);
+      expect(crossings.map((c) => c.id), name).toEqual(passed.map((l) => crossingInto(l.id)!.id));
+      most = Math.max(most, crossings.length);
+      crossings.forEach((c, k) => {
+        // the dive gathers speed at its start and comes to rest at its end, a tenth of a second or so each; between those nothing gives
+        const eased = (k === 0 ? 1 : 0) + (k === crossings.length - 1 ? 1 : 0);
+        const over = c.ends - c.begins - crossingInto(c.into)!.seconds * 1000;
+        expect(over, `${name}: ${c.into}`).toBeGreaterThan(-2);
+        expect(over, `${name}: ${c.into}`).toBeLessThan(2 + 155 * eased);
+      });
+    }
+    expect(most).toBe({ daily: 4, endless: 6 }[mode]);
+  });
+
+  it.each(STACKS)('in %s, never passes through a room faster because the dive goes on', (mode) => {
+    const stack = layersFor(mode);
+    for (const { from, to, frames, name } of dives(mode)) {
+      const { crossings } = plan(mode, from, to, frames);
+      for (let k = 1; k < crossings.length; k++) {
+        const between = crossings[k]!.begins - crossings[k - 1]!.ends;
+        const i = stack.findIndex((l) => l.id === crossings[k - 1]!.into);
+        // the same room, whole, on a dive that comes from the floor of the one above and ends at the top of the next
+        const [out] = plan(mode, stack[i]!.from, stack[i + 1]!.from, 1).crossings;
+        expect(between, `${name}: ${stack[i]!.id}`).toBeGreaterThan(150);
+        expect(between, `${name}: ${stack[i]!.id}`).toBeLessThan(1000);
+        expect(out!.begins, `${name}: ${stack[i]!.id}`).toBeLessThan(between + 160); // (setting off from a stand included)
+      }
+    }
+  });
+
+  it('draws them one after another at their own speed, and arrives in the frame the cursor lands', () => {
+    const [from, to] = [2, 15];
+    const { d, shown, clock } = standing(() => to, 'daily');
+    const f = { W: 24, H: 15, dt: 1 / 60, frozen: false, reduced: false, mode: 'daily' as const, busy: true };
+    d.draw(canvas(), { ...f, depth: from });
+    const way = d.plan(to, least(13));
+    for (clock.ms = 0; clock.ms < way.ms; clock.ms += 1000 / 60) d.draw(canvas(), { ...f, depth: way.depth(clock.ms / way.ms), dive: { way, p: clock.ms / way.ms } });
+    d.draw(canvas(), { ...f, depth: to });
+    expect(layerIndexAt(Math.floor(d.at), 'daily')).toBe(layerIndexAt(4, 'daily'));
+    expect(d.at).toBe(4);
+    const order = [...new Set(shown.map((s) => s.into))];
+    expect(order).toEqual(['runtime', 'libraries', 'userspace', 'kernel']);
+    for (const into of order) {
+      const seen = shown.filter((s) => s.into === into);
+      const { seconds } = crossingInto(into as 'runtime')!;
+      expect(seen[0]!.t, into).toBeLessThan(0.05);
+      expect(seen.at(-1)!.t, into).toBeGreaterThan(0.95);
+      expect(seen.length, into).toBeGreaterThan(seconds * 60 - 3); // a picture for every frame of it
+      const middle = seen.filter((s) => s.t > 0.2 && s.t < 0.8);
+      const pace = (middle.at(-1)!.t - middle[0]!.t) / ((middle.at(-1)!.at - middle[0]!.at) / 1000);
+      expect(pace * seconds, into).toBeCloseTo(1, 3);
+    }
+  });
+
+  it('takes the usual fall into a room that does not stand, at its own pace too, and the others keep their ways', () => {
+    const all = plan('daily', 2, 15, 13);
+    const some = plan('daily', 2, 15, 13, ['libraries']);
+    expect(some.crossings.map((c) => c.id)).toEqual(['ledge', undefined, 'floors', 'shaft']);
+    const alone = plan('daily', 3, 9, 0, ['libraries']).crossings[0]!; // the longest dive with that change of rooms alone
+    const fall = some.crossings[1]!;
+    expect(Math.abs(fall.ends - fall.begins - (alone.ends - alone.begins))).toBeLessThan(2);
+    for (const k of [0, 2, 3]) expect(some.crossings[k]!.ends - some.crossings[k]!.begins).toBeCloseTo(all.crossings[k]!.ends - all.crossings[k]!.begins, 0);
+  });
+});
+
+describe('which rooms stand ahead', () => {
+  const ahead = (mode: StackMode, depth: number, shape: 'wide' | 'phone', touch: boolean) => {
+    const d = new Dive({ mode, day: 1, goal: () => depth, source: PACKED, quiet: async () => {}, stillOnly: true, touch, onGiveUp: () => {} });
+    const inside = d as unknown as { framing: string; at: number; spot(n: number): number; wanted(): string[]; keep: number };
+    inside.framing = shape;
+    inside.at = inside.spot(depth);
+    const ids = inside.wanted();
+    expect(ids.length).toBeLessThanOrEqual(inside.keep);
+    return { ids, keep: inside.keep };
+  };
+  const passed = (mode: StackMode, from: number) => {
+    const to = Math.min(FLOOR[mode as 'daily'], from + rulesFor(mode).framesFor('bitflip', from));
+    return layersFor(mode).slice(layerIndexAt(from, mode), layerIndexAt(to, mode) + 1).map((l) => l.id);
+  };
+  it.each(STACKS)('on a computer, every room any answer in %s could pass', (mode) => {
+    for (let from = 0; from < FLOOR[mode]; from++) expect(ahead(mode, from, 'wide', false).ids, `${from}`).toEqual(expect.arrayContaining(passed(mode, from)));
+  });
+  it('stays within the memory a phone and a tablet had before', () => {
+    for (const mode of STACKS) for (let from = 0; from < FLOOR[mode]; from += 5) {
+      expect(ahead(mode, from, 'phone', true).keep).toBe(4);
+      expect(ahead(mode, from, 'wide', true).keep).toBe(5);
+    }
+  });
+  it('on an upright phone, all of them for every answer of the daily but one: a Bit Flip from the last frame of the first room', () => {
+    const short = Array.from({ length: LAST }, (_, from) => from).filter((from) => passed('daily', from).some((id) => !ahead('daily', from, 'phone', true).ids.includes(id)));
+    expect(short).toEqual([2]);
   });
 });

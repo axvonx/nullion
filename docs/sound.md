@@ -134,9 +134,12 @@ pipes, plates, blocks, parcels, window, throat, water, roots; its other ways tak
 
 - **Lined up by the middle.** `Dive.plan` says when the way is half over and the recording's own middle (`mid`) is put
   there. Whatever a dive does before or after, every one passes the middle at the same speed: over every dive of every
-  tier only the first and last moments drift, by less than 50 ms.
-- **It replaces** the plunge, the crossing sound, the cursor's shimmer and the landing sound of that dive. A fall through
-  other rooms first keeps its plunge and crossing sounds up to there; the tier's reaction always plays.
+  tier only the first and last moments drift, where the dive sets off and comes to rest.
+- **It replaces** the plunge, the crossing sound, the cursor's shimmer and the landing sound of the room it leads into. A dive through several rooms has
+  the recording of each way it takes, one after another (owner, 2026-12-26), each ringing out under the start of the next. A usual fall, or a way without a
+  recording, keeps its plunge and crossing sound on the same dive. The tier's reaction always plays. `src/render/dive-sounds.ts` decides which sounds when.
+- **Handed over one at a time,** half a second before its pictures: the page's sound stops while it is hidden and a dive doesn't, so ways
+  that were passed meanwhile are left out instead of all sounding at once.
 - **It bypasses the compressor** (it is already at the game's level) and follows mute and volume. The reveal lets it ring;
   "Unwind further" fades it.
 - **Fetched per stack.** `wantWays` gets the ids of the stack on screen, first met first: a daily player never downloads

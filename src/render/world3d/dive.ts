@@ -105,11 +105,17 @@ const PHONE_DARK = '#07070b';
 /** The shape of the upright stills' approved view, height to width (scripts/world3d/stills.mjs). */
 const STILL_TALL = 312 / 195;
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
-/** Rooms that stand at once: this one, those ahead, and as many behind as fit. Each costs memory. */
+/** Rooms that stand at once: this one, those ahead, and as many behind as fit. Each costs memory, some 30 MB. */
 const KEEP = { wide: 5, phone: 4 };
-/** A one-off way down plays only into a room that stands. With one ahead, a phone had none on any fall further than the next room (owner, 2026-12-25). Each room is some 30 MB. */
+/** Rooms kept ready ahead, however little the next answer could pass. */
 const AHEAD = { wide: 3, phone: 2 };
-/** The deepest a single answer goes from the top (13 frames) is four rooms on. */
+/**
+ * And at most, where the next answer could go further (`reach`): a way down plays only into a room that stands, and a dive
+ * plays the way into every room it passes (owner, 2026-12-26). Six is the furthest any answer goes, in Endless. An upright
+ * phone's three and a tablet's four are what KEEP already allows them.
+ */
+const MOST_AHEAD = { wide: 6, touch: KEEP.wide - 1, phone: KEEP.phone - 1 };
+/** Still pictures on their way ahead of a fall, at least. */
 const STILLS_AHEAD = 4;
 /** A picture that takes this long, on and on, means the machine can't carry the rooms: stills from then on. */
 const TOO_SLOW_MS = 100;
@@ -160,11 +166,39 @@ class Place {
   }
 }
 
+/** One stretch of a dive: through a room, or (`out`) from that room to the next, by a way down of its own or the usual fall. */
+interface Leg {
+  from: number;
+  to: number;
+  /** How far the picture moves, in rows; none for a way down, which has a time instead. */
+  rows: number;
+  out: number | undefined;
+  way: Crossing | undefined;
+}
+
+/**
+ * How long each stretch of a dive takes, in seconds. A way down takes the time it was made for. The rest has a speed that
+ * grows with how far there is to go, but only as far as the next room: a dive through many rooms passes each at the pace of a
+ * dive that ends there (owner, 2026-12-26: "make sure to not speed up the animations artificially, let them play out at regular
+ * speed, same for the time spent in the layers").
+ */
+function pace(legs: readonly Leg[]): number[] {
+  const speed = (rows: number) => (rows * FALL.more) / Math.log(1 + (rows * FALL.more) / FALL.least);
+  // each change of rooms with the rooms on either side of it, as if it were a dive of its own
+  const own = new Map(legs.flatMap((l, k) => (l.out === undefined ? [] : [[k, (legs[k - 1]?.rows ?? 0) + l.rows + (legs[k + 1]?.rows ?? 0)] as const])));
+  return legs.map((l, k) => {
+    if (l.way) return l.way.seconds * (l.to - l.from) * 2;
+    if (l.out !== undefined) return l.rows / speed(own.get(k)!);
+    const beside = [own.get(k - 1), own.get(k + 1)].filter((n) => n !== undefined);
+    return l.rows / speed(beside.length ? Math.min(...beside) : l.rows);
+  });
+}
+
 /** A dive worked out in advance: its stretches in order, each at one speed, eased at both ends. */
 interface Route extends Passage {
   readonly end: number;
-  /** The one-off it plays, and the room it leads out of. */
-  readonly own: { crossing: Crossing; out: number } | undefined;
+  /** The ways down it plays, by the room each leads out of. */
+  readonly own: ReadonlyMap<number, Crossing>;
   /** Where the camera is, `p` of the way through. */
   at(p: number): number;
 }
@@ -178,6 +212,8 @@ export interface DiveOptions extends RoomHooks {
   goal(): number;
   /** Stills only: no 3D graphics here, or it was too slow last time. */
   stillOnly: boolean;
+  /** A phone or tablet, whose browser closes a page that takes much memory. */
+  touch?: boolean;
   /** The rooms were given up on this machine, and why. */
   onGiveUp(why: string, slow: boolean): void;
 }
@@ -294,8 +330,26 @@ export class Dive implements Backdrop {
     const here = Math.max(0, Math.floor(this.at));
     const to = Math.floor(this.spot(this.opts.goal()));
     const ids = [here, to];
-    for (let k = 1; k <= AHEAD[this.framing]; k++) ids.push(to + k);
-    return [...new Set([...this.pinned, ...ids.filter((i) => i >= 0 && i < n).map((i) => this.stack[i]!.id)])].slice(0, Math.max(KEEP[this.framing], this.pinned.length));
+    for (let k = 1; k <= this.ahead; k++) ids.push(to + k);
+    return [...new Set([...this.pinned, ...ids.filter((i) => i >= 0 && i < n).map((i) => this.stack[i]!.id)])].slice(0, Math.max(this.keep, this.pinned.length));
+  }
+
+  /** How many rooms on the rarest answer would go from where the cursor is, or is going. */
+  private get reach(): number {
+    const { mode } = this.opts;
+    const goal = Math.max(0, this.opts.goal());
+    return layerIndexAt(goal + rulesFor(mode).framesFor('bitflip', goal), mode) - layerIndexAt(goal, mode);
+  }
+
+  /** How many rooms to have standing ahead: every one the next answer could pass, as far as the machine's memory goes. */
+  private get ahead(): number {
+    const { framing } = this;
+    return Math.max(AHEAD[framing], Math.min(this.reach, MOST_AHEAD[framing === 'wide' && this.opts.touch ? 'touch' : framing]));
+  }
+
+  /** How many rooms may stand at once. */
+  private get keep(): number {
+    return Math.max(KEEP[this.framing], 1 + this.ahead);
   }
 
   /** What the next fall would otherwise stop for: the front one room gives way along, and the floor of the room it leaves. One a frame, at rest. */
@@ -310,6 +364,13 @@ export class Dive implements Backdrop {
     if (i === this.stack.length - 1 || !old.room?.warm) return;
     const under = this.under();
     if (old.room.belowFrom(this.wide, this.high) !== under) old.room.drawBelow(this.wide, this.high, under, poseOf(old.id, 1));
+  }
+
+  /** The same floor of a room that has just been built: a long dive leaves it again without a rest in it. */
+  private async floorOf(room: Room) {
+    if (!room.warm || room.id === this.stack.at(-1)!.id) return;
+    await this.quiet();
+    if (room.warm && !room.failed) room.drawBelow(this.wide, this.high, this.under(), poseOf(room.id, 1));
   }
 
   /** The row a room's floor picture begins at, under its bottom view. */
@@ -327,7 +388,7 @@ export class Dive implements Backdrop {
   private tend() {
     // the stills a fall could pass through, on their way before it starts
     const here = Math.max(0, Math.floor(this.at));
-    for (let i = here; i <= Math.min(here + STILLS_AHEAD, this.stack.length - 1); i++) this.place(i);
+    for (let i = here; i <= Math.min(here + Math.max(STILLS_AHEAD, this.reach), this.stack.length - 1); i++) this.place(i);
     if (this.off || this.busy || !this.wide) return;
     const want = this.wanted();
     for (const p of this.places.values()) if (p.live?.failed) this.fail(p, p.live.failed);
@@ -339,7 +400,7 @@ export class Dive implements Backdrop {
     const next = want.find((id) => !this.places.get(id)?.live);
     const standing = [...this.places.values()].filter((p) => p.live);
     const spare = standing.filter((p) => !want.includes(p.id)).sort((a, b) => a.live!.used - b.live!.used);
-    for (let over = standing.length + (next ? 1 : 0) - KEEP[this.framing]; over > 0 && spare.length; over--) {
+    for (let over = standing.length + (next ? 1 : 0) - this.keep; over > 0 && spare.length; over--) {
       const p = spare.shift()!;
       p.live!.close();
       p.live = undefined;
@@ -350,6 +411,7 @@ export class Dive implements Backdrop {
     room.framed = this.view / this.high;
     this.busy = true;
     room.open(() => ({ w: this.wide, h: this.high }))
+      .then(() => this.floorOf(room))
       .catch((e: unknown) => {
         if (p.live === room) this.fail(p, e instanceof Error ? e : new Error(String(e)));
       })
@@ -438,27 +500,24 @@ export class Dive implements Backdrop {
     const a = this.at < 0 ? this.spot(0) : this.at;
     const end = this.spot(to);
     enforce(end >= a - 1e-6, `world: a dive goes down, not from ${a} to ${end}`);
-    const last = Math.floor(end) - 1; // only the last crossing of a fall is a one-off
-    const way = last >= Math.floor(a) ? this.oneOff(last) : undefined;
-    const legs: { from: number; to: number; w: number; own: boolean }[] = [];
-    const leg = (from: number, upTo: number, w: number, own = false) => {
-      if (upTo > from) legs.push({ from, to: upTo, w, own });
-    };
+    // the way in order: a stretch through each room, and between two of them the change, by its own way down where it can play
+    const own = new Map<number, Crossing>();
+    const legs: Leg[] = [];
     for (let i = Math.floor(a); i <= Math.floor(end); i++) {
-      const s = Math.max(a, i);
+      const top = Math.max(a, i);
       const mid = Math.min(end, i + 0.5);
-      leg(s, mid, (mid - s) * 2 * zoneOf(stack[i]!.id));
-      const s2 = Math.max(a, i + 0.5);
-      const e2 = Math.min(end, i + 1);
-      if (way && i === last) leg(s2, e2, way.seconds, true);
-      else leg(s2, e2, ((e2 - s2) * 2 * REACH) / BLEND_PACE);
+      if (mid > top) legs.push({ from: top, to: mid, rows: (mid - top) * 2 * zoneOf(stack[i]!.id), out: undefined, way: undefined });
+      const from = Math.max(a, i + 0.5);
+      const upTo = Math.min(end, i + 1);
+      if (upTo <= from) continue;
+      const way = this.oneOff(i);
+      if (way) own.set(i, way);
+      legs.push({ from, to: upTo, rows: way ? 0 : ((upTo - from) * 2 * REACH) / BLEND_PACE, out: i, way });
     }
-    // the usual falls share a speed that grows with how far there is to go; a one-off takes its own time
-    const rows = legs.reduce((n, l) => n + (l.own ? 0 : l.w), 0);
-    const usual = Math.log(1 + (rows * FALL.more) / FALL.least) / FALL.more;
-    const secs = legs.map((l) => (l.own ? l.w : (l.w / rows) * usual));
+    const secs = pace(legs);
     const sum = secs.reduce((n, s) => n + s, 0);
-    const T = Math.max(least / 1000, sum + (SET_OFF + SETTLE) / 2);
+    // usual falls too short for their answer take longer; a way down has its own time, and the rooms beside it theirs
+    const T = Math.max(sum + (SET_OFF + SETTLE) / 2, own.size ? 0 : least / 1000);
     // the share of the way covered after `t` seconds: gathering speed, steady, coming to rest
     const top = 1 / (T - (SET_OFF + SETTLE) / 2);
     const done = (t: number) => (t < SET_OFF ? (top * t * t) / (2 * SET_OFF) : t > T - SETTLE ? 1 - (top * (T - t) ** 2) / (2 * SETTLE) : top * (t - SET_OFF / 2));
@@ -482,8 +541,8 @@ export class Dive implements Backdrop {
       }
       return a * T * 1000;
     };
-    const crossing = way && { id: way.id, begins: when(last + 0.5), mid: when(last + 0.75) };
-    const route: Route = { ms: T * 1000, end, crossing, own: way && { crossing: way, out: last }, at, depth: (p) => (p >= 1 ? to : Math.min(to, this.depthAt(at(p)))) };
+    const crossings = legs.flatMap(({ out, way }) => (out === undefined ? [] : [{ into: stack[out + 1]!.id, id: way?.id, begins: when(out + 0.5), mid: when(out + 0.75), ends: when(out + 1) }]));
+    const route: Route = { ms: T * 1000, end, crossings, own, at, depth: (p) => (p >= 1 ? to : Math.min(to, this.depthAt(at(p)))) };
     this.route = route;
     return route;
   }
@@ -595,7 +654,7 @@ export class Dive implements Backdrop {
     const gap = want - this.at;
     this.falling = gap !== 0;
     this.fell = gap === 0 ? 0 : this.fell + f.dt;
-    const crossing = f.reduced ? undefined : riding ? (route.own?.out === here ? route.own.crossing : undefined) : this.crossingFor(here);
+    const crossing = f.reduced ? undefined : riding ? route.own.get(here) : this.crossingFor(here);
     this.entering = crossing !== undefined && gap !== 0;
     if (f.reduced) this.at = want;
     else if (gap !== 0 && !riding) {
@@ -653,8 +712,8 @@ export class Dive implements Backdrop {
       if (own) {
         const { room } = own;
         room.way = own.crossing.pose(t).way;
-        if (!this.crossed) room.gone = 0;
-        this.crossed = true;
+        if (this.crossed !== i) room.gone = 0;
+        this.crossed = i;
         room.draw(w, h, STILL, 0, now, f.frozen, true);
         room.way = undefined;
         if (old.room && !old.room.shows(0, bottom)) old.room.draw(w, h, bottom, 0, now, false, true);
@@ -675,13 +734,13 @@ export class Dive implements Backdrop {
         this.blend(ctx, old, Math.round(REACH * t * px), next, -rise, t, x, y, f.W, f.H, pic);
       }
     }
-    if (t <= 0) this.crossed = false;
+    if (t <= 0) this.crossed = undefined;
     this.times.push(performance.now() - t0);
     if (this.times.length > 2000) this.times.shift();
   }
 
-  /** A one-off is on its way: its room's last picture belongs to it. */
-  private crossed = false;
+  /** The room a one-off on its way leads out of: the last picture of the room below belongs to it. */
+  private crossed: number | undefined;
 
   /** Who or what is at a point of the canvas, critters before props, the last drawn first. */
   hit(sx: number, sy: number): BackdropHit | undefined {
@@ -713,7 +772,7 @@ export class Dive implements Backdrop {
     return sum + (l < 0.5 ? l * 2 * zoneOf(stack[Math.floor(at)]!.id) : zoneOf(stack[Math.floor(at)]!.id) + (l * 2 - 1) * REACH);
   }
 
-  /** The one-off out of room i, if there is one: only as the last crossing of a fall (owner, 2026-12-24), the usual fall before it. */
+  /** The one-off out of room i for a camera that only follows the cursor (scrolling, the debug menu): into the room it is going to, the usual fall before it. A dive is planned, and plays every one. */
   private crossingFor(i: number): Crossing | undefined {
     return Math.floor(this.spot(this.opts.goal())) === i + 1 ? this.oneOff(i) : undefined;
   }
