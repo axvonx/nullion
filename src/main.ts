@@ -128,8 +128,8 @@ async function boot() {
 
 
   // The 3D rooms (src/render/world3d/), one world per day and stack. True Endless keeps the drawn world. A machine that could not carry them gets their still
-  // pictures for a week, then another try. Debug: ?world=2d keeps the old drawn world, ?world=3d brings the dive viewer.
-  const stillUntil = store.record('world.still', sameShape({ until: 0 }));
+  // pictures for a week or until the game's next version (which may be lighter), then another try. Debug: ?world=2d keeps the old drawn world, ?world=3d brings the dive viewer.
+  const stillUntil = store.record('world.still', { decode: (json) => ({ game: '', ...sameShape({ until: 0 }).decode(json) }) });
   const worldParam = DEBUG ? new URLSearchParams(location.search).get('world') : null;
   let world: { day: number; mode: StackMode; dive: Dive } | undefined;
   const showWorld = (mode: StackMode, day: number) => {
@@ -143,8 +143,8 @@ async function boot() {
       day,
       mode,
       dive: mountWorld(scene, mode, day, {
-        stillOnly: saved.kind === 'ok' && saved.value.until > day,
-        onSlow: () => stillUntil.write({ until: day + STILL_DAYS }),
+        stillOnly: saved.kind === 'ok' && saved.value.until > day && saved.value.game === VERSION,
+        onSlow: () => stillUntil.write({ until: day + STILL_DAYS, game: VERSION }),
       }),
     };
   };
@@ -329,8 +329,12 @@ async function boot() {
     if (game.tick(wall)) hud.onPhaseChange();
     flushSave();
     // Behind the intro's black nothing of the world shows, so it neither draws nor hums.
+    if (scene.backdrop) scene.backdrop.held = !hud.worldMayBuild;
     if (hud.worldShows) scene.tick(now);
-    else sound.setHum(null);
+    else {
+      sound.setHum(null);
+      scene.backdrop?.unseen();
+    }
     hud.update(now, scene.displayDepth, wall);
     requestAnimationFrame(tick);
   };

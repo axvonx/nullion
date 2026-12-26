@@ -629,7 +629,10 @@ export function frame(scene, camera, img, o) {
   HI = null;
   // the dive's small camera move (metres: x right, y up, z ahead; owner, 2026-12-24: small moves only). Set by the game's trial alone; the layers page never asks for one
   // a way down into the room may stand in its scene and say where the eye is (dive/descents.js)
-  const nudge = globalThis.SP_STAGE?.(scene, camera, o.pal) ?? globalThis.SP_NUDGE, at0 = nudge && camera.position.clone();
+  // on the phone a way down is built round a view of its own, from which the camera draws back into the room's shot as it lands (phone.js, `fall`)
+  const way = phone?.fall && globalThis.SP_DESCENT; let nudge;
+  if (way) { globalThis.SP_PHONE = { ...phone, camera: phone.fall }; try { nudge = globalThis.SP_STAGE?.(scene, phone.fall, o.pal); } finally { globalThis.SP_PHONE = phone; } camera = phone.landing(way.t); } else nudge = globalThis.SP_STAGE?.(scene, camera, o.pal);
+  nudge ??= globalThis.SP_NUDGE; const at0 = nudge && camera.position.clone();
   if (SHOT?.upTo) return 0;
   if (nudge) { camera.translateX(nudge.x); camera.translateY(nudge.y); camera.translateZ(-nudge.z); camera.updateMatrixWorld(); }
   // the room is taller than its approved picture (owner, 2026-12-24): the lens slides down by so many picture pixels, the eye stays put

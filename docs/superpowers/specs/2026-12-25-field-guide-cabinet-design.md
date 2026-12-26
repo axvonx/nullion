@@ -1,6 +1,6 @@
 # Field Manual: the card cabinet, and creatures you can turn
 
-Status: waiting for the owner's approval. Owner's decisions are dated 2026-12-25 unless marked; everything under "My calls" and "Open questions" is a proposal.
+Status: approved by the owner, 2026-12-25. Owner's decisions are dated 2026-12-25 unless marked; the calls under "My calls" were approved with it.
 
 ## Why
 
@@ -130,7 +130,7 @@ throwaway code: rebuild it to the repo's rules, do not copy it in.
 - The shelf, spines and I · II · III mark go. `intro(7)` becomes a card at the front of the first drawer.
 - **The Nulland Void:** under the last drawer sits one more, black, with a blank label, which does not open. It takes the blank third spine's place until the Void has pages.
 
-## My calls (say no to any)
+## My calls (approved)
 
 1. **Finder key:** `/` when you are not typing, and Ctrl or ⌘ + K at any time, because the answer box has the keyboard during a prompt. Phones use the search line.
 2. **Palette:** oak and brass break today's "no yellows or ambers outside the plates" rule. I would change the rule to: warm wood and brass for the cabinet only; paper, ink,
@@ -139,7 +139,7 @@ throwaway code: rebuild it to the repo's rules, do not copy it in.
 4. **The black drawer** for the Void, as above.
 5. **Which way of filing it opens in:** always Layer. The way you last filed it is not remembered.
 
-## Open questions (the design is written as if the answer is yes)
+## Settled last (owner, 2026-12-25: yes to all)
 
 1. Dragging the creature turns it; swiping the rest of the card moves on.
 2. A page shows all of a thing's layers, with unreached ones sealed.

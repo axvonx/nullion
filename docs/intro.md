@@ -44,7 +44,8 @@ What is timed by hand against the world, and so worth looking at after a big cha
 - `WARM_FRAMES`: the world draws a few frames behind the opening black, so its slow first frame isn't seen. A 3D world
   that loads models may need to finish loading there.
 
-The world is neither drawn nor heard while the black covers it (`worldShows`).
+The world is neither drawn nor heard while the black covers it (`worldShows`). Its 3D rooms are built only while the film waits for
+the player (`letsBuild`: the caret before the first key, the Ready button), also when covered (`Backdrop.unseen`), never while the film runs (`Backdrop.held`).
 
 To retime or restage it, storyboard in the animatic editor first (`art/animatic/README.md`).
 

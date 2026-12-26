@@ -1019,6 +1019,11 @@ ${REVEAL_HTML}`;
     return this.intro?.worldShows ?? true;
   }
 
+  /** Whether the world may take steps long enough to be seen: not while the intro's film runs. */
+  get worldMayBuild(): boolean {
+    return this.intro?.letsBuild ?? true;
+  }
+
   private startFromTitle(now: number) {
     const g = this.game;
     if (!g || g.phase.kind !== 'ready') return;

@@ -21,11 +21,11 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 
 - **Living rooms and stills.** Every room has a still picture of its whole height. It shows until the room itself stands, and
   whenever a fall passes a room that isn't built. The 2D world never shows in the daily.
-- **Which rooms stand:** the one you're in, where you're going, and the next few (3 on wide screens, 1 on phones), at most 5
-  and 3; built one at a time, and a long step waits until nobody types, no reaction or fall plays and the reveal has had 1.5 s to open (`quiet`, `LANDED_MS`; the finer steps inside the page ask it too,
-  `SP_REST`; a room's file leaves its long sums in `SP_AHEAD`, as generators, and they are worked off 6 ms at a time before it is built). A fall whose room is not there yet shows its still, and the usual fall in place of the one-off.
+- **Which rooms stand:** the one you're in, where you're going, and the next few (3 on wide screens, 2 on phones), at most 5
+  and 4; built one at a time, and a long step waits until nobody types, no reaction or fall plays and the reveal has had 1.5 s to open (`quiet`, `LANDED_MS`; the finer steps inside the page ask it too,
+  `SP_REST`; a room's file leaves its long sums in `SP_AHEAD`, as generators, and they are worked off 6 ms at a time before it is built). In a phone's fall the flat critters (`SP_HOLD`) and the shadows stand still (`heldIn`; the shadows not on a one-off way down). A fall whose room is not there yet shows its still, and the usual fall in place of the one-off.
 - **Machines that can't:** no hardware WebGL 2, two rooms that fail, or a middle picture over 100 ms: stills only. For a slow
-  machine that is remembered for 7 days (`world.still`), then tried again.
+  machine that is remembered for 7 days (`world.still`) or until the game's next version, then tried again.
 - **Rooms are taller than their approved picture:** that picture is the arrival view, and each frame of depth slides the lens
   down into the room's floor (`ZONE`). Whole depths always rest inside one room.
 - **The usual fall** (`blend`): both rooms slide up, their colours drift together, the new one comes through along a wide
@@ -64,6 +64,13 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 - **Clear of the edges:** a window narrower than the picture (16:10) cuts its sides, so rooms with their name near one lean that way
   (`LEAN`); places that stood behind the answer box are moved aside in the game's wide picture only (`ASIDE` in the workshop's
   `props3t-kit.js`). `dive/safecheck.mjs` lists what is still hidden.
+- **The phone's lens** (owner, 2026-12-25: "less super duper wide angle so it's a flatter frame and look"; strength B of three): each daily room's `cam` in
+  `phone.js` is about 1.6 times as long as the first shots, the eye further back, so the middle of the room keeps its size. `behind` mirrors the floor,
+  walls and roof past where the room ends and hides what would now stand before the lens. A way down is still seen from the view it was built for (`cam.fall`)
+  and draws back into the shot over its last stretch (`landing`; `fall.from` where a ceiling is in the way). Endless's own rooms have the same lens
+  (`props3t/<id>.phone.js`), Internet, JIT, MINIX userspace and Band gap about 1.3 times; MINIX's kernel keeps its first lens (from further back its gallery hides the hall), and so do the rooms that were long already.
+  A way that looks for parts of the room must skip `userData.copy`, the mirrored ones.
+  To look: `phone/lens.mjs`, `phone/check.mjs`, `dive/wayphone.mjs`; then pack, and bake the stills.
 - **Upright phones and tablets** (higher than 1.1 times their width) have their own shot of each room. The picture covers the whole screen; the approved shot is framed in its top 74 % (`SP_FRAMED`, `phone.js`) and the same lens sees more floor below, behind the answer box (`pictureFor` in `dive.ts`; it once ended there, a dark band in every fall). When the page gets lower at the same width (a keyboard, the browser's bars) the picture stays as it is and only its bottom is cut.
 - **Reduced motion** cuts straight to the new depth.
 - **The end of Endless** plays from the Landauer room's own hole. The page measures where it is with the camera that draws it (`SP_HOLE`), `Dive.hole`

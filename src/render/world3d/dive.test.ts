@@ -172,6 +172,24 @@ describe('the camera', () => {
     }
   });
 
+  it('gets rooms ready while it is covered, unless told to hold', () => {
+    const asked: string[] = [];
+    const source = { ...PACKED, fetch: (id: string) => (asked.push(id), new Promise<void>(() => {})) };
+    const d = new Dive({ mode: 'daily', day: 1, goal: () => 0, source, quiet: async () => {}, stillOnly: false, onGiveUp: () => {} });
+    d.held = true;
+    d.draw(ctx(), { W: 24, H: 15, depth: 0, dt: 1 / 30, frozen: false, reduced: false, mode: 'daily', busy: true }); // covered in the middle of a fall
+    const clock = vi.spyOn(performance, 'now').mockReturnValue(performance.now() + 5000);
+    try {
+      d.unseen();
+      expect(asked).toEqual([]);
+      d.held = false;
+      d.unseen();
+      expect(asked).toEqual([DAILY[0]!.id]);
+    } finally {
+      clock.mockRestore();
+    }
+  });
+
   it('starts building a room only while nothing plays, not even the one a fall ends in', async () => {
     let goal = 0;
     const asked: string[] = [];

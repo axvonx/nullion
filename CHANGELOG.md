@@ -9,7 +9,26 @@ player-facing release notes, when they exist, live in `writing/`.
 ## Unreleased
 
 - Application: its critters and props can be heard, and whoever sounds lets a small solid note, spark or burst out into the room. (minor)
+
+## 0.34.5-alpha — 2026-12-25
+
+- World, on phones: sixteen of Endless's own rooms get the daily's longer lens, a flatter picture; their ways down draw back into it as they land. (patch)
+
+## 0.34.4-alpha — 2026-12-25
+
+- World, on phones: the daily's ten rooms are seen through a longer lens from further back, a flatter picture; a way down draws back into it as it lands. (patch)
+
+## 0.34.3-alpha — 2026-12-25
+
+- World, on phones: while the camera falls, shadows and the critters drawn as flat pictures stand still, so the fall is smoother. (patch)
+- Intro: the rooms are built while it waits for a key or the button, no longer while its film runs, so it plays smoothly. (patch)
+- World, on phones: two rooms ahead stand instead of one, so more falls end in their own way down. (patch)
+- World: a machine that was given still pictures for a week tries the rooms again as soon as the game has a new version. (patch)
+
+## 0.34.2-alpha — 2026-12-25
+
 - World: the next rooms are built only once the reveal has opened, and in shorter steps, so the landing no longer stutters. (patch)
+- World: the glow round some critters is worked out in far fewer steps, to the same picture; falls past Runtime no longer drop to 8 pictures a second on slower phones. (patch)
 
 ## 0.34.1-alpha — 2026-12-25
 
