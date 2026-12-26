@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.39.1-alpha — 2026-12-26
+
 - World, on phones: a long dive plays the way down into every layer there too. It waits, in the layer it has reached, for a 3D room that isn't built yet, up to 8 seconds, instead of falling past it. (patch)
 - World, on phones: rooms whose graphics the browser takes away (after another app was open, or with too many of them) are built again, instead of still pictures until the page is loaded again. (patch)
 - World: a machine is no longer given still pictures for a week because its ways down, not its rooms, are slow to draw. (patch)
