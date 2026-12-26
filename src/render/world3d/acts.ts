@@ -2,9 +2,13 @@ import type { LayerId } from '../../core/layers';
 import { ACT_SOUNDS, type ActSound } from '../../audio/acts';
 
 /** Rooms whose critters and props are heard: a room joins once its sounds are made and the owner has heard them. */
-export const HEARD: ReadonlySet<LayerId> = new Set<LayerId>(['application']);
-/** Seconds between two sounds, about: "small enough that a run through the same layer never feels noisy" (docs/sound-direction.md). */
+export const HEARD: ReadonlySet<LayerId> = new Set<LayerId>(['application', 'runtime', 'libraries', 'userspace']);
+/** So many are heard at once (owner, 2026-12-26: "allow multiple critters to play their sounds at once, maybe with a cap"). */
+const MOST = 3;
+/** Seconds, about, until the place of one that sounded is given away. */
 const GAP = 3;
+/** The volume cap: however many sound, together they are no louder than this many would be. */
+const LOUDEST = 2;
 /** An act is decided on this long before it begins, and its picture comes this much after its moment. */
 const AHEAD = 0.5;
 const PICTURE_LAG = 0.05;
@@ -32,16 +36,25 @@ export interface Heard {
   wait: number;
 }
 
-/** Which acts are heard: one at a time, real gaps, and whoever has waited longest first. */
-export function director(sounds: Readonly<Record<string, Pick<ActSound, 'parts'>>>, gap: number, random: () => number = Math.random) {
+/** Which acts are heard: at most `most` at once, a gap before a place is given away, and whoever has waited longest first. */
+export function director(sounds: Readonly<Record<string, Pick<ActSound, 'parts'>>>, gap: number, most: number, random: () => number = Math.random) {
+  interface Place {
+    from: number;
+    to: number;
+  }
   let start = 0;
-  let booked: { from: number; to: number }[] = [];
+  let booked: Place[] = [];
   let heard: Record<string, number> = {};
   let next: Record<string, number> = {};
   const turn: Record<string, number> = {};
   // only the moment that sounds is taken, never the quiet before it: an hourglass that turns after twenty seconds leaves
   // those to the others (owner, 2026-12-26: "the sound seems to go mute after a while")
-  const free = (from: number, to: number) => from >= start && booked.every((b) => to + gap <= b.from || from >= b.to);
+  const free = (from: number, to: number, taken: readonly Place[] = booked) => {
+    if (from < start) return false;
+    const near = taken.filter((b) => to + gap > b.from && from < b.to);
+    // the places taken only grow where one of them begins
+    return [from, ...near.map((b) => Math.max(from, b.from - gap))].every((t) => near.filter((b) => b.from - gap <= t && b.to > t).length < most);
+  };
   return {
     /** Everybody starts afresh: somebody came in. */
     reset(now: number) {
@@ -60,22 +73,26 @@ export function director(sounds: Readonly<Record<string, Pick<ActSound, 'parts'>
       const n = (turn[key] ?? -1) + 1;
       const part = s.parts.map((_, i) => s.parts[(n + i) % s.parts.length]!).find(([a, b]) => free(begins + a, begins + b));
       if (!part) return undefined;
-      // somebody who was last heard well before this one, and whose moment this would cover: hold still for them
       const from = begins + part[0];
       const to = begins + part[1];
-      const mine = heard[key] ?? -Infinity;
+      const then = [...booked, { from, to: to + gap * (0.7 + 0.6 * random()) }];
+      // somebody who was last heard well before this one, and whose place this would take: hold still for them
+      const mine = heard[key] ?? -1e9;
       for (const [k, at] of Object.entries(next)) {
         if (k === key || at <= now || !((heard[k] ?? -1e9) < mine - 4)) continue;
         const [a, b] = sounds[k]!.parts[0]!;
-        if (free(at + a, at + b) && at + a < to + gap && at + b + gap > from) return undefined;
+        if (free(at + a, at + b) && !free(at + a, at + b, then)) return undefined;
       }
       turn[key] = s.parts.indexOf(part);
       heard[key] = from;
-      booked.push({ from, to: to + gap * (0.7 + 0.6 * random()) });
+      booked = then;
       return { key, part, wait: wait + part[0] };
     },
   };
 }
+
+/** How loud each of `n` that sound at once is, so that together they stay under the cap. */
+export const stepBack = (n: number) => Math.min(1, Math.sqrt(LOUDEST / Math.max(1, n)));
 
 /** The next act of everybody in a room who has a sound, at `t`. */
 export function coming(t: number, out: readonly Actor[], props: readonly string[], roundOf: (key: string) => number | undefined): Coming[] {
@@ -105,14 +122,18 @@ export function coming(t: number, out: readonly Actor[], props: readonly string[
 export interface ActPlayer {
   want(keys: readonly string[]): void;
   play(key: string, o: { wait: number; from: number; len: number; pan: number }): void;
+  /** All of them this loud, 1 for as recorded. */
+  level(gain: number): void;
   hush(): void;
 }
 
 /** A room's acts, heard and seen: call `tick` every frame. Marks come out whether or not anything can be heard. */
 export class Acts {
-  private readonly heard = director(ACT_SOUNDS, GAP);
+  private readonly heard = director(ACT_SOUNDS, GAP, MOST);
   private readonly told = new Map<string, string>();
   private marks: { key: string; kind: ActSound['kind']; at: number }[] = [];
+  private sounding: { from: number; to: number }[] = [];
+  private loud = 1;
   private on = false;
 
   constructor(private readonly play: ActPlayer | undefined, private readonly mark: (key: string, kind: ActSound['kind']) => void) {}
@@ -122,6 +143,7 @@ export class Acts {
     if (live !== this.on) {
       this.on = live;
       this.marks = [];
+      this.sounding = [];
       this.told.clear();
       if (live) this.heard.reset(now);
       else this.play?.hush();
@@ -134,9 +156,14 @@ export class Acts {
       if (!got) continue;
       const [from, to] = got.part;
       this.play?.play(got.key, { wait: got.wait, from, len: to - from + 0.1, pan: pan(got.key) });
+      this.sounding.push({ from: now + got.wait, to: now + got.wait + to - from });
       const { kind, cues } = ACT_SOUNDS[got.key]!;
       for (const t of cues) if (t >= from - 0.05 && t <= to + 0.1) this.marks.push({ key: got.key, kind, at: c.start + t });
     }
+    this.sounding = this.sounding.filter((s) => s.to > now);
+    // a moment ahead: those already heard have stepped back when the next begins
+    const loud = stepBack(this.sounding.filter((s) => s.from <= now + 0.1).length);
+    if (loud !== this.loud) this.play?.level((this.loud = loud));
     const due = this.marks.filter((m) => m.at <= now);
     if (due.length) this.marks = this.marks.filter((m) => m.at > now);
     for (const m of due) this.mark(m.key, m.kind);

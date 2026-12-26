@@ -372,6 +372,8 @@ export class SoundEngine {
   private readonly actsWanted = new Set<string>();
   private actsFetching = false;
   private readonly actsOn = new Set<{ src: AudioBufferSourceNode; fade: GainNode }>();
+  private actsLevel: GainNode | null = null;
+  private actsGain = 1;
   /** What the recordings play through: they are finished sounds, so no compressor. */
   private recorded: GainNode | null = null;
   mode: SoundMode = 'full';
@@ -1728,12 +1730,28 @@ export class SoundEngine {
     fade.gain.setValueAtTime(loud, at);
     fade.gain.setValueAtTime(loud, at + len);
     fade.gain.linearRampToValueAtTime(0, at + len + 0.25);
-    src.connect(fade).connect(side).connect(this.recordedOut(ctx));
+    src.connect(fade).connect(side).connect(this.actsOut(ctx));
     src.start(at, off);
     src.stop(at + len + 0.3);
     const one = { src, fade };
     this.actsOn.add(one);
     src.onended = () => this.actsOn.delete(one);
+  }
+
+  /** What critters and props play through: they step back together when several sound at once. */
+  private actsOut(ctx: BaseAudioContext): GainNode {
+    if (!this.actsLevel) {
+      this.actsLevel = ctx.createGain();
+      this.actsLevel.gain.value = this.actsGain;
+      this.actsLevel.connect(this.recordedOut(ctx));
+    }
+    return this.actsLevel;
+  }
+
+  /** How loud each of those sounding now is (src/render/world3d/acts.ts, `stepBack`). */
+  levelActs(gain: number) {
+    this.actsGain = gain;
+    if (this.actsLevel) this.actsLevel.gain.setTargetAtTime(gain, this.actsLevel.context.currentTime, 0.05);
   }
 
   /** Those sounding now fade: something bigger begins, or the player leaves. */
