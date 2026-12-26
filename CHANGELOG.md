@@ -10,6 +10,7 @@ player-facing release notes, when they exist, live in `writing/`.
 
 - Sound: critters and props of Runtime, Libraries and Userspace are heard, 60 new recordings, each with its mark. (minor)
 - Sound: several critters and props can be heard at once, up to three, under a shared volume cap. (minor)
+- Sound: a critter or prop that was just heard rests before it is heard again, longer each time. (minor)
 - Sound: the last 14 ways down of Endless have recordings of their own, so every way down has one. (minor)
 - World: Runtime loses the big wooden hopper at its top left; the windows and the whole pile of ladders are in view. (patch)
 - World: the sound mark of something that hangs high in the picture stays in it. (patch)

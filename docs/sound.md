@@ -118,8 +118,11 @@ In the 3D rooms the marks are solid things in the room itself (`docs/world3d.md`
 In the rooms named in `HEARD` (`src/render/world3d/acts.ts`; so far Application, Runtime, Libraries and Userspace) an act has one recording on that act's own clock:
 `src/audio/acts/<key>.flac`, listed in `acts.json`, read by `src/audio/acts.ts`, played by `playAct` in `src/audio/sound.ts`.
 
-- **Who is heard:** `director`: at most `MOST` at once, each place given away about `GAP` seconds after it falls quiet, whoever has waited longest first. An act that
+- **Who is heard:** `director`: at most `OFTEN.most` at once, each place given away about `gap` seconds after it falls quiet, whoever has waited longest first. An act that
   isn't chosen goes by silently, without a mark: a mark always means it is heard. Only the moment that sounds is taken, not the quiet before it.
+- **Rests** (owner, 2026-12-26, on the only key playing back to back: "give backoff settings so they don't always play"): one that was heard stays
+  silent for `rest` seconds, each further time `grow` times as long (at most `LONGEST`; new again after `FORGOTTEN`), and `chance` leaves some out.
+  Rests go on through an answer. After `quiet` seconds of silence they are cut short, so a room never seems to have stopped.
 - **Volume cap:** `stepBack`: the more sound at once, the further each steps back, so that together they are no louder than `LOUDEST` of them
   (owner, 2026-12-26). Nobody out of the picture is heard.
 - **When:** only while the player stands in the room and no dive or reaction is on; those fade what sounds.
