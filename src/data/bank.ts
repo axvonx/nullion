@@ -1,6 +1,6 @@
 import { enforce } from '../core/enforce';
 import { parseBankFile, parseIndex, type BankCategory, type IndexRow } from './bank-format';
-import type { Question, Term } from '../core/answers';
+import type { Fetched, Question, Term } from '../core/answers';
 import type { Topic } from '../core/topics';
 import indexText from '../../bank/index.md?raw';
 import scheduleText from '../../bank/schedule.md?raw';
@@ -266,6 +266,12 @@ export function bankSearchQuery(id: string, answer: string): string {
 /** Adds queries for answers that are not in the bank (a test's synthetic fillers); the bank's own come from its file. */
 export function registerSearchQueries(id: string, queries: Record<string, string>): void {
   SEARCH_BY_ID.set(id, { ...SEARCH_BY_ID.get(id), ...queries });
+}
+
+/** One question's answers and its category's own matching words, for a growing answer set. */
+export async function fetchQuestion(q: Question): Promise<Fetched> {
+  const terms = await loadBankTerms([q.id]);
+  return { terms, question: withBankStrip([q])[0]! };
 }
 
 export async function loadBankTerms(ids: readonly string[], onPart?: (share: number) => void): Promise<Term[]> {

@@ -114,7 +114,6 @@ class Place {
       if (r.below && r.below.pic.width === w && r.below.pic.height === h) g.drawImage(r.below.pic, x, y + r.below.top - top);
       g.drawImage(r.pic, x, y + r.picTop - top);
     }
-    if (this.sketch?.finished || this.sketch?.broken) this.sketch = undefined; // the living room from here on
     this.sketch?.paint(g, x, y - top, w, h);
   }
 }
@@ -196,16 +195,20 @@ export class Dive implements Backdrop {
   /** Show a room as far as the loading screen has drawn it, until that drawing is finished. */
   sketched(id: LayerId, drawing: Drawing | undefined) {
     this.place(this.stack.findIndex((l) => l.id === id)).sketch = drawing;
+    if (!drawing) this.atTop = false;
   }
+
+  /** The loading screen shows a room from its top: the camera waits there until the drawing is gone, then goes to where the run stands. */
+  atTop = false;
 
   /** Still pictures are all this machine gets: no room will ever stand. */
   get stills(): boolean {
     return this.off;
   }
 
-  /** The camera has left the place it started in. */
-  get left(): boolean {
-    return this.falling || this.at > 0.0001;
+  /** The camera is in another room than `id`, or on its way out of it. */
+  awayFrom(id: LayerId): boolean {
+    return this.at >= 0 && (this.stack[Math.floor(this.at)]!.id !== id || this.at % 1 > 0.5);
   }
 
   /** Stand where the cursor is, at once. */
@@ -531,7 +534,10 @@ export class Dive implements Backdrop {
       this.route = undefined;
     }
     // under reduced motion the camera cuts to where the cursor is going
-    const want = riding ? route.end : this.spot(f.reduced ? this.opts.goal() : f.depth);
+    const arriving = [...this.places.values()].find((p) => p.sketch);
+    if (arriving?.sketch!.finished || arriving?.sketch!.broken) this.sketched(arriving!.id, undefined); // the living room from here on
+    const spot = this.spot(f.reduced ? this.opts.goal() : f.depth);
+    const want = riding ? route.end : this.atTop ? Math.floor(spot) : spot;
     if (this.at < 0) this.at = want;
     if (riding) this.at = route.at(f.dive!.p);
     const here = Math.floor(this.at);

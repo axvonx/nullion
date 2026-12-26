@@ -1255,6 +1255,14 @@ ${REVEAL_HTML}`;
     }
   }
 
+  /** Dismiss the notice bar if it is still showing `message` (for a wait that has ended). */
+  clearNotice(message: string) {
+    if (this.els.noticeText.textContent !== message) return;
+    clearTimeout(this.noticeTimer);
+    this.els.notice.hidden = true;
+    this.els.notice.classList.remove('fading');
+  }
+
   /**
    * The prompt's scope (src/ui/prompt-info.ts): the chips or subtitle and the sources badge under the question, and
    * the book, whose area holds the full scope sentence; shown while a prompt is up (reading or answering).

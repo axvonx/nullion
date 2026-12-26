@@ -17,6 +17,7 @@ import { skipText, timeLeft } from './words';
 /** Shown only when more than this is left, and not before the load has had this long to show its pace. */
 const WORTH_MS = 1000;
 const JUDGE_MS = 300;
+const UNKNOWN_MS = 2000;
 const LEAVE_MS = 320;
 
 /** What the running game tells the screen. */
@@ -40,9 +41,10 @@ export class LoadingScreen {
   readonly marks: Record<string, number> = {};
 
   /** `game`: bytes of the game itself still to come, 0 when it already runs. */
-  start(room: string, game: number) {
-    this.room = room;
+  start(room: string, game: number, to: 'title' | 'card') {
     this.close();
+    this.room = room;
+    this.to = to;
     progress.begin(room, game);
     this.began = this.last = performance.now();
     this.behind = undefined;
@@ -52,7 +54,10 @@ export class LoadingScreen {
     void Promise.all(['24px VT323', '12px Silkscreen'].map((f) => document.fonts.load(f))).then(() => (this.lettered = true));
     this.raf = requestAnimationFrame(this.frame);
   }
-  private room = '';
+  /** The room it draws. */
+  room = '';
+  /** Where the name ends up: on the title, or on the card that opens an Endless run. */
+  private to: 'title' | 'card' = 'title';
   private lettered = false;
 
   private picture() {
@@ -62,11 +67,15 @@ export class LoadingScreen {
     return { s, W, H, ...pictureFor(W, H, 0) };
   }
 
-  /** The game runs, behind the screen: from here on it can be skipped. A load that never needed the screen is over at once. */
-  ready(behind: Behind) {
+  /**
+   * The game runs, behind the screen: from here on it can be skipped. A load that never needed the screen is over at once,
+   * and `rush` (a round's clock runs) takes the player in without being asked, the drawing going on in sight.
+   */
+  ready(behind: Behind, rush = false) {
     this.behind = behind;
     this.marks['runs'] = performance.now();
-    if (!this.el && !this.worth()) this.go(undefined);
+    if (!this.el && (rush || !this.worth())) this.go(undefined);
+    else if (rush) this.go(this.drawing);
     else this.el?.classList.add('can-skip');
   }
 
@@ -80,9 +89,10 @@ export class LoadingScreen {
     this.close();
   }
 
+  /** Whether what is left is worth a screen; a load that has not shown its pace yet may be, for a while. */
   private worth(): boolean {
     const left = progress.left();
-    return left !== undefined && left > WORTH_MS;
+    return left === undefined ? performance.now() - this.began < UNKNOWN_MS : left > WORTH_MS;
   }
 
   private show() {
@@ -122,7 +132,7 @@ export class LoadingScreen {
     const zoom = uiZoomFor(innerWidth, innerHeight);
     const vw = innerWidth / zoom;
     const vh = innerHeight / zoom;
-    if (this.room !== 'application') {
+    if (this.to === 'card') {
       // Hud.teleportIn: nullion at 6 and ENDLESS at 3, 14 apart, in the middle
       const c = Math.min(6, (vw - 32) / 64);
       const high = 12 * c + 14 + 12 * Math.min(3, (vw - 32) / 64);
@@ -145,7 +155,7 @@ export class LoadingScreen {
     const high = innerHeight / uiZoomFor(innerWidth, innerHeight);
     const wide = innerWidth / uiZoomFor(innerWidth, innerHeight);
     const at = this.nameAt();
-    const under = this.room === 'application' ? 13 : 2; // free rows under the letters, as in the picture that follows
+    const under = this.to === 'title' ? 13 : 2; // free rows under the letters, as in the picture that follows
     const rows = Math.ceil((high - at.bottom) / at.c);
     const cols = at.padX === 1 ? 64 : 61 + 2 * at.padX;
     letters.size(cols, rows);
@@ -204,6 +214,7 @@ export class LoadingScreen {
     removeEventListener('keydown', this.key, true);
     cancelAnimationFrame(this.raf);
     this.el = undefined;
+    this.room = '';
     if (el) {
       el.classList.add('out');
       setTimeout(() => el.remove(), drawing || reducedMotion() ? 0 : LEAVE_MS);
@@ -237,6 +248,7 @@ export class LoadingScreen {
     this.el?.remove();
     this.el = undefined;
     this.behind = undefined;
+    this.room = '';
   }
 
   /** What each step of the drawing stands for: the game and its words, the room's files, putting it together, its lights. */

@@ -1278,6 +1278,11 @@ describe('resume and end-card extras', () => {
     hud.notify('Your saved game could not be restored. Starting fresh.');
     expect(n.hidden).toBe(false);
     expect(n.textContent).toContain('Starting fresh');
+    hud.clearNotice('Another message.');
+    expect(n.hidden).toBe(false);
+    hud.clearNotice('Your saved game could not be restored. Starting fresh.');
+    expect(n.hidden).toBe(true);
+    hud.notify('Your saved game could not be restored. Starting fresh.');
     mount.querySelector<HTMLButtonElement>('[data-el="noticeClose"]')!.click();
     expect(n.hidden).toBe(true);
   });

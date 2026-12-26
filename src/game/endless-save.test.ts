@@ -3,7 +3,11 @@ import { bankTestSet } from '../test-support/bank-set';
 import { Game, READ_MS } from './game';
 import { openStore } from '../storage';
 import { MemStorage } from '../test-support/mem-storage';
-import { canPersistRun, hasRun, loadBest, loadRun, loadRuns, saveRun, savedRunSeed } from './endless-save';
+import { growingAnswerSet, type AnswerSet } from '../core/answers';
+import { layerAt } from '../core/modes';
+import { fetchQuestion } from '../data/bank';
+import { TEST_QUESTIONS } from '../test-support/bank-set';
+import { canPersistRun, hasRun, loadBest, loadRun, loadRuns, saveRun, savedRunPlan, savedRunSeed } from './endless-save';
 
 const set = await bankTestSet();
 const OPTS = { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless' } as const;
@@ -227,5 +231,106 @@ describe('endless run save', () => {
     expect(loadRun(store, new Game(set, 3, { ...OPTS, seed: 78 })).kind).toBe('invalid');
     mem.setItem('nullion.debug.endless.runs', JSON.stringify({ v: 1, runs: [{ at: 1, s: 1, d: 0, t: {}, m: 0, h: 3, j: 1 }] }));
     expect(loadRuns(openStore(mem, true)).kind).toBe('invalid');
+  });
+
+  it('a saved run says what it needs before it is loaded: what it asked, and the room it stands in', () => {
+    const store = openStore(new MemStorage(), true);
+    expect(savedRunPlan(store)).toBeNull();
+    const p = play(1234);
+    for (let i = 0; i < 5; i++) (i === 2 ? p.timeout : p.answer)();
+    saveRun(store, p.g, 1);
+    const plan = savedRunPlan(store)!;
+    expect(plan.asked).toEqual(p.g.rounds.map((r) => r.question.id));
+    expect(plan.depth).toBe(p.g.depth);
+    expect(layerAt(plan.depth, 'endless').id).not.toBe('internet');
+  });
+
+  it('a save that is not a run has no plan, and is left for loadRun to report', () => {
+    for (const bad of ['{"rounds":"x"}', '{"rounds":[null]}', '[]', '{"rounds":[{"q":4}]}']) {
+      const mem = new MemStorage();
+      const store = openStore(mem, true);
+      mem.setItem('nullion.debug.endless.run', bad);
+      expect(savedRunPlan(store), bad).toBeNull();
+      expect(hasRun(store), bad).toBe(true);
+    }
+  });
+});
+
+describe('a run whose answers come as it goes', () => {
+  const growing = (): AnswerSet => growingAnswerSet('bank', 'Answer bank', TEST_QUESTIONS, fetchQuestion);
+  const TIERS_PLAYED = ['off-by-one', 'bitflip', 'npe', undefined, 'race', 'leak', 'bitflip', undefined, 'heisenbug'] as const;
+
+  it('asks the same questions as one with every answer there, and has named each beforehand', async () => {
+    for (const seed of [1, 22, 333]) {
+      const some = growing();
+      const [all, few] = [set, some].map((s) => new Game(s, 3, { ...OPTS, seed })) as [Game, Game];
+      await some.prepare([few.rounds[0]!.question.id]);
+      all.start(0);
+      few.start(0);
+      let now = 0;
+      for (const tier of TIERS_PLAYED) {
+        const named = few.upNext().map((q) => q.id);
+        await some.prepare(named);
+        const q = few.current()!.question.id;
+        expect(q).toBe(all.current()!.question.id);
+        const pick = tier && set.entries(q).find((e) => e.tier === tier)?.name;
+        now += READ_MS;
+        for (const g of [all, few]) {
+          g.tick(now);
+          if (pick) g.submit(pick, now);
+          else g.advance(now);
+          g.advance(now);
+          expect(g.awaiting).toBe(false);
+        }
+        expect(named).toContain(few.current()!.question.id);
+      }
+      expect(few.depth).toBe(all.depth);
+    }
+  });
+
+  it('waits on the reveal when the next answers are late, with no time running, and goes on when they are there', async () => {
+    const some = growing();
+    const g = new Game(some, 3, { ...OPTS, seed: 5 });
+    await some.prepare([g.rounds[0]!.question.id]);
+    g.start(0);
+    g.tick(READ_MS);
+    g.advance(READ_MS); // skipped: a miss
+    const next = g.upNext()[0]!.id;
+    expect(some.has(next)).toBe(false);
+    g.advance(READ_MS);
+    const late = READ_MS + 90_000;
+    g.tick(late);
+    expect([g.awaiting, g.phase, g.hearts]).toEqual([true, { kind: 'between', round: 0 }, 2]);
+    // saved and loaded while it waits: still on that reveal
+    const store = openStore(new MemStorage(), true);
+    saveRun(store, g, 1);
+    const back = new Game(some, 3, { ...OPTS, seed: 5 });
+    expect(loadRun(store, back)).toEqual({ kind: 'resumed' });
+    expect(back.phase).toEqual({ kind: 'between', round: 0 });
+
+    await some.prepare([next]);
+    expect(g.tick(late)).toBe(true);
+    expect(g.awaiting).toBe(false);
+    expect(g.phase).toEqual({ kind: 'reading', round: 1, until: late + READ_MS });
+    expect(g.current()!.question.id).toBe(next);
+  });
+
+  it('judges guesses as the whole set does', async () => {
+    const some = growing();
+    expect(() => some.check('lock', 'spinlock')).toThrow(/not prepared/);
+    await some.prepare(['lock']);
+    for (const guess of ['spinlock', 'spin lock', 'spinlok', 'banana', 'fissile lock']) expect(some.check('lock', guess), guess).toEqual(set.check('lock', guess));
+    await expect(some.prepare(['no-such-question'])).rejects.toThrow(/unknown question/);
+  });
+
+  it('tries again after a fetch that failed, and fetches a question once however often it is asked for', async () => {
+    let calls = 0;
+    const flaky = growingAnswerSet('t', 't', TEST_QUESTIONS, (q) => (++calls === 1 ? Promise.reject(new Error('gone')) : fetchQuestion(q)));
+    await expect(flaky.prepare(['lock'])).rejects.toThrow('gone');
+    expect(flaky.has('lock')).toBe(false);
+    await Promise.all([flaky.prepare(['lock']), flaky.prepare(['lock', 'lock'])]);
+    await flaky.prepare(['lock']);
+    expect(flaky.has('lock')).toBe(true);
+    expect(calls).toBe(2);
   });
 });

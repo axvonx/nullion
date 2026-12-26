@@ -119,6 +119,24 @@ describe('the camera', () => {
     }
   });
 
+  it('waits at the top of a room while the loading screen draws it, then goes down to where the run stands', () => {
+    const depth = 540;
+    const d = dive(() => depth, 'endless');
+    const sketch = { finished: false, broken: false, paint: () => undefined };
+    d.atTop = true;
+    d.sketched('linker', sketch as never);
+    for (let i = 0; i < 30; i++) go(d, depth, { mode: 'endless' });
+    expect(d.at).toBe(layerIndexAt(depth, 'endless'));
+    expect(d.awayFrom('linker')).toBe(false);
+    expect(d.awayFrom('internet')).toBe(true);
+    sketch.finished = true;
+    for (let i = 0; i < 300; i++) go(d, depth, { mode: 'endless' });
+    const there = dive(() => depth, 'endless');
+    go(there, depth, { mode: 'endless' });
+    expect(d.at).toBeGreaterThan(layerIndexAt(depth, 'endless'));
+    expect(d.at).toBe(there.at);
+  });
+
   it('finishes a fall while the world is held still (Ring −2 stops its clock)', () => {
     let goal = 57;
     const d = dive(() => goal);

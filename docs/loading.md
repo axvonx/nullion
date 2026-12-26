@@ -15,7 +15,10 @@ name comes down letter by letter, the last one when everything is there. Code: `
 - **Skip loading** sits where the prompt goes, from the moment the game can run. Enter, Space and Escape do the same. The
   title comes up at once, the last letters fall into it, the room is finished in sight, and a notice says so.
 - **When:** only if more than about a second is left; it leaves when the first room stands. Not for a new player (dark page,
-  then the intro), a round or run under way (its clock runs), or a day that is over.
+  then the intro), a day under way (its clock runs), or a day that is over.
+- **Endless** gets it on every way in: a new run, a saved one, and Restart run. A saved run's is of the room it stands in,
+  seen from its top; the camera goes down to the run's depth once the drawing is gone. If a round's clock still runs it does
+  not hold the player: they are let in as soon as the game can, the room finishing in sight.
 - **Reduced motion** (the game's setting or the system's): whole things change at once and letters stand instead of falling.
 
 ## How it works
@@ -23,9 +26,10 @@ name comes down letter by letter, the last one when everything is there. Code: `
 - `src/entry.ts` is the page's first script, small enough to be there at once. It starts the screen, streams the game's file
   to tell how much has come, then runs it. It must stay small: `src/loading/words.ts` reads only its own writing file.
 - `progress.ts` is what is known of the load; the estimate goes by bytes, their pace and how quick the machine has shown
-  itself. It reads several seconds low in the middle of a slow phone's way into Endless.
+  itself. Into Endless it starts from the pace of the last room's files.
 - **It never keeps a player.** Without its pictures it lets go as soon as the game runs; on a machine that only gets still
   pictures, or whose rooms fail, `Dive.stills` counts as standing; a fatal error takes it off the page.
-- **The drawings** (`public/loading/`, Application and Internet, wide and upright) are baked from the rooms:
-  `npm run build:debug && node scripts/loading/bake.mjs`, about 15 seconds. A test fails when either room has got new stills since.
+- **The drawings** (`public/loading/`, every room of Endless, wide and upright, 5 MB; a load fetches one room's) are baked from
+  the rooms: `npm run build:debug && node scripts/loading/bake.mjs [room…]`, a few seconds a room. A test fails when a room has
+  got new stills since, or has no drawing.
 - Rounds, films and the recorder: `.lavish/loading-screen/` (local; `takes.md` is the record).

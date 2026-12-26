@@ -1,13 +1,13 @@
 """Called by bake.mjs: one room's baked passes (id, wire, clay, final) -> the loading screen's pictures, public/loading/<room>-<framing>-*.webp.
   map:   R + 256*B = which thing a pixel belongs to (biggest first), G = a line is here
   clay:  grey; flat: the colours in three steps; light: the finished picture
-usage: pack.py <dir with the passes> <out dir>"""
+usage: pack.py <dir with the passes> <out dir> <room>"""
 import math, sys
 from pathlib import Path
 from PIL import Image
 src, out = Path(sys.argv[1]), Path(sys.argv[2])
 def rnd(n): s = math.sin(n * 127.1 + 311.7) * 43758.5453; return s - math.floor(s)
-for room in ('application', 'internet'):
+for room in sys.argv[3:]:
     for kind in ('wide', 'phone'):
         im = {n: Image.open(src / f'{room}-{kind}-{n}.png').convert('RGB') for n in ('id', 'wire', 'clay', 'final')}
         w, h = im['id'].size; n = w * h

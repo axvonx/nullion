@@ -35,7 +35,6 @@ export interface Question {
   entry?: number;
 }
 
-
 /**
  * An answer set is one swappable source of truth (hand sample, Wikidata-derived, LLM-generated, union…).
  * The debug menu switches between registered sets so they can be compared in play.
@@ -46,6 +45,10 @@ export interface AnswerSet {
   questions: readonly Question[];
   check(questionId: string, guess: string): CheckResult;
   entries(questionId: string): readonly CategoryEntry[];
+  /** Whether a question's answers are here. Those of a whole set always are; a growing set's once prepared. */
+  has(questionId: string): boolean;
+  /** Have these questions' answers here. `onPart` is told the share done. Rejects when some could not be fetched; asking again tries again. */
+  prepare(questionIds: readonly string[], onPart?: (share: number) => void): Promise<void>;
 }
 
 /**
@@ -60,22 +63,21 @@ export interface AnswerSetSource {
   /** The questions a given puzzle asks. */
   daily(puzzle: number): readonly Question[];
   load(questions: readonly Question[]): Promise<AnswerSet>;
+  /** The whole pool as a growing set: nothing is fetched until it is asked for. */
+  open(): AnswerSet;
 }
 
-export function buildAnswerSet(id: string, label: string, terms: readonly Term[], questions: readonly Question[]): AnswerSet {
-  const steps = answerSetSteps(id, label, terms, questions);
-  for (;;) {
-    const s = steps.next();
-    if (s.done) return s.value;
-  }
+/** One question's answers, ready to judge guesses. `entries`: the terms under its tag. */
+function indexOf(q: Question, entries: readonly CategoryEntry[] | undefined): CategoryIndex {
+  enforce(entries && entries.length > 0, `question ${q.id} queries tag ${q.tag} with no terms`);
+  const bitflips = entries.filter((e) => e.tier === 'bitflip');
+  enforce(bitflips.length === 1, `question ${q.id} must have exactly one Bit Flip answer, has ${bitflips.length}`);
+  return new CategoryIndex(entries, q.prompt, q.strip, q.refuse, q.lead);
 }
 
-/** `buildAnswerSet` in short steps, each giving the share done: Endless's whole pool takes over a second, and a page that shows it loading has to go on drawing. */
-export function* answerSetSteps(id: string, label: string, terms: readonly Term[], questions: readonly Question[]): Generator<number, AnswerSet> {
+function entriesByTag(terms: readonly Term[]): Map<string, CategoryEntry[]> {
   const byTag = new Map<string, CategoryEntry[]>();
-  let n = 0;
   for (const t of terms) {
-    if (++n % 200 === 0) yield (0.4 * n) / terms.length;
     for (const [tag, tier] of Object.entries(t.tags)) {
       enforce(tier, `term ${t.name} has empty tier for ${tag}`);
       const keys = [...new Set([t.name, ...(t.aliases ?? [])].map(normalize))];
@@ -84,28 +86,57 @@ export function* answerSetSteps(id: string, label: string, terms: readonly Term[
       byTag.set(tag, list);
     }
   }
+  return byTag;
+}
 
+export function buildAnswerSet(id: string, label: string, terms: readonly Term[], questions: readonly Question[]): AnswerSet {
+  const byTag = entriesByTag(terms);
+  const indexes = new Map(questions.map((q) => [q.id, indexOf(q, byTag.get(q.tag))]));
+  return answerSet(id, label, questions, indexes, async (qid) => enforce(false, `unknown question ${qid}`));
+}
+
+/** What a growing set fetches for one question: its answers, and the question with what its category's file adds (`strip`, `lead`, `refuse`). */
+export interface Fetched {
+  terms: readonly Term[];
+  question: Question;
+}
+
+/** A set whose questions are all known and whose answers come one question at a time, when a game is about to ask it. */
+export function growingAnswerSet(id: string, label: string, questions: readonly Question[], fetch: (q: Question) => Promise<Fetched>): AnswerSet {
+  const byId = new Map(questions.map((q) => [q.id, q]));
   const indexes = new Map<string, CategoryIndex>();
-  for (const q of questions) {
-    const entries = byTag.get(q.tag);
-    enforce(entries && entries.length > 0, `question ${q.id} queries tag ${q.tag} with no terms`);
-    const bitflips = entries.filter((e) => e.tier === 'bitflip');
-    enforce(bitflips.length === 1, `question ${q.id} must have exactly one Bit Flip answer, has ${bitflips.length}`);
-    indexes.set(q.id, new CategoryIndex(entries, q.prompt, q.strip, q.refuse, q.lead));
-    yield 0.4 + (0.6 * indexes.size) / questions.length;
-  }
+  return answerSet(id, label, questions, indexes, async (qid) => {
+    const q = byId.get(qid);
+    enforce(q, `unknown question ${qid}`);
+    const { terms, question } = await fetch(q);
+    indexes.set(qid, indexOf(question, entriesByTag(terms).get(q.tag)));
+  });
+}
 
+function answerSet(id: string, label: string, questions: readonly Question[], indexes: ReadonlyMap<string, CategoryIndex>, fetch: (qid: string) => Promise<void>): AnswerSet {
   const idx = (qid: string) => {
     const i = indexes.get(qid);
-    enforce(i, `unknown question ${qid}`);
+    enforce(i, `no answers here for question ${qid} (unknown, or not prepared)`);
     return i;
   };
-
+  const coming = new Map<string, Promise<void>>();
+  const come = (qid: string) => {
+    let p = coming.get(qid);
+    if (!p) coming.set(qid, (p = fetch(qid).finally(() => coming.delete(qid))));
+    return p;
+  };
   return {
     id,
     label,
     questions,
     check: (qid, guess) => idx(qid).check(guess),
     entries: (qid) => idx(qid).entries,
+    has: (qid) => indexes.has(qid),
+    async prepare(ids, onPart) {
+      const missing = [...new Set(ids)].filter((x) => !indexes.has(x));
+      let n = 0;
+      await Promise.all(missing.map((x) => come(x).then(() => onPart?.(++n / missing.length))));
+      onPart?.(1);
+    },
   };
 }
