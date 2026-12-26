@@ -369,10 +369,79 @@ P3.after.push((ctx) => {
   if (c.marked) c.flag(true);
 });
 const isIn = (m, g) => { for (let o = m; o; o = o.parent) if (o === g) return true; return false; };
+// ---- sound marks: what makes a sound shows it (docs/sound.md, "Seeing sound") -------------------------------------------
+// Owner, 2026-12-25: "build the little asterisk-like sound icons into the game as 3D elements that exist in the world". The
+// game's four glyphs as solid little things, born in front of whoever sounds, turning as they rise, in the room's
+// light and behind what stands before them. As many at once as there are sounds, and beside a moment above, which has the
+// one place in FX.active. Their colours are put on afterwards like every indicator's, so no palette mutes them.
+// each a list of solids: [shape, width, height, depth, x, y, z, turned by (radians)], about 9 units high
+const MARKS = {
+  critter: { col: ICONS.note[0], life: 1.3, sway: 0.6, solids: [['ball', 4.6, 3.6, 3, -1.4, -3.2, 0, 0.45], ['bar', 1.2, 7.6, 1.2, 0.3, 0.6, 0, 0], ['bar', 3.6, 1.7, 1.2, 1.7, 3.5, 0, -0.6], ['bar', 1.2, 2.4, 1.2, 3.1, 1.6, 0, 0.15]] },
+  exit: { col: ICONS.puff[0], life: 0.8, sway: 0.4, solids: [['ball', 3.6, 3.4, 3.4, -1.6, -0.6, 0, 0], ['ball', 3, 3, 3, 1.6, -0.9, 0.6, 0], ['ball', 2.8, 2.8, 2.8, 0.3, 1.4, -0.3, 0]] },
+  foley: { col: ICONS.spark[0], life: 1.2, sway: 0.75, spin: 0.9, solids: [0, 1, 2].map((k) => ['bar', 1.9, 9, 1.9, 0, 0, 0, (k * Math.PI) / 3]) },
+  setpiece: { col: ICONS.ring[0], life: 1.3, sway: 0.5, spin: 0.5, solids: [['ball', 2.6, 2.6, 2.6, 0, 0, 0, 0], ...[...Array(8).keys()].map((k) => { const a = (k * Math.PI) / 4, r = k % 2 ? 3.7 : 4.1; return ['bar', 1.4, k % 2 ? 2 : 3, 1.4, -Math.sin(a) * r, Math.cos(a) * r, 0, a]; })] },
+};
+const CELL = 1.3, RISE = 24, MOST = 12; // game pixels a unit, and how far one rises; the oldest goes when there are more
+FX.marks = {}; // layer -> the marks alive in it
+let side = 1; // they fan out left and right in turn, so two in one breath never sit on each other
+/** `pid` (or whoever has that key, without its seat) sounds now: its mark comes out. still: reduced motion, it only stands there for its life. */
+FX.sound = (layer, pid, kind, still = false) => {
+  if (!MARKS[kind]) throw new Error(`props fx: no sound mark ${kind}`);
+  const l = (FX.marks[layer] ??= []); l.push({ pid, kind, still, t0: now(), g: null, dx: (side = -side) * (0.7 + 0.5 * Math.random()) });
+  if (l.length > MOST) l.shift().g?.removeFromParent();
+};
+FX.hushed = (layer) => { for (const m of FX.marks[layer] ?? []) m.g?.removeFromParent(); delete FX.marks[layer]; };
+const markGeo = {}, markMat = {};
+function geoOf(THREE, kind) { // its solids as one shape
+  return (markGeo[kind] ??= (() => { const at = { position: [], normal: [], uv: [] }, idx = []; let n = 0;
+    for (const [shape, w, h, d, x, y, z, a] of MARKS[kind].solids) { const g = shape === 'ball' ? new THREE.SphereGeometry(0.5, 12, 8) : new THREE.BoxGeometry(1, 1, 1);
+      g.applyMatrix4(new THREE.Matrix4().compose(new THREE.Vector3(x, y, z), new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), a), new THREE.Vector3(w, h, d)));
+      for (const k of Object.keys(at)) at[k].push(...g.attributes[k].array); for (const i of g.index.array) idx.push(i + n); n += g.attributes.position.count; g.dispose(); }
+    const g = new THREE.BufferGeometry(); for (const [k, v] of Object.entries(at)) g.setAttribute(k, new THREE.Float32BufferAttribute(v, k === 'uv' ? 2 : 3)); g.setIndex(idx); return g; })());
+}
+P3.after.push((ctx) => {
+  const l = FX.marks[ctx.layer]; if (!l?.length) return;
+  const { THREE } = ctx.kit.K, cam = ctx.camera, t = now(), up = new THREE.Vector3(), to = new THREE.Vector3(), eye = new THREE.Vector3(); cam.updateMatrixWorld(); up.setFromMatrixColumn(cam.matrixWorld, 1).normalize(); cam.getWorldPosition(eye);
+  for (const m of [...l]) {
+    const M = MARKS[m.kind], p = (t - m.t0) / M.life;
+    if (p >= 1) { m.g?.removeFromParent(); l.splice(l.indexOf(m), 1); continue; }
+    if (window.SP_FX_OFF) { if (m.g) m.g.visible = false; continue; }
+    if (!m.g) {
+      const pivot = Object.entries(ctx.items).filter(([id]) => id === m.pid || id.split('@')[0] === m.pid).flatMap(([, it]) => it.inst).find((n) => n.pivot.visible)?.pivot; if (!pivot) { l.splice(l.indexOf(m), 1); continue; } // it has left since
+      const b = new THREE.Box3().setFromObject(pivot.children[0]), sz = b.getSize(new THREE.Vector3()); m.at = b.getCenter(new THREE.Vector3());
+      to.copy(eye).sub(m.at).setY(0).normalize(); m.at.addScaledVector(to, 0.5 * Math.min(sz.x, sz.z)); m.at.y = b.min.y + 0.55 * sz.y; // out of its middle, on our side
+      const a = m.at.clone().project(cam), e = m.at.clone().add(up).project(cam); m.unit = 1 / ((Math.abs(e.y - a.y) / 2) * (globalThis.SP_PHONE ? globalThis.SP_PHONE.h / globalThis.SP_PHONE.grain : 170)); // metres a game pixel
+      if (!(m.unit > 0 && m.unit < 1e3)) throw new Error(`props fx: a mark at ${m.pid} with no size on screen`);
+      m.g = new THREE.Mesh(geoOf(THREE, m.kind), (markMat[ctx.layer] ??= fxMat(ctx))); m.g.userData.fx = true; m.g.castShadow = m.g.receiveShadow = false; ctx.scene.add(m.g);
+    }
+    const q = m.still ? 0.35 : p, grow = m.still ? 1 : p < 0.16 ? 1.25 * ease(p / 0.16) : p < 0.26 ? 1.25 - 2.5 * (p - 0.16) : p > 0.72 ? ((1 - p) / 0.28) ** 0.8 : 1;
+    m.g.visible = true; m.g.position.copy(m.at).addScaledVector(up, m.unit * (6 + RISE * ease(q * 0.9))); m.g.position.addScaledVector(to.setFromMatrixColumn(cam.matrixWorld, 0), m.unit * (m.dx * (m.still ? 6 : 11 * ease(q)) + (m.still ? 0 : 1.6 * Math.sin(q * 7))));
+    m.g.lookAt(eye); m.g.rotateY(m.still ? 0.4 : M.sway * Math.sin(p * 7 + 0.6)); if (M.spin && !m.still) m.g.rotateZ(M.spin * ease(p));
+    m.g.scale.setScalar(Math.max(0.01, grow) * CELL * (globalThis.SP_PHONE ? 0.8 : 1) * m.unit); m.g.updateMatrixWorld(true); m.seen = m.g.position.clone().project(cam);
+  }
+});
+/** Where the marks are in the picture being drawn (shares of its width and height) and their colours. The lens may have slid down since (SP_DOWN). */
+const marksNow = (layer) => (window.SP_FX_OFF ? [] : (FX.marks[layer] ?? []).filter((m) => m.g && m.seen).map((m) => ({ x: (m.seen.x + 1) / 2, y: (1 - m.seen.y) / 2 - (window.SP_DOWN || 0) / 170, rgb: hex(MARKS[m.kind].col) })));
+function paintMarks(canvas, fx, marks) { // each indicator pixel near a mark takes the nearest one's colour and keeps its light; dark round them
+  const w = canvas.width, h = canvas.height, R = Math.round(9 * Q), o = Math.max(1, Math.round(Q / 2)), g = canvas.getContext('2d', { willReadFrequently: true });
+  for (const m of marks) { const cx = Math.round(m.x * w), cy = Math.round(m.y * h), x0 = Math.max(0, cx - R), y0 = Math.max(0, cy - R), x1 = Math.min(w, cx + R + 1), y1 = Math.min(h, cy + R + 1); if (x1 <= x0 || y1 <= y0) continue;
+    const img = g.getImageData(x0, y0, x1 - x0, y1 - y0), d = img.data, near = (x, y) => !marks.some((n) => n !== m && Math.hypot(n.x * w - x, n.y * h - y) < Math.hypot(cx - x, cy - y)), on = (x, y) => x >= 0 && y >= 0 && x < w && y < h && fx[y * w + x] === 2;
+    for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) { const i = ((y - y0) * (x1 - x0) + x - x0) * 4; if (!near(x, y)) continue;
+      if (on(x, y)) { const k = 0.62 + 0.62 * ((0.3 * d[i] + 0.59 * d[i + 1] + 0.11 * d[i + 2]) / 255); for (let c = 0; c < 3; c++) d[i + c] = Math.min(255, m.rgb[c] * k); }
+      else { let edge = false; for (let e = 1; e <= o && !edge; e++) edge = on(x + e, y) || on(x - e, y) || on(x, y + e) || on(x, y - e); if (edge) for (let c = 0; c < 3; c++) d[i + c] = DARK[c]; } }
+    g.putImageData(img, x0, y0); }
+}
+/** The indicators' pixels without the marks': a moment that looks for its own shapes must not find theirs. */
+function without(fx, marks, w, h) { const out = fx.slice(), R = Math.round(9 * Q); for (const m of marks) { const cx = Math.round(m.x * w), cy = Math.round(m.y * h); for (let y = Math.max(0, cy - R); y <= Math.min(h - 1, cy + R); y++) for (let x = Math.max(0, cx - R); x <= Math.min(w - 1, cx + R); x++) if (out[y * w + x] === 2) out[y * w + x] = 0; } return out; }
+
 /** After the page's other passes: the active option's colour over its flagged pixels (fx: the kit's lastFxMask()). */
-FX.now = (layer) => { const a = FX.active[layer]; return a?.c && !window.SP_FX_OFF ? { fx: a.fx, c: a.c, p: a.p ?? 0, now: now() } : null; }; // the moment a picture is of, for one that is finished later
+FX.now = (layer) => { const a = window.SP_FX_OFF ? null : FX.active[layer], marks = marksNow(layer); return a?.c || marks.length ? { fx: a?.c ? a.fx : null, c: a?.c, p: a?.p ?? 0, now: now(), marks } : null; }; // the moment a picture is of, for one that is finished later
 FX.post = (layer, canvas, fx, a = FX.now(layer)) => {
   if (!a || !fx) return;
+  if (a.marks?.length) { Q = globalThis.SP_PHONE?.grain ?? canvas.width / 300; try { if (a.fx) option(layer, canvas, without(fx, a.marks, canvas.width, canvas.height), a); Q = globalThis.SP_PHONE?.grain ?? canvas.width / 300; paintMarks(canvas, fx, a.marks); } finally { Q = 1; } return; }
+  option(layer, canvas, fx, a);
+};
+const option = (layer, canvas, fx, a) => {
   const w = canvas.width, h = canvas.height; if (fx.length !== w * h) throw new Error(`props fx: a mask of ${fx.length} for a ${w}x${h} frame`);
   const g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, w, h);
   W = w; H = h; Q = globalThis.SP_PHONE?.grain ?? w / 300;

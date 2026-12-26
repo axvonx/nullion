@@ -56,7 +56,7 @@ an answer's tier reaction -20.
   a frame springing open, a clay pot, a drop into a vessel, a struck root): asked for a clean C, five makers made nearly the same sine.
 - **Louder on phones** (owner, 2026-12-25: "yes"): at the approved level critters and props peak about 25 dB under an answer, too quiet for a
   phone's speaker. When they go into the 3D game, phones get them somewhat louder: less than the +18 dB of the Application review page, still under
-  an answer, the amount approved by the owner's ear on their phone before it goes online. A web page can't tell reliably whether headphones are in, so
+  an answer, +9 dB (`PHONE_ACTS`), approved by the owner on their phone on 2026-12-25. A web page can't tell reliably whether headphones are in, so
   the boost has to be bearable on them too.
 - **Timing:** read event times off the film by decoding it straight through; `ffmpeg -ss` can land a frame late.
 

@@ -42,8 +42,13 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 - **Marks in the room** (`Backdrop.point`, `Backdrop.cheer`; the workshop's `props3t-fx.js`, settled by the owner 2026-12-22): what the
   pointer is on gets a sheen until it is logged, then brackets; a first sighting plays shutter, beam in its rarity's colour and photo
   card; a known thing new to the layer blinks; one logged already shakes its head; now and then a glint hints at something new. The one
-  flat thing is a known thing's name. Reduced motion keeps the flat versions. Its sound rings and sound icons are not in use: nothing
-  in these rooms makes a sound yet.
+  flat thing is a known thing's name. Reduced motion keeps the flat versions. Its sound rings and
+  one-at-a-time sound icons are not in use; the sound marks below took their place.
+- **Sound marks** (`FX.sound` in `props3t-fx.js`; owner, 2026-12-25: "build the little asterisk-like sound icons into the game as 3D
+  elements that exist in the world"): whoever sounds lets a small solid thing out, in the colours of the flat cues: a note, a spark (the
+  asterisk), a burst, a puff. It stands in the scene, so what is in front hides it; it sways as it rises for about a second, up to twelve at
+  once, fanned out left and right. Marks have a list of their own (`FX.marks`), so the pointer's mark goes on beside them. Reduced motion: it
+  stands still. Who is heard and when: `acts.ts`, in the rooms named in `HEARD`; so far Application.
 - **Reactions acted out by the room** (`props3t-react.js`; `Dive.act` says which, `roomReaction` in `reaction-fx.ts` when), in all ten
   daily rooms, with the room's own props. Off-by-one hops each prop into its neighbour's place and the last one past the end
   (`hop`, each kept as large in the picture as it was); Works on my machine starts Bit Flip's flip and sticks halfway (`tip`; the
