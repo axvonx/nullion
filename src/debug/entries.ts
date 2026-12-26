@@ -59,7 +59,7 @@ export function statusLine(h: DebugHooks): string {
   const where = 'round' in p ? `R${p.round + 1} ${p.kind}` : p.kind;
   const depth = Math.round(h.scene.displayDepth * 2) / 2;
   const hearts = g.rules.hearts ? ` · ${g.hearts}♥` : '';
-  return `${STACK_CHOICES[h.stackMode()]} · ${where} · ${depth}f · ${layerAt(depth, g.mode).name}${hearts} · seed ${h.scene.seed}`;
+  return `${STACK_CHOICES[h.stackMode()]} · ${where} · ${depth}f · ${layerAt(depth, g.mode).name}${hearts} · seed ${h.scene.seed}${h.scene.backdrop?.health ? ` · ${h.scene.backdrop.health}` : ''}`;
 }
 
 /**

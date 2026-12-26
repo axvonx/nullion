@@ -22,10 +22,14 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 - **Living rooms and stills.** Every room has a still picture of its whole height. It shows until the room itself stands, and
   whenever a fall passes a room that isn't built. The 2D world never shows in the daily.
 - **Which rooms stand:** the one you're in and those ahead: every room the rarest answer could pass from here (`reach`), at least 3 on wide
-  screens and 2 on phones. At most 5 stand on wide screens and 4 on phones, on a computer up to 7 where an answer of Endless goes that far (`MOST_AHEAD`); built one at a time, and a long step waits until nobody types, no reaction or fall plays and the reveal has had 1.5 s to open (`quiet`, `LANDED_MS`; the finer steps inside the page ask it too,
-  `SP_REST`; a room's file leaves its long sums in `SP_AHEAD`, as generators, and they are worked off 6 ms at a time before it is built). In a phone's fall the flat critters (`SP_HOLD`) and the shadows stand still (`heldIn`; the shadows not on a one-off way down). A room that is not there yet when a dive sets off is passed by the usual fall, over its still; the other rooms keep their one-offs.
-- **Machines that can't:** no hardware WebGL 2, two rooms that fail, or a middle picture over 100 ms: stills only. For a slow
+  screens and 2 on phones. At most 5 stand on wide screens and 4 on phones, on a computer 6 where an answer of Endless goes that far (`MOST_AHEAD`): a room draws with up to two graphics contexts, and a
+  browser takes the oldest away past 16 of them, past 8 on Android. A closed room gives its own back at once. Built one at a time, and a long step waits until nobody types, no reaction or fall plays and the reveal has had 1.5 s to open (`quiet`, `LANDED_MS`; the finer steps inside the page ask it too,
+  `SP_REST`; a room's file leaves its long sums in `SP_AHEAD`, as generators, and they are worked off 6 ms at a time before it is built). In a phone's fall the flat critters (`SP_HOLD`) and the shadows stand still (`heldIn`; the shadows not on a one-off way down). A dive into the next layer whose room is not there yet takes the usual fall, over its still; a longer one waits for it (below).
+- **Machines that can't:** no hardware WebGL 2, two rooms that fail, or a middle picture over 100 ms (of the room at rest; its way down takes longer and does not count): stills only. For a slow
   machine that is remembered for 7 days (`world.still`) or until the game's next version, then tried again.
+- **Graphics taken away** (too many contexts, too little memory, or a phone that put the page away) are not a failure: the room is built again when it is next needed, and unless the page had
+  been out of sight one room fewer stands from then on, down to two (`takenAway`). Until 2026-12-26 two such losses meant stills until the page was loaded again. The debug inspector's first line says
+  how many rooms stand and how many were lost, or why there are only stills (`Dive.health`).
 - **Sinking within a room (owner, 2026-12-25):** one arrives at the approved picture, and each frame of depth drops the
   camera eye toward the floor while tilting it up (`poseOf` in `dive.ts`, bounded to floor clearance in `three/kit.js`),
   so the layer's name sign and its floor both stay in view from a lower, upward-looking vantage instead of scrolling the
@@ -39,9 +43,13 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
   warrant a longer animation as a 'reward'"), if that room is warm. Until then only the last crossing had its own. **Nothing is hurried**
   ("let them play out at regular speed, same for the time spent in the layers"): a one-off takes the seconds it was made for whatever the
   dive, and a room or a usual fall on the way takes what it takes in a dive that ends in the next room (`pace` in `dive.ts`). So the daily's longest dive, a Bit Flip
-  from depth 2 to Kernel, falls for 10.4 s through four one-offs, and Endless's longest for 25 s. Every dive a computer can be asked for finds its rooms standing, once they had the time
-  to be built. An upright phone's three rooms ahead (its memory) are one short for a single dive of the daily, that same Bit Flip, and for a Bit Flip
-  from about a quarter of Endless's depths. `dive.test.ts` pins all of this. A camera that only follows the cursor (scrolling, the debug menu) still takes a one-off only into the room it is going to.
+  from depth 2 to Kernel, falls for 10.4 s through four one-offs, and Endless's longest for 25 s.
+- **A long dive waits for its rooms** (owner, 2026-12-26: "long dives don't work on mobile, allow them there"). A phone takes seconds to build a room and holds four, and until then
+  whatever did not stand when the dive set off was passed by the usual fall: after a quick answer, everything. Now `Dive.plan` goes only as far as the rooms stand; the
+  cursor rests at the top of the last one, rooms left behind are let go, the next is built although the reaction goes on (`waiting`), and the dive goes on, each stretch a passage with sounds of its own
+  (`Scene.setOff`). It waits at most `ROOM_WAIT_MS` (8 s) for a room, then takes the usual falls for what is left. A dive into the next layer alone never waits, nor does one while nothing may be built (the intro) or
+  where there are only stills. `phone-dives.test.ts` plays it on phones and tablets with rooms that take 4 s each; how long a real phone takes is not measured.
+- `dive.test.ts` pins the ways and their lengths. A camera that only follows the cursor (scrolling, the debug menu) still takes a one-off only into the room it is going to.
 - **One clock** (`Dive.plan`): when the cursor sets off, the camera works out its whole way and how long it takes; the cursor's
   depth, each layer's crossing sound, the landing and the reveal all follow it, so the reveal never opens before the room is
   there (owner, 2026-12-25). `dive.test.ts` pins this from every depth for every tier.

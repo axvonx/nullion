@@ -128,6 +128,8 @@ export interface PassageCrossing {
 export interface Passage {
   /** How long it takes. */
   readonly ms: number;
+  /** The depth it ends at: short of the one asked for where the dive must wait for a room. */
+  readonly to: number;
   /** Every change of rooms on the way, in order. */
   readonly crossings: readonly PassageCrossing[];
   /** The depth the camera is at, `p` of the way through (0 to 1): a layer's first frame once its room is the one in view. */
@@ -142,6 +144,8 @@ export interface Backdrop {
   readonly arrived: boolean;
   /** Work out a dive to a depth, `least` ms long or longer unless a way down sets its length. */
   plan(to: number, least: number): Passage;
+  /** The same for a dive that can wait: only as far as every room on the way stands, or nothing if not even the next one does. */
+  plan(to: number, least: number, patient: boolean): Passage | undefined;
   /** Where its props and critters stand in the picture, in scene pixels: what a tier reaction acts on. */
   things(): readonly Box[];
   /** What is at a point of the canvas, if anything. */
@@ -162,12 +166,14 @@ export interface Backdrop {
   sink?(): number;
   /** Endless's finale has the room's hole (undefined: no longer). */
   wake(w: HoleWake | undefined): void;
+  /** How its rooms are doing, in a line, for the debug build. */
+  readonly health?: string;
   /** No long steps now, whatever the world itself thinks of the moment (the intro is playing over it). */
   held: boolean;
   /** A frame in which it is covered and not drawn: it may still get its rooms ready. */
   unseen(): void;
-  /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. `busy`: a reaction or a dive is playing, so a long step would show. `shift`: the view slid down by so many pixels (setViewShift). */
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; shift?: number }): boolean;
+  /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. `busy`: a reaction or a dive is playing, so a long step would show. `waiting`: a dive stands still until the next room is there. `shift`: the view slid down by so many pixels (setViewShift). */
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; waiting?: boolean; shift?: number }): boolean;
 }
 
 interface Reaction {
@@ -179,6 +185,12 @@ interface Reaction {
 export function diveMs(frames: number, fast = false): number {
   return fast ? 260 + 120 * Math.sqrt(frames) : 650 + 330 * Math.sqrt(frames);
 }
+
+/**
+ * A dive through several layers waits this long at most, in the layer it has reached, for the 3D room of the next one to be
+ * built; then it goes on by the usual falls. A phone builds a room in some seconds and holds only a few at once.
+ */
+export const ROOM_WAIT_MS = 8000;
 
 /** A stop on a dive sequence (the end-of-day replay). */
 export interface DiveStop {
@@ -200,6 +212,12 @@ interface Dive {
   moving?: boolean;
   /** The backdrop's camera sets this dive's length and pace. */
   way?: Passage;
+  /** The shortest it takes, whatever sets its length. */
+  least?: number;
+  /** It may wait for rooms on the way. */
+  patient?: boolean;
+  /** Since when it waits for one. */
+  waits?: number | undefined;
   /** What is heard of it on the way, once it moves. */
   sounds?: DiveSounds;
   pop?: { text: string; tier: TierId };
@@ -1300,9 +1318,10 @@ export class Scene {
     return this.dive !== undefined || this.queue.length > 0;
   }
 
-  /** Milliseconds until the dive under way lands (0: none is). Known for sure once the cursor has set off. */
+  /** Milliseconds until the dive under way lands (0: none is). Known for sure once the cursor has set off, unless it has a room to wait for (Infinity). */
   get diveLeft(): number {
     const d = this.dive;
+    if (d && (d.waits !== undefined || (d.way && d.way.to < d.to))) return Infinity;
     return d ? Math.max(0, d.start + d.dur - performance.now()) : 0;
   }
 
@@ -1333,10 +1352,9 @@ export class Scene {
 
   private beginMoving(d: Dive) {
     d.moving = true;
-    if (this.backdropOn && this.backdrop && !reducedMotion()) {
-      d.way = this.backdrop.plan(d.to, d.dur);
-      d.dur = d.way.ms;
-    }
+    d.least = d.dur;
+    // one layer on is an everyday answer: that dive never keeps anyone
+    d.patient = layerIndexAt(d.to, this.stackMode) - layerIndexAt(this.depth, this.stackMode) > 1;
     if (d.react === 'womm') {
       // Lock all z-layers together at the moment WOMM's forced scroll starts.
       this.wommBound = true;
@@ -1347,6 +1365,21 @@ export class Scene {
       this.wommBound = false;
       this.farReleasing = true;
     }
+    this.setOff(d);
+  }
+
+  /** Go down as far as the rooms on the way stand, or wait here for the next one. */
+  private setOff(d: Dive) {
+    if (this.backdropOn && this.backdrop && !reducedMotion()) {
+      d.way = this.backdrop.plan(d.to, d.least!, d.patient!);
+      if (!d.way) {
+        d.waits ??= performance.now();
+        return;
+      }
+      d.dur = d.way.ms;
+    }
+    if (d.waits !== undefined) d.start = performance.now() - (d.way ? 0 : d.dur); // with no world to go down any more, it is there
+    d.waits = undefined;
     if (d.react) {
       const from = layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id;
       // from when the dive was due, which a slow frame may have passed already
@@ -1455,13 +1488,22 @@ export class Scene {
       // The lead: the tier's notable part plays where the cursor is, before it sinks.
     } else if (dv) {
       if (!dv.moving) this.beginMoving(dv);
-      else dv.sounds?.tick(performance.now() - dv.start);
-      const p = Math.min(1, (now - dv.start) / dv.dur);
+      else if (dv.waits !== undefined) {
+        if (performance.now() - dv.waits > ROOM_WAIT_MS) dv.patient = false; // and no more waiting on this dive
+        this.setOff(dv);
+      } else dv.sounds?.tick(performance.now() - dv.start);
+    }
+    if (dv && now >= dv.start && dv.waits === undefined) {
+      const p = Math.max(0, Math.min(1, (now - dv.start) / dv.dur));
       // WOMM forces a rigid linear-ish scroll with no playful overshoot.
       const ease = dv.react === 'womm' || reduced ? easeOutCubic(p) : easeOutBack(p);
       this.depth = dv.way ? dv.way.depth(p) : Math.max(0, dv.from + (dv.to - dv.from) * ease);
-      if (p >= 1) this.land(dv, now);
-    } else {
+      if (p >= 1 && dv.way && dv.way.to < dv.to) {
+        this.depth = dv.way.to;
+        dv.way = undefined;
+        dv.waits = performance.now();
+      } else if (p >= 1) this.land(dv, now);
+    } else if (!dv) {
       this.depth += (this.target - this.depth) * (1 - Math.exp(-dt * 2.5));
       if (Math.abs(this.target - this.depth) < 0.002) this.depth = this.target;
     }
@@ -1561,7 +1603,7 @@ export class Scene {
   /** Layer bands with their critters, the boundaries between them, and the rain. */
   private drawWorld(f: Frame) {
     const { dt, reduced, W, H, ctx, stack, kernelIdx, layerIdx, worldFrozen, camY, band, art } = f;
-    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, react: this.roomReaction, busy: this.diving || (this.reaction !== undefined && !this.vignette.on), shift: this.viewShift, dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
+    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, react: this.roomReaction, busy: this.diving || (this.reaction !== undefined && !this.vignette.on), waiting: this.dive?.waits !== undefined, shift: this.viewShift, dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
     this.cursorSink = this.backdropOn ? cursorSinkRows(Math.max(0, H - 1), this.backdrop!.sink?.() ?? 0) : 0;
     if (this.backdropOn) {
       this.subPx = 0; // the backdrop moves its own picture: the canvas itself stays put

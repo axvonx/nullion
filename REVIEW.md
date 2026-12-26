@@ -1,6 +1,6 @@
 # Owner review queue
 
-Updated 2026-12-26 (0.39.0-alpha). Things only the owner can decide, most important first. Read and decide the sheets
+Updated 2026-12-26 (0.39.1-alpha). Things only the owner can decide, most important first. Read and decide the sheets
 in `npm run review` (http://127.0.0.1:4871: ticks, holds, objections and notes go straight into the sheet), or edit
 them by hand. Tick or delete items as they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
@@ -20,6 +20,7 @@ Every layer a dive passes plays its own way down, at your word (2026-12-26). To 
 
 - **The time in the rooms between** is what a dive into the next room gives them, about 0.2 s. Long enough, or should they linger?
 - **How long the longest are:** 10 s in the daily, 20 to 25 s for a Bit Flip in the deep of Endless. There is no way to skip one.
+- **On your phone** (since 0.39.1-alpha): a dive waits up to 8 seconds in a layer for the next room. If it still falls past layers, open /debug/, tap the ladybug, and send the first line: it says how many rooms stand and how many the phone took away.
 
 ## Waiting since 2026-12-25
 

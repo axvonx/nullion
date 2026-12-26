@@ -438,17 +438,54 @@ describe('which rooms stand ahead', () => {
     const to = Math.min(FLOOR[mode as 'daily'], from + rulesFor(mode).framesFor('bitflip', from));
     return layersFor(mode).slice(layerIndexAt(from, mode), layerIndexAt(to, mode) + 1).map((l) => l.id);
   };
-  it.each(STACKS)('on a computer, every room any answer in %s could pass', (mode) => {
-    for (let from = 0; from < FLOOR[mode]; from++) expect(ahead(mode, from, 'wide', false).ids, `${from}`).toEqual(expect.arrayContaining(passed(mode, from)));
+  it.each(STACKS)('on a computer, every room any answer in %s could pass, but for the sixth on', (mode) => {
+    for (let from = 0; from < FLOOR[mode]; from++) {
+      const { ids, keep } = ahead(mode, from, 'wide', false);
+      expect(ids, `${from}`).toEqual(expect.arrayContaining(passed(mode, from).slice(0, 6)));
+      expect(keep * 2, 'graphics contexts, of the 16 a browser allows').toBeLessThanOrEqual(12);
+    }
   });
   it('stays within the memory a phone and a tablet had before', () => {
     for (const mode of STACKS) for (let from = 0; from < FLOOR[mode]; from += 5) {
-      expect(ahead(mode, from, 'phone', true).keep).toBe(4);
+      expect(ahead(mode, from, 'phone', true).keep).toBe(4); // two graphics contexts each at most, of the 8 Android allows
       expect(ahead(mode, from, 'wide', true).keep).toBe(5);
     }
   });
   it('on an upright phone, all of them for every answer of the daily but one: a Bit Flip from the last frame of the first room', () => {
     const short = Array.from({ length: LAST }, (_, from) => from).filter((from) => passed('daily', from).some((id) => !ahead('daily', from, 'phone', true).ids.includes(id)));
     expect(short).toEqual([2]);
+  });
+});
+
+describe('a dive that waits for its rooms', () => {
+  const world = (standing: readonly string[], goal: number, o: { held?: boolean } = {}) => {
+    const d = new Dive({ mode: 'daily', day: 1, goal: () => goal, source: PACKED, quiet: async () => {}, stillOnly: false, onGiveUp: () => {} });
+    const inside = d as unknown as { place(i: number): { live: unknown } };
+    DAILY.forEach((l, i) => { if (standing.includes(l.id)) inside.place(i).live = { ready: true, warm: true, failed: undefined }; });
+    d.held = o.held ?? false;
+    return d;
+  };
+  it('goes as far as the rooms stand, and rests at the top of the last of them', () => {
+    const d = world(['application', 'runtime', 'libraries'], 15);
+    d.at = 0.5; // depth 2
+    const first = d.plan(15, 1840, true)!;
+    expect(first.crossings.map((c) => c.id)).toEqual(['ledge', 'stair']);
+    expect([first.to, first.depth(1)]).toEqual([6, 6]);
+    d.at = 2;
+    expect(d.plan(15, 1840, true)).toBeUndefined();
+    expect(d.plan(15, 1840)!.crossings.map((c) => c.id)).toEqual([undefined, undefined]); // out of patience: the usual falls
+  });
+  it('is one dive where all of them stand', () => {
+    const d = world(DAILY.map((l) => l.id), 15);
+    d.at = 0.5;
+    expect(d.plan(15, 1840, true)!.to).toBe(15);
+  });
+  it('waits for nothing while nothing may be built (the intro), nor where there are only stills', () => {
+    const d = world([], 15, { held: true });
+    d.at = 0.5;
+    expect(d.plan(15, 1840, true)!.to).toBe(15);
+    const s = new Dive({ mode: 'daily', day: 1, goal: () => 15, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} });
+    s.at = 0.5;
+    expect(s.plan(15, 1840, true)!.to).toBe(15);
   });
 });

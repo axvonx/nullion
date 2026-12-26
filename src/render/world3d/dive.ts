@@ -111,10 +111,15 @@ const KEEP = { wide: 5, phone: 4 };
 const AHEAD = { wide: 3, phone: 2 };
 /**
  * And at most, where the next answer could go further (`reach`): a way down plays only into a room that stands, and a dive
- * plays the way into every room it passes (owner, 2026-12-26). Six is the furthest any answer goes, in Endless. An upright
- * phone's three and a tablet's four are what KEEP already allows them.
+ * plays the way into every room it passes (owner, 2026-12-26), waiting for those that don't stand yet (`plan`). A room may
+ * draw with two graphics contexts, and a browser takes the oldest away past 16, past 8 on Android: so six rooms on a
+ * computer, and on an upright phone and a tablet what KEEP already allows them.
  */
-const MOST_AHEAD = { wide: 6, touch: KEEP.wide - 1, phone: KEEP.phone - 1 };
+const MOST_AHEAD = { wide: 5, touch: KEEP.wide - 1, phone: KEEP.phone - 1 };
+/** Rooms a machine that keeps losing them is left with: the one in view and the next, which a dive waits for each time. */
+const FEWEST = 2;
+/** A page that was out of sight loses its graphics on a phone, and says so as it comes back: that is no sign of too many rooms. */
+const BACK_MS = 3000;
 /** Still pictures on their way ahead of a fall, at least. */
 const STILLS_AHEAD = 4;
 /** A picture that takes this long, on and on, means the machine can't carry the rooms: stills from then on. */
@@ -126,6 +131,10 @@ const MOST_FAILED = 2;
 export const STILL_HOLE: Partial<Record<LayerId, Record<Framing, { x: number; y: number; r: number }>>> = {
   landauer: { wide: { x: 0.5, y: 93 / 170, r: 50 / 170 }, phone: { x: 0.497, y: 0.493, r: 0.16 } },
 };
+
+/** When the page was last out of sight. */
+let away = -Infinity;
+if (typeof document !== 'undefined') document.addEventListener('visibilitychange', () => (away = performance.now()));
 
 /** Reactions that belong to the room they began in; the others are found done in the room the camera falls to. */
 const STAYS: ReadonlySet<RoomReaction> = new Set(['leak', 'watch']);
@@ -235,6 +244,16 @@ export class Dive implements Backdrop {
   private origin = { x: 0, y: 0 };
   private failures = 0;
   private off: boolean;
+  /** Why the still pictures took over, if they did (the debug build shows it). */
+  private why = '';
+  /** How many rooms this machine has shown it can hold; lowered when it takes one's graphics away. */
+  private most = Infinity;
+  /** Rooms whose graphics were taken away so far. */
+  private lost = 0;
+  /** Rooms further on whose files have been asked for. */
+  private readonly sentFor = new Set<LayerId>();
+  /** A dive stands still until the next room is there: the moment to build it, reaction or not. */
+  private waiting = false;
   /** What Endless's finale asks of the hole in view. */
   private woken: HoleWake | undefined;
   /** The view's own slide down (Scene.setViewShift), and whether it is moving. */
@@ -262,6 +281,7 @@ export class Dive implements Backdrop {
 
   constructor(private readonly opts: DiveOptions) {
     this.off = opts.stillOnly;
+    if (opts.stillOnly) this.why = 'no 3D graphics here, or too slow before';
     this.stack = layersFor(opts.mode);
   }
 
@@ -324,13 +344,22 @@ export class Dive implements Backdrop {
     this.clear();
   }
 
+  /** How the rooms are doing, in a line (the debug build's inspector). */
+  get health(): string {
+    if (this.off) return `stills: ${this.why}`;
+    const ready = [...this.places.values()].filter((p) => p.live?.warm).length;
+    const lost = this.lost ? `, ${this.lost} lost` : '';
+    return `rooms ${ready}/${this.keep}${lost}`;
+  }
+
   /** Which rooms should stand, the most needed first. */
   private wanted(): LayerId[] {
     const n = this.stack.length;
     const here = Math.max(0, Math.floor(this.at));
     const to = Math.floor(this.spot(this.opts.goal()));
-    const ids = [here, to];
-    for (let k = 1; k <= this.ahead; k++) ids.push(to + k);
+    const ids: number[] = [];
+    for (let i = here; i <= to; i++) ids.push(i); // a dive that waits has those before the last still to come
+    for (let k = to < here ? 0 : 1; k <= this.ahead; k++) ids.push(to + k);
     return [...new Set([...this.pinned, ...ids.filter((i) => i >= 0 && i < n).map((i) => this.stack[i]!.id)])].slice(0, Math.max(this.keep, this.pinned.length));
   }
 
@@ -349,12 +378,12 @@ export class Dive implements Backdrop {
 
   /** How many rooms may stand at once. */
   private get keep(): number {
-    return Math.max(KEEP[this.framing], 1 + this.ahead);
+    return Math.min(this.most, Math.max(KEEP[this.framing], 1 + this.ahead));
   }
 
   /** What the next fall would otherwise stop for: the front one room gives way along, and the floor of the room it leaves. One a frame, at rest. */
   private prepare(W: number, H: number) {
-    if (this.moving || this.at < 0) return;
+    if ((this.moving && !this.waiting) || this.at < 0) return;
     if (front.w !== W || front.h !== H) {
       frontFor(W, H);
       return;
@@ -391,6 +420,7 @@ export class Dive implements Backdrop {
     for (let i = here; i <= Math.min(here + Math.max(STILLS_AHEAD, this.reach), this.stack.length - 1); i++) this.place(i);
     if (this.off || this.busy || !this.wide) return;
     const want = this.wanted();
+    this.takenAway();
     for (const p of this.places.values()) if (p.live?.failed) this.fail(p, p.live.failed);
     if (this.off) return;
     const slow = [...this.rooms.values()].find((r) => r.weighed && r.cost > TOO_SLOW_MS);
@@ -405,7 +435,7 @@ export class Dive implements Backdrop {
       p.live!.close();
       p.live = undefined;
     }
-    if (!next) return;
+    if (!next) return this.sendFor(want);
     const p = this.place(this.stack.findIndex((l) => l.id === next));
     const room = (p.live = new Room(next, this.opts.day, this.framing, { ...this.opts, quiet: () => this.quiet() }));
     room.framed = this.view / this.high;
@@ -418,9 +448,19 @@ export class Dive implements Backdrop {
       .finally(() => (this.busy = false));
   }
 
-  /** Nothing plays, and what a landing sets off (the reveal opening, its badges flying to the stack) is over. */
+  /** Have the files of the rooms a dive could go on to in the browser's cache: it waits for the building, not for the line too. */
+  private sendFor(want: readonly LayerId[]) {
+    const from = this.stack.findIndex((l) => l.id === want.at(-1)) + 1;
+    const to = Math.floor(this.spot(this.opts.goal())) + this.reach;
+    const id = this.stack.slice(from, to + 1).find((l) => !this.sentFor.has(l.id))?.id;
+    if (!id) return;
+    this.sentFor.add(id);
+    this.opts.source.fetch(id).catch(() => this.sentFor.delete(id)); // the building asks again, and says what is wrong
+  }
+
+  /** Nothing plays, and what a landing sets off (the reveal opening, its badges flying to the stack) is over; or a dive waits for the next room. */
   private get settled() {
-    return !this.held && !this.moving && performance.now() - this.movedAt >= LANDED_MS;
+    return !this.held && (this.waiting || (!this.moving && performance.now() - this.movedAt >= LANDED_MS));
   }
 
   /** A moment when a long step is not seen: nobody types and nothing plays. */
@@ -429,8 +469,29 @@ export class Dive implements Backdrop {
     while (!this.settled && !this.off) await new Promise((r) => setTimeout(r, 60));
   }
 
-  /** A room could not be built, or its graphics went: its still stays, and after a few the stills are all there is. */
+  /**
+   * Rooms whose graphics the browser took away are built again when they are next needed: a phone does it to a page out of
+   * sight, and to any page with too many. Then one room fewer stands from now on; only a machine that can't hold two gets stills.
+   */
+  private takenAway() {
+    const gone = [...this.places.values()].filter((p) => p.live?.lost);
+    if (!gone.length) return;
+    const stood = [...this.places.values()].filter((p) => p.live).length;
+    for (const p of gone) {
+      console.warn(p.live!.failed?.message);
+      p.live!.close();
+      p.live = undefined;
+    }
+    this.lost += gone.length;
+    if (document.hidden || performance.now() - away < BACK_MS) return;
+    if (this.most <= FEWEST) {
+      if (++this.failures >= MOST_FAILED) this.giveUp('its graphics are taken away again and again', false);
+    } else this.most = Math.max(FEWEST, Math.min(this.most, stood) - 1);
+  }
+
+  /** A room could not be built: its still stays, and after a few the stills are all there is. */
   private fail(p: Place, e: Error) {
+    if (p.live?.lost) return this.takenAway();
     console.error(e);
     p.live?.close();
     p.live = undefined;
@@ -440,6 +501,7 @@ export class Dive implements Backdrop {
   private giveUp(why: string, slow: boolean) {
     if (this.off) return;
     this.off = true;
+    this.why = why;
     for (const p of this.places.values()) {
       p.live?.close();
       p.live = undefined;
@@ -495,9 +557,19 @@ export class Dive implements Backdrop {
   private restTop = 0;
   private restPose: Nudge = STILL;
 
-  plan(to: number, least: number): Passage {
+  plan(to: number, least: number): Passage;
+  plan(to: number, least: number, patient: boolean): Passage | undefined;
+  plan(goal: number, least: number, patient = false): Passage | undefined {
     const { stack } = this;
     const a = this.at < 0 ? this.spot(0) : this.at;
+    let to = goal;
+    if (patient && !this.off && !this.held && this.style === 'own') {
+      // as far as the ways down can play: the dive rests in the last room that has none to the next, which is built meanwhile
+      const here = Math.floor(a);
+      const stop = stack.findIndex((_, i) => i >= here && i < Math.floor(this.spot(goal)) && !this.place(i + 1).room?.warm);
+      if (stop === here) return undefined;
+      if (stop > here) to = stack[stop]!.from;
+    }
     const end = this.spot(to);
     enforce(end >= a - 1e-6, `world: a dive goes down, not from ${a} to ${end}`);
     // the way in order: a stretch through each room, and between two of them the change, by its own way down where it can play
@@ -542,12 +614,12 @@ export class Dive implements Backdrop {
       return a * T * 1000;
     };
     const crossings = legs.flatMap(({ out, way }) => (out === undefined ? [] : [{ into: stack[out + 1]!.id, id: way?.id, begins: when(out + 0.5), mid: when(out + 0.75), ends: when(out + 1) }]));
-    const route: Route = { ms: T * 1000, end, crossings, own, at, depth: (p) => (p >= 1 ? to : Math.min(to, this.depthAt(at(p)))) };
+    const route: Route = { ms: T * 1000, to, end, crossings, own, at, depth: (p) => (p >= 1 ? to : Math.min(to, this.depthAt(at(p)))) };
     this.route = route;
     return route;
   }
 
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; shift?: number }): boolean {
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; waiting?: boolean; shift?: number }): boolean {
     if (f.mode !== this.opts.mode) return false;
     const pic = pictureFor(f.W, f.H, this.framing === 'phone' && this.wide === f.W ? this.high : 0);
     if (pic.framing !== this.framing) {
@@ -560,6 +632,7 @@ export class Dive implements Backdrop {
     this.sliding = (f.shift ?? 0) !== this.shift;
     this.shift = f.shift ?? 0;
     this.paint(ctx, f, pic);
+    this.waiting = f.waiting === true && !this.falling;
     this.moving = this.falling || f.busy === true || this.shift !== 0 || this.woken !== undefined;
     for (const room of this.rooms.values()) room.sounds(room === this.facing && !this.moving && !f.frozen, f.reduced);
     if (this.moving) this.movedAt = performance.now();

@@ -168,6 +168,8 @@ export class Room {
   ready = false;
   warm = false;
   failed: Error | undefined;
+  /** It failed because the browser took its graphics away, and could be built again. */
+  lost = false;
   /** The room as last drawn, at the size asked for, and the row of the whole tall room at its top, in its pixels. */
   readonly pic = document.createElement('canvas');
   picTop = 0;
@@ -182,7 +184,7 @@ export class Room {
   /** Where its black hole is in `pic`, if it has one (`SP_HOLE`), and what the finale asks of it. */
   hole: { x: number; y: number; r: number } | undefined;
   wake: HoleWake | undefined;
-  /** Its drawing in the page's own time, in ms, smoothed. */
+  /** Its drawing in the page's own time, in ms, smoothed. A way down is not the room: it takes longer, for a few seconds. */
   cost = 0;
   /** When it was last looked at. */
   used = performance.now();
@@ -214,10 +216,11 @@ export class Room {
     el.style.cssText = 'position:fixed;left:0;top:0;width:640px;height:400px;border:0;opacity:0;pointer-events:none;z-index:-1';
   }
 
-  /** Give its memory back. */
+  /** Give its memory back, its graphics at once: a browser keeps only so many (8 on Android), and would take a standing room's for the next. */
   close() {
     this.closed = true;
     this.ready = this.warm = false;
+    for (const g of this.graphics.splice(0)) g.getExtension('WEBGL_lose_context')?.loseContext();
     this.el.remove();
   }
 
@@ -360,16 +363,26 @@ export class Room {
     const P = (win as unknown as { HTMLCanvasElement: typeof HTMLCanvasElement }).HTMLCanvasElement.prototype;
     const real = P.getContext as (this: HTMLCanvasElement, ...a: unknown[]) => unknown;
     const lost = () => {
+      if (this.closed) return;
+      this.lost = true;
       this.failed ??= new Error(`world: ${this.id}: the browser took its graphics away`);
     };
+    const { graphics } = this;
     P.getContext = function (this: HTMLCanvasElement, ...a: unknown[]) {
       const g = real.apply(this, a);
-      if (g && a[0] === 'webgl2') this.addEventListener('webglcontextlost', lost, { once: true });
+      if (g && a[0] === 'webgl2' && !graphics.includes(g as WebGL2RenderingContext)) {
+        graphics.push(g as WebGL2RenderingContext);
+        this.addEventListener('webglcontextlost', lost, { once: true });
+      }
       return g;
     } as typeof P.getContext;
   }
 
   private readonly took: number[] = [];
+  /** The same for the room alone, without its way down. */
+  private readonly atHome: number[] = [];
+  /** What its page draws with: one for the room, and one more where a critter is drawn as a flat picture. */
+  private readonly graphics: WebGL2RenderingContext[] = [];
 
   /** Someone arrives: whoever wakes up today is asleep again, and does it in sight. */
   enter() {
@@ -465,7 +478,7 @@ export class Room {
       this.picPose = pose;
       this.picWay = !!this.way;
       this.look(w, h, top);
-      this.weigh(clock() - t0);
+      this.weigh(clock() - t0, this.picWay);
       return;
     }
     const way = !!this.way;
@@ -529,19 +542,21 @@ export class Room {
       if (b.way) this.gone = this.win!.SP_GONE ?? 0;
       this.look(w, h, b.top);
     }
-    this.weigh(b.ms + performance.now() - t0);
+    this.weigh(b.ms + performance.now() - t0, b.way);
   }
 
   /** What a picture takes: the middle one of the last nine, so one long first drawing doesn't count. */
-  private weigh(ms: number) {
-    this.took.push(ms);
-    if (this.took.length > 9) this.took.shift();
-    this.cost = middle(this.took);
+  private weigh(ms: number, way: boolean) {
+    for (const list of way ? [this.took] : [this.took, this.atHome]) {
+      list.push(ms);
+      if (list.length > 9) list.shift();
+    }
+    this.cost = middle(this.atHome);
   }
 
   /** Enough pictures drawn since it stood to judge the machine by. */
   get weighed() {
-    return this.took.length === 9;
+    return this.atHome.length === 9;
   }
 
   private rate(moving: boolean): number {
