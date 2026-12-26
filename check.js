@@ -24,6 +24,7 @@ function audit(where) {
       if (Math.min(r.width, r.height) < 43.5) bad.push(`${name(e)} "${e.textContent.slice(0, 20)}" is ${r.width.toFixed(0)}x${r.height.toFixed(0)}`);
       if (r.right > w.innerWidth + 1 || r.left < -1) bad.push(`${name(e)} stands out of the screen: ${r.left.toFixed(0)}..${r.right.toFixed(0)}`);
     }
+    if (/gradient|url/.test(c.backgroundImage) && !/auto|scroll|hidden|clip/.test(c.overflowY) && e.scrollHeight > e.clientHeight + 6 && [...e.children].some((k) => w.getComputedStyle(k).position === 'static' && k.getBoundingClientRect().bottom > r.bottom + 2)) bad.push(`${name(e)} "${e.textContent.slice(0, 24)}" runs out of its box`);
     if (!e.children.length && e.textContent.trim() && e.scrollWidth > e.clientWidth + 2 && c.display !== 'inline' && /hidden|clip/.test(c.overflowX)) bad.push(`${name(e)} "${e.textContent.slice(0, 24)}" is cut`);
   }
   // Targets that lie over one another, by what a finger would hit in their middle.
