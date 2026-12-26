@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.35.0-alpha — 2026-12-25
+
 - Application: its critters and props can be heard, and whoever sounds lets a small solid note, spark or burst out into the room. (minor)
 
 ## 0.34.5-alpha — 2026-12-25
