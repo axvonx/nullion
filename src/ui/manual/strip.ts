@@ -1,5 +1,5 @@
 import { text } from '../../text';
-import { make } from './dom';
+import { isSecondFinger, make, whenLetGo } from './dom';
 import { buzz } from './wheel';
 
 /**
@@ -25,9 +25,12 @@ export class LetterStrip {
     large.setAttribute('aria-hidden', 'true');
     large.hidden = true;
     el.addEventListener('pointerdown', (e) => {
-      if (this.finger !== null || e.button !== 0) return;
+      if (isSecondFinger(e, this.finger)) return;
+      this.letGo(this.finger);
+      if (e.button !== 0) return;
       this.finger = e.pointerId;
       el.setPointerCapture(e.pointerId);
+      whenLetGo(e.pointerId, () => this.letGo(e.pointerId));
       this.to(this.under(e));
       large.hidden = false;
     });
@@ -38,12 +41,7 @@ export class LetterStrip {
       buzz();
       this.to(i);
     });
-    for (const gone of ['pointerup', 'pointercancel', 'lostpointercapture'] as const)
-      el.addEventListener(gone, (e) => {
-        if (e.pointerId !== this.finger) return;
-        this.finger = null;
-        large.hidden = true;
-      });
+    el.addEventListener('lostpointercapture', (e) => this.letGo(e.pointerId)); // something else took it
     el.addEventListener('keydown', (e) => {
       if (e.altKey || e.ctrlKey || e.metaKey) return;
       const last = this.letters.length - 1, i = { ArrowDown: this.at + 1, ArrowRight: this.at + 1, ArrowUp: this.at - 1, ArrowLeft: this.at - 1, Home: 0, End: last }[e.key];
@@ -58,14 +56,22 @@ export class LetterStrip {
   set(letters: readonly string[]): void {
     this.el.hidden = letters.length < 2;
     if (letters.join() !== this.letters.join()) this.el.replaceChildren(...letters.map((l) => make('span', '', l)));
+    const was = letters.indexOf(this.letters[this.at] ?? ''); // among more letters it stays where it was
+    if (was >= 0) this.at = was;
     this.letters = letters;
     this.el.setAttribute('aria-valuemax', String(Math.max(0, letters.length - 1)));
     this.show(Math.min(this.at, Math.max(0, letters.length - 1)));
   }
 
-  /** The cards were scrolled to this letter. One the finger is on stays: the last few may not reach the top. */
+  /** The player scrolled the cards to this letter. */
   mark(i: number): void {
-    if (this.finger === null) this.show(i);
+    this.show(i);
+  }
+
+  private letGo(pointerId: number | null): void {
+    if (pointerId !== this.finger) return;
+    this.finger = null;
+    this.large.hidden = true;
   }
 
   private to(i: number): void {

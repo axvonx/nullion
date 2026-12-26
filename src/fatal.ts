@@ -6,18 +6,15 @@
  * Pages, so a page from before it (an open or restored tab, or the browser's ten-minute copy of index.html) asks for
  * file names that are gone. Reloading gets the new page, so that is done instead of showing the error.
  */
-import { ChunkLoadError } from './data/chunk-load';
+import { didNotLoad } from './data/chunk-load';
 
-/** How each browser (Chrome, Firefox, Safari), then Vite's stylesheet preload, words a lazy file that didn't load. */
-const LOAD_FAILED =
-  /Failed to fetch dynamically imported module|error loading dynamically imported module|Importing a module script failed|Unable to preload CSS/;
 const RELOADED_AT = 'nullion.reloaded-at';
 /** A load that fails again this soon after a reload wasn't fixed by it. */
 const RELOAD_AGAIN_MS = 10 * 60_000;
 
 /** Reload for a lazy file that didn't load. False when a reload can't help, or when it might loop. */
 function reloadFor(err: unknown, win: Window): boolean {
-  if (!(err instanceof ChunkLoadError || (err instanceof Error && LOAD_FAILED.test(err.message)))) return false;
+  if (!didNotLoad(err)) return false;
   if (!win.navigator.onLine) return false;
   try {
     const last = win.sessionStorage.getItem(RELOADED_AT);

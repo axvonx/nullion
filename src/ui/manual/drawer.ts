@@ -51,6 +51,8 @@ export class DrawerView {
   /** The first card of each letter on the strip, by its place among the cards. */
   private stops: number[] = [];
   private up: Item | null = null;
+  /** How far down the letter last chosen brought the cards. As long as they lie there it is the one marked: near the foot it may not reach the top. */
+  private chosen: number | null = null;
 
   constructor(o: DrawerOptions) {
     this.sorts = new Switch<Order>('mn-sort', text('cabinet.sort.label'), [['name', text('cabinet.sort.name')], ['rarity', text('cabinet.sort.rarity')]], (by) => o.sort(by));
@@ -70,6 +72,7 @@ export class DrawerView {
     const again = this.drawer?.id === d.id && this.by === by, top = again ? this.grid.scrollTop : 0;
     this.drawer = d;
     this.by = by;
+    if (!again) this.chosen = null;
     this.name.textContent = d.name;
     this.items = [...(d.id === STACK_ORDER[0] ? [INTRO] as const : []), ...order(d, by, manualStore)];
     const found = d.entries.filter((e) => manualStore.isFound(e.id));
@@ -170,10 +173,13 @@ export class DrawerView {
 
   private runTo(i: number): void {
     this.grid.scrollTop = this.cardAt(this.stops[i]!).offsetTop - ABOVE;
+    this.chosen = this.grid.scrollTop; // as far as it went
   }
 
   private mark(): void {
     if (!this.stops.length) return;
+    if (this.chosen !== null && Math.abs(this.grid.scrollTop - this.chosen) < 1) return;
+    this.chosen = null;
     const { grid } = this, y = grid.scrollTop + NEAR;
     let at = 0;
     this.stops.forEach((s, i) => {

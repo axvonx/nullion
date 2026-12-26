@@ -76,7 +76,12 @@
 .mn-card-keys > button { min-height: 44px; padding: 0 10px; border: 1px solid var(--toner); background: none; color: inherit; font: 700 15px/1 var(--mono); cursor: pointer; }
 .mn-card-keys > .mn-card-open { grid-column: 1 / -1; background: var(--toner); color: var(--bond); }
 .mn-card-keys > .mn-step:not(.mn-card-back) { font-size: 24px; }
-.mn-card-keys > button:disabled { opacity: 0.3; cursor: default; }
+.mn-card-keys > [aria-disabled='true'] { opacity: 0.3; cursor: default; }
+/* They travel down when pressed, as the game's keys do. */
+.mn-card-keys > button { box-shadow: 0 3px 0 var(--toner-dim); transition: transform 60ms steps(2), box-shadow 60ms steps(2); }
+.mn-card-keys > button:active:not([aria-disabled='true']) { transform: translateY(2px); box-shadow: 0 1px 0 var(--toner-dim); }
+.mn.is-still .mn-card-keys > button { transition: none; }
+.mn.is-still .mn-card-keys > button:active { transform: none; box-shadow: 0 3px 0 var(--toner-dim); }
 
 /* On a low screen, a phone on its side, the picture goes beside the words. */
 @media (max-height: 520px) {

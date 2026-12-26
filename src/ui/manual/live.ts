@@ -4,6 +4,7 @@ import size from '../../render/models/look.json';
 import type { ModelLook } from '../../render/models/look';
 import { arrives, Missing } from '../../render/models/missing';
 import { reducedMotion } from '../../looks';
+import { isSecondFinger, whenLetGo } from './dom';
 import { castPlate, castUrl, scaleToFit } from './plate';
 
 /** Where a plate gets its models and what draws them; each rejects with Missing where there is none to be had. Tests pass fakes. */
@@ -279,11 +280,14 @@ export class LivePlate {
   // ---- the hand
 
   private grab(e: PointerEvent): void {
-    if (this.drag || e.button !== 0 || !this.live) return;
+    if (isSecondFinger(e, this.drag?.id)) return;
+    this.drag = null;
+    if (e.button !== 0 || !this.live) return;
     this.glide = null; // caught
     const at = { x: e.clientX, y: e.clientY };
     this.drag = { id: e.pointerId, from: at, at, tilts: e.pointerType === 'mouse', moved: false, trail: [{ ...at, t: e.timeStamp }] };
     this.el.setPointerCapture(e.pointerId);
+    whenLetGo(e.pointerId, () => this.drag?.id === e.pointerId && (this.drag = null));
   }
 
   private pull(e: PointerEvent): void {

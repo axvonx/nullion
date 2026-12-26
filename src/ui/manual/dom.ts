@@ -16,6 +16,25 @@ export function button(className: string, onClick: () => void, ...body: Body): H
   return b;
 }
 
+/**
+ * Hears once when a pointer is let go of or taken away, wherever on the page that is. What holds a press must know: its own element hears
+ * nothing of a press that ends beside it, and would measure the next one from where this one began.
+ */
+export function whenLetGo(pointerId: number, done: (e: PointerEvent) => void): void {
+  const heard = new AbortController(), { signal } = heard;
+  for (const end of ['pointerup', 'pointercancel'] as const)
+    window.addEventListener(end, (e) => {
+      if (e.pointerId !== pointerId) return;
+      heard.abort();
+      done(e);
+    }, { signal });
+}
+
+/** Whether a press is only another finger beside the one that is held. Any other says that the held one is over, though its end was not heard. */
+export function isSecondFinger(e: PointerEvent, held: number | null | undefined): boolean {
+  return held != null && !e.isPrimary && e.pointerId !== held;
+}
+
 /** A row of buttons of which one is pressed. */
 export class Switch<T extends string> {
   readonly el: HTMLElement;

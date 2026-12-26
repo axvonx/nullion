@@ -228,7 +228,7 @@ when: a drawer is open
 max: 8
 status: draft
 
-A to Z
+Name
 
 ## cabinet.sort.rarity
 where: the switch beside a drawer's name in the Field Manual: its rarest cards first

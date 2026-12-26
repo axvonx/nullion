@@ -5,6 +5,7 @@ import type { Drawer } from '../../game/manual-file';
 import { reducedMotion } from '../../looks';
 import { text } from '../../text';
 import { toCss } from '../ui-scale';
+import { isSecondFinger, whenLetGo } from './dom';
 
 /** CSS px from one notch to the next: a name is wider than it is high. */
 const PITCH = { across: 148, upright: 58 };
@@ -71,8 +72,8 @@ export class Wheel {
     el.append(band, lens);
     el.addEventListener('pointerdown', (e) => this.grab(e), { signal });
     el.addEventListener('pointermove', (e) => this.pull(e), { signal });
-    el.addEventListener('pointerup', (e) => this.release(e, this.tapped(e)), { signal });
-    for (const gone of ['pointercancel', 'lostpointercapture'] as const) el.addEventListener(gone, (e) => this.release(e, 0), { signal }); // the page scrolls instead, or something else took it
+    el.addEventListener('pointerup', (e) => this.letGo(e.pointerId, e.timeStamp, this.tapped(e)), { signal });
+    for (const gone of ['pointercancel', 'lostpointercapture'] as const) el.addEventListener(gone, (e) => this.letGo(e.pointerId, e.timeStamp, 0), { signal }); // the page scrolls instead, or something else took it
     el.addEventListener('keydown', (e) => this.key(e), { signal });
     el.addEventListener('wheel', (e) => this.scroll(e), { signal, passive: false });
     // A scroll belongs to whatever it began over, so running down the page never turns a wheel that slides under the pointer.
@@ -95,6 +96,7 @@ export class Wheel {
 
   dispose(): void {
     this.life.abort();
+    this.finger = null;
     this.size.disconnect();
     cancelAnimationFrame(this.raf);
     this.raf = 0;
@@ -104,9 +106,12 @@ export class Wheel {
   // ---- the hand
 
   private grab(e: PointerEvent): void {
-    if (this.finger !== null || e.button !== 0) return;
+    if (isSecondFinger(e, this.finger)) return;
+    if (this.finger !== null) this.letGo(this.finger, e.timeStamp, 0);
+    if (e.button !== 0) return;
     this.finger = e.pointerId;
     this.el.setPointerCapture(e.pointerId);
+    whenLetGo(e.pointerId, (end) => this.letGo(end.pointerId, end.timeStamp, 0));
     this.el.classList.add('is-held');
     this.turn(() => this.drum.down(this.along(e), e.timeStamp));
   }
@@ -115,11 +120,11 @@ export class Wheel {
     if (e.pointerId === this.finger) this.turn(() => this.drum.drag(this.along(e), e.timeStamp));
   }
 
-  private release(e: PointerEvent, notches: number): void {
-    if (e.pointerId !== this.finger) return;
+  private letGo(pointerId: number, at: number, notches: number): void {
+    if (pointerId !== this.finger) return;
     this.finger = null;
     this.el.classList.remove('is-held');
-    this.turn(() => this.drum.up(e.timeStamp, notches * this.pitch));
+    this.turn(() => this.drum.up(at, notches * this.pitch));
   }
 
   /** Where a pointer is along the wheel, in CSS px. */

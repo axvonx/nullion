@@ -14,6 +14,10 @@
 @keyframes mn-open { from { opacity: 0; transform: translateY(10px); } }
 
 .mn-close { position: absolute; top: 0; right: 0; z-index: 6; width: 52px; height: 52px; padding: 0; border: 0; background: none; color: inherit; font: 30px/1 var(--serif); cursor: pointer; }
+.mn-close { transition: transform 60ms steps(2); }
+.mn-close:active { transform: translateY(2px); }
+.mn.is-still .mn-close { transition: none; }
+.mn.is-still .mn-close:active { transform: none; }
 .mn-close:hover { color: var(--stamp); }
 .mn-close:focus-visible { outline: 3px solid var(--pencil); outline-offset: -5px; }
 

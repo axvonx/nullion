@@ -205,6 +205,23 @@ describe('a wheel under the finger', () => {
     point(el, 'pointermove', -148, { pointerId: 2 });
     expect(says(el)).toBe('Drawer 11');
   });
+  // Bug (review, 2026-12-25): a press whose end the wheel never heard held on, and the next one was measured from its start.
+  it('lets go of a press that ends elsewhere, and of a stale one for a new one', () => {
+    const { el, onRest } = wheel(), mouse = { pointerType: 'mouse', isPrimary: true };
+    point(el, 'pointerdown', 148, mouse);
+    document.body.dispatchEvent(new PointerEvent('pointerup', { clientX: 900, pointerId: 1, ...mouse, bubbles: true }));
+    expect(el.classList.contains('is-held')).toBe(false);
+    point(el, 'pointermove', 0, mouse); // only passing over
+    settle();
+    expect(says(el)).toBe('Drawer 11');
+    point(el, 'pointerdown', 148, mouse); // its end is never heard at all
+    point(el, 'pointerdown', 0, mouse);
+    point(el, 'pointermove', -2, mouse);
+    point(el, 'pointerup', -2, mouse);
+    settle();
+    expect(says(el)).toBe('Drawer 11');
+    expect(onRest).not.toHaveBeenCalled();
+  });
   it('is there at once under reduced motion', () => {
     prefs.set({ ...DEFAULT_PREFS, motion: 'reduced' });
     const { el, onRest } = wheel();

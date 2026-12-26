@@ -13,8 +13,9 @@ import { LivePlate } from './live';
 import { FieldManual } from './manual';
 import { PLACE } from './place';
 
-// No model ever arrives: what a page and a card do is the same, and nothing is fetched.
-vi.mock('../../render/models/files', async (real) => ({ ...(await real<typeof import('../../render/models/files')>()), loadModel: () => new Promise(() => undefined) }));
+// No model arrives unless a test has one: what a page and a card do is the same, and nothing is fetched.
+const models = vi.hoisted(() => ({ one: null as unknown }));
+vi.mock('../../render/models/files', async (real) => ({ ...(await real<typeof import('../../render/models/files')>()), loadModel: () => (models.one ? Promise.resolve(models.one) : new Promise(() => undefined)) }));
 vi.mock('../../render/models/look', () => ({ ModelLook: class { lost = false; dispose() {} draw() {} } }));
 
 const q = <T extends HTMLElement = HTMLElement>(sel: string) => document.querySelector<T>(sel)!, qa = (sel: string) => [...document.querySelectorAll<HTMLElement>(sel)];
@@ -57,6 +58,8 @@ afterEach(() => {
     m.close();
     m.dispose();
   }
+  models.one = null;
+  vi.unstubAllGlobals();
   vi.restoreAllMocks();
 });
 
@@ -149,6 +152,75 @@ describe('opening', () => {
     m.close();
     expect(gone).toHaveBeenCalledTimes(1);
     expect(qa('.mn-live')).toHaveLength(0);
+  });
+});
+
+describe('loading', () => {
+  const FAILED = new TypeError('Failed to fetch dynamically imported module: http://localhost/assets/cabinet.js');
+  type Parts = Awaited<ReturnType<NonNullable<ConstructorParameters<typeof FieldManual>[1]>>>;
+  const real = async (): Promise<Parts> => ({ Cabinet: (await import('./cabinet')).Cabinet, LivePlate });
+  /** A manual whose files come, or do not, when the test says so. */
+  const waiting = () => {
+    const asked: { ok(p: Parts): void; no(e: unknown): void }[] = [];
+    const m = new FieldManual(document.body, () => new Promise<Parts>((ok, no) => void asked.push({ ok, no })));
+    made.push(m);
+    return { m, asked };
+  };
+  const said = () => q('.mn-wait').textContent;
+
+  it('says so when a file does not come, closes with Escape, and asks again the next time', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined), thrown = vi.fn(), { m, asked } = waiting();
+    vi.stubGlobal('reportError', thrown);
+    m.open();
+    asked[0]!.no(FAILED);
+    await heard();
+    expect(said()).toContain('did not arrive');
+    expect(warn).toHaveBeenCalledOnce();
+    expect(thrown).not.toHaveBeenCalled();
+    press('Escape');
+    expect(m.isOpen).toBe(false);
+    m.open();
+    expect(asked).toHaveLength(2);
+    expect(said()).not.toContain('did not arrive');
+    asked[1]!.ok(await real());
+    await heard();
+    expect(said()).toBe('');
+    expect(cards().length).toBeGreaterThan(0);
+  });
+
+  it('does not take a bug in them for a file that did not come', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined), thrown = vi.fn(), bug = new Error('invariant: no drawers'), { m, asked } = waiting();
+    vi.stubGlobal('reportError', thrown); // what makes an error an uncaught one, which src/fatal.ts shows
+    m.open();
+    asked[0]!.no(bug);
+    await heard();
+    expect(thrown.mock.calls).toEqual([[bug]]);
+    expect(warn).not.toHaveBeenCalled();
+    expect(said()).not.toContain('did not arrive');
+  });
+
+  it('asks once when it is closed and opened again meanwhile, and opens where it was asked for last', async () => {
+    reachAll();
+    const { m, asked } = waiting();
+    m.open(undefined, 'kernel');
+    m.close();
+    m.open(undefined, 'firmware');
+    expect(asked).toHaveLength(1);
+    asked[0]!.ok(await real());
+    await heard();
+    expect(drawer()).toBe('Firmware');
+    expect(qa('.mn-cabinet')).toHaveLength(1);
+  });
+
+  it('makes nothing when the manual was disposed of meanwhile', async () => {
+    const { m, asked } = waiting(), plate = vi.fn(), shown = vi.fn();
+    m.open();
+    m.dispose();
+    asked[0]!.ok({ Cabinet: shown, LivePlate: plate } as unknown as Parts);
+    await heard();
+    expect(plate).not.toHaveBeenCalled();
+    expect(shown).not.toHaveBeenCalled();
+    expect(m.el.querySelector('.mn-cabinet')).toBeNull();
   });
 });
 
@@ -256,6 +328,21 @@ describe('filing', () => {
     press('ArrowRight', q('.mn-card-open'));
     press('ArrowLeft');
     expect(name()).toBe(names[1]);
+    // The creature turns by them once it is alive; its still leaves them to the card.
+    const live = q('.mn-live');
+    press('ArrowRight', live);
+    expect(name()).toBe(names[2]);
+    models.one = { object: {}, secs: 0, at: 0, view: { yaw: 0, pitch: 0, half: 1, cx: 0, cy: 0, light: 1 } };
+    vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockReturnValue({} as never); // happy-dom has none
+    press('ArrowLeft', live);
+    expect(name()).toBe(names[1]);
+    await vi.waitFor(() => expect(isUp('.mn-live canvas')).toBe(true));
+    press('ArrowRight', live);
+    press('ArrowLeft', live);
+    press('ArrowLeft', live);
+    expect(name()).toBe(names[1]);
+    press('ArrowLeft', q('.mn-card-open'));
+    expect(name()).toBe(names[0]);
   });
 
   it('puts the biggest wheel upright beside the drawer, and across under it on a phone', async () => {

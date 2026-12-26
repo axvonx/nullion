@@ -2,7 +2,7 @@ import { castKeyOf, MANUAL_RARITIES, manualStore, type ManualEntry, type ManualS
 import { reducedMotion } from '../../looks';
 import { text } from '../../text';
 import { hudBookSvg } from '../manual-icon';
-import { button, make } from './dom';
+import { button, isSecondFinger, make, whenLetGo } from './dom';
 import { fitIn, type LivePlate } from './live';
 import { plateCanvas } from './plate';
 
@@ -65,9 +65,9 @@ export class LiftedCard {
     el.addEventListener('pointerdown', (e) => this.press(e));
     el.addEventListener('pointermove', (e) => this.pull(e));
     el.addEventListener('pointerup', (e) => this.release(e));
-    el.addEventListener('pointercancel', (e) => this.down?.id === e.pointerId && (this.down = null)); // the words scroll instead
     el.addEventListener('click', (e) => {
       if (!this.dragged || e.detail === 0) return; // 0: a key pressed it
+      this.dragged = false;
       e.preventDefault();
       e.stopPropagation();
     }, true);
@@ -85,8 +85,9 @@ export class LiftedCard {
     this.el.setAttribute('aria-label', name);
     this.words.replaceChildren(...(!e ? intro() : found ? told(e) : e.rumour ? [make('p', 'mn-pencil', e.rumour)] : []));
     this.page.hidden = !e;
-    this.previous.disabled = first;
-    this.next.disabled = last;
+    // Not `disabled`, which would take the focus from the one just pressed.
+    this.previous.setAttribute('aria-disabled', String(first));
+    this.next.setAttribute('aria-disabled', String(last));
     this.draw(e, figure);
     if (lifts) this.el.focus({ preventScroll: true });
   }
@@ -96,6 +97,7 @@ export class LiftedCard {
     this.item = null;
     this.pictured = null;
     this.down = null;
+    this.dragged = false;
     this.el.hidden = true;
     this.picture.replaceChildren();
     this.o.live.show(null, '');
@@ -118,9 +120,12 @@ export class LiftedCard {
   // ---- the hand
 
   private press(e: PointerEvent): void {
-    if (this.down || e.button !== 0) return;
+    if (isSecondFinger(e, this.down?.id)) return;
+    this.down = null;
     this.dragged = false;
+    if (e.button !== 0) return;
     this.down = { id: e.pointerId, x: e.clientX, y: e.clientY, turns: e.target instanceof Node && this.o.live.el.contains(e.target) };
+    whenLetGo(e.pointerId, () => this.down?.id === e.pointerId && (this.down = null)); // after release(), if it ends on the card
   }
 
   private pull(e: PointerEvent): void {

@@ -191,6 +191,45 @@ describe('the letters down its side', () => {
     expect(strip.getAttribute('aria-valuetext')).toBe(letters[1]);
   });
 
+  it('let go of a finger that is lifted elsewhere, and of a stale one for a new one', () => {
+    const { strip, letters, q } = full(), mid = (i: number) => ((i + 0.5) / letters.length) * 260;
+    const at = (on: Element, type: string, y: number, pointerId = 1) => on.dispatchEvent(new PointerEvent(type, { clientX: 350, clientY: y, pointerId, pointerType: 'mouse', isPrimary: true, bubbles: true }));
+    at(strip, 'pointerdown', mid(3));
+    at(document.body, 'pointerup', 900);
+    expect(q('.mn-letter').hidden).toBe(true);
+    at(strip, 'pointermove', mid(6)); // only passing over
+    expect(strip.getAttribute('aria-valuetext')).toBe(letters[3]);
+    at(strip, 'pointerdown', mid(3)); // its end is never heard at all
+    at(strip, 'pointerdown', mid(5), 2);
+    expect(strip.getAttribute('aria-valuetext')).toBe(letters[5]);
+    at(strip, 'pointerup', mid(5), 2);
+    expect(q('.mn-letter').hidden).toBe(true);
+  });
+
+  it('keep the one chosen at the foot of the drawer, where it cannot come to the top, until the player scrolls', () => {
+    const { strip, letters, q, v, d } = full(), grid = q('.mn-grid'), says = () => strip.getAttribute('aria-valuetext'), foot = 180;
+    let top = 0;
+    Object.defineProperty(grid, 'scrollTop', { get: () => top, set: (y: number) => (top = Math.min(foot, y)) });
+    vi.spyOn(grid, 'scrollHeight', 'get').mockReturnValue(foot + 200);
+    vi.spyOn(grid, 'clientHeight', 'get').mockReturnValue(200);
+    const key = (k: string) => {
+      strip.dispatchEvent(new KeyboardEvent('keydown', { key: k, bubbles: true }));
+      grid.dispatchEvent(new Event('scroll'));
+    };
+    key('Home');
+    for (const l of letters.slice(1)) {
+      key('ArrowDown');
+      expect(says()).toBe(l);
+    }
+    key('ArrowUp');
+    expect(says()).toBe(letters.at(-2));
+    v.show(d, 'name'); // and when something was logged
+    expect(says()).toBe(letters.at(-2));
+    top = 0;
+    grid.dispatchEvent(new Event('scroll'));
+    expect(says()).toBe(letters[0]);
+  });
+
   it('are not there when rarest comes first, nor for one letter, nor for things not found', () => {
     const t = full();
     t.v.show(t.d, 'rarity');
@@ -249,6 +288,43 @@ describe('a lifted card', () => {
     expect(plate.show).toHaveBeenCalledTimes(before);
   });
 
+  // Bug (review, 2026-12-25): the end of a press let go of off the card was never heard, so the next click counted as a swipe from its start.
+  it('forgets a press that ends off the card, and a stale one for a new one', () => {
+    const { q, open, title, d, card } = lifted(), name = d.entries[1]!.name, button = q('.mn-card-open');
+    const at = (on: Element, type: string, x: number) => on.dispatchEvent(new PointerEvent(type, { clientX: x, clientY: 200, pointerId: 1, pointerType: 'mouse', isPrimary: true, button: 0, bubbles: true }));
+    const click = () => {
+      at(button, 'pointerdown', 150);
+      at(button, 'pointerup', 150);
+      button.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, detail: 1 }));
+    };
+    at(card, 'pointerdown', 2);
+    at(document.body, 'pointerup', -30);
+    at(card, 'pointermove', 150); // only passing over
+    click();
+    expect(title()).toBe(name);
+    expect(open.mock.calls).toEqual([[d.entries[1]]]);
+    at(card, 'pointerdown', 2); // its end is never heard at all
+    click();
+    expect(title()).toBe(name);
+    expect(open).toHaveBeenCalledTimes(2);
+    at(card, 'pointerdown', 2); // dragged, and its end not heard
+    at(card, 'pointermove', 30);
+    click();
+    expect(title()).toBe(name);
+    expect(open).toHaveBeenCalledTimes(3);
+  });
+
+  it('keeps the focus on the key that comes to an end', () => {
+    const { qa, title, d } = lifted(1), [prev] = qa('.mn-step') as HTMLButtonElement[];
+    prev!.focus();
+    prev!.click();
+    expect(title()).toBe(d.entries[0]!.name);
+    expect(prev!.getAttribute('aria-disabled')).toBe('true');
+    expect(prev!.disabled).toBe(false); // or the browser would take the focus from it
+    prev!.click();
+    expect(title()).toBe(d.entries[0]!.name);
+  });
+
   it('presses nothing with the click that ends a drag', () => {
     const { q, open, title, d, up } = lifted();
     swipe(q('.mn-card-open'), -20);
@@ -263,10 +339,10 @@ describe('a lifted card', () => {
   it('goes by its buttons, and is put back, which lets go of the plate', () => {
     const { qa, q, title, d, up, plate, cards } = lifted(0), names = d.entries.map((e) => e.name);
     const [prev, , next] = qa('.mn-step') as HTMLButtonElement[];
-    expect(prev!.disabled).toBe(true);
+    expect(prev!.getAttribute('aria-disabled')).toBe('true');
     next!.click();
     expect(title()).toBe(names[1]);
-    expect(prev!.disabled).toBe(false);
+    expect(prev!.getAttribute('aria-disabled')).toBe('false');
     q('.mn-card-back').click();
     expect(up()).toBe(false);
     expect(plate.show).toHaveBeenLastCalledWith(null, '');

@@ -296,6 +296,23 @@ describe('turning it by hand', () => {
     expect(frames.size).toBe(0);
   });
 
+  // Bug (review, 2026-12-25): a press whose end the plate never heard held on, and the next one was measured from its start.
+  it('lets go of a press that ends elsewhere, and of a stale one for a new one', async () => {
+    const { plate, drawn } = await live(model(A, false));
+    document.body.append(plate.el);
+    point(plate, 'pointerdown', 2, 0);
+    document.body.dispatchEvent(new PointerEvent('pointerup', { clientX: 500, pointerId: 1, pointerType: 'mouse', isPrimary: true, bubbles: true }));
+    point(plate, 'pointermove', 150, 100); // only passing over
+    expect(frames.size).toBe(0);
+    point(plate, 'pointerdown', 2, 200); // its end is never heard at all
+    point(plate, 'pointerdown', 150, 900);
+    point(plate, 'pointermove', 160, 910);
+    point(plate, 'pointerup', 160, 1500);
+    frame();
+    expect(turned(drawn)).toBeCloseTo(0.1);
+    plate.el.remove();
+  });
+
   it('lets go when the pointer is taken from it', async () => {
     const { plate, drawn } = await live(model(A, false));
     point(plate, 'pointerdown', 0, 0);

@@ -20,7 +20,7 @@ export function mountTactileChrome(root: HTMLElement = document.body): () => voi
       ev.target instanceof Element
         ? ev.target.closest<HTMLElement>('.ui-key, .ks-stop, .vol-bar, .mn-close, .mn-step')
         : null;
-    if (!target || target.matches(':disabled')) return;
+    if (!target || target.matches(':disabled, [aria-disabled="true"]')) return;
 
     // 1. Micro-foley
     if (target.classList.contains('ks-stop')) {

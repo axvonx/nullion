@@ -1,9 +1,9 @@
 import './shell.css';
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
+import { didNotLoad } from '../../data/chunk-load';
 import { manualEntryById, manualStore } from '../../game/manual';
 import { reducedMotion } from '../../looks';
-import { arrives, Missing } from '../../render/models/missing';
 import { ANY, store } from '../../storage';
 import { text } from '../../text';
 import type { Cabinet } from './cabinet';
@@ -15,7 +15,7 @@ interface Parts {
   LivePlate: typeof LivePlate;
 }
 /** All that is shown in the manual, and its styles. It comes when the manual is first opened, so that the game starts no later for it. */
-async function load(): Promise<Parts> {
+async function loadParts(): Promise<Parts> {
   const [{ Cabinet }, { LivePlate }] = await Promise.all([import('./cabinet'), import('./live')]);
   return { Cabinet, LivePlate };
 }
@@ -45,7 +45,7 @@ export class FieldManual {
   private tabbing = false;
   private pressedBeside = false;
 
-  constructor(mount: HTMLElement) {
+  constructor(mount: HTMLElement, private readonly load = loadParts) {
     const { el, box, wait } = this, { signal } = this.life;
     this.shut = button('mn-close', () => this.close(), '×');
     this.shut.setAttribute('aria-label', text('cabinet.close'));
@@ -70,6 +70,7 @@ export class FieldManual {
   dispose(): void {
     this.unsubscribe();
     this.life.abort();
+    this.el.hidden = true; // so that files still on their way open nothing
     this.empty();
     this.el.remove();
   }
@@ -85,6 +86,7 @@ export class FieldManual {
       this.returnFocusTo = document.activeElement instanceof HTMLElement ? document.activeElement : null;
       this.el.hidden = false;
       this.el.classList.toggle('is-opening', !reducedMotion());
+      this.el.classList.toggle('is-still', reducedMotion());
       this.shut.focus({ preventScroll: true }); // at once, or Enter would press what is behind
       store.record('manual.page', ANY).remove();
     }
@@ -108,11 +110,11 @@ export class FieldManual {
     this.wait.textContent = text('cabinet.loading');
     this.wait.classList.remove('is-missing');
     try {
-      this.parts = await arrives(load(), 'the Field Manual');
+      this.parts = await this.load();
     } catch (e) {
-      if (!(e instanceof Missing)) throw e;
+      if (!didNotLoad(e)) return reportError(e); // a bug in them: heard as any uncaught error is
       // Expected: offline, or a page from before a deploy. The game goes on without the manual, and the next time it opens it is asked for again.
-      console.warn('Field Manual: its files did not arrive', e.cause);
+      console.warn('Field Manual: its files did not arrive', e);
       this.wait.textContent = text('cabinet.missing');
       this.wait.classList.add('is-missing');
       return;
