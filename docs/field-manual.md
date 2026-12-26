@@ -40,14 +40,17 @@ It replaced the ring binder. Design and the owner's decisions: `docs/superpowers
   by Layer. In a drawer: found things first, by name or rarest first, then a "?" for each unfound one. Letters down the side run along it. A thing of
   several layers has a card in each of their drawers, and all open its one page.
 - **The wheel** (`src/game/drum.ts`, `src/ui/manual/wheel.ts`) chooses the drawer: beside it on a computer, under it on a phone.
-- **A lifted card** shows the creature alive, its rarity and a line of its page. Drag the creature to turn it; swipe the rest of the card, or press left
-  and right, for the next one.
+- **A lifted card** shows the creature alive, its rarity and a line of its page. Drag the creature to turn it; swipe the rest of the card, or a
+  picture that is not alive, or press left and right, for the next one.
 - **Sealed.** The drawer of a layer you haven't reached is sealed and says what depth opens it. What lives only in sealed layers is left out of search,
-  A to Z and Rarity, rumours included. Under the last drawer is a black one that does not open: the Void's.
+  A to Z and Rarity, rumours included. Opened during a dive, the layers the cursor has come to are
+  unsealed (`Hud.openManual`); those still ahead wait for the reveal. Under the last drawer is a black one that does not open: the Void's.
 - **New.** A red dot marks a drawer, a card and a page whose stamp is wet, and "New" beside the search line lists them.
 - **Finding** (`src/game/manual-search.ts`): the line at the head, and the finder over the game (/ or Ctrl/⌘ + K). `docs/gameplay-ui.md`, "Finding a page".
 - **Opening** (`FieldManual.open(entryId?, layer?)`): at an entry's page; in play, at the drawer of the layer the player is at; else where it was left
   (`manual.spread`, `src/ui/manual/place.ts`, which still reads the binder's places).
+- **Held keys.** One press of Enter or Escape does one thing in the manual and the finder: its repeats go nowhere, not even to the game once they have
+  closed (`FocusHold`).
 - **Motion.** Keys and the stamp move in steps; a card rises in 200 ms; the wheel and a turned creature coast. None of it under reduced motion.
 - **Loading.** Only the frame is in the first load; drawers, styles and oak come when it is first opened, three.js and a layer's models when something 3D
   is first shown (below, "Creatures you can turn").

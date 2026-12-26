@@ -117,8 +117,9 @@ export class Cabinet {
     this.all = drawers(this.how, manualStore);
     const at = this.all.findIndex((d) => d.id === id);
     this.at = at < 0 ? Math.min(this.at, this.all.length - 1) : at;
-    const faces = (ds: Drawer[]) => ds.map((d) => [d.id, d.sealed, d.unread].join()).join('|');
-    if (faces(was) !== faces(this.all)) this.wheel!.reset(this.all, this.at); // else it goes on turning
+    const ids = (ds: Drawer[]) => ds.map((d) => d.id).join('|');
+    if (ids(was) === ids(this.all)) this.wheel!.update(this.all); // and goes on turning
+    else this.wheel!.reset(this.all, this.at);
     this.showDrawer();
     this.search.redraw();
     if (this.entry) this.page.show(this.entry);

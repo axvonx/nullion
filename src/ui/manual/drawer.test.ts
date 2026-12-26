@@ -24,7 +24,7 @@ const logIn = (layer: LayerId, n: number) => {
 function view() {
   const el = document.createElement('div');
   el.className = 'mn-live';
-  const plate = { el, room: { w: 100, h: 80, tilted: 120 }, show: vi.fn(), fit: vi.fn(), dispose: vi.fn() };
+  const plate = { el, state: 'live' as LivePlate['state'], room: { w: 100, h: 80, tilted: 120 }, show: vi.fn(), fit: vi.fn(), dispose: vi.fn() };
   const open = vi.fn(), sort = vi.fn(), v = new DrawerView({ live: plate as unknown as LivePlate, open, sort });
   document.body.append(v.el);
   const q = <T extends HTMLElement = HTMLElement>(sel: string) => v.el.querySelector<T>(sel)!, qa = (sel: string) => [...v.el.querySelectorAll<HTMLElement>(sel)];
@@ -288,6 +288,14 @@ describe('a lifted card', () => {
     expect(plate.show).toHaveBeenCalledTimes(before);
   });
 
+  // Bug (final review, 2026-12-26): where there was no model, dragging its picture did nothing at all.
+  it('goes on with a swipe on a picture that is not alive', () => {
+    const { creature, title, d, plate } = lifted();
+    plate.state = 'still';
+    swipe(creature, -120);
+    expect(title()).toBe(d.entries[2]!.name);
+  });
+
   // Bug (review, 2026-12-25): the end of a press let go of off the card was never heard, so the next click counted as a swipe from its start.
   it('forgets a press that ends off the card, and a stale one for a new one', () => {
     const { q, open, title, d, card } = lifted(), name = d.entries[1]!.name, button = q('.mn-card-open');
@@ -334,6 +342,28 @@ describe('a lifted card', () => {
     expect(title()).toBe(d.entries[2]!.name);
     q('.mn-card-open').click(); // by the keyboard, straight after
     expect(open).toHaveBeenCalledTimes(1);
+  });
+
+  // Bug (final review, 2026-12-26): a row out of view always went to the top of the drawer.
+  it('scrolls its row just into view, by the way it is out of it, and not at all when it is in it', () => {
+    const t = lifted(0), grid = t.q('.mn-grid'), went = vi.fn();
+    const at = (n: number) => 100 * t.cards().indexOf(t.cards()[n]!);
+    vi.spyOn(HTMLElement.prototype, 'offsetTop', 'get').mockImplementation(function (this: HTMLElement) { return 100 * t.cards().indexOf(this as HTMLButtonElement); });
+    vi.spyOn(HTMLElement.prototype, 'offsetHeight', 'get').mockImplementation(function (this: HTMLElement) { return this === t.card ? 150 : 90; });
+    vi.spyOn(grid, 'clientHeight', 'get').mockReturnValue(450); // 300 of it above the lifted card
+    grid.scrollTo = went as never;
+    grid.scrollTop = 0;
+    t.v.lift(1);
+    expect(went).not.toHaveBeenCalled();
+    t.v.lift(3);
+    const { top } = went.mock.calls[0]![0] as { top: number };
+    expect(top + 300 - (at(3) + 90)).toBeGreaterThanOrEqual(0); // its foot is in view
+    expect(top + 300 - (at(3) + 90)).toBeLessThan(20); // and only just
+    grid.scrollTop = 250;
+    t.v.lift(1);
+    const back = went.mock.calls[1]![0] as { top: number };
+    expect(at(1) - back.top).toBeGreaterThanOrEqual(0);
+    expect(at(1) - back.top).toBeLessThan(20);
   });
 
   it('goes by its buttons, and is put back, which lets go of the plate', () => {

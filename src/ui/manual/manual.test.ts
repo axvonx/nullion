@@ -246,6 +246,44 @@ describe('closing', () => {
     expect(document.activeElement).toBe(box);
   });
 
+  // Bug (final review, 2026-12-26): held down, Escape closed the page, the card and the manual at once, and then opened the game's menu.
+  it('one step for a press of Escape, however long it is held', async () => {
+    reachAll();
+    manualStore.log('crit-sentinel', 'firmware');
+    const m = await opened(undefined, 'firmware'), behind = vi.fn(), hold = () => q('body').dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', repeat: true, bubbles: true, cancelable: true }));
+    window.addEventListener('keydown', behind, true); // as the game's menu listens
+    cards()[0]!.click();
+    press('Escape');
+    hold();
+    expect([isUp('.mn-card'), m.isOpen]).toEqual([false, true]);
+    press('Escape');
+    expect(m.isOpen).toBe(false);
+    behind.mockClear();
+    hold();
+    expect(behind).not.toHaveBeenCalled();
+    press('Escape');
+    hold(); // a press that is none of the manual's
+    expect(behind).toHaveBeenCalledTimes(2);
+    window.removeEventListener('keydown', behind, true);
+  });
+
+  // The browser clicks the button that has the focus at every repeat of a held Enter, unless that is prevented.
+  it('takes no held Enter for another press, inside it or just after it closed', async () => {
+    reachAll();
+    manualStore.log('crit-sentinel', 'firmware');
+    const m = await opened('crit-sentinel', 'firmware'), box = document.createElement('input'), hold = (on: Element) => {
+      const e = new KeyboardEvent('keydown', { key: 'Enter', repeat: true, bubbles: true, cancelable: true });
+      on.dispatchEvent(e);
+      return e.defaultPrevented;
+    };
+    document.body.append(box);
+    expect(hold(q('.mn-back'))).toBe(true);
+    m.close();
+    expect(hold(box)).toBe(true); // still the one that pressed ×
+    window.dispatchEvent(new KeyboardEvent('keyup', { key: 'Enter' }));
+    expect(hold(box)).toBe(false);
+  });
+
   it('by its key, and by a press beside it that also began there', async () => {
     const m = await opened(), press = (on: Element) => on.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true })), click = (on: Element) => on.dispatchEvent(new MouseEvent('click', { bubbles: true, detail: 1 }));
     press(q('.mn-grid'));
@@ -401,6 +439,22 @@ describe('something logged while it is open', () => {
     const cells = qa('.mn-wheel-cell');
     manualStore.log(lying('firmware').at(-1)!.id, 'firmware');
     expect(qa('.mn-wheel-cell')).toEqual(cells);
+  });
+
+  it('leaves a wheel that is being turned where it is when a drawer is unsealed or gets a dot', async () => {
+    vi.spyOn(HTMLElement.prototype, 'clientWidth', 'get').mockReturnValue(390);
+    vi.spyOn(HTMLElement.prototype, 'clientHeight', 'get').mockReturnValue(300);
+    await opened(undefined, 'application');
+    const wheel = q('.mn-wheel'), lying = wheel.getAttribute('aria-orientation') === 'horizontal', says = () => wheel.getAttribute('aria-valuenow');
+    const point = (type: string, off: number) => wheel.dispatchEvent(new PointerEvent(type, { clientX: lying ? off : 0, clientY: lying ? 0 : off, pointerId: 1, pointerType: 'touch', isPrimary: true, bubbles: true }));
+    point('pointerdown', 0);
+    point('pointermove', lying ? -148 * 2 : -58 * 2);
+    const at = says();
+    expect(Number(at)).toBeGreaterThan(0);
+    manualStore.noteReached('libraries');
+    expect(says()).toBe(at);
+    point('pointermove', lying ? -148 * 3 : -58 * 3);
+    expect(Number(says())).toBeGreaterThan(Number(at));
   });
 
   it('opens a drawer that was sealed', async () => {

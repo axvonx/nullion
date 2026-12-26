@@ -2,7 +2,7 @@ import { TIER_BLURBS } from './tier-blurbs';
 import { jiggleClock, jiggleReach, jiggleSlow } from '../render/reaction-fx';
 import { VERSION_LABEL } from '../version';
 import { PROMPTS_PER_DAY, TRUE_ENDLESS_LAYERS, byLayer } from '../core/layers';
-import { layerAt, rulesFor } from '../core/modes';
+import { layerAt, layerIndexAt, layersFor, rulesFor } from '../core/modes';
 import { TIER_IDS, TIERS, type TierId } from '../core/tiers';
 import { ANSWER_MS } from '../core/modes';
 import { READ_MS, type Game, type Round, type SubmitResult } from '../game/game';
@@ -483,10 +483,13 @@ ${REVEAL_HTML}`;
     return this.hasOpenOverlay() || this.tutorial.isActive || this.introHoldsTitle || this.intro !== undefined;
   }
 
+  /** The loading screen is up, or about to be: main.ts says. */
+  isLoading: () => boolean = () => false;
+
   /** The cursor into the search of the Field Manual: its own line while it is open, else the finder over the game. False where neither can be had now. */
   private find(): boolean {
     if (this.manual.isOpen) return this.manual.find();
-    if (this.isBusy() && !this.finder.isOpen) return false;
+    if ((this.isBusy() || (this.finalePlayed && !this.card.isShown) || this.isLoading()) && !this.finder.isOpen) return false;
     this.finder.show();
     return true;
   }
@@ -672,6 +675,7 @@ ${REVEAL_HTML}`;
    * Smart-Context catch rule when a first-sighting prop photo reaches the top-left Book icon:
    * - Always bounce the book icon (except under reduced motion).
    * - Never interrupt an active prompt clock (`reading` / `answering`).
+   * - Never replace something that is open: the finder with what is typed in it, a page being read, a dialog.
    * - When idle/exploring (stowed Reveal, End Card, Title, Scroll mode), open the Field Manual at the new entry.
    */
   private onPropSnapLanded(entryId: string) {
@@ -684,7 +688,7 @@ ${REVEAL_HTML}`;
     }
     const phase = this.game?.phase.kind;
     const timerActive = phase === 'reading' || phase === 'answering';
-    if (!timerActive) {
+    if (!timerActive && !this.hasOpenOverlay()) {
       this.openManual(entryId);
     }
   }
@@ -1656,6 +1660,11 @@ ${REVEAL_HTML}`;
     // It opens at the drawer of the layer the player is at; on the title screen they are at none, so it opens where it was left.
     const g = this.game;
     const atLayer = g && this.scene && (g.phase.kind !== 'ready' || this.scrollMode) ? layerAt(this.scene.displayDepth, g.mode).id : undefined;
+    // On the way down the reveal has yet to unseal what the dive passes. Those the cursor has come to are in sight already; the rest stay the reveal's to tell.
+    if (g && atLayer && !this.scrollMode && !this.demo && !this.tutorial.isActive) {
+      const come = Math.min(layerIndexAt(this.scene!.displayDepth, g.mode), layerIndexAt(g.depth, g.mode));
+      for (const l of layersFor(g.mode).slice(0, come + 1)) manualStore.noteReached(l.id);
+    }
     this.manual.open(entryId, atLayer);
   }
 

@@ -82,6 +82,14 @@ export class Wheel {
     this.paint();
   }
 
+  /** The same drawers after a dot or a seal on them changed: it stays in the hand, or goes on turning. */
+  update(drawers: Drawer[]): void {
+    enforce(drawers.length === this.drawers.length && drawers.every((d, i) => d.id === this.drawers[i]!.id), 'Field Manual: a wheel updated with other drawers');
+    this.drawers = drawers;
+    for (const [i, c] of this.cells) this.write(c, i);
+    this.paint();
+  }
+
   /** Other drawers in their place, there without turning; out of the hand too. */
   reset(drawers: Drawer[], at: number): void {
     enforce(!this.life.signal.aborted, 'Field Manual: a wheel reset after it was disposed of');
@@ -224,17 +232,19 @@ export class Wheel {
   private cell(i: number): HTMLElement {
     const there = this.cells.get(i);
     if (there) return there;
-    const c = document.createElement('div'), d = this.drawers[i];
+    const c = document.createElement('div');
     c.className = 'mn-wheel-cell';
-    if (d) {
-      c.classList.toggle('is-sealed', d.sealed);
-      if (d.no) c.append(part('mn-wheel-no', d.no));
-      c.append(part('mn-wheel-name', d.name));
-      if (d.unread) c.append(part('mn-wheel-new'));
-    } else c.classList.add('is-blank'); // the one past the last
+    this.write(c, i);
     this.band.append(c);
     this.cells.set(i, c);
     return c;
+  }
+
+  private write(c: HTMLElement, i: number): void {
+    const d = this.drawers[i];
+    if (!d) return c.classList.add('is-blank'); // the one past the last
+    c.classList.toggle('is-sealed', d.sealed);
+    c.replaceChildren(...(d.no ? [part('mn-wheel-no', d.no)] : []), part('mn-wheel-name', d.name), ...(d.unread ? [part('mn-wheel-new')] : []));
   }
 }
 

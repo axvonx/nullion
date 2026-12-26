@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { buildAnswerSet } from '../core/answers';
 import { PROMPTS_PER_DAY } from '../core/layers';
 import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
@@ -16,6 +16,8 @@ import type { HoleWake } from '../render/black-hole';
 import type { Scene } from '../render/scene';
 import { Hud } from './hud';
 import { sound } from '../audio/sound';
+import { manualStore } from '../game/manual';
+import { FieldManual } from './manual/manual';
 
 /**
  * The HUD's flow against the real Game and answer set, with a recording stand-in for the canvas scene:
@@ -1514,6 +1516,59 @@ describe('the finder over the game', () => {
     expect(isUp()).toBe(true);
   });
 
+  // Bugs (final review, 2026-12-26): it opened over the finale, and unseen under the loading screen of Endless.
+  it('leaves the keys to the finale until its card is there, and to the loading screen', () => {
+    vi.useFakeTimers();
+    try {
+      const h = setup(), taken = () => press('k', document.body, { ctrlKey: true }).defaultPrevented;
+      let loading = true;
+      h.hud.isLoading = () => loading;
+      expect([taken(), isUp()]).toEqual([false, false]);
+      loading = false;
+      const endless = new Game(SET, 7, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless', seed: 31 });
+      h.hud.setGame(endless, '2026-11-28');
+      h.hud.playSingularity([{ kind: 'answer', prompt: 'Name a type of lock', tier: 'bitflip', name: 'MCS lock', pushed: 13 }], 2562, 7);
+      expect([taken(), isUp()]).toEqual([false, false]);
+      vi.advanceTimersByTime(13500);
+      expect(h.$('[data-el="result"]').hidden).toBe(false);
+      expect([taken(), isUp()]).toEqual([true, true]);
+      press('Escape');
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  // Bug (final review, 2026-12-26): a photo that landed in the book closed the finder, with what was typed in it.
+  it('is not replaced by a photo that lands in the book', () => {
+    const h = setup(), open = vi.spyOn(h.hud, 'openManual').mockImplementation(() => {});
+    h.toAnswering();
+    h.submit(h.answerFor());
+    press('/', document.body);
+    line().value = 'gol';
+    h.scene.onSnapLanded?.('crit-sentinel');
+    expect([isUp(), line().value]).toEqual([true, 'gol']);
+    expect(open).not.toHaveBeenCalled();
+    press('Escape');
+    h.scene.onSnapLanded?.('crit-sentinel');
+    expect(open).toHaveBeenCalledWith('crit-sentinel');
+  });
+
+  // Bug (final review, 2026-12-26): the repeats of the Escape that closed it opened the game's menu, and those of an Enter sent the answer.
+  it('gives nothing of a held key to the game when it closes', () => {
+    const h = setup();
+    h.toAnswering();
+    press('k', h.$('#guess'), { ctrlKey: true });
+    press('Escape');
+    press('Escape', document.activeElement!, { repeat: true });
+    expect([isUp(), h.$('.game-menu').hidden]).toEqual([false, true]);
+    const said = vi.spyOn(h.game, 'submit');
+    h.$<HTMLInputElement>('#guess').value = 'spinl';
+    press('Enter', h.$('#guess'), { repeat: true });
+    expect(said).not.toHaveBeenCalled();
+    press('Enter', h.$('#guess'));
+    expect(said).toHaveBeenCalledOnce();
+  });
+
   it('leaves the keys to the interactive How to play, and to an intro that is about to play', async () => {
     const h = setup(), taken = () => [press('/', document.body).defaultPrevented, press('k', document.body, { metaKey: true }).defaultPrevented, isUp()];
     await h.hud.startTutorial(false);
@@ -1535,6 +1590,37 @@ describe('the finder over the game', () => {
     expect(isUp()).toBe(false);
     expect(document.activeElement).toBe(document.querySelector('.mn-line input'));
     document.querySelector<HTMLButtonElement>('.mn-close')!.click();
+  });
+});
+
+describe('the Field Manual opened during a dive', () => {
+  afterEach(() => void vi.restoreAllMocks());
+
+  // Bug (final review, 2026-12-26): the drawer of the layer the cursor was in said it was sealed.
+  it('has the layer the cursor is in unsealed, and gives none away that it has yet to reach', () => {
+    manualStore.reset();
+    const h = setup(), open = vi.spyOn(FieldManual.prototype, 'open').mockImplementation(() => {});
+    h.toAnswering();
+    h.scene.diveTo = () => { h.scene.diving = true; }; // it lands when the test says so
+    h.submit(h.answerFor('bitflip'));
+    expect(h.game.depth).toBe(13); // OS userspace
+    h.scene.displayDepth = 7;
+    h.hud.openManual();
+    expect(open).toHaveBeenLastCalledWith(undefined, 'libraries');
+    expect((['runtime', 'libraries', 'userspace'] as const).map((l) => manualStore.hasReached(l))).toEqual([true, true, false]);
+    h.scene.displayDepth = 30; // a spring that overshoots gives nothing away
+    h.hud.openManual();
+    expect((['userspace', 'kernel', 'drivers'] as const).map((l) => manualStore.hasReached(l))).toEqual([true, false, false]);
+  });
+
+  it('unseals nothing by scrolling', () => {
+    manualStore.reset();
+    const h = setup();
+    vi.spyOn(FieldManual.prototype, 'open').mockImplementation(() => {});
+    h.hud.setScrollMode(true);
+    h.scene.displayDepth = 40;
+    h.hud.openManual();
+    expect(manualStore.hasReached('runtime')).toBe(false);
   });
 });
 
