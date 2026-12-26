@@ -1,4 +1,5 @@
 import { enforce } from '../../core/enforce';
+import { DEBUG } from '../../keys';
 import { hasModel, loadModel, modelRoom, type Model, type Room } from '../../render/models/files';
 import size from '../../render/models/look.json';
 import type { ModelLook } from '../../render/models/look';
@@ -23,6 +24,8 @@ const PACKED: LiveDeps = {
   },
 };
 
+/** What could not be drawn, for a fault of its own: not tried again before the page is loaded anew. */
+const broken = new Set<string>();
 
 /** Radians for a pixel of dragging, and for a press of an arrow key. */
 const DRAG = 1 / 100, KEY = Math.PI / 12;
@@ -97,7 +100,8 @@ export class LivePlate {
   private drag: { id: number; from: Point; at: Point; tilts: boolean; moved: boolean; trail: (Point & { t: number })[] } | null = null;
   private tapped = -Infinity;
 
-  constructor(private readonly deps: LiveDeps = PACKED) {
+  /** `strict`: a model that fails is an uncaught error, as any bug is. Not in the shipped game, which goes on with the still. */
+  constructor(private readonly deps: LiveDeps = PACKED, private readonly strict: boolean = DEBUG) {
     const { el, stage, canvas } = this;
     el.className = 'mn-live';
     el.setAttribute('role', 'img');
@@ -164,7 +168,7 @@ export class LivePlate {
     still.src = castUrl(key);
     this.stage.prepend(still);
     this.layOut();
-    if (hasModel(key)) void this.enliven(key, this.asked, painted(still));
+    if (hasModel(key) && !broken.has(key)) void this.enliven(key, this.asked, painted(still));
   }
 
   /** Shows things as large as fit in a box this wide and high, in CSS px, each of their pixels a whole number of the screen's. A tilt may go beyond (`room`). */
@@ -217,7 +221,8 @@ export class LivePlate {
     for (const c of came)
       if (c.status === 'rejected') {
         if (c.reason instanceof Missing) this.say(c.reason.message);
-        else reportError(c.reason); // a bug: heard as any uncaught error is
+        else if (this.strict) reportError(c.reason); // heard as any uncaught error is
+        else this.giveUp(key, c.reason);
       }
     const [look, model] = came;
     if (asked !== this.asked || look.status === 'rejected' || model.status === 'rejected') return;
@@ -242,9 +247,15 @@ export class LivePlate {
 
   /** Lets go of what draws; the next show() gets a new one. */
   private dropLook(): void {
-    void this.looking?.then((l) => l.dispose(), () => undefined); // one that never came was reported where it was awaited
+    void this.looking?.then((l) => l.dispose(), () => undefined).catch((e: unknown) => (this.strict ? reportError(e) : console.error(e))); // one that never came was reported where it was awaited
     this.looking = null;
     this.look = null;
+  }
+
+  /** One whose drawing has a fault stays a still, and the game goes on, as it does when a room fails (Dive.fail). The log gets the fault itself. */
+  private giveUp(key: string, fault: unknown): void {
+    broken.add(key);
+    console.error(fault);
   }
 
   /** The still is there and the page works, so a failure is told once and no more. */
@@ -286,7 +297,14 @@ export class LivePlate {
     if (steps) this.posed = this.seconds;
     if (steps || turns) {
       const began = performance.now();
-      look.draw(model, model.view.yaw - this.turned, this.pitch, this.posed, ctx); // the eye goes the other way round
+      try {
+        look.draw(model, model.view.yaw - this.turned, this.pitch, this.posed, ctx); // the eye goes the other way round
+      } catch (e) {
+        if (look.lost) return this.lose(); // no fault of the model's
+        if (this.strict) throw e;
+        this.giveUp(this.key!, e);
+        return this.stand(); // what draws them may have been left in any state: the next gets a new one
+      }
       if (steps) {
         const took = performance.now() - began, dear = Math.min(took, this.took); // the less of two, or something else that had the machine would count
         this.due = dear > CHEAP ? now + dear + (dear - CHEAP) * REST : now;
@@ -304,6 +322,12 @@ export class LivePlate {
   }
 
   private lose(): void {
+    this.stand();
+    this.say('the graphics card took its WebGL context back');
+  }
+
+  /** Back to the still, with nothing left of what was live. */
+  private stand(): void {
     this.rest();
     this.model = null;
     this.live = false;
@@ -311,7 +335,6 @@ export class LivePlate {
     this.canvas.hidden = true;
     if (this.still) this.still.hidden = false;
     this.dropLook();
-    this.say('the graphics card took its WebGL context back');
   }
 
   // ---- the hand

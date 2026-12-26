@@ -13,6 +13,7 @@ player-facing release notes, when they exist, live in `writing/`.
 - The finder stays away over Endless's finale and the loading screen. (patch)
 - Field Manual: on a phone on its side the letters down a drawer no longer lie over each other, and the finder's list has lost a stray shadow on computers. (patch)
 - A notice never covers Start or loses its Dismiss, however long it is: the one about Field Manual pages that no longer exist names three and counts the rest. (patch)
+- Field Manual: if one creature's 3D drawing fails, the game carries on with its flat picture instead of showing the error page. (patch)
 
 ## 0.39.0-alpha — 2026-12-26
 

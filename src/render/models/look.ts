@@ -85,6 +85,7 @@ export class ModelLook {
     // asked for here, because three.js would shout about a missing WebGL, which is no fault
     const context = canvas.getContext('webgl2', { alpha: true, antialias: false });
     if (!context) throw new Missing('models: no WebGL');
+    if (context.isContextLost()) throw new Missing('models: the browser gave a WebGL context that was lost already');
     this.gl = new WebGLRenderer({ canvas, context, alpha: true, antialias: false });
     this.gl.setClearColor(0, 0);
     this.pixels = canvas2d(w, h);

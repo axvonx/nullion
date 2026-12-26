@@ -198,6 +198,9 @@ It replaced the ring binder. Design and the owner's decisions: `docs/superpowers
 - **The still shows first,** and the live model takes its place at the same size, side and moment. No WebGL, or a file that doesn't arrive: the still
   stays and the page works. One plate (`src/ui/manual/live.ts`) serves the whole manual and asks for frames only while something moves.
   The model is built once the still has been painted, also when its pack is there already.
+- **A model with a fault** (its pack throws as it is loaded, built or drawn) stays a still in the shipped game: the log gets the fault itself, that one
+  isn't tried again before the page is loaded anew, and the others still come alive (owner, 2026-12-26; as a room does, `Dive.fail`). The debug build and
+  the tests fail loudly. A WebGL context that is lost already when the browser gives it counts as none.
 - **A model that is dear to draw** (more than 12 ms a step, by its own time) moves less often, so that the game keeps its frames; turned by hand it is still
   drawn every frame, at the moment it stands at (`LivePlate.frame`). Dear: the golem and the leshy, whose skin is meshed anew at every step.
 - **One that can never move** has `still` in `models.json` and asks for no frames. `reach.mjs` puts it there for a tick that looks at no time, clock or

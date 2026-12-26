@@ -377,6 +377,107 @@ describe('a model that is dear to draw', () => {
   });
 });
 
+/** Owner, 2026-12-26: if one creature's drawing fails, the game carries on with its flat picture. One that failed is not tried again: each case has a key of its own. */
+describe('a creature whose drawing fails', () => {
+  const fault = new TypeError('a bug in the drawing');
+  /** A plate as the shipped game has it, with a fault in one place for one key only. */
+  function shipped(where: 'load' | 'build' | 'draw', bad: string, strict = false) {
+    const looks: ReturnType<typeof fakeLook>[] = [], load = vi.fn(async (k: string, shown: Promise<void>) => {
+      if (k === bad && where === 'load') throw fault;
+      void shown;
+      if (k === bad && where === 'build') throw fault;
+      return { ...model(k as typeof A), key: k } as Model;
+    });
+    const look = () => {
+      const l = fakeLook(), draw = l.look.draw;
+      looks.push(l);
+      l.look.draw = (m, ...rest) => {
+        if (where === 'draw' && (m as Model & { key: string }).key === bad) throw fault;
+        draw(m, ...rest);
+      };
+      return Promise.resolve(l.as);
+    };
+    return { plate: new LivePlate({ load, look }, strict), load, looks };
+  }
+  const uncaught = () => {
+    const thrown = vi.fn();
+    vi.stubGlobal('reportError', thrown);
+    return thrown;
+  };
+
+  it.each([['load', 'blobfish-runtime'], ['build', 'blobfish-linker'], ['draw', 'golem-firmware']] as const)('keeps its still when it fails to %s, tells the log, and is not tried again; the others come alive', async (where, bad) => {
+    const error = vi.spyOn(console, 'error').mockImplementation(() => undefined), thrown = uncaught(), { plate, load } = shipped(where, bad), good = 'leshy-runtime';
+    for (let n = 0; n < 2; n++) {
+      plate.show(bad, 'it');
+      await heard();
+      expect(() => frame()).not.toThrow();
+      expect(plate.state).toBe('still');
+      expect([still(plate).hidden, canvas(plate).hidden]).toEqual([false, true]);
+      expect(frames.size).toBe(0);
+    }
+    expect(error.mock.calls).toEqual([[fault]]);
+    expect(load.mock.calls.filter(([k]) => k === bad)).toHaveLength(1);
+    expect(thrown).not.toHaveBeenCalled();
+
+    plate.show(good, 'another');
+    await heard();
+    frame();
+    expect(plate.state).toBe('live');
+    plate.dispose();
+    const { plate: next, load: again } = shipped(where, bad); // the manual closed and opened again
+    next.show(bad, 'it');
+    await heard();
+    expect(again).not.toHaveBeenCalled();
+    next.dispose();
+  });
+
+  it('goes back to the still when it fails in the middle of its motion', async () => {
+    const error = vi.spyOn(console, 'error').mockImplementation(() => undefined), { plate, looks } = shipped('draw', 'nobody');
+    plate.show('dormouse-kernel', 'it');
+    await heard();
+    frame();
+    expect(plate.state).toBe('live');
+    looks[0]!.look.draw = () => {
+      throw fault;
+    };
+    expect(() => frame()).not.toThrow();
+    expect([plate.state, still(plate).hidden, canvas(plate).hidden, frames.size]).toEqual(['still', false, true, 0]);
+    await heard();
+    expect(looks[0]!.look.dispose).toHaveBeenCalledOnce(); // whatever state it was left in
+    expect(error.mock.calls).toEqual([[fault]]);
+  });
+
+  it('blames no creature for a context that was taken in the middle of a drawing', async () => {
+    const error = vi.spyOn(console, 'error').mockImplementation(() => undefined), { plate, looks, load } = shipped('draw', 'nobody', true);
+    vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    plate.show('tortoise-firmware', 'it');
+    await heard();
+    frame();
+    looks[0]!.look.draw = () => {
+      looks[0]!.look.lost = true;
+      throw fault;
+    };
+    expect(() => frame()).not.toThrow();
+    expect([plate.state, error.mock.calls]).toEqual(['still', []]);
+    plate.show('tortoise-firmware', 'it');
+    await heard();
+    frame();
+    expect([plate.state, load.mock.calls.length]).toEqual(['live', 2]);
+  });
+
+  it('fails loudly in tests and in the debug build', async () => {
+    const error = vi.spyOn(console, 'error').mockImplementation(() => undefined), thrown = uncaught();
+    for (const where of ['load', 'build'] as const) shipped(where, 'heisenbug-runtime', true).plate.show('heisenbug-runtime', 'it');
+    await heard();
+    expect(thrown.mock.calls).toEqual([[fault], [fault]]);
+    const { plate } = shipped('draw', 'heisenbug-runtime', true);
+    plate.show('heisenbug-runtime', 'it');
+    await heard();
+    expect(() => frame()).toThrow(fault);
+    expect(error).not.toHaveBeenCalled();
+  });
+});
+
 describe('turning it by hand', () => {
   const turned = (drawn: { yaw: number }[]) => view.yaw - drawn.at(-1)!.yaw;
 
