@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- World: the rooms ahead are built in small steps, so the first question no longer stutters while they are made; 0.39.0 stopped a slow phone for up to a third of a second. (patch)
+
 ## 0.39.0-alpha — 2026-12-26
 
 - World: a dive through several layers plays the way down into every one of them, each at its own length and with its own sound, instead of only the last; the landing, the reveal and the intro's fall wait for it. Rarer answers fall for longer: up to 10 s in the daily and 25 s in Endless. (minor)

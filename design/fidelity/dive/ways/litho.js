@@ -20,15 +20,16 @@ const tex = () => (TX ??= {
 });
 // the jar's wall as seen from inside, one picture for the half ahead: dark glass, two tall streaks of a window, rings where the water stood, and the marks etched in it
 function wallTex(dx) {
-  const w = 768, h = 640, ONE = new Float32Array((w * h) / 4).fill(NaN), t = K.canvasTex(w, (X, Y) => { const at = (Y >> 1) * (w >> 1) + (X >> 1); return Number.isNaN(ONE[at]) ? (ONE[at] = shade(X & ~1, Y & ~1)) : ONE[at]; }, { h }); // reckoned once for every four points: it was most of the first picture's time
+  const w = 768, h = 640, ONE = new Float32Array((w * h) / 4).fill(NaN), t = K.canvasTex(w, (X, Y) => { const at = (Y >> 1) * (w >> 1) + (X >> 1); return Number.isNaN(ONE[at]) ? (ONE[at] = shade(X & ~1, Y & ~1)) : ONE[at]; }, { h, after: marks }); // reckoned once for every four points: it was most of the first picture's time
   function shade(x, y) { const u = x / w, v = y / h, e = Math.abs(u - 0.5) * 2; let q = 0.4 - 0.17 * v + 0.12 * e * e + (tnoise(x / 40, y / 70, 64) - 0.5) * 0.2 + (tnoise(x / 9, y / 90, 86) - 0.5) * 0.1;
     // the light of the surface plays on the glass, less the deeper
     const c = Math.abs(tnoise(x / 26 + 0.6 * tnoise(x / 11, y / 11, 70), y / 19, 64) - 0.5) + Math.abs(tnoise(x / 14, y / 12, 64) - 0.5) * 0.3; if (c < 0.045) q += 0.34 * (1 - v) ** 1.7;
     const bend = 0.006 * Math.sin(y / 60); for (const [a, b, s] of [[0.255, 0.283, 0.4], [0.29, 0.297, 0.26], [0.8, 0.845, 0.36]]) if (u + bend > a && u + bend < b && v > 0.05 && v < 0.94) q += s * (0.75 + 0.5 * tnoise(x / 6, y / 26, 128)) * (y % 170 < 5 ? 0.2 : 1);
     if (y % 64 < 2) q -= 0.08; return q; }
-  const g = t.image.getContext('2d'); g.fillStyle = '#fff'; for (let i = 0; i <= 22; i++) { const y = 14 + i * 28; g.globalAlpha = 0.95; g.fillRect(296 + dx - (i % 4 ? 16 : 34), y, i % 4 ? 16 : 34, 4); }
+  function marks(g) { g.fillStyle = '#fff'; for (let i = 0; i <= 22; i++) { const y = 14 + i * 28; g.globalAlpha = 0.95; g.fillRect(296 + dx - (i % 4 ? 16 : 34), y, i % 4 ? 16 : 34, 4); }
   for (let i = 0; i < 6; i++) { const m = TK.canvasOf(TK.lines([String(600 - i * 100)], { font: 'nullion' }, 1), { ink: '#ffffff', pad: 0 }); g.imageSmoothingEnabled = false; const q = 3; g.drawImage(m, 254 + dx - m.width * q, 16 + i * 112 - (m.height * q) / 2, m.width * q, m.height * q); }
-  g.globalAlpha = 1; t.wrapS = t.wrapT = THREE.ClampToEdgeWrapping; t.needsUpdate = true; return t;
+  g.globalAlpha = 1; }
+  t.wrapS = t.wrapT = THREE.ClampToEdgeWrapping; return t;
 }
 // a six-sided crystal along y: from -h/2 to h/2 with a point at the top, and one at the foot too if asked
 function prism(r, h, tip, both) { const P = [], U = [], at = (i, y, q) => [Math.cos((i / 6) * TAU) * r * q, y, Math.sin((i / 6) * TAU) * r * q], tri = (a, b, c, ua, ub, uc) => { P.push(...a, ...b, ...c); U.push(...ua, ...ub, ...uc); }; const lo = -h / 2, hi = h / 2;

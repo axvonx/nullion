@@ -102,6 +102,10 @@ P3.soloSeat = (vid, d) => {
 function built(scene, vid, layer, kit) {
   const ud = scene.userData;
   if (ud.p3 && ud.p3.vid === vid) return ud.p3;
+  return kit.K.inParts(scene, [vid], () => making(scene, vid, layer, kit)); // in the game a few props at a time (three/kit.js)
+}
+function* making(scene, vid, layer, kit) {
+  const ud = scene.userData;
   const { K, PAL, R } = kit, THREE = K.THREE, mats = new Map();
   const M = (name, o = {}) => {
     const key = name + JSON.stringify(o);
@@ -115,9 +119,10 @@ function built(scene, vid, layer, kit) {
     }
     return mats.get(key);
   };
-  const items = {}, make = (d) => { for (let k = 0; k < (d.count ?? 1); k++) {
+  const items = {}, inTurn = function* (d) { for (let k = 0; k < (d.count ?? 1); k++) {
     const got = d.build({ K, THREE, M, V: K.V, k }), obj = got?.isObject3D ? got : got?.obj;
     if (!obj?.isObject3D) throw new Error(`props: ${d.id}.build() returned no Object3D`);
+    yield;
     obj.traverse((m) => {
       if (!m.isMesh) return;
       if (!m.userData.noShadow) { m.castShadow = true; m.receiveShadow = true; }
@@ -129,13 +134,14 @@ function built(scene, vid, layer, kit) {
     });
     const pivot = new THREE.Group(); pivot.add(obj); pivot.visible = false; pivot.name = 'prop ' + d.id + (d.count ? ' ' + k : ''); scene.add(pivot);
     const move = pivot.updateMatrixWorld; pivot.updateMatrixWorld = function (force) { if (this.visible) move.call(this, force); }; // what is not out costs nothing
-    if (!d.size) { // the prop's own size (metres, w h d), measured once, unturned
+    if (!d.size) { yield; // the prop's own size (metres, w h d), measured once, unturned
       const b = boxOf(THREE, obj), s = b.getSize(new THREE.Vector3());
       d.size = [s.x, s.y, s.z];
     }
     (items[d.id] ??= { d, inst: [] }).inst.push({ pivot, tick: got?.isObject3D ? null : got.tick ?? null });
   } };
-  for (const d of P3.of(layer)) if (!(window.SP_GAME && d.guest)) make(d); // in the game the critters come after, a few at a time (P3.fetch)
+  for (const d of P3.of(layer)) if (!(window.SP_GAME && d.guest)) { yield* inTurn(d); yield; } // in the game the critters come after, a few at a time (P3.fetch)
+  const make = (d) => K.through(inTurn(d));
   ud.p3 = { vid, items, make, past: new Set() }; // past: the critters built once already (P3.fetch)
   return ud.p3;
 }
@@ -167,12 +173,15 @@ P3.aside = (layer, id, at, camera, THREE) => {
   const to = window.SP_GAME && !globalThis.SP_PHONE && !window.SP_ASIDE_OFF ? ASIDE[layer]?.[id] : null; if (!to) return null; const [dx, far] = [to].flat().concat(0); const view = P3.view(), p = new THREE.Vector3(at[0], at[1], -at[2]).applyMatrix4(camera.matrixWorldInverse), m = (dx * -p.z) / (camera.projectionMatrix.elements[0] * (view.w / 2)), e = camera.matrixWorld.elements, l = Math.hypot(e[0], e[2]);
   return [(m * e[0] + far * e[2]) / l, (m * e[2] - far * e[0]) / l]; // away from the eye, level: right turned a quarter
 };
+let LAST = null; // whom furnish placed last: [version, moment, camera, how many]
 P3.furnish = (vid, scene, camera, t, kit) => {
   if (kit.K.again?.()) return; // the scene only paints on its finished frame (three/kit.js shoot)
   const view = P3.view(); if (view.camera) camera = view.camera;
   const layer = vid.split('/')[0], seats = P3.seats[vid];
   if (!seats) throw new Error(`props: no seats for ${vid} (P3.seat in props3t/${layer}.js)`);
   const B = (P3.sets[layer] = built(scene, vid, layer, kit)); if (kit.K.upTo?.() === 'critters') return; if (window.SP_GAME) P3.fetch(layer, B);
+  // a picture that is being built is asked for again and again (three/kit.js, compile): everybody stands as they were placed the first time
+  const now = [vid, t, camera, Object.keys(B.items).length], same = kit.K.building?.() && LAST?.every((v, i) => v === now[i]); LAST = now; if (same) return;
   const THREE = kit.K.THREE, want = window.SP_PROP?.[layer] ?? '*';
   const show = {}; // prop id -> [seat, ...] (one per individual)
   const own = P3.choose?.({ vid, layer, items: B.items, seats, camera, t, K: kit.K, THREE, scene, kit }); // the layers page says who is out (props3t-critters.js)

@@ -14,8 +14,9 @@ const weld = (c) => { const by = new Map(); c.g.updateMatrixWorld(true); const M
 // ink(x, y) -> [r, g, b]; light(x, y) -> 0..1 of its own, whatever the stage's three lamps do; shade: [x0, x1, y0, y1, soft, strength]
 const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)), mul = (a, k) => [a[0] * k, a[1] * k, a[2] * k];
 const wall = (c, band, flat, [x0, x1, y0, y1], z, rects, ink, light, shade) => { const w = x1 - x0, h = y1 - y0, A = new Array(w * h), B = new Array(w * h);
-  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { const x = x0 + i + 0.5, y = y1 - j - 0.5; let s = 1; for (const [a, b, p, q, soft, k] of shade) { const d = Math.max(a - x, x - b, p - y, y - q, 0); if (d < soft) s *= 1 - k * (1 - d / soft); } const v = ink(x, y); A[j * w + i] = mul(v, s); B[j * w + i] = mul(v, s * Math.min(1, light(x, y))); }
-  const T = [A, B].map((L) => K.canvasTex(w, (i, j) => L[j * w + i], { h, colour: true })), m = K.mat(c.pal.band(band), '#ffffff', { map: T[0], flat, emissive: '#ffffff' }); m.emissiveMap = T[1];
+  // both pictures are painted when the textures are (canvasTex): each point is worked out once, by whichever asks first
+  const at = (i, j) => { const n = j * w + i; if (!A[n]) { const x = x0 + i + 0.5, y = y1 - j - 0.5; let s = 1; for (const [a, b, p, q, soft, k] of shade) { const d = Math.max(a - x, x - b, p - y, y - q, 0); if (d < soft) s *= 1 - k * (1 - d / soft); } const v = ink(x, y); A[n] = mul(v, s); B[n] = mul(v, s * Math.min(1, light(x, y))); } return n; };
+  const T = [A, B].map((L) => K.canvasTex(w, (i, j) => L[at(i, j)], { h, colour: true })), m = K.mat(c.pal.band(band), '#ffffff', { map: T[0], flat, emissive: '#ffffff' }); m.emissiveMap = T[1];
   const pos = [], uv = [], nor = []; for (const [a, b, p, q] of rects) for (const [x, y] of [[a, p], [b, p], [b, q], [a, p], [b, q], [a, q]]) { pos.push(x, y, -z); uv.push((x - x0) / w, (y - y0) / h); nor.push(0, 0, 1); }
   const G = new THREE.BufferGeometry(); for (const [k, a, n] of [['position', pos, 3], ['uv', uv, 2], ['normal', nor, 3]]) G.setAttribute(k, new THREE.Float32BufferAttribute(a, n)); const q = new THREE.Mesh(G, m); q.userData.live = true; c.g.add(q); return q; };
 let TX = null;

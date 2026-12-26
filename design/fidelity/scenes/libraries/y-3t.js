@@ -279,7 +279,7 @@ function world() {
 }
 const h01 = (x, y) => K.hash2(x, y);
 function dust(w, t) {
-  const air = L.airAt(t), m = new THREE.Matrix4(), e = m.elements, { C, u, R: BR } = BEAM; let n = 0;
+  const air = K.inParts(dust, [t], () => L.airTo(t)), m = new THREE.Matrix4(), e = m.elements, { C, u, R: BR } = BEAM; let n = 0;
   for (let k = 0; k < 900; k++) {
     const X = air.mx[k], Y = air.my[k], Z = G.zE - 0.05 - air.mz[k] * Math.min(3.8, G.zE - 0.6), p = [X - C[0], Y - C[1], Z - C[2]], a = p[0] * u[0] + p[1] * u[1] + p[2] * u[2]; if (a <= 0) continue;
     const dr = Math.hypot(p[0] - a * u[0], p[1] - a * u[1], p[2] - a * u[2]) / BR; if (dr >= 1) continue;

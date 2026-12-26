@@ -4,11 +4,13 @@
 //
 // A room's page holds one big module in which the parts every room shares (three.js, the kit, the page, the phone's
 // shots) stand between its own. Those are cut out, so a player downloads them once; src/render/world3d/room.ts joins the
-// pieces again in the same order. Comments and spacing go; no name and no expression changes.
+// pieces again in the same order. Comments and spacing go; no name and no expression changes, but the long functions that
+// build a room and the way into it are packed so that they can stop part of the way (steps.mjs).
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { minify } from 'vite';
+import { sceneInSteps, wayInSteps } from './steps.mjs';
 
 const W = '.lavish/fidelity', OUT = 'public/world', MANIFEST = 'src/render/world3d/rooms.json';
 const ROOMS = ['application', 'runtime', 'libraries', 'userspace', 'kernel', 'drivers', 'firmware', 'ring-1', 'ring-2', 'ring-3',
@@ -68,6 +70,18 @@ const base = pages.get(ROOMS[0])[0].text;
 for (const id of ROOMS) if (pages.get(id)[0].text !== base) fail(`${id}: its library bundle differs from the others'`);
 const lib = put('lib', 'js', await small('lib.js', base));
 
+/** A room's scenes stand in its page's first piece, each file marked with its name: those that build a three.js world, in steps. */
+const inSteps = (id, text) => {
+  let turned = 0;
+  const out = text.split(/(?=^\/\/ ==== )/m).map((file) => {
+    if (!/^\/\/ ==== scenes\/\S+3t\.js /.test(file)) return file;
+    const t = sceneInSteps(`${id}.js`, file);
+    if (t !== file) turned++;
+    return t;
+  });
+  if (!turned) fail(`${id}: none of its scenes builds a world that could be built in steps`);
+  return out.join('');
+};
 const ways = put('descents', 'js', await small('descents.js', read('dive/descents.js')));
 // the stills are stills.mjs's: kept as they are
 const stills = fs.existsSync(MANIFEST) ? (JSON.parse(fs.readFileSync(MANIFEST, 'utf8')).stills ?? {}) : {};
@@ -88,7 +102,7 @@ for (const [n, id] of ROOMS.entries()) {
       end = rest.indexOf('\nwindow.SP_MODE = ', at);
     }
     if (at < 0 || end < at || (f !== 'phone.js' && rest.indexOf(text, at + 1) >= 0)) fail(`${id}: ${f} is not in its page as it is on disk: rebuild the room`);
-    if (rest.slice(0, at).trim()) parts.push(put(`${id}-${parts.length}`, 'js', await small(`${id}.js`, rest.slice(0, at))));
+    if (rest.slice(0, at).trim()) parts.push(put(`${id}-${parts.length}`, 'js', await small(`${id}.js`, f === SHARED[0] ? inSteps(id, rest.slice(0, at)) : rest.slice(0, at))));
     parts.push(shared[f]);
     if (f === 'phone.js') { // the daily's phone shots are in it; Endless's rooms each have a file of their own after it
       const own = `props3t/${id}.phone.js`;
@@ -99,7 +113,7 @@ for (const [n, id] of ROOMS.entries()) {
   }
   if (rest.trim()) parts.push(put(`${id}-${parts.length}`, 'js', await small(`${id}-end.js`, rest)));
   const w = `dive/ways/${id}.js`;
-  manifest.rooms[id] = { ...saysOf(id), parts, way: fs.existsSync(path.join(W, w)) ? put(`way-${id}`, 'js', await small(w, read(w))) : null };
+  manifest.rooms[id] = { ...saysOf(id), parts, way: fs.existsSync(path.join(W, w)) ? put(`way-${id}`, 'js', await small(w, wayInSteps(w, read(w)))) : null };
 }
 
 // the page itself: its markup and style, with the room's name to fill in, and no reference pictures

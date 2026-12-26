@@ -77,11 +77,11 @@ function set(c) {
   const time = []; c.moving.push((s) => time.forEach((f) => f(s))); const eye = (f) => c.way.push(({ e }) => { if (high) f(EYE + e * k); });
   return { M, PH, U, T, mat, shader, add, box, lots, rods, tube, lampAt, lantern, iron, bolt, stone, bolts, edge, time, eye, W0 };
 }
-const way = (name, seconds, ease, build) => ({ name, seconds, ease, open: 0, get top() { return (TOP - eyeAt()) / k; }, build: (c) => build(set(c), c) });
 
 // ---- 2. clocks: all running, each at its own hour; as you come level with one it stops, at ten past ten ------------------------------
 const RUN = (rem) => (rem <= 0 ? 0 : (rem * rem) / (rem + 0.7)); // how far a clock still has to go, for an eye so far above its stopping place
-function clocks(s) {
+function clocks(c) {
+  const s = set(c);
   const { M, PH, mat, shader, add, box, lots, rods, lampAt, iron, bolt } = s, Z = 4.5, q = PH ? 0.62 : 1, XW = PH ? 3.4 : 5.9, Y0 = CROWN, dark = mat('wood', 0.2, 'wood', { gloss: 0.08 }), mid = mat('wood', 0.36, 'wood', { gloss: 0.1 }), brass = mat('steel', 0.5, 'iron', { gloss: 0.7 }), black = mat('iron', 0.12, 'none', { gloss: 0.5 });
   const paper = mat('stone', 0.3, 'paper'); for (const d of [-1, 1]) box(d < 0 ? -XW - 0.6 : XW, d < 0 ? -XW : XW + 0.6, Y0, TOP - 1.2, -0.5, Z, paper, 2.2);
   const SHELF = [33.4, 29.2, 23.1, 18.9, 13.4]; for (const y of SHELF) { box(-7, 7, y - 0.12, y, Z - 0.62, Z, mid); box(-7, 7, y - 0.26, y - 0.12, Z - 0.48, Z, dark); box(-7, 7, y - 0.62, y - 0.5, Z - 0.08, Z, mid); lots(new THREE.BoxGeometry(0.1, 0.34, 0.36), dark, 12, (o, i) => o.position.set((i - 5.5) * 1.1 + (i < 6 ? -0.05 : 0.05), y - 0.42, -Z + 0.2)); }
@@ -133,6 +133,6 @@ function clocks(s) {
 }
 
 SP_ADD('ring-2', { D, vx: 150, vy: 100, f: F, light: 0xffffff, soft: 0xffffff, bright: 0, haze: 0 }, {
-  clocks: way('Down the wall of clocks', 3.6, 0.6, clocks),
+  clocks: { name: 'Down the wall of clocks', seconds: 3.6, ease: 0.6, open: 0, get top() { return (TOP - eyeAt()) / k; }, build: clocks },
 });
 }

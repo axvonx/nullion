@@ -57,7 +57,8 @@ export type RoomWant = { [K in RoomReaction]?: boolean } & { done?: boolean };
 export interface Way { name: string; t: number }
 interface Painted { canvas: HTMLCanvasElement; fx: HTMLCanvasElement | null }
 /** A picture in the making (page.js): begun, then taken once the graphics chip has it. */
-interface Begun { ready(): boolean; finish(): Painted }
+/** A picture under way. `part` finishes some of it once it is ready, and says whether nothing long is left for `finish`. */
+interface Begun { ready(): boolean; part(): boolean; finish(): Painted }
 interface Out { k: string; px?: { x: number; y: number; w: number; h: number }; spot?: string; asleep?: boolean; ev?: string | null }
 export interface RoomWindow extends Window {
   SP_READY?: boolean;
@@ -200,7 +201,8 @@ export class Room {
   win: RoomWindow | undefined;
   private readonly el: HTMLIFrameElement;
   private drawnAt = -Infinity;
-  private begun: { job: Begun; top: number; pose: string; way: boolean; ms: number; w: number; h: number; hole: Room['hole'] } | undefined;
+  /** The picture being made, and where it goes; `ms`: what beginning it took, if it says how fast the machine is. */
+  private begun: { job: Begun; top: number; pose: string; way: boolean; ms?: number; w: number; h: number; hole: Room['hole']; into: HTMLCanvasElement } | undefined;
   private closed = false;
   private still = false;
   private readonly acts: Acts | undefined;
@@ -288,10 +290,9 @@ export class Room {
       if (this.closed) return;
     }
     win.P3FX.stop(this.id);
-    const { w, h } = size();
-    this.now(w, h, STILL, 0, this.pic);
-    this.picTop = 0;
-    this.picPose = poseKey(STILL);
+    await this.unhurried(size(), STILL, 0, undefined, this.pic);
+    if (this.closed) return;
+    if (this.failed) throw this.failed;
     this.drawnAt = now();
     this.enter();
     this.ready = true;
@@ -301,11 +302,14 @@ export class Room {
     for (const way of [undefined, ...ways]) {
       await quiet();
       if (this.closed) return;
-      await ahead(way ? 0 : h / 3, way);
+      await ahead(way ? 0 : size().h / 3, way);
       await quiet();
       if (this.closed) return;
       if (this.failed) throw this.failed;
-      this.rehearse(way ? 0 : Math.round(size().h / 3), way, size());
+      // one picture nobody sees: compiled is not yet drawn, and the first real one of a kind takes several times as long
+      await this.unhurried(size(), STILL, way ? 0 : Math.round(size().h / 3), way, document.createElement('canvas'));
+      if (this.closed) return;
+      if (this.failed) throw this.failed;
     }
     this.warm = true;
     if (this.acts) this.hooks.acts?.want([...win.SP_PLAYER.S.out.map((e) => e.k), ...Object.values(win.SP_PLAYER.S.props)]);
@@ -330,14 +334,32 @@ export class Room {
     this.acts.tick(now, live, () => coming(now, S.out, Object.values(S.props), round).filter((c) => on(c.key)), pan);
   }
 
-  /** Draw one picture nobody sees: compiled is not yet drawn, and the first real one of a kind takes several times as long. */
-  private rehearse(top: number, way: Way | undefined, { w, h }: { w: number; h: number }) {
-    this.settle(w, h);
+  /**
+   * A whole picture as `now` gives it, but in parts with the page's turn between them, each when nobody would feel it: drawing it
+   * and finishing it are the longest steps left of building a room. It waits its turn if the room is in view and has one under way.
+   */
+  private async unhurried({ w, h }: { w: number; h: number }, n: Nudge, top: number, way: Way | undefined, into: HTMLCanvasElement): Promise<void> {
+    const { quiet } = this.hooks;
+    await quiet();
+    while (this.begun && !this.closed && !this.failed) {
+      if (this.begun.job.ready()) this.settle(this.begun.w, this.begun.h);
+      else await wait(4);
+    }
+    if (this.closed || this.failed) return;
     this.way = way;
+    let mine: Begun;
     try {
-      this.now(w, h, STILL, top, document.createElement('canvas'));
+      mine = this.posed(h, n, top, () => this.layer.begin(this.kind, this.win!.performance.now() / 1000, w, h, this.opts()));
     } finally {
       this.way = undefined;
+    }
+    const b = (this.begun = { job: mine, top, pose: poseKey(n), way: way !== undefined, w, h, hole: this.win!.SP_HOLE, into });
+    // whoever wants the next picture may have finished it already (settle)
+    while (this.begun === b && !this.closed && !this.failed) {
+      if (mine.ready()) {
+        await quiet();
+        if (this.begun === b && !this.closed && !this.failed && mine.part()) this.settle(w, h);
+      } else await wait(4);
     }
   }
 
@@ -470,7 +492,7 @@ export class Room {
     }
     const way = !!this.way;
     const job = this.posed(h, n, top, () => layer.begin(this.kind, this.stoodAt, w, h, this.opts()));
-    this.begun = { job, top, pose, way, ms: clock() - t0, w, h, hole: this.win!.SP_HOLE };
+    this.begun = { job, top, pose, way, ms: clock() - t0, w, h, hole: this.win!.SP_HOLE, into: this.pic };
   }
 
   point(at: { key: string; logged: boolean } | undefined) {
@@ -520,6 +542,7 @@ export class Room {
     const t0 = performance.now();
     const r = b.job.finish();
     this.begun = undefined;
+    if (b.into !== this.pic) return this.take(r, b.w, b.h, b.into);
     if (b.w === w && b.h === h) {
       this.take(r, w, h, this.pic);
       this.picTop = b.top;
@@ -529,7 +552,7 @@ export class Room {
       if (b.way) this.gone = this.win!.SP_GONE ?? 0;
       this.look(w, h, b.top);
     }
-    this.weigh(b.ms + performance.now() - t0);
+    if (b.ms !== undefined) this.weigh(b.ms + performance.now() - t0);
   }
 
   /** What a picture takes: the middle one of the last nine, so one long first drawing doesn't count. */
@@ -566,6 +589,13 @@ export class Room {
   /** From which row on there is a floor picture for a view `w` x `h`; none: undefined. */
   belowFrom(w: number, h: number): number | undefined {
     return this.below && this.below.pic.width === w && this.below.pic.height === h ? this.below.top : undefined;
+  }
+
+  /** The same floor, got ready without hurry. */
+  async prepareBelow(w: number, h: number, top: number, n: Nudge): Promise<void> {
+    const pic = document.createElement('canvas');
+    await this.unhurried({ w, h }, n, top, undefined, pic);
+    if (!this.closed && !this.failed) this.below = { pic, top };
   }
 
   /** Get the floor under the bottom view ready. */

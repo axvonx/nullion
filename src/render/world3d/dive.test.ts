@@ -8,6 +8,7 @@ import type { Passage } from '../scene';
 import { CROSSINGS, crossingInto } from './crossings';
 import { Dive, pictureFor, poseOf } from './dive';
 import { moduleOf, PACKED } from './files';
+import { Room, STILL } from './room';
 import rooms from './rooms.json';
 
 const DAILY = layersFor('daily');
@@ -62,6 +63,22 @@ describe("a room's code", () => {
     const Async = (async () => {}).constructor as new (...a: string[]) => (...a: unknown[]) => Promise<void>;
     await new Async('window', 'log', body)(win, log);
     expect(log).toEqual(['a', 'rest', 'b', 'c', 'room', 'rest', 'd']);
+  });
+  it('builds the room turn after turn, each when nobody would feel it, and the last piece finds it whole', async () => {
+    const log: string[] = [];
+    let left = 3;
+    const win = {
+      SP_REST: async () => void log.push('rest'),
+      SP_BUILD_ALL: () => void log.push(`room ${win.SP_STEPS}`),
+      SP_STEPS: false,
+      SP_MORE: true,
+      SP_LAYERS: { x: { more: () => (log.push('more'), (win.SP_MORE = --left > 0)) } },
+    };
+    const body = moduleOf(['', 'const nextTask = async () => log.push("turn");', "log.push('d');"]).join('');
+    const Async = (async () => {}).constructor as new (...a: string[]) => (...a: unknown[]) => Promise<void>;
+    await new Async('window', 'log', body)(win, log);
+    const turn = ['turn', 'rest', 'more'];
+    expect(log).toEqual(['rest', 'room true', ...turn, ...turn, ...turn, 'rest', 'd']);
   });
 });
 
@@ -312,6 +329,90 @@ describe('what Race condition will need in the room below', () => {
     inside.falling = true;
     inside.act('race');
     expect(asked).toHaveLength(below.length * 2);
+  });
+});
+
+describe('building beside the game', () => {
+  const dive = () => new Dive({ mode: 'daily', day: 1, goal: () => 0, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} }) as unknown as { quiet(): Promise<void>; frameAt: number; worked: number; wentOn: number; movedAt: number };
+  it('takes a share of a frame that is full already, and all of one that has room', async () => {
+    const d = dive();
+    let frames = 0;
+    let clock = 1000;
+    let own = 40; // what the game's own picture takes: a slow phone's fills the frame
+    vi.spyOn(performance, 'now').mockImplementation(() => clock);
+    const frame = () => {
+      frames++;
+      d.frameAt = clock; // what draw() does
+      d.worked = 0;
+      clock += own;
+      d.wentOn = clock;
+    };
+    vi.stubGlobal('requestAnimationFrame', (f: () => void) => (frame(), queueMicrotask(f), 1));
+    /** How many steps of 5 ms fit before a frame is waited for. */
+    const steps = async () => {
+      for (let n = 0, was = frames; ; n++) {
+        await d.quiet();
+        if (frames > was) return n;
+        clock += 5;
+      }
+    };
+    try {
+      d.movedAt = -Infinity;
+      frame();
+      expect(await steps()).toBe(2); // 5 of the 8 ms are gone after the first
+      own = 2;
+      frame();
+      expect(await steps()).toBe(3);
+      // where the world is not drawn (the intro's black), every frame is building's alone
+      vi.stubGlobal('requestAnimationFrame', (f: () => void) => (frames++, queueMicrotask(f), 1));
+      clock += 100;
+      await steps();
+      expect(await steps()).toBe(4);
+    } finally {
+      vi.unstubAllGlobals();
+      vi.mocked(performance.now).mockRestore();
+    }
+  });
+
+  /** A room with a made-up picture: begun, ready after `later` looks, finished. */
+  function room(log: string[], later = 2) {
+    const r = new Room('application', 1, 'phone', { source: PACKED, quiet: async () => void log.push('rest') }) as unknown as {
+      win: unknown; ready: boolean; pic: HTMLCanvasElement; picTop: number;
+      posed(h: number, n: unknown, top: number, f: () => unknown): unknown;
+      opts(): object;
+      unhurried(size: { w: number; h: number }, n: typeof STILL, top: number, way: undefined, into: HTMLCanvasElement): Promise<void>;
+      draw(w: number, h: number, n: typeof STILL, top: number, now: number, hold: boolean, moving: boolean): void;
+    };
+    let n = 0;
+    r.opts = () => ({});
+    r.posed = (_h, _n, _top, f) => f();
+    const layer = {
+      paintPhone: () => ({ canvas: document.createElement('canvas'), fx: null }),
+      begin: () => {
+        const me = ++n;
+        let looks = 0;
+        log.push(`begin ${me}`);
+        let left = 2;
+        return { ready: () => ++looks > later, part: () => (log.push(`part ${me}`), --left === 0), finish: () => (log.push(`finish ${me}`), { canvas: document.createElement('canvas'), fx: null }) };
+      },
+    };
+    r.win = { performance, SP_HOLE: undefined, P3: { boxes: {} }, P3R: {}, SP_PLAYER: { S: { out: [] } }, SP_LAYERS: { application: layer } };
+    return r;
+  }
+  it('draws a new room and finishes its picture in steps', async () => {
+    const log: string[] = [];
+    await room(log).unhurried({ w: 8, h: 8 }, STILL, 0, undefined, document.createElement('canvas'));
+    expect(log).toEqual(['rest', 'begin 1', 'rest', 'part 1', 'rest', 'part 1', 'finish 1']);
+  });
+  it('waits for the picture on the screen, and finishes them in the order they were begun', async () => {
+    const log: string[] = [];
+    const r = room(log);
+    r.ready = true;
+    r.draw(8, 8, STILL, 0, 0, false, false); // the first at once, the next begun
+    r.draw(8, 8, STILL, 0, 5000, false, false);
+    await r.unhurried({ w: 8, h: 8 }, STILL, 3, undefined, document.createElement('canvas'));
+    expect(log).toEqual(['begin 1', 'rest', 'finish 1', 'begin 2', 'rest', 'part 2', 'rest', 'part 2', 'finish 2']);
+    expect(r.picTop).toBe(0); // the one nobody sees is not the room's
   });
 });
 

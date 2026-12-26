@@ -108,21 +108,51 @@ export function palette(bands, { mode = 'full' } = {}) {
 
 // ---- noisy canvas textures (64–128 px, nearest filtering, tile in world metres via worldUV) ------------------------------
 // fn(x, y) returns a grey value 0..1 (a multiplier for the material colour) or [r, g, b] 0..255.
-export function canvasTex(size, fn, { h = size, colour = false } = {}) {
+// In the game it is only asked for: its picture is painted a row at a time before the room is drawn (paintSome, which page.js's warm works off), and whatever is left
+// of it when somebody asks for the canvas, as the renderer does the first time something wears it. Painting them was most of the longest steps of building a room
+// (2026-12-26). fn may not lean on what changes after the call. after(g): what is drawn over it once it is painted.
+const UNPAINTED = new Map(); // canvas -> its rows still to come, in the order they were asked for
+export function canvasTex(size, fn, { h = size, colour = false, after = null } = {}) {
   const c = document.createElement('canvas'); c.width = size; c.height = h;
-  const g = c.getContext('2d'), img = g.createImageData(size, h);
-  for (let y = 0; y < h; y++) for (let x = 0; x < size; x++) {
-    const v = fn(x, y), p = (y * size + x) * 4;
-    if (typeof v === 'number') { const q = Math.max(0, Math.min(255, Math.round(v * 255))); img.data[p] = img.data[p + 1] = img.data[p + 2] = q; }
-    else { img.data[p] = v[0]; img.data[p + 1] = v[1]; img.data[p + 2] = v[2]; }
-    img.data[p + 3] = 255;
-  }
-  g.putImageData(img, 0, 0);
+  const rows = (function* () {
+    const g = c.getContext('2d'), img = g.createImageData(size, h);
+    for (let y = 0; y < h; y++, yield) for (let x = 0; x < size; x++) {
+      const v = fn(x, y), p = (y * size + x) * 4;
+      if (typeof v === 'number') { const q = Math.max(0, Math.min(255, Math.round(v * 255))); img.data[p] = img.data[p + 1] = img.data[p + 2] = q; }
+      else { img.data[p] = v[0]; img.data[p + 1] = v[1]; img.data[p + 2] = v[2]; }
+      img.data[p + 3] = 255;
+    }
+    g.putImageData(img, 0, 0); after?.(g);
+  })();
+  const whole = () => { while (!rows.next().done); UNPAINTED.delete(c); return c; };
   const t = new THREE.CanvasTexture(c);
+  if (globalThis.SP_GAME) { UNPAINTED.set(c, rows); Object.defineProperty(t.source, 'data', { get: whole }); } else whole(); // (a clone of the texture has the same source)
   t.wrapS = t.wrapT = THREE.RepeatWrapping; t.magFilter = THREE.NearestFilter; t.minFilter = THREE.NearestMipmapNearestFilter;
   t.colorSpace = THREE.SRGBColorSpace; t.generateMipmaps = true; t.userData.colour = colour;
   return t;
 }
+/** Paint what textures are still to be painted, for `ms`. Whether any is left. */
+export function paintSome(ms) { for (const end = performance.now() + ms; UNPAINTED.size; ) { const [c, rows] = UNPAINTED.entries().next().value; if (rows.next().done) UNPAINTED.delete(c); if (performance.now() >= end) break; } return UNPAINTED.size > 0; }
+// ---- a room built a little at a time --------------------------------------------------------------------------------------
+// In the game nothing may hold the page for long (page.js's warm; 2026-12-26: a room built during the first question stopped a phone for a third of a second). compile(draw, upTo, ms) builds for so many ms; false: it stopped part of the way. Then goOn(ms) builds on until it says true, and
+// compile is asked again. What may stop is a generator run by inParts; scripts/world3d/steps.mjs makes generators of the scenes' and the ways' long functions as they are packed.
+const LATER = new Error('three kit: more to build, but not now'), OPEN = new Map(); // whose -> { key, steps }: begun and not taken yet
+let UNTIL = Infinity, STOPPED = null;
+/** Take steps until the turn is over, at least one. Whether they are all done. */
+function run(o) { while (!o.done) { let q; try { q = o.steps.next(); } catch (e) { q = { done: true }; o.failed = e; } if (q.done) { o.done = true; o.value = q.value; } else if (performance.now() >= UNTIL) return false; } return true; } // (what fails is thrown to whoever asks for it)
+const turn = (ms, f) => { if (UNTIL !== Infinity) throw new Error('three kit: a turn inside a turn'); UNTIL = performance.now() + ms; try { return f(); } finally { UNTIL = Infinity; } };
+/** What steps() (a generator) returns. While a room is being built it may stop part of the way (compile catches that); asked again for the same picture (the first argument says which: a shot, a name), it goes on.
+ * `who` has one under way at a time. */
+export function inParts(who, [of], steps) {
+  const key = JSON.stringify(of); let o = OPEN.get(who); if (o && o.key !== key) throw new Error(`three kit: asked for ${key} while ${o.key} is half built`);
+  if (!o) OPEN.set(who, (o = { key, steps: steps(), done: false }));
+  if (!run(o)) { STOPPED = o; throw LATER; }
+  OPEN.delete(who); if (o.failed) throw o.failed; return o.value;
+}
+/** The same steps, all at once. */
+export function through(steps) { for (;;) { const q = steps.next(); if (q.done) return q.value; } }
+/** Build on where compile stopped. Whether that part is done (then ask compile again). */
+export function goOn(ms) { if (!STOPPED) throw new Error('three kit: nothing was stopped'); if (turn(ms, () => run(STOPPED))) STOPPED = null; return !STOPPED; }
 const fr = (v) => v - Math.floor(v);
 export const tex = {
   // setts in staggered courses: per-stone tone, dark joints, a lit upper edge, specks
@@ -668,7 +698,7 @@ export function frame(scene, camera, img, o) {
   }
   const only = !!globalThis.SP_MASK_ONLY && !o.mask; // a check that only asks where things are (blinkcheck.mjs): no colour, no light, no shadow
   // compile: nothing is drawn, only the shaders this picture will need are handed to the driver (shoot's 'compile')
-  const paint = SHOT?.compile ? (sc, cam) => { r.compile({ traverse: (f) => (sc === scene ? meshes : sc.children).forEach(f), traverseVisible() {} }, cam, sc); } : (sc, cam) => r.render(sc, cam);
+  const paint = SHOT?.compile ? (sc, cam) => { SHOT.passes.push(passOf(S.r, sc, cam, sc === scene ? meshes : null)); } : (sc, cam) => r.render(sc, cam);
     if (!only) { r.shadowMap.needsUpdate = !!SHOT?.compile || shadowsDue(scene, meshes);
   r.setRenderTarget(S.rtColor); r.setClearColor(0x000000, 1); paint(scene, camera); }
   const bandOf = (x) => { const b = x.userData.band; if (b === undefined) throw new Error('three kit: a material without a band'); return b + (x.userData.prop ? (x.userData.own ? 192 : x.userData.critter ? 128 : 64) : 0); };
@@ -720,10 +750,44 @@ function unpackInto(P, buf) {
   const { gl } = P; gl.bindBuffer(gl.PIXEL_PACK_BUFFER, P.b); gl.getBufferSubData(gl.PIXEL_PACK_BUFFER, 0, buf); gl.bindBuffer(gl.PIXEL_PACK_BUFFER, null); gl.deleteSync(P.fence); P.fence = null;
   if (PACKS.length < 3) PACKS.push(P); else gl.deleteBuffer(P.b);
 }
-/** Hand a picture's shaders to the driver without drawing it: draw() is run, and frame() only compiles. The driver works beside the page where it can (KHR_parallel_shader_compile);
- * compiled() says when all are done. Then settle() takes one shader's list of inputs in, which is quick once it is done (false: nothing left): a picture drawn after that compiles nothing on the page's own time. */
-/** upTo: do only the building before it, for a task of its own: 'critters' (the world and its props), 'way' (and today's critters), 'shaders' (and what a way down stands in the scene). */
-export function compile(draw, upTo = null) { if (SHOT) throw new Error('three kit: a picture inside a picture'); SHOT = { compile: true, upTo, jobs: [] }; try { draw(); } finally { SHOT = null; } }
+/** Build what a picture needs without drawing it: draw() is run, and frame() only notes what it would have drawn, pass by pass. ready(ms) then hands the shaders to the driver, which works beside the page where it can
+ * (KHR_parallel_shader_compile); compiled() says when all are done, and settle() takes one shader's list of inputs in, which is quick once it is done (false: nothing left). Then first(ms) draws everything once.
+ * upTo: do only the building before it, for a task of its own: 'critters' (the world and its props), 'way' (and today's critters), 'shaders' (and what a way down stands in the scene).
+ * ms: how long it may take (inParts, above). Whether it is done. */
+let PASSES = null;
+export function compile(draw, upTo = null, ms = Infinity) {
+  if (SHOT) throw new Error('three kit: a picture inside a picture'); const shot = (SHOT = { compile: true, upTo, jobs: [], passes: [] });
+  try { return turn(ms, () => { draw(); if (!upTo) { PASSES = shot.passes; WORK = null; } return true; }); } catch (e) { if (e !== LATER) throw e; return false; } finally { SHOT = null; }
+}
+/** One pass as frame() was about to draw it: what is in it, each with the material it has now, the lens and the frame it goes to. */
+function passOf(r, sc, cam, meshes) {
+  if (!meshes) { meshes = []; sc.traverse((m) => { if (m.isMesh) meshes.push(m); }); }
+  const c = cam.clone(); c.matrixAutoUpdate = c.matrixWorldAutoUpdate = false; c.matrixWorld.copy(cam.matrixWorld); c.matrixWorldInverse.copy(cam.matrixWorldInverse);
+  return { r, sc, cam: c, fog: sc.fog, into: r.getRenderTarget(), list: meshes.map((m) => [m, m.material]) };
+}
+/** All of these passes, `few` things at a time: f(pass, meshes) with their materials on. Between two steps the scene is as it was found. */
+function* piecemeal(few, f) {
+  for (const p of PASSES) for (let i = 0; i < p.list.length; i += few) {
+    const some = p.list.slice(i, i + few), was = some.map(([m]) => m.material), { fog } = p.sc, into = p.r.getRenderTarget();
+    for (const [m, x] of some) m.material = x; p.sc.fog = p.fog; p.r.setRenderTarget(p.into);
+    try { f(p, some.map(([m]) => m)); } finally { some.forEach(([m], k) => { m.material = was[k]; }); p.sc.fog = fog; p.r.setRenderTarget(into); }
+    yield;
+  }
+}
+let WORK = null;
+const work = (steps, ms) => { WORK ??= { steps: steps(), done: false }; if (!turn(ms, () => run(WORK))) return false; const { failed } = WORK; WORK = null; if (failed) throw failed; return true; };
+export const ready = (ms) => work(() => piecemeal(4, (p, some) => {
+  if (!p.lights) { p.lights = []; p.sc.traverseVisible((o) => { if (o.isLight) p.lights.push(o); }); }
+  p.sc.traverseVisible = (f) => p.lights.forEach(f); // the driver asks the scene for its lights each time, and for nothing else
+  try { p.r.compile({ traverse: (f) => some.forEach(f), traverseVisible() {} }, p.cam, p.sc); } finally { delete p.sc.traverseVisible; }
+}), ms);
+/** Draw it for real, a few things at a time and into frames nobody sees: the first time, a thing's points and textures go to the graphics chip, and its picture takes several times as long. */
+export const first = (ms) => work(() => piecemeal(5, (p, some) => {
+  const { r, sc, cam, list } = p, moves = sc.matrixWorldAutoUpdate, was = list.map(([m]) => m.layers.mask), on = new Set(some); for (const [m] of list) if (!on.has(m)) m.layers.mask = 0;
+  CAST.delete(sc); r.shadowMap.needsUpdate = true; // the shadows are of these few: the next picture draws them again
+  sc.matrixWorldAutoUpdate = moves && !p.placed; p.placed = true; // everything is where it was a moment ago
+  try { r.render(sc, cam); } finally { sc.matrixWorldAutoUpdate = moves; list.forEach(([m], i) => { m.layers.mask = was[i]; }); }
+}), ms) && !(PASSES = null);
 const SEEN = new WeakSet();
 export const compiled = () => stage().r.info.programs.every((p) => p.isReady());
 export function settle() { const p = stage().r.info.programs.find((q) => !SEEN.has(q)); if (!p) return false; SEEN.add(p); p.getUniforms(); p.getAttributes(); return true; }
@@ -746,6 +810,8 @@ export function shoot(draw, later = false) {
 export const again = () => !!SHOT?.again;
 /** What a picture that is only being built stops before (compile's upTo), or null. */
 export const upTo = () => SHOT?.upTo ?? null;
+/** Whether this picture is only being built (compile). */
+export const building = () => !!SHOT?.compile;
 const PROPOF = Uint8Array.from({ length: 256 }, (_, a) => (a >= 128 ? 2 : a >= 64 ? 1 : 0)), FXOF = Uint8Array.from({ length: 256 }, (_, a) => (a & 32 ? (a >= 64 ? 1 : 2) : 0)); // 1 a prop, 2 a critter; fx: 1 a marked prop, 2 an indicator
 // the drawn pixels of a job, turned the right way up: lastHi(), the masks, and (img given) the game-size frame
 function complete(job, img) {

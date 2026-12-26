@@ -132,14 +132,16 @@ class Air {
 // The air at time t: same t, same picture. Snapshots every 10 s let a step back (a thumbnail drawn at t = 0 while the
 // page runs) resume from the nearest earlier state instead of the start.
 const SIM = { cur: null, snaps: new Map() };
-function airAt(t) {
+function airAt(t) { const s = airTo(t); for (;;) { const q = s.next(); if (q.done) return q.value; } }
+/** The same, a few steps at a time (three/kit.js, inParts). */
+function* airTo(t) {
   const target = Math.max(0, Math.round((t + WARM) / STEP));
   if (!SIM.cur || SIM.cur.n > target) {
     let best = -1; for (const k of SIM.snaps.keys()) if (k <= target && k > best) best = k;
     SIM.cur = best >= 0 ? SIM.snaps.get(best).clone() : new Air();
   }
   const a = SIM.cur;
-  while (a.n < target) { a.step(); if (a.n % SNAP_EVERY === 0 && !SIM.snaps.has(a.n) && SIM.snaps.size < 400) SIM.snaps.set(a.n, a.clone()); }
+  while (a.n < target) { a.step(); if (a.n % SNAP_EVERY === 0 && !SIM.snaps.has(a.n) && SIM.snaps.size < 400) SIM.snaps.set(a.n, a.clone()); yield; }
   return a;
 }
 
@@ -236,5 +238,5 @@ SCENES['libraries/a2'] = {
     motes(g, flags, ex.G, ex.B, airAt(t), ex.Zb, ex.img);
   },
 };
-SCENES['libraries/a2'].lib = { ...L, beamOf, sunAt, beamLight, airAt, Air };
+SCENES['libraries/a2'].lib = { ...L, beamOf, sunAt, beamLight, airAt, airTo, Air };
 }

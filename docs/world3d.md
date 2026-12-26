@@ -23,7 +23,13 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
   whenever a fall passes a room that isn't built. The 2D world never shows in the daily.
 - **Which rooms stand:** the one you're in and those ahead: every room the rarest answer could pass from here (`reach`), at least 3 on wide
   screens and 2 on phones. At most 5 stand on wide screens and 4 on phones, on a computer up to 7 where an answer of Endless goes that far (`MOST_AHEAD`); built one at a time, and a long step waits until nobody types, no reaction or fall plays and the reveal has had 1.5 s to open (`quiet`, `LANDED_MS`; the finer steps inside the page ask it too,
-  `SP_REST`; a room's file leaves its long sums in `SP_AHEAD`, as generators, and they are worked off 6 ms at a time before it is built). In a phone's fall the flat critters (`SP_HOLD`) and the shadows stand still (`heldIn`; the shadows not on a one-off way down). A room that is not there yet when a dive sets off is passed by the usual fall, over its still; the other rooms keep their one-offs.
+  `SP_REST`; a room's file leaves its long sums in `SP_AHEAD`, as generators, and they are worked off 6 ms at a time before it is built; how the rest is cut up: next point). In a phone's fall the flat critters (`SP_HOLD`) and the shadows stand still (`heldIn`; the shadows not on a one-off way down). A room that is not there yet when a dive sets off is passed by the usual fall, over its still; the other rooms keep their one-offs.
+- **Building in steps:** a room is built while the player reads and thinks, so nothing in it may hold the page for long. Its long functions
+  (`world` and what it calls, a way down's `build`) are packed as generators that stop between their statements (`scripts/world3d/steps.mjs`) and run
+  4 ms at a time (`T3.inParts`, `STEP` in `page.js`); so do the props (one each), the painted textures (canvasTex in the kit, a row each), the shaders and the first drawing of
+  everything (`T3.ready`, `T3.first`), and a new room's first pictures are drawn in one step and finished in a few more (`Room.unhurried`). Once a frame has taken 16 ms, of which building at least 8, the next
+  step waits for the frame after it (`Dive.quiet`), so on a slow phone a frame is the game's own work and a step or two, and a room takes longer to stand than it did in one go. Before that (0.39.0) Userspace's way down
+  held a phone for a third of a second in the first question.
 - **Machines that can't:** no hardware WebGL 2, two rooms that fail, or a middle picture over 100 ms: stills only. For a slow
   machine that is remembered for 7 days (`world.still`) or until the game's next version, then tried again.
 - **Sinking within a room (owner, 2026-12-25):** one arrives at the approved picture, and each frame of depth drops the
@@ -96,6 +102,9 @@ The workshop is `.lavish/fidelity/` (not in git; tracked copy in `design/fidelit
 1. `node scripts/world3d/pack.mjs`: every page into `public/world/`, shared code once, names by content, and `rooms.json`.
 2. `scripts/world3d/stills.mjs <id>` (its header says how), if the room's look changed.
 3. Commit `public/world/` and `rooms.json` together; `dive.test.ts` fails if a file is missing.
+
+What a scene or a way must keep to for its steps: its long functions use neither `this` nor `arguments` (packing fails otherwise), and what a canvasTex painter
+reads may not change after the call (it is painted later). A way's `build` finds the upright picture's camera (SP_PHONE) as it was when the way was asked for. A new long sum elsewhere: `K.inParts`.
 
 `?world=3d&from=workshop` shows the pages as they are, before packing (`docs/debug.md`).
 

@@ -137,6 +137,15 @@ const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k)
 
 /** How long after a landing no room is built: the reveal opens then, and half its frames were lost to it on a phone (2026-12-25). */
 const LANDED_MS = 1500;
+/** What a frame may take, and what building a room may take of a frame that is over that already, before the next step waits for the one after it. */
+const FRAME_MS = 16;
+const SHARE_MS = 8;
+/** The next frame, or 100 ms: a page that just went out of sight has no frames. */
+const nextFrame = () =>
+  new Promise<void>((done) => {
+    requestAnimationFrame(() => setTimeout(done, 0)); // once it is on its way to the screen
+    setTimeout(done, 100);
+  });
 
 /** One layer's place in the stack: its still picture, and its living room when it stands. */
 class Place {
@@ -243,6 +252,10 @@ export class Dive implements Backdrop {
   /** The row of the tall room at the picture's top, as last painted. */
   private topShown = 0;
   private busy = false;
+  /** When the last picture was begun, how long building has worked since, and from when its step is counted. */
+  private frameAt = 0;
+  private worked = 0;
+  private wentOn = 0;
   /** The camera is on its way. */
   private falling = false;
   /** A reaction or a dive is playing, or the camera is on its way: rooms wait with their long steps until it is over, and the reveal has opened. */
@@ -369,8 +382,7 @@ export class Dive implements Backdrop {
   /** The same floor of a room that has just been built: a long dive leaves it again without a rest in it. */
   private async floorOf(room: Room) {
     if (!room.warm || room.id === this.stack.at(-1)!.id) return;
-    await this.quiet();
-    if (room.warm && !room.failed) room.drawBelow(this.wide, this.high, this.under(), poseOf(room.id, 1));
+    await room.prepareBelow(this.wide, this.high, this.under(), poseOf(room.id, 1));
   }
 
   /** The row a room's floor picture begins at, under its bottom view. */
@@ -425,8 +437,17 @@ export class Dive implements Backdrop {
 
   /** A moment when a long step is not seen: nobody types and nothing plays. */
   private async quiet() {
+    this.worked += performance.now() - this.wentOn; // since the last one was let go: a wait in between counts too, which only makes it wait for a frame
     await this.opts.quiet();
     while (!this.settled && !this.off) await new Promise((r) => setTimeout(r, 60));
+    // Some steps a frame at least, more only while the frame has room: a row of short steps would hold it up as one long one does.
+    if (this.worked >= SHARE_MS && performance.now() - this.frameAt > FRAME_MS && !document.hidden) {
+      const { frameAt } = this;
+      await nextFrame();
+      if (this.frameAt === frameAt) this.frameAt = performance.now(); // the world was not drawn: the frame is all ours
+      this.worked = 0;
+    }
+    this.wentOn = performance.now();
   }
 
   /** A room could not be built, or its graphics went: its still stays, and after a few the stills are all there is. */
@@ -549,6 +570,8 @@ export class Dive implements Backdrop {
 
   draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; shift?: number }): boolean {
     if (f.mode !== this.opts.mode) return false;
+    this.frameAt = performance.now();
+    this.worked = 0;
     const pic = pictureFor(f.W, f.H, this.framing === 'phone' && this.wide === f.W ? this.high : 0);
     if (pic.framing !== this.framing) {
       this.clear();
@@ -560,6 +583,7 @@ export class Dive implements Backdrop {
     this.sliding = (f.shift ?? 0) !== this.shift;
     this.shift = f.shift ?? 0;
     this.paint(ctx, f, pic);
+    this.wentOn = performance.now(); // the picture's own time is not building's
     this.moving = this.falling || f.busy === true || this.shift !== 0 || this.woken !== undefined;
     for (const room of this.rooms.values()) room.sounds(room === this.facing && !this.moving && !f.frozen, f.reduced);
     if (this.moving) this.movedAt = performance.now();

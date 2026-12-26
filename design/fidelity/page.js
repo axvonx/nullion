@@ -265,8 +265,8 @@ function makeRenderer(id) {
     },
     /** The props page's scene at a finer size (T3's scale or SP_PHONE, set by the caller), without the game-size frame: nothing drawn in the engine is seen under it.
      * later: do not wait for the graphics chip. Returns { ready(), finish() -> T3.lastHi() }, its `lo` and `md` set when the scene painted on its frame afterwards. */
-    /** Build what this picture needs and hand its shaders to the driver; nothing is drawn. */
-    prime(P, t, upTo) { tune(); RID = RC.ids; const fl = STAGE.p3.flags, ex = sc.render(F, fl, P, t); T3.compile(() => sc.postSnap.call(sc, { width: W, height: H, data: new Uint8ClampedArray(W * H * 4) }, fl, P, t, ex, sc), upTo); },
+    /** Build what this picture needs, for `ms`: whether it is done (T3.compile); nothing is drawn. */
+    prime(P, t, upTo, ms) { tune(); RID = RC.ids; const fl = STAGE.p3.flags, ex = sc.render(F, fl, P, t); return T3.compile(() => sc.postSnap.call(sc, { width: W, height: H, data: new Uint8ClampedArray(W * H * 4) }, fl, P, t, ex, sc), upTo, ms); },
     fine(P, t, later, mats) {
       tune();
       if (!id.endsWith('3t') || sc.post) throw new Error(`${id}: a finer frame is for a three.js scene`);
@@ -296,6 +296,10 @@ function makeRenderer(id) {
   };
 }
 
+/** The page's turn between two steps: whatever waits (a frame, a key) goes first. Not a timer, which after a few in a row waits 4 ms each time. */
+const TASKS = new MessageChannel(), WAITING = []; TASKS.port1.onmessage = () => WAITING.shift()();
+const nextTask = () => new Promise((k) => { WAITING.push(k); TASKS.port2.postMessage(0); });
+const STEP = 4; // ms: how long building a room may hold the game's page before others have their turn
 function layerSection(host, layer, ids) {
   const A = ASSET(layer + '/');
   const sec = document.createElement('section'); sec.className = 'sp'; sec.id = 'sp-' + layer; host.append(sec);
@@ -472,6 +476,9 @@ function layerSection(host, layer, ids) {
       <details class="sources"><summary>Image sources (${refs.length})</summary><div class="refs">${refHtml}</div></details><h4>What was taken from the references</h4><ul class="takes">${list}</ul>
       <details><summary>What each take saw, carried over, and how it landed</summary><table class="takes-full"><tr><th>take</th><th>seen</th><th>carried over</th><th>landed</th></tr>${rows}</table></details>`;
   }
+  /** The game: build the room and its props, all at once, or (SP_STEPS) as much as a turn has time for; SP_MORE says that some is left, and it is asked for again. */
+  let stopped = false;
+  function more() { const ms = window.SP_STEPS ? STEP : Infinity; if (!stopped || T3.goOn(ms)) stopped = !R[st.id].prime(R[st.id].sc.thumbs[st.shot], st.t ?? 0, 'critters', ms); window.SP_MORE = stopped; }
   // save: a selection by the owner (a click) is kept as theirs; a rebuild that restores what was showing is not
   function show(change, save = true) {
     const prevId = st.id; Object.assign(st, change);
@@ -481,7 +488,7 @@ function layerSection(host, layer, ids) {
     for (const b of sec.querySelectorAll('.stages button')) b.classList.toggle('on', b.dataset.stage === st.stage);
     if (prevId !== st.id || !sec.querySelector('.shot')) { renderShots(); renderAbout(); if (prevId !== st.id) renderGrade(); }
     else for (const [k, f] of [...sec.querySelectorAll('.shot')].entries()) f.classList.toggle('on', k === st.shot);
-    if (window.SP_GAME) return R[st.id].prime(R[st.id].sc.thumbs[st.shot], st.t ?? 0, 'critters'); // the room and its props are built (who is out today is worked out from their sizes); warm() does the rest, a step at a time
+    if (window.SP_GAME) return more(); // the room and its props are built (who is out today is worked out from their sizes); warm() does the rest, a step at a time
     return paint(st.t ?? 0);
   }
   // the layer's grade for the in-game passes: a preset with sliders, effects each with an on switch and sliders (warps
@@ -782,12 +789,17 @@ function layerSection(host, layer, ids) {
    * rendered at that size, then graded, lit up and outlined there. Returns { canvas, fx (a canvas to lay over it, or null) }. */
   const paintHi = (t, w, o) => (w <= W ? smallHi(t) : hiJob(t, w, o, false).finish());
   function smallHi(t) { if (st.stage !== 'p3') throw new Error(`${st.id}: fullscreen draws the props page only`); paint(t); return { canvas: cv, fx: fxv }; }
+  /** A picture under way whose finish may be done in parts: part() does one and says whether nothing is left but finish(), which does what is left and gives the picture. */
+  function byParts(ready, finishing) {
+    const g = finishing(); let done = null; const part = () => { if (!done) { const q = g.next(); if (q.done) done = q; } return done !== null; };
+    return { ready, part, finish() { while (!part()); return done.value; } };
+  }
   function hiJob(t, w, o, later) {
     if (st.stage !== 'p3') throw new Error(`${st.id}: fullscreen draws the props page only`);
     const r = R[st.id], shot = st.shot, G0 = gradeFor(layer, st.id), G = { ...G0, adj: { ...G0.adj, dim: 0 } }, v = visFor(layer), rim = rimFor(layer), mats = Object.values(G.fx).some((f) => f.region?.mode === 'mat');
     const chip = chipFinish(r, 'hiPal', G, v, rim, o.outline, w, pxHeight(w), w / W, W, H, later); let job; T3.setScale(w / W); T3.setFinish(chip); try { job = r.fine(r.sc.thumbs[shot], t, later, mats && !chip); } finally { T3.setScale(1); T3.setFinish(null); }
     const moment = P3FX.now(layer), gone = window.SP_GONE;
-    return { ready: job.ready, finish() {
+    return byParts(job.ready, function* () {
       const hi = job.finish(); if (!hi || hi.w !== w) throw new Error(`${st.id}: asked for a ${w}-wide frame, got ${hi?.w}`);
       const { h } = hi, d = hi.data; if (hi.final) return chipDone(r, 'hi', hi, v, moment, gone);
       if (hi.md) { // what the scene painted over the game-size frame after the render, added to the finer one, smoothed
@@ -795,7 +807,7 @@ function layerSection(host, layer, ids) {
         for (let i = 0; i < W * H; i++) for (let c = 0; c < 3; c++) { const q = md[i * 4 + c] - lo[i * 4 + c]; if (q) { dl[i * 3 + c] = q; any = true; } }
         if (any) addSmooth(d, w, h, dl, 1);
       }
-      visPreData(d, w * h, hi.prop, v);
+      visPreData(d, w * h, hi.prop, v); yield;
       if (r.hiW !== w) { r.hiW = w; r.hiPal = null; }
       if (hi.md) r.paints = true; // a scene that paints on its finished frame: the finish stays here
       if (!gradePlain(G)) { // all colours drawn so far at this size, for the grade to snap back to (a new list only when the size is new, so its lookup is kept)
@@ -803,10 +815,10 @@ function layerSection(host, layer, ids) {
         if (mat) { ramp = new Int16Array(w * h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) ramp[y * w + x] = mat.ramp[Math.floor((y * H) / h) * W + Math.floor((x * W) / w)]; }
         gradeSize(w, h); try { gradeData(d, G, { t, mask: null, palette: colours.arr, colours, mat: mat && { ramp, names: mat.names } }); } finally { gradeSize(W, H); }
       }
-      if (hi.prop) visPostHi(d, w, h, hi.prop, v, o.outline, rim, hi.fx);
+      yield; if (hi.prop) visPostHi(d, w, h, hi.prop, v, o.outline, rim, hi.fx); yield;
       const c = put(r, 'hiCv', d, w, h); P3FX.post(layer, c, hi.fx, moment); if (gone !== undefined) window.SP_GONE = gone;
       return { canvas: c, fx: null };
-    } };
+    });
   }
   /** The upright phone's shot (phone.js): the same room and day at the same moment through a camera of its own, w x h drawn pixels.
    * Returns { canvas, fx } like paintHi. o: { outline, view } (view: another shot than the layer's own, to try one). */
@@ -816,42 +828,49 @@ function layerSection(host, layer, ids) {
     const r = R[st.id], shot = window.P3PHONE.shot(layer, w, h, o.view), G0 = gradeFor(layer, st.id), G = { ...G0, adj: { ...G0.adj, dim: 0 } }, v = visFor(layer), rim = rimFor(layer);
     const chip = chipFinish(r, 'phPal', G, v, rim, o.outline ?? 1, w, h, shot.grain, Math.round(w / shot.grain), Math.round(h / shot.grain), later); let job; window.SP_PHONE = shot; T3.setFinish(chip); try { job = r.fine(r.sc.thumbs[st.shot], t, later, false); } finally { window.SP_PHONE = undefined; T3.setFinish(null); }
     const moment = P3FX.now(layer), gone = window.SP_GONE;
-    return { ready: job.ready, finish() {
+    return byParts(job.ready, function* () {
       const hi = job.finish(); if (!hi || hi.w !== w || hi.h !== h) throw new Error(`${st.id}: asked for ${w}x${h}, got ${hi?.w}x${hi?.h}`);
-      if (hi.final) { r.phHi = hi; return chipDone(r, 'ph', hi, v, moment, gone, shot); } const d = hi.data; visPreData(d, w * h, hi.prop, v);
+      if (hi.final) { r.phHi = hi; return chipDone(r, 'ph', hi, v, moment, gone, shot); } const d = hi.data; visPreData(d, w * h, hi.prop, v); yield;
       if (!gradePlain(G)) { if (r.phPal?.w !== w) r.phPal = null; const colours = number((r.phPal ??= newColours()), d); colours.w = w; gradeSize(w, h, shot.grain); try { gradeData(d, G, { t, mask: null, palette: colours.arr, colours, mat: Object.values(G.fx).some((f) => f.region?.mode === 'mat') ? { ramp: hi.band, names: hi.bands } : null }); } finally { gradeSize(W, H); } } // as the wide one
-      if (hi.prop) visPostHi(d, w, h, hi.prop, v, o.outline ?? 1, rim, hi.fx, Math.round(w / shot.grain), Math.round(h / shot.grain));
+      yield; if (hi.prop) visPostHi(d, w, h, hi.prop, v, o.outline ?? 1, rim, hi.fx, Math.round(w / shot.grain), Math.round(h / shot.grain)); yield;
       const c = put(r, 'phCv', d, w, h); window.SP_PHONE = shot; try { P3FX.post(layer, c, hi.fx, moment); } finally { window.SP_PHONE = undefined; }
       if (gone !== undefined) window.SP_GONE = gone; r.phHi = hi; return { canvas: c, fx: null };
-    } };
+    });
   }
   /** A picture in two halves, for two tasks: begin('hi', t, w, null, o) or begin('phone', t, w, h, o) draws the scene and returns at once; when ready() says the pixels have come back,
    * finish() gives what paintHi or paintPhone would have given (asked earlier, it waits). What the caller sets round a picture (SP_NUDGE, SP_DOWN, SP_DESCENT) only matters at begin; SP_GONE is that
-   * picture's after finish. Several may be under way; finish them in the order they were begun (the grade snaps to the colours drawn so far). The canvas is the same one every time: use it before the next finish. */
+   * picture's after finish. Several may be under way; finish them in the order they were begun (the grade snaps to the colours drawn so far). part() does one part of finishing, for a task of its own, and says when finish() has nothing long left.
+   * The canvas is the same one every time: use it before the next finish. */
   /** Get a picture ready in small tasks: today's critters are built one a task, the shaders compile beside the page, then each is taken in. Resolves when begin() with the same arguments has nothing left
    * to build or compile. SP_NUDGE, SP_DOWN and SP_DESCENT are read when it is called (a way down has lamps of its own, so shaders of its own). */
   async function warm(kind, t, w, h, o = {}) {
     if (kind !== 'hi' && kind !== 'phone') throw new Error(`warm: ${kind}, want hi or phone`);
-    const ask = { SP_NUDGE: window.SP_NUDGE, SP_DOWN: window.SP_DOWN, SP_DESCENT: window.SP_DESCENT, SP_PHONE: kind === 'phone' ? window.P3PHONE.shot(layer, w, h, o.view) : undefined }, r = R[st.id], P = r.sc.thumbs[st.shot], rest = async () => { await new Promise((k) => setTimeout(k, 0)); await window.SP_REST?.(); }; // the game says when a step may run
-    const build = (upTo) => { const had = Object.fromEntries([...Object.keys(ask), 'SP_GONE'].map((k) => [k, window[k]])); Object.assign(window, ask); T3.setScale(kind === 'hi' && w > W ? w / W : 1); try { r.prime(P, t, upTo); } finally { T3.setScale(1); Object.assign(window, had); } };
-    await rest(); build('critters');
+    const ask = { SP_NUDGE: window.SP_NUDGE, SP_DOWN: window.SP_DOWN, SP_DESCENT: window.SP_DESCENT, SP_PHONE: kind === 'phone' ? window.P3PHONE.shot(layer, w, h, o.view) : undefined }, r = R[st.id], P = r.sc.thumbs[st.shot], rest = async () => { await nextTask(); await window.SP_REST?.(); }; // the game says when a step may run
+    const asking = (f) => { const had = Object.fromEntries([...Object.keys(ask), 'SP_GONE'].map((k) => [k, window[k]])); Object.assign(window, ask); T3.setScale(kind === 'hi' && w > W ? w / W : 1); try { return f(); } finally { T3.setScale(1); Object.assign(window, had); } };
+    const build = async (upTo) => { for (;;) { await rest(); if (asking(() => r.prime(P, t, upTo, STEP))) return; do await rest(); while (!asking(() => T3.goOn(STEP))); } }; // as many turns as it takes
+    await build('critters');
     await rest(); if (P3.sets[layer]) while (P3.fetch(layer, P3.sets[layer], 1)) await rest();
-    for (const upTo of ['way', 'shaders', null]) { await rest(); build(upTo); }
-    await rest(); while (!T3.compiled()) await new Promise((k) => setTimeout(k, 10));
-    for (let t0 = performance.now(); T3.settle();) if (performance.now() - t0 > 4) { await rest(); t0 = performance.now(); }
+    await build('way'); await build('shaders');
+    do await rest(); while (T3.paintSome(STEP)); // the textures all this asked for
+    await build(null);
+    do await rest(); while (!T3.ready(STEP));
+    while (!T3.compiled()) await new Promise((k) => setTimeout(k, 10));
+    for (let t0 = performance.now(); T3.settle();) if (performance.now() - t0 > STEP) { await rest(); t0 = performance.now(); }
+    do await rest(); while (!T3.first(STEP));
     await rest();
   }
   const under = [];
   function begin(kind, t, w, h, o = {}) {
     if (kind !== 'hi' && kind !== 'phone') throw new Error(`begin: ${kind}, want hi or phone`);
     let job;
-    if (kind === 'hi' && w <= W) { const q = smallHi(t), gone = window.SP_GONE, keep = (c) => { const k = document.createElement('canvas'); k.width = c.width; k.height = c.height; k.getContext('2d').drawImage(c, 0, 0); return k; }, out = { canvas: keep(q.canvas), fx: keep(q.fx) }; job = { ready: () => true, finish: () => { if (gone !== undefined) window.SP_GONE = gone; return out; } }; } // the game's own size is drawn whole at once
+    if (kind === 'hi' && w <= W) { const q = smallHi(t), gone = window.SP_GONE, keep = (c) => { const k = document.createElement('canvas'); k.width = c.width; k.height = c.height; k.getContext('2d').drawImage(c, 0, 0); return k; }, out = { canvas: keep(q.canvas), fx: keep(q.fx) }; job = { ready: () => true, part: () => true, finish: () => { if (gone !== undefined) window.SP_GONE = gone; return out; } }; } // the game's own size is drawn whole at once
     else job = kind === 'hi' ? hiJob(t, w, o, true) : phoneJob(t, w, h, o, true);
     under.push(job);
-    return { ready: job.ready, finish: () => { if (under[0] !== job) throw new Error(`${st.id}: finish pictures once each, in the order they were begun`); under.shift(); return job.finish(); } };
+    const mine = () => { if (under[0] !== job) throw new Error(`${st.id}: finish pictures once each, in the order they were begun`); };
+    return { ready: job.ready, part: () => { mine(); return job.part(); }, finish: () => { mine(); under.shift(); return job.finish(); } };
   }
   return {
-    R, st, show, renderGrade, paintHi, paintPhone, begin, warm, repaint: () => paint(st.t ?? 0), paintAt: (t) => paint(t),
+    R, st, show, more, renderGrade, paintHi, paintPhone, begin, warm, repaint: () => paint(st.t ?? 0), paintAt: (t) => paint(t),
     refreshProps: () => { if (PROPS) { renderProps(); visRender(); } }, // the thumbnails again (visibility changed)
     /** for the checker: the last grade's regions and notes, and the material map the scoped effects used */
     gradeDebug: () => ({ grade: lastGrade, mat: lastMat && { ramp: lastMat.ramp.slice(), names: lastMat.names } }),

@@ -49,7 +49,12 @@ const X0 = -90, X1 = 390;
 // ---- the ways down: `open`: the row where the built part ends and the room begins; `top`: where the room above rests on it ----
 const pavement = (c, y) => { c.box(X0, X1, y - 9, y, -8, 60, c.m('dark', 'plate')); c.box(X0, X1, y - 22, y - 9, -4, 60, c.m('stone', 'stone')); };
 // ---- the stage: one group a way, in the room's scene, built when first asked for -------------------------------------------
-const sets = new WeakMap(), nudge = { x: 0, y: 0, z: 0 };
+const sets = new WeakMap(), PART = new WeakMap(), nudge = { x: 0, y: 0, z: 0 };
+/** A build in steps, each with the upright picture's camera as it was when the build was asked for: between two steps the camera is put back. */
+function* framed(steps, phone, cam) {
+  const seen = phone && { ...phone, camera: cam };
+  for (;;) { const had = window.SP_PHONE; if (seen) window.SP_PHONE = seen; let q; try { q = steps.next(); } finally { if (seen) window.SP_PHONE = had; } if (q.done) return; yield; }
+}
 window.SP_WAYS = {}; // what there is: { '<room>/<way>': { name, seconds } }
 window.SP_WAYS_KIT = { K, THREE, hash2, tnoise, TAU, cl, sm, part, kit, run, X0, X1, pavement };
 // SP_ADD(room, stuff, ways). stuff: how the room's picture lies ({ vx, vy, f } as in its pinhole camera), the distance D (metres) at which one
@@ -65,7 +70,11 @@ window.SP_STAGE = (scene, cam, pal) => {
   const phone = globalThis.SP_PHONE, key = ask.name + (phone ? ' phone' : ''), E = cam.projectionMatrix.elements, f = phone ? (E[5] * phone.h) / 2 : F.f, vx = phone ? (phone.w / 2) * (1 - E[8]) : F.vx, vy = phone ? (phone.h / 2) * (1 + E[9]) : F.vy, tall = phone ? phone.h : 170, mid = phone ? 150 + ((vx - phone.w / 2) * F.f) / f : F.vx;
   let s = S.get(key);
   for (const o of S.values()) if (o !== s) o.root.removeFromParent(); else if (!o.root.parent) scene.add(o.root); // a window turned upright and back: a way that looks through the room for its roof must not find the other framing's set
-  if (!s) { const root = new THREE.Group(), g = new THREE.Group(), k = F.D / F.f; root.position.copy(cam.position); if (phone) root.quaternion.copy(cam.quaternion); g.scale.setScalar(k); g.position.set(-mid * k, 0, -F.D); root.add(g); const c = kit(g, layer, pal); c.pal = pal; c.way = []; w.build(c, w);
+  if (!s) { const part = PART.get(scene) ?? PART.set(scene, new Map()).get(scene); let b = part.get(key);
+    if (!b) { const root = new THREE.Group(), g = new THREE.Group(), k = F.D / F.f; root.position.copy(cam.position); if (phone) root.quaternion.copy(cam.quaternion); g.scale.setScalar(k); g.position.set(-mid * k, 0, -F.D); root.add(g); const c = kit(g, layer, pal); c.pal = pal; c.way = []; part.set(key, (b = { root, c, k })); }
+    // in the game a build is packed as a generator (scripts/world3d/steps.mjs): it may stop here, and until it is done nothing of it is in the scene
+    if (w.build.constructor.name === 'GeneratorFunction') K.inParts(b, [key], () => framed(w.build(b.c, w), phone, phone && phone.camera.clone())); else w.build(b.c, w);
+    part.delete(key); const { root, c, k } = b;
     const lights = [0, 1, 2].map(() => { const l = new THREE.PointLight(F.light, 0, 4.2, 1.6); root.add(l); return l; }), soft = new THREE.PointLight(F.soft, 0, 9, 1.2); root.add(soft); scene.add(root); s = { root, c, lights, soft, k }; S.set(key, s); }
   const start = w.top + ((tall - vy) * F.f) / f, t = cl(ask.t), glide = 1 - (1 - t) ** 2.1, fall = start * (1 - (glide * (1 - w.ease) + sm(t) * w.ease));
   // rows still to sink; `hang`: come to rest above something, look down at it, drop through

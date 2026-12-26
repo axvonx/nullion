@@ -93,14 +93,18 @@ function run(id: LayerId, win: Window, code: string[], module: boolean): Promise
 /** The page has its turn, and what follows waits until nobody would feel it (room.ts, `SP_REST`). */
 const PAUSE = '\n;await new Promise((k) => setTimeout(k, 0)).then(window.SP_REST);\n';
 
+/** Build the room, turn after turn until nothing is left of it (page.js, `more` and `nextTask`). */
+const BUILD = `\n;window.SP_STEPS = true; window.SP_BUILD_ALL(); while (window.SP_MORE) { await nextTask(); await window.SP_REST?.(); for (const l of Object.values(window.SP_LAYERS)) l.more(); }`;
+
 /**
  * A room's module: its pieces in the order they were built, run in three steps. What every room begins with; its own code,
  * and the room built from it; the last piece (play.js), which finds it built and would else build it in the same step.
  * No pause between the code and the building: the page builds by itself, whoever is watching, as soon as it has a turn.
+ * The building itself goes a few milliseconds at a time (`SP_STEPS`), each time when nobody would feel it.
  */
 export function moduleOf(parts: readonly string[]): string[] {
   enforce(parts.length > 2, `world: a room of ${parts.length} pieces`);
-  return [parts[0]!, PAUSE, ...parts.slice(1, -1), '\n;window.SP_BUILD_ALL();', PAUSE, parts.at(-1)!];
+  return [parts[0]!, PAUSE, ...parts.slice(1, -1), BUILD, PAUSE, parts.at(-1)!];
 }
 
 /** Put the room's code into its frame, piece after piece as it was built. */
