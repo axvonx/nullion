@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.37.0-alpha — 2026-12-25
+
 - Endless starts in a fraction of the time, a saved run too: it loads the questions it needs and fetches the next while you play. (minor)
 - The loading screen shows on every way into Endless: a saved run (drawing the room it stands in) and Restart run got a white page or nothing. (patch)
 
