@@ -333,7 +333,7 @@ describe('what Race condition will need in the room below', () => {
 });
 
 describe('building beside the game', () => {
-  const dive = () => new Dive({ mode: 'daily', day: 1, goal: () => 0, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} }) as unknown as { quiet(): Promise<void>; frameAt: number; worked: number; wentOn: number; movedAt: number };
+  const dive = () => new Dive({ mode: 'daily', day: 1, goal: () => 0, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} }) as unknown as { quiet(): Promise<void>; frameAt: number; worked: number; share: number; wentOn: number; movedAt: number };
   it('takes a share of a frame that is full already, and all of one that has room', async () => {
     const d = dive();
     let frames = 0;
@@ -346,6 +346,7 @@ describe('building beside the game', () => {
       d.worked = 0;
       clock += own;
       d.wentOn = clock;
+      d.share = Math.max(8, own / 2);
     };
     vi.stubGlobal('requestAnimationFrame', (f: () => void) => (frame(), queueMicrotask(f), 1));
     /** How many steps of 5 ms fit before a frame is waited for. */
@@ -359,7 +360,7 @@ describe('building beside the game', () => {
     try {
       d.movedAt = -Infinity;
       frame();
-      expect(await steps()).toBe(2); // 5 of the 8 ms are gone after the first
+      expect(await steps()).toBe(4); // 20 ms: half of what the picture took
       own = 2;
       frame();
       expect(await steps()).toBe(3);

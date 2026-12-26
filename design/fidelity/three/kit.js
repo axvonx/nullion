@@ -765,14 +765,14 @@ function passOf(r, sc, cam, meshes) {
   const c = cam.clone(); c.matrixAutoUpdate = c.matrixWorldAutoUpdate = false; c.matrixWorld.copy(cam.matrixWorld); c.matrixWorldInverse.copy(cam.matrixWorldInverse);
   return { r, sc, cam: c, fog: sc.fog, into: r.getRenderTarget(), list: meshes.map((m) => [m, m.material]) };
 }
-/** All of these passes, `few` things at a time: f(pass, meshes) with their materials on. Between two steps the scene is as it was found. */
-function* piecemeal(few, f) {
-  for (const p of PASSES) for (let i = 0; i < p.list.length; i += few) {
-    const some = p.list.slice(i, i + few), was = some.map(([m]) => m.material), { fog } = p.sc, into = p.r.getRenderTarget();
+/** All of these passes, `few` things at a time (those that are `which`): f(pass, meshes) with their materials on. Between two steps the scene is as it was found. */
+function* piecemeal(few, f, which = () => true) {
+  for (const p of PASSES) { const todo = p.list.filter(which); for (let i = 0; i < todo.length; i += few) {
+    const some = todo.slice(i, i + few), was = some.map(([m]) => m.material), { fog } = p.sc, into = p.r.getRenderTarget();
     for (const [m, x] of some) m.material = x; p.sc.fog = p.fog; p.r.setRenderTarget(p.into);
     try { f(p, some.map(([m]) => m)); } finally { some.forEach(([m], k) => { m.material = was[k]; }); p.sc.fog = fog; p.r.setRenderTarget(into); }
     yield;
-  }
+  } }
 }
 let WORK = null;
 const work = (steps, ms) => { WORK ??= { steps: steps(), done: false }; if (!turn(ms, () => run(WORK))) return false; const { failed } = WORK; WORK = null; if (failed) throw failed; return true; };
@@ -781,13 +781,15 @@ export const ready = (ms) => work(() => piecemeal(4, (p, some) => {
   p.sc.traverseVisible = (f) => p.lights.forEach(f); // the driver asks the scene for its lights each time, and for nothing else
   try { p.r.compile({ traverse: (f) => some.forEach(f), traverseVisible() {} }, p.cam, p.sc); } finally { delete p.sc.traverseVisible; }
 }), ms);
-/** Draw it for real, a few things at a time and into frames nobody sees: the first time, a thing's points and textures go to the graphics chip, and its picture takes several times as long. */
+/** Draw what has not been drawn yet, a few things at a time and into frames nobody sees: the first time, a thing's points and textures go to the graphics chip, and its picture takes several times as long. */
+const DRAWN = new WeakMap(); // thing -> the materials it has been drawn in
+const fresh = ([m, x]) => { const had = DRAWN.get(m) ?? DRAWN.set(m, new Set()).get(m); return !had.has(x) && !!had.add(x); };
 export const first = (ms) => work(() => piecemeal(5, (p, some) => {
   const { r, sc, cam, list } = p, moves = sc.matrixWorldAutoUpdate, was = list.map(([m]) => m.layers.mask), on = new Set(some); for (const [m] of list) if (!on.has(m)) m.layers.mask = 0;
   CAST.delete(sc); r.shadowMap.needsUpdate = true; // the shadows are of these few: the next picture draws them again
   sc.matrixWorldAutoUpdate = moves && !p.placed; p.placed = true; // everything is where it was a moment ago
   try { r.render(sc, cam); } finally { sc.matrixWorldAutoUpdate = moves; list.forEach(([m], i) => { m.layers.mask = was[i]; }); }
-}), ms) && !(PASSES = null);
+}, fresh), ms) && !(PASSES = null);
 const SEEN = new WeakSet();
 export const compiled = () => stage().r.info.programs.every((p) => p.isReady());
 export function settle() { const p = stage().r.info.programs.find((q) => !SEEN.has(q)); if (!p) return false; SEEN.add(p); p.getUniforms(); p.getAttributes(); return true; }

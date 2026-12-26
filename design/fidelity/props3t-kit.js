@@ -173,15 +173,15 @@ P3.aside = (layer, id, at, camera, THREE) => {
   const to = window.SP_GAME && !globalThis.SP_PHONE && !window.SP_ASIDE_OFF ? ASIDE[layer]?.[id] : null; if (!to) return null; const [dx, far] = [to].flat().concat(0); const view = P3.view(), p = new THREE.Vector3(at[0], at[1], -at[2]).applyMatrix4(camera.matrixWorldInverse), m = (dx * -p.z) / (camera.projectionMatrix.elements[0] * (view.w / 2)), e = camera.matrixWorld.elements, l = Math.hypot(e[0], e[2]);
   return [(m * e[0] + far * e[2]) / l, (m * e[2] - far * e[0]) / l]; // away from the eye, level: right turned a quarter
 };
-let LAST = null; // whom furnish placed last: [version, moment, camera, how many]
+let POSED = ''; // whom furnish has moved last: the version and how many
 P3.furnish = (vid, scene, camera, t, kit) => {
   if (kit.K.again?.()) return; // the scene only paints on its finished frame (three/kit.js shoot)
   const view = P3.view(); if (view.camera) camera = view.camera;
   const layer = vid.split('/')[0], seats = P3.seats[vid];
   if (!seats) throw new Error(`props: no seats for ${vid} (P3.seat in props3t/${layer}.js)`);
   const B = (P3.sets[layer] = built(scene, vid, layer, kit)); if (kit.K.upTo?.() === 'critters') return; if (window.SP_GAME) P3.fetch(layer, B);
-  // a picture that is being built is asked for again and again (three/kit.js, compile): everybody stands as they were placed the first time
-  const now = [vid, t, camera, Object.keys(B.items).length], same = kit.K.building?.() && LAST?.every((v, i) => v === now[i]); LAST = now; if (same) return;
+  // a picture that is only being built (three/kit.js, compile) is asked for again and again, and nobody sees it: whoever has moved for it once holds that pose
+  const all = `${vid} ${Object.keys(B.items).length}`, still = kit.K.building?.() && POSED === all; POSED = all;
   const THREE = kit.K.THREE, want = window.SP_PROP?.[layer] ?? '*';
   const show = {}; // prop id -> [seat, ...] (one per individual)
   const own = P3.choose?.({ vid, layer, items: B.items, seats, camera, t, K: kit.K, THREE, scene, kit }); // the layers page says who is out (props3t-critters.js)
@@ -202,7 +202,7 @@ P3.furnish = (vid, scene, camera, t, kit) => {
       const s = ss[k]; n.pivot.visible = !!s; if (!s) return;
       const p = s.mount === 'roam' ? s.path(t) : s;
       n.pivot.position.copy(kit.K.V(...p.at)); const aside = s.mount === 'roam' ? null : P3.aside(layer, s.id, p.at, camera, THREE); if (aside) { n.pivot.position.x += aside[0]; n.pivot.position.z += aside[1]; } n.pivot.scale.setScalar(s.scale ?? 1); n.pivot.rotation.set(0, (p.yaw ?? 0) * DEG, 0);
-      n.tick?.(t);
+      if (!still) n.tick?.(t);
       n.pivot.updateMatrixWorld(true);
       const b = boxOf(THREE, n.pivot.children[0]);
       for (let c = 0; c < 8; c++) {
