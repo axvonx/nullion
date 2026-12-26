@@ -1,10 +1,21 @@
 # Owner review queue
 
-Updated 2026-12-25 (0.33.0-alpha). Things only the owner can decide, most important first. Read and decide the sheets
+Updated 2026-12-26 (0.37.0-alpha). Things only the owner can decide, most important first. Read and decide the sheets
 in `npm run review` (http://127.0.0.1:4871: ticks, holds, objections and notes go straight into the sheet), or edit
 them by hand. Tick or delete items as they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
+
+## The new Field Manual, before it goes online (2026-12-26)
+
+On the branch `field-guide-flat`, not on master. **It ships when you say yes after trying it on your phone**, and the version (a minor bump) is asked for then.
+
+- **The look:** oak and brass drawers, cream cards, paper pages, from your picks in rounds two to four. Pictures: `design/field-manual/look-2026-12-26/`.
+- **Creatures turning on a real phone.** Nobody has seen that yet: the last checks ran in a browser without 3D graphics, which shows the stills.
+- **Finding one by name in under 10 seconds,** once by the search line and once by the wheel.
+- **Stills only: none.** All 628 critters and props have a model you can turn.
+- **Its words** are drafts: `writing/cabinet.md`.
+- **Some pages name deeper layers** in their description, which the sealed drawers otherwise keep secret (Lock Ness mentions SMRAM). Fine, or reword?
 
 ## Waiting since 2026-12-25
 

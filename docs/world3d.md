@@ -13,7 +13,7 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 | `room.ts` | `Room`, one living room in its own hidden frame: building, warming up, drawing at a rate the machine can carry. `StillRoom`, its baked picture. |
 | `files.ts`, `rooms.json` | Which packed files make a room. |
 | `crossings.ts` | The one-off ways down, by the room they lead into. |
-| `cast.json` | What each thing in a room is, for the Field Manual. |
+| `cast.json` | What each thing in a room is, for the Field Manual. After it changes: new stills and new models (`docs/field-manual.md`, "The 3D rooms' cast" and "Creatures you can turn"). |
 
 `scene.ts` draws the game over it (cursor, trail, reactions); `collectibles` still serves the 2D world, `Dive.hit` the rooms.
 

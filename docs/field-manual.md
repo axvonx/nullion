@@ -22,57 +22,59 @@ current approved `writing/manual/**/*.md` entries (names, blurbs, notes) are sca
 - **Reach is separate from rarity.** The page shows the habitat; it doesn't fold the odds of reaching a layer into
   the %.
 
-## The book: an archive binder of manual pages
+## The cabinet: drawers of cards, and paper pages (2026-12-25)
 
-- **The object.** A slate vinyl ring binder of punched bond pages, with index-tab dividers per chapter.
-- **The palette.** Bond (`#f1f0ec`), toner ink, slate. Stamp red and blue pencil mark only what the player adds. No
-  yellows or ambers outside the plates.
-- **Type.**
-  - Body: TeX Gyre Termes, regular, bold and italic, self-hosted. It's a free Times Roman revival (GUST Font License;
-    check the current wording before shipping), and Times was troff's default face.
-  - Stamps: Courier Prime.
-  - Pencil: a hand font.
-  - Text renders smooth; the plates are pixel art at integer scale. The binder is a real object laid over the pixel
-    world.
-- **On screen.** The binder opens over the dimmed game: a two-page spread on wide screens, one leaf on phones,
-  Escape closes. It opens on the page you last read.
-- **Motion.** The cover swings open in 3–4 stepped frames. Page turns are a 4-frame stepped leaf flip. A chapter jump
-  riffles the pages. All of it is instant under reduced motion.
+It replaced the ring binder. Design and the owner's decisions: `docs/superpowers/specs/2026-12-25-field-guide-cabinet-design.md`; plan and pictures:
+`design/field-manual/`. The 3D cabinet for computers is that spec's second step and is not built.
+
+- **The object.** An oak card cabinet with brass fittings. A drawer holds cream cards; a page is bond paper, two leaves side by side on a computer
+  and one column on a phone. It lies over the dimmed game, and the game's clock goes on.
+- **The palette.**
+  - Cabinet: oak, brass, dark tray, cream card, manila letter tabs. **Warm wood and brass are for the cabinet only** (owner, 2026-12-25).
+  - Page: bond (`#f1f0ec`), toner ink, slate, as before; no oak and no brass on it but the close key.
+  - Stamp red and blue pencil mark only what the player adds, what is new and what is chosen. One light, from the upper left.
+  - The oak is drawn by `scripts/field-manual/oak.py` (`src/assets/manual/oak.webp`), tiles both ways and has no licence. Brass is gradients in
+    `src/ui/manual/shell.css`, which holds every colour.
+- **Type.** Body TeX Gyre Termes (GUST Font License), stamps and card keys Courier Prime, pencil Caveat; smooth text, pixel pictures at whole-number scale.
+- **Drawers** (`src/game/manual-file.ts`, `src/ui/manual/drawer.ts`). The plates at the head file everything by Layer, A to Z or Rarity; it always opens
+  by Layer. In a drawer: found things first, by name or rarest first, then a "?" for each unfound one. Letters down the side run along it. A thing of
+  several layers has a card in each of their drawers, and all open its one page.
+- **The wheel** (`src/game/drum.ts`, `src/ui/manual/wheel.ts`) chooses the drawer: beside it on a computer, under it on a phone.
+- **A lifted card** shows the creature alive, its rarity and a line of its page. Drag the creature to turn it; swipe the rest of the card, or press left
+  and right, for the next one.
+- **Sealed.** The drawer of a layer you haven't reached is sealed and says what depth opens it. What lives only in sealed layers is left out of search,
+  A to Z and Rarity, rumours included. Under the last drawer is a black one that does not open: the Void's.
+- **New.** A red dot marks a drawer, a card and a page whose stamp is wet, and "New" beside the search line lists them.
+- **Finding** (`src/game/manual-search.ts`): the line at the head, and the finder over the game (/ or Ctrl/⌘ + K). `docs/gameplay-ui.md`, "Finding a page".
+- **Opening** (`FieldManual.open(entryId?, layer?)`): at an entry's page; in play, at the drawer of the layer the player is at; else where it was left
+  (`manual.spread`, `src/ui/manual/place.ts`, which still reads the binder's places).
+- **Motion.** Short and stepped, and none under reduced motion.
+- **Loading.** Only the frame is in the first load; drawers, styles and oak come when it is first opened, three.js and a layer's models when something 3D
+  is first shown (below, "Creatures you can turn").
 
 ## Structure
 
-- **Front matter.** A title page, then `intro(7)` ("how to read this manual", which explains rarity, habitats and
-  sealed chapters), then the contents.
-- **Chapters are layers**, in descent order: Application 1 … Ring −3 10.
-  - A man tag's number is its chapter: `LOCK-NESS(4)`.
-  - Page numbers are section-style: `4-6`.
-  - A chapter you haven't reached is **sealed**: the divider carries a blue SEALED stamp and the depth needed, and
-    its pages are blank.
-- **Families** (entries that appear in several layers) live in the chapter of their shallowest sighting. Each deeper
-  chapter gets a cross-listed stub. An entry's kind stays its current name, shown as a small glyph.
-- **Permuted index (KWIC)** is the search page:
-  - every word of every logged entry's NAME line, rotated and alphabetised;
-  - typing filters the rows;
-  - locked entries index only their rumour.
+- **Drawers are layers**, in stack order, Daily and Endless in one cabinet. A man tag's number is its home layer's (`LOCK-NESS(4)`): Daily's are 1 … 10;
+  Endless's are lettered beside their Daily neighbour (`0a`, `5b`) and `11`–`17` below Ring −3 (`src/game/manual-book.ts`).
+- **An entry's home** is its shallowest Daily layer, else its shallowest layer. It sets the number, and whether the rate reads "of days" or "of runs".
+- **`intro(7)`**, how to read this manual, is the first card of the first drawer.
 
 ## An entry page
 
 - **Left leaf.**
-  - The plate: the real sprite at integer scale with its animation overlay. Critters are drawn by the critter
-    renderer, not separate doodles.
-  - The appearance strip: one figure per layer, with silhouettes for appearances not yet seen.
+  - The plate: the thing itself, alive and turning where it stands in a 3D room, else its 2D drawing at whole-number scale.
+  - One figure for each layer it appears in, with silhouettes for appearances not yet seen; choosing one shows what stands there.
 - **Rarity, under the left leaf's figures.** A hand-pencilled note, e.g. "rare · 20%", with the tier word
   scrawled over by a highlighter mark. There is no SYNOPSIS section.
 - **Right leaf**, as a man page:
   - **NAME:** one line.
-  - **HABITAT:** a 10-cell stack strip.
+  - **HABITAT:** a strip with a cell for each layer of the stack; layers not reached are hatched.
   - **BEHAVIOR:** critters only, from the layer's `critters.motions`.
   - **DESCRIPTION.**
   - **BUGS:** one dry line.
   - **SEE ALSO.**
 - **The first-sighting stamp is a date only** (e.g. `26 NOV 2026`).
   - A fresh stamp is **wet**: bright and glossy until you view the page, then it dries.
-  - A chapter tab with wet stamps carries a small red dot.
   - The stamp thunks down, with a shake and a sound, the first time you open that page.
 - **A locked entry** reads "This page intentionally left blank.", with a faint silhouette and a one-line pencilled
   rumour giving the habitat hint.
@@ -82,7 +84,7 @@ current approved `writing/manual/**/*.md` entries (names, blurbs, notes) are sca
 
 - **Many props and critters are the same character** in another colour or size: the critter colour variants, and
   near-copies of a prop across layers.
-- **These can merge into one entry with variations.** In the binder's figure strip each thumbnail is outlined in its
+- **These can merge into one entry with variations.** In a page's figure strip each thumbnail is outlined in its
   layer's colour, so several variations from the same layer sit side by side with the same outline. This replaces
   "one figure per layer".
 - **The naming desk records these as "Variation of…" decisions.**
@@ -182,8 +184,24 @@ current approved `writing/manual/**/*.md` entries (names, blurbs, notes) are sca
   drawing. After a room's cast changes, run `scripts/world3d/cast.mjs`, then `scripts/world3d/prop-stills.mjs` (draws the
   props and the 2D game's own critters from the rooms), then `scripts/world3d/plates.py --sheet out.png`, and look at the
   sheet. Their models, which can be turned, come after the stills: `scripts/world3d/models.mjs`, then `scripts/world3d/reach.mjs`.
-- **What the volumes list** (`isListed` in `src/game/manual-book.ts`): pages of what the rooms hold, and any page already
+- **What the drawers list** (`isListed` in `src/game/manual-book.ts`): pages of what the rooms hold, and any page already
   logged. An old page that is neither is left out until it is logged. The save is never touched.
+
+## Creatures you can turn (2026-12-25)
+
+- **Packs.** `public/models/<layer>.<hash>.js`, one a layer, plus `shared`; `src/render/models/models.json` says where each key is. A key is in one pack, that
+  of the layer its still was drawn in. `files.ts` fetches them, `look.ts` draws them with the game's own three.js.
+- **The still shows first,** and the live model takes its place at the same size, side and moment. No WebGL, or a file that doesn't arrive: the still
+  stays and the page works. One plate (`src/ui/manual/live.ts`) serves the whole manual and asks for frames only while something moves.
+- **After a room's cast changes,** once `cast.mjs`, `prop-stills.mjs` and `plates.py` have run (above):
+
+  ```
+  zsh <workshop>/tools/props/slot.sh node scripts/world3d/models.mjs --workshop <workshop> --sheet out.png <layer>
+  zsh <workshop>/tools/props/slot.sh node scripts/world3d/reach.mjs --workshop <workshop> <layer>
+  ```
+
+  `<workshop>` is `.lavish/fidelity`, in the main checkout only. Look at the sheet: the still, the model just so, and its four sides. `reach.mjs`
+  measures the room each needs to turn, and a test fails until it has run. Name no layer to pack them all.
 
 ## Save v2
 
@@ -198,39 +216,13 @@ current approved `writing/manual/**/*.md` entries (names, blurbs, notes) are sca
   layer you reached + 1.
 - **"Today in the stack"** on the end card counts today's gated rarities by tier and layer, without naming them.
 - **The hover pill** loses its %. A logged sprite flies into the book icon (like the REACHED badges).
-- **Volume scope.** Volume I is the Daily stack; Volume II the rest of Endless (Volumes, next section).
 
-## Volumes (built 2026-12-14)
+## Volumes (2026-12-14 to 2026-12-25)
 
-Superseded 2026-12-25: the manual is one cabinet with a drawer for every layer of the stack
-(`docs/superpowers/specs/2026-12-25-field-guide-cabinet-design.md`). Chapter numbers and man tags stay as below.
+Until the cabinet the manual was three volumes on a shelf: Daily, Endless, and a blank one for The Nulland Void (`docs/decisions.md`, True Endless). One
+cabinet holds Daily and Endless now, and the black drawer keeps the third's place. Numbers, tags and homes did not change.
 
-The manual is three volumes on a shelf (decided 2026-12-03, `docs/decisions.md`, True Endless): **I Daily**,
-**II Endless**, **III The Nulland Void**. The "Show Endless creatures" toggle this section used to plan is gone.
-
-- **The model** (`src/game/manual-book.ts`): a list held each volume's layers (its chapters) and the layers it
-  owns. An entry's **home volume** is the first that owns one of its appearances (`homeLayer`), so anything seen in a
-  Daily layer lives in I, the rest of Endless in II. Volume III owns the True Endless layers but has no book: an entry whose home would be III throws at load, and its spine stays blank.
-- **Chapters.** Volume I: the ten Daily layers. Volume II: every layer of the stack in `STACK_ORDER` (Daily's Kernel
-  before the Endless kernel run), so the stack reads in order; its Daily chapters hold only stubs, which open Volume
-  I ("see Vol. I" on its contents). Endless-only chapters are lettered beside their Daily neighbour: `0a`, `0b`
-  above Application; `2a`, `2b`, `3a`, `5a`–`5f` (the Endless kernel), `6a`, `8a`, `8b`, `9a`, `10a`, `10b`; the
-  silicon and physics layers below Ring −3 are `11`–`17` (`ENDLESS_CHAPTER_NO`). Man tags are the home chapter's,
-  so Daily numbers never change.
-- **Front matter.** Volume I: title, `intro(7)`, contents, notes. Volume II: title and contents. Each volume has its
-  own index.
-- **A page** shows only its home volume's habitat strip (10 cells in I, the whole stack in II) and figures, and under
-  the strip the **I · II · III spine mark**: the open volume inked, another lit (a link) where the entry appears in
-  that volume's own layers. II jumps to the page, or to the chapter list holding the stub of its first Endless-only
-  appearance; III lights grey and is not a link until the Void has a book.
-- **Rarity** reads "% of days" in I and "% of runs" in II (the same measured share: gates roll on the world seed,
-  the run seed in Endless).
-- **Opening** (`FieldManualBinder.open(entryId?, layer?)`): at an entry's page in its home volume; in play, at the
-  chapter of the layer the player is at, in the volume that owns it, staying on the last page read when it is in
-  that chapter; on the title screen where it was left; the first time, the shelf. The **Shelf** bookmark zooms out.
-  The saved place (`manual.spread`) is `{ last, pages }`, one folio per volume; the pre-volume bare folio reads as
-  Volume I's page.
-- Endless chapters seal like Daily ones, by `ManualStore.hasReached` (Internet, the top of Endless, is always open).
+## What gets a page
 
 - **Written pages:**
   - all 40 species (a core species on each of the 29 layers (the five split layers of 2026-12-06 share their family's), plus 11 alternates);
@@ -264,20 +256,5 @@ The manual is three volumes on a shelf (decided 2026-12-03, `docs/decisions.md`,
    - `ManualStore` stamps `{ at, puzzle, prompt? }` and tracks wet stamps.
    - `main.ts` supplies the context and shows load notices.
    - Tests: `src/game/manual-save.test.ts`.
-3. **The binder UI. First cut done 2026-11-27.**
-   - Replaced 2026-12-25 by the cabinet of drawers in `src/ui/manual/`, laid out by `src/game/manual-file.ts`; what follows is history.
-   - It is the only Field Manual UI (the old card grid is gone).
-   - Done:
-     - front matter, contents and chapter dividers (sealed by reached layers: `ManualStore.noteReached` is called
-       from the HUD's REACHED badges and from logging);
-     - chapter lists with cross-listed stubs;
-     - entry spreads with animated real-sprite plates (critters via `CritterSystem.portrait`), the figure strip and
-       pencilled rarity under the figures;
-     - man-page text, the HABITAT bar and BEHAVIOR;
-     - date stamps that stay wet until viewed and thunk on first view;
-     - locked and sealed pages;
-     - the permuted index with search;
-     - stepped open, turn and riffle motion; remembering the last page; one leaf at a time on phones.
-   - Still to do: BUGS and SEE ALSO content (the fields exist and are rendered when set).
-   - Volumes: done 2026-12-14 (the Volumes section above).
+3. **The UI.** The binder, 2026-11-27, with volumes from 2026-12-14; replaced by the cabinet 2026-12-25.
 4. Entry content: hand-written against the style guide.

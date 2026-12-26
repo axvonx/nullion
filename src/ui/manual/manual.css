@@ -60,7 +60,7 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
 .mn-it.is-lifted { outline: 4px solid #d2392f; }
 .mn-new { position: absolute; right: 5px; top: 5px; width: 9px; height: 9px; border-radius: 50%; background: #d3281f; }
 /* A slip of card in a drawer with nothing to show. */
-.mn-sealed, .mn-empty { grid-column: 1 / -1; justify-self: center; box-sizing: border-box; max-width: 340px; margin: 40px 10px 0; padding: 20px 22px; background: linear-gradient(150deg, #fffdf7, #f7eedb); box-shadow: 0 1px 0 #cdb98f, 1px 4px 8px rgba(15, 5, 0, 0.65); text-align: center; font-style: italic; }
+.mn-sealed, .mn-empty { grid-column: 1 / -1; grid-row: span 2; place-self: start center; box-sizing: border-box; max-width: 340px; margin: 40px 10px 0; padding: 20px 22px; background: linear-gradient(150deg, #fffdf7, #f7eedb); box-shadow: 0 1px 0 #cdb98f, 1px 4px 8px rgba(15, 5, 0, 0.65); text-align: center; font-style: italic; }
 .mn-sealed > p { margin: 0 0 10px; }
 .mn-sealed > p + p { margin: 0; font-style: normal; text-wrap: balance; }
 
