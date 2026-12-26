@@ -33,17 +33,17 @@ function writeAtomic(file: string, text: string) {
   fs.renameSync(tmp, file);
 }
 
-/** The `:root` block of src/style.css and the binder's palette (`.bd-backdrop` in binder.css), as one `:root` rule. */
+/** The `:root` block of src/style.css and the Field Manual's palette (`.mn` in shell.css), as one `:root` rule. */
 export function gameTokens(repo: string): string {
   const style = fs.readFileSync(path.join(repo, 'src/style.css'), 'utf8');
   const root = /^:root \{([\s\S]*?)^\}/m.exec(style);
   if (!root) throw new Error('review: no `:root { … }` block in src/style.css (the game tokens moved?)');
-  const binder = fs.readFileSync(path.join(repo, 'src/ui/binder/binder.css'), 'utf8');
-  const bd = /^\.bd-backdrop \{([\s\S]*?)^\}/m.exec(binder);
-  if (!bd) throw new Error('review: no `.bd-backdrop { … }` block in src/ui/binder/binder.css (the binder palette moved?)');
-  const binderVars = bd[1]!.split(/;\s*/).map((d) => d.trim()).filter((d) => d.startsWith('--'));
-  if (!binderVars.some((d) => d.startsWith('--bond:'))) throw new Error('review: the binder palette has no --bond');
-  return `:root {${root[1]}\n  ${binderVars.join(';\n  ')};\n}\n`;
+  const manual = fs.readFileSync(path.join(repo, 'src/ui/manual/shell.css'), 'utf8');
+  const mn = /^\.mn \{([\s\S]*?)^\}/m.exec(manual);
+  if (!mn) throw new Error('review: no `.mn { … }` block in src/ui/manual/shell.css (the Field Manual palette moved?)');
+  const manualVars = mn[1]!.split(/;\s*/).map((d) => d.trim()).filter((d) => d.startsWith('--'));
+  if (!manualVars.some((d) => d.startsWith('--bond:'))) throw new Error('review: the Field Manual palette has no --bond');
+  return `:root {${root[1]}\n  ${manualVars.join(';\n  ')};\n}\n`;
 }
 
 /** Sheets in the order REVIEW.md mentions them (its "most important first"), then any it doesn't. */

@@ -32,6 +32,15 @@ export class ChunkLoadError extends Error {
   }
 }
 
+/** How each browser (Chrome, Firefox, Safari), then Vite's stylesheet preload, words a lazy file that didn't load. */
+const LOAD_FAILED =
+  /Failed to fetch dynamically imported module|error loading dynamically imported module|Importing a module script failed|Unable to preload CSS/;
+
+/** Whether an import() failed because its file didn't load, and not because of what the file did once it had. */
+export function didNotLoad(err: unknown): boolean {
+  return err instanceof ChunkLoadError || (err instanceof Error && LOAD_FAILED.test(err.message));
+}
+
 /** A loader of lazy chunks sharing one concurrency limit. */
 export function chunkLoader(options: Partial<ChunkLoadOptions> = {}) {
   const o = { ...DEFAULTS, ...options };

@@ -1507,6 +1507,8 @@ html.kb-open .still .console.low { animation: none; }
 #app.on-title .console,
 #app.on-title .slots,
 #app.on-title .depth { display: none; }
+/* The wordmark's box is higher than its letters, and on a short phone it reaches over the bar: a tap there is the book's, not its. */
+.on-title .bar { z-index: 3; }
 
 .title-screen {
   position: fixed;

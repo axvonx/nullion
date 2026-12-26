@@ -78,7 +78,7 @@ export interface RevealHost {
   isScrollMode(): boolean;
   /** The game clock (ms). */
   clock(): number;
-  /** False while a modal or the Field Manual binder is open above the reveal, so reveal never steals focus behind it. */
+  /** False while a modal or the Field Manual is open above the reveal, so reveal never steals focus behind it. */
   canFocus?: () => boolean;
   /** Optional reveal line override for a round (returns undefined to fall back to the default tier pool). */
   quipProvider?: (round: number, r: Round, kind: TierId | 'timeout') => string | undefined;

@@ -27,7 +27,8 @@ import { TitleLogo } from './title-logo';
 import { titlePlace } from './title-place';
 import { LayerStack, makeLayerIcon } from './layer-stack';
 import { hudBookSvg } from './manual-icon';
-import { FieldManualBinder } from './binder/binder';
+import { Finder, isFinderKey } from './manual/finder';
+import { FieldManual } from './manual/manual';
 import { manualStore } from '../game/manual';
 import { sound } from '../audio/sound';
 import { bankChipsFor, bankHintFor, bankSourcesFor, bankSubtitleFor } from '../data/bank';
@@ -211,7 +212,8 @@ export class Hud {
   private readonly menu: GameMenu;
   private titleLogo: TitleLogo;
   private layerStack: LayerStack;
-  private binder: FieldManualBinder;
+  private manual: FieldManual;
+  private readonly finder: Finder;
   private titleOpen = false;
   /** The first-run intro, while its layer is up; and whether it still holds the title screen back. */
   private intro: Intro | undefined;
@@ -366,7 +368,11 @@ ${REVEAL_HTML}`;
       notify: (message, kind) => this.notify(message, kind),
     });
     this.tableCheck = new TableCheck(mount, () => this.scene);
-    this.binder = new FieldManualBinder(document.body); // above the HUD's stacking context (and the debug inspector)
+    this.manual = new FieldManual(document.body); // above the HUD's stacking context (and the debug inspector)
+    this.finder = new Finder(document.body, { open: (entryId) => this.openManual(entryId) });
+    window.addEventListener('keydown', (ev) => {
+      if (this.root.isConnected && isFinderKey(ev) && this.find()) ev.preventDefault(); // else it is the browser's
+    });
     this.els.hudBook.prepend(hudBookSvg(32));
     this.els.hudBook.addEventListener('click', () => this.openManual());
     const syncManualBadges = () => {
@@ -388,7 +394,7 @@ ${REVEAL_HTML}`;
     this.menu = new GameMenu(mount, this.els.barLeft, {
       game: () => this.game,
       clock: () => this.clock(),
-      busy: () => this.hasOpenOverlay() || this.tutorial.isActive || this.introHoldsTitle || this.intro !== undefined,
+      busy: () => this.isBusy(),
       openManual: () => this.openManual(),
       openSettings: () => prefsMenu.open(),
       runActions: () => {
@@ -398,7 +404,7 @@ ${REVEAL_HTML}`;
       },
     });
     this.floatEls = [...mount.querySelectorAll<HTMLElement>('.float')];
-    mountTactileChrome(); // on document.body: the binder mounts there, outside #app
+    mountTactileChrome(); // on document.body: the Field Manual mounts there, outside #app
     // Lives as long as the page (one Hud per page), so its cleanup is never needed.
     // The zoom first: the viewport tracker converts its pixels with it (and its resize listener runs after).
     mountUiScale();
@@ -469,7 +475,20 @@ ${REVEAL_HTML}`;
   }
 
   private hasOpenOverlay(): boolean {
-    return this.menu.isOpen || this.binder.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
+    return this.menu.isOpen || this.manual.isOpen || this.finder.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
+  }
+
+  /** Something has the keys to itself: a dialog, How to play or the intro. */
+  private isBusy(): boolean {
+    return this.hasOpenOverlay() || this.tutorial.isActive || this.introHoldsTitle || this.intro !== undefined;
+  }
+
+  /** The cursor into the search of the Field Manual: its own line while it is open, else the finder over the game. False where neither can be had now. */
+  private find(): boolean {
+    if (this.manual.isOpen) return this.manual.find();
+    if (this.isBusy() && !this.finder.isOpen) return false;
+    this.finder.show();
+    return true;
   }
 
   bind(scene: Scene, now: () => number) {
@@ -562,7 +581,7 @@ ${REVEAL_HTML}`;
         if (!this.scrollMode || ev.target instanceof HTMLInputElement || ev.target instanceof HTMLSelectElement) return;
         // Panels scroll themselves, as does anything marked `data-own-scroll` (the debug menu and rail: production code
         // never names debug classes, which the deploy's leak check enforces).
-        if (ev.target instanceof Element && ev.target.closest('.panel, [data-own-scroll], .bd-backdrop, .ui-modal-backdrop')) return;
+        if (ev.target instanceof Element && ev.target.closest('.panel, [data-own-scroll], .mn, .ui-modal-backdrop')) return;
         ev.preventDefault();
         const mult = ev.shiftKey ? 3 : 1;
         nudge((ev.deltaY / rulesFor(this.game?.mode ?? 'daily').scroll.wheelDivisor) * mult);
@@ -582,7 +601,7 @@ ${REVEAL_HTML}`;
         const target = ev.target;
         if (
           target instanceof Element &&
-          target.closest('.panel, [data-own-scroll], .bd-backdrop, .ui-modal-backdrop, .layer-stack, .bar, .te-nav, input, select, button, a')
+          target.closest('.panel, [data-own-scroll], .mn, .ui-modal-backdrop, .layer-stack, .bar, .te-nav, input, select, button, a')
         ) {
           touchActive = false;
           return;
@@ -611,7 +630,7 @@ ${REVEAL_HTML}`;
     window.addEventListener('touchend', endTouchScroll, { passive: true });
     window.addEventListener('touchcancel', endTouchScroll, { passive: true });
     window.addEventListener('keydown', (ev) => {
-      if (!this.root.isConnected) return;
+      if (!this.root.isConnected || this.manual.isOpen || this.finder.isOpen) return; // the Field Manual and its finder have the keys while they are open
       if (ev.key === 'Enter' && !ev.defaultPrevented && !ev.metaKey && !ev.ctrlKey && !ev.altKey && this.reveal.isOpen && !this.hasOpenOverlay() && !this.singularityTriggered && !this.singularity.isActive) {
         // Default Enter to "Unwind further" when nothing else is focused (e.g., after clicking the canvas/background).
         const active = document.activeElement;
@@ -653,7 +672,7 @@ ${REVEAL_HTML}`;
    * Smart-Context catch rule when a first-sighting prop photo reaches the top-left Book icon:
    * - Always bounce the book icon (except under reduced motion).
    * - Never interrupt an active prompt clock (`reading` / `answering`).
-   * - When idle/exploring (stowed Reveal, End Card, Title, Scroll mode), swing the binder open to the new entry.
+   * - When idle/exploring (stowed Reveal, End Card, Title, Scroll mode), open the Field Manual at the new entry.
    */
   private onPropSnapLanded(entryId: string) {
     this.onPropCollect?.();
@@ -1631,12 +1650,13 @@ ${REVEAL_HTML}`;
 
   private demoPrompt = '';
 
-  /** Open the Field Manual binder (used by the title/end-of-day buttons and the debug inspector). */
+  /** Open the Field Manual (used by the title/end-of-day buttons and the debug inspector). */
   openManual(entryId?: string) {
-    // The book opens at the layer the player is at; on the title screen they are at none, so it opens where it was left.
+    this.finder.hide();
+    // It opens at the drawer of the layer the player is at; on the title screen they are at none, so it opens where it was left.
     const g = this.game;
     const atLayer = g && this.scene && (g.phase.kind !== 'ready' || this.scrollMode) ? layerAt(this.scene.displayDepth, g.mode).id : undefined;
-    this.binder.open(entryId, atLayer);
+    this.manual.open(entryId, atLayer);
   }
 
   /** Show a prompt in the console without a running round, even in scroll mode. */

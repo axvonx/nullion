@@ -93,6 +93,14 @@ function setup(begun = true) {
 }
 
 describe('the first-run intro', () => {
+  it('keeps the keys of the finder to itself', () => {
+    const h = setup();
+    h.key('/');
+    document.body.dispatchEvent(new KeyboardEvent('keydown', { key: 'k', ctrlKey: true, bubbles: true, cancelable: true }));
+    expect(h.$('.mn-finder').hidden).toBe(true);
+    h.key('Escape');
+  });
+
   it('its facts are the game’s: seven letters, prompts and tiers, and a real answer of its tier', async () => {
     const words = introWords(false);
     expect([NAME.length, PROMPTS_PER_DAY, TIER_IDS.length]).toEqual([7, 7, 7]);

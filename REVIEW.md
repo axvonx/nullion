@@ -1,10 +1,21 @@
 # Owner review queue
 
-Updated 2026-12-25 (0.33.0-alpha). Things only the owner can decide, most important first. Read and decide the sheets
+Updated 2026-12-26 (0.37.0-alpha). Things only the owner can decide, most important first. Read and decide the sheets
 in `npm run review` (http://127.0.0.1:4871: ticks, holds, objections and notes go straight into the sheet), or edit
 them by hand. Tick or delete items as they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
+
+## The new Field Manual, before it goes online (2026-12-26)
+
+On the branch `field-guide-flat`, not on master. **It ships when you say yes after trying it on your phone**, and the version (a minor bump) is asked for then.
+
+- **The look:** oak and brass drawers, cream cards, paper pages, from your picks in rounds two to four. Pictures: `design/field-manual/look-2026-12-26/`.
+- **Creatures turning on a real phone.** Nobody has seen that yet: the last checks ran in a browser without 3D graphics, which shows the stills.
+- **Finding one by name in under 10 seconds,** once by the search line and once by the wheel.
+- **Stills only: none.** All 628 critters and props have a model you can turn.
+- **Its words** are drafts: `writing/cabinet.md`.
+- **Some pages name deeper layers** in their description, which the sealed drawers otherwise keep secret (Lock Ness mentions SMRAM). Fine, or reword?
 
 ## Waiting since 2026-12-25
 
@@ -12,6 +23,7 @@ queue current").
 2. **Achievements:** the look (G2, your brightness) and an Error rarity, for the perfect day only, are settled. Still yours: the names and ticks on `REVIEW-achievements.md`, which has 16 new ideas since 2026-12-25.
 3. **The words** of the new Field Manual pages (now Endless's too) are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
 4. **Sounds for the 3D rooms.** The daily's nine ways down are online since 0.32.0-alpha, refitted to the longer falls; give them a listen at those lengths (the clocks hold nearly half a second of silence before their last note). The **Application room**'s 19 critter and prop sounds and 3D sound marks are online since 0.35.0-alpha: the room is "Right" and the volume on your phone approved (owner, 2026-12-25). Twelve of them play on other days and shipped without a rating of their own: flag any that bother you in play (notification bird, dragged trunk, snail, penguins, billboard, echo hare, hot potato, hoop snake, two generals, cowboy, satellite, not-a-robot robot). **Ten ways down of Endless** (loom, books, pipes, plates, blocks, parcels, window, furnace, water, roots), greenlit 2026-12-25, are online since 0.34.0-alpha. Then: the other rooms, the last 14 ways of Endless (in a new session: `.lavish/sound3d/src/HANDOFF.md`), and the vault door, rings and furnace as set pieces.
+5. **Three critters are one drawing in the Field Manual's stills and another in the rooms:** the Bounce frog (Drivers), the Step-and-repeat mushroom (Silicon lattice) and the Callout turtle (SMRAM). The stills show version 2, the rooms and the manual's new models version 3. Version 2 is what your settled picks record: "keep", `v2`, for all three (`design/fidelity/ideas/reviews/picks.json`; `design/fidelity/README.md`, "the owner settled 243 picks", 2026-12-24). It was also the version the reviewers had put first. The rooms got version 3 because the list they are built from took the newest drawing (`design/fidelity/props3t/critters/manifest.py`). Recommended: **version 2 in the rooms and models**, as picked; or keep version 3 and make three new stills. Until then the picture changes to the other drawing when a model takes its place. See both: `.lavish/fidelity/ideas/versions/<frog-drivers, mushroom-litho or tortoise-smram>/v2.webp` and `v3.webp`.
 
 ## Review sheets, most important first
 

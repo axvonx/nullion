@@ -143,7 +143,7 @@ describe('styleProblems', () => {
     it('refuses hype words', () => {
       expectFlags(entry({ blurb: 'An awesome sprite glides over titlebars.' }), /marketing language \("awesome"\)/);
     });
-    it('refuses percentages and rarity tiers, which the binder shows itself', () => {
+    it('refuses percentages and rarity tiers, which the manual shows itself', () => {
       expectFlags(entry({ blurb: 'Appears on 40% of days.' }), /states a percentage/);
       expectFlags(entry({ note: 'A rare visitor to the compositor.' }), /names a rarity tier \("rare"\)/);
     });

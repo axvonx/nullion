@@ -1,6 +1,6 @@
 # Field Manual style guide
 
-The Field Manual is an archive binder of Unix-style manual pages (docs/field-manual.md). Each entry is one page:
+The Field Manual is a cabinet of Unix-style manual pages (docs/field-manual.md). Each entry is one page:
 NAME, HABITAT, BEHAVIOR (critters only), DESCRIPTION, BUGS, SEE ALSO. This guide says how to write those pages.
 Every number below is a constant in `src/game/manual-style.ts`, and `styleProblems()` enforces the mechanical rules.
 Change a limit in the code and here together.
@@ -23,10 +23,10 @@ useful only as examples of what to avoid, and they all fail the checker today.
 | Section | Field | Job | Limit (constant) |
 |---|---|---|---|
 | NAME | `name` | The display name, the thing's proper handle | ≤ 40 characters (`NAME_MAX`), ≤ 4 words (`NAME_MAX_WORDS`) |
-| NAME line | `tag — Name` as printed, e.g. `lock-ness — Lock Ness` | What the binder shows | within the tag and name limits (no separate limit) |
+| NAME line | `tag — Name` as printed, e.g. `lock-ness — Lock Ness` | What the manual shows | within the tag and name limits (no separate limit) |
 | (man tag) | `manTag` | The tag in the page header | base ≤ 14 characters (`TAG_BASE_MAX`) |
-| HABITAT | from `sightings` | Drawn by the binder, not written | none |
-| BEHAVIOR | from the layer module's `critters.motions` | Drawn by the binder, critters only | none |
+| HABITAT | from `sightings` | Drawn by the manual, not written | none |
+| BEHAVIOR | from the layer module's `critters.motions` | Drawn by the manual, critters only | none |
 | DESCRIPTION, part 1 | `blurb` | What the thing is and does, in the world | exactly 1 sentence, ≤ 140 characters (`BLURB_MAX`) |
 | DESCRIPTION, part 2 | `note` | The real computing fact | exactly 1 sentence, ≤ 160 characters (`NOTE_MAX`) |
 | BUGS | `bugs` | One dry line | exactly 1 sentence, ≤ 110 characters (`BUGS_MAX`); optional (§8) |
@@ -37,7 +37,7 @@ useful only as examples of what to avoid, and they all fail the checker today.
   the sentence count. Write "for example" and "and so on".
 - **DESCRIPTION is `blurb` then `note`**, so it is at most two sentences.
 - **BUGS is one sentence on one line.** No line breaks anywhere in any field.
-- **Rarity never appears in prose.** No percentages and no tier words (common, uncommon, rare, mythic). The binder
+- **Rarity never appears in prose.** No percentages and no tier words (common, uncommon, rare, mythic). The manual
   shows the measured share itself. Do not write "rare" to hint at it.
 - **Reach is not rarity.** Do not write about how deep a thing is found as a chance. Say where it lives.
 
@@ -53,7 +53,7 @@ useful only as examples of what to avoid, and they all fail the checker today.
   - Puns are a judgement call (see open questions). A pun must still satisfy the rules above.
 - **`manTag`** is the man-page tag, `BASE`, where BASE is UPPERCASE words joined by hyphens, ≤ 14 characters, unique
   across the registry: `LOCK-NESS`, `GC-BLOB`.
-  - Write the base only. The binder adds the chapter number from the entry's home layer (its shallowest Daily
+  - Write the base only. The manual adds the chapter number from the entry's home layer (its shallowest Daily
     sighting). A suffix is accepted only when it equals that chapter number, for example `SONGBIRD(1)`.
   - Never a ring number. `(−2)` is refused: the chapter is 1–10, and rings are not chapters.
   - Endless-only entries carry no suffix at all.
@@ -103,7 +103,7 @@ These rewrite current placeholder entries. Each "before" fails the checker for t
 **Small Ben** (`small-ben`), a multi-layer prop.
 
 - Before: `manTag: "SMALL-BEN(2)"` on an Application entry. The checker refuses the suffix because the home chapter
-  is 1, and the binder would ignore it anyway. The blurb says "follows you", which is second person.
+  is 1, and the manual would ignore it anyway. The blurb says "follows you", which is second person.
 - After:
   - manTag: `"SMALL-BEN"`
   - blurb: `"A stubborn wall clock that keeps time on every layer and stops only in System Management Mode."`

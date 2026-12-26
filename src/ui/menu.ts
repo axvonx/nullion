@@ -130,7 +130,7 @@ export class GameMenu {
     });
     mount.append(this.overlay);
 
-    // Capture on window: this runs before the modals' and the binder's own Escape handlers, so it can see whether
+    // Capture on window: this runs before the modals' and the Field Manual's own Escape handlers, so it can see whether
     // one of them is open (and leave the key to it) before they close and make the page look empty.
     window.addEventListener(
       'keydown',

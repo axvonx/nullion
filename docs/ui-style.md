@@ -1,6 +1,6 @@
 # UI Style Guide & Design System (`docs/ui-style.md`)
 
-Settled 2026-11-27 with the owner. The rules live here; exact values live in the code each section names. Sibling to `docs/art-style.md` (world sprites) and `docs/field-manual.md` (the archive binder). Every new UI surface, control, modal, or polish pass must follow this spec so new surfaces (Achievements, the player menu, Account/Export) don't drift.
+Settled 2026-11-27 with the owner. The rules live here; exact values live in the code each section names. Sibling to `docs/art-style.md` (world sprites) and `docs/field-manual.md` (the card cabinet). Every new UI surface, control, modal, or polish pass must follow this spec so new surfaces (Achievements, the player menu, Account/Export) don't drift.
 
 ---
 
@@ -15,8 +15,8 @@ Nullion's UI already has a strong, original identity—quiet dark debugger chrom
 
 2. **World B · Diegetic Physical Objects (only two intentional exceptions).**
    - **Live Prompt Console (`data-form`):** Morphs through 8 computing idioms (`gui`, `repl`, `shell`, `serial`, `bios`, `hyper`, `smm`, `raw`) strictly while answering prompts.
-   - **Field Manual Archive Binder (`src/ui/binder/`):** Slate vinyl 3-ring binder, punched bond paper (`#f1f0ec`), troff serif (`TeX Gyre Termes`), blue pencil (`Caveat`), rubber date stamps (`Courier Prime`).
-   - **Rule:** Nothing else breaks Debugger Chrome. Keep binder styles strictly scoped inside `.bd-backdrop`, and keep `data-form` styles strictly scoped to active prompt play (never leaking into `.result`).
+   - **Field Manual (`src/ui/manual/`):** An oak and brass cabinet of cards, bond paper pages (`#f1f0ec`), troff serif (`TeX Gyre Termes`), blue pencil (`Caveat`), rubber date stamps (`Courier Prime`).
+   - **Rule:** Nothing else breaks Debugger Chrome. Keep the Field Manual's styles strictly scoped inside `.mn`, its warm wood and brass on the cabinet and off the pages (owner, 2026-12-25; before that no yellows or ambers outside the plates), and keep `data-form` styles strictly scoped to active prompt play (never leaking into `.result`).
 
 ---
 
@@ -48,7 +48,7 @@ Nullion is a game about pushing stack frames. Instead of generic soft blurs or a
 ## 4. Button Primitives (Family C · Stacked Memory Frames)
 
 Every Debugger Chrome button is one of **4 core primitives + 1 hero slot** (`src/style.css`, "Debugger Chrome Button
-Primitives"). There is no global `button {}` style, so non-key buttons (`.bt-row`, `.fm-end`, binder rows) inherit nothing.
+Primitives"). There is no global `button {}` style, so non-key buttons (`.bt-row`, `.fm-end`, the Field Manual's) inherit nothing.
 
 ### 4.1 CSS primitives
 
@@ -108,7 +108,7 @@ It dims while Sound is `MUTE`.
 
 All system dialogs (**Settings**, **How to Play** mid-round, the debug player menu) share one centered, dimmed modal component (`src/ui/modal.ts`). No modal ever floats bare over `.title-foot` or clips at `800px` height.
 
-The shell is a dimmed `.ui-modal-backdrop` above the HUD and notices and below the binder, holding a `.ui-modal` with a
+The shell is a dimmed `.ui-modal-backdrop` above the HUD and notices and below the Field Manual, holding a `.ui-modal` with a
 titlebar (`.ui-modal-bar`, amber title, × key) and a body that scrolls. It carries the L2 shadow.
 
 **Behavioral contract:** Every modal closes on `Escape`, backdrop click, or `×`; saves the triggering element before opening and restores focus on close; never mutates active game timers.
@@ -133,9 +133,9 @@ Phone:    the same, with the slots on a second row and the stack slimmed to an i
 - **Title Screen cleanup:** Because the Standalone Book is always visible top-left, `.title-foot` has no Field Manual button. Title Screen stays focused on: Tagline → `UNWIND THE STACK ▾` → `How to play` → quiet build tag. The End Card keeps a Field Manual block (the HUD's book and badge, the VT323 logged count, specimen photos; `.fm-end`, owner 2026-12-14: no bar) so players discover what they logged after finishing.
 - **`?` Help Key:** Placed next to `⚙` on the top-right using `.ui-key--icon`, opens the How-to-Play modal mid-round, so players can check tiers without losing their spot; at any other time it starts the interactive tutorial.
 
-### 7.2 Standalone Pixel Binder/Book Icon (`src/ui/manual-icon.ts`)
+### 7.2 Standalone Pixel Book Icon (`src/ui/manual-icon.ts`)
 
-Distinct from square `.ui-key--icon` buttons: a small slate-and-bond physical binder with an amber unread badge
+Distinct from square `.ui-key--icon` buttons: a small slate-and-bond book with an amber unread badge
 (`.hud-book-badge`) and a crimson bookmark ribbon. It lifts on hover and bounces (`.is-catching`) when a photo lands.
 
 ### 7.3 Smart-Context Prop-Snap Behavior
@@ -143,7 +143,7 @@ Distinct from square `.ui-key--icon` buttons: a small slate-and-bond physical bi
 A first sighting's photo flies to the live centre of the book: `Hud` gives the scene `scene.snapTarget` (the book's
 rect in scene coordinates) and handles `scene.onSnapLanded` (`Hud.onPropSnapLanded`). The book bounces on every catch.
 **Never interrupt a running watchdog:** while a prompt is being read or answered it only bounces; when idle (stowed
-reveal, end card, title, scroll) the binder opens at the new entry.
+reveal, end card, title, scroll) the Field Manual opens at the new entry.
 
 ---
 
@@ -154,10 +154,10 @@ Five font lanes, across the entire codebase:
 | Font | Token / Source | Strictly Owns | Rules & Fixes |
 |---|---|---|---|
 | **7×9 Pixel Wordmark** | `src/ui/wordmark.ts` | `nullion`, `#n`, `ENDLESS`, `ONE IN A / nullion` | Brand & climax moments only. |
-| **5×7 Bitmap SVG** | `watermark.ts` → `layer-stack.ts`, `binder.ts` | RHS stack layer names, Binder HABITAT chips | Short uppercase labels only; never prose. |
+| **5×7 Bitmap SVG** | `watermark.ts` → `layer-stack.ts`, `page.ts` | RHS stack layer names, Field Manual Habitat chips | Short uppercase labels only; never prose. |
 | **Silkscreen** | `--display` | Buttons (`.ui-key`), switch thumbs, modal/section titles, tier names, reveal title, `.build-tag` | Never applied via a global `button {}`. `.build-tag` is `Silkscreen 9px`. |
 | **VT323** | `--body` | Prompts, inputs, feedback, rules, Settings descriptions, stats, tooltips, `.fm-end-sub` | **Readability floor:** `≥ 17px` for all body/tooltip copy (`VT323` has a small x-height). |
-| **Termes / Courier / Caveat** | `src/ui/binder/binder.css` | Field Manual Binder interior only | Never import or reference outside `.bd-backdrop`. |
+| **Termes / Courier / Caveat** | `src/ui/manual/manual.css`, `shell.css` | Field Manual interior only | Never import or reference outside `.mn`. |
 
 ---
 
@@ -186,10 +186,9 @@ The round history pages with `◀ ▶` `.ui-key--quiet` buttons around the shown
 - `border: 2px solid #000`
 - `box-shadow: inset 0 0 0 1px <accent>, 0 2px 0 #000, 0 4px 0 var(--stack-slice-2), 0 6px 0 #000`
 - Body font: `VT323 17px`, optional kicker: `Silkscreen 9px`.
-- Binder tooltips (`.bd-hab-pop`, `.bd-idx-pop`) remain in the Binder's own material world.
 
-### 9.6 Field Manual Binder Chrome Polish (`src/ui/binder/binder.css`)
-Keep bond, toner, slate, stamp red, and blue pencil untouched. The page arrows and close key travel down when pressed, so flipping pages feels as physical as pressing HUD keys.
+### 9.6 Field Manual Chrome Polish (`src/ui/manual/manual.css`)
+The colours shared are variables in `shell.css`: oak, brass, card and navy for the cabinet; bond, toner, slate, stamp red and blue pencil for the pages. A brass plate, a card key and the close key travel 2px down when pressed, in steps and not under reduced motion; the plate that is on is polished, the others dull. The focus ring is pale blue on oak (`--ring`) and blue pencil on paper.
 
 ---
 
@@ -209,6 +208,6 @@ Everything pinned in `docs/decisions.md` plugs cleanly into this architecture wi
 
 ## 11. Checks for a UI change
 
-- `src/ui/hud.test.ts` & `src/ui/end-card.test.ts`: assert End Card renders identically regardless of landing layer (`gui` / `bios` / `raw`); assert Settings modal opens/closes via `⚙`, `Escape`, and backdrop click, and updates `prefs` via the status switches; assert Smart-Context prop snap never opens the binder while `phase.kind === 'answering'`.
+- `src/ui/hud.test.ts` & `src/ui/end-card.test.ts`: assert End Card renders identically regardless of landing layer (`gui` / `bios` / `raw`); assert Settings modal opens/closes via `⚙`, `Escape`, and backdrop click, and updates `prefs` via the status switches; assert Smart-Context prop snap never opens the Field Manual while `phase.kind === 'answering'`.
 - Reduced motion (`.still`): assert zero keycap translate animations, zero click-glitch animations, instant modal/switch state updates.
 - Visual check across `1280×800`, `2560×1440` (`--ui` zoom), and `390×844` / `360×740` phones.
