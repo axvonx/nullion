@@ -19,6 +19,22 @@ status: draft
 
 Resuming today's stack. The clock was ticking while you were away.
 
+## notices.loading.skipped
+where: the dismissible notice bar, under the game's name on the title, at the top of the page in Endless
+when: the player pressed Skip loading; the room goes on being drawn in sight
+max: 60
+status: owner
+
+Skipping loading. Expect brief instability.
+
+## notices.endless.waiting
+where: the dismissible notice bar at the top of the page (an error)
+when: in Endless, the player has moved on but the next prompt's answers can't be fetched (no connection); it is tried again every few seconds
+max: 120
+status: draft
+
+The next prompt can't be reached. Trying again; your run is saved.
+
 ## notices.stats.reset
 where: the notice bar, and under the stats on the end card (an error)
 when: the day is over and the saved stats were unreadable

@@ -1,6 +1,7 @@
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
 import manifest from './rooms.json';
+import { progress } from '../../loading/progress';
 
 /**
  * The rooms' packed files (scripts/world3d/pack.mjs writes them and rooms.json; public/world/). A room is one module in
@@ -43,7 +44,7 @@ const kept = new Map<string, Promise<string>>();
 async function get(name: string): Promise<string> {
   const r = await fetch(BASE + name);
   if (!r.ok) throw new Error(`world: ${name}: ${r.status}`);
-  return r.text();
+  return progress.read(name, r);
 }
 /** A file's text; the shared ones stay in memory. One that failed to arrive is asked for again next time. */
 function text(name: string): Promise<string> {
@@ -61,7 +62,13 @@ function text(name: string): Promise<string> {
 async function fetchRoom(id: LayerId): Promise<void> {
   const r = ROOMS[id];
   enforce(r, `world: no packed room ${id}`);
-  await Promise.all([manifest.lib, manifest.ways, ...r.parts, ...(r.way ? [r.way] : [])].map(text));
+  const names = [manifest.lib, manifest.ways, ...r.parts, ...(r.way ? [r.way] : [])];
+  progress.expect(id, names);
+  await Promise.all(names.map(async (n) => {
+    const t = await text(n);
+    progress.got(n);
+    return t;
+  }));
 }
 
 /** Where a frame starts out: the page's markup, no scripts running yet. */

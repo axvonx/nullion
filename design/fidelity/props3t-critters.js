@@ -207,7 +207,7 @@ P3.choose = ({ vid, layer, items, seats, camera, t, THREE, scene, kit }) => {
   const L = P3C.L[layer], S = P3C.state[layer]; if (!L || L.vid !== vid) return null;
   const show = {}, ph = globalThis.SP_PHONE ?? null; L.cur = {}; GH.value = ph ? ph.h / 2 / ph.grain : 85;
   for (const e of S.out) { const at = ph ? ph.key : ''; if ((e.view_ ?? '') !== at) { e.view_ = at; e.at_ = e.walk_ = null; e.lane = undefined; } } // each picture has its own places
-  if (ph?.dress && !scene.userData.phoneDress) for (const m of (scene.userData.phoneDress = ph.dress({ ...kit, THREE }))) { m.castShadow = m.receiveShadow = true; scene.add(m); } // what only the upright shot needs for them to stand on
+  if (ph?.dress && !scene.userData.phoneDress) for (const m of (scene.userData.phoneDress = ph.dress({ ...kit, THREE, scene }))) { m.castShadow = m.receiveShadow = true; scene.add(m); } // what only the upright shot needs for them to stand on
   for (const m of scene.userData.phoneDress ?? []) m.visible = !!ph;
   if (L.dress && !scene.userData.p3dress) { scene.userData.p3dress = true; for (const m of L.dress({ ...kit, THREE })) { m.castShadow = m.receiveShadow = true; scene.add(m); } } // what the scene needs for them to stand on
   for (const e of S.out) {

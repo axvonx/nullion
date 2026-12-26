@@ -156,6 +156,35 @@ export function savedRunSeed(store: Store): number | null {
   return r.kind === 'ok' ? r.value : null;
 }
 
+/** What has to be there before a saved run can be restored: the prompts it has asked, and how deep it got (which room it stands in). */
+export interface RunPlan {
+  asked: readonly string[];
+  depth: number;
+}
+
+/** Null for a save that says too little: loadRun then reports it. */
+const PLAN: Codec<RunPlan | null> = {
+  decode: (j) => {
+    const { framesFor } = rulesFor('endless');
+    const rounds = (j as { rounds?: unknown } | null)?.rounds;
+    if (!Array.isArray(rounds)) return null;
+    const asked: string[] = [];
+    let depth = 0;
+    for (const r of rounds as ({ q?: unknown; locked?: { tier?: unknown } } | null)[]) {
+      if (typeof r?.q !== 'string') return null;
+      asked.push(r.q);
+      const tier = r.locked?.tier;
+      if (typeof tier === 'string' && isTierId(tier)) depth += framesFor(tier, depth);
+    }
+    return { asked, depth };
+  },
+};
+
+export function savedRunPlan(store: Store): RunPlan | null {
+  const r = store.record('endless.run', PLAN).read();
+  return r.kind === 'ok' ? r.value : null;
+}
+
 export type RunLoad = { kind: 'none' } | { kind: 'resumed' } | { kind: 'invalid'; reason: string };
 
 /** Restore the saved run into `game` (not started, built with `savedRunSeed`). */

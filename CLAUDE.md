@@ -89,6 +89,7 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 - `docs/devices.md`: phones (visual viewport, keyboard) and big screens (pixel and UI scale).
 - `docs/writing.md`: the game's words in `writing/<surface>.md` and how code reads them.
 - `docs/events.md`: event days (Cyber Monday pilot built, the rest spec): sky banners, event entities and screen effects keyed by `bank/themes.md`'s `event` column via `eventsOn` in `src/data/schedule.ts`.
+- `docs/loading.md`: the loading screen (`src/entry.ts`, `src/loading/`), and baking its drawings again when a room changes.
 - `docs/intro.md`: the first-run intro (`src/ui/intro/`): who sees it, its shots, what it asks of the world.
 - `docs/pins.md`: pins, the owner's "pin this" (`pins/<slug>.md`, one each: deferred work and watch-outs; a settled rule goes to its doc, a brainstorm to a design doc). The finishing commit deletes the pin and wakes what waits on it; `src/pins.test.ts` fails on a dangling `wake: pin:`.
 - `docs/art-process/`: the owner's "art process" for anything seen or heard (references, named takes, thumbnails, passes, checks, review, landed): the loop AP-0 to AP-11, the recurring critiques, agent briefs. The `art-process` skill loads it.

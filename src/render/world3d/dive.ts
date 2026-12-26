@@ -9,7 +9,10 @@ import type { RoomReaction } from '../reaction-fx';
 import type { Backdrop, BackdropHit, Cheer, Passage } from '../scene';
 import { crossingInto, type Crossing } from './crossings';
 import type { Framing } from './files';
-import { PIC_H, PIC_W, Room, STILL, StillRoom, type Nudge, type RoomHooks, type RoomWant } from './room';
+import type { Drawing } from '../../loading/drawing';
+export { pictureFor, type Picture } from './picture';
+import { PIC_H, pictureFor, type Picture } from './picture';
+import { Room, STILL, StillRoom, type Nudge, type RoomHooks, type RoomWant } from './room';
 
 /**
  * A stack's world in 3D: one room per layer, and the camera going down through them (owner, 2026-12-24; Endless too, 2026-12-25).
@@ -54,7 +57,6 @@ const SETTLE = 0.3;
 /** The largest share of the picture a thing may cover and still be shaken or copied by a reaction. */
 const MOST_OF = 0.12;
 /** Upright phones: the share of the screen the approved shot is framed in; the answer box stands before the rest, where the room's floor goes on. */
-const PHONE_AREA = 0.74;
 const PHONE_DARK = '#07070b';
 /** The shape of the upright stills' approved view, height to width (scripts/world3d/stills.mjs). */
 const STILL_TALL = 312 / 195;
@@ -62,8 +64,9 @@ const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => 
 /** The camera at the foot of a room. */
 const BOTTOM: Nudge = { x: 0, y: -MOVE.sink, z: MOVE.push };
 /** Rooms that stand at once: this one, those ahead, and as many behind as fit. Each costs memory. */
-const KEEP = { wide: 5, phone: 3 };
-const AHEAD = { wide: 3, phone: 1 };
+const KEEP = { wide: 5, phone: 4 };
+/** A one-off way down plays only into a room that stands. With one ahead, a phone had none on any fall further than the next room (owner, 2026-12-25). Each room is some 30 MB. */
+const AHEAD = { wide: 3, phone: 2 };
 /** The deepest a single answer goes from the top (13 frames) is four rooms on. */
 const STILLS_AHEAD = 4;
 /** A picture that takes this long, on and on, means the machine can't carry the rooms: stills from then on. */
@@ -83,40 +86,16 @@ const THROUGH_FREEZE: ReadonlySet<RoomReaction> = new Set(['tip']);
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k); };
-const UPRIGHT = 1.1;
-
-/** A screen's picture: which shot, its size, and how many of its rows, from the top, hold the approved view. */
-export interface Picture {
-  framing: Framing;
-  w: number;
-  h: number;
-  view: number;
-}
 
 /** How long after a landing no room is built: the reveal opens then, and half its frames were lost to it on a phone (2026-12-25). */
 const LANDED_MS = 1500;
-
-/** The upright shot is never framed in fewer rows: below about 170 its picture has less than a pixel to each of the approved one's, and comes out white. */
-const LEAST_VIEW = 190;
-
-/**
- * The picture that covers a canvas `W` x `H`. `held`: how high the upright shot already stands at this very width, 0 if it
- * doesn't. It stays as it is when the page gets lower (some browsers shorten it for the keyboard): only its bottom is cut.
- */
-export function pictureFor(W: number, H: number, held: number): Picture {
-  if (H > W * UPRIGHT || held) {
-    const h = Math.max(H, held, Math.ceil(LEAST_VIEW / PHONE_AREA));
-    return { framing: 'phone', w: W, h, view: Math.round(h * PHONE_AREA) };
-  }
-  const w = Math.max(PIC_W, W, Math.ceil((H * PIC_W) / PIC_H));
-  const h = Math.round((PIC_H * w) / PIC_W);
-  return { framing: 'wide', w, h, view: h };
-}
 
 /** One layer's place in the stack: its still picture, and its living room when it stands. */
 class Place {
   readonly still: StillRoom;
   live: Room | undefined;
+  /** The loading screen's drawing of it, while the player who skipped watches it get finished. */
+  sketch: Drawing | undefined;
 
   constructor(readonly id: LayerId, framing: Framing) {
     this.still = new StillRoom(id, framing);
@@ -131,9 +110,11 @@ class Place {
   paint(g: CanvasRenderingContext2D, x: number, y: number, top: number, { w, h, view }: Picture) {
     this.still.paint(g, x, y - top, w, view);
     const r = this.room;
-    if (!r || r.pic.width !== w || r.pic.height !== h) return;
-    if (r.below && r.below.pic.width === w && r.below.pic.height === h) g.drawImage(r.below.pic, x, y + r.below.top - top);
-    g.drawImage(r.pic, x, y + r.picTop - top);
+    if (r && r.pic.width === w && r.pic.height === h) {
+      if (r.below && r.below.pic.width === w && r.below.pic.height === h) g.drawImage(r.below.pic, x, y + r.below.top - top);
+      g.drawImage(r.pic, x, y + r.picTop - top);
+    }
+    this.sketch?.paint(g, x, y - top, w, h);
   }
 }
 
@@ -189,6 +170,7 @@ export class Dive implements Backdrop {
   /** A reaction or a dive is playing, or the camera is on its way: rooms wait with their long steps until it is over, and the reveal has opened. */
   private moving = false;
   private movedAt = -Infinity;
+  held = false;
   entering = false;
   /** The planned dive under way. */
   private route: Route | undefined;
@@ -208,6 +190,25 @@ export class Dive implements Backdrop {
   /** Rooms that stand now. */
   get rooms(): Map<LayerId, Room> {
     return new Map([...this.places.values()].flatMap((p) => (p.room ? [[p.id, p.room] as const] : [])));
+  }
+
+  /** Show a room as far as the loading screen has drawn it, until that drawing is finished. */
+  sketched(id: LayerId, drawing: Drawing | undefined) {
+    this.place(this.stack.findIndex((l) => l.id === id)).sketch = drawing;
+    if (!drawing) this.atTop = false;
+  }
+
+  /** The loading screen shows a room from its top: the camera waits there until the drawing is gone, then goes to where the run stands. */
+  atTop = false;
+
+  /** Still pictures are all this machine gets: no room will ever stand. */
+  get stills(): boolean {
+    return this.off;
+  }
+
+  /** The camera is in another room than `id`, or on its way out of it. */
+  awayFrom(id: LayerId): boolean {
+    return this.at >= 0 && (this.stack[Math.floor(this.at)]!.id !== id || this.at % 1 > 0.5);
   }
 
   /** Stand where the cursor is, at once. */
@@ -264,6 +265,12 @@ export class Dive implements Backdrop {
     return Math.round((zoneOf(p.id) - LAP) * this.px) + this.high;
   }
 
+  /** Go on building while the world is covered and not drawn (the intro's black). */
+  unseen() {
+    this.moving = false; // as last drawn, it may have been in the middle of a fall
+    this.tend();
+  }
+
   /** Build the next room that is missing, one at a time, and let go of what is over the limit. */
   private tend() {
     // the stills a fall could pass through, on their way before it starts
@@ -299,7 +306,7 @@ export class Dive implements Backdrop {
 
   /** Nothing plays, and what a landing sets off (the reveal opening, its badges flying to the stack) is over. */
   private get settled() {
-    return !this.moving && performance.now() - this.movedAt >= LANDED_MS;
+    return !this.held && !this.moving && performance.now() - this.movedAt >= LANDED_MS;
   }
 
   /** A moment when a long step is not seen: nobody types and nothing plays. */
@@ -446,6 +453,7 @@ export class Dive implements Backdrop {
     this.shift = f.shift ?? 0;
     this.paint(ctx, f, pic);
     this.moving = this.falling || f.busy === true || this.shift !== 0 || this.woken !== undefined;
+    for (const room of this.rooms.values()) room.sounds(room === this.facing && !this.moving && !f.frozen, f.reduced);
     if (this.moving) this.movedAt = performance.now();
     this.prepare(f.W, f.H);
     this.tend();
@@ -526,7 +534,10 @@ export class Dive implements Backdrop {
       this.route = undefined;
     }
     // under reduced motion the camera cuts to where the cursor is going
-    const want = riding ? route.end : this.spot(f.reduced ? this.opts.goal() : f.depth);
+    const arriving = [...this.places.values()].find((p) => p.sketch);
+    if (arriving?.sketch!.finished || arriving?.sketch!.broken) this.sketched(arriving!.id, undefined); // the living room from here on
+    const spot = this.spot(f.reduced ? this.opts.goal() : f.depth);
+    const want = riding ? route.end : this.atTop ? Math.floor(spot) : spot;
     if (this.at < 0) this.at = want;
     if (riding) this.at = route.at(f.dive!.p);
     const here = Math.floor(this.at);

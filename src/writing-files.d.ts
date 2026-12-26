@@ -3,3 +3,9 @@ declare module 'virtual:writing' {
   const files: Record<string, string>;
   export default files;
 }
+
+declare module 'virtual:writing/loading' {
+  /** writing/loading.md alone, for the page's first code. */
+  const files: Record<string, string>;
+  export default files;
+}

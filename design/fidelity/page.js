@@ -770,7 +770,7 @@ function layerSection(host, layer, ids) {
     C.lut ??= T3.paletteLut(); if (!C.lut.grow(C.arr, CHIP_MS) && !C.known) return null; C.known = true;
     gradeSize(w, h, gs); let fx; try { fx = sizedFx(G.fx); } finally { gradeSize(W, H); }
     const now_ = performance.now() / 1000, raw = later && !(C.rawAt > now_ - RAW_EVERY); if (raw) C.rawAt = now_;
-    return { w, h, lut: C.lut, vis: v, width: outline, rim: rim ?? 0, grid: [gw, gh], raw, ids: !!P3FX.active?.[layer], grade: plain ? null : { preset: G.preset, adj: G.adj, key: PAL_CACHE.get(C.arr)?.key ?? null, bloom: fx.bloom, scanlines: fx.scanlines, vignette: fx.vignette } };
+    return { w, h, lut: C.lut, vis: v, width: outline, rim: rim ?? 0, grid: [gw, gh], raw, ids: !!P3FX.active?.[layer] || !!P3FX.marks[layer]?.length, grade: plain ? null : { preset: G.preset, adj: G.adj, key: PAL_CACHE.get(C.arr)?.key ?? null, bloom: fx.bloom, scanlines: fx.scanlines, vignette: fx.vignette } };
   }
   function chipDone(r, k, hi, v, moment, gone, phone) {
     window.SP_CHIPPED = (window.SP_CHIPPED ?? 0) + 1;

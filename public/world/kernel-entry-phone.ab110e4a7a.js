@@ -1,1 +1,0 @@
-P3PHONE.views[`kernel-entry`]={cam:{ex:0,eye:1.7,ez:-2.8,f:165,vx:109,vy:122},spots:[{id:`l1`,px:[44,228],w:56,h:33},{id:`r1`,px:[148,228],w:56,h:33},{id:`l2`,px:[44,277],w:58,h:37},{id:`r2`,px:[150,277],w:58,h:37}],seats:{leg:{px:[44,181],yaw:10,scale:.64},right:{px:[150,181],yaw:-8,scale:.7}}};

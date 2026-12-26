@@ -41,6 +41,7 @@ export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountO
     source: o.source ?? PACKED,
     ...(o.onWindow ? { onWindow: o.onWindow } : {}),
     quiet,
+    acts: { want: (keys) => sound.wantActs(keys), play: (key, at) => sound.playAct(key, at), hush: () => sound.hushActs() },
     goal: () => scene.goal,
     stillOnly: still,
     onGiveUp: (why, slow) => {

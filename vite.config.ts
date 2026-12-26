@@ -1,6 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import { createReadStream, existsSync, readdirSync, readFileSync } from 'node:fs';
 import { extname, resolve, sep } from 'node:path';
+import { gzipSync } from 'node:zlib';
 import { configDefaults, defineConfig, type Plugin } from 'vitest/config';
 import { parseWritingFile } from './src/data/writing-format';
 
@@ -59,18 +60,20 @@ const WRITING_GUIDES = new Set(['README.md', 'VOICE.md']);
 /**
  * `virtual:writing`: the text of every top-level writing/<surface>.md (not README.md / VOICE.md, not writing/manual/,
  * which `virtual:manual-files` carries), keyed by `writing/<surface>.md`. Unlike the manual, drafts ship: this is
- * the game's own text. Debug-only text stays in code, so nothing here is debug-only.
+ * the game's own text. Debug-only text stays in code, so nothing here is debug-only. `virtual:writing/loading` is
+ * loading.md alone, for the loading screen, which is there before the rest.
  */
 function writingFiles(): Plugin {
   const resolved = `\0${WRITING_MODULE}`;
+  const loading = `${resolved}/loading`;
   return {
     name: 'nullion-writing',
-    resolveId: (id) => (id === WRITING_MODULE ? resolved : undefined),
+    resolveId: (id) => (id === WRITING_MODULE || id === `${WRITING_MODULE}/loading` ? `\0${id}` : undefined),
     load(id) {
-      if (id !== resolved) return undefined;
+      if (id !== resolved && id !== loading) return undefined;
       const files: Record<string, string> = {};
       for (const f of readdirSync(WRITING_DIR, { withFileTypes: true })) {
-        if (!f.isFile() || !f.name.endsWith('.md') || WRITING_GUIDES.has(f.name)) continue;
+        if (!f.isFile() || !f.name.endsWith('.md') || WRITING_GUIDES.has(f.name) || (id === loading && f.name !== 'loading.md')) continue;
         const abs = resolve(WRITING_DIR, f.name);
         this.addWatchFile(abs);
         files[`writing/${f.name}`] = readFileSync(abs, 'utf8');
@@ -81,8 +84,10 @@ function writingFiles(): Plugin {
       server.watcher.add(WRITING_DIR);
       const reload = (file: string) => {
         if (!file.startsWith(WRITING_DIR) || file.startsWith(MANUAL_DIR)) return;
-        const mod = server.moduleGraph.getModuleById(resolved);
-        if (mod) server.moduleGraph.invalidateModule(mod);
+        for (const m of [resolved, loading]) {
+          const mod = server.moduleGraph.getModuleById(m);
+          if (mod) server.moduleGraph.invalidateModule(mod);
+        }
         server.ws.send({ type: 'full-reload' });
       };
       for (const ev of ['add', 'unlink', 'change'] as const) server.watcher.on(ev, reload);
@@ -141,6 +146,31 @@ function workshop(): Plugin {
   };
 }
 
+/** Tells the page's first code (src/entry.ts) which file is the game, and how big, so it can show it arriving. */
+function gameFiles(): Plugin {
+  return {
+    name: 'nullion-game-files',
+    apply: 'build',
+    generateBundle(_, bundle) {
+      const chunks = Object.values(bundle).filter((c) => c.type === 'chunk');
+      const game = chunks.find((c) => c.facadeModuleId?.endsWith('/src/main.ts'));
+      const entry = chunks.find((c) => c.code.includes('%GAME_FILES%'));
+      if (!game || !entry) throw new Error('game files: no chunk for src/main.ts or src/entry.ts');
+      const css = [...((game as { viteMetadata?: { importedCss?: Set<string> } }).viteMetadata?.importedCss ?? [])];
+      entry.code = entry.code.replace('%GAME_FILES%', JSON.stringify({ js: game.fileName, sent: gzipSync(game.code).length, whole: Buffer.byteLength(game.code), css }));
+    },
+  };
+}
+
+/** Every world script's size as sent and as unpacked. */
+function worldSizes(): Record<string, [number, number]> {
+  const dir = resolve(import.meta.dirname, 'public/world');
+  return Object.fromEntries(readdirSync(dir).filter((f) => f.endsWith('.js')).map((f) => {
+    const b = readFileSync(resolve(dir, f));
+    return [f, [gzipSync(b, { level: 6 }).length, b.length]];
+  }));
+}
+
 // base './' so the build works from any GitHub Pages path (user.github.io/nullion/ or a custom domain).
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')) as { version: string };
 
@@ -163,8 +193,8 @@ function bankVersion(): { date: string; sha: string; dirty: boolean } {
 export default defineConfig({
   base: './',
   // The version lives in package.json only, the bank's in git; src/version.ts is where the code reads them.
-  define: { __APP_VERSION__: JSON.stringify(pkg.version), __BANK_VERSION__: JSON.stringify(bankVersion()) },
-  plugins: [manualFiles(), writingFiles(), siteText(), workshop()],
+  define: { __APP_VERSION__: JSON.stringify(pkg.version), __BANK_VERSION__: JSON.stringify(bankVersion()), __WORLD_SIZES__: JSON.stringify(worldSizes()) },
+  plugins: [manualFiles(), writingFiles(), siteText(), workshop(), gameFiles()],
   // Worktrees under .claude/worktrees are whole checkouts: without this, every test runs once per worktree (and the
   // pipeline's obvious-list check, which wants exactly one verdict, fails).
   test: { environment: 'node', exclude: [...configDefaults.exclude, '.claude/**'] },

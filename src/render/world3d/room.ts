@@ -1,3 +1,4 @@
+import { type ActPlayer, type Actor, Acts, coming, HEARD } from './acts';
 import type { RoomReaction } from '../reaction-fx';
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
@@ -6,10 +7,9 @@ import type { HoleWake } from '../black-hole';
 import type { Cheer } from '../scene';
 import { crossingInto } from './crossings';
 import { still, type Framing, type RoomSource } from './files';
+import { PIC_H, PIC_W } from './picture';
+import { progress } from '../../loading/progress';
 
-/** Drawn pixels of the approved pictures (three/kit.js). */
-export const PIC_W = 300;
-export const PIC_H = 170;
 /** Rows a still picture shows above the approved view: the ceiling a fall comes in through. The rest is floor. */
 export const STILL_TOP = 124;
 /** All its rows: down to where a fall leaves the room (stills.mjs). */
@@ -76,7 +76,13 @@ export interface RoomWindow extends Window {
   SP_REST?: () => Promise<void>;
   SP_BUILD_ALL(): number;
   SP_FULL: { get(): Record<string, unknown> };
-  SP_PLAYER: { showDay(n: number, move?: boolean): void; S: { out: Out[] }; L: { pairs: Record<string, unknown> } };
+  SP_PLAYER: {
+    showDay(n: number, move?: boolean): void;
+    S: { out: (Out & Actor)[]; props: Record<string, string> };
+    L: { pairs: Record<string, unknown>; walk?: { who?: Record<string, { pace?: number }> } };
+  };
+  /** How long one round of each critter's act takes. */
+  SP_SKETCH?: Record<string, { secs: number }>;
   SP_LAYERS: Record<string, {
     paintHi(t: number, w: number, o: Record<string, unknown>): Painted;
     paintPhone(t: number, w: number, h: number, o: Record<string, unknown>): Painted;
@@ -91,6 +97,9 @@ export interface RoomWindow extends Window {
     rarity: string;
     play(layer: string, trigger: string, option: string, key: string): void;
     stop(layer: string): void;
+    /** A sound mark comes out of `key`: a small solid thing in the room; still under reduced motion. */
+    sound(layer: string, key: string, kind: string, still?: boolean): void;
+    hushed(layer: string): void;
   };
   P3: { sets: Record<string, { items: Record<string, unknown> }>; boxes: Record<string, Record<string, { box: [number, number, number, number]; behind: boolean; critter: boolean }>> };
 }
@@ -102,6 +111,8 @@ export interface RoomHooks {
   source: RoomSource;
   /** Another clock for its frame (debug: slow motion). */
   onWindow?(win: Window): void;
+  /** Plays what its critters and props do. */
+  acts?: ActPlayer;
   /** Resolves at a moment when a long step will not be felt (nobody is typing, nothing plays). */
   quiet(): Promise<void>;
 }
@@ -180,8 +191,11 @@ export class Room {
   private drawnAt = -Infinity;
   private begun: { job: Begun; top: number; way: boolean; ms: number; w: number; h: number; hole: Room['hole'] } | undefined;
   private closed = false;
+  private still = false;
+  private readonly acts: Acts | undefined;
 
   constructor(readonly id: LayerId, private readonly day: number, readonly framing: Framing, private readonly hooks: RoomHooks) {
+    if (HEARD.has(id)) this.acts = new Acts(hooks.acts, (key, kind) => this.win!.P3FX.sound(id, key, kind, this.still));
     const el = (this.el = document.createElement('iframe'));
     el.title = id;
     el.tabIndex = -1;
@@ -214,6 +228,7 @@ export class Room {
     win.SP_REST = quiet;
     await quiet();
     if (this.closed) return;
+    progress.step(this.id, 'build', 0);
     await source.build(this.id, win);
     const until = async (what: string, ok: () => unknown) => {
       for (let i = 0; !ok(); i++) {
@@ -237,6 +252,8 @@ export class Room {
     if (this.failed) throw this.failed;
     win.SP_PLAYER.showDay(this.day, false);
     const now = () => win.performance.now();
+    progress.step(this.id, 'build', 1);
+    progress.step(this.id, 'light', 0);
     await quiet();
     const ahead = async (top: number, way?: Way) => {
       const { w, h } = size();
@@ -266,6 +283,7 @@ export class Room {
     this.drawnAt = now();
     this.enter();
     this.ready = true;
+    progress.step(this.id, 'light', 1);
     // its floor, and the one-off into it at several moments (more lamps, so every shader once more)
     const ways = [crossingInto(this.id)].flatMap((c) => (c ? WARM_AT.map((t) => c.pose(t).way) : []));
     for (const way of [undefined, ...ways]) {
@@ -278,6 +296,26 @@ export class Room {
       this.rehearse(way ? 0 : Math.round(size().h / 3), way, size());
     }
     this.warm = true;
+    if (this.acts) this.hooks.acts?.want([...win.SP_PLAYER.S.out.map((e) => e.k), ...Object.values(win.SP_PLAYER.S.props)]);
+  }
+
+  /** What its critters and props do is heard and seen while the player stands in it (`live`). */
+  sounds(live: boolean, reduced: boolean) {
+    const { win } = this;
+    if (!this.acts || !win || !this.warm || this.failed) return;
+    this.still = reduced;
+    const now = win.performance.now() / 1000;
+    const { S, L } = win.SP_PLAYER;
+    const round = (key: string) => {
+      const secs = win.SP_SKETCH?.[key]?.secs;
+      return secs === undefined ? undefined : secs / (L.walk?.who?.[key]?.pace ?? 1);
+    };
+    const on = (key: string) => this.seen.find((s) => s.key.split('@')[0] === key);
+    const pan = (key: string) => {
+      const at = on(key);
+      return at ? Math.max(-0.9, Math.min(0.9, ((at.x + at.w / 2) / this.pic.width - 0.5) * 1.8)) : 0;
+    };
+    this.acts.tick(now, live, () => coming(now, S.out, Object.values(S.props), round).filter((c) => on(c.key)), pan);
   }
 
   /** Draw one picture nobody sees: compiled is not yet drawn, and the first real one of a kind takes several times as long. */

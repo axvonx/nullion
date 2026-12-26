@@ -1,0 +1,21 @@
+{
+  "app-corner": {"kind": "setpiece", "parts": [[5.79, 6.93]], "cues": [5.82, 6.13], "every": [9, 1]},
+  "app-intercom": {"kind": "foley", "parts": [[0.06, 1.08]], "cues": [0.1, 0.83], "every": [4, 0]},
+  "app-odometer": {"kind": "foley", "parts": [[1.96, 2.75]], "cues": [2.12, 2.44], "every": [25, 2.5]},
+  "bell-bird-application": {"kind": "critter", "parts": [[2.46, 5.46]], "cues": [2.7, 3.1, 4.3, 4.7]},
+  "billboard-internet": {"kind": "setpiece", "parts": [[1.12, 3.45], [4.47, 6.71], [7.85, 10.1]], "cues": [1.215, 3.115, 4.548, 6.448, 7.882, 9.782]},
+  "bin-bot-application": {"kind": "foley", "parts": [[0.75, 5.54]], "cues": [0.79, 1.21, 1.77, 2.28, 3.79, 4.21, 4.77, 5.28], "rounds": 2},
+  "cookie-mouse-browser": {"kind": "foley", "parts": [[3.36, 5.47]], "cues": [3.4, 3.87, 4.5, 5.28]},
+  "cowboy-internet": {"kind": "foley", "parts": [[1.82, 8.42]], "cues": [1.86, 2.63, 3.13, 4.77, 6.0, 8.21]},
+  "drag-trunk-application": {"kind": "foley", "parts": [[1.47, 4.45], [5.97, 8.93]], "cues": [1.5, 1.875, 2.25, 2.625, 3.83, 4.19, 6.0, 6.375, 6.75, 7.125, 8.33, 8.69]},
+  "echo-hare-internet": {"kind": "foley", "parts": [[0.69, 5.49]], "cues": [0.73, 3.24, 5.24]},
+  "frozen-snail-application": {"kind": "foley", "parts": [[2.06, 5.52]], "cues": [2.1, 2.567, 3.033, 4.16, 4.63, 5.1]},
+  "hoop-snake-browser": {"kind": "foley", "parts": [[4.87, 7.75]], "cues": [4.9, 5.9, 7.53]},
+  "hot-potato-runtime": {"kind": "foley", "parts": [[2.55, 4.12]], "cues": [2.59, 3.575]},
+  "late-frame-browser": {"kind": "foley", "parts": [[0.27, 2.9]], "cues": [0.31, 0.64, 1.08, 2.7]},
+  "satellite-internet": {"kind": "critter", "parts": [[0.31, 5.34]], "cues": [0.34, 0.67, 0.98, 5.05]},
+  "shuffle-buntings-internet": {"kind": "critter", "parts": [[0.48, 7.13]], "cues": [0.51, 0.91, 1.27, 1.69, 2.95, 3.86, 4.79, 5.84, 6.0, 6.16, 6.33]},
+  "syn-penguins-internet": {"kind": "foley", "parts": [[5.28, 5.86]], "cues": [5.315, 5.665]},
+  "tick-bot-browser": {"kind": "foley", "parts": [[1.26, 3.47]], "cues": [1.285, 1.84, 3.2]},
+  "two-generals-internet": {"kind": "foley", "parts": [[2.27, 6.31]], "cues": [2.31, 4.12, 6.06]}
+}

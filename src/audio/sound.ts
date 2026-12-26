@@ -5,6 +5,7 @@ import type { LayerId } from '../core/layers';
 import { C_MAJOR, C_PENTATONIC, hzOf, nearestInKey, sfxHz, type NoteName } from './tonal';
 import { LAYER_ART } from '../layers';
 import type { TierId } from '../core/tiers';
+import { ACT_SOUNDS } from './acts';
 import { WAY_SOUNDS } from './ways';
 import { CASCADE, TEASE_AT, WOMM } from '../render/reaction-fx';
 import type { TitleGlitchKind } from '../ui/title-logo';
@@ -67,6 +68,9 @@ export type Timbre = {
 
 /** The layer's synth timbre and space depth (`LAYER_ART[layer].sound`). */
 const timbreFor = (layer: LayerId): Timbre => LAYER_ART[layer].sound.timbre;
+
+/** A phone's speaker loses what critters and props do beside an answer, so they are somewhat louder there (owner, 2026-12-25; +9 dB, to be heard on the owner's phone). */
+const PHONE_ACTS = 2.8;
 
 /** Time stops in some layers (SMM): no ambience, no critter or event sounds. */
 const isSilent = (layer: LayerId): boolean => LAYER_ART[layer].frozenTime === true;
@@ -363,6 +367,11 @@ export class SoundEngine {
   /** How many of them have been asked for. */
   private waysAsked = 0;
   private waysFetching = false;
+  /** What critters and props do, by key, once it is here (`wantActs`), and what sounds now. */
+  private readonly acts = new Map<string, AudioBuffer>();
+  private readonly actsWanted = new Set<string>();
+  private actsFetching = false;
+  private readonly actsOn = new Set<{ src: AudioBufferSourceNode; fade: GainNode }>();
   /** What the recordings play through: they are finished sounds, so no compressor. */
   private recorded: GainNode | null = null;
   mode: SoundMode = 'full';
@@ -401,9 +410,13 @@ export class SoundEngine {
     this.enabled = mode !== 'off';
     this.ambienceEnabled = mode === 'full';
     if (!this.enabled) this.stopReactions();
-    if (!this.ambienceEnabled) this.stopHum();
+    if (!this.ambienceEnabled) {
+      this.stopHum();
+      this.hushActs();
+    }
     this.applyMasterGain();
     void this.fetchWays();
+    void this.fetchActs();
   }
 
   setEnabled(on: boolean) {
@@ -1675,6 +1688,75 @@ export class SoundEngine {
     this.waysFetching = false;
   }
 
+  /** Fetch the recordings of what these critters and props do; those without one stay silent. */
+  wantActs(keys: readonly string[]) {
+    for (const key of keys) if (ACT_SOUNDS[key]) this.actsWanted.add(key);
+    void this.fetchActs();
+  }
+
+  private async fetchActs() {
+    if (this.actsFetching || !this.enabled || !this.ambienceEnabled || typeof OfflineAudioContext === 'undefined') return;
+    this.actsFetching = true;
+    const reader = new OfflineAudioContext(2, 1, 44100);
+    for (const key of this.actsWanted) {
+      this.actsWanted.delete(key);
+      if (this.acts.has(key)) continue;
+      try {
+        const got = await fetch(ACT_SOUNDS[key]!.url);
+        if (!got.ok) throw new Error(`${got.status}`);
+        this.acts.set(key, await reader.decodeAudioData(await got.arrayBuffer()));
+      } catch (e) {
+        console.warn(`sound: no recording for what '${key}' does: ${String(e)}`); // offline: it acts without a sound, its mark still shows
+      }
+    }
+    this.actsFetching = false;
+  }
+
+  /** A stretch of what a critter or prop does, `wait` seconds from now. A detail of the world: it follows the ambience switch. */
+  playAct(key: string, { wait, from, len, pan }: { wait: number; from: number; len: number; pan: number }) {
+    const buffer = this.acts.get(key);
+    const ctx = this.ambienceFrozen ? null : this.worldCtx();
+    if (!buffer || !ctx) return;
+    const src = ctx.createBufferSource();
+    const fade = ctx.createGain();
+    const side = ctx.createStereoPanner();
+    src.buffer = buffer;
+    side.pan.value = pan;
+    const at = ctx.currentTime + Math.max(0, wait);
+    const off = from + Math.max(0, -wait);
+    const loud = window.matchMedia?.('(pointer: coarse)').matches ? PHONE_ACTS : 1;
+    fade.gain.setValueAtTime(loud, at);
+    fade.gain.setValueAtTime(loud, at + len);
+    fade.gain.linearRampToValueAtTime(0, at + len + 0.25);
+    src.connect(fade).connect(side).connect(this.recordedOut(ctx));
+    src.start(at, off);
+    src.stop(at + len + 0.3);
+    const one = { src, fade };
+    this.actsOn.add(one);
+    src.onended = () => this.actsOn.delete(one);
+  }
+
+  /** Those sounding now fade: something bigger begins, or the player leaves. */
+  hushActs() {
+    for (const { src, fade } of this.actsOn) {
+      const t = src.context.currentTime;
+      fade.gain.cancelScheduledValues(t);
+      fade.gain.setTargetAtTime(0, t, 0.05);
+      src.stop(t + 0.3);
+    }
+    this.actsOn.clear();
+  }
+
+  /** What finished recordings play through. */
+  private recordedOut(ctx: BaseAudioContext): GainNode {
+    if (!this.recorded) {
+      this.recorded = ctx.createGain();
+      this.recorded.gain.setValueAtTime(this.recordedGain(), ctx.currentTime);
+      this.recorded.connect(ctx.destination);
+    }
+    return this.recorded;
+  }
+
   /** The recordings are finished at the game's level for the default volume. */
   private recordedGain(): number {
     return this.enabled ? VOLUME_GAIN[this.volume] / VOLUME_GAIN[3] : 0;
@@ -1688,16 +1770,11 @@ export class SoundEngine {
     const buffer = this.ways.get(id);
     const ctx = buffer && this.ensureCtx();
     if (!buffer || !ctx) return false;
-    if (!this.recorded) {
-      this.recorded = ctx.createGain();
-      this.recorded.gain.setValueAtTime(this.recordedGain(), ctx.currentTime);
-      this.recorded.connect(ctx.destination);
-    }
     const src = ctx.createBufferSource();
     const fade = ctx.createGain();
     src.buffer = buffer;
     src.connect(fade);
-    fade.connect(this.recorded);
+    fade.connect(this.recordedOut(ctx));
     const lead = mid - WAY_SOUNDS[id]!.mid;
     src.start(ctx.currentTime + Math.max(0, lead), Math.max(0, -lead));
     this.duckAmbience(lead + buffer.duration);

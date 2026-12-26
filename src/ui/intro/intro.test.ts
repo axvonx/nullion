@@ -218,6 +218,24 @@ describe('the first-run intro', () => {
     expect(h.hud.worldShows).toBe(true);
     h.until(h.ready, 'Ready');
     expect(h.hud.worldShows).toBe(false);
+    h.key('Escape'); // done with it: it listens on the window
+    h.step(1);
+  });
+
+  it('lets the world build its rooms only while it waits for the player, never under the film', () => {
+    // they were built as the world first showed: a third of the prompt shot's time was lost on a phone (2026-12-25)
+    const h = setup(false);
+    h.step(60);
+    expect(h.hud.worldMayBuild).toBe(true);
+    h.key('x');
+    h.until(() => h.hud.worldShows, 'the world shows');
+    expect(h.hud.worldMayBuild).toBe(false);
+    h.until(() => h.world.dives.length > 0, 'the dive');
+    expect(h.hud.worldMayBuild).toBe(false);
+    h.until(h.ready, 'Ready');
+    expect(h.hud.worldMayBuild).toBe(true);
+    h.key('Escape'); // done with it: it listens on the window
+    h.step(1);
   });
 });
 

@@ -11,7 +11,35 @@ player-facing release notes, when they exist, live in `writing/`.
 - The Field Manual is drawers now: one for each layer of Daily and Endless together, a wheel to choose, and creatures you can turn. (minor)
 - A finder for the Field Manual: / or Ctrl/⌘ + K. (minor)
 - Title, on short phones: the whole Field Manual button can be pressed; the wordmark's empty margin lay over the middle of it. (patch)
+
+## 0.37.0-alpha — 2026-12-25
+
+- Endless starts in a fraction of the time, a saved run too: it loads the questions it needs and fetches the next while you play. (minor)
+- The loading screen shows on every way into Endless: a saved run (drawing the room it stands in) and Restart run got a white page or nothing. (patch)
+
+## 0.36.0-alpha — 2026-12-25
+
+- Loading: a load of more than about a second shows the first room drawing itself, from blueprint to clay to colour to light, while the name comes down letter by letter with the time left under it; Skip loading brings the title at once and the room finishes behind it. Entering Endless gets it too. (minor)
+- Endless: its answers are put in order in short steps, so the page no longer freezes for about a second on the way in. (patch)
+
+## 0.35.0-alpha — 2026-12-25
+
+- Application: its critters and props can be heard, and whoever sounds lets a small solid note, spark or burst out into the room. (minor)
+
+## 0.34.5-alpha — 2026-12-25
+
+- World, on phones: sixteen of Endless's own rooms get the daily's longer lens, a flatter picture; their ways down draw back into it as they land. (patch)
+
+## 0.34.4-alpha — 2026-12-25
+
+- World, on phones: the daily's ten rooms are seen through a longer lens from further back, a flatter picture; a way down draws back into it as it lands. (patch)
+
+## 0.34.3-alpha — 2026-12-25
+
 - World, on phones: while the camera falls, shadows and the critters drawn as flat pictures stand still, so the fall is smoother. (patch)
+- Intro: the rooms are built while it waits for a key or the button, no longer while its film runs, so it plays smoothly. (patch)
+- World, on phones: two rooms ahead stand instead of one, so more falls end in their own way down. (patch)
+- World: a machine that was given still pictures for a week tries the rooms again as soon as the game has a new version. (patch)
 
 ## 0.34.2-alpha — 2026-12-25
 

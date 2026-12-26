@@ -24,6 +24,7 @@ import { GameMenu, type MenuRunActions } from './menu';
 import { createModal, type ModalHandle } from './modal';
 import { mountTactileChrome } from './tactile';
 import { TitleLogo } from './title-logo';
+import { titlePlace } from './title-place';
 import { LayerStack, makeLayerIcon } from './layer-stack';
 import { hudBookSvg } from './manual-icon';
 import { Finder, isFinderKey } from './manual/finder';
@@ -941,7 +942,8 @@ ${REVEAL_HTML}`;
    * run starts its first reading countdown (a resumed run keeps its own clock and just gets the card). Reduced
    * motion: no flash, a shorter card.
    */
-  teleportIn() {
+  /** `goesOn`: the loading screen already stands there with the name, so no flash and no second entrance. */
+  teleportIn(goesOn = false) {
     const g = this.game;
     enforce(g, 'Hud.teleportIn before setGame()');
     clearTimeout(this.teleportTimer);
@@ -951,6 +953,7 @@ ${REVEAL_HTML}`;
     const still = reducedMotion();
     const card = document.createElement('div');
     card.className = still ? 'teleport still-tp' : 'teleport';
+    if (goesOn) card.classList.add('goes-on');
     card.setAttribute('role', 'status');
     card.setAttribute('aria-label', 'nullion endless');
     const word = wordmarkCanvas('nullion', 6);
@@ -979,6 +982,14 @@ ${REVEAL_HTML}`;
     this.introHoldsTitle = true;
     this.root.classList.add('in-intro');
     this.root.inert = true;
+  }
+
+  /** The loading screen has gone. Into Endless there is no title: `teleportIn` follows. */
+  uncover(toTitle: boolean) {
+    this.introHoldsTitle = false;
+    this.root.classList.remove('in-intro');
+    this.root.inert = false;
+    if (toTitle) this.syncTitle();
   }
 
   /** The intro won't play after all: on to the title. */
@@ -1038,6 +1049,11 @@ ${REVEAL_HTML}`;
     return this.intro?.worldShows ?? true;
   }
 
+  /** Whether the world may take steps long enough to be seen: not while the intro's film runs. */
+  get worldMayBuild(): boolean {
+    return this.intro?.letsBuild ?? true;
+  }
+
   private startFromTitle(now: number) {
     const g = this.game;
     if (!g || g.phase.kind !== 'ready') return;
@@ -1093,18 +1109,11 @@ ${REVEAL_HTML}`;
     const scene = this.scene;
     if (!scene) return;
     const mark = scene.markCss();
-    const vh = toCss(window.innerHeight || 800);
-    const short = vh <= 480;
-    const gap = Math.max(short ? 8 : 14, Math.min(28, Math.round(vh * 0.03)));
-    const rawLogoBottom = Math.max(vh * 0.56, vh - (mark.top - gap));
-    // upright screens: the wordmark's letters (a little above the middle of its box) stand in the sky, above the first room's sign
-    const vw = toCss(window.innerWidth || 1280);
-    const sky = vh * (1 - 0.15) - this.els.titleScreen.querySelector<HTMLElement>('.title-logo')!.offsetHeight * 0.45;
-    const logoBottom = short ? Math.min(vh - 64, rawLogoBottom) : vh > vw * 1.1 ? Math.max(rawLogoBottom, sky) : rawLogoBottom;
-    const footTop = Math.min(vh * 0.52, mark.bottom + gap);
+    const logo = this.els.titleScreen.querySelector<HTMLElement>('.title-logo')!.offsetHeight;
+    const { logoBottom, footTop } = titlePlace(toCss(window.innerWidth || 1280), toCss(window.innerHeight || 800), mark, logo);
     const st = this.els.titleScreen.style;
-    st.setProperty('--logo-bottom', `${Math.round(logoBottom)}px`);
-    st.setProperty('--foot-top', `${Math.round(footTop)}px`);
+    st.setProperty('--logo-bottom', `${logoBottom}px`);
+    st.setProperty('--foot-top', `${footTop}px`);
   }
 
   /** The game's phase changed: the console settles into its new content. */
@@ -1263,6 +1272,14 @@ ${REVEAL_HTML}`;
         this.noticeTimer = window.setTimeout(() => (el.hidden = true), reducedMotion() ? 0 : NOTICE_FADE_MS);
       }, NOTICE_INFO_MS);
     }
+  }
+
+  /** Dismiss the notice bar if it is still showing `message` (for a wait that has ended). */
+  clearNotice(message: string) {
+    if (this.els.noticeText.textContent !== message) return;
+    clearTimeout(this.noticeTimer);
+    this.els.notice.hidden = true;
+    this.els.notice.classList.remove('fading');
   }
 
   /**

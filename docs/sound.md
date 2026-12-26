@@ -111,6 +111,20 @@ pixel glyph pops out of the thing that made it and floats up for about a second.
   `pulse(x, y)`; a setpiece with events says where they happen each frame (`SetpieceEnv.eventAt`, required with
   `setpiece.event`; the scene fails loudly without it). An event whose spot is off screen makes no sound.
 
+In the 3D rooms the marks are solid things in the room itself (`docs/world3d.md`, "Sound marks").
+
+## What critters and props do: finished recordings
+
+In the rooms named in `HEARD` (`src/render/world3d/acts.ts`; so far Application) an act has one recording on that act's own clock:
+`src/audio/acts/<key>.flac`, listed in `acts.json`, read by `src/audio/acts.ts`, played by `playAct` in `src/audio/sound.ts`.
+
+- **Who is heard:** `director`: one at a time, about three seconds between, whoever has waited longest first. An act that isn't chosen goes by
+  silently, without a mark. Nobody out of the picture is heard.
+- **When:** only while the player stands in the room and no dive or reaction is on; those fade what sounds.
+- **They follow the ambience switch** (`sfx` and `off` silence them); their marks show either way.
+- **Phones** (a coarse pointer) get them `PHONE_ACTS` louder (`docs/sound-direction.md`, "Louder on phones").
+- **Fetched** for the day's cast of a room, once it stands.
+
 ## The ways down: finished recordings
 
 The daily's nine ways down between rooms (`src/render/world3d/crossings.ts`) and, so far, ten of Endless's (loom, books,

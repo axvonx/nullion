@@ -1,0 +1,134 @@
+{
+  "internet": {
+    "wide": "still-internet-wide.d4bf9d6573.webp",
+    "phone": "still-internet-phone.cca60c5e2e.webp"
+  },
+  "browser": {
+    "wide": "still-browser-wide.cc9bb0177b.webp",
+    "phone": "still-browser-phone.5b3f4fb7bb.webp"
+  },
+  "application": {
+    "wide": "still-application-wide.5b635910f2.webp",
+    "phone": "still-application-phone.3161993dc0.webp"
+  },
+  "bytecode": {
+    "wide": "still-bytecode-wide.6309b55a1b.webp",
+    "phone": "still-bytecode-phone.4dd106eadf.webp"
+  },
+  "jit": {
+    "wide": "still-jit-wide.1bbdf30a1a.webp",
+    "phone": "still-jit-phone.58d39ae2aa.webp"
+  },
+  "runtime": {
+    "wide": "still-runtime-wide.a2e3ca104c.webp",
+    "phone": "still-runtime-phone.e8f847be2f.webp"
+  },
+  "libraries": {
+    "wide": "still-libraries-wide.25173dbbb3.webp",
+    "phone": "still-libraries-phone.5b4b7ab80b.webp"
+  },
+  "linker": {
+    "wide": "still-linker-wide.dc414f8a36.webp",
+    "phone": "still-linker-phone.6bd4d63a39.webp"
+  },
+  "userspace": {
+    "wide": "still-userspace-wide.665564a466.webp",
+    "phone": "still-userspace-phone.72806231bb.webp"
+  },
+  "kernel-entry": {
+    "wide": "still-kernel-entry-wide.3d911fe50c.webp",
+    "phone": "still-kernel-entry-phone.f4e4e09879.webp"
+  },
+  "kernel-vfs": {
+    "wide": "still-kernel-vfs-wide.9436677ead.webp",
+    "phone": "still-kernel-vfs-phone.779e9c2422.webp"
+  },
+  "kernel-mm": {
+    "wide": "still-kernel-mm-wide.748be071cf.webp",
+    "phone": "still-kernel-mm-phone.de2020d922.webp"
+  },
+  "kernel-block": {
+    "wide": "still-kernel-block-wide.b7177e68df.webp",
+    "phone": "still-kernel-block-phone.ca419a1658.webp"
+  },
+  "kernel-sched": {
+    "wide": "still-kernel-sched-wide.e2521c6741.webp",
+    "phone": "still-kernel-sched-phone.dd459950e5.webp"
+  },
+  "kernel-arch": {
+    "wide": "still-kernel-arch-wide.d78e21c3b2.webp",
+    "phone": "still-kernel-arch-phone.f0ed4b8923.webp"
+  },
+  "drivers": {
+    "wide": "still-drivers-wide.fe586624fb.webp",
+    "phone": "still-drivers-phone.249db64f08.webp"
+  },
+  "bus-fabric": {
+    "wide": "still-bus-fabric-wide.4464e2e7aa.webp",
+    "phone": "still-bus-fabric-phone.eb9cd0206a.webp"
+  },
+  "firmware": {
+    "wide": "still-firmware-wide.708a573a86.webp",
+    "phone": "still-firmware-phone.c476fffe82.webp"
+  },
+  "vmm": {
+    "wide": "still-vmm-wide.67a67d4828.webp",
+    "phone": "still-vmm-phone.6e4f5da90f.webp"
+  },
+  "ring-1": {
+    "wide": "still-ring-1-wide.4c4ece051a.webp",
+    "phone": "still-ring-1-phone.697d9adf37.webp"
+  },
+  "ept": {
+    "wide": "still-ept-wide.67292b0d4c.webp",
+    "phone": "still-ept-phone.1c8d0577ad.webp"
+  },
+  "ring-2": {
+    "wide": "still-ring-2-wide.2b4d9821c0.webp",
+    "phone": "still-ring-2-phone.adca12c281.webp"
+  },
+  "smram": {
+    "wide": "still-smram-wide.3c4885ef49.webp",
+    "phone": "still-smram-phone.4086fbbb53.webp"
+  },
+  "ring-3": {
+    "wide": "still-ring-3-wide.e438d97fc1.webp",
+    "phone": "still-ring-3-phone.71f1872c95.webp"
+  },
+  "me-minix-user": {
+    "wide": "still-me-minix-user-wide.b8d6dc6ac8.webp",
+    "phone": "still-me-minix-user-phone.c3f307b55c.webp"
+  },
+  "me-minix-kern": {
+    "wide": "still-me-minix-kern-wide.58cd1b4057.webp",
+    "phone": "still-me-minix-kern-phone.29f9cdee33.webp"
+  },
+  "microcode": {
+    "wide": "still-microcode-wide.041f864666.webp",
+    "phone": "still-microcode-phone.df13733196.webp"
+  },
+  "uarch": {
+    "wide": "still-uarch-wide.1c0f5cbdfa.webp",
+    "phone": "still-uarch-phone.b61b18dfd9.webp"
+  },
+  "rtl": {
+    "wide": "still-rtl-wide.f2c5c554c6.webp",
+    "phone": "still-rtl-phone.0d721e864c.webp"
+  },
+  "cmos": {
+    "wide": "still-cmos-wide.1935df4775.webp",
+    "phone": "still-cmos-phone.2d55165519.webp"
+  },
+  "litho": {
+    "wide": "still-litho-wide.09c9ad7aa5.webp",
+    "phone": "still-litho-phone.476e8c89ab.webp"
+  },
+  "bandgap": {
+    "wide": "still-bandgap-wide.396a745777.webp",
+    "phone": "still-bandgap-phone.d8cbd2e416.webp"
+  },
+  "landauer": {
+    "wide": "still-landauer-wide.1093a63688.webp",
+    "phone": "still-landauer-phone.d5a7187890.webp"
+  }
+}

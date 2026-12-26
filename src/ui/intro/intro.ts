@@ -143,6 +143,14 @@ export class Intro {
     return (this.shot === 'race' && this.t > 1.2) || (this.shot === 'rarer' && this.t < 0.1);
   }
 
+  /**
+   * Whether the world may build its rooms now, in steps long enough to be seen: while the film waits for the player (the
+   * caret for a first key, the button for a press), never in between. They used to be built as the world first showed.
+   */
+  get letsBuild(): boolean {
+    return this.shot === 'type' || this.shot === 'ready' || this.shot === 'still';
+  }
+
   private get def(): Omit<Shot, 'id'> {
     return SHOTS[this.shot];
   }

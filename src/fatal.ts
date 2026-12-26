@@ -41,6 +41,7 @@ export function renderFatal(err: unknown, doc: Document = document): void {
   const pre = doc.createElement('pre');
   pre.style.cssText = 'color:#ff5f7a;padding:16px;white-space:pre-wrap';
   pre.textContent = `nullion failed:\n${String(err instanceof Error ? (err.stack ?? err.message) : err)}`;
+  for (const el of doc.querySelectorAll('.loading, .ld-late')) el.remove(); // the loading screen lies beside the body, over it
   doc.body.replaceChildren(pre);
 }
 

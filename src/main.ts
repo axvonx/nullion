@@ -4,12 +4,12 @@ import { BANK, VERSION } from './version';
 import '@fontsource/silkscreen/400.css';
 import '@fontsource/vt323/400.css';
 import './style.css';
-import { buildAnswerSet, type AnswerSetSource } from './core/answers';
+import { buildAnswerSet, growingAnswerSet, type AnswerSet, type AnswerSetSource } from './core/answers';
 import { manualStore } from './game/manual';
 import { enforce } from './core/enforce';
 import { formatLocalDate, parseLocalDate, puzzleNumber } from './core/day';
 import { layerAt, rulesFor } from './core/modes';
-import { BANK_QUESTIONS, loadBankTerms, scheduledQuestions, withBankStrip } from './data/bank';
+import { BANK_QUESTIONS, fetchQuestion, loadBankTerms, scheduledQuestions, withBankStrip } from './data/bank';
 import { Game } from './game/game';
 import { mountDynamicQuips } from './ui/dynamic-quips';
 import { Session } from './game/session';
@@ -19,7 +19,9 @@ import { prepareSingularityScore } from './render/singularity';
 import { ENDLESS_SINGULARITY_DEPTH } from './core/modes';
 import { DEFAULT_SETTINGS, settings, type Settings } from './settings';
 import { prefs } from './prefs';
-import type { StackMode } from './core/layers';
+import type { LayerId, StackMode } from './core/layers';
+import { ChunkLoadError } from './data/chunk-load';
+import { savedRunPlan } from './game/endless-save';
 import type { Dive } from './render/world3d/dive';
 import { mountWorld } from './render/world3d/mount';
 import { requestPersistentStorage, sameShape, store, type Problem } from './storage';
@@ -31,6 +33,8 @@ import { READ_MS } from './game/game';
 import themesText from '../bank/themes.md?raw';
 import { eventsOn, parseThemes } from './data/schedule';
 import { setActiveEvents } from './render/v4/events';
+import { loading } from './loading/screen';
+import { progress } from './loading/progress';
 
 // Event days (docs/events.md): today's day observances from bank/themes.md put their props and banner in the world.
 // `?event=cyber-monday` previews one (comma-separated for several; `?event=` for none) in every build: it changes no
@@ -50,6 +54,15 @@ import { setActiveEvents } from './render/v4/events';
  */
 const DEBUG = import.meta.env.DEV || import.meta.env.VITE_DEBUG === '1';
 
+/** The pools' growing sets: what one Endless run fetched is there for the next. */
+const POOLS = new Map<string, AnswerSet>();
+
+/** How long after a failed fetch of the next prompt it is tried again. */
+const AGAIN_MS = 4000;
+
+/** The white-out into Endless covers the page after this long: the world behind it is no longer drawn, and leaves the machine to the load. */
+const WHITE_MS = 340;
+
 const SETS: Record<string, AnswerSetSource> = {
   bank: {
     id: 'bank',
@@ -58,9 +71,12 @@ const SETS: Record<string, AnswerSetSource> = {
     // A frozen per-day schedule, so approving categories never reshuffles a day already in play.
     daily: scheduledQuestions,
     load: async (qs) => {
-      const terms = await loadBankTerms(qs.map((q) => q.id));
-      return buildAnswerSet('bank', 'Answer bank', terms, withBankStrip(qs));
+      const terms = await loadBankTerms(qs.map((q) => q.id), (share) => progress.part('words', share * 0.95));
+      const set = buildAnswerSet('bank', 'Answer bank', terms, withBankStrip(qs));
+      progress.part('words', 1);
+      return set;
     },
+    open: () => growingAnswerSet('bank', 'Answer bank', BANK_QUESTIONS, fetchQuestion),
   },
 };
 
@@ -85,6 +101,7 @@ const clock = () => Date.now();
 const STILL_DAYS = 7;
 
 async function boot() {
+  progress.part('words', 0);
   const mount = document.getElementById('app');
   enforce(mount, '#app missing');
   // Canvas text needs the pixel font loaded before the first frame, or it falls back silently.
@@ -108,7 +125,30 @@ async function boot() {
   const playIntro = introLink || (!debugQuery && store.usage() === 'empty');
 
   const hud = new Hud(mount);
-  if (playIntro) hud.expectIntro();
+  // The loading screen covers the title until the first room stands (docs/loading.md); the intro has a beginning of its own.
+  if (playIntro) loading.drop();
+  hud.expectIntro();
+  /** Let the player through once room `id` stands, or as soon as they skip. */
+  const untilRoom = (id: LayerId, then: (shown: boolean) => void, rush = false) => {
+    const dive = world?.dive;
+    if (!dive || loading.room !== id) {
+      loading.drop();
+      if (dive) dive.atTop = false;
+      return then(false);
+    }
+    loading.stands = () => dive.awayFrom(id) || dive.stills || dive.rooms.has(id);
+    loading.ready({
+      stands: loading.stands,
+      leave: (drawing, shown) => {
+        dive.sketched(id, drawing);
+        then(shown);
+        if (drawing && !rush) {
+          hud.notify(text('notices.loading.skipped'), 'info');
+          hud.root.querySelector('.notice')!.classList.toggle('under-title', id === 'application');
+        }
+      },
+    }, rush);
+  };
   const scene = new Scene(hud.canvasEl);
   scene.collect = (entryId, layer) => manualStore.log(entryId, layer);
   // The game in play and its saves (src/game/session.ts): one per (re)start, set by startDay().
@@ -121,6 +161,9 @@ async function boot() {
   const flushSave = () => session.flush();
   // Entering Endless from the end card teleports into the run (no title screen); set until that game is up.
   let teleport = false;
+  let enteredAt = 0;
+  /** How often each world has been drawn. */
+  const drawn = new WeakMap<Dive, number>();
   // The `?endless=` URL param and the inspector's Stack mode name a mode by string: identity, not a rule, so compared here.
   const endlessParam = DEBUG ? new URLSearchParams(location.search).get('endless') : null;
   let endlessDebugMode: 'off' | 'endless' | 'true-endless' =
@@ -128,8 +171,8 @@ async function boot() {
 
 
   // The 3D rooms (src/render/world3d/), one world per day and stack. True Endless keeps the drawn world. A machine that could not carry them gets their still
-  // pictures for a week, then another try. Debug: ?world=2d keeps the old drawn world, ?world=3d brings the dive viewer.
-  const stillUntil = store.record('world.still', sameShape({ until: 0 }));
+  // pictures for a week or until the game's next version (which may be lighter), then another try. Debug: ?world=2d keeps the old drawn world, ?world=3d brings the dive viewer.
+  const stillUntil = store.record('world.still', { decode: (json) => ({ game: '', ...sameShape({ until: 0 }).decode(json) }) });
   const worldParam = DEBUG ? new URLSearchParams(location.search).get('world') : null;
   let world: { day: number; mode: StackMode; dive: Dive } | undefined;
   const showWorld = (mode: StackMode, day: number) => {
@@ -143,8 +186,8 @@ async function boot() {
       day,
       mode,
       dive: mountWorld(scene, mode, day, {
-        stillOnly: saved.kind === 'ok' && saved.value.until > day,
-        onSlow: () => stillUntil.write({ until: day + STILL_DAYS }),
+        stillOnly: saved.kind === 'ok' && saved.value.until > day && saved.value.game === VERSION,
+        onSlow: () => stillUntil.write({ until: day + STILL_DAYS, game: VERSION }),
       }),
     };
   };
@@ -169,12 +212,20 @@ async function boot() {
     const mode = endlessDebugMode === 'off' ? 'daily' : endlessDebugMode;
     // Load only what this game asks: the day's prompts, or the whole pool for Endless.
     const rules = rulesFor(mode);
-    const questions = rules.promptSource === 'day' ? source.daily(daySeed) : source.pool;
-    const set = await source.load(questions);
+    let set: AnswerSet;
+    if (rules.promptSource === 'day') set = await source.load(source.daily(daySeed));
+    else {
+      set = POOLS.get(source.id) ?? source.open();
+      POOLS.set(source.id, set);
+      // a saved run is restored from the answers to what it asked; one that names a prompt no longer in the pool is reported by its loader
+      const inPool = new Set(set.questions.map((q) => q.id));
+      const asked = (rules.persistsRun && !fresh ? savedRunPlan(store)?.asked : undefined) ?? [];
+      await set.prepare(asked.filter((id) => inPool.has(id)), (share) => progress.part('words', share * 0.9));
+    }
     if (gen !== restartGen) return;
     // Resume today's game after a reload, unless this is Endless, a debug mode, or an explicit debug restart.
     const depthDeepLink = DEBUG && new URLSearchParams(location.search).has('depth');
-    session = new Session(store, set, {
+    const next = new Session(store, set, {
       puzzle: daySeed,
       mode,
       timer: s.timer,
@@ -185,6 +236,13 @@ async function boot() {
       outside: s.outsideTier !== 'off',
       fresh,
     }, clock);
+    const now = next.game.rounds[next.game.rounds.length - 1]!.question.id;
+    if (!set.has(now)) {
+      await set.prepare([now]);
+      if (gen !== restartGen) return;
+    }
+    if (rules.promptSource === 'pool') progress.part('words', 1);
+    session = next;
     game = session.game;
     hud.outsideTier = s.outsideTier === 'off' ? null : s.outsideTier;
     const notice = session.notice;
@@ -193,9 +251,7 @@ async function boot() {
     hud.endless = () => ({
       ...shown.endless(),
       enter: () => {
-        endlessDebugMode = 'endless';
-        teleport = true;
-        restart();
+        teleportTo('endless');
       },
       back: () => {
         endlessDebugMode = 'off';
@@ -217,9 +273,7 @@ async function boot() {
           },
           restart: () => {
             endRun();
-            endlessDebugMode = mode === 'true-endless' ? 'true-endless' : 'endless';
-            teleport = true;
-            restart();
+            teleportTo(mode === 'true-endless' ? 'true-endless' : 'endless');
           },
           back: () => {
             endRun();
@@ -234,6 +288,7 @@ async function boot() {
     // An Endless run builds its own world from its run seed (a resumed run gets the same one back).
     const worldSeed = seedOverride ?? (rules.promptSource === 'pool' ? game.seed : daySeed);
     scene.setWorldSeed(worldSeed, seedOverride ?? worldSeed * 997);
+    if (teleport) hud.expectIntro();
     // Only a real daily game counts toward stats: the same rule as the save (Endless and every debug mode never do).
     hud.setGame(game, formatLocalDate(date), shown.persisting
       ? () => {
@@ -255,7 +310,18 @@ async function boot() {
     scene.setTarget(game.depth, true);
     if (teleport) {
       teleport = false;
-      hud.teleportIn();
+      if (game.tick(clock())) hud.onPhaseChange();
+      const p = game.phase;
+      if (world) {
+        // (after a restart it is the same world, looked at from far below)
+        world.dive.park();
+        world.dive.atTop = true;
+        drawn.delete(world.dive);
+      }
+      untilRoom(layerAt(game.depth, mode).id, (shown) => {
+        hud.uncover(false);
+        hud.teleportIn(shown);
+      }, p.kind === 'reading' || p.kind === 'answering');
     }
     sound.setLayer(rules.soundLayerId ?? layerAt(game.depth, mode).id);
   };
@@ -263,6 +329,18 @@ async function boot() {
 
   const restart = (fresh = false) => {
     startDay(fresh).catch(showFatal);
+  };
+
+  /** Into an Endless run, a new one or the saved one: the loading screen draws the room it stands in, if that isn't there yet. */
+  const teleportTo = (mode: 'endless' | 'true-endless') => {
+    endlessDebugMode = mode;
+    teleport = true;
+    enteredAt = performance.now();
+    if (mode === 'endless') {
+      const { id } = layerAt(savedRunPlan(store)?.depth ?? 0, mode);
+      if (world?.mode !== mode || !world.dive.rooms.has(id)) loading.start(id, 0, 'card');
+    }
+    restart();
   };
 
   hud.bind(scene, clock);
@@ -322,15 +400,58 @@ async function boot() {
     // Marked as seen before it plays; where that can't be kept it doesn't play, rather than play on every visit.
     if (introLink || store.record('intro.seen', sameShape({ on: true })).write({ on: true }) === 'ok') hud.playIntro();
     else hud.dropIntro();
+  } else if (game.phase.kind === 'ready' && game.mode === 'daily' && game.depth === 0 && (!DEBUG || location.search === '')) untilRoom('application', () => hud.uncover(true));
+  else {
+    loading.drop();
+    hud.uncover(true);
   }
+  if (DEBUG) Object.assign((window as unknown as { nullion: object }).nullion, { loading, progress, game: () => game, world: () => world?.dive }); // for the recorder
+
+  // Endless has the answers to what it may ask next fetched while the round before is played.
+  let looked: { game: Game; rev: number } | undefined;
+  let again = Infinity;
+  const fetchAhead = (wall: number) => {
+    if (looked?.game === game && looked.rev === game.rev && wall < again) return;
+    looked = { game, rev: game.rev };
+    again = Infinity;
+    const g = game;
+    const need = g.upNext().map((q) => q.id).filter((id) => !g.set.has(id));
+    if (!need.length) return;
+    g.set.prepare(need).then(
+      () => {
+        if (g === game) hud.clearNotice(text('notices.endless.waiting'));
+      },
+      (e: unknown) => {
+        if (!(e instanceof ChunkLoadError)) return showFatal(e);
+        console.warn(e);
+        if (g !== game) return;
+        again = clock() + AGAIN_MS;
+        if (!g.awaiting) return;
+        // online, the page is older than the site and its files are gone: showing the error reloads it, and the run is saved
+        if (navigator.onLine) showFatal(e);
+        hud.notify(text('notices.endless.waiting'), 'error');
+      },
+    );
+  };
 
   const tick = (now: number) => {
     const wall = clock();
     if (game.tick(wall)) hud.onPhaseChange();
     flushSave();
+    fetchAhead(wall);
     // Behind the intro's black nothing of the world shows, so it neither draws nor hums.
-    if (hud.worldShows) scene.tick(now);
-    else sound.setHum(null);
+    if (scene.backdrop) scene.backdrop.held = !hud.worldMayBuild;
+    // behind the loading screen the old world stands still, and the new one is drawn twice (it takes its size from that), then only built
+    if (world && (teleport ? now - enteredAt > WHITE_MS : loading.covers && (drawn.get(world.dive) ?? 0) >= 2)) {
+      sound.setHum(null);
+      if (!teleport) world.dive.unseen();
+    } else if (hud.worldShows) {
+      scene.tick(now);
+      if (world) drawn.set(world.dive, (drawn.get(world.dive) ?? 0) + 1);
+    } else {
+      sound.setHum(null);
+      scene.backdrop?.unseen();
+    }
     hud.update(now, scene.displayDepth, wall);
     requestAnimationFrame(tick);
   };
@@ -348,6 +469,7 @@ async function boot() {
         endlessDebugMode = 'endless';
         teleport = false;
         await startDay(true);
+        await game.set.prepare(game.set.questions.map((q) => q.id));
         // The finale's run is a played run: arriving from scroll-only mode (or with the scroll setting on), the wheel
         // must not move the camera while it plays.
         hud.setScrollMode(false);
