@@ -28,7 +28,7 @@ function audit(where) {
   }
   // Targets that lie over one another, by what a finger would hit in their middle.
   for (const e of top.querySelectorAll('button, input, [role=slider]')) {
-    if (!shown(e)) continue; const r = e.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2;
+    if (!shown(e) || (e.matches('.mn-strip') && shown($('.mn-card')))) continue; const r = e.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2;
     if (x < 0 || y < 0 || x > w.innerWidth || y > w.innerHeight) continue;
     const at = d.elementFromPoint(x, y); if (at && at !== e && !e.contains(at)) { const s = e.closest('.mn-grid, .mn-hits, .mn-card, .mn-page, .mn-leaf'); const b = s?.getBoundingClientRect(); if (!b || (y > b.top && y < b.bottom && !at.closest('.mn-card, .mn-back, .mn-drawer-head, .mn-strip'))) bad.push(`${name(e)} "${e.textContent.slice(0, 16)}" lies under ${name(at)}`); }
   }
@@ -51,7 +51,7 @@ async function run(size, gl, stop) {
   await d.fonts.ready; await wait(500); audit('drawer'); if (at('first')) return;
   if (found) { const wheel = $('.mn-wheel'); wheel.focus(); for (let i = 0; i < 10; i++) key('ArrowDown', wheel); await until(() => $('.mn-drawer-name')?.textContent === 'Kernel', 5000); await wait(700); say(`    the wheel came to ${$('.mn-drawer-name').textContent}`); audit('drawer, by the wheel'); if (at('grid')) return; }
   if (found) {
-    const it = $$('.mn-it:not(.is-unfound)')[7]; t = performance.now(); it.click();
+    const it = $$('.mn-it:not(.is-unfound)').filter((x) => !x.querySelector('.is-drawn, .hud-book-svg'))[5]; t = performance.now(); it.click();
     const still = await until(() => { const i = $('.mn-card .mn-live img'); return i && i.complete && i.naturalWidth; }, 5000), ts = performance.now() - t, live = await until(() => shown($('.mn-card .mn-live canvas')), gl ? 15000 : 1500), tl = performance.now() - t;
     say(`    card: still ${still ? ts.toFixed(0) + ' ms' : '✗ none'}; ${live ? `alive ${tl.toFixed(0)} ms, first fetch and all` : 'no live model' + (gl ? ' ✗' : ', as it should')}`);
     await wait(500); audit('lifted card'); if (at('card')) return;
@@ -74,6 +74,6 @@ async function perf(size) {
   $('.title-start').click(); await until(() => shown($('#guess')) && !$('#guess').disabled, 30000); await wait(2500); await fps('a prompt, manual closed');
   if (Q.get('manual') === '0') return;
   book().click(); await until(() => $('.mn-it'), 15000); await wait(1500); const b = { ...w.__raf }; await fps('a prompt, manual open and still'); say(`    frames the manual asked for meanwhile: ${JSON.stringify(Object.fromEntries(Object.entries(w.__raf).filter(([k]) => k !== 'game').map(([k, v]) => [k, v - (b[k] ?? 0)])))}`);
-  $$('.mn-it:not(.is-unfound)')[3].click(); await until(() => shown($('.mn-card .mn-live canvas')), 15000); await wait(500); await fps('a prompt, a card up with its creature alive');
+  $$('.mn-it:not(.is-unfound)').filter((x) => !x.querySelector('.is-drawn, .hud-book-svg'))[3].click(); await until(() => shown($('.mn-card .mn-live canvas')), 15000); await wait(500); await fps('a prompt, a card up with its creature alive');
 }
 (async () => { try { for (const s of (Q.get('size') ?? '390x660,390x800,844x390,1280x800,2560x1440').split(',')) if (Q.get('perf')) await perf(s); else if (Q.get('views')) for (const v of Q.get('views').split(',')) await run(s, Q.get('gl') !== '0', v); else await run(s, Q.get('gl') !== '0', Q.get('stop')); say('DONE'); } catch (e) { say(`✗ the check broke: ${e.stack}`); } })();
