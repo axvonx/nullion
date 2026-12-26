@@ -49,7 +49,7 @@ async function run(size, gl, stop) {
   if (at('title')) return;
   let t = performance.now(); book().click(); if (!(await until(() => $('.mn-it, .mn-sealed'), 15000))) say('  ✗ no drawer'); say(`    opened in ${(performance.now() - t).toFixed(0)} ms, files and all`);
   await d.fonts.ready; await wait(500); audit('drawer'); if (at('first')) return;
-  if (found) { const wheel = $('.mn-wheel'); wheel.focus(); for (let i = 0; i < 10; i++) key('ArrowDown', wheel); await until(() => $('.mn-drawer-name').textContent === 'Kernel', 5000); await wait(700); say(`    the wheel came to ${$('.mn-drawer-name').textContent}`); audit('drawer, by the wheel'); if (at('grid')) return; }
+  if (found) { const wheel = $('.mn-wheel'); wheel.focus(); for (let i = 0; i < 10; i++) key('ArrowDown', wheel); await until(() => $('.mn-drawer-name')?.textContent === 'Kernel', 5000); await wait(700); say(`    the wheel came to ${$('.mn-drawer-name').textContent}`); audit('drawer, by the wheel'); if (at('grid')) return; }
   if (found) {
     const it = $$('.mn-it:not(.is-unfound)')[7]; t = performance.now(); it.click();
     const still = await until(() => { const i = $('.mn-card .mn-live img'); return i && i.complete && i.naturalWidth; }, 5000), ts = performance.now() - t, live = await until(() => shown($('.mn-card .mn-live canvas')), gl ? 15000 : 1500), tl = performance.now() - t;

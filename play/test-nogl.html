@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-  <head><script>const g=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(k,...a){return /webgl/.test(k)?null:g.call(this,k,...a)};
+  <head><script>{const p=HTMLImageElement.prototype,d=Object.getOwnPropertyDescriptor(p,"src");Object.defineProperty(p,"src",{...d,set(v){if(!/^(data|blob):/.test(v)&&this.crossOrigin===null)this.crossOrigin="anonymous";d.set.call(this,v)}})}</script><script>const g=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(k,...a){return /webgl/.test(k)?null:g.call(this,k,...a)};
 window.__log=[];for(const k of ["error","warn"]){const w=console[k];console[k]=(...a)=>{__log.push(k+": "+a.map(String).join(" ").slice(0,300));w.apply(console,a)}}
 addEventListener("error",e=>__log.push("thrown: "+(e.message||(e.target&&(e.target.src||e.target.href)))),true);addEventListener("unhandledrejection",e=>__log.push("rejected: "+e.reason));
 window.__raf={};const r=requestAnimationFrame;window.requestAnimationFrame=(f)=>{const m=/(live|cabinet|manual|page|wheel)-[\w-]+\.js/.exec(new Error().stack.split("\n").slice(2,4).join())||["game"];__raf[m[1]||"game"]=(__raf[m[1]||"game"]||0)+1;return r.call(window,f)}</script>
