@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.36.0-alpha — 2026-12-25
+
 - Loading: a load of more than about a second shows the first room drawing itself, from blueprint to clay to colour to light, while the name comes down letter by letter with the time left under it; Skip loading brings the title at once and the room finishes behind it. Entering Endless gets it too. (minor)
 - Endless: its answers are put in order in short steps, so the page no longer freezes for about a second on the way in. (patch)
 
