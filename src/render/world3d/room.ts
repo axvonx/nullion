@@ -6,10 +6,9 @@ import type { HoleWake } from '../black-hole';
 import type { Cheer } from '../scene';
 import { crossingInto } from './crossings';
 import { still, type Framing, type RoomSource } from './files';
+import { PIC_H, PIC_W } from './picture';
+import { progress } from '../../loading/progress';
 
-/** Drawn pixels of the approved pictures (three/kit.js). */
-export const PIC_W = 300;
-export const PIC_H = 170;
 /** Rows a still picture shows above the approved view: the ceiling a fall comes in through. The rest is floor. */
 export const STILL_TOP = 124;
 /** All its rows: down to where a fall leaves the room (stills.mjs). */
@@ -214,6 +213,7 @@ export class Room {
     win.SP_REST = quiet;
     await quiet();
     if (this.closed) return;
+    progress.step(this.id, 'build', 0);
     await source.build(this.id, win);
     const until = async (what: string, ok: () => unknown) => {
       for (let i = 0; !ok(); i++) {
@@ -237,6 +237,8 @@ export class Room {
     if (this.failed) throw this.failed;
     win.SP_PLAYER.showDay(this.day, false);
     const now = () => win.performance.now();
+    progress.step(this.id, 'build', 1);
+    progress.step(this.id, 'light', 0);
     await quiet();
     const ahead = async (top: number, way?: Way) => {
       const { w, h } = size();
@@ -266,6 +268,7 @@ export class Room {
     this.drawnAt = now();
     this.enter();
     this.ready = true;
+    progress.step(this.id, 'light', 1);
     // its floor, and the one-off into it at several moments (more lamps, so every shader once more)
     const ways = [crossingInto(this.id)].flatMap((c) => (c ? WARM_AT.map((t) => c.pose(t).way) : []));
     for (const way of [undefined, ...ways]) {

@@ -1,0 +1,30 @@
+/* PROTOTYPE: the loading screen (src/loading/screen.ts). It lies on the page itself, outside #app. */
+html { background: #131118; }
+.loading { position: fixed; inset: 0; z-index: 60; overflow: hidden; background: #102a5c; color: #d6e8ff; font: 24px/1.05 'VT323', ui-monospace, monospace; user-select: none; }
+.loading canvas { position: absolute; left: 0; top: 0; image-rendering: pixelated; }
+.loading.out { opacity: 0; transition: opacity 300ms steps(8); pointer-events: none; }
+.loading.from-white { animation: ld-white 420ms steps(8, end); }
+@keyframes ld-white { from { filter: brightness(6) saturate(0); } }
+.ld-frame { position: absolute; inset: 14px; border: 2px solid #d6e8ff; pointer-events: none; }
+.ld-plate { position: absolute; right: 14px; bottom: 14px; display: flex; border: 2px solid #d6e8ff; background: #102a5c; }
+.ld-plate > div { padding: 9px 14px 10px; border-left: 2px solid #d6e8ff; display: flex; flex-direction: column; justify-content: flex-end; white-space: nowrap; box-sizing: border-box; }
+.ld-plate > div:first-child { border-left: 0; }
+.ld-plate small { font-size: 18px; color: #93b4e2; }
+.ld-plate .ld-b { display: grid; grid-template-columns: auto auto; gap: 2px 14px; font-size: 20px; align-content: center; color: #6f92c6; }
+.ld-plate .ld-c { width: 196px; }
+.ld-b .on { color: #ffe25a; }
+.ld-b .ok { color: #fff; }
+.ld-skip { position: absolute; left: 32px; bottom: 34px; visibility: hidden; min-height: 44px; padding: 6px 16px; cursor: pointer;
+  font: 12px 'Silkscreen', monospace; letter-spacing: 0.06em; text-transform: uppercase; color: #ebe6d6; background: #1e1a29; border: 2px solid #000;
+  box-shadow: inset 0 0 0 1px #4f4861, 0 2px 0 #000, 0 4px 0 #39334a, 0 6px 0 #000; }
+.can-skip .ld-skip { visibility: visible; }
+.ld-skip:hover { color: #ffb000; }
+.ld-skip:focus-visible { outline: 2px solid #ebe6d6; outline-offset: 2px; }
+.upright .ld-plate { left: 14px; flex-wrap: wrap; }
+.upright .ld-a { flex: 1; }
+.upright .ld-c { width: 182px; order: 2; font-size: 22px; }
+.upright .ld-plate .ld-b { order: 3; flex: 0 0 100%; border-left: 0; border-top: 2px solid #d6e8ff; grid-template-columns: repeat(4, auto); justify-content: space-between; }
+.upright .ld-skip { left: 50%; bottom: 144px; width: 164px; margin-left: -82px; }
+/* The notice after a skip: clear of the game's name while the title shows. */
+.on-title .notice.under-title { top: 158px; width: max-content; }
+@media (max-width: 640px) { .on-title .notice.under-title { top: 152px; font-size: 17px; gap: 6px; padding: 6px 6px 6px 10px; } }

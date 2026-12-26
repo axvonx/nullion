@@ -962,6 +962,14 @@ ${REVEAL_HTML}`;
     this.root.inert = true;
   }
 
+  /** PROTOTYPE: the loading screen has gone. Into Endless there is no title: `teleportIn` follows. */
+  uncover(toTitle: boolean) {
+    this.introHoldsTitle = false;
+    this.root.classList.remove('in-intro');
+    this.root.inert = false;
+    if (toTitle) this.syncTitle();
+  }
+
   /** The intro won't play after all: on to the title. */
   dropIntro() {
     this.introHoldsTitle = false;
