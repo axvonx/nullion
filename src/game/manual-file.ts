@@ -94,7 +94,7 @@ export function drawers(how: Filing, s: Seen, entries: readonly ManualEntry[] = 
   return filed;
 }
 
-/** The pages with a wet stamp, by name. */
+/** The pages with a wet stamp, in the order of filing and search (inOrder). */
 export function unread(s: Seen): ManualEntry[] {
   return MANUAL_ENTRIES.filter((e) => visible(e, s) && s.isUnread(e.id)).sort(inOrder(s));
 }

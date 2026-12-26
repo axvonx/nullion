@@ -127,10 +127,11 @@ describe('the order of things not found', () => {
     expect(names).toContainEqual(['Zebra', 'Aardvark']);
   });
   it('goes by the shallowest reached layer first', () => {
-    const two = drawer([entry('crit-sentinel'), entry('golem-firmware')]);
-    expect(ids(order(two, 'name', none))).toEqual(['golem-firmware', 'crit-sentinel']); // kernel is above firmware
-    const s = seen([], ['firmware']);
-    expect(ids(order(two, 'name', s)).sort()).toEqual(['crit-sentinel', 'golem-firmware']);
+    const living = (id: string, ...layers: LayerId[]): ManualEntry => ({ ...entry('golem-firmware'), id, sightings: layers.map((layer) => ({ ...entry('golem-firmware').sightings[0]!, layer })) });
+    const two = drawer([living('both', 'application', 'firmware'), living('kernel', 'kernel')]);
+    expect(ids(order(two, 'name', none))).toEqual(['both', 'kernel']);
+    // With the application sealed, the first is met only in the firmware, below the kernel.
+    expect(ids(order(two, 'name', seen([], ['kernel', 'firmware'])))).toEqual(['kernel', 'both']);
   });
   it('does not follow the names over the whole registry', () => {
     const lying = drawers('name', none).at(-1)!.entries;
