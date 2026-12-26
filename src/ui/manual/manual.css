@@ -1,11 +1,10 @@
-/* The Field Manual's new pages. The wheel (wheel.ts) sets --pitch, from one notch to the next, and --turned, how far it has turned. */
+/* The Field Manual's new pages. The wheel (wheel.ts) sets its height upright, --pitch, from one notch to the next, and --turned, how far it has turned. */
 
 .mn-wheel { --face: #efe3c4; --ink: #1c130a; --red: #a8241f; --edge: #8d682c;
   position: relative; flex: none; overflow: hidden; background: var(--face); color: var(--ink); outline: 3px solid var(--edge); cursor: grab;
   font-family: 'TeX Gyre Termes', 'Times', 'Times New Roman', serif; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
 .mn-wheel-across { width: 100%; height: 64px; }
-/* As long as leaves 44 px to tap of the second notch from the middle. */
-.mn-wheel-upright { width: 100%; height: 300px; }
+.mn-wheel-upright { width: 100%; } /* its height is wheel.ts's */
 .mn-wheel.is-held { cursor: grabbing; }
 .mn-wheel:focus-visible { outline-color: var(--signal); }
 

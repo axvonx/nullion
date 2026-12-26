@@ -10,6 +10,8 @@ import { toCss } from '../ui-scale';
 const PITCH = { across: 148, upright: 58 };
 /** The least a finger is given to tap, in CSS px. */
 const FINGER = 44;
+/** How high it is upright, in CSS px: as low as leaves FINGER to tap of the second notch from the middle. */
+const HIGH = 300;
 /** How far round the drum notches are drawn, in radians from the middle: past its rim. */
 const SEEN = 1.35;
 /** A scroll this long after the last, in ms, is a new one. */
@@ -30,8 +32,7 @@ export interface WheelOptions {
 
 /**
  * Chooses a drawer: a drum with a name on each notch, turned by finger, mouse, scroll wheel or keys. How it moves is the
- * Drum's (src/game/drum.ts). It fills the width it is given, and upright is as high as manual.css says. It asks for frames
- * only while it turns by itself.
+ * Drum's (src/game/drum.ts). It fills the width it is given. It asks for frames only while it turns by itself.
  */
 export class Wheel {
   readonly el = document.createElement('div');
@@ -63,6 +64,7 @@ export class Wheel {
     el.setAttribute('aria-valuemin', '0');
     el.style.touchAction = o.across ? 'pan-y' : 'none';
     el.style.setProperty('--pitch', `${this.pitch}px`);
+    if (!o.across) el.style.height = `${HIGH}px`;
     band.className = 'mn-wheel-band';
     const lens = document.createElement('div');
     lens.className = 'mn-wheel-lens';

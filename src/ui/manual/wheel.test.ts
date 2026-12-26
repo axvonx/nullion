@@ -75,6 +75,18 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
+describe('how high it is upright', () => {
+  it('leaves a finger the second notch from the middle, either way', () => {
+    for (const [notches, name] of [[2, 'Drawer 13'], [-2, 'Drawer 9']] as const) {
+      const { el } = wheel({ across: false });
+      size.h = parseFloat(el.style.height);
+      tap(el, onCurve(notches, 58, size.h));
+      settle();
+      expect(says(el)).toBe(name);
+    }
+  });
+});
+
 describe('what a wheel says', () => {
   it('is a slider with the name of its drawer', () => {
     const { el } = wheel();
