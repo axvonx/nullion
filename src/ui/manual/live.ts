@@ -33,8 +33,8 @@ const DRAG = 1 / 100, KEY = Math.PI / 12;
 const FLICK = 90, COAST = 0.5;
 /** Seconds to face the front again. */
 const FACE = 0.3;
-/** A step of its motion may take this long, in ms, and it is drawn every frame. For each ms over, it stands still for so many, while the game goes on. */
-const CHEAP = 12, REST = 8;
+/** A step of its motion may take this long, in ms, and it is drawn every frame. For each ms over, it stands still for so many, while the game goes on, but never longer than LONGEST. */
+const CHEAP = 12, REST = 8, LONGEST = 1000;
 /** Two taps this close, in ms, are one double tap; a tap moves less than this, in px. */
 const TWICE = 350, TAP = 6;
 
@@ -307,8 +307,8 @@ export class LivePlate {
       }
       if (steps) {
         const took = performance.now() - began, dear = Math.min(took, this.took); // the less of two, or something else that had the machine would count
-        this.due = dear > CHEAP ? now + dear + (dear - CHEAP) * REST : now;
-        this.took = took;
+        this.due = dear > CHEAP ? now + dear + Math.min(LONGEST, (dear - CHEAP) * REST) : now;
+        this.took = this.live ? took : 0;
       }
     }
     if (!this.live) {

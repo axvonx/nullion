@@ -364,6 +364,22 @@ describe('a model that is dear to draw', () => {
     expect(drawn.length).toBe(moments());
   });
 
+  it('never stands still for much over a second, however busy the machine is', async () => {
+    const { moments } = await costing(600);
+    run(4); // two steps that long, one after the other: it rests from here on
+    const before = moments();
+    run(105); // 1.7 s: the step itself, and a second
+    expect(moments()).toBeGreaterThan(before);
+  });
+
+  it('does not hold its first picture against it', async () => {
+    const { moments } = await costing(20, 140);
+    run(1); // its first step: with no other to go by, it is not dear yet
+    const before = moments();
+    run(1);
+    expect(moments()).toBe(before + 1);
+  });
+
   it('still turns every frame, at the moment it stands at', async () => {
     const { plate, drawn, moments } = await costing(45);
     run(3);
