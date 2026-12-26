@@ -1,7 +1,6 @@
 import './shell.css';
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
-import { didNotLoad } from '../../data/chunk-load';
 import { manualEntryById, manualStore } from '../../game/manual';
 import { reducedMotion } from '../../looks';
 import { ANY, store } from '../../storage';
@@ -9,13 +8,14 @@ import { text } from '../../text';
 import type { Cabinet } from './cabinet';
 import { button, make } from './dom';
 import type { LivePlate } from './live';
+import { closeBeside, FocusHold, Parts } from './overlay';
 
-interface Parts {
+interface Shown {
   Cabinet: typeof Cabinet;
   LivePlate: typeof LivePlate;
 }
 /** All that is shown in the manual, and its styles. It comes when the manual is first opened, so that the game starts no later for it. */
-async function loadParts(): Promise<Parts> {
+async function loadShown(): Promise<Shown> {
   const [{ Cabinet }, { LivePlate }] = await Promise.all([import('./cabinet'), import('./live')]);
   return { Cabinet, LivePlate };
 }
@@ -31,22 +31,18 @@ export class FieldManual {
   private readonly wait = make('p', 'mn-wait');
   private readonly life = new AbortController();
   private readonly unsubscribe: () => void;
+  private readonly hold: FocusHold;
+  private readonly parts: Parts<Shown>;
 
-  private parts: Parts | null = null;
-  private loading = false;
   private cabinet: Cabinet | null = null;
   /** The one plate that shows a creature alive; the cabinet lends it on. */
   private live: LivePlate | null = null;
   /** Where to open once the parts are here. */
   private wanted: [entryId?: string, layer?: LayerId] = [];
 
-  private returnFocusTo: HTMLElement | null = null;
-  /** The focus is being moved by the Tab key, not by the game. */
-  private tabbing = false;
-  private pressedBeside = false;
-
-  constructor(mount: HTMLElement, private readonly load = loadParts) {
+  constructor(mount: HTMLElement, load: () => Promise<Shown> = loadShown) {
     const { el, box, wait } = this, { signal } = this.life;
+    this.parts = new Parts(load);
     this.shut = button('mn-close', () => this.close(), '×');
     this.shut.setAttribute('aria-label', text('cabinet.close'));
     box.setAttribute('role', 'dialog');
@@ -57,13 +53,9 @@ export class FieldManual {
     el.append(box);
     el.hidden = true;
     mount.append(el);
-    // A press beside the manual closes it, but not a drag out of it that ends there.
-    el.addEventListener('pointerdown', (e) => (this.pressedBeside = e.target === el), { capture: true });
-    el.addEventListener('click', (e) => {
-      if (e.target === el && this.pressedBeside) this.close();
-    });
+    closeBeside(el, () => this.close());
+    this.hold = new FocusHold(el, () => (this.cabinet ? this.cabinet.focus() : this.shut.focus({ preventScroll: true })), signal);
     window.addEventListener('keydown', (e) => this.key(e), { signal });
-    document.addEventListener('focusin', (e) => this.keepFocus(e), { signal });
     this.unsubscribe = manualStore.subscribe(() => this.cabinet?.redraw());
   }
 
@@ -83,7 +75,7 @@ export class FieldManual {
   open(entryId?: string, layer?: LayerId): void {
     enforce(entryId === undefined || manualEntryById(entryId), `Field Manual: opened at an unknown entry ${entryId}`);
     if (!this.isOpen) {
-      this.returnFocusTo = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+      this.hold.take();
       this.el.hidden = false;
       this.el.classList.toggle('is-opening', !reducedMotion());
       this.el.classList.toggle('is-still', reducedMotion());
@@ -91,44 +83,36 @@ export class FieldManual {
       store.record('manual.page', ANY).remove();
     }
     this.wanted = [entryId, layer];
-    if (this.parts) this.fill(this.parts);
-    else void this.fetch();
+    if (this.parts.here) return this.fill(this.parts.here);
+    this.wait.textContent = text('cabinet.loading');
+    this.wait.classList.remove('is-missing');
+    void this.parts.fetch(
+      (shown) => this.isOpen && this.fill(shown),
+      () => {
+        this.wait.textContent = text('cabinet.missing');
+        this.wait.classList.add('is-missing');
+      },
+    );
+  }
+
+  /** Puts the cursor in its search line. False when there is none, because it is not open or its files are not here. */
+  find(): boolean {
+    this.cabinet?.find();
+    return this.cabinet !== null;
   }
 
   close(): void {
     if (!this.isOpen) return;
     this.el.hidden = true;
     this.empty();
-    const to = this.returnFocusTo;
-    this.returnFocusTo = null;
-    if (to && to.isConnected && !to.closest('[hidden]') && !(to instanceof HTMLInputElement && to.disabled)) to.focus({ preventScroll: true });
+    this.hold.giveBack();
   }
 
-  private async fetch(): Promise<void> {
-    if (this.loading) return;
-    this.loading = true;
-    this.wait.textContent = text('cabinet.loading');
-    this.wait.classList.remove('is-missing');
-    try {
-      this.parts = await this.load();
-    } catch (e) {
-      if (!didNotLoad(e)) return reportError(e); // a bug in them: heard as any uncaught error is
-      // Expected: offline, or a page from before a deploy. The game goes on without the manual, and the next time it opens it is asked for again.
-      console.warn('Field Manual: its files did not arrive', e);
-      this.wait.textContent = text('cabinet.missing');
-      this.wait.classList.add('is-missing');
-      return;
-    } finally {
-      this.loading = false;
-    }
-    if (this.isOpen) this.fill(this.parts);
-  }
-
-  private fill(parts: Parts): void {
+  private fill(shown: Shown): void {
     this.wait.textContent = '';
     if (!this.cabinet) {
-      this.live = new parts.LivePlate();
-      this.cabinet = new parts.Cabinet(this.live);
+      this.live = new shown.LivePlate();
+      this.cabinet = new shown.Cabinet(this.live);
       this.box.append(this.cabinet.el);
     }
     this.cabinet.open(...this.wanted);
@@ -145,23 +129,10 @@ export class FieldManual {
   // ---- the keyboard
 
   private key(e: KeyboardEvent): void {
-    if (!this.isOpen) return;
-    if (e.key === 'Tab') {
-      this.tabbing = true;
-      setTimeout(() => (this.tabbing = false)); // the focus has moved by then
-      return;
-    }
+    if (!this.isOpen || e.isComposing) return;
     if (e.key === 'Escape') {
       if (!this.cabinet?.back()) this.close();
     } else if (!this.cabinet?.key(e)) return;
     e.preventDefault();
-  }
-
-  /** The game goes on behind, and gives the focus to its answer box when a prompt opens. It gets it once the manual is closed. */
-  private keepFocus(e: FocusEvent): void {
-    if (!this.isOpen || !(e.target instanceof HTMLElement) || this.el.contains(e.target)) return;
-    if (!this.tabbing) this.returnFocusTo = e.target;
-    if (this.cabinet) this.cabinet.focus();
-    else this.shut.focus({ preventScroll: true });
   }
 }

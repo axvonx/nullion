@@ -1433,6 +1433,106 @@ describe('end card answer sheet', () => {
   });
 });
 
+describe('the finder over the game', () => {
+  const press = (key: string, on: EventTarget = document.activeElement ?? document.body, more: KeyboardEventInit = {}) => {
+    const e = new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true, ...more });
+    on.dispatchEvent(e);
+    return e;
+  };
+  const line = () => document.querySelector<HTMLInputElement>('.mn-finder input')!, isUp = () => line().closest('[hidden]') === null;
+
+  it('opens from the answer box by Ctrl or ⌘ + K, and the half-typed answer, its cursor and the clock are left alone', () => {
+    const h = setup();
+    h.toAnswering();
+    const box = h.$<HTMLInputElement>('#guess'), phase = { ...h.game.phase };
+    box.value = 'spinl';
+    box.setSelectionRange(3, 3);
+    for (const how of [{ ctrlKey: true }, { metaKey: true }]) {
+      expect(document.activeElement).toBe(box);
+      expect(press('k', box, how).defaultPrevented).toBe(true); // or the browser's own would open
+      expect(isUp()).toBe(true);
+      expect(document.activeElement).toBe(line());
+      h.step();
+      expect(press('Escape').defaultPrevented).toBe(true);
+      expect(isUp()).toBe(false);
+      expect(document.activeElement).toBe(box);
+      expect([box.value, box.selectionStart, box.selectionEnd]).toEqual(['spinl', 3, 3]);
+    }
+    expect(h.$('.game-menu').hidden).toBe(true); // Escape was the finder's
+    expect(h.game.phase).toEqual(phase);
+    h.timeOut(); // the clock went on
+    expect(h.revealUp()).toBe(true);
+  });
+
+  it('opens by / only when nothing is typed into, so that an answer can have one', () => {
+    const h = setup();
+    h.toAnswering();
+    expect(press('/', h.$('#guess')).defaultPrevented).toBe(false);
+    expect(isUp()).toBe(false);
+    h.submit(h.answerFor());
+    expect(h.revealUp()).toBe(true);
+    expect(press('/').defaultPrevented).toBe(true);
+    expect(isUp()).toBe(true);
+    press('Escape');
+    expect(document.activeElement?.classList.contains('rv-next')).toBe(true);
+  });
+
+  it('does not unwind or scroll the stack behind it', () => {
+    const h = setup();
+    h.toAnswering();
+    h.submit(h.answerFor());
+    press('/');
+    press('Enter');
+    expect(h.revealUp()).toBe(true);
+    press('Escape');
+    h.hud.setScrollMode(true);
+    press('/', document.body);
+    expect(press('PageDown', window).defaultPrevented).toBe(false);
+    press('Escape');
+    expect(press('PageDown', window).defaultPrevented).toBe(true);
+  });
+
+  it('leaves the keys to a dialog, the menu and How to play', () => {
+    const h = setup();
+    h.toAnswering();
+    const no = (what: string) => {
+      for (const e of [press('/', document.body), press('k', document.body, { ctrlKey: true })]) expect(e.defaultPrevented, what).toBe(false);
+      expect(isUp(), what).toBe(false);
+    };
+    h.$('.help-btn').click();
+    no('how to play');
+    press('Escape');
+    h.$('.menu-key').click();
+    no('the menu');
+    press('Escape');
+    press('/', document.body);
+    expect(isUp()).toBe(true);
+  });
+
+  it('leaves the keys to the interactive How to play, and to an intro that is about to play', async () => {
+    const h = setup(), taken = () => [press('/', document.body).defaultPrevented, press('k', document.body, { metaKey: true }).defaultPrevented, isUp()];
+    await h.hud.startTutorial(false);
+    expect(taken()).toEqual([false, false, false]);
+    press('Escape', document.body);
+    h.hud.expectIntro();
+    expect(taken()).toEqual([false, false, false]);
+    h.hud.dropIntro();
+    expect(taken()).toEqual([true, true, true]);
+  });
+
+  it("puts the cursor in the Field Manual's own line when that is open, and is put away when it opens", async () => {
+    const h = setup();
+    press('/', document.body);
+    h.hud.openManual();
+    expect(isUp()).toBe(false);
+    await vi.dynamicImportSettled();
+    expect(press('/').defaultPrevented).toBe(true);
+    expect(isUp()).toBe(false);
+    expect(document.activeElement).toBe(document.querySelector('.mn-line input'));
+    document.querySelector<HTMLButtonElement>('.mn-close')!.click();
+  });
+});
+
 describe('UI focus, watchdog & quip telemetry regressions', () => {
   it('moves focus into the Field Manual on open so Enter cannot unwind behind it, and guards watchdog focus behind it', () => {
     const h = setup();

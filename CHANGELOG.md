@@ -9,6 +9,7 @@ player-facing release notes, when they exist, live in `writing/`.
 ## Unreleased
 
 - The Field Manual is drawers now: one for each layer of Daily and Endless together, a wheel to choose, and creatures you can turn. (minor)
+- A finder for the Field Manual: / or Ctrl/⌘ + K. (minor)
 - World, on phones: while the camera falls, shadows and the critters drawn as flat pictures stand still, so the fall is smoother. (patch)
 
 ## 0.34.2-alpha — 2026-12-25

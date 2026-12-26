@@ -65,6 +65,16 @@ function near(a: string, b: string): boolean {
   );
 }
 
+/** Its layers that the player can know of. */
+const knownLayers = (e: ManualEntry, s: Seen) => indexed(e).layers.filter((l) => s.hasReached(l.layer) || (s.isFound(e.id) && s.hasLayer(e.id, l.layer)));
+
+/** The layer to show something in that was searched for: one the query names, else one it was found in, its home first. None that the player cannot know of. */
+export function layerFor(e: ManualEntry, q: string, s: Seen): LayerId | undefined {
+  const terms = words(q), named = (l: Indexed['layers'][number]) => terms.some((t) => l.no === t || l.name.some((w) => w.startsWith(t)));
+  const rank = (l: Indexed['layers'][number]) => (named(l) ? 4 : 0) + (s.hasLayer(e.id, l.layer) ? 2 : 0) + (l.home ? 1 : 0);
+  return knownLayers(e, s).sort((a, b) => rank(b) - rank(a))[0]?.layer;
+}
+
 /** How well one query word matches `e`; 0 is not at all. With `typos`, a word over three letters may be one edit out. */
 function score(e: ManualEntry, term: string, s: Seen, typos: boolean): number {
   const x = indexed(e);
@@ -74,7 +84,7 @@ function score(e: ManualEntry, term: string, s: Seen, typos: boolean): number {
   const up = (v: number) => {
     best = Math.max(best, v);
   };
-  const layers = x.layers.filter((l) => s.hasReached(l.layer) || (found && s.hasLayer(e.id, l.layer)));
+  const layers = knownLayers(e, s);
   for (const l of layers) {
     if (l.no === term) up(70);
     if (starts(l.name)) up(l.home ? 34 : 24);

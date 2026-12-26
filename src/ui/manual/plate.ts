@@ -1,6 +1,6 @@
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
-import { castKeyOf, manualEntryById, type ManualSighting } from '../../game/manual';
+import { castKeyOf, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
 import { LAYER_ART } from '../../layers';
 import { reducedMotion } from '../../looks';
 import { CritterSystem } from '../../render/critters';
@@ -58,6 +58,13 @@ const isLoaded = (img: HTMLImageElement) => img.complete && img.naturalWidth > 0
 function castSprite(key: string): Sprite {
   const [w, h] = castPlate(key), image = castImage(key);
   return { w, h, image, draw: (ctx) => void (isLoaded(image) && ctx.drawImage(image, 0, 0)) };
+}
+
+/** How a thing looks in a layer if it was found there, else where it was found first; null if it was not. */
+export function figureOf(e: ManualEntry, layer: string | undefined): ManualSighting | null {
+  if (!manualStore.isFound(e.id)) return null;
+  const seen = e.sightings.filter((s) => manualStore.hasLayer(e.id, s.layer));
+  return seen.find((s) => s.layer === layer) ?? seen[0] ?? null;
 }
 
 /** What a 3D room holds shows as it stands there; the rest is the 2D world's own drawing. */

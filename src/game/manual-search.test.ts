@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { STACK_ORDER, type LayerId } from '../core/layers';
 import { MANUAL_ENTRIES } from './manual';
 import { drawers, type Seen } from './manual-file';
-import { search } from './manual-search';
+import { layerFor, search } from './manual-search';
 
 const seen = (found: readonly string[], reached: readonly LayerId[], foundIn: readonly LayerId[] = []): Seen => ({
   isFound: (id) => found.includes(id),
@@ -13,6 +13,20 @@ const seen = (found: readonly string[], reached: readonly LayerId[], foundIn: re
 const all = seen(MANUAL_ENTRIES.map((e) => e.id), STACK_ORDER);
 const none = seen([], STACK_ORDER);
 const ids = (q: string, s: Seen = all) => search(q, s).map((e) => e.id);
+
+describe('the layer something is shown in', () => {
+  const sentinel = MANUAL_ENTRIES.find((e) => e.id === 'crit-sentinel')!; // at home in Firmware, and lives in Hypervisor too
+  it('is one the query names, else one it was found in, else its home', () => {
+    expect(layerFor(sentinel, 'sentinel', all)).toBe('firmware');
+    expect(layerFor(sentinel, 'hyperv', all)).toBe('ring-1');
+    expect(layerFor(sentinel, 'sentinel', seen(['crit-sentinel'], STACK_ORDER, ['ring-1']))).toBe('ring-1');
+    expect(layerFor(sentinel, 'uefi', seen(['crit-sentinel'], STACK_ORDER, ['ring-1']))).toBe('firmware');
+  });
+  it('is none that the player does not know of', () => {
+    expect(layerFor(sentinel, 'firmware', seen([], ['ring-1']))).toBe('ring-1');
+    expect(layerFor(sentinel, 'firmware', seen([], []))).toBeUndefined();
+  });
+});
 
 describe('search', () => {
   it('finds by name, tag, rarity and kind', () => {

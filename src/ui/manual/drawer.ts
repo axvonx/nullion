@@ -5,10 +5,10 @@ import { letter, order, type Drawer } from '../../game/manual-file';
 import { reducedMotion } from '../../looks';
 import { text } from '../../text';
 import { hudBookSvg } from '../manual-icon';
-import { figureOf, INTRO, LiftedCard, type Item } from './card';
+import { INTRO, LiftedCard, type Item } from './card';
 import { button, make, Switch } from './dom';
 import type { LivePlate } from './live';
-import { stillPicture } from './plate';
+import { figureOf, stillPicture } from './plate';
 import { LetterStrip } from './strip';
 
 export type Order = 'name' | 'rarity';

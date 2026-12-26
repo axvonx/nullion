@@ -1,3 +1,5 @@
+import { text } from '../../text';
+
 /** The Field Manual's own way to make elements. */
 
 type Body = readonly (Node | string)[];
@@ -14,6 +16,19 @@ export function button(className: string, onClick: () => void, ...body: Body): H
   b.type = 'button';
   b.addEventListener('click', onClick);
   return b;
+}
+
+/** A line to search the manual by; Results makes the list under it and says the rest of what it is. */
+export function searchBox(): HTMLInputElement {
+  const box = make('input', 'mn-search');
+  box.type = 'text';
+  box.placeholder = text('cabinet.search.placeholder');
+  box.autocomplete = 'off';
+  box.spellcheck = false;
+  box.enterKeyHint = 'go';
+  const more = { role: 'combobox', 'aria-label': text('cabinet.search.label'), 'aria-autocomplete': 'list', 'aria-expanded': 'false', autocapitalize: 'none', autocorrect: 'off' };
+  for (const [name, value] of Object.entries(more)) box.setAttribute(name, value);
+  return box;
 }
 
 /**

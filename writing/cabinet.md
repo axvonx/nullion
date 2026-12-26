@@ -177,6 +177,90 @@ status: draft
 
 The manual did not arrive. Close it and open it again; if that does not help, reload the page.
 
+## cabinet.search.label
+where: the search line of the Field Manual, at its head and over the game (/ or Ctrl/⌘ + K), read out by a screen reader
+when: it gets the keyboard focus
+status: draft
+
+Search the Field Manual
+
+## cabinet.search.placeholder
+where: the search line of the Field Manual, at its head and over the game
+when: nothing is typed in it
+max: 26
+status: draft
+
+Name, layer or rarity
+
+## cabinet.search.clear
+where: the button at the end of the search line at the head of the Field Manual
+when: something is typed in the line
+max: 6
+status: draft
+
+Clear
+
+## cabinet.search.new
+where: the button beside the search line at the head of the Field Manual, which lists the pages with something new
+when: something was logged whose page has not been looked at since
+max: 11
+vars: {count}
+status: draft
+
+New {count}
+
+## cabinet.search.results
+where: the results of a search in the Field Manual, read out by a screen reader
+when: they get the keyboard focus
+status: draft
+
+Results
+
+## cabinet.search.one
+where: over the results of a search in the Field Manual
+when: there is one
+status: draft
+
+1 page
+
+## cabinet.search.count
+where: over the results of a search in the Field Manual
+when: there are several, and all are shown
+vars: {count}
+status: draft
+
+{count} pages
+
+## cabinet.search.first
+where: over the results of a search in the Field Manual
+when: there are more than it shows
+vars: {count}, {shown}
+status: draft
+
+{count} pages, the first {shown} shown
+
+## cabinet.search.none
+where: over the place of the results of a search in the Field Manual
+when: there are none
+status: draft
+
+Nothing matches.
+
+## cabinet.search.sealed-one
+where: beside the number of results of a search in the Field Manual
+when: one layer has not been reached yet; what lives only there is not searched
+status: draft
+
+1 layer still sealed
+
+## cabinet.search.sealed
+where: beside the number of results of a search in the Field Manual
+when: several layers have not been reached yet; what lives only there is not searched
+vars: {count}
+status: draft
+
+{count} layers still sealed
+
 ## cabinet.close
 where: the × at the top of the Field Manual, read out by a screen reader
 when: the manual is open

@@ -10,6 +10,7 @@ import { DrawerView, type Order } from './drawer';
 import type { LivePlate } from './live';
 import { ManualPage } from './page';
 import { readPlace, writePlace } from './place';
+import { SearchLine } from './search-line';
 import { Wheel } from './wheel';
 
 /** Where the wheel stands beside the drawer, and a page's two leaves side by side: as in manual.css. */
@@ -25,6 +26,7 @@ export class Cabinet {
   private readonly cover = make('div', 'mn-cover');
   private readonly filings: Switch<Filing>;
   private readonly drawer: DrawerView;
+  private readonly search: SearchLine;
   private readonly page: ManualPage;
   private readonly wide = window.matchMedia(WIDE);
   private readonly life = new AbortController();
@@ -46,7 +48,8 @@ export class Cabinet {
     this.filings = new Switch<Filing>('mn-filing', text('cabinet.filing.label'), [['layer', text('cabinet.filing.layer')], ['name', text('cabinet.filing.name')], ['rarity', text('cabinet.filing.rarity')]], (how) => this.file(how));
     this.drawer = new DrawerView({ live, open: (e) => this.turnTo(e, this.how === 'layer' ? this.layer : undefined), sort: (by) => this.sort(by) });
     this.page = new ManualPage({ live, go: (id) => this.turnTo(known(id)), back: () => this.back() });
-    this.desk.append(make('div', 'mn-top', this.filings.el), this.drawer.el);
+    this.search = new SearchLine({ open: (e, layer) => this.turnTo(e, layer), onChange: () => this.sift() });
+    this.desk.append(make('div', 'mn-top', this.search.el, this.filings.el), make('div', 'mn-place', this.drawer.el, this.search.results.el));
     this.cover.append(this.page.el);
     this.cover.hidden = true;
     this.el.append(this.desk, this.cover);
@@ -71,7 +74,7 @@ export class Cabinet {
     if (e) this.turnTo(e);
   }
 
-  /** One step back: from the page to its card, from the card to the drawer. False when there is nothing left to step back from. */
+  /** One step back: from the page to its card or to the results, from the card or the results to the drawer. False when there is nothing left to step back from. */
   back(): boolean {
     if (this.entry) {
       this.shut();
@@ -82,22 +85,30 @@ export class Cabinet {
       this.remember();
       return true;
     }
-    if (this.drawer.lifted === null) return false;
-    this.drawer.lower();
+    if (this.drawer.lifted !== null) this.drawer.lower();
+    else if (this.search.searching) this.search.clear();
+    else return false;
     return true;
   }
 
-  /** Right and left, wherever the focus is, go to the next card and the one before. True if it took the key. */
+  /** Puts the cursor in the search line, from a page too. */
+  find(): void {
+    if (this.entry) this.back();
+    this.search.edit();
+  }
+
+  /** Right and left, wherever the focus is but in the search line, go to the next card and the one before. True if it took the key. */
   key(e: KeyboardEvent): boolean {
     if (this.entry || this.drawer.lifted === null || e.altKey || e.ctrlKey || e.metaKey) return false;
-    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return false;
+    if ((e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') || e.target instanceof HTMLInputElement) return false;
     this.drawer.step(e.key === 'ArrowRight' ? 1 : -1);
     return true;
   }
 
-  /** The keyboard begins on the page if one is open, else on the wheel. */
+  /** The keyboard begins on the page if one is open, else with the results of a search, else on the wheel. */
   focus(): void {
-    (this.entry ? this.page.el.querySelector<HTMLElement>('.mn-back') : this.wheel?.el)?.focus({ preventScroll: true });
+    if (!this.entry && this.search.searching) this.search.focus();
+    else (this.entry ? this.page.el.querySelector<HTMLElement>('.mn-back') : this.wheel?.el)?.focus({ preventScroll: true });
   }
 
   /** After the manual's store changed: all of it again, in its place. */
@@ -109,6 +120,7 @@ export class Cabinet {
     const faces = (ds: Drawer[]) => ds.map((d) => [d.id, d.sealed, d.unread].join()).join('|');
     if (faces(was) !== faces(this.all)) this.wheel!.reset(this.all, this.at); // else it goes on turning
     this.showDrawer();
+    this.search.redraw();
     if (this.entry) this.page.show(this.entry);
   }
 
@@ -127,12 +139,14 @@ export class Cabinet {
     this.shut();
     this.under = null;
     this.drawer.lower();
+    this.search.clear();
     this.how = 'layer';
     this.layer = layer;
     this.fill(STACK_ORDER.indexOf(layer));
   }
 
   private file(how: Filing): void {
+    this.search.clear();
     if (how === this.how) return;
     this.how = how;
     const { lifted } = this.drawer, all = drawers(how, manualStore), home = how === 'layer' ? STACK_ORDER.indexOf(this.layer) : 0;
@@ -181,7 +195,16 @@ export class Cabinet {
   private rest(i: number): void {
     this.at = i;
     this.drawer.lower();
+    this.search.clear();
     this.arrive();
+  }
+
+  /** The results of a search lie in the drawer's place while there are any, and a lifted card would be under them. */
+  private sift(): void {
+    const { searching } = this.search;
+    if (searching) this.drawer.lower();
+    this.desk.classList.toggle('is-searching', searching);
+    if (!searching && this.search.results.el.contains(document.activeElement)) this.focus(); // they had it, and are gone
   }
 
   // ---- the page

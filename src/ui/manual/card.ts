@@ -1,4 +1,4 @@
-import { castKeyOf, MANUAL_RARITIES, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
+import { castKeyOf, MANUAL_RARITIES, type ManualEntry, type ManualSighting } from '../../game/manual';
 import { reducedMotion } from '../../looks';
 import { text } from '../../text';
 import { hudBookSvg } from '../manual-icon';
@@ -157,11 +157,4 @@ function told(e: ManualEntry): Node[] {
 
 function intro(): Node[] {
   return [make('p', '', text('cabinet.intro.description')), make('p', '', text('cabinet.intro.logging')), make('p', '', text('cabinet.intro.rarity'))];
-}
-
-/** How a thing looks in a layer if it was found there, else where it was found first; null if it was not. */
-export function figureOf(e: ManualEntry, layer: string): ManualSighting | null {
-  if (!manualStore.isFound(e.id)) return null;
-  const seen = e.sightings.filter((s) => manualStore.hasLayer(e.id, s.layer));
-  return seen.find((s) => s.layer === layer) ?? seen[0] ?? null;
 }

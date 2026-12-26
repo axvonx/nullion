@@ -26,6 +26,7 @@ import { mountTactileChrome } from './tactile';
 import { TitleLogo } from './title-logo';
 import { LayerStack, makeLayerIcon } from './layer-stack';
 import { hudBookSvg } from './manual-icon';
+import { Finder, isFinderKey } from './manual/finder';
 import { FieldManual } from './manual/manual';
 import { manualStore } from '../game/manual';
 import { sound } from '../audio/sound';
@@ -211,6 +212,7 @@ export class Hud {
   private titleLogo: TitleLogo;
   private layerStack: LayerStack;
   private manual: FieldManual;
+  private readonly finder: Finder;
   private titleOpen = false;
   /** The first-run intro, while its layer is up; and whether it still holds the title screen back. */
   private intro: Intro | undefined;
@@ -366,6 +368,10 @@ ${REVEAL_HTML}`;
     });
     this.tableCheck = new TableCheck(mount, () => this.scene);
     this.manual = new FieldManual(document.body); // above the HUD's stacking context (and the debug inspector)
+    this.finder = new Finder(document.body, { open: (entryId) => this.openManual(entryId) });
+    window.addEventListener('keydown', (ev) => {
+      if (this.root.isConnected && isFinderKey(ev) && this.find()) ev.preventDefault(); // else it is the browser's
+    });
     this.els.hudBook.prepend(hudBookSvg(32));
     this.els.hudBook.addEventListener('click', () => this.openManual());
     const syncManualBadges = () => {
@@ -387,7 +393,7 @@ ${REVEAL_HTML}`;
     this.menu = new GameMenu(mount, this.els.barLeft, {
       game: () => this.game,
       clock: () => this.clock(),
-      busy: () => this.hasOpenOverlay() || this.tutorial.isActive || this.introHoldsTitle || this.intro !== undefined,
+      busy: () => this.isBusy(),
       openManual: () => this.openManual(),
       openSettings: () => prefsMenu.open(),
       runActions: () => {
@@ -468,7 +474,20 @@ ${REVEAL_HTML}`;
   }
 
   private hasOpenOverlay(): boolean {
-    return this.menu.isOpen || this.manual.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
+    return this.menu.isOpen || this.manual.isOpen || this.finder.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
+  }
+
+  /** Something has the keys to itself: a dialog, How to play or the intro. */
+  private isBusy(): boolean {
+    return this.hasOpenOverlay() || this.tutorial.isActive || this.introHoldsTitle || this.intro !== undefined;
+  }
+
+  /** The cursor into the search of the Field Manual: its own line while it is open, else the finder over the game. False where neither can be had now. */
+  private find(): boolean {
+    if (this.manual.isOpen) return this.manual.find();
+    if (this.isBusy() && !this.finder.isOpen) return false;
+    this.finder.show();
+    return true;
   }
 
   bind(scene: Scene, now: () => number) {
@@ -610,7 +629,7 @@ ${REVEAL_HTML}`;
     window.addEventListener('touchend', endTouchScroll, { passive: true });
     window.addEventListener('touchcancel', endTouchScroll, { passive: true });
     window.addEventListener('keydown', (ev) => {
-      if (!this.root.isConnected || this.manual.isOpen) return; // the Field Manual has the keys while it is open
+      if (!this.root.isConnected || this.manual.isOpen || this.finder.isOpen) return; // the Field Manual and its finder have the keys while they are open
       if (ev.key === 'Enter' && !ev.defaultPrevented && !ev.metaKey && !ev.ctrlKey && !ev.altKey && this.reveal.isOpen && !this.hasOpenOverlay() && !this.singularityTriggered && !this.singularity.isActive) {
         // Default Enter to "Unwind further" when nothing else is focused (e.g., after clicking the canvas/background).
         const active = document.activeElement;
@@ -1616,6 +1635,7 @@ ${REVEAL_HTML}`;
 
   /** Open the Field Manual (used by the title/end-of-day buttons and the debug inspector). */
   openManual(entryId?: string) {
+    this.finder.hide();
     // It opens at the drawer of the layer the player is at; on the title screen they are at none, so it opens where it was left.
     const g = this.game;
     const atLayer = g && this.scene && (g.phase.kind !== 'ready' || this.scrollMode) ? layerAt(this.scene.displayDepth, g.mode).id : undefined;

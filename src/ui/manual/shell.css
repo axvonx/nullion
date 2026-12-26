@@ -9,6 +9,9 @@
   position: fixed; inset: 0; z-index: 60; background: rgba(6, 6, 10, 0.72); color: var(--toner); color-scheme: light; font: 18px/1.32 var(--serif);
   padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
 }
+/* What is hidden stays hidden, whatever display a rule here or in manual.css gives it: the plate hides its canvas until there is a model to draw. */
+.mn[hidden], .mn [hidden] { display: none !important; }
+
 .mn-box { position: relative; width: 100%; height: 100%; max-height: var(--vvh, calc(100dvh / var(--ui, 1))); background: var(--bond); overflow: hidden; }
 .mn.is-opening .mn-box { animation: mn-open 160ms ease-out; }
 @keyframes mn-open { from { opacity: 0; transform: translateY(10px); } }
@@ -21,11 +24,26 @@
 .mn-close:hover { color: var(--stamp); }
 .mn-close:focus-visible { outline: 3px solid var(--pencil); outline-offset: -5px; }
 
+/* A line to search it by, at its head and in the finder. 16px at the least, or an iPhone zooms in on it. */
+.mn-search { flex: 1; width: 100%; min-width: 0; height: 46px; box-sizing: border-box; padding: 0 12px; border: 1px solid var(--toner); border-radius: 0; background: #fbfaf6; color: inherit; font: 18px/1 var(--serif); }
+.mn-search::placeholder { color: var(--toner-dim); opacity: 1; }
+.mn-search:focus-visible { outline: 3px solid var(--pencil); outline-offset: -2px; }
+
+/* The finder (finder.ts): the line and what it finds, over the dimmed game, no higher than a keyboard leaves it. */
+.mn-slip { display: flex; flex-direction: column; width: min(640px, 100% - 16px); max-height: calc(var(--vvh, calc(100dvh / var(--ui, 1))) - 16px); margin: 8px auto 0; box-sizing: border-box; padding: 8px; background: var(--bond); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6); }
+.mn-slip > .mn-search { flex: none; }
+.mn-slip > .mn-results { margin-top: 8px; }
+.mn-slip > .mn-missing { margin: 0; padding: 14px 8px; font-style: italic; }
+.mn-slip > .mn-missing:empty { display: none; }
+.mn-finder.is-opening > .mn-slip { animation: mn-open 160ms ease-out; }
+
 /* Said only when there is something to wait for. */
 .mn-wait { position: absolute; inset: 0; margin: auto; height: fit-content; padding: 0 32px; text-align: center; font-style: italic; }
 .mn-wait:not(.is-missing) { animation: mn-late 200ms 400ms both; }
 @keyframes mn-late { from { opacity: 0; } }
 
 @media (min-width: 901px) and (min-height: 521px) {
+  .mn-slip { margin-top: 72px; max-height: min(560px, var(--vvh, calc(100dvh / var(--ui, 1))) - 96px); }
+  .mn-slip > .mn-search { height: 54px; font-size: 22px; }
   .mn-box { position: absolute; inset: 0; margin: auto; width: min(1120px, 100% - 48px); height: min(800px, 100% - 40px); }
 }

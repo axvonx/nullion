@@ -394,14 +394,18 @@ export function mountInspector(reg: Registry, opts: InspectorOpts) {
       ev.preventDefault();
       setOpen(!open);
       if (!open) search.focus();
-    } else if (open && ev.key === '/' && !typing(ev.target)) {
-      ev.preventDefault();
-      search.focus();
-      search.select();
     } else if (open && ev.key === 'Escape' && panel.contains(ev.target as Node)) {
       setOpen(false);
     }
   });
+
+  // While it is open / is its own, before the game's finder hears it; but over the inspector lies the Field Manual, whose line it is then.
+  window.addEventListener('keydown', (ev) => {
+    if (ev.key !== '/' || ev.metaKey || ev.ctrlKey || ev.altKey || !view.get().open || typing(ev.target) || document.querySelector('.mn:not([hidden])')) return;
+    ev.preventDefault();
+    search.focus();
+    search.select();
+  }, { capture: true });
 
   reg.subscribe(render);
   render();

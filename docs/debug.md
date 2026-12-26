@@ -39,7 +39,7 @@ screenshots of the old surfaces and the B × D hybrid prototypes, is in `.lavish
 
 ## Use
 
-- **Open:** the 🐞 (bottom-right) or the `` ` `` key. **Search:** `/`; Enter runs (or flips) the first result; Esc
+- **Open:** the 🐞 (bottom-right) or the `` ` `` key. **Search:** `/` (while the inspector is open and the Field Manual is not; otherwise it is the game's finder, `docs/gameplay-ui.md`); Enter runs (or flips) the first result; Esc
   clears, then closes. ← / → step the glitch demo while its reveal is open.
 - **Pins (◆ on a row):** one tap flips a toggle, steps a select, or reruns an action with its last args. They show
   in the inspector's pin row and on the Now tab; on desktop, closed, also as chips above the 🐞. Phones keep only

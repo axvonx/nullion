@@ -1,9 +1,6 @@
 /* What lies in the Field Manual: the switches, the wheel, a drawer, a lifted card and a page. Its frame is shell.css. The wheel (wheel.ts) sets its
    height upright, --pitch, from one notch to the next, and --turned, how far it has turned. */
 
-/* What is hidden stays hidden, whatever display a rule below gives it: the plate hides its canvas until there is a model to draw. */
-.mn[hidden], .mn [hidden] { display: none !important; }
-
 @font-face { font-family: 'TeX Gyre Termes'; src: url('../../assets/fonts/texgyretermes-regular.woff') format('woff'); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: 'TeX Gyre Termes'; src: url('../../assets/fonts/texgyretermes-bold.woff') format('woff'); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: 'TeX Gyre Termes'; src: url('../../assets/fonts/texgyretermes-italic.woff') format('woff'); font-weight: 400; font-style: italic; font-display: swap; }
@@ -12,8 +9,13 @@
 .mn-cabinet, .mn-cover { position: absolute; inset: 0; }
 .mn-desk { height: 100%; display: flex; flex-direction: column; }
 .mn-cabinet.has-page > .mn-desk { visibility: hidden; } /* not gone: it stays as it is scrolled */
-.mn-top { flex: none; display: flex; align-items: center; min-height: 52px; padding: 4px 56px 4px 10px; }
-.mn-drawer { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.mn-top { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; min-height: 52px; box-sizing: border-box; padding: 4px 56px 4px 10px; } /* clear of the close key */
+/* The drawer, and the results of a search over it. It is not gone meanwhile: it stays as it is scrolled. */
+.mn-place { flex: 1; min-height: 0; display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); }
+.mn-place > * { grid-area: 1 / 1; }
+.is-searching > .mn-place > .mn-drawer { visibility: hidden; }
+html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leaves the results little room */
+.mn-drawer { min-height: 0; display: flex; flex-direction: column; }
 .mn-desk > .mn-wheel { flex: none; margin-bottom: 0; }
 
 .mn-switch { display: inline-flex; border: 1px solid var(--toner); }
@@ -50,6 +52,30 @@
 .mn-sealed, .mn-empty { grid-column: 1 / -1; margin: 48px 16px 0; text-align: center; font-style: italic; }
 .mn-sealed > p { margin: 0 0 10px; }
 .mn-sealed > p + p { font-style: normal; text-wrap: balance; }
+
+/* The search line, what is new beside it, and the results, which the finder (finder.ts) shows too. */
+.mn-line { flex: 1 1 280px; display: flex; gap: 8px; }
+.mn-line-box { position: relative; flex: 1; min-width: 0; display: flex; }
+.mn-line .mn-wipe, .mn-fresh { flex: none; min-width: 44px; min-height: 44px; padding: 0 10px; border: 1px solid var(--toner); background: none; color: inherit; font: 16px/1 var(--serif); white-space: nowrap; cursor: pointer; }
+.mn-line .mn-wipe { border-left: 0; }
+.mn-fresh { border-color: #a8241f; color: #a8241f; }
+.mn-fresh[aria-pressed='true'] { background: #a8241f; color: var(--bond); }
+.mn-results { min-height: 0; display: flex; flex-direction: column; background: var(--bond); }
+.mn-counts { flex: none; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; margin: 0; padding: 5px 12px; border-block: 1px solid var(--rule2); font-size: 15px; }
+.mn-sealed-count { font-style: italic; }
+.mn-hits { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; outline: none; }
+.mn-hit { display: grid; grid-template-columns: 60px minmax(0, 1fr) auto; align-items: center; gap: 0 10px; min-height: 52px; box-sizing: border-box; padding: 4px 12px 4px 8px; border-bottom: 1px solid var(--rule2); border-left: 4px solid transparent;
+  cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.mn-hit:hover { background: #e9e7e1; }
+.mn-hit[aria-selected='true'] { background: #dddbd5; border-left-color: var(--pencil); }
+.mn-hits:focus-visible > [aria-selected='true'] { outline: 3px solid var(--pencil); outline-offset: -3px; }
+.mn-hit-pic { display: grid; place-items: center; width: 60px; height: 44px; font-size: 28px; color: #8d8b86; }
+.mn-hit-pic > :is(img, canvas) { display: block; image-rendering: pixelated; }
+.mn-hit-pic > canvas { background: #121116; }
+.mn-hit-words { min-width: 0; display: grid; font-size: 18px; line-height: 1.12; overflow-wrap: break-word; }
+.mn-hit.is-unfound .mn-hit-name { font-style: italic; }
+.mn-hit .mn-pencil { font-size: 21px; line-height: 1.05; }
+.mn-hit-layer { max-width: 116px; font-size: 14px; line-height: 1.1; text-align: right; }
 
 /* The letters: one slider, with the letter under the finger large beside it. */
 .mn-strip { position: absolute; right: 0; top: 0; bottom: 0; width: 46px; padding: 4px 0; box-sizing: border-box; display: flex; flex-direction: column; touch-action: none; cursor: ns-resize; background: #c9c6be; user-select: none; -webkit-user-select: none; }
@@ -93,6 +119,9 @@
 @media (min-width: 901px) and (min-height: 521px) {
   .mn-desk { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) 216px; column-gap: 24px; padding: 8px 24px 24px; box-sizing: border-box; }
   .mn-top { grid-column: 1 / -1; padding-inline: 0 56px; }
+  .mn-results { border: 1px solid var(--rule2); }
+  .mn-counts { border-top: 0; }
+  .mn-hit-layer { max-width: none; font-size: 16px; }
   .mn-desk > .mn-wheel { align-self: center; }
   .mn-drawer { border: 1px solid var(--rule2); }
   .mn-drawer-head { border-top: 0; }
