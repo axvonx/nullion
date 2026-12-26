@@ -30,4 +30,10 @@ this screen in it (both loading the daily and endless)". Building it into the ga
 Measured 2026-12-25 (0.34.5-alpha, headless Chrome on an M4; not on a real phone), seconds until the title / the first room:
 50 Mbit/s 0.2 / 1.1; 9 Mbit/s and the processor slowed 4x 0.8 / 4.8; 1.6 Mbit/s and slowed 4x 3.2 / 19.1.
 
+Prototype, 2026-12-25: branch `loading-screen` (worktree `~/nullion-wt-loading`), filmed for the owner in
+`.lavish/loading-screen/`. Not merged. Before it ships: its words into `writing/`, tests, the drawings baked by a script in
+the repo, and a changelog line. It shows only over a stack that starts at the top; a round under way opens at once, as its
+clock runs. Found on the way: Endless loads and indexes every category before it starts, about 5 s on a computer over 4G and
+15 s on a phone four times slower, and Skip can only come after that.
+
 Related: the lag investigation of 2026-12-25 (rooms being built are what makes play stutter).
