@@ -12,6 +12,7 @@ player-facing release notes, when they exist, live in `writing/`.
 - Field Manual: opened during a dive, it no longer says that the layer you are in is sealed; the wheel stays in your hand when a drawer gets a dot or is unsealed; a photo landing in the book no longer closes the finder; a held Enter or Escape does one thing only; a swipe on a picture that isn't alive goes to the next card, and a card scrolls only just into view. (patch)
 - The finder stays away over Endless's finale and the loading screen. (patch)
 - Field Manual: on a phone on its side the letters down a drawer no longer lie over each other, and the finder's list has lost a stray shadow on computers. (patch)
+- A notice never covers Start or loses its Dismiss, however long it is: the one about Field Manual pages that no longer exist names three and counts the rest. (patch)
 
 ## 0.39.0-alpha — 2026-12-26
 

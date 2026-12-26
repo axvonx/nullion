@@ -10,7 +10,7 @@ queue current").
 
 You tried it on your phone and had it published (2026-12-25). Left for you, none of it urgent:
 
-- **Its words** are drafts: `writing/cabinet.md`.
+- **Its words** are drafts: `writing/cabinet.md`, and `notices.manual.dropped-many` in `writing/notices.md`.
 - **Some pages name deeper layers** in their description, which the sealed drawers otherwise keep secret (Lock Ness mentions SMRAM). Fine, or reword?
 - **The 3D cabinet for computers,** the design's second step, is not started.
 
