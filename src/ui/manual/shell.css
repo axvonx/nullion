@@ -1,0 +1,27 @@
+/* The Field Manual's frame (manual.ts), there from the start of the game: its paper and ink, and the layer it lies on. What lies in it is styled
+   by manual.css, which comes with it. Bond paper and toner; stamp red and blue pencil only for what the player adds. */
+.mn {
+  --bond: #f1f0ec; --toner: #19191d; --toner-dim: #6d6c72; --rule2: #cfcdc6;
+  --slate: #4a5462; --stamp: #b3322b; --pencil: #3e5a9a;
+  --serif: 'TeX Gyre Termes', 'Times', 'Times New Roman', serif;
+  --mono: 'Courier Prime', 'Courier New', monospace;
+  --hand: 'Caveat', cursive;
+  position: fixed; inset: 0; z-index: 60; background: rgba(6, 6, 10, 0.72); color: var(--toner); color-scheme: light; font: 18px/1.32 var(--serif);
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+.mn-box { position: relative; width: 100%; height: 100%; max-height: var(--vvh, calc(100dvh / var(--ui, 1))); background: var(--bond); overflow: hidden; }
+.mn.is-opening .mn-box { animation: mn-open 160ms ease-out; }
+@keyframes mn-open { from { opacity: 0; transform: translateY(10px); } }
+
+.mn-close { position: absolute; top: 0; right: 0; z-index: 6; width: 52px; height: 52px; padding: 0; border: 0; background: none; color: inherit; font: 30px/1 var(--serif); cursor: pointer; }
+.mn-close:hover { color: var(--stamp); }
+.mn-close:focus-visible { outline: 3px solid var(--pencil); outline-offset: -5px; }
+
+/* Said only when there is something to wait for. */
+.mn-wait { position: absolute; inset: 0; margin: auto; height: fit-content; padding: 0 32px; text-align: center; font-style: italic; }
+.mn-wait:not(.is-missing) { animation: mn-late 200ms 400ms both; }
+@keyframes mn-late { from { opacity: 0; } }
+
+@media (min-width: 901px) and (min-height: 521px) {
+  .mn-box { position: absolute; inset: 0; margin: auto; width: min(1120px, 100% - 48px); height: min(800px, 100% - 40px); }
+}

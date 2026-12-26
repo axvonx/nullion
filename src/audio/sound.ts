@@ -1100,7 +1100,7 @@ export class SoundEngine {
   // -------------------------------------------------------------------------------------------
   // UI & Gameplay micro-SFX
 
-  /** Crisp chiptune keycap click for Debugger Chrome `.ui-key` & binder buttons. */
+  /** Crisp chiptune keycap click for Debugger Chrome `.ui-key` & Field Manual buttons. */
   uiClick() {
     const ctx = this.ensureCtx();
     if (!ctx) return;

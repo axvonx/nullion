@@ -278,7 +278,7 @@ export class ManualStore {
     return this.found.get(entryId)?.get(layer);
   }
 
-  /** A stamp logged but not yet viewed in the binder. */
+  /** A stamp logged but whose page has not been looked at yet. */
   isWet(entryId: string, layer: LayerId): boolean {
     return this.wet.has(wetKey(entryId, layer));
   }

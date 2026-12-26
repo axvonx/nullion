@@ -1,7 +1,7 @@
 import type { Object3D } from 'three';
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
-import castPlates from '../../ui/binder/cast-plates.json';
+import castPlates from './cast-plates.json';
 import { arrives, Missing } from './missing';
 import manifest from './models.json';
 

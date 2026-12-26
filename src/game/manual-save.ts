@@ -2,7 +2,7 @@ import { InvalidRecord, type Codec } from '../storage';
 
 /**
  * Field Manual save, version 2 (docs/field-manual.md): per (entry, layer) appearance, when it was first seen; plus
- * the "wet" stamps, appearances logged but not yet viewed in the binder. Parsing is strict: a save that is present
+ * the "wet" stamps, appearances logged but whose page has not been looked at yet. Parsing is strict: a save that is present
  * but unreadable is an InvalidManualSave, which the store reports to the player and quarantines (never a silent reset).
  * v1 wrote `nullion.manual.v1` from both builds (it predates storageKey): the production store's `manual.v1`.
  */

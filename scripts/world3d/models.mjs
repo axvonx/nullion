@@ -74,7 +74,7 @@ const LAYOUT = {
 const SPECIES = { 'beetle.js': 'P3.species.beetle', 'microop.js': 'P3Species.microop', 'sentinel.js': 'P3.species.sentinel', 'syscall-clerk.js': 'P3Syscall', 'threadbot.js': 'P3.species.threadbot' };
 
 const cast = json(path.join(ROOT, 'src/render/world3d/cast.json')), LAYERS = Object.keys(cast);
-const plates = json(path.join(ROOT, 'src/ui/binder/cast-plates.json'));
+const plates = json(path.join(ROOT, 'src/render/models/cast-plates.json'));
 const critters = json(path.join(W, 'props3t/critters/manifest.json'));
 const only = positionals[0]?.split(',') ?? LAYERS;
 for (const l of only) if (!cast[l]) fail(`no layer ${l}`);

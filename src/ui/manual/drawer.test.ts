@@ -1,0 +1,339 @@
+// @vitest-environment happy-dom
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { STACK_ORDER, type LayerId } from '../../core/layers';
+import { castKeyOf, MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '../../game/manual';
+import { manTag } from '../../game/manual-book';
+import { drawers, inOrder, letter, order, type Drawer } from '../../game/manual-file';
+import { DEFAULT_PREFS, prefs } from '../../prefs';
+import { DrawerView } from './drawer';
+import type { LivePlate } from './live';
+
+const entry = (id: string): ManualEntry => {
+  const e = manualEntryById(id);
+  if (!e) throw new Error(`no entry ${id}`);
+  return e;
+};
+const drawerOf = (id: string) => drawers('layer', manualStore).find((d) => d.id === id)!;
+const reachAll = () => STACK_ORDER.forEach((l) => manualStore.noteReached(l));
+const logIn = (layer: LayerId, n: number) => {
+  const es = drawerOf(layer).entries.slice(0, n);
+  for (const e of es) manualStore.log(e.id, layer);
+  return es;
+};
+
+function view() {
+  const el = document.createElement('div');
+  el.className = 'mn-live';
+  const plate = { el, room: { w: 100, h: 80, tilted: 120 }, show: vi.fn(), fit: vi.fn(), dispose: vi.fn() };
+  const open = vi.fn(), sort = vi.fn(), v = new DrawerView({ live: plate as unknown as LivePlate, open, sort });
+  document.body.append(v.el);
+  const q = <T extends HTMLElement = HTMLElement>(sel: string) => v.el.querySelector<T>(sel)!, qa = (sel: string) => [...v.el.querySelectorAll<HTMLElement>(sel)];
+  return { v, plate, open, sort, q, qa, cards: () => qa('.mn-it') as HTMLButtonElement[], up: () => !q('.mn-card').hidden, title: () => q('.mn-card-name').textContent };
+}
+let id = 0;
+/** A press at x, y on an element, moved and let go, and the click a browser makes of it there. */
+function swipe(on: Element, dx: number, dy = 0, pointerType = 'touch') {
+  const pointerId = ++id, at = (type: string, x: number, y: number) => on.dispatchEvent(new PointerEvent(type, { clientX: 200 + x, clientY: 200 + y, pointerId, pointerType, button: 0, bubbles: true }));
+  at('pointerdown', 0, 0);
+  at('pointermove', dx / 2, dy / 2);
+  at('pointermove', dx, dy);
+  at('pointerup', dx, dy);
+  on.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, detail: 1 }));
+}
+
+beforeEach(() => {
+  document.body.replaceChildren();
+  manualStore.reset();
+  prefs.set({ ...DEFAULT_PREFS, motion: 'full' });
+});
+afterEach(() => {
+  vi.unstubAllGlobals();
+  vi.restoreAllMocks();
+});
+
+describe('a drawer', () => {
+  it('has the found cards first, by name, then a "?" for each of the rest', () => {
+    reachAll();
+    logIn('kernel', 5);
+    const t = view(), d = drawerOf('kernel');
+    t.v.show(d, 'name');
+    expect(t.cards()).toHaveLength(d.entries.length);
+    expect(t.cards().slice(0, 5).map((c) => c.querySelector('.mn-it-name')!.textContent)).toEqual(d.entries.slice(0, 5).map((e) => e.name));
+    for (const c of t.cards().slice(5)) expect(c.textContent).toBe('?');
+    expect(t.q('.mn-drawer-name').textContent).toBe('Kernel');
+  });
+
+  it('gives nothing away by an unfound card, and lays them in the order that says nothing', () => {
+    reachAll();
+    logIn('firmware', 2);
+    const t = view(), d = drawerOf('firmware');
+    t.v.show(d, 'rarity');
+    const unfound = order(d, 'rarity', manualStore).slice(2);
+    expect(unfound).toEqual([...unfound].sort(inOrder(manualStore)));
+    const cards = t.cards().slice(2);
+    expect(new Set(cards.map((c) => c.outerHTML)).size).toBe(1); // all alike
+    for (const e of unfound) for (const secret of [e.id, e.name, manTag(e), ...e.sightings.map((s) => castKeyOf(s) ?? e.id)]) expect(cards[0]!.outerHTML).not.toContain(secret);
+    // Lifted, it says the rumour, and still not what it is.
+    t.v.lift(2);
+    const e = unfound[0]!, said = t.q('.mn-card').outerHTML;
+    expect(t.title()).toBe('Not found yet');
+    expect(t.q('.mn-card').textContent).toContain(e.rumour ?? '');
+    for (const secret of [e.id, e.name, manTag(e), `is-${e.rarity}`]) expect(said).not.toContain(secret);
+    expect(t.plate.show.mock.calls.every(([key]) => key === null)).toBe(true);
+  });
+
+  it('shows stills and drawings, loads them only as they are needed, and never a model', () => {
+    reachAll();
+    for (const e of MANUAL_ENTRIES) if (e.sightings.some((s) => s.layer === 'kernel')) manualStore.log(e.id, 'kernel');
+    const t = view();
+    t.v.show(drawerOf('kernel'), 'name');
+    const imgs = t.qa('.mn-it img') as HTMLImageElement[];
+    expect(imgs.length).toBeGreaterThan(20);
+    for (const i of imgs) expect(i.loading).toBe('lazy');
+    expect(t.qa('.mn-it canvas').length).toBeGreaterThan(0); // Lock Ness, from the 2D world
+    expect(t.plate.show).not.toHaveBeenCalled();
+  });
+
+  it('shows a thing as it looks in this layer, and where it was not seen here, as it was seen', () => {
+    reachAll();
+    manualStore.log('crit-sentinel', 'firmware');
+    const t = view(), pic = () => t.cards()[0]!.querySelector('img')!.src;
+    t.v.show(drawerOf('ring-1'), 'name');
+    expect(pic()).not.toContain('r1-sentinel');
+    manualStore.log('crit-sentinel', 'ring-1');
+    t.v.show(drawerOf('ring-1'), 'name');
+    expect(pic()).toContain('r1-sentinel');
+  });
+
+  it('that is sealed has its name and the depth it takes, and no cards', () => {
+    const t = view();
+    t.v.show(drawerOf('firmware'), 'name');
+    expect(t.cards()).toEqual([]);
+    expect(t.q('.mn-drawer-name').textContent).toBe('Firmware');
+    expect(t.q('.mn-sealed').textContent).toContain('31');
+    expect(t.q('.mn-sealed').textContent).toContain('1225');
+    t.v.show(drawerOf('kernel'), 'name');
+    expect(t.q('.mn-sealed').textContent).toContain('15');
+    t.v.show(drawerOf('jit'), 'name');
+    expect(t.q('.mn-sealed').textContent).toContain('265');
+    expect(t.q('.mn-strip').hidden && t.q('.mn-sort').hidden).toBe(true);
+  });
+
+  it('starts the first with the card on how to read the manual', () => {
+    reachAll();
+    const t = view();
+    t.v.show(drawerOf(STACK_ORDER[0]!), 'rarity');
+    expect(t.cards()[0]!.textContent).toBe('intro(7)');
+    t.v.lift(0);
+    expect(t.title()).toBe('intro — how to read this manual');
+    expect(t.q('.mn-card-open').hidden).toBe(true);
+    expect(t.plate.show.mock.calls.every(([key]) => key === null)).toBe(true);
+    t.v.show(drawerOf('kernel'), 'name');
+    expect(t.up()).toBe(false);
+    expect(t.cards()[0]!.textContent).toBe('?');
+  });
+
+  it('asks for the other order where there is one', () => {
+    reachAll();
+    const t = view();
+    for (const e of [...drawerOf('kernel').entries]) manualStore.log(e.id, 'kernel');
+    t.v.show(drawerOf('kernel'), 'name');
+    const [az, rarest] = t.qa('.mn-sort button') as [HTMLElement, HTMLElement];
+    expect([az, rarest].map((b) => b.getAttribute('aria-pressed'))).toEqual(['true', 'false']);
+    rarest.click();
+    expect(t.sort.mock.calls).toEqual([['rarity']]);
+    const common = drawers('rarity', manualStore)[0]!;
+    t.v.show(common, 'name');
+    expect(t.q('.mn-sort').hidden).toBe(true);
+  });
+});
+
+describe('the letters down its side', () => {
+  /** Lays the cards out four to a row, 100 px a row, for happy-dom lays out nothing. */
+  const laidOut = (t: ReturnType<typeof view>) => vi.spyOn(HTMLElement.prototype, 'offsetTop', 'get').mockImplementation(function (this: HTMLElement) {
+    const i = t.cards().indexOf(this as HTMLButtonElement);
+    return i < 0 ? 0 : Math.floor(i / 4) * 100;
+  });
+  const full = () => {
+    reachAll();
+    for (const e of MANUAL_ENTRIES) if (e.sightings.some((s) => s.layer === 'kernel')) manualStore.log(e.id, 'kernel');
+    const t = view(), d = drawerOf('kernel');
+    laidOut(t);
+    t.v.show(d, 'name');
+    const strip = t.q('.mn-strip');
+    vi.spyOn(strip, 'getBoundingClientRect').mockReturnValue(new DOMRect(344, 0, 46, 260));
+    return { ...t, d, strip, letters: [...new Set(d.entries.map(letter))] };
+  };
+
+  it('are those that have a card, once each', () => {
+    const { strip, letters } = full();
+    expect(letters.length).toBeGreaterThan(8);
+    expect([...strip.querySelectorAll('span')].map((s) => s.textContent)).toEqual(letters);
+    expect(strip.getAttribute('role')).toBe('slider');
+  });
+
+  it('run to a letter under the finger, shown large, and by the keys', () => {
+    const { strip, letters, q, cards, d } = full(), grid = q('.mn-grid'), top = (l: string) => cards()[d.entries.findIndex((e) => letter(e) === l)]!.offsetTop;
+    const touch = (type: string, y: number) => strip.dispatchEvent(new PointerEvent(type, { clientX: 350, clientY: y, pointerId: 9, pointerType: 'touch', bubbles: true }));
+    const mid = (i: number) => ((i + 0.5) / letters.length) * 260;
+    touch('pointerdown', mid(3));
+    expect(q('.mn-letter').textContent).toBe(letters[3]);
+    expect(q('.mn-letter').hidden).toBe(false);
+    touch('pointermove', mid(6));
+    expect(q('.mn-letter').textContent).toBe(letters[6]);
+    expect(Math.abs(grid.scrollTop - top(letters[6]!))).toBeLessThan(12);
+    touch('pointermove', 9999);
+    expect(strip.getAttribute('aria-valuetext')).toBe(letters.at(-1));
+    touch('pointerup', 9999);
+    expect(q('.mn-letter').hidden).toBe(true);
+    strip.dispatchEvent(new KeyboardEvent('keydown', { key: 'Home', bubbles: true }));
+    strip.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowDown', bubbles: true }));
+    expect(strip.getAttribute('aria-valuetext')).toBe(letters[1]);
+  });
+
+  it('are not there when rarest comes first, nor for one letter, nor for things not found', () => {
+    const t = full();
+    t.v.show(t.d, 'rarity');
+    expect(t.strip.hidden).toBe(true);
+    t.v.show(drawers('rarity', manualStore)[0]!, 'name');
+    expect(t.strip.hidden).toBe(false);
+    t.v.show(drawers('name', manualStore)[1]!, 'name');
+    expect(t.strip.hidden).toBe(true);
+    t.v.show(drawers('name', manualStore).at(-1)!, 'name');
+    expect(t.q('.mn-drawer-name').textContent).toBe('Not found');
+    expect(t.strip.hidden).toBe(true);
+  });
+});
+
+describe('a lifted card', () => {
+  const lifted = (at = 1) => {
+    reachAll();
+    logIn('firmware', 4);
+    const t = view(), d = drawerOf('firmware');
+    t.v.show(d, 'name');
+    t.cards()[at]!.click();
+    return { ...t, d, card: t.q('.mn-card'), creature: t.plate.el };
+  };
+
+  it('shows the creature, its rarity and a line, and opens its page', () => {
+    const { d, card, title, plate, creature, open, q } = lifted(), e = d.entries[1]!;
+    expect(title()).toBe(e.name);
+    expect(card.textContent).toContain(e.rarity);
+    expect(card.textContent).toContain(e.blurb);
+    expect(plate.show).toHaveBeenLastCalledWith(castKeyOf(e.sightings.find((s) => s.layer === 'firmware')!), e.name);
+    expect(card.contains(creature)).toBe(true);
+    q('.mn-card-open').click();
+    expect(open.mock.calls).toEqual([[e]]);
+  });
+
+  it('goes on with a swipe of 40 px that starts off the creature, and stops at the ends', () => {
+    const { d, card, title } = lifted(), names = d.entries.map((e) => e.name);
+    swipe(card, -39);
+    expect(title()).toBe(names[1]);
+    swipe(card, -40);
+    expect(title()).toBe(names[2]);
+    swipe(card, 60);
+    swipe(card, 60);
+    expect(title()).toBe(names[0]);
+    swipe(card, 60);
+    expect(title()).toBe(names[0]);
+    swipe(card, -45, 80); // more down than across
+    expect(title()).toBe(names[0]);
+  });
+
+  it('stays while the creature on it is dragged', () => {
+    const { creature, title, d, plate } = lifted();
+    const before = plate.show.mock.calls.length;
+    swipe(creature, -120);
+    expect(title()).toBe(d.entries[1]!.name);
+    expect(plate.show).toHaveBeenCalledTimes(before);
+  });
+
+  it('presses nothing with the click that ends a drag', () => {
+    const { q, open, title, d, up } = lifted();
+    swipe(q('.mn-card-open'), -20);
+    expect(open).not.toHaveBeenCalled();
+    swipe(q('.mn-card-back'), -50);
+    expect(up()).toBe(true);
+    expect(title()).toBe(d.entries[2]!.name);
+    q('.mn-card-open').click(); // by the keyboard, straight after
+    expect(open).toHaveBeenCalledTimes(1);
+  });
+
+  it('goes by its buttons, and is put back, which lets go of the plate', () => {
+    const { qa, q, title, d, up, plate, cards } = lifted(0), names = d.entries.map((e) => e.name);
+    const [prev, , next] = qa('.mn-step') as HTMLButtonElement[];
+    expect(prev!.disabled).toBe(true);
+    next!.click();
+    expect(title()).toBe(names[1]);
+    expect(prev!.disabled).toBe(false);
+    q('.mn-card-back').click();
+    expect(up()).toBe(false);
+    expect(plate.show).toHaveBeenLastCalledWith(null, '');
+    expect(document.activeElement).toBe(cards()[1]);
+  });
+
+  it('uses the drawing of what no room holds, without the plate', () => {
+    reachAll();
+    manualStore.log('lock-ness', 'ring-3');
+    const t = view();
+    t.v.show(drawerOf('ring-3'), 'name');
+    t.v.lift(0);
+    expect(t.title()).toBe('Lock Ness');
+    expect(t.q('.mn-card canvas')).not.toBeNull();
+    expect(t.q('.mn-card').contains(t.plate.el)).toBe(false);
+    expect(t.plate.show.mock.calls.every(([key]) => key === null)).toBe(true);
+  });
+
+  it('lifts without moving under reduced motion', () => {
+    expect(lifted().card.classList.contains('is-lifting')).toBe(true);
+    document.body.replaceChildren();
+    prefs.set({ ...DEFAULT_PREFS, motion: 'reduced' });
+    expect(lifted().card.classList.contains('is-lifting')).toBe(false);
+  });
+
+  it('does not dry a stamp, and its card and the drawer have a dot until something does', () => {
+    const { cards, v } = lifted();
+    expect(cards().filter((c) => c.querySelector('.mn-new'))).toHaveLength(4);
+    expect(manualStore.unreadCount()).toBe(4);
+    manualStore.markRead(drawerOf('firmware').entries[1]!.id);
+    v.show(drawerOf('firmware'), 'name');
+    expect(cards().filter((c) => c.querySelector('.mn-new'))).toHaveLength(3);
+  });
+});
+
+describe('the same drawer shown again', () => {
+  it('keeps its place, its cards, the focus and the lifted card', () => {
+    reachAll();
+    logIn('firmware', 4);
+    const t = view(), show = (d: Drawer = drawerOf('firmware')) => t.v.show(d, 'name');
+    show();
+    t.v.lift(1);
+    const name = t.title(), was = t.cards(), calls = t.plate.show.mock.calls.length;
+    t.q('.mn-grid').scrollTop = 40;
+    t.q('.mn-card-open').focus();
+    manualStore.log(drawerOf('firmware').entries.at(-1)!.id, 'firmware');
+    show();
+    expect(t.title()).toBe(name);
+    expect(t.q('.mn-grid').scrollTop).toBe(40);
+    expect(document.activeElement).toBe(t.q('.mn-card-open'));
+    expect(t.plate.show).toHaveBeenCalledTimes(calls); // the creature stays as it is turned
+    expect(t.cards().filter((c) => was.includes(c)).length).toBeGreaterThanOrEqual(was.length - 1);
+    was[2]!.focus();
+    show();
+    expect(document.activeElement).toBe(was[2]);
+  });
+
+  it('turns a lifted "?" into what it is once that is found', () => {
+    reachAll();
+    const t = view();
+    t.v.show(drawerOf('firmware'), 'name');
+    t.v.lift(5);
+    const e = drawerOf('firmware').entries[5]!;
+    expect(t.title()).toBe('Not found yet');
+    manualStore.log(e.id, 'firmware');
+    t.v.show(drawerOf('firmware'), 'name');
+    expect(t.title()).toBe(e.name);
+    expect(entry(e.id).name).toBe(e.name);
+  });
+});

@@ -1,7 +1,101 @@
-/* The Field Manual's new pages. The wheel (wheel.ts) sets its height upright, --pitch, from one notch to the next, and --turned, how far it has turned. */
+/* What lies in the Field Manual: the switches, the wheel, a drawer, a lifted card and a page. Its frame is shell.css. The wheel (wheel.ts) sets its
+   height upright, --pitch, from one notch to the next, and --turned, how far it has turned. */
 
 /* What is hidden stays hidden, whatever display a rule below gives it: the plate hides its canvas until there is a model to draw. */
-:is(.mn-page, .mn-live, .mn-wheel)[hidden], :is(.mn-page, .mn-live, .mn-wheel) [hidden] { display: none !important; }
+.mn[hidden], .mn [hidden] { display: none !important; }
+
+@font-face { font-family: 'TeX Gyre Termes'; src: url('../../assets/fonts/texgyretermes-regular.woff') format('woff'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'TeX Gyre Termes'; src: url('../../assets/fonts/texgyretermes-bold.woff') format('woff'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'TeX Gyre Termes'; src: url('../../assets/fonts/texgyretermes-italic.woff') format('woff'); font-weight: 400; font-style: italic; font-display: swap; }
+
+/* The desk: the filing, the drawer and the wheel, one under the other on a phone, with the wheel within a thumb's reach. A page covers it. */
+.mn-cabinet, .mn-cover { position: absolute; inset: 0; }
+.mn-desk { height: 100%; display: flex; flex-direction: column; }
+.mn-cabinet.has-page > .mn-desk { visibility: hidden; } /* not gone: it stays as it is scrolled */
+.mn-top { flex: none; display: flex; align-items: center; min-height: 52px; padding: 4px 56px 4px 10px; }
+.mn-drawer { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.mn-desk > .mn-wheel { flex: none; margin-bottom: 0; }
+
+.mn-switch { display: inline-flex; border: 1px solid var(--toner); }
+.mn-switch > button { min-width: 44px; min-height: 44px; padding: 0 14px; border: 0; background: none; color: inherit; font: 16px/1 var(--serif); white-space: nowrap; cursor: pointer; }
+.mn-switch > button + button { border-left: 1px solid var(--toner); }
+.mn-switch > button[aria-pressed='true'] { background: var(--toner); color: var(--bond); }
+.mn-desk :is(button, .mn-live):focus-visible { outline: 3px solid var(--pencil); outline-offset: 1px; }
+.mn-switch > button:focus-visible { position: relative; }
+
+.mn-drawer-head { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding: 3px 10px 3px 12px; border-block: 1px solid var(--rule2); }
+.mn-drawer-name { min-width: 0; margin: 0; font-size: 22px; line-height: 1.05; font-weight: 700; }
+.mn-sort { flex: none; }
+.mn-sort > button { padding: 0 10px; font-size: 15px; }
+.mn-sort { border-color: var(--rule2); }
+.mn-sort > button + button { border-color: var(--rule2); }
+.mn-sort > button[aria-pressed='true'] { background: #dddbd5; color: inherit; }
+
+.mn-drawer-body { position: relative; flex: 1; min-height: 0; }
+.mn-grid { position: relative; height: 100%; box-sizing: border-box; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); grid-auto-rows: 118px;
+  gap: 8px; align-content: start; padding: 10px 10px calc(12px + var(--under, 0px)); background: #dddbd5; }
+.has-strip .mn-grid { padding-right: 54px; }
+.mn-it { position: relative; display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 4px 2px 0; border: 0; border-bottom: 4px solid var(--mark, transparent); background: #fbfaf6; color: inherit;
+  font: 14px/1.08 var(--serif); text-align: center; cursor: pointer; box-shadow: 0 1px 2px rgba(25, 25, 29, 0.35); touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.mn .mn-it.is-common { --mark: transparent; }
+.mn-it-pic { flex: none; display: grid; place-items: center; width: 100%; height: 72px; }
+.mn-it-pic > :is(img, canvas) { display: block; image-rendering: pixelated; }
+.mn-it-pic.is-drawn > canvas { outline: 3px solid #121116; background: #121116; }
+.mn-it-name { flex: 1; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; max-height: 31px; overflow: hidden; overflow-wrap: anywhere; }
+.mn-it.is-unfound { background: #e9e7e1; color: #8d8b86; box-shadow: none; }
+.mn-it.is-unfound > .mn-it-pic { height: 100%; font-size: 40px; }
+.mn-it-tab { position: absolute; left: -3px; top: -5px; min-width: 20px; padding: 3px 4px 2px; background: var(--toner); color: var(--bond); font: 700 13px/1 var(--mono); }
+.mn-it.is-lifted { outline: 3px solid var(--pencil); }
+.mn-new { position: absolute; right: 5px; top: 5px; width: 9px; height: 9px; border-radius: 50%; background: #d3281f; }
+.mn-sealed, .mn-empty { grid-column: 1 / -1; margin: 48px 16px 0; text-align: center; font-style: italic; }
+.mn-sealed > p { margin: 0 0 10px; }
+.mn-sealed > p + p { font-style: normal; text-wrap: balance; }
+
+/* The letters: one slider, with the letter under the finger large beside it. */
+.mn-strip { position: absolute; right: 0; top: 0; bottom: 0; width: 46px; padding: 4px 0; box-sizing: border-box; display: flex; flex-direction: column; touch-action: none; cursor: ns-resize; background: #c9c6be; user-select: none; -webkit-user-select: none; }
+.mn-strip > span { flex: 1; min-height: 0; display: grid; place-items: center; font: 700 14px/0.9 var(--mono); }
+.mn-strip > .is-on { background: var(--toner); color: var(--bond); }
+.mn-strip:focus-visible { outline: 3px solid var(--pencil); outline-offset: -3px; }
+.mn-letter { position: absolute; right: 62px; z-index: 2; min-width: 72px; padding: 14px 0 8px; box-sizing: border-box; transform: translateY(-50%); background: var(--toner); color: var(--bond); font: 700 46px/1 var(--mono); text-align: center; pointer-events: none; }
+
+/* The lifted card lies over the foot of the drawer. */
+.mn-card { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; max-height: 100%; overflow-y: auto; overscroll-behavior: contain; box-sizing: border-box; padding: 12px 14px; display: grid; gap: 10px; background: #fbfaf6; box-shadow: 0 -6px 20px rgba(25, 25, 29, 0.5);
+  touch-action: pan-y; user-select: none; -webkit-user-select: none; outline: none; }
+.mn-card.is-lifting { animation: mn-lift 200ms cubic-bezier(0.2, 0.8, 0.3, 1); }
+@keyframes mn-lift { from { transform: translateY(60%); opacity: 0; } }
+.mn-card :is(h3, p) { margin: 0; }
+.mn-card-pic { display: grid; place-items: center; height: 160px; overflow: hidden; background: var(--slate); }
+.mn-card-pic.is-drawn { background: #121116; }
+.mn-card-pic:is(.is-ghost, .is-intro) { background: #e9e7e1; color: #8d8b86; font-size: 90px; }
+.mn-card-pic canvas { display: block; image-rendering: pixelated; }
+.mn-card-pic > .mn-live { cursor: grab; }
+.mn-card-pic > .mn-live:active { cursor: grabbing; }
+.mn-card-name { font-size: 23px; line-height: 1.08; font-weight: 700; }
+.mn-card-words { display: grid; gap: 5px; margin-top: 4px; font-size: 16px; line-height: 1.28; }
+.mn-card-keys { display: grid; grid-template-columns: 56px 1fr 56px; gap: 8px; }
+.mn-card-keys > button { min-height: 44px; padding: 0 10px; border: 1px solid var(--toner); background: none; color: inherit; font: 700 15px/1 var(--mono); cursor: pointer; }
+.mn-card-keys > .mn-card-open { grid-column: 1 / -1; background: var(--toner); color: var(--bond); }
+.mn-card-keys > .mn-step:not(.mn-card-back) { font-size: 24px; }
+.mn-card-keys > button:disabled { opacity: 0.3; cursor: default; }
+
+/* On a low screen, a phone on its side, the picture goes beside the words. */
+@media (max-height: 520px) {
+  .mn-card { grid-template: auto auto / 180px minmax(0, 1fr); }
+  .mn-card-pic { grid-row: 1 / 3; height: auto; min-height: 120px; }
+  .mn-card-keys { grid-template-columns: 1fr 48px 1fr 48px; }
+  .mn-card-keys > .mn-card-open { grid-column: auto; }
+}
+@media (min-width: 901px) and (min-height: 521px) {
+  .mn-desk { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) 216px; column-gap: 24px; padding: 8px 24px 24px; box-sizing: border-box; }
+  .mn-top { grid-column: 1 / -1; padding-inline: 0 56px; }
+  .mn-desk > .mn-wheel { align-self: center; }
+  .mn-drawer { border: 1px solid var(--rule2); }
+  .mn-drawer-head { border-top: 0; }
+  .mn-grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); }
+  .mn-card { left: auto; right: 54px; width: 330px; }
+  .mn-box:has(.has-page) { background: none; } /* a page lies on the dimmed game */
+  .mn-box:has(.has-page) > .mn-close { background: var(--bond); }
+}
 
 .mn-wheel { --face: #efe3c4; --ink: #1c130a; --red: #a8241f; --edge: #8d682c;
   position: relative; flex: none; overflow: hidden; background: var(--face); color: var(--ink); outline: 3px solid var(--edge); cursor: grab;
@@ -9,7 +103,7 @@
 .mn-wheel-across { width: 100%; height: 64px; }
 .mn-wheel-upright { width: 100%; } /* its height is wheel.ts's */
 .mn-wheel.is-held { cursor: grabbing; }
-.mn-wheel:focus-visible { outline-color: var(--signal); }
+.mn-wheel:focus-visible { outline: 3px solid var(--pencil); outline-offset: -3px; }
 
 /* Milled edges, which turn with it, and the shade that makes it round. */
 .mn-wheel::before, .mn-wheel::after { content: ''; position: absolute; inset: 0; pointer-events: none; }
@@ -40,16 +134,13 @@
 /* ---- A page (page.ts): bond paper and toner; stamp red and blue pencil only for what the player adds. */
 
 /* One column that scrolls as a whole, for a phone; two leaves come below. */
-.mn-page { --bond: #f1f0ec; --toner: #19191d; --toner-dim: #6d6c72; --rule2: #cfcdc6; --stamp: #b3322b; --pencil: #3e5a9a; --slate: #4a5462;
-  --mono: 'Courier Prime', 'Courier New', monospace; --hand: 'Caveat', cursive;
-  position: relative; width: 100%; height: 100%; overflow-y: auto; overscroll-behavior: contain; background: var(--bond); color: var(--toner); color-scheme: light;
-  font: 18px/1.32 'TeX Gyre Termes', 'Times', 'Times New Roman', serif; overflow-wrap: break-word; }
+.mn-page { position: relative; width: 100%; height: 100%; overflow-y: auto; overscroll-behavior: contain; background: var(--bond); overflow-wrap: break-word; }
 .mn-page :is(h3, p) { margin: 0; }
 .mn-page canvas { display: block; image-rendering: pixelated; }
 .mn-page button { font: inherit; color: inherit; background: none; border: 0; border-radius: 0; padding: 0; cursor: pointer; }
 .mn-page :is(button, .mn-live):focus-visible { outline: 3px solid var(--pencil); outline-offset: 2px; }
 
-.mn-page .mn-back { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0 18px;
+.mn-page .mn-back { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 0 60px 0 18px;
   background: var(--bond); border-bottom: 1px solid var(--rule2); font: 700 16px/1 var(--mono); text-align: left; }
 .mn-page .mn-back:focus-visible { outline-offset: -3px; }
 .mn-back > span { font-size: 11px; }
@@ -83,10 +174,10 @@
 .mn-page .mn-rarity { margin: 16px 0 4px; text-align: center; transform: rotate(-1deg); }
 .mn-hl { position: relative; isolation: isolate; padding: 0 3px; }
 .mn-hl::before { content: ''; position: absolute; z-index: -1; left: -2px; right: -4px; top: 32%; bottom: 8%; border-radius: 3px 8px 4px 10px; transform: skew(-8deg) rotate(-1.5deg); opacity: 0.55; background: var(--mark); }
-.mn-hl.is-common { --mark: #b9c7d6; } .mn-hl.is-uncommon { --mark: #8fd9a8; } .mn-hl.is-rare { --mark: #d3a8f5; } .mn-hl.is-epic { --mark: #8fc4f5; }
-.mn-hl.is-legendary { --mark: #7fdcd0; } .mn-hl.is-mythic { --mark: #f59fb9; }
+.mn .is-common { --mark: #b9c7d6; } .mn .is-uncommon { --mark: #8fd9a8; } .mn .is-rare { --mark: #d3a8f5; } .mn .is-epic { --mark: #8fc4f5; }
+.mn .is-legendary { --mark: #7fdcd0; } .mn .is-mythic { --mark: #f59fb9; } .mn .is-error { --mark: var(--toner); }
 /* Error is no highlighter's colour: the word is inked out and written back in white. */
-.mn-hl.is-error { --mark: var(--toner); color: var(--bond); } .mn-hl.is-error::before { opacity: 0.88; }
+.mn-hl.is-error { color: var(--bond); } .mn-hl.is-error::before { opacity: 0.88; }
 
 .mn-page .mn-sec { margin-top: 12px; font-size: 16px; font-weight: 700; letter-spacing: 0.02em; }
 .mn-said { padding-left: 1.2em; }
@@ -122,7 +213,7 @@
 
 /* Two leaves side by side, each scrolling by itself, and the way back above them. Not on a phone lying on its side. */
 @media (min-width: 901px) and (min-height: 521px) {
-  .mn-page { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 1fr); gap: 10px 2px; max-width: 1040px; max-height: 780px; margin: auto; overflow: visible; background: none; font-size: 17px; }
+  .mn-page { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 1fr); gap: 10px 2px; max-width: 1040px; margin: auto; overflow: visible; background: none; font-size: 17px; }
   .mn-page .mn-back { position: static; grid-column: 1 / -1; justify-self: start; width: auto; border: 0; }
   .mn-page .mn-back:focus-visible { outline-offset: 2px; }
   .mn-leaf { min-height: 0; overflow-y: auto; scrollbar-width: thin; padding: 14px 24px 18px; background: var(--bond); }

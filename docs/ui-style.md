@@ -15,8 +15,8 @@ Nullion's UI already has a strong, original identity—quiet dark debugger chrom
 
 2. **World B · Diegetic Physical Objects (only two intentional exceptions).**
    - **Live Prompt Console (`data-form`):** Morphs through 8 computing idioms (`gui`, `repl`, `shell`, `serial`, `bios`, `hyper`, `smm`, `raw`) strictly while answering prompts.
-   - **Field Manual Archive Binder (`src/ui/binder/`):** Slate vinyl 3-ring binder, punched bond paper (`#f1f0ec`), troff serif (`TeX Gyre Termes`), blue pencil (`Caveat`), rubber date stamps (`Courier Prime`).
-   - **Rule:** Nothing else breaks Debugger Chrome. Keep binder styles strictly scoped inside `.bd-backdrop`, and keep `data-form` styles strictly scoped to active prompt play (never leaking into `.result`).
+   - **Field Manual (`src/ui/manual/`):** Drawers of cards, bond paper (`#f1f0ec`), troff serif (`TeX Gyre Termes`), blue pencil (`Caveat`), rubber date stamps (`Courier Prime`).
+   - **Rule:** Nothing else breaks Debugger Chrome. Keep the Field Manual's styles strictly scoped inside `.mn`, and keep `data-form` styles strictly scoped to active prompt play (never leaking into `.result`).
 
 ---
 
@@ -108,7 +108,7 @@ It dims while Sound is `MUTE`.
 
 All system dialogs (**Settings**, **How to Play** mid-round, the debug player menu) share one centered, dimmed modal component (`src/ui/modal.ts`). No modal ever floats bare over `.title-foot` or clips at `800px` height.
 
-The shell is a dimmed `.ui-modal-backdrop` above the HUD and notices and below the binder, holding a `.ui-modal` with a
+The shell is a dimmed `.ui-modal-backdrop` above the HUD and notices and below the Field Manual, holding a `.ui-modal` with a
 titlebar (`.ui-modal-bar`, amber title, × key) and a body that scrolls. It carries the L2 shadow.
 
 **Behavioral contract:** Every modal closes on `Escape`, backdrop click, or `×`; saves the triggering element before opening and restores focus on close; never mutates active game timers.
@@ -154,10 +154,10 @@ Five font lanes, across the entire codebase:
 | Font | Token / Source | Strictly Owns | Rules & Fixes |
 |---|---|---|---|
 | **7×9 Pixel Wordmark** | `src/ui/wordmark.ts` | `nullion`, `#n`, `ENDLESS`, `ONE IN A / nullion` | Brand & climax moments only. |
-| **5×7 Bitmap SVG** | `watermark.ts` → `layer-stack.ts`, `binder.ts` | RHS stack layer names, Binder HABITAT chips | Short uppercase labels only; never prose. |
+| **5×7 Bitmap SVG** | `watermark.ts` → `layer-stack.ts`, `page.ts` | RHS stack layer names, Field Manual Habitat chips | Short uppercase labels only; never prose. |
 | **Silkscreen** | `--display` | Buttons (`.ui-key`), switch thumbs, modal/section titles, tier names, reveal title, `.build-tag` | Never applied via a global `button {}`. `.build-tag` is `Silkscreen 9px`. |
 | **VT323** | `--body` | Prompts, inputs, feedback, rules, Settings descriptions, stats, tooltips, `.fm-end-sub` | **Readability floor:** `≥ 17px` for all body/tooltip copy (`VT323` has a small x-height). |
-| **Termes / Courier / Caveat** | `src/ui/binder/binder.css` | Field Manual Binder interior only | Never import or reference outside `.bd-backdrop`. |
+| **Termes / Courier / Caveat** | `src/ui/manual/manual.css`, `shell.css` | Field Manual interior only | Never import or reference outside `.mn`. |
 
 ---
 
@@ -186,10 +186,9 @@ The round history pages with `◀ ▶` `.ui-key--quiet` buttons around the shown
 - `border: 2px solid #000`
 - `box-shadow: inset 0 0 0 1px <accent>, 0 2px 0 #000, 0 4px 0 var(--stack-slice-2), 0 6px 0 #000`
 - Body font: `VT323 17px`, optional kicker: `Silkscreen 9px`.
-- Binder tooltips (`.bd-hab-pop`, `.bd-idx-pop`) remain in the Binder's own material world.
 
-### 9.6 Field Manual Binder Chrome Polish (`src/ui/binder/binder.css`)
-Keep bond, toner, slate, stamp red, and blue pencil untouched. The page arrows and close key travel down when pressed, so flipping pages feels as physical as pressing HUD keys.
+### 9.6 Field Manual Chrome Polish (`src/ui/manual/manual.css`)
+Keep bond, toner, slate, stamp red, and blue pencil untouched. The card and close keys travel down when pressed, so turning cards feels as physical as pressing HUD keys.
 
 ---
 

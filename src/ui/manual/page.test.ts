@@ -1,5 +1,4 @@
 // @vitest-environment happy-dom
-import { readFileSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { sound } from '../../audio/sound';
 import { STACK_ORDER, type LayerId } from '../../core/layers';
@@ -8,9 +7,8 @@ import { isListed, layerName, manTag } from '../../game/manual-book';
 import { inOrder } from '../../game/manual-file';
 import { shownRate } from '../../game/rarity';
 import { DEFAULT_PREFS, prefs } from '../../prefs';
-import { LivePlate } from './live';
+import type { LivePlate } from './live';
 import { ManualPage } from './page';
-import { Wheel } from './wheel';
 
 vi.mock('../../game/rarity', async (real) => ({ ...(await real<typeof import('../../game/rarity')>()), shownRate: vi.fn() }));
 
@@ -386,32 +384,5 @@ describe('leaving', () => {
     expect(frames.size).toBe(0);
     expect(plate.show).toHaveBeenLastCalledWith(null, '');
     expect(plate.dispose).not.toHaveBeenCalled();
-  });
-});
-
-// Bug (review, 2026-12-25): a rule for the page's drawings showed the plate's hidden canvas, so the last creature lay over the next one's still.
-describe('manual.css', () => {
-  it('never shows what is hidden, in a page, a plate or a wheel', () => {
-    const style = document.createElement('style');
-    style.textContent = readFileSync('src/ui/manual/manual.css', 'utf8');
-    document.head.append(style);
-    const never = () => new Promise<never>(() => {}), live = new LivePlate({ load: never, look: never }), p = new ManualPage({ live, go: () => {}, back: () => {} });
-    const wheel = new Wheel({ drawers: [{ id: 'd', no: '1', name: 'Drawer', sealed: false, unread: false, entries: [] }], at: 0, across: true, onRest: () => {} });
-    log('space-goose-smram');
-    p.show(entry('space-goose-smram'));
-    document.body.append(p.el, wheel.el);
-    const canvas = live.el.querySelector('canvas')!;
-    expect(canvas.hidden).toBe(true); // its model is not here yet
-    expect(getComputedStyle(canvas).display).toBe('none');
-    expect(getComputedStyle(p.el.querySelector('.mn-fig canvas')!).display).toBe('block');
-    const all = [p.el, wheel.el, ...p.el.querySelectorAll<HTMLElement>('*'), ...wheel.el.querySelectorAll<HTMLElement>('*')];
-    for (const e of all) {
-      e.setAttribute('hidden', '');
-      expect(getComputedStyle(e).display, e.outerHTML.slice(0, 80)).toBe('none');
-      e.removeAttribute('hidden');
-    }
-    live.dispose();
-    wheel.dispose();
-    style.remove();
   });
 });

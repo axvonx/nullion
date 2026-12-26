@@ -7,8 +7,7 @@ import { CritterSystem } from '../../render/critters';
 import { drawEntity, setPaint } from '../../render/v4/kit';
 import { V4_LIBRARIES } from '../../render/v4/libraries';
 import { drawTopicProp, TOPIC_PROPS } from '../../render/v4/topics';
-import '../binder/binder.css'; // .bd-px, .bd-still
-import castPlates from '../binder/cast-plates.json';
+import castPlates from '../../render/models/cast-plates.json';
 
 /** The Field Manual's pictures of what lives in the stack: the 3D rooms' stills, and the 2D world's own drawings. */
 
@@ -117,11 +116,29 @@ export function scaleToFit(w: number, h: number, maxW: number, maxH: number, dpr
   return fit * dpr >= 1 ? Math.floor(fit * dpr) / dpr : fit;
 }
 
+/**
+ * A picture of `s` that does not move, for a card among many: the room's still, fetched only when it is about to be seen, or the 2D
+ * world's drawing.
+ */
+export function stillPicture(s: ManualSighting, maxW: number, maxH: number): HTMLElement {
+  const key = castKeyOf(s);
+  if (!key) return plateCanvas(s, maxW, maxH, 'sprite', new Set());
+  const [w, h] = castPlate(key), k = scaleToFit(w, h, maxW, maxH, window.devicePixelRatio || 1), img = document.createElement('img');
+  img.loading = 'lazy'; // before its src, or it is fetched at once
+  img.decoding = 'async';
+  img.alt = '';
+  img.draggable = false;
+  img.width = Math.round(w * k);
+  img.height = Math.round(h * k);
+  img.addEventListener('error', () => console.warn(`plate: ${key} did not load`), { once: true });
+  img.src = castUrl(key);
+  return img;
+}
+
 /** A canvas showing `s` at an integer scale that fits maxW × maxH CSS px; silhouettes are flat ink. */
 export function plateCanvas(s: ManualSighting, maxW: number, maxH: number, mode: 'sprite' | 'silhouette', live: Set<() => void>): HTMLCanvasElement {
   const sp = spriteFor(s);
   const c = document.createElement('canvas');
-  c.className = sp?.image ? 'bd-px bd-still' : 'bd-px';
   if (!sp) return c;
   c.width = sp.w;
   c.height = sp.h;

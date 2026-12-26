@@ -16,7 +16,7 @@ const HIGH = 300;
 const SEEN = 1.35;
 /** A scroll this long after the last, in ms, is a new one. */
 const NEW_SCROLL = 220;
-/** A notch felt in the finger, in ms. */
+/** How long a notch is felt in the finger, in ms. */
 const BUZZ = 4;
 
 export interface WheelOptions {
@@ -240,6 +240,7 @@ function part(className: string, words = ''): HTMLElement {
   return s;
 }
 
-function buzz(): void {
+/** A notch felt in the finger. */
+export function buzz(): void {
   if (navigator.userActivation?.hasBeenActive) navigator.vibrate?.(BUZZ); // before that the browser refuses, and says so
 }

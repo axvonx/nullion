@@ -177,7 +177,7 @@ current approved `writing/manual/**/*.md` entries (names, blurbs, notes) are sca
   nobody has measured the shares, so a page of a layer with a room shows the word and no rate. The gates at the top of this
   document still place the 2D world, and refuse epic, legendary and error.
 - **Plates** are stills in `public/cast/`, one for every key in `cast.json`, fetched when a page first shows one;
-  `src/ui/binder/cast-plates.json` has their sizes. They lie on slate, because they are drawn with a dark outline. An
+  `src/render/models/cast-plates.json` has their sizes. They lie on slate, because they are drawn with a dark outline. An
   appearance in a layer with a room shows what stands there (`castKeyOf` in `src/game/manual.ts`); any other keeps its 2D
   drawing. After a room's cast changes, run `scripts/world3d/cast.mjs`, then `scripts/world3d/prop-stills.mjs` (draws the
   props and the 2D game's own critters from the rooms), then `scripts/world3d/plates.py --sheet out.png`, and look at the
@@ -202,13 +202,15 @@ current approved `writing/manual/**/*.md` entries (names, blurbs, notes) are sca
 
 ## Volumes (built 2026-12-14)
 
+Superseded 2026-12-25: the manual is one cabinet with a drawer for every layer of the stack
+(`docs/superpowers/specs/2026-12-25-field-guide-cabinet-design.md`). Chapter numbers and man tags stay as below.
+
 The manual is three volumes on a shelf (decided 2026-12-03, `docs/decisions.md`, True Endless): **I Daily**,
 **II Endless**, **III The Nulland Void**. The "Show Endless creatures" toggle this section used to plan is gone.
 
-- **The model** (`src/game/manual-book.ts`): `VOLUMES` lists each volume's layers (its chapters) and the layers it
-  owns. An entry's **home volume** is the first that owns one of its appearances (`homeVolume`), so anything seen in a
-  Daily layer lives in I, the rest of Endless in II. Volume III owns the True Endless layers but has no book
-  (`isVolumeOpen`): an entry whose home would be III throws at load, and its spine stays blank.
+- **The model** (`src/game/manual-book.ts`): a list held each volume's layers (its chapters) and the layers it
+  owns. An entry's **home volume** is the first that owns one of its appearances (`homeLayer`), so anything seen in a
+  Daily layer lives in I, the rest of Endless in II. Volume III owns the True Endless layers but has no book: an entry whose home would be III throws at load, and its spine stays blank.
 - **Chapters.** Volume I: the ten Daily layers. Volume II: every layer of the stack in `STACK_ORDER` (Daily's Kernel
   before the Endless kernel run), so the stack reads in order; its Daily chapters hold only stubs, which open Volume
   I ("see Vol. I" on its contents). Endless-only chapters are lettered beside their Daily neighbour: `0a`, `0b`
@@ -263,8 +265,7 @@ The manual is three volumes on a shelf (decided 2026-12-03, `docs/decisions.md`,
    - `main.ts` supplies the context and shows load notices.
    - Tests: `src/game/manual-save.test.ts`.
 3. **The binder UI. First cut done 2026-11-27.**
-   - `src/ui/binder/` (binder.ts and binder.css), laid out by the pure book model in `src/game/manual-book.ts`
-     (tested in `manual-book.test.ts`).
+   - Replaced 2026-12-25 by the cabinet of drawers in `src/ui/manual/`, laid out by `src/game/manual-file.ts`; what follows is history.
    - It is the only Field Manual UI (the old card grid is gone).
    - Done:
      - front matter, contents and chapter dividers (sealed by reached layers: `ManualStore.noteReached` is called

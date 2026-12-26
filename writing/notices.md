@@ -30,7 +30,7 @@ Your saved stats could not be read ({reason}) and were reset.
 
 ## notices.storage.reset
 where: the dismissible notice bar at the top of the page (an error)
-when: saved data without a notice of its own (settings, the Endless run log or best, the binder's page) was unreadable and is reset
+when: saved data without a notice of its own (settings, the Endless run log or best, the Field Manual's place) was unreadable and is reset
 max: 160
 vars: {reason}
 status: draft

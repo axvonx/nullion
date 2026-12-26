@@ -71,7 +71,8 @@ function drawer(s: Seen, id: string, name: string, entries: ManualEntry[], no = 
   return { ...d, entries: order(d, 'name', s) };
 }
 
-function letter(e: ManualEntry): string {
+/** The letter it is filed under; # when its name starts with none. */
+export function letter(e: ManualEntry): string {
   const first = bare(e.name).normalize('NFD')[0]!;
   return /[a-z]/i.test(first) ? first.toUpperCase() : '#';
 }
@@ -90,7 +91,7 @@ export function drawers(how: Filing, s: Seen, entries: readonly ManualEntry[] = 
     how === 'name'
       ? [...new Set(found.map(letter))].sort().map((l) => drawer(s, l, l, found.filter((e) => letter(e) === l)))
       : RARITY_IDS.map((r) => drawer(s, r, MANUAL_RARITIES[r].label, found.filter((e) => e.rarity === r)));
-  if (unfound.length) filed.push(drawer(s, 'unfound', text('binder.drawer.unfound'), unfound));
+  if (unfound.length) filed.push(drawer(s, 'unfound', text('cabinet.drawer.unfound'), unfound));
   return filed;
 }
 

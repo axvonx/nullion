@@ -67,16 +67,16 @@ const LEGACY_STYLE_DEBT: Record<string, readonly string[]> = {
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'crit-wisp': [
-    "manTag suffix \"(−1)\" must be the chapter number like (4); the binder adds it, so write the base alone",
+    "manTag suffix \"(−1)\" must be the chapter number like (4); the manual adds it, so write the base alone",
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'crit-ghost': [
-    "manTag suffix \"(−2)\" must be the chapter number like (4); the binder adds it, so write the base alone",
+    "manTag suffix \"(−2)\" must be the chapter number like (4); the manual adds it, so write the base alone",
     "blurb must be exactly one sentence (found 2)",
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'crit-mote': [
-    "manTag suffix \"(−3)\" must be the chapter number like (4); the binder adds it, so write the base alone",
+    "manTag suffix \"(−3)\" must be the chapter number like (4); the manual adds it, so write the base alone",
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'small-ben': [
@@ -85,18 +85,18 @@ const LEGACY_STYLE_DEBT: Record<string, readonly string[]> = {
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'lock-ness': [
-    "manTag suffix \"(−2)\" must be the chapter number like (4); the binder adds it, so write the base alone",
+    "manTag suffix \"(−2)\" must be the chapter number like (4); the manual adds it, so write the base alone",
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'chrono-glass': [
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'silicon-heart': [
-    "manTag suffix \"(−3)\" must be the chapter number like (4); the binder adds it, so write the base alone",
+    "manTag suffix \"(−3)\" must be the chapter number like (4); the manual adds it, so write the base alone",
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'master-key': [
-    "manTag suffix \"(−3)\" must be the chapter number like (4); the binder adds it, so write the base alone",
+    "manTag suffix \"(−3)\" must be the chapter number like (4); the manual adds it, so write the base alone",
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'cooling-spinner': [
@@ -153,27 +153,27 @@ const LEGACY_STYLE_DEBT: Record<string, readonly string[]> = {
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'twin-masks': [
-    "manTag suffix \"(−1)\" must be the chapter number like (4); the binder adds it, so write the base alone",
+    "manTag suffix \"(−1)\" must be the chapter number like (4); the manual adds it, so write the base alone",
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'hypervisor-eye': [
-    "manTag suffix \"(−1)\" must be the chapter number like (4); the binder adds it, so write the base alone",
+    "manTag suffix \"(−1)\" must be the chapter number like (4); the manual adds it, so write the base alone",
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'frozen-metro': [
-    "manTag suffix \"(−2)\" must be the chapter number like (4); the binder adds it, so write the base alone",
+    "manTag suffix \"(−2)\" must be the chapter number like (4); the manual adds it, so write the base alone",
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'frozen-drop': [
-    "manTag suffix \"(−2)\" must be the chapter number like (4); the binder adds it, so write the base alone",
+    "manTag suffix \"(−2)\" must be the chapter number like (4); the manual adds it, so write the base alone",
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'rf-tower': [
-    "manTag suffix \"(−3)\" must be the chapter number like (4); the binder adds it, so write the base alone",
+    "manTag suffix \"(−3)\" must be the chapter number like (4); the manual adds it, so write the base alone",
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'transistor-node': [
-    "manTag suffix \"(−3)\" must be the chapter number like (4); the binder adds it, so write the base alone",
+    "manTag suffix \"(−3)\" must be the chapter number like (4); the manual adds it, so write the base alone",
     "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'anom-bst': [

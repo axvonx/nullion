@@ -13,7 +13,8 @@ import { reducedMotion } from '../../looks';
 import { GLYPH_H, GLYPH_W, WATERMARK_GLYPHS, lineWidth } from '../../render/v4/watermark';
 import { text } from '../../text';
 import { sqSep } from '../dom';
-import type { LivePlate } from './live';
+import { button, make } from './dom';
+import { fitIn, type LivePlate } from './live';
 import { plateCanvas } from './plate';
 
 /** A layer in at most four letters: what its cell of the habitat strip has room for. */
@@ -62,18 +63,6 @@ const THUNK = 300;
 
 const LIST = new Intl.ListFormat('en', { type: 'conjunction' });
 
-const make = <K extends keyof HTMLElementTagNameMap>(tag: K, className = '', ...body: (Node | string)[]): HTMLElementTagNameMap[K] => {
-  const e = document.createElement(tag);
-  if (className) e.className = className;
-  e.append(...body);
-  return e;
-};
-const button = (className: string, onClick: () => void, ...body: (Node | string)[]): HTMLButtonElement => {
-  const b = make('button', className, ...body);
-  b.type = 'button';
-  b.addEventListener('click', onClick);
-  return b;
-};
 const section = (title: string, ...body: (Node | string)[]): Node[] => [make('h3', 'mn-sec', title), make('div', 'mn-said', ...body)];
 
 export interface PageOptions {
@@ -119,7 +108,9 @@ export class ManualPage {
     new ResizeObserver(() => this.fit()).observe(this.mount);
   }
 
-  show(e: ManualEntry): void {
+  /** `at`: first as it looks in this layer, if it was found there. */
+  show(e: ManualEntry, at?: LayerId): void {
+    if (at && manualStore.hasLayer(e.id, at)) this.picked.set(e.id, at);
     if (e !== this.entry) {
       this.forget();
       this.entry = e;
@@ -205,12 +196,8 @@ export class ManualPage {
     this.fit();
   }
 
-  /** As large as the mount holds. A mouse tilts it too, which takes more height; where there is none it need not be smaller for that. */
   private fit(): void {
-    const { live } = this.o, { clientWidth: w, clientHeight: h } = this.mount;
-    if (!this.key || !w || !h) return; // sized when it is on the page
-    const { room } = live, tilts = window.matchMedia('(any-pointer: fine)').matches;
-    live.fit(w, tilts ? (h * room.h) / room.tilted : h);
+    if (this.key) fitIn(this.mount, this.o.live);
   }
 
   /** Repaints while a 2D drawing is on show, and only then. */

@@ -5,7 +5,7 @@ import size from '../../render/models/look.json';
 import type { ModelLook } from '../../render/models/look';
 import { DEFAULT_PREFS, prefs } from '../../prefs';
 import { Missing } from '../../render/models/missing';
-import castPlates from '../binder/cast-plates.json';
+import castPlates from '../../render/models/cast-plates.json';
 import { LivePlate } from './live';
 
 const A = 'ant-libraries', B = 'angler-browser';

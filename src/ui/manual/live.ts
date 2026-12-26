@@ -318,3 +318,10 @@ export class LivePlate {
     this.ask();
   }
 }
+
+/** Sizes the plate to an element that holds it. A mouse tilts what it shows too, which takes more height; where there is none it need not be smaller for that. */
+export function fitIn(box: HTMLElement, live: LivePlate): void {
+  const { clientWidth: w, clientHeight: h } = box, { room } = live;
+  if (!w || !h) return; // sized when it is on the page
+  live.fit(w, window.matchMedia('(any-pointer: fine)').matches ? (h * room.h) / room.tilted : h);
+}

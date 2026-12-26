@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { openStore } from '../storage';
 import { MANUAL_ENTRIES, ManualStore } from './manual';
-import { listedChapters, type VolumeId } from './manual-book';
+import { drawers } from './manual-file';
 
 /** An in-memory Storage. */
 function mem(init: Record<string, string> = {}) {
@@ -114,8 +114,8 @@ describe('Field Manual save v2', () => {
     const b = new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
     expect(b.takeLoadNotice()).toBeUndefined();
     for (const e of MANUAL_ENTRIES) expect(b.foundLayers(e.id), e.id).toEqual(e.sightings.map((x) => x.layer));
-    const listed = new Set(['daily', 'endless'].flatMap((v) => listedChapters(v as VolumeId, (id) => b.isFound(id)).flatMap((c) => c.entries)));
-    expect(MANUAL_ENTRIES.filter((e) => !listed.has(e)).map((e) => e.id), 'logged pages missing from the books').toEqual([]);
+    const listed = new Set(drawers('layer', b).flatMap((d) => d.entries));
+    expect(MANUAL_ENTRIES.filter((e) => !listed.has(e)).map((e) => e.id), 'logged pages missing from the drawers').toEqual([]);
   });
 
   it('without storage it still works for the session and never throws', () => {

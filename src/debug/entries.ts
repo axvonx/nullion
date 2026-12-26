@@ -177,7 +177,7 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
       group: 'World',
       label: 'Open Field Manual',
       kind: 'action',
-      keywords: 'book binder critters entries',
+      keywords: 'book drawers cabinet critters entries',
       run: () => {
         ui.close();
         h.hud.openManual();

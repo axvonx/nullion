@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """The Field Manual's plates of the 3D rooms' cast: one still per critter and prop, cut to its drawing, in public/cast/<key>.webp,
-and in src/ui/binder/cast-plates.json, for each: [w, h, x, y, at]: its size, the cut's corner in the 150 x 120 picture, and
+and in src/render/models/cast-plates.json, for each: [w, h, x, y, at]: its size, the cut's corner in the 150 x 120 picture, and
 the moment it shows (seconds into its motion).
 
     python3 -I scripts/world3d/plates.py [--workshop dir] [--stills dir] [--sheet out.png]     (needs Pillow)
@@ -24,7 +24,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageStat
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, "public/cast")
-SIZES = os.path.join(ROOT, "src/ui/binder/cast-plates.json")
+SIZES = os.path.join(ROOT, "src/render/models/cast-plates.json")
 CAST = os.path.join(ROOT, "src/render/world3d/cast.json")
 # key -> the share of the way through its animation to stop at, where the typical frame is not the clear one.
 FRAME: dict[str, float] = {

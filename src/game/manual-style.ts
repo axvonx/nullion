@@ -85,7 +85,7 @@ function textProblems(label: string, text: string): string[] {
   return out;
 }
 
-/** Prose (DESCRIPTION, BUGS, detail notes) must also keep rarity out of the text: the binder shows it separately. */
+/** Prose (DESCRIPTION, BUGS, detail notes) must also keep rarity out of the text: the manual shows it separately. */
 function proseProblems(label: string, text: string): string[] {
   const out = textProblems(label, text);
   if (text.includes('%')) out.push(`${label} states a percentage; rarity is shown separately`);
@@ -180,7 +180,7 @@ function tagProblems(e: ManualEntry, all: readonly ManualEntry[]): string[] {
     const home = dailyHome(e);
     const m = TAG_SUFFIX_RE.exec(suffix);
     if (!home) out.push(`manTag suffix "${suffix}" on an Endless-only entry; write the base alone`);
-    else if (!m) out.push(`manTag suffix "${suffix}" must be the chapter number like (4); the binder adds it, so write the base alone`);
+    else if (!m) out.push(`manTag suffix "${suffix}" must be the chapter number like (4); the manual adds it, so write the base alone`);
     else if (Number(m[1]) !== home.chapter)
       out.push(`manTag says chapter ${m[1]} but the home chapter (first Daily sighting, "${home.sighting.layer}") is ${home.chapter}`);
   }
@@ -215,7 +215,7 @@ export function styleProblems(e: ManualEntry, all: readonly ManualEntry[]): stri
     if (NAME_FILLER.has(bare)) out.push(`name uses filler word "${bare}"`);
     if (i > 0 && ARTICLES.has(bare)) out.push(`name uses an article after the first word ("${w}")`);
   });
-  if (name.includes('—') || name.includes(' - ')) out.push('name must not carry a dash clause; the binder prints the tag before the dash');
+  if (name.includes('—') || name.includes(' - ')) out.push('name must not carry a dash clause; the manual prints the tag before the dash');
   const sameName = names.get(name.toLowerCase()) ?? 0;
   if (sameName > 1) out.push(`name "${name}" is shared with another entry`);
 

@@ -18,7 +18,7 @@ const ROOT = path.resolve(import.meta.dirname, '../..'), MODELS = path.join(ROOT
 const fail = (m) => { throw new Error(`reach: ${m}`); };
 const { values: opt, positionals } = parseArgs({ allowPositionals: true, options: { workshop: { type: 'string' } } });
 if (!opt.workshop) fail('say where the workshop is: --workshop <main checkout>/.lavish/fidelity');
-const manifest = JSON.parse(fs.readFileSync(MANIFEST, 'utf8')), plates = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/ui/binder/cast-plates.json'), 'utf8'));
+const manifest = JSON.parse(fs.readFileSync(MANIFEST, 'utf8')), plates = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/render/models/cast-plates.json'), 'utf8'));
 const layers = positionals[0]?.split(',') ?? Object.keys(manifest.packs);
 for (const l of layers) if (!manifest.packs[l]) fail(`no pack for ${l}`);
 
