@@ -632,9 +632,30 @@ export function frame(scene, camera, img, o) {
   // on the phone a way down is built round a view of its own, from which the camera draws back into the room's shot as it lands (phone.js, `fall`)
   const way = phone?.fall && globalThis.SP_DESCENT; let nudge;
   if (way) { globalThis.SP_PHONE = { ...phone, camera: phone.fall }; try { nudge = globalThis.SP_STAGE?.(scene, phone.fall, o.pal); } finally { globalThis.SP_PHONE = phone; } camera = phone.landing(way.t); } else nudge = globalThis.SP_STAGE?.(scene, camera, o.pal);
-  nudge ??= globalThis.SP_NUDGE; const at0 = nudge && camera.position.clone();
+  nudge ??= globalThis.SP_NUDGE; const at0 = nudge && camera.position.clone(), rot0 = nudge && camera.quaternion.clone();
   if (SHOT?.upTo) return 0;
-  if (nudge) { camera.translateX(nudge.x); camera.translateY(nudge.y); camera.translateZ(-nudge.z); camera.updateMatrixWorld(); }
+  if (nudge) {
+    let x = nudge.x || 0, y = nudge.y || 0, z = nudge.z || 0, pitch = nudge.pitch || 0;
+    if (nudge.sink) {
+      const floor = globalThis.P3C?.L?.[nudge.room]?.floor ?? 0;
+      const h = Math.max(0, camera.position.y - floor);
+      y -= Math.min(nudge.maxSink ?? 5.0, Math.max(0, h - (nudge.minEye ?? 0.15)) * 0.92) * nudge.sink;
+    }
+    if (x) camera.translateX(x);
+    if (y) camera.translateY(y);
+    if (z) camera.translateZ(-z);
+    if (pitch) camera.rotateX(pitch);
+    camera.updateMatrixWorld();
+    if (nudge.room && !SHOT?.compile && !globalThis.SP_DOWN) {
+      const P3 = globalThis.P3, set = P3?.sets?.[nudge.room];
+      if (set) {
+        P3.rebox({ layer: nudge.room, items: set.items, camera, kit: { K: { THREE } } });
+        const out = globalThis.SP_PLAYER?.S?.out, boxes = P3.boxes?.[nudge.room];
+        if (out && boxes) for (const e of out) { const b = boxes[e.k]?.box; if (b) e.px = { x: (b[0] + b[2]) / 2, y: b[3], w: b[2] - b[0], h: b[3] - b[1] }; }
+      }
+      for (const m of globalThis.P3FX?.marks?.[nudge.room] ?? []) if (m.g) m.seen = m.g.position.clone().project(camera);
+    }
+  }
   // the room is taller than its approved picture (owner, 2026-12-24): the lens slides down by so many picture pixels, the eye stays put
   const down = globalThis.SP_DOWN || 0, vw = camera.view;
   if (down) { if (!vw?.enabled) throw new Error('three kit: SP_DOWN needs a camera from pinhole()'); vw.offsetY += (down * vw.height) / H; camera.updateProjectionMatrix(); }
@@ -659,7 +680,7 @@ export function frame(scene, camera, img, o) {
   r.setRenderTarget(S.rtId); r.setClearColor(0x808080, 0); paint(scene, camera);
   scene.fog = fog; scene.matrixWorldAutoUpdate = moves;
   for (const m of meshes) m.material = m.userData.mat;
-  if (nudge) { camera.position.copy(at0); camera.updateMatrixWorld(); }
+  if (nudge) { camera.position.copy(at0); camera.quaternion.copy(rot0); camera.updateMatrixWorld(); }
   const invProj = camera.projectionMatrixInverse.clone();
   if (down) { vw.offsetY -= (down * vw.height) / H; camera.updateProjectionMatrix(); }
   const U = post.uniforms;

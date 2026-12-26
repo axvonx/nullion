@@ -6,7 +6,7 @@ import { layerIndexAt, layersFor, rulesFor } from '../../core/modes';
 import type { TierId } from '../../core/tiers';
 import type { Passage } from '../scene';
 import { CROSSINGS, crossingInto } from './crossings';
-import { Dive, pictureFor } from './dive';
+import { Dive, pictureFor, poseOf } from './dive';
 import { moduleOf, PACKED } from './files';
 import rooms from './rooms.json';
 
@@ -261,6 +261,33 @@ describe('the camera', () => {
   it('leaves every other stack alone', () => {
     expect(dive(() => 0).draw(ctx(), { W: 96, H: 60, depth: 0, dt: 0, frozen: false, reduced: false, mode: 'endless' })).toBe(false);
     expect(dive(() => 0, 'endless').draw(ctx(), { W: 96, H: 60, depth: 0, dt: 0, frozen: false, reduced: false, mode: 'daily' })).toBe(false);
+  });
+
+  it('sinks toward the floor while pitching up within a room, and keeps top-down and space rooms centred', () => {
+    expect(poseOf('application', 0)).toEqual({ x: 0, y: 0, z: 0 });
+    const mid = poseOf('kernel', 0.5);
+    const low = poseOf('kernel', 1);
+    expect(mid.sink).toBe(0.5);
+    expect(low.sink).toBe(1);
+    expect(low.pitch!).toBeGreaterThan(mid.pitch!);
+    expect(low.pitch!).toBeGreaterThanOrEqual(0.05);
+    expect(low.room).toBe('kernel');
+    expect(poseOf('rtl', 1)).toEqual({ x: 0, y: 0, z: 5.5 });
+    expect(poseOf('landauer', 1)).toEqual({ x: 0, y: 0, z: 0.35 });
+    const d = dive(() => 15);
+    d.at = 4; // top of Kernel
+    expect(d.sink()).toBe(0);
+    d.at = 4.25; // mid Kernel
+    expect(d.sink()).toBeCloseTo(0.5, 5);
+    d.at = 4.5; // floor of Kernel
+    expect(d.sink()).toBe(1);
+    d.at = 4.75; // mid crossing into Drivers
+    expect(d.sink()).toBeCloseTo(0.5, 5);
+    d.at = 5; // top of Drivers
+    expect(d.sink()).toBe(0);
+    const e = dive(() => 2400, 'endless');
+    e.at = layerIndexAt(FLOOR.endless, 'endless') + 0.5; // Landauer stays centred
+    expect(e.sink()).toBe(0);
   });
 });
 

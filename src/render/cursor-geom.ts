@@ -7,6 +7,8 @@ import { SPRITES, type Sprite } from './sprites';
 
 /** The cursor rests in clear air this far down the screen, above the floating console. */
 export const CURSOR_FRAC = 0.37;
+/** Extra share of the screen height the cursor sinks through a 3D layer's depths alongside the camera drop. */
+export const CURSOR_SINK_FRAC = 0.14;
 /** Half-size of the cursor's bracket box, the same for every cursor form (it breathes by +1). */
 export const MARK_RX = 9;
 export const MARK_RY = 11;
@@ -37,6 +39,11 @@ export function pixelScale(viewportW: number, viewportH: number, dpr = 1): numbe
 export function cursorRow(viewportW: number, viewportH: number, dpr = 1): number {
   const scale = pixelScale(viewportW, viewportH, dpr);
   return Math.round(Math.ceil(viewportH / scale) * CURSOR_FRAC);
+}
+
+/** Extra scene rows the cursor sinks downward at a 3D room's sink progress `sink` (0 at top, 1 at floor). */
+export function cursorSinkRows(rows: number, sink: number): number {
+  return Math.round(rows * CURSOR_SINK_FRAC * Math.max(0, Math.min(1, sink)));
 }
 
 /**

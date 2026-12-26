@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- World: sinking through a layer drops the camera toward the floor and tilts it up so the name sign stays in view alongside the floor, while the cursor descends through the middle of the screen with it. (patch)
+
 ## 0.38.0-alpha — 2026-12-25
 
 - The Field Manual is drawers now: one for each layer of Daily and Endless together, a wheel to choose, and creatures you can turn. (minor)

@@ -20,7 +20,7 @@ import { drawNullionBanner } from './nullion-banner';
 import { ReactionPaint } from './reaction-paint';
 import { BAYER16, get2d, type Surface } from './surface';
 import { TitleGlitches } from './title-glitches';
-import { CURSOR_FRAC, MARK_RX, MARK_RY, cursorNudge, markCenter, markExtentX, markExtentY, pixelScale, type CursorForm } from './cursor-geom';
+import { CURSOR_FRAC, MARK_RX, MARK_RY, cursorNudge, cursorSinkRows, markCenter, markExtentX, markExtentY, pixelScale, type CursorForm } from './cursor-geom';
 import { HOLE, holeDrawnAt, type HoleSpot, type HoleWake, type OrbitWarp } from './black-hole';
 import type { TitleGlitchEvent } from '../ui/title-logo';
 import { arrivalNotes, sound, type HumAt } from '../audio/sound';
@@ -148,6 +148,8 @@ export interface Backdrop {
   acts(what: RoomReaction | undefined): boolean;
   /** Where the black hole of the room in view is, in scene pixels; undefined where there is none. */
   hole(): HoleSpot | undefined;
+  /** How far the camera has sunk into the current room (0 at top, 1 at floor; eases back to 0 across a crossing). */
+  sink?(): number;
   /** Endless's finale has the room's hole (undefined: no longer). */
   wake(w: HoleWake | undefined): void;
   /** No long steps now, whatever the world itself thinks of the moment (the intro is playing over it). */
@@ -331,6 +333,13 @@ export class Scene {
   private W = 0;
   private H = 0;
   private cursorY = 0;
+  /** Extra scene rows the cursor has sunk down alongside a 3D room's floor drop. */
+  private cursorSink = 0;
+
+  /** Current cursor resting row in scene pixels (`cursorY` plus any 3D in-layer sink). */
+  private get cursorAtY(): number {
+    return this.cursorY + this.cursorSink;
+  }
 
   private target = 0;
   /** The cursor's depth. */
@@ -436,7 +445,7 @@ export class Scene {
     this.pendingArrival = null;
     if (!id) return;
     sound.playArrival(id);
-    this.soundCues.addArrival(arrivalNotes(id), this.W / 2, this.cursorY, performance.now());
+    this.soundCues.addArrival(arrivalNotes(id), this.W / 2, this.cursorAtY, performance.now());
   }
 
   /** A sound cue at screen x, y when the world sound there was due (`due`: the engine says, heard or not). */
@@ -942,7 +951,7 @@ export class Scene {
   bracketsCss(): { top: number; bottom: number; left: number; right: number } {
     const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
     const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
-    const m = this.mark ?? { ...markCenter(SPRITES[form], Math.round(this.W / 2), Math.round(this.cursorY)), rx: MARK_RX, ry: MARK_RY };
+    const m = this.mark ?? { ...markCenter(SPRITES[form], Math.round(this.W / 2), Math.round(this.cursorAtY)), rx: MARK_RX, ry: MARK_RY };
     const left = this.canvas.getBoundingClientRect().left;
     return { top: toCss((m.cy - m.ry) * scale), bottom: toCss((m.cy + m.ry) * scale), left: toCss(left + (m.cx - m.rx) * scale), right: toCss(left + (m.cx + m.rx) * scale) };
   }
@@ -951,7 +960,7 @@ export class Scene {
   markCss(): { top: number; bottom: number; left: number; right: number } {
     const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
     const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
-    const m = markExtentY(form, this.cursorY);
+    const m = markExtentY(form, this.cursorAtY);
     const x = markExtentX(form, Math.round(this.W / 2));
     const left = this.canvas.getBoundingClientRect().left;
     return { top: toCss(m.top * scale), bottom: toCss(m.bottom * scale), left: toCss(left + x.left * scale), right: toCss(left + x.right * scale) };
@@ -1035,7 +1044,7 @@ export class Scene {
     }
     const live = this.revealLive;
     const cx = Math.round(W * cfg.cxFrac);
-    const cy = cfg.cyFrac !== null ? Math.round(H * cfg.cyFrac) : Math.round(this.cursorY);
+    const cy = cfg.cyFrac !== null ? Math.round(H * cfg.cyFrac) : Math.round(this.cursorAtY);
     // Single moving & morphing SDF shadow blob (Dottybase): travels with her from right -> center -> left,
     // expanding dynamically to fit the message width in the middle and contracting back as she walks off.
     const innerW = Math.min(Math.round(W * 0.28), 118);
@@ -1168,6 +1177,7 @@ export class Scene {
     this.tearUntil = 0;
     this.landThudStart = -Infinity;
     this.mark = undefined;
+    this.cursorSink = 0;
   }
 
   /** How far the world has slid up from the top of the stack, in scene px. */
@@ -1181,7 +1191,7 @@ export class Scene {
     this.reaction = { tier, start: now };
     sound.playTier(tier, layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
     const seed = Math.floor(now);
-    this.paint.start(tier, leakNow, seed, this.W, this.cursorY);
+    this.paint.start(tier, leakNow, seed, this.W, this.cursorAtY);
   }
 
   /**
@@ -1543,6 +1553,7 @@ export class Scene {
   private drawWorld(f: Frame) {
     const { dt, reduced, W, H, ctx, stack, kernelIdx, layerIdx, worldFrozen, camY, band, art } = f;
     this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, react: this.roomReaction, busy: this.diving || (this.reaction !== undefined && !this.vignette.on), shift: this.viewShift, dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
+    this.cursorSink = this.backdropOn ? cursorSinkRows(Math.max(0, H - 1), this.backdrop!.sink?.() ?? 0) : 0;
     if (this.backdropOn) {
       this.subPx = 0; // the backdrop moves its own picture: the canvas itself stays put
       for (const reaction of this.backdrop!.things()) this.collectibles.addProp({ reaction });
@@ -1649,7 +1660,7 @@ export class Scene {
     this.swayPhase += swayDt * 3.1;
     // Lean toward the real mouse: none under reduced motion, held still while time is frozen, eased so it drifts.
     const p = this.realPointer;
-    const lean = reduced || !p ? { x: 0, y: 0 } : cursorNudge(p.x - this.W / 2, p.y - this.cursorY, this.W / 2);
+    const lean = reduced || !p ? { x: 0, y: 0 } : cursorNudge(p.x - this.W / 2, p.y - this.cursorAtY, this.W / 2);
     if (reduced) this.nudge = { x: 0, y: 0 };
     else if (!worldFrozen) {
       const e = 1 - Math.exp(-dt * 4);
@@ -1660,7 +1671,7 @@ export class Scene {
     if (!this.cursorHidden && this.cursorWarp) {
       // The finale has it: the cursor alone, posed where the finale says (no bubbles or pops).
       const cx = this.W / 2;
-      const cy = this.cursorY + this.viewShift;
+      const cy = this.cursorAtY + this.viewShift;
       const pose = this.cursorWarp(this, cx, cy, 0, 0);
       if (pose && pose.alpha > 0.01) {
         const ctx = this.ctx;
@@ -1792,8 +1803,8 @@ export class Scene {
       } else if (cr.fx === 'onebit') {
         // ME: 1-bit spreads out from the cursor's row and then recedes to the die below.
         const reach = Math.round(H * Math.sin(p * Math.PI));
-        const y0 = Math.max(0, this.cursorY - reach);
-        const y1 = Math.min(H, this.cursorY + reach);
+        const y0 = Math.max(0, this.cursorAtY - reach);
+        const y1 = Math.min(H, this.cursorAtY + reach);
         if (y1 > y0) {
           const img = ctx.getImageData(0, y0, W, y1 - y0);
           for (let y = 0; y < y1 - y0; y++) quantizeRow(img.data, y * W * 4, W, y0 + y, 'onebit', true);
@@ -1889,7 +1900,7 @@ export class Scene {
       const a = (now - p.start) / 1300;
       const tw = Math.ceil(ctx.measureText(p.text).width);
       const x = Math.round(this.W / 2 - tw / 2);
-      const y = Math.round(this.cursorY + this.cursorLead - 14 - i * 9 - (reduced ? 0 : a * 26));
+      const y = Math.round(this.cursorAtY + this.cursorLead - 14 - i * 9 - (reduced ? 0 : a * 26));
       ctx.globalAlpha = a < 0.7 ? 1 : 1 - (a - 0.7) / 0.3;
       ctx.fillStyle = '#000';
       for (const [dx, dy] of [[-1, 0], [1, 0], [0, -1], [0, 1], [1, 1]] as const) ctx.fillText(p.text, x + dx, y + dy);
@@ -1946,7 +1957,7 @@ export class Scene {
     let outline = style.outline;
     let alpha = style.alpha;
     let x = Math.round(this.W / 2 + this.swayAmp * 6 * Math.sin(this.swayPhase) + this.nudge.x);
-    let y = Math.round(this.cursorY + this.viewShift + this.cursorLead + this.swayAmp * 2 * Math.sin(this.swayPhase * 2) + this.nudge.y);
+    let y = Math.round(this.cursorAtY + this.viewShift + this.cursorLead + this.swayAmp * 2 * Math.sin(this.swayPhase * 2) + this.nudge.y);
     // Landing impact thud after a big dive (>= 5 frames).
     if (!reduced && now - this.landThudStart < 180) {
       const tp = (now - this.landThudStart) / 180;
@@ -2150,7 +2161,7 @@ export class Scene {
     }
     const cx = this.W / 2 + this.swayAmp * 6 * Math.sin(this.swayPhase) + this.nudge.x;
     if (speed > 0.25 && this.bubbles.length < 24 && Math.random() < dt * (4 + speed * 2)) {
-      this.bubbles.push({ x: cx + (Math.random() - 0.5) * 10, y: this.cursorY + this.cursorLead + 4, age: 0 });
+      this.bubbles.push({ x: cx + (Math.random() - 0.5) * 10, y: this.cursorAtY + this.cursorLead + 4, age: 0 });
     }
     const ctx = this.ctx;
     const ink = look('palette') === 'per-layer' ? snapColor('#ffffff', LAYER_ART[layerId].palette) : '#ffffff';

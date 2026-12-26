@@ -26,8 +26,12 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
   `SP_REST`; a room's file leaves its long sums in `SP_AHEAD`, as generators, and they are worked off 6 ms at a time before it is built). In a phone's fall the flat critters (`SP_HOLD`) and the shadows stand still (`heldIn`; the shadows not on a one-off way down). A fall whose room is not there yet shows its still, and the usual fall in place of the one-off.
 - **Machines that can't:** no hardware WebGL 2, two rooms that fail, or a middle picture over 100 ms: stills only. For a slow
   machine that is remembered for 7 days (`world.still`) or until the game's next version, then tried again.
-- **Rooms are taller than their approved picture:** that picture is the arrival view, and each frame of depth slides the lens
-  down into the room's floor (`ZONE`). Whole depths always rest inside one room.
+- **Sinking within a room (owner, 2026-12-25):** one arrives at the approved picture, and each frame of depth drops the
+  camera eye toward the floor while tilting it up (`poseOf` in `dive.ts`, bounded to floor clearance in `three/kit.js`),
+  so the layer's name sign and its floor both stay in view from a lower, upward-looking vantage instead of scrolling the
+  sign out the top. Alongside the camera drop, the cursor itself sinks downward on screen (`CURSOR_SINK_FRAC` in
+  `src/render/cursor-geom.ts`, driven by `Dive.sink()`) and eases back up across crossings into the next room. Whole
+  depths always rest inside one room.
 - **The usual fall** (`blend`): both rooms slide up, their colours drift together, the new one comes through along a wide
   uneven front, its lit things last. **One-offs** play only as the last crossing of a fall, and only if the room below is warm.
 - **One clock** (`Dive.plan`): when the cursor sets off, the camera works out its whole way and how long it takes; the cursor's

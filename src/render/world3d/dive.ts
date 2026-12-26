@@ -25,14 +25,58 @@ import { Room, STILL, StillRoom, type Nudge, type RoomHooks, type RoomWant } fro
  * the living picture where that one has gaps, and all there is on a machine that can't draw the rooms.
  */
 
-/** Small moves of the eye itself (owner's yes, 2026-12-24), in metres, by the time it stands at the bottom of a room. */
-const MOVE = { sink: 0.22, push: 0.2 };
 /**
- * Rooms are taller than their approved picture (owner, 2026-12-24): one arrives at the approved picture, and each frame
- * of depth slides the lens down into the room's own floor, `zone` picture rows by its last frame. All ten rooms were
- * already built that far (tall.mjs). Deep layers have more frames, so more room.
+ * Sinking within a room (owner, 2026-12-25): instead of scrolling the lens down past the layer's name sign, the eye
+ * physically drops straight down onto the floor (default 0.15 m clearance, up to 5.0 m, no forward zoom) while gently
+ * tilting up (`pitch`, ~5–14°) just enough to keep the name sign pinned near the top of the frame. Because the eye
+ * drop produces much stronger parallax on the near floor than on the far sign, the floor and critters visibly rise up
+ * into a low, flat-on-the-ground looking-up view as the cursor drops.
  */
-const ZONE: Partial<Record<LayerId, number>> = { 'ring-1': 84, 'ring-2': 72, landauer: 8 }; // landauer: its hole stays in the picture, the end of a run plays there
+interface SinkPose { minEye?: number; maxSink?: number; pitch?: number; shiftX?: number; topDown?: boolean; space?: boolean }
+const SINK_USUAL = { minEye: 0.38, maxSink: 3.8, pitch: 0.08 };
+const SINK: Partial<Record<LayerId, SinkPose>> = {
+  application: { minEye: 0.42, maxSink: 3.4, pitch: 0.06 },
+  runtime: { minEye: 0.85, maxSink: 0.75, pitch: 0.1, shiftX: 0.35 },
+  libraries: { minEye: 0.38, maxSink: 3.5, pitch: 0.06 },
+  userspace: { minEye: 0.5, maxSink: 1.9, pitch: 0.07 },
+  kernel: { minEye: 0.4, maxSink: 3.5, pitch: 0.07 },
+  drivers: { minEye: 0.55, maxSink: 1.75, pitch: 0.22 },
+  firmware: { minEye: 0.28, maxSink: 0.72, pitch: 0.21 },
+  'ring-1': { minEye: 0.8, maxSink: 5.4, pitch: 0.17 },
+  'ring-2': { minEye: 0.4, maxSink: 2.6, pitch: 0.08 },
+  'ring-3': { minEye: 0.5, maxSink: 2.0, pitch: 0.07 },
+  jit: { maxSink: 0.45, pitch: 0.11 },
+  'kernel-mm': { maxSink: 0.55, pitch: 0.12 },
+  vmm: { maxSink: 0.5, pitch: 0.11 },
+  ept: { maxSink: 1.6, pitch: 0.12 },
+  smram: { minEye: 0.55, maxSink: 0.55, pitch: 0.09 },
+  'me-minix-user': { maxSink: 1.2, pitch: 0.08 },
+  'me-minix-kern': { maxSink: 1.2, pitch: 0.08 },
+  microcode: { maxSink: 0.85, pitch: 0.1 },
+  rtl: { topDown: true },
+  landauer: { space: true },
+};
+export function poseOf(id: LayerId, q: number): Nudge {
+  if (q <= 0) return STILL;
+  const o = SINK[id];
+  if (o?.topDown) return { x: 0, y: 0, z: 5.5 * q }; // Logic gates is seen straight from above: glide closer, stay centred
+  if (o?.space) return { x: 0, y: 0, z: 0.35 * q }; // Landauer floats before its black hole: keep it centred for the finale
+  return {
+    x: (o?.shiftX ?? 0) * q,
+    y: 0,
+    z: 0,
+    pitch: (o?.pitch ?? SINK_USUAL.pitch) * q,
+    sink: q,
+    minEye: o?.minEye ?? SINK_USUAL.minEye,
+    maxSink: o?.maxSink ?? SINK_USUAL.maxSink,
+    room: id,
+  };
+}
+/**
+ * Weight of sinking through a room when pacing a dive (`plan`, `rows`), in picture rows. Deep layers have more frames,
+ * so a longer glide; Landauer stays brief so its hole settles quickly.
+ */
+const ZONE: Partial<Record<LayerId, number>> = { 'ring-1': 84, 'ring-2': 72, landauer: 8 };
 const ZONE_USUAL = 60;
 const zoneOf = (id: LayerId) => ZONE[id] ?? ZONE_USUAL;
 /** Early frames move the lens further than late ones, or layers of 16 or 33 frames would hardly move at all. */
@@ -42,7 +86,7 @@ const EASE_SHARE = 0.4;
 /** Rows both rooms slide while one gives way to the next: the old one to its bare floor, the new one down from its ceiling. */
 const REACH = 124;
 /** A window narrower than the picture cuts its sides; these rooms have their name near one, and lean to it: -1 keeps all of the left, 1 all of the right. */
-const LEAN: Partial<Record<LayerId, number>> = { userspace: -0.35, drivers: -0.35 };
+const LEAN: Partial<Record<LayerId, number>> = { userspace: -0.85, drivers: -0.9, firmware: -0.9 };
 /** Rows of the picture under the bottom view that are kept ready, and how much of them the view already shows. */
 const LAP = 40;
 /** The fall's top speed: picture rows a second, and how much the distance still to go adds. */
@@ -61,8 +105,6 @@ const PHONE_DARK = '#07070b';
 /** The shape of the upright stills' approved view, height to width (scripts/world3d/stills.mjs). */
 const STILL_TALL = 312 / 195;
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
-/** The camera at the foot of a room. */
-const BOTTOM: Nudge = { x: 0, y: -MOVE.sink, z: MOVE.push };
 /** Rooms that stand at once: this one, those ahead, and as many behind as fit. Each costs memory. */
 const KEEP = { wide: 5, phone: 4 };
 /** A one-off way down plays only into a room that stands. With one ahead, a phone had none on any fall further than the next room (owner, 2026-12-25). Each room is some 30 MB. */
@@ -211,6 +253,16 @@ export class Dive implements Backdrop {
     return this.at >= 0 && (this.stack[Math.floor(this.at)]!.id !== id || this.at % 1 > 0.5);
   }
 
+  /** How far the camera has sunk into the current room (0 at top, 1 at floor; eases back to 0 across a crossing). */
+  sink(): number {
+    if (this.at < 0) return 0;
+    const i = Math.floor(this.at);
+    const local = this.at - i;
+    const o = SINK[this.stack[i]!.id];
+    const s = o?.topDown || o?.space ? 0 : 1;
+    return local <= 0.5 ? s * clamp01(local * 2) : s * (1 - smooth(local * 2 - 1));
+  }
+
   /** Stand where the cursor is, at once. */
   park() {
     this.at = -1;
@@ -256,13 +308,13 @@ export class Dive implements Backdrop {
     const i = Math.floor(this.at);
     const old = this.place(i);
     if (i === this.stack.length - 1 || !old.room?.warm) return;
-    const under = this.under(old);
-    if (old.room.belowFrom(this.wide, this.high) !== under) old.room.drawBelow(this.wide, this.high, under, BOTTOM);
+    const under = this.under();
+    if (old.room.belowFrom(this.wide, this.high) !== under) old.room.drawBelow(this.wide, this.high, under, poseOf(old.id, 1));
   }
 
   /** The row a room's floor picture begins at, under its bottom view. */
-  private under(p: Place): number {
-    return Math.round((zoneOf(p.id) - LAP) * this.px) + this.high;
+  private under(): number {
+    return Math.round(-LAP * this.px) + this.high;
   }
 
   /** Go on building while the world is covered and not drawn (the intro's black). */
@@ -340,21 +392,19 @@ export class Dive implements Backdrop {
     while (!this.off && !this.pinned.every((id) => this.places.get(id)?.live?.warm)) await new Promise((r) => setTimeout(r, 100));
   }
 
-  /** Where the camera belongs at this depth. */
+  /** Where the camera belongs at this depth: linear across each layer's frames so every dive descends strongly right onto the floor. */
   private spot(depth: number): number {
     const { stack } = this;
     const i = layerIndexAt(Math.max(0, depth), this.opts.mode);
     const from = stack[i]!.from;
     const next = stack[i + 1]?.from;
-    const over = this.easeOver(i);
-    const ease = (d: number) => 1 - Math.exp(-d / over);
-    if (next === undefined) return i + 0.5 * ease(depth - from);
+    if (next === undefined) return i + 0.5 * (1 - Math.exp(-(depth - from) / this.easeOver(i)));
     const last = next - 1 - from;
-    if (depth <= next - 1) return i + (last > 0 ? (0.5 * ease(depth - from)) / ease(last) : 0);
+    if (depth <= next - 1) return i + (last > 0 ? (0.5 * (depth - from)) / last : 0);
     return i + 0.5 + 0.5 * (depth - (next - 1));
   }
 
-  /** Frames over which the lens does most of its way down room i. */
+  /** Frames over which the lens eases past the start of the final open-ended layer. */
   private easeOver(i: number): number {
     if (this.opts.mode === 'daily') return EASE_FRAMES;
     const next = this.stack[i + 1]?.from ?? rulesFor(this.opts.mode).singularityDepth;
@@ -368,21 +418,20 @@ export class Dive implements Backdrop {
     const from = stack[i]!.from;
     const next = stack[i + 1]?.from;
     const l = at - i;
-    const over = this.easeOver(i);
-    const back = (k: number) => (k <= 0 ? 0 : -over * Math.log(1 - k));
-    if (next === undefined) return from + back(Math.min(0.999, l * 2));
+    if (next === undefined) return from + (l <= 0 ? 0 : -this.easeOver(i) * Math.log(1 - Math.min(0.999, l * 2)));
     if (l > 0.5) return next - 1 + Math.min(1, (l - 0.5) / 0.25);
     const last = next - 1 - from;
-    return last > 0 ? from + Math.min(last, back(l * 2 * (1 - Math.exp(-last / over)))) : from;
+    return last > 0 ? from + Math.min(last, l * 2 * last) : from;
   }
 
   get arrived(): boolean {
     if (this.falling || this.at < 0) return false;
     const r = this.place(Math.floor(this.at)).room;
-    return !r || r.shows(this.restTop);
+    return !r || r.shows(this.restTop, this.restPose);
   }
-  /** The row the picture belongs at while the camera stands. */
+  /** The row and camera pose the picture belongs at while the camera stands. */
   private restTop = 0;
+  private restPose: Nudge = STILL;
 
   plan(to: number, least: number): Passage {
     const { stack } = this;
@@ -585,20 +634,22 @@ export class Dive implements Backdrop {
       this.shown = main;
       if (main !== i || t === 0) this.place(main).room?.enter();
     }
-    const low = Math.round(zoneOf(old.id) * px);
     if (t <= 0) {
       const q = clamp01(local * 2);
-      const top = Math.round(zoneOf(old.id) * q * px) - Math.round(this.shift);
+      const top = -Math.round(this.shift);
+      const pose = poseOf(old.id, q);
       this.restTop = top;
-      old.room?.draw(w, h, { x: 0, y: -MOVE.sink * q, z: MOVE.push * q }, top, now, f.frozen, gap !== 0 || this.sliding || this.woken !== undefined);
+      this.restPose = pose;
+      old.room?.draw(w, h, pose, top, now, f.frozen, gap !== 0 || this.sliding || this.woken !== undefined);
       // the living picture is a moment behind the lens: at rest it is exactly there
       this.topShown = gap === 0 && !this.sliding && old.room ? old.room.picTop : top;
       old.paint(ctx, x, y, this.topShown, pic);
     } else {
       const next = this.place(i + 1);
       const own = crossing && next.room?.warm ? { crossing, room: next.room } : undefined;
-      const under = this.under(old);
-      if (old.room && old.room.belowFrom(w, h) !== under) old.room.drawBelow(w, h, under, BOTTOM);
+      const bottom = poseOf(old.id, 1);
+      const under = this.under();
+      if (old.room && old.room.belowFrom(w, h) !== under) old.room.drawBelow(w, h, under, bottom);
       if (own) {
         const { room } = own;
         room.way = own.crossing.pose(t).way;
@@ -606,7 +657,7 @@ export class Dive implements Backdrop {
         this.crossed = true;
         room.draw(w, h, STILL, 0, now, f.frozen, true);
         room.way = undefined;
-        if (old.room && old.room.picTop !== low) old.room.draw(w, h, BOTTOM, low, now, false, true);
+        if (old.room && !old.room.shows(0, bottom)) old.room.draw(w, h, bottom, 0, now, false, true);
         // the old room rests on the one below: its floor ends where that one's top begins (in the picture as last drawn)
         const gone = Math.round((room.gone * h) / PIC_H);
         if (room.gone > 0) ctx.drawImage(room.pic, x, y);
@@ -615,13 +666,13 @@ export class Dive implements Backdrop {
           ctx.beginPath();
           ctx.rect(x, y - gone, w, h);
           ctx.clip();
-          old.paint(ctx, x, y - gone, low, pic);
+          old.paint(ctx, x, y - gone, 0, pic);
           ctx.restore();
         }
       } else {
         const rise = Math.round(REACH * (1 - t) * px);
         next.room?.draw(w, h, STILL, -rise, now, f.frozen, true);
-        this.blend(ctx, old, Math.round((zoneOf(old.id) + REACH * t) * px), next, -rise, t, x, y, f.W, f.H, pic);
+        this.blend(ctx, old, Math.round(REACH * t * px), next, -rise, t, x, y, f.W, f.H, pic);
       }
     }
     if (t <= 0) this.crossed = false;

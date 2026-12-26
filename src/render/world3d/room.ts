@@ -39,9 +39,19 @@ const CHEERS: Record<Cheer, readonly (readonly [trigger: string, option: string]
 };
 const POINTED = { new: ['unseen', 'sheenline'], logged: ['hover', 'brackets'] } as const;
 
-/** The camera's small move within a room, in metres. */
-export interface Nudge { x: number; y: number; z: number }
+/** The camera's move within a room: metres (x, y, z), upward tilt in radians (`pitch`), and floor-bounded sink (`sink` 0..1, down toward `minEye` capped by `maxSink`). */
+export interface Nudge {
+  x: number;
+  y: number;
+  z: number;
+  pitch?: number;
+  sink?: number;
+  minEye?: number;
+  maxSink?: number;
+  room?: LayerId;
+}
 export const STILL: Nudge = { x: 0, y: 0, z: 0 };
+const poseKey = (n: Nudge) => `${n.x.toFixed(3)}:${n.y.toFixed(3)}:${n.z.toFixed(3)}:${(n.pitch ?? 0).toFixed(4)}:${(n.sink ?? 0).toFixed(4)}`;
 /** What a room's props should be acting out (props3t-react.js); `done`: it happened before anyone looked. */
 export type RoomWant = { [K in RoomReaction]?: boolean } & { done?: boolean };
 export interface Way { name: string; t: number }
@@ -161,6 +171,7 @@ export class Room {
   /** The room as last drawn, at the size asked for, and the row of the whole tall room at its top, in its pixels. */
   readonly pic = document.createElement('canvas');
   picTop = 0;
+  private picPose = poseKey(STILL);
   /** The picture is of a way down into the room, not of the room. */
   private picWay = false;
   /** The floor under the bottom view, drawn once: where a fall leaves the room. */
@@ -189,7 +200,7 @@ export class Room {
   win: RoomWindow | undefined;
   private readonly el: HTMLIFrameElement;
   private drawnAt = -Infinity;
-  private begun: { job: Begun; top: number; way: boolean; ms: number; w: number; h: number; hole: Room['hole'] } | undefined;
+  private begun: { job: Begun; top: number; pose: string; way: boolean; ms: number; w: number; h: number; hole: Room['hole'] } | undefined;
   private closed = false;
   private still = false;
   private readonly acts: Acts | undefined;
@@ -280,6 +291,7 @@ export class Room {
     const { w, h } = size();
     this.now(w, h, STILL, 0, this.pic);
     this.picTop = 0;
+    this.picPose = poseKey(STILL);
     this.drawnAt = now();
     this.enter();
     this.ready = true;
@@ -334,9 +346,9 @@ export class Room {
     return this.warm && !this.win!.P3R.ahead();
   }
 
-  /** Whether the picture is of the room itself from row `top`. */
-  shows(top: number): boolean {
-    return !this.picWay && this.picTop === top;
+  /** Whether the picture is of the room itself from row `top` and camera pose `n`. */
+  shows(top: number, n: Nudge = STILL): boolean {
+    return !this.picWay && this.picTop === top && this.picPose === poseKey(n);
   }
 
   private get kind() {
@@ -376,7 +388,7 @@ export class Room {
   /** Run `f` with the page's camera where the picture wants it. */
   private posed<T>(h: number, n: Nudge, top: number, f: () => T): T {
     const win = this.win!;
-    win.SP_NUDGE = n.x || n.y || n.z ? n : undefined;
+    win.SP_NUDGE = n.x || n.y || n.z || n.pitch || n.sink ? n : undefined;
     win.SP_DOWN = (top * PIC_H) / h;
     win.SP_DESCENT = this.way;
     win.SP_FRAMED = this.framed;
@@ -434,7 +446,8 @@ export class Room {
     }
     const same = this.pic.width === w && this.pic.height === h;
     // a held world still gets the picture of where the camera came to rest
-    const old = this.picTop !== top || this.picWay !== !!this.way;
+    const pose = poseKey(n);
+    const old = this.picTop !== top || this.picPose !== pose || this.picWay !== !!this.way;
     const still = hold && this.through;
     if (same && ((hold && !moving && !old && !still) || now - this.drawnAt < 1000 / this.rate(moving) - 1)) return;
     this.drawnAt = now;
@@ -449,6 +462,7 @@ export class Room {
     if (!same) {
       this.now(w, h, n, top, this.pic);
       this.picTop = top;
+      this.picPose = pose;
       this.picWay = !!this.way;
       this.look(w, h, top);
       this.weigh(clock() - t0);
@@ -456,7 +470,7 @@ export class Room {
     }
     const way = !!this.way;
     const job = this.posed(h, n, top, () => layer.begin(this.kind, this.stoodAt, w, h, this.opts()));
-    this.begun = { job, top, way, ms: clock() - t0, w, h, hole: this.win!.SP_HOLE };
+    this.begun = { job, top, pose, way, ms: clock() - t0, w, h, hole: this.win!.SP_HOLE };
   }
 
   point(at: { key: string; logged: boolean } | undefined) {
@@ -509,6 +523,7 @@ export class Room {
     if (b.w === w && b.h === h) {
       this.take(r, w, h, this.pic);
       this.picTop = b.top;
+      this.picPose = b.pose;
       this.picWay = b.way;
       this.hole = b.hole;
       if (b.way) this.gone = this.win!.SP_GONE ?? 0;
