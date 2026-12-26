@@ -13,7 +13,7 @@ player-facing release notes, when they exist, live in `writing/`.
 - Sound: a critter or prop that was just heard rests before it is heard again, longer each time. (minor)
 - Sound: the last 14 ways down of Endless have recordings of their own, so every way down has one. (minor)
 - World: Runtime loses the big wooden hopper at its top left; the windows and the whole pile of ladders are in view. (patch)
-- World: the sound mark of something that hangs high in the picture stays in it. (patch)
+- World: the sound mark of something that hangs high in the picture, or on a rod that runs out of it, stays in view. (patch)
 - Sound: a critter or prop that is heard late in its act no longer keeps the rest of its room silent until then. (patch)
 
 ## 0.39.0-alpha — 2026-12-26

@@ -322,7 +322,7 @@ export class Room {
       const secs = win.SP_SKETCH?.[key]?.secs;
       return secs === undefined ? undefined : secs / (L.walk?.who?.[key]?.pace ?? 1);
     };
-    const on = (key: string) => this.seen.find((s) => s.key.split('@')[0] === key);
+    const on = (key: string) => this.seen.find((s) => s.key === key || s.key.split('@')[0] === key); // 'crit-beetle@drivers' is itself a key
     const pan = (key: string) => {
       const at = on(key);
       return at ? Math.max(-0.9, Math.min(0.9, ((at.x + at.w / 2) / this.pic.width - 0.5) * 1.8)) : 0;
