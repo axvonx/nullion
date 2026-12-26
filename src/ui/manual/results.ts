@@ -6,7 +6,7 @@ import { layerName } from '../../game/manual-book';
 import { sealedCount } from '../../game/manual-file';
 import { layerFor, search } from '../../game/manual-search';
 import { text } from '../../text';
-import { make } from './dom';
+import { isPlainEnter, make } from './dom';
 import { figureOf, stillPicture } from './plate';
 
 /** How many results a search shows, at most: past these it takes another word. */
@@ -103,16 +103,22 @@ export class Results {
     const row = make('div', figure ? 'mn-hit' : 'mn-hit is-unfound', pic, words);
     if (layer) row.append(make('span', 'mn-hit-layer', layerName(layer)));
     row.setAttribute('role', 'option');
-    row.addEventListener('click', () => this.choose(e));
+    row.addEventListener('click', () => this.press(e));
     return { el: row, face };
   }
 
   // ---- the one chosen
 
-  private choose(e: ManualEntry): void {
+  /** Opens the one that is marked, the first unless the player went on from it; nothing when nothing is listed. */
+  choose(): void {
+    const e = this.entries[this.at];
+    if (e) this.open(e, layerFor(e, this.query ?? '', manualStore));
+  }
+
+  private press(e: ManualEntry): void {
     this.at = this.entries.indexOf(e);
     this.mark();
-    this.open(e, layerFor(e, this.query ?? '', manualStore));
+    this.choose();
   }
 
   private mark(): void {
@@ -129,8 +135,7 @@ export class Results {
     const last = this.rows.length - 1, ends: Record<string, number> = e.currentTarget === this.list ? { Home: 0, End: last } : {}; // in the line they are the cursor's
     if (e.key === 'Enter') {
       e.preventDefault(); // or it would press the button that gets the focus next
-      const chosen = this.entries[this.at];
-      if (chosen && !e.repeat) this.choose(chosen);
+      if (isPlainEnter(e)) this.choose();
       return;
     }
     const ways: Record<string, number> = { ArrowDown: this.at + 1, ArrowUp: this.at - 1, ...ends }, to = ways[e.key];

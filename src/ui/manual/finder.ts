@@ -1,7 +1,7 @@
 import { manualStore } from '../../game/manual';
 import { reducedMotion } from '../../looks';
 import { text } from '../../text';
-import { make, searchBox } from './dom';
+import { isPlainEnter, make, searchBox } from './dom';
 import { closeBeside, FocusHold, Parts } from './overlay';
 import type { Results } from './results';
 
@@ -19,6 +19,8 @@ export class Finder {
   private readonly parts: Parts<{ Results: typeof Results }>;
   private readonly unsubscribe: () => void;
   private results: Results | null = null;
+  /** Enter was pressed on what is typed, before there was a list to choose from. */
+  private entered = false;
 
   /** `open`: the player chose a page. The finder has closed by then. */
   constructor(mount: HTMLElement, private readonly o: { open(entryId: string): void }, load: () => Promise<{ Results: typeof Results }> = loadResults) {
@@ -33,7 +35,15 @@ export class Finder {
     el.hidden = true;
     mount.append(el);
     closeBeside(el, () => this.hide());
-    line.addEventListener('input', () => this.run());
+    line.addEventListener('input', () => {
+      this.entered = false;
+      this.run();
+    });
+    line.addEventListener('keydown', (e) => {
+      if (this.results || !isPlainEnter(e)) return; // the list hears it, once it is there
+      e.preventDefault();
+      this.entered = true;
+    });
     this.hold = new FocusHold(el, () => line.focus({ preventScroll: true }), signal);
     window.addEventListener('keydown', (e) => {
       if (!this.isOpen || e.key !== 'Escape' || e.isComposing) return;
@@ -63,12 +73,15 @@ export class Finder {
     if (this.parts.here) return;
     void this.parts.fetch(
       ({ Results }) => {
+        if (this.life.signal.aborted) return;
         this.results = new Results(this.line, (e) => {
           this.hide();
           this.o.open(e.id);
         });
         this.slip.append(this.results.el);
         this.run();
+        if (this.entered) this.results.choose();
+        this.entered = false;
       },
       () => (this.wait.textContent = text('cabinet.missing')),
     );
@@ -77,6 +90,7 @@ export class Finder {
   hide(): void {
     if (!this.isOpen) return;
     this.el.hidden = true;
+    this.entered = false;
     this.results?.clear();
     this.hold.giveBack();
   }
@@ -93,9 +107,12 @@ export class Finder {
   }
 }
 
-/** Whether a key asks for the finder: Ctrl or ⌘ + K, or / where nothing is typed into (with Shift, on the keyboards that have it there). */
+/**
+ * Whether a key asks for the finder: Ctrl or ⌘ + K, or / where nothing is typed into (with Shift, on the keyboards that have it there).
+ * Where the letters are not Latin, such as Cyrillic or Greek, it is the key in the place of K.
+ */
 export function isFinderKey(e: KeyboardEvent): boolean {
   if (e.defaultPrevented || e.isComposing || e.repeat || e.altKey) return false;
-  if (e.ctrlKey || e.metaKey) return !e.shiftKey && e.key.toLowerCase() === 'k';
+  if (e.ctrlKey || e.metaKey) return !e.shiftKey && (e.key.toLowerCase() === 'k' || (e.code === 'KeyK' && !/\p{Script=Latin}/u.test(e.key)));
   return e.key === '/' && !(e.target instanceof HTMLElement && (e.target.isContentEditable || e.target.matches('input, textarea, select')));
 }

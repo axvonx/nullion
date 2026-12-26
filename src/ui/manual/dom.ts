@@ -18,6 +18,11 @@ export function button(className: string, onClick: () => void, ...body: Body): H
   return b;
 }
 
+/** Enter by itself, and not one that is held down or that ends a word being composed. */
+export function isPlainEnter(e: KeyboardEvent): boolean {
+  return e.key === 'Enter' && !e.repeat && !e.isComposing && !e.altKey && !e.ctrlKey && !e.metaKey;
+}
+
 /** A line to search the manual by; Results makes the list under it and says the rest of what it is. */
 export function searchBox(): HTMLInputElement {
   const box = make('input', 'mn-search');

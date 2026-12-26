@@ -53,6 +53,13 @@ describe('its key', () => {
     expect(key('/', {}, box)).toBe(false);
   });
 
+  // Decided 2026-12-25: where the letters are not Latin the key is known by its place, or nobody there could press it.
+  it('is the key in the place of K where the letters are Cyrillic or Greek, but not where another Latin letter is there', () => {
+    const at = (k: string, more: KeyboardEventInit = {}) => key(k, { code: 'KeyK', ctrlKey: true, ...more });
+    expect([at('л'), at('Л'), at('κ'), at('л', { ctrlKey: false, metaKey: true })]).toEqual([true, true, true, true]);
+    expect([at('t'), at('л', { ctrlKey: false }), at('л', { shiftKey: true }), key('л', { code: 'KeyG', ctrlKey: true })]).toEqual([false, false, false, false]); // t: Dvorak's
+  });
+
   it('is no other, nor one that is held down, being composed, or taken already', () => {
     expect([key('k'), key('k', { ctrlKey: true, altKey: true }), key('k', { ctrlKey: true, shiftKey: true }), key('/', { ctrlKey: true }), key('7', { shiftKey: true })]).toEqual([false, false, false, false, false]);
     expect([key('/', { repeat: true }), key('/', { isComposing: true }), key('k', { ctrlKey: true, repeat: true })]).toEqual([false, false, false]);
@@ -74,6 +81,67 @@ describe('the finder', () => {
     come(real);
     await heard();
     expect(hits()).toHaveLength(Math.min(30, search('sprite', manualStore).length));
+  });
+
+  describe('on Enter before its list has come', () => {
+    /** Open, its list still on its way. */
+    const waiting = async () => {
+      const real = await import('./results');
+      let come!: () => void;
+      const made = finder(() => new Promise((r) => (come = () => r(real))));
+      made.f.show();
+      return { ...made, arrive: () => (come(), heard()) };
+    };
+
+    it('opens the first result once it does', async () => {
+      const { f, opened, arrive } = await waiting();
+      type('critter');
+      expect(press('Enter').defaultPrevented).toBe(true);
+      expect([opened, f.isOpen]).toEqual([[], true]);
+      await arrive();
+      expect([opened, f.isOpen]).toEqual([[search('critter', manualStore)[0]!.id], false]);
+    });
+
+    it('opens nothing where nothing is typed or found', async () => {
+      for (const words of ['', '  ', 'zzzzqq']) {
+        const { f, opened, arrive } = await waiting();
+        type(words);
+        press('Enter');
+        await arrive();
+        expect([opened, f.isOpen], words).toEqual([[], true]);
+        f.dispose();
+      }
+    });
+
+    it('opens nothing once the player has typed on, or has closed it', async () => {
+      const typed = await waiting();
+      type('critter');
+      press('Enter');
+      type('critter g');
+      await typed.arrive();
+      expect([typed.opened, typed.f.isOpen]).toEqual([[], true]);
+      typed.f.dispose();
+      const closed = await waiting();
+      type('critter');
+      press('Enter');
+      press('Escape');
+      closed.f.show();
+      await closed.arrive();
+      type('critter');
+      expect([closed.opened, closed.f.isOpen]).toEqual([[], true]);
+    });
+  });
+
+  it('makes no list when it was disposed of before that came', async () => {
+    const real = await import('./results'), Results = vi.fn(real.Results);
+    let come!: (r: typeof real) => void;
+    const { f } = finder(() => new Promise((r) => (come = r)));
+    f.show();
+    type('critter');
+    f.dispose();
+    come({ ...real, Results: Results as unknown as typeof real.Results });
+    await heard();
+    expect(Results).not.toHaveBeenCalled();
   });
 
   it('gives the answer box back as it was, on Escape and on a press beside it', async () => {
