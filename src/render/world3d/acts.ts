@@ -34,14 +34,19 @@ export interface Heard {
 
 /** Which acts are heard: one at a time, real gaps, and whoever has waited longest first. */
 export function director(sounds: Readonly<Record<string, Pick<ActSound, 'parts'>>>, gap: number, random: () => number = Math.random) {
-  let busy = 0;
+  let start = 0;
+  let booked: { from: number; to: number }[] = [];
   let heard: Record<string, number> = {};
   let next: Record<string, number> = {};
   const turn: Record<string, number> = {};
+  // only the moment that sounds is taken, never the quiet before it: an hourglass that turns after twenty seconds leaves
+  // those to the others (owner, 2026-12-26: "the sound seems to go mute after a while")
+  const free = (from: number, to: number) => from >= start && booked.every((b) => to + gap <= b.from || from >= b.to);
   return {
     /** Everybody starts afresh: somebody came in. */
     reset(now: number) {
-      busy = now + 0.8;
+      start = now + 0.8;
+      booked = [];
       heard = {};
       next = {};
     },
@@ -49,21 +54,24 @@ export function director(sounds: Readonly<Record<string, Pick<ActSound, 'parts'>
     offer({ key, wait, now, secs }: { key: string; wait: number; now: number; secs: number }): Heard | undefined {
       const s = sounds[key];
       if (!s) return undefined;
-      next[key] = now + wait + secs;
+      const begins = now + wait;
+      next[key] = begins + secs;
+      booked = booked.filter((b) => b.to > now);
       const n = (turn[key] ?? -1) + 1;
-      const part = s.parts.map((_, i) => s.parts[(n + i) % s.parts.length]!).find(([from]) => now + wait + from >= busy);
+      const part = s.parts.map((_, i) => s.parts[(n + i) % s.parts.length]!).find(([a, b]) => free(begins + a, begins + b));
       if (!part) return undefined;
       // somebody who was last heard well before this one, and whose moment this would cover: hold still for them
-      const end = now + wait + part[1] + gap;
+      const from = begins + part[0];
+      const to = begins + part[1];
       const mine = heard[key] ?? -Infinity;
       for (const [k, at] of Object.entries(next)) {
         if (k === key || at <= now || !((heard[k] ?? -1e9) < mine - 4)) continue;
-        const begins = at + sounds[k]!.parts[0]![0];
-        if (begins >= busy && begins < end) return undefined;
+        const [a, b] = sounds[k]!.parts[0]!;
+        if (free(at + a, at + b) && at + a < to + gap && at + b + gap > from) return undefined;
       }
       turn[key] = s.parts.indexOf(part);
-      heard[key] = now;
-      busy = now + wait + part[1] + gap * (0.7 + 0.6 * random());
+      heard[key] = from;
+      booked.push({ from, to: to + gap * (0.7 + 0.6 * random()) });
       return { key, part, wait: wait + part[0] };
     },
   };

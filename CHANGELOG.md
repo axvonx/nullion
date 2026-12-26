@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Sound: a critter or prop that is heard late in its act no longer keeps the rest of its room silent until then. (patch)
+
 ## 0.39.0-alpha — 2026-12-26
 
 - World: a dive through several layers plays the way down into every one of them, each at its own length and with its own sound, instead of only the last; the landing, the reveal and the intro's fall wait for it. Rarer answers fall for longer: up to 10 s in the daily and 25 s in Endless. (minor)

@@ -31,6 +31,14 @@ describe('who is heard', () => {
     expect(d.offer({ key: 'b', wait: 0, now: 6, secs: 4 })).toMatchObject({ key: 'b' });
   });
 
+  it('an act that sounds late in its round leaves the quiet before it to the others', () => {
+    const d = director({ late: { parts: [[19, 20]] }, b: { parts: [[0, 1]] } }, 3, () => 0.5);
+    d.reset(0);
+    expect(d.offer({ key: 'late', wait: 0, now: 1, secs: 21 })).toMatchObject({ key: 'late', wait: 19 });
+    expect(d.offer({ key: 'b', wait: 0, now: 5, secs: 4 })).toMatchObject({ key: 'b' });
+    expect(d.offer({ key: 'b', wait: 0, now: 17, secs: 4 })).toBeUndefined(); // 'late' is due at 20
+  });
+
   it('nobody is left out for somebody who comes round more often', () => {
     const d = director(two, 1, () => 0.5);
     d.reset(0);
