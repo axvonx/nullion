@@ -1584,6 +1584,9 @@ ${REVEAL_HTML}`;
       },
       origin: () => this.scene!.landauerCenterCss(),
       onShowCard: () => {
+        // The run ends here and not sooner: a reload during the finale plays it again. (The debug finale's run may stop short of the bottom.)
+        const g = this.game;
+        if (g?.endsAfterThisRound) g.advance(this.clock());
         this.card.show(rows, depth, puzzle, { bottom: true });
         if (onCardRendered) void this.cardEntranceDone().then(onCardRendered);
         this.announceCardSettled();

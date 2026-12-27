@@ -1857,4 +1857,31 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       vi.useRealTimers();
     }
   });
+
+  it('ends a run that reached the bottom when its card comes up, and keeps that card', () => {
+    vi.useFakeTimers();
+    try {
+      const h = setup();
+      const g = new Game(SET, 7, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless', seed: 31 });
+      let now = 0;
+      g.start(now);
+      while (g.depth < g.rules.singularityDepth!) {
+        if (g.phase.kind === 'between') g.advance(now);
+        now += READ_MS;
+        g.tick(now);
+        g.submit(SET.entries(g.current()!.question.id).find((e) => e.tier === 'bitflip')!.name, now);
+      }
+      h.hud.setGame(g, '2026-11-28');
+      h.hud.update(now, g.depth);
+      expect(h.mount.classList.contains('in-singularity')).toBe(true);
+      expect(g.phase.kind).toBe('between'); // a reload during the finale plays it again
+      vi.advanceTimersByTime(13500);
+      expect(g.phase.kind).toBe('done');
+      h.hud.update(now + 13500, g.depth);
+      expect(h.$('[data-el="result"]').classList.contains('is-bottom')).toBe(true);
+      expect(h.$('[data-el="wordmark"]').getAttribute('aria-label')).toBe("You've reached the bottom");
+    } finally {
+      vi.useRealTimers();
+    }
+  });
 });

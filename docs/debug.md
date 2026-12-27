@@ -71,7 +71,7 @@ The daily's 3D world (`docs/world3d.md`) with a panel that plays each way down s
   `&dive=fall` (the usual fall everywhere), `&noviewer` (no panel). `&from=workshop` takes the rooms from the built pages in
   `.lavish/fidelity/` instead of the packed files: dev server only, which hands `.lavish/` out as it is and doesn't watch it
   (`vite.config.ts`, `workshop`), so reload after rebuilding a room.
-- **A long dive as a player gets it:** Events → the tier's demo (Bit Flip) from the top of the stack, once the rooms ahead stand (some seconds). In the panel, Far → *Six rooms at once*
+- **A long dive as a player gets it:** Events → the tier's demo (Bit Flip) from the top of the stack; it waits for rooms that do not stand yet. In the panel, Far → *Six rooms at once*
   waits for all of them, and has no sound.
 - **One-offs:** the first of each pair in `src/render/world3d/crossings.ts` plays unless the panel picks another.
 - **The panel** at the bottom left picks a dive, plays it again (R) and slows it: 1, ½, ¼, ⅒, pause (P), one picture on

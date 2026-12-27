@@ -7,6 +7,7 @@ import type { HoleWake } from '../black-hole';
 import type { Cheer } from '../scene';
 import { crossingInto } from './crossings';
 import { still, type Framing, type RoomSource } from './files';
+import type { StageAt } from '../../audio/stage-music';
 import { PIC_H, PIC_W } from './picture';
 import { progress } from '../../loading/progress';
 
@@ -82,6 +83,9 @@ export interface RoomWindow extends Window {
   SP_ERRORS?: string[];
   /** What went wrong while it was built turn after turn (files.ts): nothing more will come. */
   SP_BROKEN?: string;
+  /** The Audio Driver's music (props3t/dj.js): where in its track what is heard now is, in seconds; and no strobe. */
+  SP_SONG?: () => number | undefined;
+  SP_CALM?: boolean;
   /** Long sums its files leave to be worked off before it is built (landauer/z5-3t.js, ways/ept.js); a room without any has none. */
   SP_AHEAD?: Iterator<unknown>[];
   /** Resolves when its next building step may run (page.js, warm). */
@@ -125,9 +129,21 @@ export interface RoomHooks {
   onWindow?(win: Window): void;
   /** Plays what its critters and props do. */
   acts?: ActPlayer;
+  /** The music from the Audio Driver's stage. */
+  stage?: StagePlayer;
   /** Resolves at a moment when a long step will not be felt (nobody is typing, nothing plays). */
   quiet(): Promise<void>;
 }
+
+/** What the world asks of the sound for the Audio Driver's stage (src/audio/stage-music.ts). */
+export interface StagePlayer {
+  want(): void;
+  cue(secs: number): void;
+  follow(at: StageAt | null): void;
+  now(): number | undefined;
+}
+/** Whose stage it is, by its key in the room. */
+export const STAGE_KEY = 'audio-driver-drivers';
 
 const middle = (ms: readonly number[]) => [...ms].sort((a, b) => a - b)[ms.length >> 1] ?? 0;
 
@@ -170,6 +186,8 @@ export class Room {
   ready = false;
   warm = false;
   failed: Error | undefined;
+  /** It failed because the browser took its graphics away, and could be built again. */
+  lost = false;
   /** The room as last drawn, at the size asked for, and the row of the whole tall room at its top, in its pixels. */
   readonly pic = document.createElement('canvas');
   picTop = 0;
@@ -184,7 +202,7 @@ export class Room {
   /** Where its black hole is in `pic`, if it has one (`SP_HOLE`), and what the finale asks of it. */
   hole: { x: number; y: number; r: number } | undefined;
   wake: HoleWake | undefined;
-  /** Its drawing in the page's own time, in ms, smoothed. */
+  /** Its drawing in the page's own time, in ms, smoothed. A way down is not the room: it takes longer, for a few seconds. */
   cost = 0;
   /** When it was last looked at. */
   used = performance.now();
@@ -220,10 +238,11 @@ export class Room {
     el.style.cssText = 'position:fixed;left:0;top:0;width:640px;height:400px;border:0;opacity:0;pointer-events:none;z-index:-1';
   }
 
-  /** Give its memory back. */
+  /** Give its memory back, its graphics at once: a browser keeps only so many (8 on Android), and would take a standing room's for the next. */
   close() {
     this.closed = true;
     this.ready = this.warm = false;
+    for (const g of this.graphics.splice(0)) g.getExtension('WEBGL_lose_context')?.loseContext();
     this.el.remove();
     this.over();
   }
@@ -257,6 +276,8 @@ export class Room {
     this.watch(win);
     this.hooks.onWindow?.(win);
     win.SP_REST = quiet;
+    const { stage } = this.hooks;
+    if (stage) win.SP_SONG = () => stage.now();
     await quiet();
     if (this.closed) return;
     progress.step(this.id, 'build', 0);
@@ -332,12 +353,25 @@ export class Room {
       if (this.failed) throw this.failed;
     }
     this.warm = true;
+    if (this.stage) this.hooks.stage?.want();
     if (this.acts) this.hooks.acts?.want([...win.SP_PLAYER.S.out.map((e) => e.k), ...Object.values(win.SP_PLAYER.S.props)]);
   }
+
+  /** The Audio Driver is here today, and stands about here in the picture (shares of its width and height); undefined: not today. */
+  get stage(): { x: number; y: number } | undefined {
+    const e = this.warm ? this.win!.SP_PLAYER.S.out.find((q) => q.k === STAGE_KEY && q.ev !== 'leave') : undefined;
+    if (!e) return undefined;
+    const at = this.seen.find((q) => q.key === STAGE_KEY);
+    if (at) this.stood = { x: (at.x + at.w / 2) / this.pic.width, y: (at.y + at.h / 2) / this.pic.height };
+    return this.stood;
+  }
+  /** Where its stage was last seen: a fall may carry it out of the picture before it is out of hearing. */
+  private stood = { x: 0.8, y: 0.6 };
 
   /** What its critters and props do is heard and seen while the player stands in it (`live`). */
   sounds(live: boolean, reduced: boolean) {
     const { win } = this;
+    if (win) win.SP_CALM = reduced;
     if (!this.acts || !win || !this.warm || this.failed) return;
     this.still = reduced;
     const now = win.performance.now() / 1000;
@@ -402,16 +436,26 @@ export class Room {
     const P = (win as unknown as { HTMLCanvasElement: typeof HTMLCanvasElement }).HTMLCanvasElement.prototype;
     const real = P.getContext as (this: HTMLCanvasElement, ...a: unknown[]) => unknown;
     const lost = () => {
+      if (this.closed) return;
+      this.lost = true;
       this.failed ??= new Error(`world: ${this.id}: the browser took its graphics away`);
     };
+    const { graphics } = this;
     P.getContext = function (this: HTMLCanvasElement, ...a: unknown[]) {
       const g = real.apply(this, a);
-      if (g && a[0] === 'webgl2') this.addEventListener('webglcontextlost', lost, { once: true });
+      if (g && a[0] === 'webgl2' && !graphics.includes(g as WebGL2RenderingContext)) {
+        graphics.push(g as WebGL2RenderingContext);
+        this.addEventListener('webglcontextlost', lost, { once: true });
+      }
       return g;
     } as typeof P.getContext;
   }
 
   private readonly took: number[] = [];
+  /** The same for the room alone, without its way down. */
+  private readonly atHome: number[] = [];
+  /** What its page draws with: one for the room, and one more where a critter is drawn as a flat picture. */
+  private readonly graphics: WebGL2RenderingContext[] = [];
 
   /** Someone arrives: whoever wakes up today is asleep again, and does it in sight. */
   enter() {
@@ -507,7 +551,7 @@ export class Room {
       this.picPose = pose;
       this.picWay = !!this.way;
       this.look(w, h, top);
-      this.weigh(clock() - t0);
+      this.weigh(clock() - t0, this.picWay);
       return;
     }
     const way = !!this.way;
@@ -572,19 +616,21 @@ export class Room {
       if (b.way) this.gone = this.win!.SP_GONE ?? 0;
       this.look(w, h, b.top);
     }
-    if (b.ms !== undefined) this.weigh(b.ms + performance.now() - t0);
+    if (b.ms !== undefined) this.weigh(b.ms + performance.now() - t0, b.way);
   }
 
   /** What a picture takes: the middle one of the last nine, so one long first drawing doesn't count. */
-  private weigh(ms: number) {
-    this.took.push(ms);
-    if (this.took.length > 9) this.took.shift();
-    this.cost = middle(this.took);
+  private weigh(ms: number, way: boolean) {
+    for (const list of way ? [this.took] : [this.took, this.atHome]) {
+      list.push(ms);
+      if (list.length > 9) list.shift();
+    }
+    this.cost = middle(this.atHome);
   }
 
   /** Enough pictures drawn since it stood to judge the machine by. */
   get weighed() {
-    return this.took.length === 9;
+    return this.atHome.length === 9;
   }
 
   private rate(moving: boolean): number {
