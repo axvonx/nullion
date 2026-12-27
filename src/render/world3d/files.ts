@@ -93,8 +93,8 @@ function run(id: LayerId, win: Window, code: string[], module: boolean): Promise
 /** The page has its turn, and what follows waits until nobody would feel it (room.ts, `SP_REST`). */
 const PAUSE = '\n;await new Promise((k) => setTimeout(k, 0)).then(window.SP_REST);\n';
 
-/** Build the room, turn after turn until nothing is left of it (page.js, `more` and `nextTask`). */
-const BUILD = `\n;window.SP_STEPS = true; window.SP_BUILD_ALL(); while (window.SP_MORE) { await nextTask(); await window.SP_REST?.(); for (const l of Object.values(window.SP_LAYERS)) l.more(); }`;
+/** Build the room, turn after turn until nothing is left of it (page.js, `more` and `nextTask`). What goes wrong in a turn is the room's error, as in the first one (page.js), and room.ts hears of it at once (`SP_BROKEN`). */
+const BUILD = `\n;window.SP_STEPS = true; window.SP_BUILD_ALL(); while (window.SP_MORE) { await nextTask(); await window.SP_REST?.(); for (const [id, l] of Object.entries(window.SP_LAYERS)) try { l.more(); } catch (e) { console.error(e); window.SP_BROKEN = id + ': ' + e.message; window.SP_ERRORS.push(window.SP_BROKEN); throw e; } }`;
 
 /**
  * A room's module: its pieces in the order they were built, run in three steps. What every room begins with; its own code,

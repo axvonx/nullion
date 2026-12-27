@@ -80,6 +80,21 @@ describe("a room's code", () => {
     const turn = ['turn', 'rest', 'more'];
     expect(log).toEqual(['rest', 'room true', ...turn, ...turn, ...turn, 'rest', 'd']);
   });
+  it('says what went wrong in a later turn of building', async () => {
+    const win = {
+      SP_REST: async () => {}, SP_BUILD_ALL: () => {}, SP_MORE: true, SP_ERRORS: [] as string[], SP_BROKEN: undefined as unknown,
+      SP_LAYERS: { x: { more: () => { throw new Error('a bad wall'); } } },
+    };
+    const heard = vi.spyOn(console, 'error').mockImplementation(() => {});
+    const ran = vi.fn();
+    const body = moduleOf(['', 'const nextTask = async () => {};', 'last();']).join('');
+    const Async = (async () => {}).constructor as new (...a: string[]) => (...a: unknown[]) => Promise<void>;
+    await expect(new Async('window', 'last', body)(win, ran)).rejects.toThrow('a bad wall');
+    expect(win.SP_ERRORS).toEqual(['x: a bad wall']);
+    expect(win.SP_BROKEN).toBe('x: a bad wall');
+    expect(ran).not.toHaveBeenCalled();
+    heard.mockRestore();
+  });
 });
 
 describe('the picture', () => {
@@ -333,7 +348,7 @@ describe('what Race condition will need in the room below', () => {
 });
 
 describe('building beside the game', () => {
-  const dive = () => new Dive({ mode: 'daily', day: 1, goal: () => 0, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} }) as unknown as { quiet(): Promise<void>; frameAt: number; worked: number; share: number; wentOn: number; movedAt: number };
+  const dive = () => new Dive({ mode: 'daily', day: 1, goal: () => 0, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} }) as unknown as { quiet(): Promise<void>; frameAt: number; worked: number; wentOn: number; movedAt: number };
   it('takes a share of a frame that is full already, and all of one that has room', async () => {
     const d = dive();
     let frames = 0;
@@ -346,7 +361,6 @@ describe('building beside the game', () => {
       d.worked = 0;
       clock += own;
       d.wentOn = clock;
-      d.share = Math.max(8, own / 2);
     };
     vi.stubGlobal('requestAnimationFrame', (f: () => void) => (frame(), queueMicrotask(f), 1));
     /** How many steps of 5 ms fit before a frame is waited for. */
@@ -360,7 +374,7 @@ describe('building beside the game', () => {
     try {
       d.movedAt = -Infinity;
       frame();
-      expect(await steps()).toBe(4); // 20 ms: half of what the picture took
+      expect(await steps()).toBe(2); // 5 of the 8 ms are gone after the first
       own = 2;
       frame();
       expect(await steps()).toBe(3);
@@ -414,6 +428,74 @@ describe('building beside the game', () => {
     await r.unhurried({ w: 8, h: 8 }, STILL, 3, undefined, document.createElement('canvas'));
     expect(log).toEqual(['begin 1', 'rest', 'finish 1', 'begin 2', 'rest', 'part 2', 'rest', 'part 2', 'finish 2']);
     expect(r.picTop).toBe(0); // the one nobody sees is not the room's
+  });
+});
+
+describe('a room that is being built', () => {
+  /** A room whose page never says it is ready, or does after `turns` turns of `SP_REST`. */
+  const stuck = (o: { quiet(): Promise<void>; onWindow(w: { SP_REST: () => Promise<void>; SP_BROKEN?: string }): void; build?(): Promise<void> }) => {
+    const source = { ...PACKED, page: () => 'about:blank', fetch: async () => {}, build: o.build ?? (async () => {}), ways: async () => {} };
+    const room = new Room('application', 1, 'phone', { source, quiet: o.quiet, onWindow: (w) => queueMicrotask(() => o.onWindow(w as never)) });
+    const el = (room as unknown as { el: HTMLElement }).el;
+    Object.defineProperty(el, 'contentWindow', { value: { HTMLCanvasElement: class { getContext() {} }, performance } });
+    const append = vi.spyOn(document.body, 'append').mockImplementation(() => el.dispatchEvent(new Event('load')));
+    return { room, append };
+  };
+  const end = async (p: Promise<unknown>) => { let end = 'open'; p.then(() => (end = 'done'), (e: Error) => (end = e.message)); return () => end; };
+
+  it('has a minute of its own: waiting while someone types does not count', async () => {
+    vi.useFakeTimers();
+    try {
+      const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+      let turns = 0;
+      const { room, append } = stuck({
+        quiet: () => wait(6000), // somebody types on and on
+        onWindow: (w) => void (async () => { for (; turns < 100; turns++) { await w.SP_REST(); await wait(20); } })(),
+      });
+      const how = await end(room.open(() => ({ w: 8, h: 8 })));
+      await vi.advanceTimersByTimeAsync(300_000);
+      expect(how()).toBe('open');
+      expect(turns).toBeGreaterThan(40);
+      await vi.advanceTimersByTimeAsync(600_000); // the turns are over and it still is not there
+      expect(how()).toContain('loading took over a minute');
+      append.mockRestore();
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+  it('fails after a minute if nothing moves, and at once if it says why', async () => {
+    vi.useFakeTimers();
+    try {
+      const a = stuck({ quiet: async () => {}, onWindow: () => {} });
+      const how = await end(a.room.open(() => ({ w: 8, h: 8 })));
+      await vi.advanceTimersByTimeAsync(55_000);
+      expect(how()).toBe('open');
+      await vi.advanceTimersByTimeAsync(10_000);
+      expect(how()).toContain('loading took over a minute');
+      a.append.mockRestore();
+      const b = stuck({ quiet: async () => {}, onWindow: (w) => (w.SP_BROKEN = 'application: a bad wall') });
+      const why = await end(b.room.open(() => ({ w: 8, h: 8 })));
+      await vi.advanceTimersByTimeAsync(200);
+      expect(why()).toContain('a bad wall');
+      b.append.mockRestore();
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+  it('is over when the room is closed, whatever it waits for', async () => {
+    const settle = () => new Promise((r) => setTimeout(r, 20));
+    // its frame has not loaded; its script has not run
+    for (const at of ['frame', 'script']) {
+      const { room, append } = stuck({ quiet: async () => {}, onWindow: () => {}, build: () => new Promise(() => {}) });
+      if (at === 'frame') append.mockImplementation(() => {});
+      const how = await end(room.open(() => ({ w: 8, h: 8 })));
+      await settle();
+      expect(how()).toBe('open');
+      room.close();
+      await settle();
+      expect(how()).toBe('done');
+      append.mockRestore();
+    }
   });
 });
 

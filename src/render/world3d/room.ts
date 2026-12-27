@@ -56,7 +56,6 @@ const poseKey = (n: Nudge) => `${n.x.toFixed(3)}:${n.y.toFixed(3)}:${n.z.toFixed
 export type RoomWant = { [K in RoomReaction]?: boolean } & { done?: boolean };
 export interface Way { name: string; t: number }
 interface Painted { canvas: HTMLCanvasElement; fx: HTMLCanvasElement | null }
-/** A picture in the making (page.js): begun, then taken once the graphics chip has it. */
 /** A picture under way. `part` finishes some of it once it is ready, and says whether nothing long is left for `finish`. */
 interface Begun { ready(): boolean; part(): boolean; finish(): Painted }
 interface Out { k: string; px?: { x: number; y: number; w: number; h: number }; spot?: string; asleep?: boolean; ev?: string | null }
@@ -81,6 +80,8 @@ export interface RoomWindow extends Window {
   SP_WAKE?: HoleWake | undefined;
   SP_FINE?: unknown;
   SP_ERRORS?: string[];
+  /** What went wrong while it was built turn after turn (files.ts): nothing more will come. */
+  SP_BROKEN?: string;
   /** Long sums its files leave to be worked off before it is built (landauer/z5-3t.js, ways/ept.js); a room without any has none. */
   SP_AHEAD?: Iterator<unknown>[];
   /** Resolves when its next building step may run (page.js, warm). */
@@ -204,6 +205,9 @@ export class Room {
   /** The picture being made, and where it goes; `ms`: what beginning it took, if it says how fast the machine is. */
   private begun: { job: Begun; top: number; pose: string; way: boolean; ms?: number; w: number; h: number; hole: Room['hole']; into: HTMLCanvasElement } | undefined;
   private closed = false;
+  /** Resolves when it is closed: its frame is gone then, and whatever is waited for in there never comes. */
+  private over!: () => void;
+  private readonly shut = new Promise<void>((r) => (this.over = r));
   private still = false;
   private readonly acts: Acts | undefined;
 
@@ -221,11 +225,25 @@ export class Room {
     this.closed = true;
     this.ready = this.warm = false;
     this.el.remove();
+    this.over();
   }
 
-  /** Build it and draw it `w` x `h` until nothing takes long any more. Throws if it can't stand. */
-  async open(size: () => { w: number; h: number }): Promise<void> {
-    const { source, quiet } = this.hooks;
+  /** Build it and draw it `w` x `h` until nothing takes long any more, or it is closed. Throws if it can't stand. */
+  open(size: () => { w: number; h: number }): Promise<void> {
+    return Promise.race([this.stand(size), this.shut]);
+  }
+
+  private async stand(size: () => { w: number; h: number }): Promise<void> {
+    const { source } = this.hooks;
+    let resting = 0;
+    const quiet = async () => {
+      resting++;
+      try {
+        await this.hooks.quiet();
+      } finally {
+        resting--;
+      }
+    };
     await source.fetch(this.id);
     await quiet();
     if (this.closed) return;
@@ -244,8 +262,10 @@ export class Room {
     progress.step(this.id, 'build', 0);
     await source.build(this.id, win);
     const until = async (what: string, ok: () => unknown) => {
-      for (let i = 0; !ok(); i++) {
+      // a minute of its own: the time it is made to wait (somebody types and types) is not counted
+      for (let i = 0; !ok(); i += resting ? 0 : 1) {
         if (this.closed || this.failed) return;
+        if (win.SP_BROKEN) throw new Error(`world: ${what}: ${win.SP_BROKEN}`);
         if (i > 1200) throw new Error(`world: ${this.id}: ${what} took over a minute: ${win.SP_ERRORS?.join(' | ') ?? ''}`);
         await wait(50);
       }
