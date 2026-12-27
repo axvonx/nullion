@@ -23,8 +23,8 @@ const MOVING_FPS = [60, 30, 20];
 const SHARE = 0.4;
 const LEAST_FPS = 8;
 /**
- * The same while a dive stands still for a room that is being built: the machine is needed there. The least is what a phone showed of the
- * room when rooms were built in long steps (6 a second on a computer slowed four times, 2026-12-26).
+ * The same while a dive stands still for a room that is being built: the machine is needed there. On a computer slowed four times the room
+ * at rest then shows some 5 pictures a second in place of 8, and the wait is no longer than when rooms were built in long steps (2026-12-26).
  */
 const WAITED_SHARE = 0.2;
 const WAITED_LEAST_FPS = 6;
