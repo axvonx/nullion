@@ -2590,6 +2590,17 @@
    "id": "broken-pixels-drivers",
    "webp": "ideas/h18/broken-pixels-drivers.webp",
    "how": ""
+  },
+  {
+   "k": "audio-driver-drivers",
+   "name": "Audio Driver",
+   "r": "epic",
+   "l": "drivers",
+   "a": [],
+   "src": "props3t/dj.sketch.js",
+   "id": "audio-driver",
+   "how": "Keeps the sound buffer filled.",
+   "stage": true
   }
  ],
  "firmware": [
