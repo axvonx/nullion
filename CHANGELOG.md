@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.40.0-alpha — 2026-12-26
+
 - Drivers: now and then the Audio Driver sets up its stage and plays. Its track comes up from below as you dive toward the room, from the stage while you stand there, and goes away overhead. (minor)
 
 ## 0.39.1-alpha — 2026-12-26
