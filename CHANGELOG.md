@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.42.4-alpha — 2026-12-27
+
 - Sound: the sound engine is built while the game loads, so the first touch no longer makes it stutter. (patch)
 
 ## 0.42.3-alpha — 2026-12-27
