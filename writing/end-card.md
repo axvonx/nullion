@@ -233,10 +233,10 @@ This run’s backtrace
 where: the share text’s headline when an Endless run reaches the Landauer Limit bottom
 when: the player reaches the bottom of Endless
 max: 60
-vars: {frames}, {layer}
+vars: {layers}, {frames}
 status: draft
 
-YOU’VE REACHED THE BOTTOM {sq} {frames} {sq} {layer}
+The end of endless: all {layers} layers {sq} {frames}
 
 ## end-card.summary.bottom
 where: the frames at the head of the run, further down on Endless's last screen

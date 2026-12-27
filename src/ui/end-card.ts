@@ -552,7 +552,7 @@ export class EndCard {
     // A run ended from the menu says so instead of KERNEL PANIC.
     const aborted = !opts?.tutorial && !bottom && this.host.game()?.aborted === true;
     const headline = bottom
-      ? text('end-card.headline.bottom', { frames: framesLabel(depth), layer: layerName })
+      ? text('end-card.headline.bottom', { layers: String(layersFor(mode).length), frames: framesLabel(depth) })
       : aborted
         ? text('end-card.headline.aborted', { frames: framesLabel(depth), layer: layerName })
         : rules.headline(framesLabel(depth), layerName);

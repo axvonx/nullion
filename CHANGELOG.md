@@ -9,6 +9,7 @@ player-facing release notes, when they exist, live in `writing/`.
 ## Unreleased
 
 - Endless: a new last screen. The rooms of the stack come out of the Landauer hole as rings, with “Goodbye, world!” painted on its turning disc; scroll down for the run, its answers lying in the rooms they were given in. The wall of replays, the bouncing props and the grey true endless button are gone. (minor)
+- Endless: the shared result of a run that reached the bottom says “The end of endless: all 33 layers”. (patch)
 
 ## 0.40.1-alpha — 2026-12-26
 
