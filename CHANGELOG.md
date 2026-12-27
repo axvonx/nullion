@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Drivers: now and then the Audio Driver sets up its stage and plays. Its track comes up from below as you dive toward the room, from the stage while you stand there, and goes away overhead. (minor)
+
 ## 0.39.1-alpha — 2026-12-26
 
 - World, on phones: a long dive plays the way down into every layer there too. It waits, in the layer it has reached, for a 3D room that isn't built yet, up to 8 seconds, instead of falling past it. (patch)

@@ -7,6 +7,7 @@ import type { HoleWake } from '../black-hole';
 import type { Cheer } from '../scene';
 import { crossingInto } from './crossings';
 import { still, type Framing, type RoomSource } from './files';
+import type { StageAt } from '../../audio/stage-music';
 import { PIC_H, PIC_W } from './picture';
 import { progress } from '../../loading/progress';
 
@@ -80,6 +81,9 @@ export interface RoomWindow extends Window {
   SP_WAKE?: HoleWake | undefined;
   SP_FINE?: unknown;
   SP_ERRORS?: string[];
+  /** The Audio Driver's music (props3t/dj.js): where in its track what is heard now is, in seconds; and no strobe. */
+  SP_SONG?: () => number | undefined;
+  SP_CALM?: boolean;
   /** Long sums its files leave to be worked off before it is built (landauer/z5-3t.js, ways/ept.js); a room without any has none. */
   SP_AHEAD?: Iterator<unknown>[];
   /** Resolves when its next building step may run (page.js, warm). */
@@ -123,9 +127,21 @@ export interface RoomHooks {
   onWindow?(win: Window): void;
   /** Plays what its critters and props do. */
   acts?: ActPlayer;
+  /** The music from the Audio Driver's stage. */
+  stage?: StagePlayer;
   /** Resolves at a moment when a long step will not be felt (nobody is typing, nothing plays). */
   quiet(): Promise<void>;
 }
+
+/** What the world asks of the sound for the Audio Driver's stage (src/audio/stage-music.ts). */
+export interface StagePlayer {
+  want(): void;
+  cue(secs: number): void;
+  follow(at: StageAt | null): void;
+  now(): number | undefined;
+}
+/** Whose stage it is, by its key in the room. */
+export const STAGE_KEY = 'audio-driver-drivers';
 
 const middle = (ms: readonly number[]) => [...ms].sort((a, b) => a - b)[ms.length >> 1] ?? 0;
 
@@ -240,6 +256,8 @@ export class Room {
     this.watch(win);
     this.hooks.onWindow?.(win);
     win.SP_REST = quiet;
+    const { stage } = this.hooks;
+    if (stage) win.SP_SONG = () => stage.now();
     await quiet();
     if (this.closed) return;
     progress.step(this.id, 'build', 0);
@@ -311,12 +329,25 @@ export class Room {
       this.rehearse(way ? 0 : Math.round(size().h / 3), way, size());
     }
     this.warm = true;
+    if (this.stage) this.hooks.stage?.want();
     if (this.acts) this.hooks.acts?.want([...win.SP_PLAYER.S.out.map((e) => e.k), ...Object.values(win.SP_PLAYER.S.props)]);
   }
+
+  /** The Audio Driver is here today, and stands about here in the picture (shares of its width and height); undefined: not today. */
+  get stage(): { x: number; y: number } | undefined {
+    const e = this.warm ? this.win!.SP_PLAYER.S.out.find((q) => q.k === STAGE_KEY && q.ev !== 'leave') : undefined;
+    if (!e) return undefined;
+    const at = this.seen.find((q) => q.key === STAGE_KEY);
+    if (at) this.stood = { x: (at.x + at.w / 2) / this.pic.width, y: (at.y + at.h / 2) / this.pic.height };
+    return this.stood;
+  }
+  /** Where its stage was last seen: a fall may carry it out of the picture before it is out of hearing. */
+  private stood = { x: 0.8, y: 0.6 };
 
   /** What its critters and props do is heard and seen while the player stands in it (`live`). */
   sounds(live: boolean, reduced: boolean) {
     const { win } = this;
+    if (win) win.SP_CALM = reduced;
     if (!this.acts || !win || !this.warm || this.failed) return;
     this.still = reduced;
     const now = win.performance.now() / 1000;

@@ -173,7 +173,7 @@ export interface Backdrop {
   /** A frame in which it is covered and not drawn: it may still get its rooms ready. */
   unseen(): void;
   /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. `busy`: a reaction or a dive is playing, so a long step would show. `waiting`: a dive stands still until the next room is there. `shift`: the view slid down by so many pixels (setViewShift). */
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; waiting?: boolean; shift?: number }): boolean;
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; waiting?: boolean; covered?: boolean; shift?: number }): boolean;
 }
 
 interface Reaction {
@@ -1603,7 +1603,7 @@ export class Scene {
   /** Layer bands with their critters, the boundaries between them, and the rain. */
   private drawWorld(f: Frame) {
     const { dt, reduced, W, H, ctx, stack, kernelIdx, layerIdx, worldFrozen, camY, band, art } = f;
-    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, react: this.roomReaction, busy: this.diving || (this.reaction !== undefined && !this.vignette.on), waiting: this.dive?.waits !== undefined, shift: this.viewShift, dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
+    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, react: this.roomReaction, busy: this.diving || (this.reaction !== undefined && !this.vignette.on), waiting: this.dive?.waits !== undefined, covered: this.vignette.on, shift: this.viewShift, dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
     this.cursorSink = this.backdropOn ? cursorSinkRows(Math.max(0, H - 1), this.backdrop!.sink?.() ?? 0) : 0;
     if (this.backdropOn) {
       this.subPx = 0; // the backdrop moves its own picture: the canvas itself stays put

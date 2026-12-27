@@ -12,7 +12,7 @@ import type { Framing } from './files';
 import type { Drawing } from '../../loading/drawing';
 export { pictureFor, type Picture } from './picture';
 import { PIC_H, pictureFor, type Picture } from './picture';
-import { Room, STILL, StillRoom, type Nudge, type RoomHooks, type RoomWant } from './room';
+import { Room, STAGE_KEY, STILL, StillRoom, type Nudge, type RoomHooks, type RoomWant } from './room';
 
 /**
  * A stack's world in 3D: one room per layer, and the camera going down through them (owner, 2026-12-24; Endless too, 2026-12-25).
@@ -140,6 +140,12 @@ if (typeof document !== 'undefined') document.addEventListener('visibilitychange
 const STAYS: ReadonlySet<RoomReaction> = new Set(['leak', 'watch']);
 /** Those that go on while the world stands frozen (Works on my machine). */
 const THROUGH_FREEZE: ReadonlySet<RoomReaction> = new Set(['tip']);
+
+/** The Audio Driver's music after an arrival: let out for this long, and gone back behind the prompt over the last of it (seconds). */
+const BLOOM_S = 9;
+const BLOOM_FADE_S = 4;
+/** How far it stays let out under the reveal, for the first seconds after landing. */
+const LANDED_OPEN = 0.6;
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k); };
@@ -616,10 +622,12 @@ export class Dive implements Backdrop {
     const crossings = legs.flatMap(({ out, way }) => (out === undefined ? [] : [{ into: stack[out + 1]!.id, id: way?.id, begins: when(out + 0.5), mid: when(out + 0.75), ends: when(out + 1) }]));
     const route: Route = { ms: T * 1000, to, end, crossings, own, at, depth: (p) => (p >= 1 ? to : Math.min(to, this.depthAt(at(p)))) };
     this.route = route;
+    const into = crossings.find((c) => this.places.get(c.into)?.room?.stage);
+    if (into) this.opts.stage?.cue(into.ends / 1000); // the drop falls as the room arrives
     return route;
   }
 
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; waiting?: boolean; shift?: number }): boolean {
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; waiting?: boolean; covered?: boolean; shift?: number }): boolean {
     if (f.mode !== this.opts.mode) return false;
     const pic = pictureFor(f.W, f.H, this.framing === 'phone' && this.wide === f.W ? this.high : 0);
     if (pic.framing !== this.framing) {
@@ -636,9 +644,51 @@ export class Dive implements Backdrop {
     this.moving = this.falling || f.busy === true || this.shift !== 0 || this.woken !== undefined;
     for (const room of this.rooms.values()) room.sounds(room === this.facing && !this.moving && !f.frozen, f.reduced);
     if (this.moving) this.movedAt = performance.now();
+    this.hearStage(f);
     this.prepare(f.W, f.H);
     this.tend();
     return true;
+  }
+
+  /** Seconds left of the stage being let out after an arrival, and how far it is now. */
+  private bloom = 0;
+  private open = 0;
+  private near = 0;
+  private pointedAtStage = false;
+  private rested = 0;
+  private stageX = 0.8;
+
+  /**
+   * The Audio Driver's music, from where its stage is (owner, 2026-12-26: "so it comes and goes directionally in the player's head phones
+   * as the layers pass and transitions happen"). It comes up from below while the camera nears its room and goes away overhead. On
+   * arrival it is let out for a while, then stands back behind the prompt; pointing at the stage lets it out again.
+   */
+  private hearStage(f: { dt: number; covered?: boolean; frozen: boolean }) {
+    const { stage } = this.opts;
+    if (!stage) return;
+    const i = this.stack.findIndex((l) => this.places.get(l.id)?.room?.stage);
+    if (i < 0 || this.at < 0) {
+      stage.follow(null);
+      return;
+    }
+    const at = this.places.get(this.stack[i]!.id)!.room!.stage!;
+    const d = this.at - i;
+    const falling = this.falling;
+    // a dive hears it a whole room ahead and behind; a player at rest only in its own room, where it can be seen
+    const reach = d < 0 ? smooth((d + 1.1) / 1.1) : 1 - smooth((d - 0.5) / 0.9);
+    const here = d >= 0 && d <= 0.5;
+    if (falling || here) this.near = reach;
+    else this.near = this.near < 0.01 ? 0 : this.near * Math.exp(-f.dt * 2.5); // a fall ended in the next room: the last of it dies away
+    this.rested = falling ? 0 : this.rested + f.dt;
+    if (falling) this.bloom = BLOOM_S;
+    else if (here && !f.covered) this.bloom = Math.max(0, this.bloom - f.dt);
+    // under the reveal it steps back, but not before the drop it landed on has been heard
+    const under = LANDED_OPEN * (1 - smooth((this.rested - 1.5) / 2.5));
+    const want = falling ? 1 : f.covered ? under : this.pointedAtStage ? 1 : clamp01(this.bloom / BLOOM_FADE_S);
+    this.open += (want - this.open) * (1 - Math.exp(-f.dt * 5));
+    this.stageX += (at.x - this.stageX) * (1 - Math.exp(-f.dt * 4));
+    const up = d < 0 ? -clamp01(-d / 0.5) : d <= 0.5 ? (0.5 - at.y) * 0.4 : clamp01((d - 0.5) / 0.4);
+    stage.follow({ x: this.stageX * 2 - 1, up, near: this.near, open: this.open });
   }
 
   /** Tell the rooms which reaction to act out: a leak where the camera stands, a flip also in the room it is falling to, which is found turned over. */
@@ -690,6 +740,7 @@ export class Dive implements Backdrop {
   }
 
   point(at: BackdropHit | undefined, logged: boolean) {
+    this.pointedAtStage = at?.key === STAGE_KEY;
     for (const [id, room] of this.rooms) room.point(at?.layer === id ? { key: at.key, logged } : undefined);
   }
 

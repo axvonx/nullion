@@ -22,6 +22,15 @@ Every layer a dive passes plays its own way down, at your word (2026-12-26). To 
 - **How long the longest are:** 10 s in the daily, 20 to 25 s for a Bit Flip in the deep of Endless. There is no way to skip one.
 - **On your phone** (since 0.39.1-alpha): a dive waits up to 8 seconds in a layer for the next room. If it still falls past layers, open /debug/, tap the ladybug, and send the first line: it says how many rooms stand and how many the phone took away.
 
+## The Audio Driver (settled 2026-12-26, playing your track)
+
+Settled: the music drops back while the player types, its loudness, silence at rest outside its room, about one day in sixteen, and the
+white flash on the beat (off under reduced motion). Left for you, none of it urgent:
+
+- **Its Field Manual words** are a placeholder of Claude's: `writing/manual/drivers/audio-driver-drivers.md`.
+- **On your own phone, with headphones:** checked by measurement on a computer only, never on a real phone. Does the music come up from below
+  and leave overhead there too?
+
 ## Waiting since 2026-12-25
 
 1. **Endless in 3D** is online since 0.33.0-alpha, with the way you picked into every room; the 24 new ways use the usual fall's sounds until theirs are made (item 4). Phones: the blank lower quarter and the "not an upright picture" crash are fixed, checked on emulated phones and tablets only. If anything odd is left on your own phone, the model, browser and message are what's needed.

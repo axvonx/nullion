@@ -6,7 +6,7 @@
   "libraries": "libraries.fc7567d03a.js",
   "userspace": "userspace.963d84f579.js",
   "kernel": "kernel.d84454fb4b.js",
-  "drivers": "drivers.f171e50840.js",
+  "drivers": "drivers.35ef943263.js",
   "firmware": "firmware.4709131855.js",
   "ring-1": "ring-1.feb49bd9c7.js",
   "ring-2": "ring-2.304e2df445.js",
@@ -328,6 +328,23 @@
     94,
     118,
     122
+   ]
+  },
+  "audio-driver-drivers": {
+   "layer": "drivers",
+   "secs": 49.87012987012987,
+   "view": {
+    "yaw": -0.25,
+    "pitch": 0.12,
+    "half": 1.85,
+    "cx": 0,
+    "cy": 1.290651,
+    "light": 1
+   },
+   "room": [
+    126,
+    110,
+    154
    ]
   },
   "b6-ept-chalk-ept": {
@@ -1556,14 +1573,14 @@
     "cy": 1.072636,
     "light": 1
    },
+   "fit": [
+    0.869,
+    0.897
+   ],
    "room": [
     150,
     120,
     120
-   ],
-   "fit": [
-    0.869,
-    0.897
    ]
   },
   "bunny-suit-litho": {
@@ -4002,14 +4019,14 @@
     "cy": 0.8353272,
     "light": 1
    },
+   "fit": [
+    0.923,
+    0.841
+   ],
    "room": [
     150,
     120,
     120
-   ],
-   "fit": [
-    0.923,
-    0.841
    ]
   },
   "grep-magnet-userspace": {
@@ -6439,14 +6456,14 @@
     "cy": 1.12959,
     "light": 1
    },
+   "fit": [
+    1,
+    0.969
+   ],
    "room": [
     150,
     120,
     120
-   ],
-   "fit": [
-    1,
-    0.969
    ]
   },
   "magpie-ring-2": {
@@ -8406,14 +8423,14 @@
     "cy": 0.8448195,
     "light": 1
    },
+   "fit": [
+    0.8,
+    0.705
+   ],
    "room": [
     150,
     120,
     120
-   ],
-   "fit": [
-    0.8,
-    0.705
    ]
   },
   "replay-reel-bus-fabric": {
