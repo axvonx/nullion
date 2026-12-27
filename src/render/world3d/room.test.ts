@@ -18,6 +18,11 @@ describe('how often a room is drawn while the camera falls', () => {
   it('draws a room at rest as it was approved, less often where that is too much', () => {
     expect(pictureRate([5, 5, 5], false)).toBe(24);
     expect(pictureRate([40, 40, 40], false)).toBe(10);
+    // while a dive waits in it the machine builds the next: half of that, and as approved where a picture takes nothing
+    expect(pictureRate([20, 20, 20], false, true)).toBe(10);
+    expect(pictureRate([40, 40, 40], false, true)).toBe(6);
+    expect(pictureRate([5, 5, 5], false, true)).toBe(24);
+    expect(pictureRate([20, 20, 20], true, true)).toBe(30); // a fall is a fall
   });
 });
 

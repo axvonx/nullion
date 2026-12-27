@@ -22,6 +22,12 @@ const MOVING_FPS = [60, 30, 20];
 /** The share of the time a room's drawing may take before it is drawn less often, and how rarely it may get. */
 const SHARE = 0.4;
 const LEAST_FPS = 8;
+/**
+ * The same while a dive stands still for a room that is being built: the machine is needed there. The least is what a phone showed of the
+ * room when rooms were built in long steps (6 a second on a computer slowed four times, 2026-12-26).
+ */
+const WAITED_SHARE = 0.2;
+const WAITED_LEAST_FPS = 6;
 /** How much more of the machine it may take while the camera moves. */
 const MOVING_SHARE = 1.8;
 /** Pictures of which one long first one is no longer the middle. */
@@ -90,6 +96,8 @@ export interface RoomWindow extends Window {
   SP_AHEAD?: Iterator<unknown>[];
   /** Resolves when its next building step may run (page.js, warm). */
   SP_REST?: () => Promise<void>;
+  /** How long such a step may take now, in ms (page.js, `STEP`). */
+  SP_TURN?: () => number | undefined;
   SP_BUILD_ALL(): number;
   SP_FULL: { get(): Record<string, unknown> };
   SP_PLAYER: {
@@ -133,6 +141,8 @@ export interface RoomHooks {
   stage?: StagePlayer;
   /** Resolves at a moment when a long step will not be felt (nobody is typing, nothing plays). */
   quiet(): Promise<void>;
+  /** How long a step of building may take now, in ms; none: the page's own few (`STEP` in page.js). */
+  turn?(): number | undefined;
 }
 
 /** What the world asks of the sound for the Audio Driver's stage (src/audio/stage-music.ts). */
@@ -152,8 +162,9 @@ const middle = (ms: readonly number[]) => [...ms].sort((a, b) => a - b)[ms.lengt
  * machine. A fall goes at full pace until there are enough to have a middle: a room's first picture comes as the way down
  * into it begins and takes several times as long, and judged by that one alone the fall stood still for a quarter of a second.
  */
-export function pictureRate(took: readonly number[], moving: boolean): number {
+export function pictureRate(took: readonly number[], moving: boolean, waited = false): number {
   if (moving && took.length < ENOUGH_TO_JUDGE) return MOVING_FPS[0]!;
+  if (waited && !moving) return Math.max(WAITED_LEAST_FPS, Math.min(FPS, (WAITED_SHARE * 1000) / Math.max(1, middle(took))));
   const can = (SHARE * 1000) / Math.max(1, middle(took));
   if (moving) return MOVING_FPS.find((r) => r <= can * MOVING_SHARE) ?? LEAST_FPS;
   return Math.max(LEAST_FPS, Math.min(FPS, can));
@@ -247,7 +258,7 @@ export class Room {
     this.over();
   }
 
-  /** Build it and draw it `w` x `h` until nothing takes long any more, or it is closed. Throws if it can't stand. */
+  /** Build it and draw it `w` x `h` until nothing takes long any more, or it is closed or its graphics are taken away (`lost`). Throws if it can't stand. */
   open(size: () => { w: number; h: number }): Promise<void> {
     return Promise.race([this.stand(size), this.shut]);
   }
@@ -276,6 +287,7 @@ export class Room {
     this.watch(win);
     this.hooks.onWindow?.(win);
     win.SP_REST = quiet;
+    win.SP_TURN = () => this.hooks.turn?.();
     const { stage } = this.hooks;
     if (stage) win.SP_SONG = () => stage.now();
     await quiet();
@@ -439,6 +451,7 @@ export class Room {
       if (this.closed) return;
       this.lost = true;
       this.failed ??= new Error(`world: ${this.id}: the browser took its graphics away`);
+      this.over(); // if it was still being built: what it waits for may never come now
     };
     const { graphics } = this;
     P.getContext = function (this: HTMLCanvasElement, ...a: unknown[]) {
@@ -489,6 +502,9 @@ export class Room {
       win.SP_WAKE = undefined;
     }
   }
+
+  /** A dive stands still in it, waiting for the next room to be built. */
+  waited = false;
 
   /** Upright phones: the share of the picture, from its top, that holds the approved shot; under it the floor goes on. */
   framed = 1;
@@ -634,7 +650,7 @@ export class Room {
   }
 
   private rate(moving: boolean): number {
-    return pictureRate(this.took, moving);
+    return pictureRate(this.took, moving, this.waited);
   }
 
   /** Who stands where in the picture just drawn. */

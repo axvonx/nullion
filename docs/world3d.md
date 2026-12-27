@@ -29,7 +29,7 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
   (`world` and what it calls, a way down's `build`) are packed as generators that stop between their statements (`scripts/world3d/steps.mjs`) and run
   4 ms at a time (`T3.inParts`, `STEP` in `page.js`); so do the props (one each), the painted textures (canvasTex in the kit, a row each), the shaders and the first drawing of
   everything (`T3.ready`, `T3.first`), and a new room's first pictures are drawn in one step and finished in a few more (`Room.unhurried`). Once a frame has taken 16 ms, of which building at least 8 (half of what the world's own picture took, if that is more: `buildingShare`), the next
-  step waits for the frame after it (`Dive.quiet`), so on a slow phone a frame is the game's own work and a step or two, and a room takes longer to stand than it did in one go. Before that (0.39.0) Userspace's way down
+  step waits for the frame after it (`Dive.quiet`), so on a slow phone a frame is the game's own work and a step or two, and a room takes longer to stand than it did in one go. (While a dive waits for the room the steps are long: below.) Before that (0.39.0) Userspace's way down
   held a phone for a third of a second in the first question.
 - **Machines that can't:** no hardware WebGL 2, two rooms that fail, or a middle picture over 100 ms (of the room at rest; its way down takes longer and does not count): stills only. For a slow
   machine that is remembered for 7 days (`world.still`) or until the game's next version, then tried again.
@@ -53,7 +53,8 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 - **A long dive waits for its rooms** (owner, 2026-12-26: "long dives don't work on mobile, allow them there"). A phone takes seconds to build a room and holds four, and until then
   whatever did not stand when the dive set off was passed by the usual fall: after a quick answer, everything. Now `Dive.plan` goes only as far as the rooms stand; the
   cursor rests at the top of the last one, rooms left behind are let go, the next is built although the reaction goes on (`waiting`), and the dive goes on, each stretch a passage with sounds of its own
-  (`Scene.setOff`). It waits at most `ROOM_WAIT_MS` (8 s) for a room, then takes the usual falls for what is left. A dive into the next layer alone never waits, nor does one while nothing may be built (the intro) or
+  (`Scene.setOff`). While it waits it is the wait that counts, not the frame: the room is built in steps of up to 300 ms (`WAITED_FOR_MS`, `SP_TURN`) without waiting for frames, and the one it rests in
+  is drawn less often on a machine that needs the time (`WAITED_SHARE`). It waits at most `ROOM_WAIT_MS` (8 s) for a room, then takes the usual falls for what is left. A dive into the next layer alone never waits, nor does one while nothing may be built (the intro) or
   where there are only stills. `phone-dives.test.ts` plays it on phones and tablets with rooms that take 4 s each; how long a real phone takes is not measured.
 - `dive.test.ts` pins the ways and their lengths. A camera that only follows the cursor (scrolling, the debug menu) still takes a one-off only into the room it is going to.
 - **One clock** (`Dive.plan`): when the cursor sets off, the camera works out its whole way and how long it takes; the cursor's

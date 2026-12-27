@@ -160,6 +160,11 @@ const FRAME_MS = 16;
  * and the longest frame was no shorter; larger shares than this brought them no sooner.
  */
 export const buildingShare = (own: number) => Math.max(8, own / 2);
+/**
+ * How long a step of building may be while a dive waits for the room, in ms: the camera stands still then, and what counts is how soon
+ * it goes on. As long as the longest step was before rooms were built in small ones.
+ */
+export const WAITED_FOR_MS = 300;
 /** The next frame, or 100 ms: a page that just went out of sight has no frames. */
 const nextFrame = () =>
   new Promise<void>((done) => {
@@ -461,7 +466,7 @@ export class Dive implements Backdrop {
     }
     if (!next) return this.sendFor(want);
     const p = this.place(this.stack.findIndex((l) => l.id === next));
-    const room = (p.live = new Room(next, this.opts.day, this.framing, { ...this.opts, quiet: () => this.quiet() }));
+    const room = (p.live = new Room(next, this.opts.day, this.framing, { ...this.opts, quiet: () => this.quiet(), turn: () => (this.waiting ? WAITED_FOR_MS : undefined) }));
     room.framed = this.view / this.high;
     this.busy = true;
     room.open(() => ({ w: this.wide, h: this.high }))
@@ -492,8 +497,9 @@ export class Dive implements Backdrop {
     this.worked += performance.now() - this.wentOn; // since the last one was let go: a wait in between counts too, which only makes it wait for a frame
     await this.opts.quiet();
     while (!this.settled && !this.off) await new Promise((r) => setTimeout(r, 60));
+    // (A dive that waits for this room is watched standing still: the sooner it is built the better, and nothing waits for a frame.)
     // Some steps a frame at least, more only while the frame has room: a row of short steps would hold it up as one long one does.
-    if (this.worked >= this.share && performance.now() - this.frameAt > FRAME_MS && !document.hidden) {
+    if (!this.waiting && this.worked >= this.share && performance.now() - this.frameAt > FRAME_MS && !document.hidden) {
       const { frameAt } = this;
       await nextFrame();
       if (this.frameAt === frameAt) this.frameAt = performance.now(); // the world was not drawn: the frame is all ours
@@ -854,6 +860,7 @@ export class Dive implements Backdrop {
       const pose = poseOf(old.id, q);
       this.restTop = top;
       this.restPose = pose;
+      if (old.room) old.room.waited = this.waiting;
       old.room?.draw(w, h, pose, top, now, f.frozen, gap !== 0 || this.sliding || this.woken !== undefined);
       // the living picture is a moment behind the lens: at rest it is exactly there
       this.topShown = gap === 0 && !this.sliding && old.room ? old.room.picTop : top;

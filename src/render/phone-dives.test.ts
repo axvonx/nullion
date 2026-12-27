@@ -6,7 +6,7 @@ import { layerIndexAt, layersFor, rulesFor } from '../core/modes';
 import type { TierId } from '../core/tiers';
 import { looks } from '../looks';
 import { crossingInto } from './world3d/crossings';
-import { Dive } from './world3d/dive';
+import { Dive, WAITED_FOR_MS } from './world3d/dive';
 import { PACKED } from './world3d/files';
 import { ROOM_WAIT_MS, Scene, diveLeadMs } from './scene';
 
@@ -14,13 +14,15 @@ import { ROOM_WAIT_MS, Scene, diveLeadMs } from './scene';
  * Long dives where rooms are slow to build and few fit in memory: the real scene and the real camera, with rooms that only
  * take their time. How long a phone takes for one is not known here; the slowest that still plays every way is what is tested.
  */
-const machine = vi.hoisted(() => ({ ms: 0, broken: false as boolean, up: new Set<unknown>(), most: 0, built: [] as { id: string; falling: boolean }[], ways: [] as string[], falling: (): boolean => false }));
+const machine = vi.hoisted(() => ({ ms: 0, broken: false as boolean, up: new Set<unknown>(), most: 0, built: [] as { id: string; falling: boolean }[], ways: [] as string[], falling: (): boolean => false,
+  /** How the work is cut up: not at all (undefined), as the game says (null), or in turns of so many ms. */
+  turns: undefined as undefined | null | number, took: [] as { waits: boolean; turn: number }[], waits: (): boolean => false, rested: 0 }));
 vi.mock('./world3d/room', async (real) => {
   class SlowRoom {
     ready = false; warm = false; failed: Error | undefined; lost = false; pic = document.createElement('canvas'); picTop = 0; below: undefined;
-    way: { name: string; t: number } | undefined; gone = 0; hole: undefined; wake: undefined; cost = 0; weighed = false; used = performance.now(); seen = []; want = {}; through = false; framed = 1; cheering = false;
+    way: { name: string; t: number } | undefined; gone = 0; hole: undefined; wake: undefined; cost = 0; weighed = false; used = performance.now(); waited = false; seen = []; want = {}; through = false; framed = 1; cheering = false;
     private closed = false;
-    constructor(readonly id: string, _day: number, readonly framing: string, private readonly hooks: { quiet(): Promise<void> }) {}
+    constructor(readonly id: string, _day: number, readonly framing: string, private readonly hooks: { quiet(): Promise<void>; turn?(): number | undefined }) {}
     async open() {
       machine.up.add(this);
       machine.most = Math.max(machine.most, machine.up.size);
@@ -28,14 +30,21 @@ vi.mock('./world3d/room', async (real) => {
         await this.hooks.quiet();
         if (this.closed) return;
         machine.built.push({ id: this.id, falling: machine.falling() });
-        await new Promise((r) => setTimeout(r, machine.ms / 10));
+        // in turns as long as the game allows (page.js: 4 ms unless it says so), each with the game's leave
+        for (let left = machine.ms / 10; left > 0; ) {
+          const turn = machine.turns === undefined ? left : Math.min(left, machine.turns ?? this.hooks.turn?.() ?? 4);
+          if (machine.turns !== undefined) machine.took.push({ waits: machine.waits(), turn });
+          left -= turn;
+          await new Promise((r) => setTimeout(r, turn));
+          if (left > 0 && machine.turns !== undefined) await this.hooks.quiet();
+        }
         if (machine.broken) throw new Error('no room here');
         if (k === 4) this.ready = true;
       }
       this.warm = !this.closed;
     }
     close() { this.closed = true; this.ready = this.warm = false; machine.up.delete(this); }
-    draw() { this.used = performance.now(); if (this.way && machine.ways.at(-1) !== this.id) machine.ways.push(this.id); }
+    draw() { this.used = performance.now(); if (this.waited) machine.rested++; if (this.way && machine.ways.at(-1) !== this.id) machine.ways.push(this.id); }
     shows() { return true; }
     enter() {} sounds() {} point() {} cheer() {} drawBelow() {} async prepareBelow() {} belowFrom() { return 1; } ahead() { return false; }
   }
@@ -61,7 +70,7 @@ let heard: string[] = [];
 beforeEach(() => {
   vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout', 'performance', 'Date'] });
   looks.set({ motion: 'full' });
-  Object.assign(machine, { broken: false, most: 0, built: [], ways: [] });
+  Object.assign(machine, { broken: false, most: 0, built: [], ways: [], turns: undefined, took: [], rested: 0 });
   machine.up.clear();
   heard = [];
   vi.spyOn(sound, 'playWay').mockImplementation((id) => (heard.push(id), true));
@@ -80,6 +89,7 @@ async function dive(o: { screen?: keyof typeof SCREENS; mode: StackMode; from: n
   const world = new Dive({ mode: o.mode, day: 1, goal: () => scene.goal, source: { ...PACKED, fetch: async () => {} }, quiet: async () => {}, stillOnly: false, touch: true, onGiveUp: () => {} });
   scene.backdrop = world;
   machine.falling = () => world.at % 1 > 0.5;
+  machine.waits = () => (world as unknown as { waiting: boolean }).waiting;
   scene.setTarget(o.from, true);
   const frame = async () => {
     await vi.advanceTimersByTimeAsync(20);
@@ -123,6 +133,29 @@ describe('a long dive on a phone', () => {
     await dive({ mode: 'endless', from: 0, tier: 'bitflip', ms: 3000, idle: 1000 });
     expect(machine.built.length).toBeGreaterThan(20);
     expect(machine.built.filter((b) => b.falling)).toEqual([]);
+  });
+
+  it('has a room it waits for built in long turns, no later than one built whole, and in short ones before', async () => {
+    const o = { mode: 'daily', from: 0, tier: 'bitflip', ms: 4000, idle: 1000 } as const;
+    // every frame takes a slow phone 40 ms, so that building beside the game has to wait for them
+    vi.stubGlobal('requestAnimationFrame', (f: () => void) => setTimeout(f, 40));
+    try {
+      const whole = await dive(o); // as rooms were built until 0.40.1
+      machine.ways = [];
+      machine.turns = null;
+      machine.rested = 0;
+      const r = await dive(o);
+      expect(machine.ways).toEqual(r.passed);
+      const [before, waiting] = [false, true].map((w) => machine.took.filter((t) => t.waits === w).map((t) => t.turn));
+      expect(before!.length).toBeGreaterThan(0);
+      expect(Math.max(...before!)).toBe(4);
+      expect(Math.max(...waiting!)).toBe(WAITED_FOR_MS);
+      expect(machine.rested).toBeGreaterThan(0); // and the room it rests in leaves it more of the machine (pictureRate)
+      expect(r.took).toBeGreaterThan(r.made); // no fall is shorter for it
+      expect(r.took).toBeLessThan(whole.took + 1000); // what the first second did not get done
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 
   it('waits for a room only so long, then falls on: the round always goes on', async () => {

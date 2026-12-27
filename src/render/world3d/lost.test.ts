@@ -58,6 +58,54 @@ describe('rooms whose graphics the browser takes away', () => {
   });
 });
 
+describe('a room that loses its graphics, or is closed, while it is being built', () => {
+  /** A phone whose first room hangs in the middle of its building: what it waits for never comes. */
+  const building = async () => {
+    const gaveUp: string[] = [];
+    const frames: HTMLIFrameElement[] = [];
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    const append = vi.spyOn(document.body, 'append').mockImplementation((f) => {
+      frames.push(f as HTMLIFrameElement);
+      Object.defineProperty(f, 'contentWindow', { value: { HTMLCanvasElement: class extends EventTarget { getContext() { return { getExtension: () => null }; } }, performance } });
+      (f as HTMLElement).dispatchEvent(new Event('load'));
+    });
+    const d = new Dive({ mode: 'daily', day: 1, goal: () => 0, source: { ...PACKED, fetch: async () => {}, build: () => new Promise(() => {}) }, quiet: async () => {}, stillOnly: false, touch: true, onGiveUp: (why) => gaveUp.push(why) });
+    const inside = d as unknown as { framing: string; wide: number; busy: boolean; moving: boolean; movedAt: number; tend(): void; clear(): void; places: Map<string, { live: Room | undefined }> };
+    Object.assign(inside, { framing: 'phone', wide: 195, moving: false, movedAt: -1e6 });
+    d.at = 0;
+    const settle = () => new Promise((r) => setTimeout(r, 20));
+    inside.tend();
+    await settle();
+    expect([inside.busy, frames.length]).toEqual([true, 1]);
+    return { inside, frames, settle, gaveUp, done: () => (d.dispose(), append.mockRestore(), vi.restoreAllMocks()) };
+  };
+  it('is built again at once: nothing else waits for the one that is gone', async () => {
+    const { inside, frames, settle, gaveUp, done } = await building();
+    const first = inside.places.get('application')!.live!;
+    const c = new (frames[0]!.contentWindow as unknown as { HTMLCanvasElement: new () => HTMLCanvasElement }).HTMLCanvasElement();
+    c.getContext('webgl2');
+    c.dispatchEvent(new Event('webglcontextlost'));
+    await settle();
+    expect([first.lost, inside.busy]).toEqual([true, false]);
+    inside.tend();
+    await settle();
+    const second = inside.places.get('application')!.live!;
+    expect(second).not.toBe(first);
+    expect([frames.length, inside.busy, gaveUp]).toEqual([2, true, []]);
+    done();
+  });
+  it('makes way for the next when it is closed', async () => {
+    const { inside, frames, settle, gaveUp, done } = await building();
+    inside.clear(); // the phone was turned
+    await settle();
+    expect(inside.busy).toBe(false);
+    inside.tend();
+    await settle();
+    expect([frames.length, inside.busy, gaveUp]).toEqual([2, true, []]);
+    done();
+  });
+});
+
 describe('a room that is closed', () => {
   it('gives its graphics back at once, and does not take that for a fault', () => {
     const room = new Room('kernel', 1, 'phone', { source: PACKED, quiet: async () => {} });
