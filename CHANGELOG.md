@@ -16,6 +16,11 @@ player-facing release notes, when they exist, live in `writing/`.
 - World: the sound mark of something that hangs high in the picture, or on a rod that runs out of it, stays in view; in Virtual devices and Microarchitecture the marks stand where the sound is. (patch)
 - Sound: a critter or prop that is heard late in its act no longer keeps the rest of its room silent until then. (patch)
 
+## 0.41.0-alpha — 2026-12-26
+
+- Endless: a new last screen. The rooms of the stack come out of the Landauer hole as rings, with “Goodbye, world!” painted on its turning disc; scroll down for the run, its answers lying in the rooms they were given in. The wall of replays, the bouncing props and the grey true endless button are gone. (minor)
+- Endless: the shared result of a run that reached the bottom says “The end of endless: all 33 layers”. (patch)
+
 ## 0.40.1-alpha — 2026-12-26
 
 - Endless: a run that reaches the bottom ends there. Re-enter endless starts a new run instead of dropping you back at the black hole, and the run counts: its depth can be your best, and it joins the log of finished runs. (patch)

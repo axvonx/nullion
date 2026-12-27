@@ -105,7 +105,7 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 The workshop is `.lavish/fidelity/` (not in git; tracked copy in `design/fidelity/`). After rebuilding `layer-<id>.html`:
 
 1. `node scripts/world3d/pack.mjs`: every page into `public/world/`, shared code once, names by content, and `rooms.json`.
-2. `scripts/world3d/stills.mjs <id>` (its header says how), if the room's look changed.
+2. `scripts/world3d/stills.mjs <id>` and `scripts/world3d/ending.mjs <id>` (their headers say how), if the room's look changed: the second takes its picture for Endless's last screen (`docs/modes.md`).
 3. Commit `public/world/` and `rooms.json` together; `dive.test.ts` fails if a file is missing.
 
 `?world=3d&from=workshop` shows the pages as they are, before packing (`docs/debug.md`).

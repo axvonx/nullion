@@ -1810,7 +1810,7 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
     expect(h.round()).toBe(1);
   });
 
-  it.each(['flat', 'room', 'still'] as const)('plays the Landauer Singularity finale over a hole drawn as %s, renders the bottom victory card with disabled True Endless button, and cleans up on setGame', (by) => {
+  it.each(['flat', 'room', 'still'] as const)('plays the Landauer Singularity finale over a hole drawn as %s, then its last screen with the run under it, and cleans up on setGame', (by) => {
     vi.useFakeTimers();
     try {
       const h = setup();
@@ -1824,7 +1824,7 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       );
       expect(h.mount.classList.contains('in-singularity')).toBe(true);
       expect(h.mount.querySelector('.sg-bg')).not.toBeNull();
-      expect(h.mount.querySelector('.sg-fg')).not.toBeNull();
+      expect(h.hud.worldShows).toBe(true); // the pull plays over the live world
 
       // Calling playSingularity a second time while active is a no-op (idempotent).
       h.hud.playSingularity([{ kind: 'answer', prompt: 'Duplicate', tier: 'race', name: 'mutex', pushed: 5 }], 2562, 7);
@@ -1836,23 +1836,33 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       expect(h.$('[data-el="result"]').hidden).toBe(false);
       expect(h.$('[data-el="result"]').classList.contains('is-bottom')).toBe(true);
       if (by === 'room') expect(h.scene.wakes.at(-1)).toBeUndefined(); // given back
-      expect(h.$('[data-el="wordmark"]').getAttribute('aria-label')).toBe("You've reached the bottom");
+      expect(h.hud.worldShows).toBe(false);
+      expect(h.$('[data-el="endSay"]').textContent).toBe('Goodbye, world!');
+      // No WebGL here: a picture of the screen stands in for it, and nothing else is missing.
+      expect(h.mount.querySelectorAll('img.sg-ending')).toHaveLength(1);
+      // The run lies further down: Share before the backtrace, whose answers lie in the room they were given in.
+      const share = h.$('[data-el="share"]');
+      expect(share.compareDocumentPosition(h.$('[data-el="record"]')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+      const rooms = [...h.mount.querySelectorAll('.er-room')];
+      expect(rooms).toHaveLength(33);
+      const answer = rooms[0]!.querySelector<HTMLButtonElement>('.er-answer')!;
+      expect(answer.textContent).toBe('MCS lock');
+      const row = rooms[0]!.querySelector<HTMLElement>('.er-rows > li')!;
+      expect(row.hidden).toBe(true);
+      answer.click();
+      expect(row.hidden).toBe(false);
+      expect(row.textContent).toContain('Name a type of lock');
       // Bottom summary shows only frames (no dot separator or "Landauer limit" label).
       expect(h.$('[data-el="headline"]').textContent).not.toContain('Landauer limit');
-
-      const teBtn = h.$<HTMLButtonElement>('[data-el="trueEndlessBtn"]');
-      const teNote = h.$<HTMLElement>('[data-el="trueEndlessNote"]');
-      expect(teBtn.hidden).toBe(false);
-      expect(teBtn.getAttribute('aria-disabled')).toBe('true');
-      teBtn.click();
-      expect(teNote.hidden).toBe(false);
-      expect(teNote.textContent).toBe('Not available today.');
 
       // Switching games cleans up singularity canvases & classes cleanly.
       h.hud.setGame(new Game(SET, 1, { timer: true, unlimited: false, autocorrect: 'confirm' }), '2026-11-28');
       expect(h.mount.classList.contains('in-singularity')).toBe(false);
       expect(h.mount.querySelector('.sg-bg')).toBeNull();
-      expect(h.mount.querySelector('.sg-fg')).toBeNull();
+      expect(h.mount.querySelector('.sg-ending')).toBeNull();
+      expect(h.mount.querySelector('.is-ending')).toBeNull();
+      expect(h.hud.worldShows).toBe(true);
+      expect(h.$('[data-el="record"]').compareDocumentPosition(h.$('[data-el="share"]')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     } finally {
       vi.useRealTimers();
     }
@@ -1879,7 +1889,7 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       expect(g.phase.kind).toBe('done');
       h.hud.update(now + 13500, g.depth);
       expect(h.$('[data-el="result"]').classList.contains('is-bottom')).toBe(true);
-      expect(h.$('[data-el="wordmark"]').getAttribute('aria-label')).toBe("You've reached the bottom");
+      expect(h.$('[data-el="endSay"]').textContent).toBe('Goodbye, world!');
     } finally {
       vi.useRealTimers();
     }
