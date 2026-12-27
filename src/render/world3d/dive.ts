@@ -105,7 +105,7 @@ const PHONE_DARK = '#07070b';
 /** The shape of the upright stills' approved view, height to width (scripts/world3d/stills.mjs). */
 const STILL_TALL = 312 / 195;
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
-/** Rooms that stand at once: this one, those ahead, and as many behind as fit. Each costs memory, some 30 MB. */
+/** Rooms that stand at once: this one, those ahead, and as many behind as fit. Each costs memory, tens of MB (docs/performance.md). */
 const KEEP = { wide: 5, phone: 4 };
 /** Rooms kept ready ahead, however little the next answer could pass. */
 const AHEAD = { wide: 3, phone: 2 };
@@ -250,8 +250,8 @@ export interface DiveOptions extends RoomHooks {
   touch?: boolean;
   /** The loading screen has not let the player in yet. */
   loading?(): boolean;
-  /** Makes the rooms that are to stand somewhere else than in a frame (debug: in a worker, apart.ts); undefined: a room in a frame. */
-  apart?(id: LayerId, day: number, framing: Framing, hooks: RoomHooks): Living | undefined;
+  /** Makes a room in a worker (apart.ts); without it rooms are frames on the game's own thread. */
+  apart?(id: LayerId, day: number, framing: Framing, hooks: RoomHooks): Living;
   /** The rooms were given up on this machine, and why. */
   onGiveUp(why: string, slow: boolean): void;
 }
@@ -277,6 +277,8 @@ export class Dive implements Backdrop {
   private why = '';
   /** How many rooms this machine has shown it can hold; lowered when it takes one's graphics away. */
   private most = Infinity;
+  /** A room broke in its worker: this browser gets frames from then on. */
+  private framesOnly = false;
   /** Rooms whose graphics were taken away so far. */
   private lost = 0;
   /** Rooms further on whose files have been asked for. */
@@ -383,8 +385,8 @@ export class Dive implements Backdrop {
     if (this.off) return `stills: ${this.why}`;
     const ready = [...this.places.values()].filter((p) => p.live?.warm).length;
     const lost = this.lost ? `, ${this.lost} lost` : '';
-    const apart = [...this.places.values()].filter((p) => p.live && 'apart' in p.live).map((p) => `, ${p.id} in a worker`);
-    return `rooms ${ready}/${this.keep}${lost}${apart.join('')}`;
+    const where = this.framesOnly ? ', in frames: a worker broke' : this.opts.apart ? ', in workers' : ', in frames';
+    return `rooms ${ready}/${this.keep}${lost}${where}`;
   }
 
   /** Which rooms should stand, the most needed first. */
@@ -472,7 +474,8 @@ export class Dive implements Backdrop {
     if (!next) return this.sendFor(want);
     const p = this.place(this.stack.findIndex((l) => l.id === next));
     const hooks: RoomHooks = { ...this.opts, quiet: () => this.quiet(), turn: () => (this.waitedFor ? WAITED_FOR_MS : undefined) };
-    const room = (p.live = this.opts.apart?.(next, this.opts.day, this.framing, hooks) ?? new Room(next, this.opts.day, this.framing, hooks));
+    const apart = this.framesOnly ? undefined : this.opts.apart;
+    const room = (p.live = apart ? apart(next, this.opts.day, this.framing, hooks) : new Room(next, this.opts.day, this.framing, hooks));
     room.framed = this.view / this.high;
     this.busy = true;
     room.open(() => ({ w: this.wide, h: this.high }))
@@ -539,12 +542,18 @@ export class Dive implements Backdrop {
     } else this.most = Math.max(FEWEST, Math.min(this.most, stood) - 1);
   }
 
-  /** A room could not be built: its still stays, and after a few the stills are all there is. */
+  /** A room could not be built: its still stays, and after a few the stills are all there is. One that broke in a worker is first tried in a frame, as are all after it. */
   private fail(p: Place, e: Error) {
     if (p.live?.lost) return this.takenAway();
     console.error(e);
+    const broke = p.live !== undefined && 'apart' in p.live && p.live.failed !== undefined;
     p.live?.close();
     p.live = undefined;
+    if (broke && !this.framesOnly) {
+      this.framesOnly = true;
+      console.warn(`world: ${p.id} broke in its worker: rooms are built in frames from here on`);
+      return;
+    }
     if (++this.failures >= MOST_FAILED) this.giveUp(e.message, false);
   }
 

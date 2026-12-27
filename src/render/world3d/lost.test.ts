@@ -40,7 +40,7 @@ describe('rooms whose graphics the browser takes away', () => {
     lose(2, 3);
     expect(inside.keep).toBe(2);
     expect([gaveUp, d.stills]).toEqual([[], false]);
-    expect(d.health).toBe('rooms 1/2, 3 lost');
+    expect(d.health).toBe('rooms 1/2, 3 lost, in frames');
     stand(1);
     lose(1);
     expect(gaveUp).toEqual([]);

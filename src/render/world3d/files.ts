@@ -41,8 +41,11 @@ const uses = new Map<string, number>();
 for (const r of Object.values(ROOMS)) for (const p of r.parts) uses.set(p, (uses.get(p) ?? 0) + 1);
 const kept = new Map<string, Promise<string>>();
 
+/** How files are asked for. In a worker (apart-worker.ts) what the page has just fetched is taken as it is, not asked about again: a name says what is in it. */
+export const asking: RequestInit = {};
+
 async function get(name: string): Promise<string> {
-  const r = await fetch(new URL(BASE + name, document.baseURI)); // (in a worker: the address of the game's page, not of the worker's file)
+  const r = await fetch(new URL(BASE + name, document.baseURI), asking); // (in a worker: the address of the game's page, not of the worker's file)
   if (!r.ok) throw new Error(`world: ${name}: ${r.status}`);
   return progress.read(name, r);
 }

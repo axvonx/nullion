@@ -3,7 +3,7 @@ import './apart-page';
 import { progress } from '../../loading/progress';
 import type { Ask, Tell } from './apart';
 import { host } from './apart-host';
-import { packedBy, type Run } from './files';
+import { asking, packedBy, type Run } from './files';
 import { Room, type RoomWindow } from './room';
 
 const here = self as unknown as { postMessage(m: Tell, over: Transferable[]): void; close(): void; onmessage: ((e: MessageEvent<Ask>) => void) | null };
@@ -20,6 +20,7 @@ const run: Run = async (_, __, code, module) => {
   }
 };
 
+asking.cache = 'force-cache';
 progress.step = (_, step, share) => tell({ is: 'step', step, share }); // the loading screen is on the other side
 
 here.onmessage = ((ask) => (e: MessageEvent<Ask>) => {

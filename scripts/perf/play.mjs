@@ -29,7 +29,7 @@ try {
   const t0 = Date.now(); await until('the game', `nullion.world?.()`); await until('a room', `[...nullion.world().places.values()].some((p) => p.live?.warm)`);
   console.log(`first room warm after ${((Date.now() - t0) / 1000).toFixed(1)} s`);
   const click = (re) => ev(`(() => { const b = [...document.querySelectorAll('button')].find((b) => ${re}.test(b.textContent + ' ' + b.ariaLabel) && b.offsetParent && !b.disabled); b?.click(); return !!b; })()`);
-  await ev(`(() => { window.PICS = []; const P = Object.getPrototypeOf([...nullion.world().places.values()].find((p) => p.live && !p.live.apart).live), weigh = P.weigh; P.weigh = function (ms, way) { PICS.push([performance.now(), this.id, Math.round(ms * 10) / 10, way ? 1 : 0, this.win.SP_CHIPPED ?? 0]); return weigh.call(this, ms, way); }; return 1; })()`);
+  await ev(`(() => { window.PICS = []; const f = [...nullion.world().places.values()].find((p) => p.live && !p.live.apart)?.live; if (!f) return 0; const P = Object.getPrototypeOf(f), weigh = P.weigh; P.weigh = function (ms, way) { PICS.push([performance.now(), this.id, Math.round(ms * 10) / 10, way ? 1 : 0, this.win.SP_CHIPPED ?? 0]); return weigh.call(this, ms, way); }; return 1; })()`);
   await ev(`(() => { const o = (window.REC = []), pics = () => { let n = 0; for (const p of nullion.world().places.values()) n += (p.live?.took?.total ?? 0); return n; };
     const W = () => nullion.world(); const step = (now) => { const w = W();
       for (const p of w.places.values()) if (p.live?.apart && !p.live.counted) { const { line, id } = p.live, hear = line.onmessage; p.live.counted = true; line.onmessage = (e) => { if (e.data.is === 'shown') PICS.push([performance.now(), id, 0, e.data.shown.way ? 1 : 0, 0]); return hear.call(line, e); }; }

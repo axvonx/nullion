@@ -1,5 +1,4 @@
 import type { LayerId } from '../../core/layers';
-import { enforce } from '../../core/enforce';
 import type { ManualRarity } from '../../game/manual';
 import type { Step } from '../../loading/progress';
 import { progress } from '../../loading/progress';
@@ -324,12 +323,14 @@ export class ApartRoom implements Living {
 
 /** Whether this browser can run a room in a worker. */
 export function canStandApart(): boolean {
-  return typeof Worker !== 'undefined' && typeof OffscreenCanvas !== 'undefined' && new OffscreenCanvas(1, 1).getContext('webgl2') !== null;
+  if (typeof Worker === 'undefined' || typeof OffscreenCanvas === 'undefined') return false;
+  const g = new OffscreenCanvas(1, 1).getContext('webgl2');
+  g?.getExtension('WEBGL_lose_context')?.loseContext(); // only asked: a browser keeps few of them
+  return g !== null;
 }
 
-/** A room in a worker of its own. */
+/** A room in a worker of its own, where `canStandApart`. */
 export function roomApart(id: LayerId, day: number, framing: Framing, hooks: RoomHooks, address: string): ApartRoom {
-  enforce(canStandApart(), 'world: no 3D graphics in workers here');
   // `game`, as the frames' address says it: the room's page draws only when asked
   return new ApartRoom(id, day, framing, hooks, new Worker(`${address}${address.includes('?') ? '&' : '?'}game`, { type: 'module', name: `room ${id}` }));
 }

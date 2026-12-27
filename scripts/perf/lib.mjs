@@ -18,5 +18,5 @@ export async function open(url, { hook = false, size = [412, 915, 2.625], cpu = 
   /** What evaluates in the worker of that name. */
   const worker = async (name) => { const s = workers.get(name) ?? [...workers].find(([k]) => k.includes(name))?.[1]; if (!s) throw new Error(`no worker '${name}' among ${[...workers.keys()]}`); return async (x) => { const r = await send('Runtime.evaluate', { expression: x, awaitPromise: true, returnByValue: true }, s); if (r.error || r.result.exceptionDetails) throw new Error(JSON.stringify(r.error ?? r.result.exceptionDetails.exception?.description)); return r.result.result.value; }; };
   const trace = async () => { const p = new Promise((r) => (done = r)); await send('Tracing.end'); const h = await p; const out = []; for (;;) { const r = (await send('IO.read', { handle: h, size: 8 << 20 })).result; out.push(r.base64Encoded ? Buffer.from(r.data, 'base64').toString() : r.data); if (r.eof) break; } return out.join(''); };
-  return { profile, worker, trace, ev, send, until, errs, logs, close };
+  return { profile, workers, worker, trace, ev, send, until, errs, logs, close };
 }

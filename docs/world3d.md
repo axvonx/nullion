@@ -68,7 +68,7 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 - **The finish** (grade, glow, outline) runs on the graphics chip (the workshop's `three/kit.js` and `page.js`). The JavaScript one stays as the reference and still finishes a room's first pictures, which is how the scene's
   colours are learned, and all of Ring −2, which paints its light shafts on the finished frame. After a change to either, run
   `dive/finishcheck.mjs`: it compares the two.
-- **A room can stand in a worker** in place of a frame (debug: `?worker=kernel`): an experiment, `docs/performance.md`.
+- **Every room stands in a worker of its own** (`apart.ts`), so that nothing it does holds the game up; in a frame where a browser can't, or once one broke there. `?rooms=frames` (debug) forces frames. `docs/performance.md`.
 - **What stands still is drawn together** (`gather` in the workshop's `three/kit.js`, asked for by `room.ts` once a room is warm): one call to the graphics chip in place of hundreds. A thing that moves leaves its group for as long as it is away. Why, and how to check it: `docs/performance.md`.
 - **Shadows** are drawn again only when something that casts one has moved, and at most twelve times a second.
 - **Marks in the room** (`Backdrop.point`, `Backdrop.cheer`; the workshop's `props3t-fx.js`, settled by the owner 2026-12-22): what the

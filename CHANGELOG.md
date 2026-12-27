@@ -9,6 +9,7 @@ player-facing release notes, when they exist, live in `writing/`.
 ## Unreleased
 
 - World: whatever stands still in a room is drawn in one go, so falls take less work and look smoother on slow devices; the critters drawn as flat pictures no longer make the game wait for the graphics chip. (patch)
+- World: the 3D rooms are built and drawn beside the game instead of in it, so the game no longer stutters while the next rooms are made, and they are ready sooner. (patch)
 
 ## 0.42.2-alpha — 2026-12-26
 

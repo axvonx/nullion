@@ -3,6 +3,8 @@ import { layersFor } from '../../core/modes';
 import { sound } from '../../audio/sound';
 import { loading } from '../../loading/screen';
 import type { Scene } from '../scene';
+import { canStandApart, roomApart } from './apart';
+import address from './apart-worker?worker&url';
 import { crossingInto } from './crossings';
 import { Dive, type DiveOptions } from './dive';
 import { PACKED, type RoomSource } from './files';
@@ -21,12 +23,16 @@ export function canDraw3d(): boolean {
 export interface MountOptions {
   source?: RoomSource;
   onWindow?(win: Window): void;
-  apart?: DiveOptions['apart'];
+  /** Every room in a frame on the game's own thread, as where a browser has no 3D graphics in workers (debug). */
+  frames?: boolean;
   /** Stills only, whatever the machine can do. */
   stillOnly?: boolean;
   /** The machine could not carry the rooms. */
   onSlow?(): void;
 }
+
+/** Each room in a worker of its own (docs/performance.md): nothing it does holds the game up. */
+const apart: DiveOptions['apart'] = (id, day, framing, hooks) => roomApart(id, day, framing, hooks, address);
 
 /** Put a stack's 3D world behind the game. `day` picks who is about (the puzzle's number). */
 export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountOptions = {}): Dive {
@@ -37,12 +43,14 @@ export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountO
     while (Date.now() - typed < PAUSE_MS && Date.now() - since < LONGEST_WAIT_MS) await new Promise((r) => setTimeout(r, 100));
   };
   const still = o.stillOnly || !canDraw3d();
+  // rooms from elsewhere than the packed files, and pages someone wants to reach into, are frames
+  const inWorkers = !still && !o.frames && !o.source && !o.onWindow && canStandApart();
   const dive = new Dive({
     mode,
     day,
     source: o.source ?? PACKED,
     ...(o.onWindow ? { onWindow: o.onWindow } : {}),
-    ...(o.apart ? { apart: o.apart } : {}),
+    ...(inWorkers ? { apart } : {}),
     quiet,
     loading: () => loading.underWay,
     acts: { want: (keys) => sound.wantActs(keys), play: (key, at) => sound.playAct(key, at), level: (gain) => sound.levelActs(gain), hush: () => sound.hushActs() },

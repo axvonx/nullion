@@ -5,7 +5,7 @@ Measured in headless Chrome on an M4 with the page's thread slowed, and beside p
 
 ## What it comes to
 
-**The game, the building of its rooms and their drawing share one thread.** A room is an iframe, and an iframe of the same site runs on the
+**The game, the building of its rooms and their drawing shared one thread** (until every room got a worker, below). A room was an iframe, and an iframe of the same site runs on the
 page's own thread. Building one takes hundreds of milliseconds on the M4 and several times that on a phone: colour tables, noise textures, shapes, shaders.
 It is cut into small steps, but some overrun, and while a dive waits for a room they are 300 ms long on purpose (`WAITED_FOR_MS`).
 One thread can only trade stutter for waiting. On a slowed and busy machine 51 of the live version's 53 halts over 50 ms fell while a room was being built,
@@ -24,29 +24,37 @@ in two rounds of two dives (0.42.2-alpha).
 - **The old 2D world** no longer works out its next layer under the 3D one.
 - **Shader logs** are asked for in the workshop only: asking makes the page wait.
 
-## The cure: rooms in workers (an experiment, one room, debug builds only)
+## The cure: every room in a worker of its own (2026-12-27)
 
-Kernel can stand in a worker of its own: `?worker=kernel` (`?worker=off` ends it), or World → "3D rooms in workers" in the inspector, whose status line then says
-"kernel in a worker". The setting is saved. A production build has none of it.
+The game's thread no longer builds or draws rooms. The owner tried Kernel alone in a worker on their phone first ("good"), then all of them.
 
 **How.** The worker runs the very `Room` a frame runs, so there is one room code. `ApartRoom` (`apart.ts`) is its face on the game's side: what `Dive` asks goes over as
 messages, and each picture comes back with all that belongs to it (its row, its pose, who stands where). `apart-host.ts` is the worker's side, `apart-page.ts` the
-stand-in for the page the workshop's code expects, `apart-worker.ts` puts them together, `src/debug/apart.ts` decides which rooms. While the worker is busy, only the newest view waits.
+stand-in for the page the workshop's code expects, `apart-worker.ts` puts them together, `mount.ts` decides. While the worker is busy, only the newest view waits.
+What the page has fetched the worker takes from the browser's cache without asking again (`asking` in `files.ts`).
 
-**What it gives** (M4, every thread of the page slowed about four times, phone size; Kernel built ten times each way beside a standing Userspace, `build.mjs`, 2026-12-27):
+**Frames are the fallback:** a browser without 3D graphics in workers gets them, and one where a room breaks in its worker gets them from then on (`Dive.fail`; this does not count towards giving up on 3D).
+Then the small steps, the waiting for quiet and `WAITED_FOR_MS` matter as before. The dive viewer (`?world=3d`) always uses frames, as its slow motion can't reach a worker.
+Debug: `?rooms=frames` (saved; `?rooms=workers` ends it), or World → "3D rooms run in"; the inspector's status line says which.
 
-| | in a frame | in a worker |
+**What it gives** (M4, every thread of the page slowed about four times, four other busy processes, phone size, two rounds of two dives each, `play.mjs`):
+
+| | in frames | in workers |
 |---|---|---|
-| Frames over 50 ms | 22 of 1,544 | 0 of 1,237 |
-| Longest frame | 150 ms | 17 ms |
-| Kernel ready after | 2.6 to 3.3 s | 1.9 to 2.2 s |
+| Frames over 50 ms while rooms were built | 8 and 5 | 0 and 0 |
+| Longest frame meanwhile | 100 ms | 50 ms |
+| Kernel ready after | 3.6 and 3.2 s | 1.9 and 1.9 s |
+| All time lost in halts | 768 and 517 ms | 200 and 100 ms |
 
-Kernel's pictures come as often as before in the fall into it, and look the same: they differ from the frame's by no more than two frames' do from each other (`apart.mjs`).
+What is left is one halt of 100 to 200 ms at the first Enter, in both: the sound engine starting.
 
-**Not known:** a real phone; what a worker a room costs in memory; Safari and Firefox. **Left out:** the dive viewer (`?world=3d`) keeps every room in a frame, as its slow motion can't
-reach a worker. A floor asked for in the middle of a fall comes a moment late, and the still picture's is shown until then.
+**The same pictures:** all 34 rooms of Endless, at rest, leaking, flipped and at two moments of the way down, differ from a frame's no more than two frames do from each other (`apart.mjs`).
+Firefox 162 and WebKit 27.2 (Playwright's build, not Safari itself) stand their rooms in workers too.
 
-**If it becomes the way for every room:** the frame stays for browsers without 3D graphics in workers; the steps, the waiting for quiet and `WAITED_FOR_MS` serve only that then.
+**Memory:** the page takes about 170 MB more at a phone's size (640 against 470 MB with three rooms standing) and 210 MB more at a computer's (`memory.mjs`). After a garbage collection the two are alike (377 and 372 MB):
+an idle worker leaves its garbage lying. All of Endless in one walk never had more than 5 workers.
+
+**Not known:** how a phone with little memory takes that; Safari itself. A floor asked for in the middle of a fall comes a moment late, and the still picture's is shown until then.
 
 ## Measuring
 
@@ -55,7 +63,7 @@ Frame counts alone hide the worst of it: the page can run at 60 while the world'
 - `node scripts/perf/play.mjs <label> --cpu 4 --hogs 8`: plays real answers. One round proves nothing: alternate the versions, at least twice.
 - `node scripts/perf/work.mjs <port> <from> <to>`: processor time a picture on the page's thread and on Chrome's graphics thread. Slowing the page (`--cpu`) does not slow the latter.
 - `node scripts/perf/same.mjs <rooms>`: grouped against not, pixel by pixel. Run it after any change to the kit.
-- `node scripts/perf/build.mjs <off|kernel>`: one room built again and again; `node scripts/perf/apart.mjs`: its picture in a worker against a frame's.
+- `node scripts/perf/build.mjs <workers|frames>`: Kernel built again and again; `node scripts/perf/apart.mjs [rooms]`: rooms' pictures in workers against frames', run it after a change to `apart-page.ts` or the kit; `node scripts/perf/memory.mjs`: what they hold.
 - **Chrome's own slowdown (`--cpu`) reaches the page's thread only.** Beside it a worker runs at full speed, which flatters it by that factor. To compare the two use `--slow` (`slow.py`), which
   slows every thread of the page alike; 2.5 came to about four times slower on the M4.
 - Serve `dist-debug` on port 5310 first (`npx vite preview --outDir dist-debug --port 5310`).

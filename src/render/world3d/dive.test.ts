@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { existsSync, readFileSync } from 'node:fs';
-import { beforeAll, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { StackMode } from '../../core/layers';
 import { layerIndexAt, layersFor, rulesFor } from '../../core/modes';
 import type { TierId } from '../../core/tiers';
@@ -269,6 +269,74 @@ describe('the camera', () => {
     } finally {
       clock.mockRestore();
     }
+  });
+
+  describe('with its rooms in workers', () => {
+    /** A dive at rest that has long landed, whose rooms in workers are made up; and whose frames never get past their files. */
+    const settledDive = () => {
+      const made: { id: string; failed: Error | undefined; lost: boolean; closed: boolean }[] = [];
+      const framed: string[] = [];
+      const gaveUp: string[] = [];
+      const source = { ...PACKED, fetch: (id: string) => (framed.push(id), new Promise<void>(() => {})) };
+      const apart = (id: string) => {
+        const r = { id, apart: true, failed: undefined as Error | undefined, lost: false, closed: false, ready: false, warm: false, used: 0, open: () => new Promise<void>((_, no) => (r.no = no)), no: (_: Error) => {}, close: () => void (r.closed = true), sounds() {}, point() {}, draw() {} };
+        made.push(r);
+        return r as never;
+      };
+      const d = new Dive({ mode: 'daily', day: 1, goal: () => 0, source, quiet: async () => {}, stillOnly: false, apart, onGiveUp: (why) => gaveUp.push(why) });
+      go(d, 0, { W: 24, H: 15 });
+      const later = async () => {
+        await new Promise((r) => setTimeout(r));
+        d.unseen();
+      };
+      return { d, made, framed, gaveUp, later };
+    };
+    let spies: { mockRestore(): void }[];
+    beforeEach(() => {
+      const from = performance.now();
+      let n = 0;
+      spies = [vi.spyOn(performance, 'now').mockImplementation(() => from + 5000 * ++n), vi.spyOn(console, 'error').mockImplementation(() => {}), vi.spyOn(console, 'warn').mockImplementation(() => {})];
+    });
+    afterEach(() => {
+      for (const s of spies) s.mockRestore();
+    });
+    const broke = (r: object, why: string, lost: boolean) => {
+      const e = new Error(why);
+      Object.assign(r, { failed: e, lost });
+      (r as { no(e: Error): void }).no(e);
+    };
+
+    it('builds them there', async () => {
+      const { d, made, framed, later } = settledDive();
+      await later();
+      expect(made.map((r) => r.id)).toEqual([DAILY[0]!.id]);
+      expect(framed).toEqual([]);
+      expect(d.health).toContain('in workers');
+    });
+
+    it('goes over to frames for good when one breaks there, and does not hold it against the machine', async () => {
+      const { d, made, framed, gaveUp, later } = settledDive();
+      await later();
+      broke(made[0]!, 'its worker broke', false);
+      await later();
+      await later();
+      expect(made).toHaveLength(1);
+      expect(made[0]!.closed).toBe(true);
+      expect(framed).toEqual([DAILY[0]!.id]);
+      expect(gaveUp).toEqual([]);
+      expect(d.health).toContain('a worker broke');
+      expect((d as unknown as { failures: number }).failures).toBe(0);
+    });
+
+    it('stays with workers when only the graphics were taken away', async () => {
+      const { made, framed, later } = settledDive();
+      await later();
+      broke(made[0]!, 'its graphics were taken away', true);
+      await later();
+      await later();
+      expect(made.length).toBeGreaterThan(1);
+      expect(framed).toEqual([]);
+    });
   });
 
   it.each([['wide', 96, 60], ['upright', 60, 130]] as const)('says where the hole of the last room is, for the finale, and slides it with the view: %s', (_, W, H) => {
