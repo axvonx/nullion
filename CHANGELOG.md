@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.40.1-alpha — 2026-12-26
+
 - Endless: a run that reaches the bottom ends there. Re-enter endless starts a new run instead of dropping you back at the black hole, and the run counts: its depth can be your best, and it joins the log of finished runs. (patch)
 
 ## 0.40.0-alpha — 2026-12-26
