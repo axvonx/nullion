@@ -79,6 +79,11 @@
     "seconds": 3.6,
     "to": "kernel-vfs"
   },
+  "hatch": {
+    "mid": 2.143,
+    "seconds": 3.5,
+    "to": "kernel-mm"
+  },
   "pipes": {
     "mid": 2.193,
     "seconds": 3.6,
@@ -89,9 +94,74 @@
     "seconds": 4.0,
     "to": "kernel-sched"
   },
+  "trains": {
+    "mid": 2.493,
+    "seconds": 4.2,
+    "to": "kernel-arch"
+  },
+  "slices": {
+    "mid": 2.493,
+    "seconds": 4.2,
+    "to": "bus-fabric"
+  },
+  "shadow": {
+    "mid": 2.393,
+    "seconds": 4.0,
+    "to": "vmm"
+  },
+  "tables": {
+    "mid": 2.543,
+    "seconds": 4.3,
+    "to": "ept"
+  },
+  "chest": {
+    "mid": 2.743,
+    "seconds": 4.7,
+    "to": "smram"
+  },
+  "house": {
+    "mid": 2.393,
+    "seconds": 4.0,
+    "to": "me-minix-user"
+  },
+  "plane": {
+    "mid": 2.393,
+    "seconds": 4.0,
+    "to": "me-minix-kern"
+  },
   "blocks": {
     "mid": 2.443,
     "seconds": 4.1,
     "to": "microcode"
+  },
+  "chute": {
+    "mid": 2.293,
+    "seconds": 3.8,
+    "to": "uarch"
+  },
+  "pen": {
+    "mid": 2.493,
+    "seconds": 4.2,
+    "to": "rtl"
+  },
+  "hair": {
+    "mid": 3.093,
+    "seconds": 5.4,
+    "to": "cmos"
+  },
+  "thread": {
+    "mid": 2.793,
+    "seconds": 4.8,
+    "to": "litho"
+  },
+  "through": {
+    "mid": 2.693,
+    "seconds": 4.6,
+    "to": "bandgap"
+  },
+  "tape": {
+    "mid": 2.593,
+    "seconds": 4.4,
+    "to": "landauer"
   }
 }

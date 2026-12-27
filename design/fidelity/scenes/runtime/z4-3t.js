@@ -241,9 +241,7 @@ function buildHouse(G, anim) {
   bx(G, DX - 1.0, 9.0, RY - 0.1, RY + 0.02, RZ - 0.55, RZ + 0.55, MT.beltSide, 0.5);
   G.add(poly([[DX - 1.0, RY + 0.03, RZ - 0.5], [9.0, RY + 0.03, RZ - 0.5], [9.0, RY + 0.03, RZ + 0.5], [DX - 1.0, RY + 0.03, RZ + 0.5]], MT.belt, { uvFn: (p) => [p[0] / 3.0, p[2] / 1.2], face: [0, 1, 0] }));
   for (let x = DX - 0.5; x < 9; x += 2.5) { bx(G, x - 0.07, x + 0.07, 0, RY - 0.1, RZ - 0.55, RZ - 0.45, MT.ironDark, 0.4); bx(G, x - 0.07, x + 0.07, 0, RY - 0.1, RZ + 0.45, RZ + 0.55, MT.ironDark, 0.4); }
-  // the raw-ore hopper at the belt's start, at the back wall, and its lumps
-  bx(G, 5.2, 7.0, BY + 1.2, BY + 2.5, BZ - 0.9, BZ + 0.9, MT.timberD, 0.6); bar(G, [5.2, BY + 1.2, BZ], [6.0, BY + 0.1, BZ], 0.8, 0.5, MT.timberD);
-  bar(G, [6.0, BY + 2.5, ZB + 0.4], [6.1, BY + 1.6, BZ - 0.3], 1.4, 0.1, MT.ironDark);
+  // no hopper over the belt's start (owner, 2026-12-26: "remove it entirely, since it blocks the view here and isn't really necessary"): the ore comes in with the belt
   anim.push((t) => { top.material.map.offset.set(-(t * 0.5) % 1, 0); });
 }
 // ---- the bins: three timber bins under the belt's end, ore mounded in each; a track and a wagon in front -------------------

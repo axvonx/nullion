@@ -18,6 +18,16 @@ player-facing release notes, when they exist, live in `writing/`.
 - World and Field Manual: the golem and the leshy are drawn three to four times as fast and look the same, so the game keeps its frames on days when one of them is in the room. (patch)
 - Field Manual: if one creature's 3D drawing fails, the game carries on with its flat picture instead of showing the error page. (patch)
 
+## 0.42.0-alpha — 2026-12-26
+
+- Sound: critters and props are heard in every room of the daily and Endless but Ring −2: 387 new recordings, each with its mark. (minor)
+- Sound: several critters and props can be heard at once, up to three, under a shared volume cap. (minor)
+- Sound: a critter or prop that was just heard rests before it is heard again, longer each time. (minor)
+- Sound: the last 14 ways down of Endless have recordings of their own, so every way down has one. (minor)
+- World: Runtime loses the big wooden hopper at its top left; the windows and the whole pile of ladders are in view. (patch)
+- World: the sound mark of something that hangs high in the picture, or on a rod that runs out of it, stays in view; in Virtual devices and Microarchitecture the marks stand where the sound is. (patch)
+- Sound: a critter or prop that is heard late in its act no longer keeps the rest of its room silent until then. (patch)
+
 ## 0.41.0-alpha — 2026-12-26
 
 - Endless: a new last screen. The rooms of the stack come out of the Landauer hole as rings, with “Goodbye, world!” painted on its turning disc; scroll down for the run, its answers lying in the rooms they were given in. The wall of replays, the bouncing props and the grey true endless button are gone. (minor)

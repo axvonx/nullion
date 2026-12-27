@@ -106,6 +106,31 @@ describe('a room that loses its graphics, or is closed, while it is being built'
   });
 });
 
+describe("a room's sounds", () => {
+  it('are asked for and played only while it stands: not half built, not without its graphics, not closed', () => {
+    const calls: string[] = [];
+    const acts = { want: () => void calls.push('want'), play: () => void calls.push('play'), level: () => void calls.push('level'), hush: () => void calls.push('hush') };
+    const room = new Room('kernel', 1, 'phone', { source: PACKED, quiet: async () => {}, acts });
+    const ticks: boolean[] = [];
+    const inside = room as unknown as { acts: object; win: object; warm: boolean; ready: boolean; failed: Error | undefined };
+    inside.acts = { tick: (_now: number, live: boolean) => ticks.push(live) };
+    inside.win = { performance, SP_PLAYER: { S: { out: [], props: {} }, L: {} } };
+    inside.ready = true; // its first picture stands, its ways down are still being made
+    room.sounds(true, false);
+    expect(ticks).toEqual([]);
+    inside.warm = true;
+    room.sounds(true, false);
+    expect(ticks).toEqual([true]);
+    inside.failed = new Error('gone');
+    room.sounds(true, false);
+    inside.failed = undefined;
+    room.close();
+    room.sounds(true, false);
+    expect(ticks).toEqual([true]);
+    expect(calls).toEqual([]);
+  });
+});
+
 describe('a room that is closed', () => {
   it('gives its graphics back at once, and does not take that for a fault', () => {
     const room = new Room('kernel', 1, 'phone', { source: PACKED, quiet: async () => {} });

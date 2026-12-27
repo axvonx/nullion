@@ -43,7 +43,7 @@ export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountO
     ...(o.onWindow ? { onWindow: o.onWindow } : {}),
     quiet,
     loading: () => loading.underWay,
-    acts: { want: (keys) => sound.wantActs(keys), play: (key, at) => sound.playAct(key, at), hush: () => sound.hushActs() },
+    acts: { want: (keys) => sound.wantActs(keys), play: (key, at) => sound.playAct(key, at), level: (gain) => sound.levelActs(gain), hush: () => sound.hushActs() },
     stage: { want: () => sound.wantStage(), cue: (secs) => sound.cueStage(secs), follow: (at) => sound.followStage(at), now: () => sound.stageNow() },
     goal: () => scene.goal,
     stillOnly: still,

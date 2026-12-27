@@ -115,11 +115,16 @@ In the 3D rooms the marks are solid things in the room itself (`docs/world3d.md`
 
 ## What critters and props do: finished recordings
 
-In the rooms named in `HEARD` (`src/render/world3d/acts.ts`; so far Application) an act has one recording on that act's own clock:
+In the rooms named in `HEARD` (`src/render/world3d/acts.ts`; every room but Ring −2, where time has stopped: it stays silent, owner, 2026-12-26) an act has one recording on that act's own clock:
 `src/audio/acts/<key>.flac`, listed in `acts.json`, read by `src/audio/acts.ts`, played by `playAct` in `src/audio/sound.ts`.
 
-- **Who is heard:** `director`: one at a time, about three seconds between, whoever has waited longest first. An act that isn't chosen goes by
-  silently, without a mark. Nobody out of the picture is heard.
+- **Who is heard:** `director`: at most `OFTEN.most` at once, each place given away about `gap` seconds after it falls quiet, whoever has waited longest first. An act that
+  isn't chosen goes by silently, without a mark: a mark always means it is heard. Only the moment that sounds is taken, not the quiet before it.
+- **Rests** (owner, 2026-12-26, on the only key playing back to back: "give backoff settings so they don't always play"): one that was heard stays
+  silent for `rest` seconds, each further time `grow` times as long (at most `LONGEST`; new again after `FORGOTTEN`), and `chance` leaves some out.
+  Rests go on through an answer. After `quiet` seconds of silence they are cut short, so a room never seems to have stopped.
+- **Volume cap:** `stepBack`: the more sound at once, the further each steps back, so that together they are no louder than `LOUDEST` of them
+  (owner, 2026-12-26). Nobody out of the picture is heard.
 - **When:** only while the player stands in the room and no dive or reaction is on; those fade what sounds.
 - **They follow the ambience switch** (`sfx` and `off` silence them); their marks show either way.
 - **Phones** (a coarse pointer) get them `PHONE_ACTS` louder (`docs/sound-direction.md`, "Louder on phones").
@@ -127,9 +132,8 @@ In the rooms named in `HEARD` (`src/render/world3d/acts.ts`; so far Application)
 
 ## The ways down: finished recordings
 
-The daily's nine ways down between rooms (`src/render/world3d/crossings.ts`) and, so far, ten of Endless's (loom, books,
-pipes, plates, blocks, parcels, window, throat, water, roots; its other ways take the usual fall's sounds) are the only sounds in the game that are recordings
-(owner, 2026-12-25; the direction is in `docs/sound-direction.md`, "How loud"). Each is one mix, timed to its pictures and with its room's echo in it: `src/audio/ways/<id>.flac`, listed in `ways.json`, read by
+Every way down between rooms, the daily's nine and Endless's 24 (`src/render/world3d/crossings.ts`), is a finished recording
+(owner, 2026-12-25 and 26; the direction is in `docs/sound-direction.md`, "How loud"). Each is one mix, timed to its pictures and with its room's echo in it: `src/audio/ways/<id>.flac`, listed in `ways.json`, read by
 `src/audio/ways.ts`, played by `playWay` in `src/audio/sound.ts`.
 
 - **Lined up by the middle.** `Dive.plan` says when the way is half over and the recording's own middle (`mid`) is put
@@ -148,7 +152,7 @@ pipes, plates, blocks, parcels, window, throat, water, roots; its other ways tak
 - **A crossing's length and its recording belong together:** `ways.test.ts` fails when `seconds` in `crossings.ts` is not
   what the recording was made for. The mixes and the tool that refits them to a new length (`retime.py`: hits move, ticks
   close up, swells are squeezed at pitch) are in `.lavish/sound3d/src/round3/` (local only; start at `HANDOFF.md`),
-  Endless's in `round5/`.
+  Endless's in `round5/` and `more/`.
 - **Credits:** `public/sound-credits.txt`, linked from the foot of Settings, names every recording used. CC0 and CC BY only.
 
 ## Music from the stage: the Audio Driver
