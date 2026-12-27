@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.42.0-alpha — 2026-12-26
+
 - Sound: critters and props are heard in every room of the daily and Endless but Ring −2: 387 new recordings, each with its mark. (minor)
 - Sound: several critters and props can be heard at once, up to three, under a shared volume cap. (minor)
 - Sound: a critter or prop that was just heard rests before it is heard again, longer each time. (minor)
