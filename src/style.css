@@ -1914,6 +1914,7 @@ html.kb-open .still .console.low { animation: none; }
   display: flex;
   align-items: center;
   gap: 12px;
+  width: max-content; /* or it gets only the half of the screen right of its middle */
   max-width: min(560px, calc(calc(100vw / var(--ui, 1)) - 32px));
   padding: 8px 10px 8px 14px;
   font-size: 18px;
@@ -1927,6 +1928,8 @@ html.kb-open .still .console.low { animation: none; }
     0 6px 0 0 #000;
 }
 .notice[hidden] { display: none; }
+/* However long it is, the way to close it stays, and so does what lies under it. */
+.notice > span { min-width: 0; max-height: 100px; overflow-y: auto; overflow-wrap: break-word; }
 .notice-close { flex: none; width: 26px; height: 24px; margin-bottom: 0; font-size: 12px; }
 .next-day-reload { margin-top: 4px; }
 .notice.info {

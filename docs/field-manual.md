@@ -37,17 +37,21 @@ It replaced the ring binder. Design and the owner's decisions: `docs/superpowers
     `src/ui/manual/shell.css`, which holds the shared colours.
 - **Type.** Body TeX Gyre Termes (GUST Font License), stamps and card keys Courier Prime, pencil Caveat; smooth text, pixel pictures at whole-number scale.
 - **Drawers** (`src/game/manual-file.ts`, `src/ui/manual/drawer.ts`). The plates at the head file everything by Layer, A to Z or Rarity; it always opens
-  by Layer. In a drawer: found things first, by name or rarest first, then a "?" for each unfound one. Letters down the side run along it. A thing of
+  by Layer. In a drawer: found things first, by name or rarest first, then a "?" for each unfound one. Letters down the side run along it; where
+  the drawer is too low for all, every other one is a dot, and the finger still reaches it. A thing of
   several layers has a card in each of their drawers, and all open its one page.
 - **The wheel** (`src/game/drum.ts`, `src/ui/manual/wheel.ts`) chooses the drawer: beside it on a computer, under it on a phone.
-- **A lifted card** shows the creature alive, its rarity and a line of its page. Drag the creature to turn it; swipe the rest of the card, or press left
-  and right, for the next one.
+- **A lifted card** shows the creature alive, its rarity and a line of its page. Drag the creature to turn it; swipe the rest of the card, or a
+  picture that is not alive, or press left and right, for the next one.
 - **Sealed.** The drawer of a layer you haven't reached is sealed and says what depth opens it. What lives only in sealed layers is left out of search,
-  A to Z and Rarity, rumours included. Under the last drawer is a black one that does not open: the Void's.
+  A to Z and Rarity, rumours included. Opened during a dive, the layers the cursor has come to are
+  unsealed (`Hud.openManual`); those still ahead wait for the reveal. Under the last drawer is a black one that does not open: the Void's.
 - **New.** A red dot marks a drawer, a card and a page whose stamp is wet, and "New" beside the search line lists them.
 - **Finding** (`src/game/manual-search.ts`): the line at the head, and the finder over the game (/ or Ctrl/⌘ + K). `docs/gameplay-ui.md`, "Finding a page".
 - **Opening** (`FieldManual.open(entryId?, layer?)`): at an entry's page; in play, at the drawer of the layer the player is at; else where it was left
   (`manual.spread`, `src/ui/manual/place.ts`, which still reads the binder's places).
+- **Held keys.** One press of Enter or Escape does one thing in the manual and the finder: its repeats go nowhere, not even to the game once they have
+  closed (`FocusHold`).
 - **Motion.** Keys and the stamp move in steps; a card rises in 200 ms; the wheel and a turned creature coast. None of it under reduced motion.
 - **Loading.** Only the frame is in the first load; drawers, styles and oak come when it is first opened, three.js and a layer's models when something 3D
   is first shown (below, "Creatures you can turn").
@@ -193,6 +197,14 @@ It replaced the ring binder. Design and the owner's decisions: `docs/superpowers
   of the layer its still was drawn in. `files.ts` fetches them, `look.ts` draws them with the game's own three.js.
 - **The still shows first,** and the live model takes its place at the same size, side and moment. No WebGL, or a file that doesn't arrive: the still
   stays and the page works. One plate (`src/ui/manual/live.ts`) serves the whole manual and asks for frames only while something moves.
+  The model is built once the still has been painted, also when its pack is there already.
+- **A model with a fault** (its pack throws as it is loaded, built or drawn) stays a still in the shipped game: the log gets the fault itself, that one
+  isn't tried again before the page is loaded anew, and the others still come alive (owner, 2026-12-26; as a room does, `Dive.fail`). The debug build and
+  the tests fail loudly. A WebGL context that is lost already when the browser gives it counts as none.
+- **A model that is dear to draw** (more than 12 ms a step, by its own time) moves less often, so that the game keeps its frames; turned by hand it is still
+  drawn every frame, at the moment it stands at (`LivePlate.frame`). Dear: the golem and the leshy, whose skin is meshed anew at every step.
+- **One that can never move** has `still` in `models.json` and asks for no frames. `reach.mjs` puts it there for a tick that looks at no time, clock or
+  chance and changes nothing; one that moves now and then looks at the time, and doesn't get it.
 - **After a room's cast changes,** once `cast.mjs`, `prop-stills.mjs` and `plates.py` have run (above):
 
   ```
@@ -201,7 +213,7 @@ It replaced the ring binder. Design and the owner's decisions: `docs/superpowers
   ```
 
   `<workshop>` is `.lavish/fidelity`, in the main checkout only. Look at the sheet: the still, the model just so, and its four sides. `reach.mjs`
-  measures the room each needs to turn, and a test fails until it has run. Name no layer to pack them all.
+  measures the room each needs to turn, and finds those that never move; a test fails until it has run. Name no layer to pack them all.
 
 ## Save v2
 

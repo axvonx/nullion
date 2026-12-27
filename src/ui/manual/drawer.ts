@@ -132,7 +132,8 @@ export class DrawerView {
     grid.style.setProperty('--under', `${under}px`); // so that the last row can come out from under it
     if (!view) return;
     const top = el.offsetTop - ABOVE, foot = el.offsetTop + el.offsetHeight + ABOVE, room = grid.clientHeight - under;
-    if (top < grid.scrollTop || foot > grid.scrollTop + room) grid.scrollTo({ top: Math.min(top, Math.max(top, foot - room)), behavior: reducedMotion() ? 'auto' : 'smooth' });
+    const to = foot > grid.scrollTop + room ? foot - room : grid.scrollTop, at = Math.min(top, to); // just into view; the top of it, where there is no room for all
+    if (at !== grid.scrollTop) grid.scrollTo({ top: at, behavior: reducedMotion() ? 'auto' : 'smooth' });
   }
 
   // ---- the cards

@@ -56,35 +56,35 @@ function skin(p) {
     s.fragmentShader = SKIN + s.fragmentShader.replace('#include <color_fragment>', 'if (vPaint.z > 0.0) diffuseColor.rgb = cI; else if (vPaint.y > 0.0) diffuseColor.rgb = cB; else if (vPaint.x > 0.0) diffuseColor.rgb = cM;\nleaves(diffuseColor.rgb);'); };
   const H = 0.042, patches = [], TRI = 120; // drawn as small patches, so the loose-part check can feel all of it
   const patch = (i) => { if (!patches[i]) { const g = new THREE.BufferGeometry(); for (const n of ['position', 'normal', 'paint']) g.setAttribute(n, new THREE.BufferAttribute(new Float32Array(TRI * 9), 3)); const o = new THREE.Mesh(g, mat); o.frustumCulled = false; p.add(o); patches[i] = o; } return patches[i]; };
-  const one = (q, x, y, z) => { const bxx = q.b[0] - q.a[0], by = q.b[1] - q.a[1], bz = q.b[2] - q.a[2], px = x - q.a[0], py = y - q.a[1], pz = z - q.a[2], l = bxx * bxx + by * by + bz * bz, t = l < 1e-8 ? 0 : clamp((px * bxx + py * by + pz * bz) / l); return Math.hypot(px - t * bxx, py - t * by, pz - t * bz) - (q.ra + (q.rb - q.ra) * t); };
+  // asked a million times a picture: a capsule's numbers lie ready (set), and nothing here makes an object
+  const one = (q, x, y, z) => { const px = x - q.x, py = y - q.y, pz = z - q.z; let t = q.l < 1e-8 ? 0 : (px * q.X + py * q.Y + pz * q.Z) / q.l; t = t < 0 ? 0 : t > 1 ? 1 : t; const a = px - t * q.X, b = py - t * q.Y, c = pz - t * q.Z; return Math.sqrt(a * a + b * b + c * c) - (q.ra + q.R * t); };
   let C = [];
-  const field = (x, y, z, list = C) => { let d = 9; for (const q of list) { const e = one(q, x, y, z), k = q.k, h = max(0, k - Math.abs(d - e)) / k; d = min(d, e) - h * h * k * 0.25; } return d; };
-  const grad = (x, y, z) => { const e = 0.012, g = new THREE.Vector3(field(x + e, y, z) - field(x - e, y, z), field(x, y + e, z) - field(x, y - e, z), field(x, y, z + e) - field(x, y, z - e)); return g.normalize(); };
-  return { field, grad, set(caps) { C = caps; }, draw(mouth) {
+  const field = (x, y, z, list = C) => { let d = 9; for (let i = 0; i < list.length; i++) { const q = list[i], e = one(q, x, y, z), k = q.k, g = k - Math.abs(d - e); if (e < d) d = e; if (g > 0) d -= (g / k) * (g / k) * k * 0.25; } return d; };
+  const grad = (x, y, z, list = C, to = new THREE.Vector3()) => { const e = 0.012; return to.set(field(x + e, y, z, list) - field(x - e, y, z, list), field(x, y + e, z, list) - field(x, y - e, z, list), field(x, y, z + e, list) - field(x, y, z - e, list)).normalize(); };
+  return { field, grad, set(caps) { C = caps.map((q) => { const [x, y, z] = q.a, X = q.b[0] - x, Y = q.b[1] - y, Z = q.b[2] - z; return { k: q.k, c: q.c, ra: q.ra, rb: q.rb, a: q.a, b: q.b, x, y, z, X, Y, Z, R: q.rb - q.ra, l: X * X + Y * Y + Z * Z }; }); }, draw(mouth) {
     const lo = [9, 9, 9], hi = [-9, -9, -9]; for (const q of C) for (const e of ['a', 'b']) for (let i = 0; i < 3; i++) { const r = q[e === 'a' ? 'ra' : 'rb'] + 0.1; lo[i] = min(lo[i], q[e][i] - r); hi[i] = max(hi[i], q[e][i] + r); }
-    const o = lo.map((v) => floor(v / H) * H), n = hi.map((v, i) => Math.ceil((v - o[i]) / H) + 1), [nx, ny, nz] = n, D = new Float32Array(nx * ny * nz).fill(1), at = (i, j, k) => i + nx * (j + ny * k), Q = 6;
+    const o = lo.map((v) => floor(v / H) * H), n = hi.map((v, i) => Math.ceil((v - o[i]) / H) + 1), [nx, ny, nz] = n, D = new Float32Array(nx * ny * nz).fill(1), at = (i, j, k) => i + nx * (j + ny * k), Q = 6, bx = Math.ceil(nx / Q), by = Math.ceil(ny / Q), reach = [], block = (i, j, k) => floor(i / Q) + bx * (floor(j / Q) + by * floor(k / Q)), G = new THREE.Vector3(); // reach: which capsules a block feels
     for (let K = 0; K < nz; K += Q) for (let J = 0; J < ny; J += Q) for (let I = 0; I < nx; I += Q) { // only the blocks near the surface, with only the capsules that reach them
       const c = [I, J, K].map((v, i) => o[i] + (v + Q / 2) * H), R = Q * H * 0.9, d = field(...c); if (Math.abs(d) > R + 0.12) { if (d < 0) for (let k = K; k < min(nz, K + Q); k++) for (let j = J; j < min(ny, J + Q); j++) for (let i = I; i < min(nx, I + Q); i++) D[at(i, j, k)] = -1; continue; }
-      const near = C.filter((q) => one(q, ...c) < R + 0.35);
+      const near = C.filter((q) => one(q, ...c) < R + 0.35); reach[block(I, J, K)] = near;
       for (let k = K; k < min(nz, K + Q); k++) for (let j = J; j < min(ny, J + Q); j++) for (let i = I; i < min(nx, I + Q); i++) D[at(i, j, k)] = field(o[0] + i * H, o[1] + j * H, o[2] + k * H, near);
     }
     // surface nets: a point in every cell the surface crosses, a square round every edge it crosses
-    const id = new Int32Array(nx * ny * nz).fill(-1), V = [], N = [], T = [];
+    const id = new Int32Array(nx * ny * nz).fill(-1), V = [], N = [], T = [], v = new Float32Array(8), best = [9, 9, 9];
     for (let k = 0; k < nz - 1; k++) for (let j = 0; j < ny - 1; j++) for (let i = 0; i < nx - 1; i++) {
-      let neg = 0, s = 0, X = 0, Y = 0, Z = 0; const v = []; for (let q = 0; q < 8; q++) { const d = D[at(i + (q & 1), j + (q >> 1 & 1), k + (q >> 2))]; v.push(d); if (d < 0) neg++; } if (!neg || neg === 8) continue;
-      for (let q = 0; q < 8; q++) for (const b of [1, 2, 4]) { if (q & b) continue; const A = v[q], B = v[q | b]; if ((A < 0) === (B < 0)) continue; const t = A / (A - B); X += (q & 1) + (b === 1 ? t : 0); Y += (q >> 1 & 1) + (b === 2 ? t : 0); Z += (q >> 2) + (b === 4 ? t : 0); s++; }
-      const x = o[0] + (i + X / s) * H, y = o[1] + (j + Y / s) * H, z = o[2] + (k + Z / s) * H, g = grad(x, y, z), best = [9, 9, 9]; for (const q of C) best[q.c] = min(best[q.c], one(q, x, y, z));
-      id[at(i, j, k)] = V.length; V.push([x, y, z]); N.push([g.x, g.y, g.z]);
+      let neg = 0, s = 0, X = 0, Y = 0, Z = 0; const w0 = at(i, j, k); for (let q = 0; q < 8; q++) { const d = v[q] = D[w0 + (q & 1) + (q >> 1 & 1) * nx + (q >> 2) * nx * ny]; if (d < 0) neg++; } if (!neg || neg === 8) continue;
+      for (let q = 0; q < 8; q++) for (let b = 1; b < 8; b *= 2) { if (q & b) continue; const A = v[q], B = v[q | b]; if ((A < 0) === (B < 0)) continue; const t = A / (A - B); X += (q & 1) + (b === 1 ? t : 0); Y += (q >> 1 & 1) + (b === 2 ? t : 0); Z += (q >> 2) + (b === 4 ? t : 0); s++; }
+      const x = o[0] + (i + X / s) * H, y = o[1] + (j + Y / s) * H, z = o[2] + (k + Z / s) * H, g = grad(x, y, z, reach[block(i, j, k)] ?? C, G); best.fill(9); for (const q of C) best[q.c] = min(best[q.c], one(q, x, y, z));
+      id[w0] = V.length / 3; V.push(x, y, z); N.push(g.x, g.y, g.z);
       const wide = (z - mouth.z) / mouth.w, dy = y - mouth.y - mouth.curl * wide * wide; // the mouth is painted on, so it can never come off
-      T.push([min(best[0], best[2]) - best[1], min(best[0], best[1]) - best[2], x > mouth.x ? 1 - Math.hypot(wide, dy / mouth.h) : -1]);
+      T.push(min(best[0], best[2]) - best[1], min(best[0], best[1]) - best[2], x > mouth.x ? 1 - Math.hypot(wide, dy / mouth.h) : -1);
     }
-    const F = [], quad = (out, ...q) => F.push(out ? q : q.reverse()); for (let k = 1; k < nz - 1; k++) for (let j = 1; j < ny - 1; j++) for (let i = 1; i < nx - 1; i++) { const a = D[at(i, j, k)] < 0;
+    const tri = [], quad = (out, p, q, r, t) => { const a = id[out ? p : t], b = id[out ? q : r], c = id[out ? r : q], d = id[out ? t : p]; if (a < 0 || b < 0 || c < 0 || d < 0) throw new Error('a hole in the skin'); tri.push(a, b, c, a, c, d); }; for (let k = 1; k < nz - 1; k++) for (let j = 1; j < ny - 1; j++) for (let i = 1; i < nx - 1; i++) { const a = D[at(i, j, k)] < 0;
       if (a !== D[at(i + 1, j, k)] < 0) quad(a, at(i, j - 1, k - 1), at(i, j, k - 1), at(i, j, k), at(i, j - 1, k));
       if (a !== D[at(i, j + 1, k)] < 0) quad(!a, at(i - 1, j, k - 1), at(i, j, k - 1), at(i, j, k), at(i - 1, j, k));
       if (a !== D[at(i, j, k + 1)] < 0) quad(a, at(i - 1, j - 1, k), at(i, j - 1, k), at(i, j, k), at(i - 1, j, k)); }
-    const tri = F.flatMap((q) => { const [a, b, c, d] = q.map((v) => id[v]); if (min(a, b, c, d) < 0) throw new Error('a hole in the skin'); return [a, b, c, a, c, d]; });
     const cnt = Math.ceil(tri.length / 3 / TRI); for (let i = 0; i < max(cnt, patches.length); i++) { const q = patch(i); q.visible = i < cnt; if (!q.visible) continue; const A = q.geometry.attributes; let last = 0;
-      for (let v = 0; v < TRI * 3; v++) { const w = tri[i * TRI * 3 + v] ?? last; last = w; A.position.setXYZ(v, ...V[w]); A.normal.setXYZ(v, ...N[w]); A.paint.setXYZ(v, ...T[w]); } A.position.needsUpdate = A.normal.needsUpdate = A.paint.needsUpdate = true; }
+      for (let v = 0; v < TRI * 3; v++) { const w = tri[i * TRI * 3 + v] ?? last; last = w; for (let c = 0; c < 3; c++) { A.position.array[v * 3 + c] = V[w * 3 + c]; A.normal.array[v * 3 + c] = N[w * 3 + c]; A.paint.array[v * 3 + c] = T[w * 3 + c]; } } A.position.needsUpdate = A.normal.needsUpdate = A.paint.needsUpdate = true; }
   } };
 }
 

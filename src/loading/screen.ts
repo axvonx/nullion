@@ -79,6 +79,11 @@ export class LoadingScreen {
     else this.el?.classList.add('can-skip');
   }
 
+  /** From when a load begins until the screen has gone, also while it is not shown. */
+  get underWay(): boolean {
+    return this.room !== '';
+  }
+
   /** Nothing of the world behind it can be seen. Not while it finishes: the world is drawn again before it goes. */
   get covers(): boolean {
     return this.el !== undefined && !(this.behind?.stands() ?? false);

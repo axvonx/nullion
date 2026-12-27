@@ -166,6 +166,9 @@ export interface ManualStoreOptions {
 
 const wetKey = (entryId: string, layer: LayerId) => `${entryId}|${layer}`;
 
+/** The most pages that are gone the notice names; the browser's log has them all. */
+const NAMED = 3;
+
 export class ManualStore {
   private found = new Map<string, Map<LayerId, Stamp>>();
   private wet = new Set<string>();
@@ -197,7 +200,11 @@ export class ManualStore {
       return;
     }
     const { save: clean, dropped } = prune(r.value, (id, layer) => BY_ID.get(id)?.sightings.some((x) => x.layer === layer) ?? false);
-    if (dropped.length) this.loadNotice = text('notices.manual.dropped', { pages: dropped.join(', ') });
+    if (dropped.length > NAMED) {
+      const count = dropped.length, pages = dropped.slice(0, NAMED).join(', ');
+      this.loadNotice = text('notices.manual.dropped-many', { count, pages });
+      console.warn(`Field Manual: pages that no longer exist: ${dropped.join(', ')}`);
+    } else if (dropped.length) this.loadNotice = text('notices.manual.dropped', { pages: dropped.join(', ') });
     for (const [id, layers] of Object.entries(clean.seen)) this.found.set(id, new Map(Object.entries(layers) as [LayerId, Stamp][]));
     for (const w of clean.wet) this.wet.add(w);
     for (const l of clean.reached ?? []) if (LAYER_ORDER.has(l as LayerId)) this.reached.add(l as LayerId);

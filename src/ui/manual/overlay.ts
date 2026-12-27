@@ -7,6 +7,8 @@ export class FocusHold {
   private returnTo: HTMLElement | null = null;
   /** The focus is being moved by the Tab key, not by the game. */
   private tabbing = false;
+  /** The layer has closed, and no key was pressed or let go of since: one that is down is the one that closed it. */
+  private closing = false;
 
   /** `el` is open when it is not hidden. `enter` puts the focus where it begins in it. `life`: how long all this is wanted. */
   constructor(private readonly el: HTMLElement, private readonly enter: () => void, life: AbortSignal) {
@@ -15,6 +17,15 @@ export class FocusHold {
       this.tabbing = true;
       setTimeout(() => (this.tabbing = false)); // the focus has moved by then
     }, { signal: life });
+    // One press does one thing: neither its repeats nor what is left of them when the layer has gone go to what comes under them. Before every other listener.
+    window.addEventListener('keydown', (e) => {
+      if (!e.repeat) this.closing = false;
+      else if ((e.key === 'Enter' || e.key === 'Escape') && !e.isComposing && (!el.hidden || this.closing)) {
+        e.preventDefault(); // or the button that has the focus would be clicked
+        e.stopImmediatePropagation();
+      }
+    }, { signal: life, capture: true });
+    window.addEventListener('keyup', () => (this.closing = false), { signal: life, capture: true });
     document.addEventListener('focusin', (e) => this.keep(e), { signal: life });
   }
 
@@ -25,6 +36,7 @@ export class FocusHold {
 
   /** The layer has closed. */
   giveBack(): void {
+    this.closing = true;
     const to = this.returnTo;
     this.returnTo = null;
     if (to && to.isConnected && !to.closest('[hidden]') && !(to instanceof HTMLInputElement && to.disabled)) to.focus({ preventScroll: true });

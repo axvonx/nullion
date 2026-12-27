@@ -34,7 +34,7 @@ export interface Shown {
 
 /**
  * The card lifted out of a drawer: the creature alive, what it is, and the way to its page. Dragging the creature turns it; a swipe that
- * starts anywhere else goes to the next card. The click that ends either presses nothing.
+ * starts anywhere else, or on a picture that is not alive, goes to the next card. The click that ends either presses nothing.
  */
 export class LiftedCard {
   readonly el = make('section', 'mn-card');
@@ -130,7 +130,7 @@ export class LiftedCard {
     this.down = null;
     this.dragged = false;
     if (e.button !== 0) return;
-    this.down = { id: e.pointerId, x: e.clientX, y: e.clientY, turns: e.target instanceof Node && this.o.live.el.contains(e.target) };
+    this.down = { id: e.pointerId, x: e.clientX, y: e.clientY, turns: e.target instanceof Node && this.o.live.el.contains(e.target) && this.o.live.state === 'live' };
     whenLetGo(e.pointerId, () => this.down?.id === e.pointerId && (this.down = null), this.life.signal); // after release(), if it ends on the card
   }
 

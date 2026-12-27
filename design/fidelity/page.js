@@ -299,7 +299,7 @@ function makeRenderer(id) {
 /** The page's turn between two steps: whatever waits (a frame, a key) goes first. Not a timer, which after a few in a row waits 4 ms each time. */
 const TASKS = new MessageChannel(), WAITING = []; TASKS.port1.onmessage = () => WAITING.shift()();
 const nextTask = () => new Promise((k) => { WAITING.push(k); TASKS.port2.postMessage(0); });
-const STEP = 4; // ms: how long building a room may hold the game's page before others have their turn
+const STEP = () => window.SP_TURN?.() ?? 4; // ms: how long building a room may hold the game's page before others have their turn (the game allows more while a dive waits for the room)
 function layerSection(host, layer, ids) {
   const A = ASSET(layer + '/');
   const sec = document.createElement('section'); sec.className = 'sp'; sec.id = 'sp-' + layer; host.append(sec);
@@ -478,7 +478,7 @@ function layerSection(host, layer, ids) {
   }
   /** The game: build the room and its props, all at once, or (SP_STEPS) as much as a turn has time for; SP_MORE says that some is left, and it is asked for again. */
   let stopped = false;
-  function more() { const ms = window.SP_STEPS ? STEP : Infinity; if (!stopped || T3.goOn(ms)) stopped = !R[st.id].prime(R[st.id].sc.thumbs[st.shot], st.t ?? 0, 'critters', ms); window.SP_MORE = stopped; }
+  function more() { const ms = window.SP_STEPS ? STEP() : Infinity; if (!stopped || T3.goOn(ms)) stopped = !R[st.id].prime(R[st.id].sc.thumbs[st.shot], st.t ?? 0, 'critters', ms); window.SP_MORE = stopped; }
   // save: a selection by the owner (a click) is kept as theirs; a rebuild that restores what was showing is not
   function show(change, save = true) {
     const prevId = st.id; Object.assign(st, change);
@@ -847,16 +847,16 @@ function layerSection(host, layer, ids) {
     if (kind !== 'hi' && kind !== 'phone') throw new Error(`warm: ${kind}, want hi or phone`);
     const ask = { SP_NUDGE: window.SP_NUDGE, SP_DOWN: window.SP_DOWN, SP_DESCENT: window.SP_DESCENT, SP_PHONE: kind === 'phone' ? window.P3PHONE.shot(layer, w, h, o.view) : undefined }, r = R[st.id], P = r.sc.thumbs[st.shot], rest = async () => { await nextTask(); await window.SP_REST?.(); }; // the game says when a step may run
     const asking = (f) => { const had = Object.fromEntries([...Object.keys(ask), 'SP_GONE'].map((k) => [k, window[k]])); Object.assign(window, ask); T3.setScale(kind === 'hi' && w > W ? w / W : 1); try { return f(); } finally { T3.setScale(1); Object.assign(window, had); } };
-    const build = async (upTo) => { for (;;) { await rest(); if (asking(() => r.prime(P, t, upTo, STEP))) return; do await rest(); while (!asking(() => T3.goOn(STEP))); } }; // as many turns as it takes
+    const build = async (upTo) => { for (;;) { await rest(); if (asking(() => r.prime(P, t, upTo, STEP()))) return; do await rest(); while (!asking(() => T3.goOn(STEP()))); } }; // as many turns as it takes
     await build('critters');
     await rest(); if (P3.sets[layer]) while (P3.fetch(layer, P3.sets[layer], 1)) await rest();
     await build('way'); await build('shaders');
-    do await rest(); while (T3.paintSome(STEP)); // the textures all this asked for
+    do await rest(); while (T3.paintSome(STEP())); // the textures all this asked for
     await build(null);
-    do await rest(); while (!T3.ready(STEP));
+    do await rest(); while (!T3.ready(STEP()));
     while (!T3.compiled()) await new Promise((k) => setTimeout(k, 10));
-    for (let t0 = performance.now(); T3.settle();) if (performance.now() - t0 > STEP) { await rest(); t0 = performance.now(); }
-    do await rest(); while (!T3.first(STEP));
+    for (let t0 = performance.now(); T3.settle();) if (performance.now() - t0 > STEP()) { await rest(); t0 = performance.now(); }
+    do await rest(); while (!T3.first(STEP()));
     await rest();
   }
   const under = [];

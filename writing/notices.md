@@ -80,6 +80,15 @@ status: draft
 
 Some Field Manual pages no longer exist and were removed: {pages}.
 
+## notices.manual.dropped-many
+where: the dismissible notice bar at the top of the page (an error)
+when: as notices.manual.dropped, when there are more than three; three of them are named
+max: 200
+vars: {count}, {pages}
+status: draft
+
+{count} Field Manual pages no longer exist and were removed, among them {pages}.
+
 ## notices.endless.invalid
 where: the dismissible notice bar at the top of the page (an error)
 when: Endless starts and the saved run (or the stored best) is unreadable

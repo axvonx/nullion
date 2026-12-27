@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { openStore } from '../storage';
 import { MANUAL_ENTRIES, ManualStore } from './manual';
 import { drawers } from './manual-file';
@@ -105,6 +105,25 @@ describe('Field Manual save v2', () => {
     expect(store.takeLoadNotice()).toMatch(/renamed-thing/);
     // The cleaned save is written back, so the notice doesn't repeat on the next load.
     expect(new ManualStore(prod(s), { now: () => NOW, migrateV1: false }).takeLoadNotice()).toBeUndefined();
+  });
+
+  // Bug (checked in the game, 2026-12-26): it named every page, covered the title and Start, and had its Dismiss below the screen.
+  it('names a few of the pages that are gone, and counts them, however many they are', () => {
+    vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    const load = (n: number) => {
+      const seen = Object.fromEntries(Array.from({ length: n }, (_, i) => [`gone-${i}`, { kernel: { at: NOW, puzzle: 3 } }]));
+      return new ManualStore(prod(mem({ [MANUAL_V2_KEY]: JSON.stringify({ v: 2, seen, wet: [] }) })), { now: () => NOW, migrateV1: false }).takeLoadNotice()!;
+    };
+    expect(load(3)).toContain('gone-0 (kernel), gone-1 (kernel), gone-2 (kernel)');
+    for (const n of [4, 600]) {
+      const said = load(n);
+      expect(said).toContain(String(n));
+      expect(said).toContain('gone-2');
+      expect(said).not.toContain('gone-3');
+      expect(said.length).toBeLessThan(200);
+      expect(vi.mocked(console.warn).mock.lastCall!.join(' ')).toContain(`gone-${n - 1} (kernel)`); // the log has them all
+    }
+    vi.restoreAllMocks();
   });
 
   it('keeps every sighting of the 2D world, also of pages the 3D rooms no longer hold', () => {

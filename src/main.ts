@@ -125,6 +125,7 @@ async function boot() {
   const playIntro = introLink || (!debugQuery && store.usage() === 'empty');
 
   const hud = new Hud(mount);
+  hud.isLoading = () => loading.underWay;
   // The loading screen covers the title until the first room stands (docs/loading.md); the intro has a beginning of its own.
   if (playIntro) loading.drop();
   hud.expectIntro();

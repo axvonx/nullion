@@ -59,6 +59,7 @@ beforeEach(() => {
   vi.stubGlobal('requestAnimationFrame', (f: FrameRequestCallback) => (frames.set(++n, f), n));
   vi.stubGlobal('cancelAnimationFrame', (id: number) => void frames.delete(id));
   HTMLCanvasElement.prototype.getContext = (() => ({})) as never; // happy-dom has no canvas
+  vi.spyOn(HTMLImageElement.prototype, 'complete', 'get').mockReturnValue(false); // a still comes when a test says so
   prefs.set({ ...DEFAULT_PREFS, motion: 'full' });
 });
 afterEach(() => {
@@ -200,6 +201,36 @@ describe('a plate that comes alive', () => {
     expect([canvas(plate).width, canvas(plate).height, canvas(plate).style.width]).toEqual([size.canvas.w, size.canvas.h, '']);
   });
 
+  // Checked on a graphics chip (2026-12-26): the model was built before the still had been painted, up to 260 ms after the lift.
+  it('has the still painted before the model is built and what draws it is made', async () => {
+    const l = fakeLook(), did: string[] = [];
+    const plate = new LivePlate({
+      load: async (_, shown) => (await shown, did.push('built'), model(A)),
+      look: async (shown) => (await shown, did.push('made'), l.as),
+    });
+    plate.show(A, 'an ant');
+    still(plate).dispatchEvent(new Event('load'));
+    await heard();
+    expect(did).toEqual([]); // here, and not yet painted
+    frame();
+    expect(did).toEqual([]);
+    await heard();
+    await heard(); // after the frame
+    expect(did.sort()).toEqual(['built', 'made']);
+  });
+
+  it('builds the model of a still that did not come, too', async () => {
+    vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    const built = vi.fn(), plate = new LivePlate({ load: async (_, shown) => (await shown, built(), model(A)), look: () => Promise.resolve(fakeLook().as) });
+    plate.show(A, 'an ant');
+    still(plate).dispatchEvent(new Event('error'));
+    await heard();
+    frame();
+    await heard();
+    await heard();
+    expect(built).toHaveBeenCalledOnce();
+  });
+
   it('goes back to the still when the context is lost', async () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
     const { plate, look, drawn } = await live(model(A));
@@ -210,6 +241,32 @@ describe('a plate that comes alive', () => {
     expect(drawn).toHaveLength(1);
     expect(frames.size).toBe(0);
     expect(warn).toHaveBeenCalledOnce();
+  });
+
+  // Bug (final review, 2026-12-26): a loss behind something motionless was noticed only by the next card, which stayed a still.
+  it('comes alive again on the next card after a context was lost while nothing moved', async () => {
+    const looks = [fakeLook(), fakeLook()], made = vi.fn(() => Promise.resolve(looks[made.mock.calls.length - 1]!.as));
+    const plate = new LivePlate({ load: (k) => Promise.resolve(model(k as typeof A, false)), look: made });
+    plate.show(A, 'an ant');
+    await heard();
+    frame();
+    looks[0]!.look.lost = true;
+    plate.show(B, 'an angler');
+    await heard();
+    frame();
+    expect(plate.state).toBe('live');
+    expect(looks[1]!.drawn).toHaveLength(1);
+    expect(looks[0]!.look.dispose).toHaveBeenCalledOnce();
+  });
+
+  it('asks for no frames for a model whose tick can never move it', async () => {
+    const { plate, drawn } = await live({ ...model(A), still: true });
+    expect(plate.state).toBe('live');
+    expect(frames.size).toBe(0);
+    plate.turn(0.2);
+    frame();
+    expect(drawn).toHaveLength(2);
+    expect(frames.size).toBe(0);
   });
 
   it('asks for no frames when nothing moves', async () => {
@@ -249,6 +306,191 @@ describe('a plate that comes alive', () => {
     expect(frames.size).toBe(0);
     expect(drawn.map((d) => d.seconds)).toEqual([moment(A), moment(A)]);
     expect(drawn[1]!.yaw).toBeCloseTo(view.yaw - 0.5); // the eye goes left round it: it turns to the right
+  });
+});
+
+// Checked on a graphics chip (2026-12-26): two creatures took 45 ms a picture and brought the game down to 20 frames a second.
+describe('a model that is dear to draw', () => {
+  /** Live, each step of its motion taking `ms`, `first` the first time; `dear` counts the steps. */
+  async function costing(ms: number, first = ms) {
+    let now = 0, posed: number | null = null;
+    vi.spyOn(performance, 'now').mockImplementation(() => now);
+    const l = fakeLook(), draw = l.look.draw;
+    l.look.draw = (m, yaw, pitch, seconds) => {
+      if (seconds !== posed) now += posed === null ? first : ms;
+      posed = seconds;
+      draw(m, yaw, pitch, seconds);
+    };
+    const m = model(A), plate = new LivePlate({ load: () => Promise.resolve(m), look: () => Promise.resolve(l.as) });
+    plate.show(A, 'an ant');
+    await heard();
+    frame();
+    return { plate, ...l, moments: () => new Set(l.drawn.map((d) => d.seconds)).size };
+  }
+  const run = (n: number) => { for (let i = 0; i < n; i++) frame(); };
+
+  it('moves less often the dearer it is, and as fast as ever', async () => {
+    const seen: number[] = [];
+    for (const ms of [20, 45, 150]) {
+      const { drawn, moments, plate } = await costing(ms);
+      run(250); // 4 s
+      seen.push(moments());
+      expect(moments() * ms, `${ms} ms`).toBeLessThan(4000 / 4); // a quarter of the time at most
+      expect(moments(), `${ms} ms`).toBeGreaterThan(2); // and it does move
+      expect(drawn).toHaveLength(moments()); // nothing is drawn twice over
+      expect(drawn.at(-1)!.seconds).toBeGreaterThan(moment(A) + 2.5); // it is where its time is, not where its pictures are
+      plate.dispose();
+    }
+    expect([...seen].sort((a, b) => b - a)).toEqual(seen);
+  });
+
+  it('is drawn every frame when it is an ordinary one, whatever its first picture took', async () => {
+    const { moments } = await costing(11, 140);
+    run(60);
+    expect(moments()).toBe(61);
+  });
+
+  it('is not held back by one picture that took long', async () => {
+    const { drawn, look, moments } = await costing(4), draw = look.draw;
+    run(10);
+    look.draw = (m, yaw, pitch, seconds) => {
+      draw(m, yaw, pitch, seconds); // as dear as before, and then something else had the machine
+      vi.mocked(performance.now).mockReturnValueOnce(1e6);
+      look.draw = draw;
+    };
+    const before = moments();
+    run(20);
+    expect(moments()).toBe(before + 20);
+    expect(drawn.length).toBe(moments());
+  });
+
+  it('never stands still for much over a second, however busy the machine is', async () => {
+    const { moments } = await costing(600);
+    run(4); // two steps that long, one after the other: it rests from here on
+    const before = moments();
+    run(105); // 1.7 s: the step itself, and a second
+    expect(moments()).toBeGreaterThan(before);
+  });
+
+  it('does not hold its first picture against it', async () => {
+    const { moments } = await costing(20, 140);
+    run(1); // its first step: with no other to go by, it is not dear yet
+    const before = moments();
+    run(1);
+    expect(moments()).toBe(before + 1);
+  });
+
+  it('still turns every frame, at the moment it stands at', async () => {
+    const { plate, drawn, moments } = await costing(45);
+    run(3);
+    const pictures = drawn.length, steps = moments();
+    for (let n = 0; n < 12; n++) {
+      plate.turn(0.05);
+      frame();
+    }
+    expect(drawn.length - pictures).toBe(12);
+    expect(moments() - steps).toBeLessThanOrEqual(1);
+  });
+});
+
+/** Owner, 2026-12-26: if one creature's drawing fails, the game carries on with its flat picture. One that failed is not tried again: each case has a key of its own. */
+describe('a creature whose drawing fails', () => {
+  const fault = new TypeError('a bug in the drawing');
+  /** A plate as the shipped game has it, with a fault in one place for one key only. */
+  function shipped(where: 'load' | 'build' | 'draw', bad: string, strict = false) {
+    const looks: ReturnType<typeof fakeLook>[] = [], load = vi.fn(async (k: string, shown: Promise<void>) => {
+      if (k === bad && where === 'load') throw fault;
+      void shown;
+      if (k === bad && where === 'build') throw fault;
+      return { ...model(k as typeof A), key: k } as Model;
+    });
+    const look = () => {
+      const l = fakeLook(), draw = l.look.draw;
+      looks.push(l);
+      l.look.draw = (m, ...rest) => {
+        if (where === 'draw' && (m as Model & { key: string }).key === bad) throw fault;
+        draw(m, ...rest);
+      };
+      return Promise.resolve(l.as);
+    };
+    return { plate: new LivePlate({ load, look }, strict), load, looks };
+  }
+  const uncaught = () => {
+    const thrown = vi.fn();
+    vi.stubGlobal('reportError', thrown);
+    return thrown;
+  };
+
+  it.each([['load', 'blobfish-runtime'], ['build', 'blobfish-linker'], ['draw', 'golem-firmware']] as const)('keeps its still when it fails to %s, tells the log, and is not tried again; the others come alive', async (where, bad) => {
+    const error = vi.spyOn(console, 'error').mockImplementation(() => undefined), thrown = uncaught(), { plate, load } = shipped(where, bad), good = 'leshy-runtime';
+    for (let n = 0; n < 2; n++) {
+      plate.show(bad, 'it');
+      await heard();
+      expect(() => frame()).not.toThrow();
+      expect(plate.state).toBe('still');
+      expect([still(plate).hidden, canvas(plate).hidden]).toEqual([false, true]);
+      expect(frames.size).toBe(0);
+    }
+    expect(error.mock.calls).toEqual([[fault]]);
+    expect(load.mock.calls.filter(([k]) => k === bad)).toHaveLength(1);
+    expect(thrown).not.toHaveBeenCalled();
+
+    plate.show(good, 'another');
+    await heard();
+    frame();
+    expect(plate.state).toBe('live');
+    plate.dispose();
+    const { plate: next, load: again } = shipped(where, bad); // the manual closed and opened again
+    next.show(bad, 'it');
+    await heard();
+    expect(again).not.toHaveBeenCalled();
+    next.dispose();
+  });
+
+  it('goes back to the still when it fails in the middle of its motion', async () => {
+    const error = vi.spyOn(console, 'error').mockImplementation(() => undefined), { plate, looks } = shipped('draw', 'nobody');
+    plate.show('dormouse-kernel', 'it');
+    await heard();
+    frame();
+    expect(plate.state).toBe('live');
+    looks[0]!.look.draw = () => {
+      throw fault;
+    };
+    expect(() => frame()).not.toThrow();
+    expect([plate.state, still(plate).hidden, canvas(plate).hidden, frames.size]).toEqual(['still', false, true, 0]);
+    await heard();
+    expect(looks[0]!.look.dispose).toHaveBeenCalledOnce(); // whatever state it was left in
+    expect(error.mock.calls).toEqual([[fault]]);
+  });
+
+  it('blames no creature for a context that was taken in the middle of a drawing', async () => {
+    const error = vi.spyOn(console, 'error').mockImplementation(() => undefined), { plate, looks, load } = shipped('draw', 'nobody', true);
+    vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    plate.show('tortoise-firmware', 'it');
+    await heard();
+    frame();
+    looks[0]!.look.draw = () => {
+      looks[0]!.look.lost = true;
+      throw fault;
+    };
+    expect(() => frame()).not.toThrow();
+    expect([plate.state, error.mock.calls]).toEqual(['still', []]);
+    plate.show('tortoise-firmware', 'it');
+    await heard();
+    frame();
+    expect([plate.state, load.mock.calls.length]).toEqual(['live', 2]);
+  });
+
+  it('fails loudly in tests and in the debug build', async () => {
+    const error = vi.spyOn(console, 'error').mockImplementation(() => undefined), thrown = uncaught();
+    for (const where of ['load', 'build'] as const) shipped(where, 'heisenbug-runtime', true).plate.show('heisenbug-runtime', 'it');
+    await heard();
+    expect(thrown.mock.calls).toEqual([[fault], [fault]]);
+    const { plate } = shipped('draw', 'heisenbug-runtime', true);
+    plate.show('heisenbug-runtime', 'it');
+    await heard();
+    expect(() => frame()).toThrow(fault);
+    expect(error).not.toHaveBeenCalled();
   });
 });
 

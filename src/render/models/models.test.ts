@@ -10,7 +10,7 @@ import manifestJson from './models.json';
 interface ModelManifest {
   shared: string;
   packs: Record<LayerId, string>;
-  models: Record<string, { layer: LayerId; secs: number; view: { yaw: number; pitch: number; half: number; cx: number; cy: number; light: number; keep?: number }; room: [w: number, h: number, tilted: number]; fit?: [side: number, tilt: number] }>;
+  models: Record<string, { layer: LayerId; secs: number; view: { yaw: number; pitch: number; half: number; cx: number; cy: number; light: number; keep?: number }; room: [w: number, h: number, tilted: number]; fit?: [side: number, tilt: number]; still?: boolean }>;
   stills: Record<string, string>;
 }
 const manifest = manifestJson as unknown as ModelManifest;
@@ -52,6 +52,7 @@ describe('the packed models', () => {
       expect(w <= canvas.w && h <= tilted && tilted <= canvas.h, `${k}: ${m.room}`).toBe(true);
       expect(w / 2, k).toBeGreaterThanOrEqual(Math.max(picture.w / 2 - x, x + pw - picture.w / 2));
       expect(h / 2, k).toBeGreaterThanOrEqual(Math.max(picture.h / 2 - y, y + ph - picture.h / 2));
+      expect(m.still, `${k}: still`).toBeOneOf([undefined, true]);
       expect(!m.fit || (m.fit.length === 2 && Math.min(...m.fit) >= 0.4 && Math.min(...m.fit) < 1 && Math.max(...m.fit) <= 1), `${k}: ${m.fit}`).toBe(true);
     }
   });

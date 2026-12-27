@@ -24,7 +24,7 @@ const logIn = (layer: LayerId, n: number) => {
 function view() {
   const el = document.createElement('div');
   el.className = 'mn-live';
-  const plate = { el, room: { w: 100, h: 80, tilted: 120 }, show: vi.fn(), fit: vi.fn(), dispose: vi.fn() };
+  const plate = { el, state: 'live' as LivePlate['state'], room: { w: 100, h: 80, tilted: 120 }, show: vi.fn(), fit: vi.fn(), dispose: vi.fn() };
   const open = vi.fn(), sort = vi.fn(), v = new DrawerView({ live: plate as unknown as LivePlate, open, sort });
   document.body.append(v.el);
   const q = <T extends HTMLElement = HTMLElement>(sel: string) => v.el.querySelector<T>(sel)!, qa = (sel: string) => [...v.el.querySelectorAll<HTMLElement>(sel)];
@@ -191,6 +191,33 @@ describe('the letters down its side', () => {
     expect(strip.getAttribute('aria-valuetext')).toBe(letters[1]);
   });
 
+  // Bug (checked at 844x390, 2026-12-26): 23 letters of 14 px lay over each other in under 10 px each.
+  it('show as many as fit when the drawer is low, the one it is at always, and the finger still reaches them all', () => {
+    let grown: (() => void)[] = [];
+    vi.stubGlobal('ResizeObserver', class { constructor(private readonly f: () => void) {} observe(on: Element) { if (on.classList.contains('mn-strip')) grown.push(this.f); } disconnect() { grown = grown.filter((f) => f !== this.f); } unobserve() {} });
+    const t = full(), { strip, letters, q } = t, high = vi.spyOn(strip, 'clientHeight', 'get').mockReturnValue(letters.length * 14 + 8);
+    const shown = () => [...strip.children].flatMap((c, i) => (c.classList.contains('is-between') ? [] : [i]));
+    const run = () => grown.forEach((f) => f());
+    run();
+    expect(shown()).toHaveLength(letters.length);
+    high.mockReturnValue(100);
+    run();
+    const few = shown();
+    expect(few.length).toBeGreaterThan(3);
+    expect(few.length * 13).toBeLessThanOrEqual(100);
+    const touch = (type: string, i: number) => strip.dispatchEvent(new PointerEvent(type, { clientX: 350, clientY: ((i + 0.5) / letters.length) * 260, pointerId: 9, pointerType: 'touch', bubbles: true }));
+    touch('pointerdown', 0);
+    for (let i = 1; i < letters.length; i++) {
+      touch('pointermove', i);
+      expect(q('.mn-letter').textContent).toBe(letters[i]);
+      expect(shown()).toContain(i);
+      const gaps = shown().slice(1).map((n, k) => n - shown()[k]!);
+      expect(Math.min(...gaps) * (100 / letters.length)).toBeGreaterThanOrEqual(12); // none lies over the next
+    }
+    t.v.dispose();
+    expect(grown).toHaveLength(0);
+  });
+
   it('let go of a finger that is lifted elsewhere, and of a stale one for a new one', () => {
     const { strip, letters, q } = full(), mid = (i: number) => ((i + 0.5) / letters.length) * 260;
     const at = (on: Element, type: string, y: number, pointerId = 1) => on.dispatchEvent(new PointerEvent(type, { clientX: 350, clientY: y, pointerId, pointerType: 'mouse', isPrimary: true, bubbles: true }));
@@ -288,6 +315,14 @@ describe('a lifted card', () => {
     expect(plate.show).toHaveBeenCalledTimes(before);
   });
 
+  // Bug (final review, 2026-12-26): where there was no model, dragging its picture did nothing at all.
+  it('goes on with a swipe on a picture that is not alive', () => {
+    const { creature, title, d, plate } = lifted();
+    plate.state = 'still';
+    swipe(creature, -120);
+    expect(title()).toBe(d.entries[2]!.name);
+  });
+
   // Bug (review, 2026-12-25): the end of a press let go of off the card was never heard, so the next click counted as a swipe from its start.
   it('forgets a press that ends off the card, and a stale one for a new one', () => {
     const { q, open, title, d, card } = lifted(), name = d.entries[1]!.name, button = q('.mn-card-open');
@@ -334,6 +369,28 @@ describe('a lifted card', () => {
     expect(title()).toBe(d.entries[2]!.name);
     q('.mn-card-open').click(); // by the keyboard, straight after
     expect(open).toHaveBeenCalledTimes(1);
+  });
+
+  // Bug (final review, 2026-12-26): a row out of view always went to the top of the drawer.
+  it('scrolls its row just into view, by the way it is out of it, and not at all when it is in it', () => {
+    const t = lifted(0), grid = t.q('.mn-grid'), went = vi.fn();
+    const at = (n: number) => 100 * t.cards().indexOf(t.cards()[n]!);
+    vi.spyOn(HTMLElement.prototype, 'offsetTop', 'get').mockImplementation(function (this: HTMLElement) { return 100 * t.cards().indexOf(this as HTMLButtonElement); });
+    vi.spyOn(HTMLElement.prototype, 'offsetHeight', 'get').mockImplementation(function (this: HTMLElement) { return this === t.card ? 150 : 90; });
+    vi.spyOn(grid, 'clientHeight', 'get').mockReturnValue(450); // 300 of it above the lifted card
+    grid.scrollTo = went as never;
+    grid.scrollTop = 0;
+    t.v.lift(1);
+    expect(went).not.toHaveBeenCalled();
+    t.v.lift(3);
+    const { top } = went.mock.calls[0]![0] as { top: number };
+    expect(top + 300 - (at(3) + 90)).toBeGreaterThanOrEqual(0); // its foot is in view
+    expect(top + 300 - (at(3) + 90)).toBeLessThan(20); // and only just
+    grid.scrollTop = 250;
+    t.v.lift(1);
+    const back = went.mock.calls[1]![0] as { top: number };
+    expect(at(1) - back.top).toBeGreaterThanOrEqual(0);
+    expect(at(1) - back.top).toBeLessThan(20);
   });
 
   it('goes by its buttons, and is put back, which lets go of the plate', () => {

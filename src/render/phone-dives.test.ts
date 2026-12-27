@@ -37,7 +37,7 @@ vi.mock('./world3d/room', async (real) => {
     close() { this.closed = true; this.ready = this.warm = false; machine.up.delete(this); }
     draw() { this.used = performance.now(); if (this.way && machine.ways.at(-1) !== this.id) machine.ways.push(this.id); }
     shows() { return true; }
-    enter() {} sounds() {} point() {} cheer() {} drawBelow() {} belowFrom() { return 1; } ahead() { return false; }
+    enter() {} sounds() {} point() {} cheer() {} drawBelow() {} async prepareBelow() {} belowFrom() { return 1; } ahead() { return false; }
   }
   return { ...(await real<object>()), Room: SlowRoom };
 });

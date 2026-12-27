@@ -317,6 +317,27 @@ describe('a wheel given other drawers', () => {
     settle();
     expect(onRest.mock.calls).toEqual([[0]]);
   });
+  // Bug (final review, 2026-12-26): a dot or a seal that changed took the wheel out of the hand, or a spin back to where it began.
+  it('goes on under the finger and in a spin when only dots and seals change', () => {
+    const { w, el, onRest } = wheel(), fresh = many.map((d, i) => ({ ...d, sealed: i === 11, unread: i === 12 }));
+    point(el, 'pointerdown', 0);
+    clock += 16;
+    point(el, 'pointermove', -148);
+    w.update(fresh);
+    expect(says(el)).toContain('Drawer 12');
+    expect(cell(el, 'Drawer 12')!.classList.contains('is-sealed')).toBe(true);
+    expect(cell(el, 'Drawer 13')!.querySelector('.mn-wheel-new')).not.toBeNull();
+    clock += 16;
+    point(el, 'pointermove', -296);
+    expect(says(el)).toBe('Drawer 13');
+    point(el, 'pointerup', -296);
+    frame();
+    w.update(many);
+    settle();
+    expect(onRest).toHaveBeenCalledOnce();
+    expect(onRest.mock.calls[0]![0]).toBeGreaterThan(12); // where the flick was going
+    expect(() => w.update(many.slice(1))).toThrow('other drawers');
+  });
   it('can be given them as it comes to rest', () => {
     const { w, el } = wheel({ onRest: () => w.reset(many.slice(0, 3), 2) });
     press(el, 'ArrowRight');
