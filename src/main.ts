@@ -175,9 +175,18 @@ async function boot() {
   // pictures for a week or until the game's next version (which may be lighter), then another try. Debug: ?world=2d keeps the old drawn world, ?world=3d brings the dive viewer.
   const stillUntil = store.record('world.still', { decode: (json) => ({ game: '', ...sameShape({ until: 0 }).decode(json) }) });
   const worldParam = DEBUG ? new URLSearchParams(location.search).get('world') : null;
-  let world: { day: number; mode: StackMode; dive: Dive } | undefined;
+  let world: { day: number; mode: StackMode; worker: string; dive: Dive } | undefined;
+  // debug: a room in a worker of its own (docs/performance.md)
+  const apart = DEBUG ? (await import('./debug/apart')).apart : undefined;
+  // Debug deep link: ?worker=kernel (or off) sets that, and saves it, like the menu does.
+  const workerParam = DEBUG ? new URLSearchParams(location.search).get('worker') : null;
+  if (workerParam !== null) {
+    enforce(workerParam === 'off' || workerParam === 'kernel', `?worker=${workerParam}: expected off or kernel`);
+    settings.set({ worker: workerParam });
+  }
   const showWorld = (mode: StackMode, day: number) => {
-    if ((world?.day === day && world.mode === mode) || worldParam !== null) return;
+    const { worker } = settings.get();
+    if ((world?.day === day && world.mode === mode && world.worker === worker) || worldParam !== null) return;
     world?.dive.dispose();
     world = undefined;
     scene.backdrop = undefined;
@@ -186,7 +195,9 @@ async function boot() {
     world = {
       day,
       mode,
+      worker,
       dive: mountWorld(scene, mode, day, {
+        ...(apart ? { apart } : {}),
         stillOnly: saved.kind === 'ok' && saved.value.until > day && saved.value.game === VERSION,
         onSlow: () => stillUntil.write({ until: day + STILL_DAYS, game: VERSION }),
       }),

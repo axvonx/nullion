@@ -42,7 +42,7 @@ for (const r of Object.values(ROOMS)) for (const p of r.parts) uses.set(p, (uses
 const kept = new Map<string, Promise<string>>();
 
 async function get(name: string): Promise<string> {
-  const r = await fetch(BASE + name);
+  const r = await fetch(new URL(BASE + name, document.baseURI)); // (in a worker: the address of the game's page, not of the worker's file)
   if (!r.ok) throw new Error(`world: ${name}: ${r.status}`);
   return progress.read(name, r);
 }
@@ -74,8 +74,11 @@ async function fetchRoom(id: LayerId): Promise<void> {
 /** Where a frame starts out: the page's markup, no scripts running yet. */
 const SHELL = `${BASE}${manifest.shell}?game`; // ?game: it draws only when asked
 
-/** Pieces of code as one script of the frame's. */
-function run(id: LayerId, win: Window, code: string[], module: boolean): Promise<void> {
+/** Runs pieces of code as one script where a room's page is. */
+export type Run = (id: LayerId, win: Window, code: string[], module: boolean) => Promise<void>;
+
+/** As a script of the frame's. */
+const inFrame: Run = (id, win, code, module) => {
   return new Promise((ok, no) => {
     const url = URL.createObjectURL(new Blob(code, { type: 'text/javascript' }));
     const s = win.document.createElement('script');
@@ -88,7 +91,7 @@ function run(id: LayerId, win: Window, code: string[], module: boolean): Promise
     s.onerror = () => no(new Error(`world: ${id}: its code did not run`));
     win.document.head.append(s);
   });
-}
+};
 
 /** The page has its turn, and what follows waits until nobody would feel it (room.ts, `SP_REST`). */
 const PAUSE = '\n;await new Promise((k) => setTimeout(k, 0)).then(window.SP_REST);\n';
@@ -108,7 +111,7 @@ export function moduleOf(parts: readonly string[]): string[] {
 }
 
 /** Put the room's code into its frame, piece after piece as it was built. */
-async function build(id: LayerId, win: Window): Promise<void> {
+async function build(run: Run, id: LayerId, win: Window): Promise<void> {
   const r = ROOMS[id];
   enforce(r, `world: no packed room ${id}`);
   const [lib, ...parts] = await Promise.all([text(manifest.lib), ...r.parts.map(text)]);
@@ -117,9 +120,11 @@ async function build(id: LayerId, win: Window): Promise<void> {
   await run(id, win, moduleOf(parts), true);
 }
 
-async function ways(id: LayerId, win: Window): Promise<void> {
+async function ways(run: Run, id: LayerId, win: Window): Promise<void> {
   const own = ROOMS[id]?.way;
   await run(id, win, [await text(manifest.ways), '\n', own ? await text(own) : ''], false);
 }
 
-export const PACKED: RoomSource = { page: () => SHELL, fetch: fetchRoom, build, ways };
+/** The packed rooms, their code run by `run`. */
+export const packedBy = (run: Run): RoomSource => ({ page: () => SHELL, fetch: fetchRoom, build: (id, win) => build(run, id, win), ways: (id, win) => ways(run, id, win) });
+export const PACKED: RoomSource = packedBy(inFrame);

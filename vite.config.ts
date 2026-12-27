@@ -194,6 +194,7 @@ export default defineConfig({
   base: './',
   // The version lives in package.json only, the bank's in git; src/version.ts is where the code reads them.
   define: { __APP_VERSION__: JSON.stringify(pkg.version), __BANK_VERSION__: JSON.stringify(bankVersion()), __WORLD_SIZES__: JSON.stringify(worldSizes()) },
+  worker: { format: 'es' },
   plugins: [manualFiles(), writingFiles(), siteText(), workshop(), gameFiles()],
   // Worktrees under .claude/worktrees are whole checkouts: without this, every test runs once per worktree (and the
   // pipeline's obvious-list check, which wants exactly one verdict, fails).

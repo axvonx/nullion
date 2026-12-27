@@ -58,7 +58,7 @@ export interface Nudge {
   room?: LayerId;
 }
 export const STILL: Nudge = { x: 0, y: 0, z: 0 };
-const poseKey = (n: Nudge) => `${n.x.toFixed(3)}:${n.y.toFixed(3)}:${n.z.toFixed(3)}:${(n.pitch ?? 0).toFixed(4)}:${(n.sink ?? 0).toFixed(4)}`;
+export const poseKey = (n: Nudge) => `${n.x.toFixed(3)}:${n.y.toFixed(3)}:${n.z.toFixed(3)}:${(n.pitch ?? 0).toFixed(4)}:${(n.sink ?? 0).toFixed(4)}`;
 /** What a room's props should be acting out (props3t-react.js); `done`: it happened before anyone looked. */
 export type RoomWant = { [K in RoomReaction]?: boolean } & { done?: boolean };
 export interface Way { name: string; t: number }
@@ -135,6 +135,10 @@ export interface Seen { key: string; critter: boolean; x: number; y: number; w: 
 
 export interface RoomHooks {
   source: RoomSource;
+  /** The page its code runs in, where there is one already (a worker, apart-host.ts); none: a hidden frame of its own. */
+  page?: RoomWindow;
+  /** `pic` has just been drawn again. */
+  drawn?(): void;
   /** Another clock for its frame (debug: slow motion). */
   onWindow?(win: Window): void;
   /** Plays what its critters and props do. */
@@ -267,6 +271,17 @@ export class Room {
     return Promise.race([this.stand(size), this.shut]);
   }
 
+  /** Open its hidden frame. */
+  private async frame(source: RoomSource): Promise<RoomWindow> {
+    this.el.src = source.page(this.id);
+    await new Promise<void>((ok) => {
+      this.el.addEventListener('load', () => ok(), { once: true });
+      document.body.append(this.el);
+    });
+    enforce(this.el.contentWindow, `world: no window for ${this.id}`);
+    return this.el.contentWindow as RoomWindow;
+  }
+
   private async stand(size: () => { w: number; h: number }): Promise<void> {
     const { source } = this.hooks;
     let resting = 0;
@@ -281,13 +296,7 @@ export class Room {
     await source.fetch(this.id);
     await quiet();
     if (this.closed) return;
-    this.el.src = source.page(this.id);
-    await new Promise<void>((ok) => {
-      this.el.addEventListener('load', () => ok(), { once: true });
-      document.body.append(this.el);
-    });
-    enforce(this.el.contentWindow, `world: no window for ${this.id}`);
-    const win = (this.win = this.el.contentWindow as RoomWindow);
+    const win = (this.win = this.hooks.page ?? (await this.frame(source)));
     this.watch(win);
     this.hooks.onWindow?.(win);
     win.SP_REST = quiet;
@@ -585,6 +594,17 @@ export class Room {
     this.begun = { job, top, pose, way, ms: clock() - t0, w, h, hole: this.win!.SP_HOLE, into: this.pic };
   }
 
+  /** What the picture is of: the camera's pose (`poseKey`), and whether on a way down. */
+  get shownAs(): { pose: string; way: boolean } {
+    return { pose: this.picPose, way: this.picWay };
+  }
+
+  /** Take the picture under way if it is there, without waiting for the next frame to ask; whether one is still to come. */
+  collect(w: number, h: number): boolean {
+    if (this.begun?.job.ready()) this.settle(w, h);
+    return this.begun !== undefined;
+  }
+
   point(at: { key: string; logged: boolean } | undefined) {
     this.pointed = at;
   }
@@ -676,6 +696,7 @@ export class Room {
       if (e.px && e.ev !== 'leave') out.push({ key: e.k, critter: true, x: (e.px.x - e.px.w / 2) * k, y: (e.px.y - e.px.h) * k - top, w: e.px.w * k, h: e.px.h * k });
     }
     this.seen = out.filter((s) => s.y < h && s.x < w && s.x + s.w > 0 && s.y + s.h > 0);
+    this.hooks.drawn?.();
   }
 
   /** From which row on there is a floor picture for a view `w` x `h`; none: undefined. */
@@ -698,6 +719,9 @@ export class Room {
     this.now(w, h, n, top, this.below.pic);
   }
 }
+
+/** What the world asks of a room, wherever its code runs: `Room` itself, or `ApartRoom` for one in a worker. */
+export type Living = Pick<Room, Exclude<keyof Room, 'collect' | 'shownAs' | 'win'>>;
 
 /** A room's whole height as one still picture: under the living one, and in its place until it is there. */
 export class StillRoom {

@@ -130,6 +130,15 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
 
   const world: Entry[] = [
     {
+      id: 'world.worker',
+      group: 'World',
+      label: '3D rooms in workers',
+      kind: 'select',
+      keywords: 'worker thread lag stutter performance kernel',
+      options: { off: 'Off', kernel: 'Kernel' },
+      ...setting('worker'),
+    } as Entry,
+    {
       id: 'world.depth',
       group: 'World',
       label: 'Depth (frames)',

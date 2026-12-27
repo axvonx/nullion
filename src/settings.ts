@@ -14,9 +14,11 @@ export interface Settings {
   /** Outside answers (prototype): a guess the bank rejects is looked up on Wikipedia and, if it checks out, scores
    *  this tier. 'off' in production. Days played with it on are never saved. */
   outsideTier: 'off' | 'off-by-one' | 'race' | 'heisenbug';
+  /** Which 3D rooms run in workers of their own (docs/performance.md): an experiment, one room so far. */
+  worker: 'off' | 'kernel';
 }
 
-export const DEFAULT_SETTINGS: Settings = { mode: 'play', date: '', timer: true, unlimited: false, answerSet: 'bank', outsideTier: 'off' };
+export const DEFAULT_SETTINGS: Settings = { mode: 'play', date: '', timer: true, unlimited: false, answerSet: 'bank', outsideTier: 'off', worker: 'off' };
 
 const SETTINGS_CODEC: Codec<Settings> = {
   decode(json) {
@@ -27,9 +29,10 @@ const SETTINGS_CODEC: Codec<Settings> = {
       typeof o.timer === 'boolean' &&
       typeof o.unlimited === 'boolean' &&
       typeof o.answerSet === 'string' && // a set that no longer exists is reset loudly by main.ts
-      ['off', 'off-by-one', 'race', 'heisenbug'].includes(o.outsideTier);
+      ['off', 'off-by-one', 'race', 'heisenbug'].includes(o.outsideTier) &&
+      [undefined, 'off', 'kernel'].includes(o.worker); // settings saved before 2026-12-27 don't have it
     if (!ok) throw new InvalidRecord('debug settings are not the expected shape');
-    return { mode: o.mode, date: o.date, timer: o.timer, unlimited: o.unlimited, answerSet: o.answerSet, outsideTier: o.outsideTier };
+    return { mode: o.mode, date: o.date, timer: o.timer, unlimited: o.unlimited, answerSet: o.answerSet, outsideTier: o.outsideTier, worker: o.worker ?? 'off' };
   },
 };
 

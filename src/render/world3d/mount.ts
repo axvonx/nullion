@@ -4,7 +4,7 @@ import { sound } from '../../audio/sound';
 import { loading } from '../../loading/screen';
 import type { Scene } from '../scene';
 import { crossingInto } from './crossings';
-import { Dive } from './dive';
+import { Dive, type DiveOptions } from './dive';
 import { PACKED, type RoomSource } from './files';
 
 /** A long step of building a room waits for a pause in the typing, but not forever. */
@@ -21,6 +21,7 @@ export function canDraw3d(): boolean {
 export interface MountOptions {
   source?: RoomSource;
   onWindow?(win: Window): void;
+  apart?: DiveOptions['apart'];
   /** Stills only, whatever the machine can do. */
   stillOnly?: boolean;
   /** The machine could not carry the rooms. */
@@ -41,6 +42,7 @@ export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountO
     day,
     source: o.source ?? PACKED,
     ...(o.onWindow ? { onWindow: o.onWindow } : {}),
+    ...(o.apart ? { apart: o.apart } : {}),
     quiet,
     loading: () => loading.underWay,
     acts: { want: (keys) => sound.wantActs(keys), play: (key, at) => sound.playAct(key, at), level: (gain) => sound.levelActs(gain), hush: () => sound.hushActs() },

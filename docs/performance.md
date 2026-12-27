@@ -24,15 +24,29 @@ in two rounds of two dives (0.42.2-alpha).
 - **The old 2D world** no longer works out its next layer under the 3D one.
 - **Shader logs** are asked for in the workshop only: asking makes the page wait.
 
-## The cure, tried but not built: rooms in workers
+## The cure: rooms in workers (an experiment, one room, debug builds only)
 
-All 34 rooms stand and draw in a worker, their code unchanged, with a small stand-in for the page's DOM (`scripts/perf/worker-room.js`). The page kept 60 frames a second
-while Kernel was built in one go in half a second. (With four browsers at once some pages missed frames; so did the processor.) What is left to do:
+Kernel can stand in a worker of its own: `?worker=kernel` (`?worker=off` ends it), or World → "3D rooms in workers" in the inspector, whose status line then says
+"kernel in a worker". The setting is saved. A production build has none of it.
 
-- `Room` (`room.ts`) reads its window directly (`SP_PLAYER`, `P3.boxes`, `P3FX`, `P3R`); that becomes messages, and each picture brings what `look` reads with it.
-- One worker for all rooms or one each; how many contexts and how much memory a phone gives them.
-- Where there is no WebGL in a worker (older Safari; which versions is not checked), the iframe stays as the fallback.
-- The steps, the waiting for quiet and `WAITED_FOR_MS` can then go.
+**How.** The worker runs the very `Room` a frame runs, so there is one room code. `ApartRoom` (`apart.ts`) is its face on the game's side: what `Dive` asks goes over as
+messages, and each picture comes back with all that belongs to it (its row, its pose, who stands where). `apart-host.ts` is the worker's side, `apart-page.ts` the
+stand-in for the page the workshop's code expects, `apart-worker.ts` puts them together, `src/debug/apart.ts` decides which rooms. While the worker is busy, only the newest view waits.
+
+**What it gives** (M4, every thread of the page slowed about four times, phone size; Kernel built ten times each way beside a standing Userspace, `build.mjs`, 2026-12-27):
+
+| | in a frame | in a worker |
+|---|---|---|
+| Frames over 50 ms | 22 of 1,544 | 0 of 1,237 |
+| Longest frame | 150 ms | 17 ms |
+| Kernel ready after | 2.6 to 3.3 s | 1.9 to 2.2 s |
+
+Kernel's pictures come as often as before in the fall into it, and look the same: they differ from the frame's by no more than two frames' do from each other (`apart.mjs`).
+
+**Not known:** a real phone; what a worker a room costs in memory; Safari and Firefox. **Left out:** the dive viewer (`?world=3d`) keeps every room in a frame, as its slow motion can't
+reach a worker. A floor asked for in the middle of a fall comes a moment late, and the still picture's is shown until then.
+
+**If it becomes the way for every room:** the frame stays for browsers without 3D graphics in workers; the steps, the waiting for quiet and `WAITED_FOR_MS` serve only that then.
 
 ## Measuring
 
@@ -41,6 +55,9 @@ Frame counts alone hide the worst of it: the page can run at 60 while the world'
 - `node scripts/perf/play.mjs <label> --cpu 4 --hogs 8`: plays real answers. One round proves nothing: alternate the versions, at least twice.
 - `node scripts/perf/work.mjs <port> <from> <to>`: processor time a picture on the page's thread and on Chrome's graphics thread. Slowing the page (`--cpu`) does not slow the latter.
 - `node scripts/perf/same.mjs <rooms>`: grouped against not, pixel by pixel. Run it after any change to the kit.
+- `node scripts/perf/build.mjs <off|kernel>`: one room built again and again; `node scripts/perf/apart.mjs`: its picture in a worker against a frame's.
+- **Chrome's own slowdown (`--cpu`) reaches the page's thread only.** Beside it a worker runs at full speed, which flatters it by that factor. To compare the two use `--slow` (`slow.py`), which
+  slows every thread of the page alike; 2.5 came to about four times slower on the M4.
 - Serve `dist-debug` on port 5310 first (`npx vite preview --outDir dist-debug --port 5310`).
 - **Not a stand-in for a phone:** `taskpolicy -c background`. macOS then holds timers back, frames come every 100 ms and no thread is busy.
 

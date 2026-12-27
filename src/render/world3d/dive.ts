@@ -12,7 +12,7 @@ import type { Framing } from './files';
 import type { Drawing } from '../../loading/drawing';
 export { pictureFor, type Picture } from './picture';
 import { PIC_H, pictureFor, type Picture } from './picture';
-import { Room, STAGE_KEY, STILL, StillRoom, type Nudge, type RoomHooks, type RoomWant } from './room';
+import { Room, STAGE_KEY, STILL, StillRoom, type Living, type Nudge, type RoomHooks, type RoomWant } from './room';
 
 /**
  * A stack's world in 3D: one room per layer, and the camera going down through them (owner, 2026-12-24; Endless too, 2026-12-25).
@@ -175,7 +175,7 @@ const nextFrame = () =>
 /** One layer's place in the stack: its still picture, and its living room when it stands. */
 class Place {
   readonly still: StillRoom;
-  live: Room | undefined;
+  live: Living | undefined;
   /** The loading screen's drawing of it, while the player who skipped watches it get finished. */
   sketch: Drawing | undefined;
 
@@ -184,7 +184,7 @@ class Place {
   }
 
   /** The room, if it can be drawn. */
-  get room(): Room | undefined {
+  get room(): Living | undefined {
     return this.live?.ready && !this.live.failed ? this.live : undefined;
   }
 
@@ -250,6 +250,8 @@ export interface DiveOptions extends RoomHooks {
   touch?: boolean;
   /** The loading screen has not let the player in yet. */
   loading?(): boolean;
+  /** Makes the rooms that are to stand somewhere else than in a frame (debug: in a worker, apart.ts); undefined: a room in a frame. */
+  apart?(id: LayerId, day: number, framing: Framing, hooks: RoomHooks): Living | undefined;
   /** The rooms were given up on this machine, and why. */
   onGiveUp(why: string, slow: boolean): void;
 }
@@ -318,7 +320,7 @@ export class Dive implements Backdrop {
   }
 
   /** Rooms that stand now. */
-  get rooms(): Map<LayerId, Room> {
+  get rooms(): Map<LayerId, Living> {
     return new Map([...this.places.values()].flatMap((p) => (p.room ? [[p.id, p.room] as const] : [])));
   }
 
@@ -381,7 +383,8 @@ export class Dive implements Backdrop {
     if (this.off) return `stills: ${this.why}`;
     const ready = [...this.places.values()].filter((p) => p.live?.warm).length;
     const lost = this.lost ? `, ${this.lost} lost` : '';
-    return `rooms ${ready}/${this.keep}${lost}`;
+    const apart = [...this.places.values()].filter((p) => p.live && 'apart' in p.live).map((p) => `, ${p.id} in a worker`);
+    return `rooms ${ready}/${this.keep}${lost}${apart.join('')}`;
   }
 
   /** Which rooms should stand, the most needed first. */
@@ -428,7 +431,7 @@ export class Dive implements Backdrop {
   }
 
   /** The same floor of a room that has just been built: a long dive leaves it again without a rest in it. */
-  private async floorOf(room: Room) {
+  private async floorOf(room: Living) {
     if (!room.warm || room.id === this.stack.at(-1)!.id) return;
     await room.prepareBelow(this.wide, this.high, this.under(), poseOf(room.id, 1));
   }
@@ -468,7 +471,8 @@ export class Dive implements Backdrop {
     }
     if (!next) return this.sendFor(want);
     const p = this.place(this.stack.findIndex((l) => l.id === next));
-    const room = (p.live = new Room(next, this.opts.day, this.framing, { ...this.opts, quiet: () => this.quiet(), turn: () => (this.waitedFor ? WAITED_FOR_MS : undefined) }));
+    const hooks: RoomHooks = { ...this.opts, quiet: () => this.quiet(), turn: () => (this.waitedFor ? WAITED_FOR_MS : undefined) };
+    const room = (p.live = this.opts.apart?.(next, this.opts.day, this.framing, hooks) ?? new Room(next, this.opts.day, this.framing, hooks));
     room.framed = this.view / this.high;
     this.busy = true;
     room.open(() => ({ w: this.wide, h: this.high }))
@@ -774,7 +778,7 @@ export class Dive implements Backdrop {
   }
 
   /** The room in view, while nothing is falling. */
-  private get facing(): Room | undefined {
+  private get facing(): Living | undefined {
     return this.at < 0 || this.at % 1 > 0.5 ? undefined : this.places.get(this.stack[Math.floor(this.at)]!.id)?.room;
   }
 
