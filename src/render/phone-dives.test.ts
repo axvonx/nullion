@@ -197,6 +197,7 @@ describe('behind the loading screen', () => {
 
 describe('a long dive on a phone', () => {
   it.each(Object.keys(SCREENS) as (keyof typeof SCREENS)[])('plays the way into every room it passes, on %s, a quick answer on the first prompt included', async (screen) => {
+    machine.turns = null; // built as the game builds them
     for (const [mode, from, tier] of [['daily', 0, 'bitflip'], ['daily', 2, 'bitflip'], ['daily', 5, 'race'], ['endless', 0, 'bitflip'], ['endless', 2149, 'heisenbug']] as const) {
       machine.ways = [];
       heard = [];
@@ -236,10 +237,25 @@ describe('a long dive on a phone', () => {
     expect(r.took).toBeLessThan(whole.took + 1000 + idle / 2); // the question's short turns get half as much done, or more
   }, 30_000);
 
-  it('waits for a room only so long, then falls on: the round always goes on', async () => {
+  // [a room, answered after, a picture, the loading screen was seen out]: each lost every way down at 8 s (until 0.40.1)
+  it.each([
+    [5500, 5000, 40, false], [6500, 9000, 40, false], [5500, 1000, 40, false], [6500, 1000, 40, false], [6500, 3000, 40, false],
+    [5500, 1000, 40, true], [6500, 1000, 40, true], [6500, 3000, 40, true],
+    [4500, 3000, 80, false], [5500, 5000, 80, false], [6500, 9000, 80, false], [4000, 1000, 80, false], [5500, 1000, 80, false], [5500, 9000, 80, false], [6500, 3000, 80, false],
+    [6500, 9000, 80, true], [5500, 1000, 80, true], [6500, 1000, 80, true], [6500, 3000, 80, true],
+  ])('waits long enough for slower rooms: %i ms each, answered after %i ms, pictures of %i ms, loading screen seen out: %s', async (ms, idle, own, loaded) => {
+    machine.turns = null;
+    const r = await dive({ mode: 'daily', from: 0, tier: 'bitflip', ms, idle, own, loaded });
+    expect(r.landed).toBe(true);
+    expect(machine.ways).toEqual(r.passed);
+  }, 30_000);
+
+  it('waits for a room only so long, 14 s, then falls on: the round always goes on', async () => {
     const r = await dive({ mode: 'daily', from: 2, tier: 'bitflip', ms: 60_000, idle: 1000 });
     expect(r.landed).toBe(true);
     expect(machine.ways).toEqual([]);
+    expect(ROOM_WAIT_MS).toBe(14_000); // the owner's, 2026-12-26
+    expect(r.took).toBeGreaterThan(ROOM_WAIT_MS);
     expect(r.took).toBeLessThan(ROOM_WAIT_MS + 4000);
   });
 

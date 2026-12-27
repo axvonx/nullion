@@ -54,8 +54,11 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
   whatever did not stand when the dive set off was passed by the usual fall: after a quick answer, everything. Now `Dive.plan` goes only as far as the rooms stand; the
   cursor rests at the top of the last one, rooms left behind are let go, the next is built although the reaction goes on (`waiting`), and the dive goes on, each stretch a passage with sounds of its own
   (`Scene.setOff`). While it waits it is the wait that counts, not the frame: the room is built in steps of up to 300 ms (`WAITED_FOR_MS`, `SP_TURN`) without waiting for frames, and the one it rests in
-  is drawn less often on a machine that needs the time (`WAITED_SHARE`). It waits at most `ROOM_WAIT_MS` (8 s) for a room, then takes the usual falls for what is left. A dive into the next layer alone never waits, nor does one while nothing may be built (the intro) or
-  where there are only stills. `phone-dives.test.ts` plays it on phones and tablets with rooms that take 4 s each; how long a real phone takes is not measured.
+  is drawn less often on a machine that needs the time (`WAITED_SHARE`). It waits at most `ROOM_WAIT_MS` for a room, 14 s (owner, 2026-12-26: "up to 14 I'd say"; 8 s until 0.40.1), then takes the usual falls for what is left. A dive into the next layer alone never waits, nor does one while nothing may be built (the intro) or
+  where there are only stills. `phone-dives.test.ts` plays it on phones and tablets with rooms that take 4 s each, and slower ones; how long a real phone takes is not measured.
+- **Short building turns can make a waiting dive stand longer** than building rooms whole did: less is ready when the answer comes, and the dive waits for the rest. The owner accepts it for
+  very long early dives on slow phones (2026-12-26). In the test's model of a slow phone, with rooms of 4 s, a Bit Flip as the first answer took 23.5 s in place of 23.1 when given at once,
+  18.7 in place of 13.5 after 9 s, and 15.5 in place of 7.6 after 15 s. The falls themselves are as long as ever.
 - `dive.test.ts` pins the ways and their lengths. A camera that only follows the cursor (scrolling, the debug menu) still takes a one-off only into the room it is going to.
 - **One clock** (`Dive.plan`): when the cursor sets off, the camera works out its whole way and how long it takes; the cursor's
   depth, each layer's crossing sound, the landing and the reveal all follow it, so the reveal never opens before the room is

@@ -20,7 +20,7 @@ Every layer a dive passes plays its own way down, at your word (2026-12-26). To 
 
 - **The time in the rooms between** is what a dive into the next room gives them, about 0.2 s. Long enough, or should they linger?
 - **How long the longest are:** 10 s in the daily, 20 to 25 s for a Bit Flip in the deep of Endless. There is no way to skip one.
-- **On your phone** (since 0.39.1-alpha): a dive waits up to 8 seconds in a layer for the next room. If it still falls past layers, open /debug/, tap the ladybug, and send the first line: it says how many rooms stand and how many the phone took away.
+- **On your phone** (since 0.39.1-alpha): a dive waits in a layer for the next room, up to 8 seconds, and up to 14 from the next version on. If it still falls past layers, open /debug/, tap the ladybug, and send the first line: it says how many rooms stand and how many the phone took away.
 
 ## The Audio Driver (settled 2026-12-26, playing your track)
 
