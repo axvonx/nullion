@@ -393,6 +393,36 @@ describe('building beside the game', () => {
     }
   });
 
+  it('waits for no frame while the player waits for a room: a dive that stands still, or the loading screen', async () => {
+    let loading = false;
+    const d = new Dive({ mode: 'daily', day: 1, goal: () => 0, source: PACKED, quiet: async () => {}, stillOnly: true, loading: () => loading, onGiveUp: () => {} });
+    const inside = d as unknown as { quiet(): Promise<void>; waiting: boolean };
+    let clock = 60_000;
+    let frames = 0;
+    const now = vi.spyOn(performance, 'now').mockImplementation(() => clock);
+    vi.stubGlobal('requestAnimationFrame', (f: () => void) => (frames++, queueMicrotask(f), 1));
+    /** Frames waited for in 100 steps of 20 ms. */
+    const waited = async () => {
+      frames = 0;
+      for (let n = 0; n < 100; n++) {
+        await inside.quiet();
+        clock += 20;
+      }
+      return frames;
+    };
+    try {
+      expect(await waited()).toBeGreaterThan(90);
+      inside.waiting = true;
+      expect(await waited()).toBe(0);
+      inside.waiting = false;
+      loading = true;
+      expect(await waited()).toBe(0);
+    } finally {
+      vi.unstubAllGlobals();
+      now.mockRestore();
+    }
+  });
+
   /** A room with a made-up picture: begun, ready after `later` looks, finished. */
   function room(log: string[], later = 2) {
     const r = new Room('application', 1, 'phone', { source: PACKED, quiet: async () => void log.push('rest') }) as unknown as {
@@ -437,9 +467,9 @@ describe('building beside the game', () => {
 
 describe('a room that is being built', () => {
   /** A room whose page never says it is ready, or does after `turns` turns of `SP_REST`. */
-  const stuck = (o: { quiet(): Promise<void>; onWindow(w: { SP_REST: () => Promise<void>; SP_BROKEN?: string }): void; build?(): Promise<void> }) => {
+  const stuck = (o: { quiet(): Promise<void>; onWindow(w: { SP_REST: () => Promise<void>; SP_BROKEN?: string; SP_TURN?: () => number | undefined }): void; build?(): Promise<void>; turn?(): number | undefined }) => {
     const source = { ...PACKED, page: () => 'about:blank', fetch: async () => {}, build: o.build ?? (async () => {}), ways: async () => {} };
-    const room = new Room('application', 1, 'phone', { source, quiet: o.quiet, onWindow: (w) => queueMicrotask(() => o.onWindow(w as never)) });
+    const room = new Room('application', 1, 'phone', { source, quiet: o.quiet, ...(o.turn ? { turn: o.turn } : {}), onWindow: (w) => queueMicrotask(() => o.onWindow(w as never)) });
     const el = (room as unknown as { el: HTMLElement }).el;
     Object.defineProperty(el, 'contentWindow', { value: { HTMLCanvasElement: class { getContext() {} }, performance } });
     const append = vi.spyOn(document.body, 'append').mockImplementation(() => el.dispatchEvent(new Event('load')));
@@ -447,6 +477,20 @@ describe('a room that is being built', () => {
   };
   const end = async (p: Promise<unknown>) => { let end = 'open'; p.then(() => (end = 'done'), (e: Error) => (end = e.message)); return () => end; };
 
+  it('is told how long a step may take each time, and its page asks', async () => {
+    let turn: number | undefined;
+    let page: { SP_TURN?: () => number | undefined } = {};
+    const { room, append } = stuck({ quiet: async () => {}, onWindow: (w) => (page = w), turn: () => turn });
+    void room.open(() => ({ w: 8, h: 8 }));
+    await new Promise((r) => setTimeout(r, 20));
+    expect(page.SP_TURN!()).toBeUndefined(); // the page's own few ms
+    turn = 300;
+    expect(page.SP_TURN!()).toBe(300);
+    room.close();
+    append.mockRestore();
+    const packed = rooms.rooms.application.parts.find((f) => f.startsWith('page.'))!;
+    expect(readFileSync(`public/world/${packed}`, 'utf8')).toContain('window.SP_TURN?.()');
+  });
   it('has a minute of its own: waiting while someone types does not count', async () => {
     vi.useFakeTimers();
     try {
