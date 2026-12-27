@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Endless: a new last screen. The rooms of the stack come out of the Landauer hole as rings, with “Goodbye, world!” painted on its turning disc; scroll down for the run, its answers lying in the rooms they were given in. The wall of replays, the bouncing props and the grey true endless button are gone. (minor)
+
 ## 0.40.1-alpha — 2026-12-26
 
 - Endless: a run that reaches the bottom ends there. Re-enter endless starts a new run instead of dropping you back at the black hole, and the run counts: its depth can be your best, and it joins the log of finished runs. (patch)

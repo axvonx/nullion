@@ -5,11 +5,14 @@ import { enforce } from '../core/enforce';
  * animates it (title-logo.ts); this module is the one place that knows the glyphs, so every other place the word (or
  * a short string in the same style) shows up reuses it: a crisp pixelated canvas for DOM (`wordmarkCanvas`) and a
  * layout plus `drawGlyph` for painting straight into a canvas, as the scene's "ONE IN A / NULLION" banner does.
- * Covers lowercase a b c d e i l m n o r s t u v x, capitals A-Z, digits 0-9 and '#', plus . : - ! ? /; any other character throws.
+ * Covers lowercase a b c d e i l m n o r s t u v w x y, capitals A-Z, digits 0-9 and '#', plus . , : - ! ? /; any other character throws.
+ * What hangs below the line (y and the comma) has two more rows.
  */
 
 export const CELL_W = 7;
 export const CELL_H = 9;
+/** The rows of a glyph that hangs below the line. */
+const CELL_H_LOW = 11;
 /** Blank font pixels between two letters. */
 export const GAP = 2;
 /** Width of a space, in font pixels. */
@@ -27,6 +30,43 @@ const BLEED_BOTTOM = 2;
 
 /** Uniform 7×9 monospace pixel glyphs ('#' = ink). */
 const BASE_GLYPHS: Record<string, readonly string[]> = {
+  y: [
+    '       ',
+    '       ',
+    '##   ##',
+    '##   ##',
+    '##   ##',
+    '##   ##',
+    '##   ##',
+    '##  ###',
+    ' ### ##',
+    '     ##',
+    ' ##### ',
+  ],
+  w: [
+    '       ',
+    '       ',
+    '##   ##',
+    '##   ##',
+    '## # ##',
+    '## # ##',
+    '## # ##',
+    '## # ##',
+    ' ## ## ',
+  ],
+  ',': [
+    '       ',
+    '       ',
+    '       ',
+    '       ',
+    '       ',
+    '       ',
+    '       ',
+    '  ###  ',
+    '  ###  ',
+    '   ##  ',
+    '  ##   ',
+  ],
   n: [
     '       ',
     '       ',
@@ -703,7 +743,7 @@ const BASE_GLYPHS: Record<string, readonly string[]> = {
 };
 
 export const GLYPHS: Record<string, readonly string[]> = BASE_GLYPHS;
-for (const [k, rows] of Object.entries(GLYPHS)) enforce(rows.length === CELL_H && rows.every((r) => r.length === CELL_W), `wordmark glyph ${k} is malformed`);
+for (const [k, rows] of Object.entries(GLYPHS)) enforce((rows.length === CELL_H || rows.length === CELL_H_LOW) && rows.every((r) => r.length === CELL_W), `wordmark glyph ${k} is malformed`);
 
 /** Draw one 7×9 glyph at pixel position (ox, oy) with a 1px black outline and optional shadow. */
 export function drawGlyph(
@@ -718,11 +758,11 @@ export function drawGlyph(
 ) {
   const px = Math.round(ox);
   const py = Math.round(oy);
-  const ink = (r: number, c: number) => r >= 0 && r < CELL_H && c >= 0 && c < CELL_W && glyph[r]![c] === '#';
+  const ink = (r: number, c: number) => r >= 0 && r < glyph.length && c >= 0 && c < CELL_W && glyph[r]![c] === '#';
 
   if (shadow) {
     ctx.fillStyle = shadow;
-    for (let r = 0; r < CELL_H; r++) {
+    for (let r = 0; r < glyph.length; r++) {
       for (let c = 0; c < CELL_W; c++) {
         if (ink(r, c)) ctx.fillRect(px + c + 2, py + r + 2, 1, 1);
       }
@@ -731,7 +771,7 @@ export function drawGlyph(
 
   if (outline !== 'none') {
     ctx.fillStyle = outline;
-    for (let r = -1; r <= CELL_H; r++) {
+    for (let r = -1; r <= glyph.length; r++) {
       for (let c = -1; c <= CELL_W; c++) {
         if (ink(r, c)) continue;
         let near = false;
@@ -749,7 +789,7 @@ export function drawGlyph(
     }
   }
 
-  for (let r = 0; r < CELL_H; r++) {
+  for (let r = 0; r < glyph.length; r++) {
     for (let c = 0; c < CELL_W; c++) {
       if (!ink(r, c)) continue;
       const topEdge = !ink(r - 1, c);
@@ -806,7 +846,7 @@ export function drawWord(ctx: CanvasRenderingContext2D, text: string, x: number,
 export function wordmarkCanvas(text: string, scale: number, look: WordLook = {}): HTMLCanvasElement {
   enforce(Number.isInteger(scale) && scale >= 1, `wordmark scale must be a whole number, got ${scale}`);
   const w = wordWidth(text) + BLEED_LEFT + BLEED_RIGHT;
-  const h = CELL_H + BLEED_TOP + BLEED_BOTTOM;
+  const h = Math.max(CELL_H, ...layoutWord(text).glyphs.map((g) => g.rows.length)) + BLEED_TOP + BLEED_BOTTOM;
   const c = document.createElement('canvas');
   c.width = w;
   c.height = h;

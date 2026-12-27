@@ -239,7 +239,7 @@ status: draft
 YOU’VE REACHED THE BOTTOM {sq} {frames} {sq} {layer}
 
 ## end-card.summary.bottom
-where: the summary line under the pixel title on the Endless bottom victory card
+where: the frames at the head of the run, further down on Endless's last screen
 when: the player reaches the bottom of Endless
 max: 40
 vars: {frames}
@@ -247,21 +247,21 @@ status: draft
 
 {frames}
 
-## end-card.true-endless.enter
-where: the grayed-out button on the Endless bottom victory card
-when: the player reaches the bottom of Endless before True Endless ships
+## end-card.ending.message
+where: painted on the black hole's disc on Endless's last screen, and nothing else beside it
+when: the player reaches the bottom of Endless
+max: 18
+status: owner
+
+Goodbye, world!
+
+## end-card.ending.new-best
+where: under the run's stack frames on Endless's last screen
+when: that run is the player's best
 max: 30
 status: draft
 
-Enter true endless ▾
-
-## end-card.true-endless.unavailable
-where: the notice shown when clicking the grayed-out Enter true endless button
-when: True Endless is not yet available
-max: 60
-status: draft
-
-Not available today.
+New best
 
 ## end-card.share.copy
 where: the share button, where the device can't share natively

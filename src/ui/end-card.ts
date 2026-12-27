@@ -2,6 +2,7 @@ import { BANK_LABEL, VERSION } from '../version';
 import { look, reducedMotion } from '../looks';
 import { text } from '../text';
 import { enforce } from '../core/enforce';
+import { clamp01 } from '../core/math';
 import { formatCountdown, msUntilNextDay, puzzleNumber } from '../core/day';
 import type { CategoryEntry } from '../core/match';
 import type { LayerId } from '../core/layers';
@@ -25,6 +26,7 @@ import { playOnHover, tierIcon, tierIconSmall } from './tier-icons';
 import { createLayerBadge, flyBadges, flyLabel, type BadgeFlight } from './layer-stack';
 import { sound } from '../audio/sound';
 import { wordmarkCanvas } from './wordmark';
+import { endingRooms } from './ending-rooms';
 import { toCss } from './ui-scale';
 
 /** How long the card takes to fold into its "show" bar (matches the CSS). */
@@ -68,6 +70,8 @@ const MANUAL_PHOTOS = 5;
 /** The end card's markup: it sits inside the console panel and replaces the prompt when the game is done. */
 export const END_CARD_HTML = `
         <div class="result" data-el="result" hidden>
+          <section class="end-top" data-el="endTop" tabindex="-1" hidden><h1 class="end-say" data-el="endSay"></h1><button type="button" class="end-more" data-el="endMore" aria-label="Scroll down to your run"><svg viewBox="0 0 10 10" aria-hidden="true"><path fill="#000" d="M0 1h3v1h1v1h2V2h1V1h3v4H9v1H8v1H7v1H6v1H4V8H3V7H2V6H1V5H0z"/><path fill="#ebe6d6" d="M1 2h1v1h1v1h1v1h2V4h1V3h1V2h1v2H8v1H7v1H6v1H4V6H3V5H2V4H1z"/></svg></button></section>
+          <div class="end-dim" data-el="endDim" hidden></div>
           <div class="eod-body" data-el="eodBody">
           <section class="eod-summary" aria-label="Your stack">
             <div class="wordmark" data-el="wordmark"><span class="wm-word" data-wm="nullion">nullion</span> <span class="wm-no" data-el="puzzleNo"></span></div>
@@ -77,7 +81,7 @@ export const END_CARD_HTML = `
           <div class="eod-h" data-el="backtraceHeading"></div>
           <div class="next-day" data-el="nextDay"></div>
           <ol class="record" data-el="record"></ol>
-          <div class="result-share"><button type="button" class="ui-key ui-key--primary share-big" data-el="copy"></button><div class="endless-best" data-el="endlessBest" hidden></div><button type="button" class="ui-key ui-key--endless true-endless-btn is-disabled" data-el="trueEndlessBtn" aria-disabled="true" hidden></button><div class="true-endless-note" data-el="trueEndlessNote" hidden></div><button type="button" class="ui-key ui-key--endless endless-go" data-el="endlessBtn" hidden></button><button type="button" class="ui-key ui-key--secondary endless-back" data-el="endlessBack" hidden></button></div>
+          <div class="result-share" data-el="share"><button type="button" class="ui-key ui-key--primary share-big" data-el="copy"></button><div class="endless-best" data-el="endlessBest" hidden></div><button type="button" class="ui-key ui-key--endless endless-go" data-el="endlessBtn" hidden></button><button type="button" class="ui-key ui-key--secondary endless-back" data-el="endlessBack" hidden></button></div>
           <div class="stats" data-el="stats" hidden></div>
           <div class="result-manual"><button type="button" class="fm-end" data-el="manualEndBtn"><span class="fm-end-top"><span class="fm-end-book" data-el="manualEndBook"><span class="hud-book-badge" data-el="manualEndBadge" hidden></span></span><span class="fm-end-text"><strong data-el="manualEndTitle">Field Manual</strong><span class="fm-end-sub" data-el="manualEndSub"></span></span></span><span class="fm-end-photos" data-el="manualEndPhotos" hidden></span></button></div>
           <div class="result-links" data-el="resultLinks"></div>
@@ -215,8 +219,11 @@ const CARD_ELS = [
   'record',
   'resultLinks',
   'stats',
-  'trueEndlessBtn',
-  'trueEndlessNote',
+  'endTop',
+  'endSay',
+  'endMore',
+  'endDim',
+  'share',
   'wordmark',
 ] as const;
 
@@ -340,6 +347,35 @@ export class EndCard {
     this.els.copy.textContent = shareLabel();
   }
 
+  /**
+   * The card of a run that reached the bottom is a screen of its own over the finale's last picture (render/ending/): the
+   * words by themselves, and the run further down, over the picture dimmed. Share and the ways on come first there.
+   */
+  private setEnding(on: boolean) {
+    const c = this.els.result.closest<HTMLElement>('.console'), { endTop, endDim, endMore, share } = this.els;
+    if (!c) return enforce(!on, 'end card: the last screen is the console, and there is none'); // the card on its own, in tests
+    c.classList.toggle('is-ending', on);
+    c.scrollTop = 0;
+    endTop.hidden = endDim.hidden = !on;
+    if (on) this.els.backtraceHeading.before(share);
+    else this.els.record.after(share);
+    this.els.endSay.textContent = on ? text('end-card.ending.message') : '';
+    const scrolled = () => {
+      const u = clamp01(c.scrollTop / (Math.max(1, c.clientHeight) * 0.75));
+      endDim.style.opacity = String(u * 0.74);
+      endMore.style.opacity = String(1 - clamp01(u * 4));
+      endMore.style.pointerEvents = u > 0.2 ? 'none' : '';
+    };
+    c.onscroll = on ? scrolled : null;
+    endMore.onclick = on
+      ? () => {
+          this.els.eodBody.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'start' });
+          this.els.copy.focus({ preventScroll: true });
+        }
+      : null;
+    if (on) scrolled();
+  }
+
   /** Put the card away (a new game, or a rail demo taking over the console). */
   hide() {
     this.cancelFlight?.();
@@ -350,6 +386,7 @@ export class EndCard {
     this.els.result.classList.remove('is-tutorial', 'is-bottom');
     this.els.result.hidden = true;
     this.els.result.closest('.console')?.classList.remove('has-result', 'has-tutorial-result');
+    this.setEnding(false);
   }
 
   /** End of day: the result card, straight away (no replay): the day's backtrace, most recent frame first. */
@@ -365,6 +402,7 @@ export class EndCard {
     this.unstow();
     this.els.result.classList.toggle('is-tutorial', tutorial);
     this.els.result.classList.toggle('is-bottom', bottom);
+    this.setEnding(bottom);
     this.build(rows, depth, puzzle, opts);
     if (!tutorial) this.buildEndless(bottom);
     this.els.result.hidden = false;
@@ -372,9 +410,10 @@ export class EndCard {
     consoleEl?.classList.add('has-result');
     consoleEl?.classList.toggle('has-tutorial-result', tutorial);
     // `still`: rendered in place (a reload of a finished game), no settle-in.
-    if (!opts?.still) replay(this.els.result, 'settle-in');
+    if (!opts?.still && !bottom) replay(this.els.result, 'settle-in');
     else this.els.result.classList.remove('settle-in');
-    if (!tutorial) this.els.copy.focus({ preventScroll: true });
+    // The last screen opens on its words: the keys scroll it from there, and Tab goes to the arrow.
+    if (!tutorial) (bottom ? this.els.endTop : this.els.copy).focus({ preventScroll: true });
   }
 
   /**
@@ -431,6 +470,7 @@ export class EndCard {
       d += n;
       return span;
     });
+    const inLayer: { li: HTMLElement; r: RecordRow; depth: number }[] = [];
     frames.reverse().forEach(({ r, from, to, n }, i) => {
       const li = document.createElement('li');
       const row = document.createElement('button');
@@ -497,7 +537,9 @@ export class EndCard {
       li.append(head);
       if (sheetBtn) li.append(sheetBtn.panel);
       ol.append(li);
+      inLayer.unshift({ li, r, depth: from - 1 });
     });
+    if (opts?.bottom) ol.replaceChildren(...endingRooms(inLayer));
     // The share text is emoji glyphs only (oldest first), so it pastes cleanly anywhere. Frame scores stay out of it.
     const mode = opts?.tutorial ? 'daily' : this.host.game()?.mode ?? 'daily';
     const stackDepth = opts?.stackDepth ?? depth;
@@ -505,8 +547,8 @@ export class EndCard {
     const rules = rulesFor(mode);
     const glyphs = glyphLine(rows.map((r) => (r.kind === 'answer' ? r.tier : null)), rules.shareGlyphs);
     this.els.backtraceHeading.textContent = rules.backtraceHeading();
-    this.els.record.setAttribute('aria-label', `${rules.backtraceHeading()}, most recent first`);
     const bottom = Boolean(opts?.bottom);
+    this.els.record.setAttribute('aria-label', bottom ? `${rules.backtraceHeading()}, layer by layer` : `${rules.backtraceHeading()}, most recent first`);
     // A run ended from the menu says so instead of KERNEL PANIC.
     const aborted = !opts?.tutorial && !bottom && this.host.game()?.aborted === true;
     const headline = bottom
@@ -514,12 +556,7 @@ export class EndCard {
       : aborted
         ? text('end-card.headline.aborted', { frames: framesLabel(depth), layer: layerName })
         : rules.headline(framesLabel(depth), layerName);
-    if (bottom) {
-      this.setBottomWordmark();
-    } else {
-      this.restoreDefaultWordmark();
-      this.setPuzzleNo(opts?.tutorial ? 'DEMO' : rules.puzzleChip(puzzle));
-    }
+    this.setPuzzleNo(opts?.tutorial ? 'DEMO' : rules.puzzleChip(puzzle));
     setLineWithStackFrames(
       this.els.headline,
       bottom
@@ -593,27 +630,11 @@ export class EndCard {
     const btn = this.els.endlessBtn as HTMLButtonElement;
     const back = this.els.endlessBack as HTMLButtonElement;
     const bestEl = this.els.endlessBest;
-    const teBtn = this.els.trueEndlessBtn as HTMLButtonElement;
-    const teNote = this.els.trueEndlessNote;
     btn.hidden = true;
     back.hidden = true;
     bestEl.hidden = true;
-    teBtn.hidden = true;
-    teBtn.onclick = null;
-    teNote.hidden = true;
-    teNote.textContent = '';
     btn.classList.remove('lit');
     btn.disabled = false;
-    if (bottom) {
-      teBtn.textContent = text('end-card.true-endless.enter');
-      teBtn.onclick = () => {
-        const msg = text('end-card.true-endless.unavailable');
-        teNote.textContent = msg;
-        teNote.hidden = false;
-        this.host.notify(msg, 'info');
-      };
-      teBtn.hidden = false;
-    }
     const g = this.host.game();
     const hook = this.host.endless();
     if (!g || !hook) return;
@@ -642,7 +663,8 @@ export class EndCard {
     if (g.rules.persistsRun) {
       if (hook.best) {
         const frames = framesLabel(hook.best.depth);
-        bestEl.textContent = hook.best.isNew ? text('end-card.endless.new-best', { frames }) : text('end-card.endless.best', { frames });
+        // On the last screen the run's frames stand right above it.
+        bestEl.textContent = !hook.best.isNew ? text('end-card.endless.best', { frames }) : bottom ? text('end-card.ending.new-best') : text('end-card.endless.new-best', { frames });
         bestEl.classList.toggle('is-new', hook.best.isNew);
         bestEl.hidden = false;
       }
@@ -650,26 +672,6 @@ export class EndCard {
       back.onclick = () => hook.back();
       back.hidden = false;
     }
-  }
-
-  private setBottomWordmark() {
-    const wm = this.els.wordmark;
-    const line1 = wordmarkCanvas("YOU'VE REACHED", 2);
-    const line2 = wordmarkCanvas('THE BOTTOM', 2);
-    line1.classList.add('wm-bottom-line');
-    line2.classList.add('wm-bottom-line');
-    wm.replaceChildren(line1, line2);
-    wm.setAttribute('aria-label', "You've reached the bottom");
-  }
-
-  private restoreDefaultWordmark() {
-    const wm = this.els.wordmark;
-    if (wm.contains(this.els.puzzleNo)) return;
-    const word = document.createElement('span');
-    word.className = 'wm-word';
-    word.dataset.wm = 'nullion';
-    word.replaceChildren(wordmarkCanvas('nullion', 3));
-    wm.replaceChildren(word, ' ', this.els.puzzleNo);
   }
 
   /** The chip ("#7", "ENDLESS") is set in the same pixel face as "nullion". */
