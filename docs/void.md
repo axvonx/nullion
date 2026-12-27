@@ -5,6 +5,11 @@ options turned down, stays in `docs/decisions.md` under "True Endless: name, fic
 and rounds 2 to 5). Each section names the round it comes from. How the 3D characters and sets are made is
 `docs/void-art-pipeline.md`. Where a later round replaced an earlier one, only the later one is here.
 
+**Being rethought (owner, 2026-12-26):** the Void may become an anthology: chapters, each a large set piece, made of
+short puzzle episodes. That thinking is preliminary and lives in `design/void/anthology.md`. If it goes ahead it replaces
+"Worlds and islands", "The stroll" and "Scope before shipping" below; until then they stand as written, and nothing new
+should be built from them without asking.
+
 ## What it is
 
 The Nulland Void is the realm under Endless's bottom, the Landauer limit. It replaces the working name "True
@@ -48,6 +53,10 @@ says so.
 The door is **depth alone**: reaching the Landauer limit in Endless (design session 2; round 4 (12)). Achievements
 do not gate it; the Void ships before them. Endless was retuned so a good player sometimes gets there (round 2 (12),
 shipped: `docs/modes.md`, Frames).
+
+**Two more ways in** (owner, 2026-12-26: "I think so, yes, that's a good idea"; not built): finishing seven dailies, and
+a secret the owner will reveal, pressing Enter seven times on the title screen. Neither earns depth achievements. This
+widens "depth alone" above.
 
 **"Here goes Nothing"** (round 5 (1); round 6 (3)): a floating black hole beside the end card of an Endless run that
 reached the bottom (no other end card carries it). It plays the same door as fast travel. The finale's own hole has

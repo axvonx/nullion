@@ -21,6 +21,11 @@ You tried it on your phone and had it published (2026-12-25). Left for you, none
 - **Some pages name deeper layers** in their description, which the sealed drawers otherwise keep secret (Lock Ness mentions SMRAM). Fine, or reword?
 - **The 3D cabinet for computers,** the design's second step, is not started.
 
+## The Void and the art process (2026-12-26)
+
+- **The slimmer art process, and an episode process:** drafts in `design/process-draft/` (start with its `README.md`). Nothing live has changed; approve, or say what is wrong.
+- **The Void as an anthology:** working notes in `design/void/anthology.md`, for you to correct. Preliminary; nothing is being built.
+
 ## Long dives (online since 0.39.0-alpha)
 
 Every layer a dive passes plays its own way down, at your word (2026-12-26). To feel out on nullion.io:
