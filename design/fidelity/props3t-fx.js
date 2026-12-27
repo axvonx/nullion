@@ -415,7 +415,7 @@ P3.after.push((ctx) => {
       if (row < 8 && foot > 16) { m.at.addScaledVector(up, m.unit * (row - foot / 2)); row = foot / 2; } // its rod runs out of the picture: out of the middle of what is seen of it
       m.climb = row > 8 ? Math.min(1, (row - 8) / (6 + RISE)) : 1; // what hangs high in the picture keeps its mark in it
       if (!(m.unit > 0 && m.unit < 1e3)) throw new Error(`props fx: a mark at ${m.pid} with no size on screen`);
-      m.g = new THREE.Mesh(geoOf(THREE, m.kind), (markMat[ctx.layer] ??= fxMat(ctx))); m.g.userData.fx = true; m.g.castShadow = m.g.receiveShadow = false; ctx.scene.add(m.g);
+      m.g = new THREE.Mesh(geoOf(THREE, m.kind), (markMat[ctx.layer] ??= fxMat(ctx))); m.g.userData.fx = true; m.g.castShadow = m.g.receiveShadow = false; let root = ctx.scene; while (root.parent) root = root.parent; root.add(m.g); // placed in the world: a room may hand over a moved group (the puppet stage does)
     }
     const q = m.still ? 0.35 : p, grow = m.still ? 1 : p < 0.16 ? 1.25 * ease(p / 0.16) : p < 0.26 ? 1.25 - 2.5 * (p - 0.16) : p > 0.72 ? ((1 - p) / 0.28) ** 0.8 : 1;
     m.g.visible = true; m.g.position.copy(m.at).addScaledVector(up, m.unit * m.climb * (6 + RISE * ease(q * 0.9))); m.g.position.addScaledVector(to.setFromMatrixColumn(cam.matrixWorld, 0), m.unit * (m.dx * (m.still ? 6 : 11 * ease(q)) + (m.still ? 0 : 1.6 * Math.sin(q * 7))));
