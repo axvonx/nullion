@@ -133,16 +133,17 @@ class Air {
 // page runs) resume from the nearest earlier state instead of the start.
 const SIM = { cur: null, snaps: new Map() };
 function airAt(t) { const s = airTo(t); for (;;) { const q = s.next(); if (q.done) return q.value; } }
-/** The same, a few steps at a time (three/kit.js, inParts). */
+/** The same, a few steps at a time (three/kit.js, inParts). It works on an air of its own until it is done: a picture of another moment may be drawn in between, which moves SIM.cur on. */
 function* airTo(t) {
   const target = Math.max(0, Math.round((t + WARM) / STEP));
-  if (!SIM.cur || SIM.cur.n > target) {
+  let a = SIM.cur;
+  if (a && a.n < target) a = a.clone();
+  if (!a || a.n > target) {
     let best = -1; for (const k of SIM.snaps.keys()) if (k <= target && k > best) best = k;
-    SIM.cur = best >= 0 ? SIM.snaps.get(best).clone() : new Air();
+    a = best >= 0 ? SIM.snaps.get(best).clone() : new Air();
   }
-  const a = SIM.cur;
   while (a.n < target) { a.step(); if (a.n % SNAP_EVERY === 0 && !SIM.snaps.has(a.n) && SIM.snaps.size < 400) SIM.snaps.set(a.n, a.clone()); yield; }
-  return a;
+  return (SIM.cur = a);
 }
 
 // Motes on the effects layer (2× finer): only those inside the beam, in front of whatever is behind them. A mote is one

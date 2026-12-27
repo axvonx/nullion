@@ -279,6 +279,7 @@ function world() {
 }
 const h01 = (x, y) => K.hash2(x, y);
 function dust(w, t) {
+  if (K.building?.() && w.dusted) return; // nobody sees a picture that is only being built: any dust will do
   const air = K.inParts(dust, [t], () => L.airTo(t)), m = new THREE.Matrix4(), e = m.elements, { C, u, R: BR } = BEAM; let n = 0;
   for (let k = 0; k < 900; k++) {
     const X = air.mx[k], Y = air.my[k], Z = G.zE - 0.05 - air.mz[k] * Math.min(3.8, G.zE - 0.6), p = [X - C[0], Y - C[1], Z - C[2]], a = p[0] * u[0] + p[1] * u[1] + p[2] * u[2]; if (a <= 0) continue;
@@ -287,7 +288,7 @@ function dust(w, t) {
     const q = 2, cx = (Math.floor(sx * q) + 0.5) / q, cy = (Math.floor(sy * q) + 0.5) / q, sz = 0.5 * Z / G.f * S; // on the picture's half pixels, so a mote never flickers between them
     const [x, y, z] = at((cx - G.vx) / G.f * Z, (cy - G.vy) / G.f * Z, Z); m.identity(); e[0] = e[5] = sz; e[12] = x; e[13] = y; e[14] = -z; w.DUST.setMatrixAt(n, m); w.aB.array[n++] = K.hash2(k, 77) > 0.8 && dr < 0.75 ? 2 : dr < 0.8 ? 1 : 0;
   }
-  w.DUST.count = n; w.DUST.instanceMatrix.needsUpdate = true; w.aB.needsUpdate = true;
+  w.dusted = true; w.DUST.count = n; w.DUST.instanceMatrix.needsUpdate = true; w.aB.needsUpdate = true;
 }
 const lin3 = (h, k) => K.hx(h).map((v) => { v = v / 255 * k; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; });
 function camFor(P) { const c = K.pinhole(new THREE.PerspectiveCamera(), { vx: G.vx, vy: G.vy, f: G.f, eye: EYE, near: 0.3, far: 60 }); if (P.look) { c.position.copy(V(...P.look.at)); c.lookAt(V(...P.look.to)); c.updateMatrixWorld(); } return c; } // look: the workshop's other views of the room

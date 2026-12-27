@@ -111,10 +111,10 @@ export function palette(bands, { mode = 'full' } = {}) {
 // In the game it is only asked for: its picture is painted a row at a time before the room is drawn (paintSome, which page.js's warm works off), and whatever is left
 // of it when somebody asks for the canvas, as the renderer does the first time something wears it. Painting them was most of the longest steps of building a room
 // (2026-12-26). fn may not lean on what changes after the call. after(g): what is drawn over it once it is painted.
-const UNPAINTED = new Map(); // canvas -> its rows still to come, in the order they were asked for
+const UNPAINTED = new Map(); // canvas -> paints its next row and says whether that was the last, in the order they were asked for
 export function canvasTex(size, fn, { h = size, colour = false, after = null } = {}) {
   const c = document.createElement('canvas'); c.width = size; c.height = h;
-  const rows = (function* () {
+  let rows = (function* () {
     const g = c.getContext('2d'), img = g.createImageData(size, h);
     for (let y = 0; y < h; y++, yield) for (let x = 0; x < size; x++) {
       const v = fn(x, y), p = (y * size + x) * 4;
@@ -124,15 +124,16 @@ export function canvasTex(size, fn, { h = size, colour = false, after = null } =
     }
     g.putImageData(img, 0, 0); after?.(g);
   })();
-  const whole = () => { while (!rows.next().done); UNPAINTED.delete(c); return c; };
   const t = new THREE.CanvasTexture(c);
-  if (globalThis.SP_GAME) { UNPAINTED.set(c, rows); Object.defineProperty(t.source, 'data', { get: whole }); } else whole(); // (a clone of the texture has the same source)
+  // once it is painted the plain canvas takes the painter's place, and what fn held on to (a wall's own points) can go
+  const row = () => { if (!rows.next().done) return false; rows = fn = after = null; UNPAINTED.delete(c); Object.defineProperty(t.source, 'data', { value: c, writable: true, enumerable: true, configurable: true }); return true; };
+  if (globalThis.SP_GAME) { UNPAINTED.set(c, row); Object.defineProperty(t.source, 'data', { get() { while (!row()); return c; }, enumerable: true, configurable: true }); } else while (!row()); // (a clone of the texture has the same source)
   t.wrapS = t.wrapT = THREE.RepeatWrapping; t.magFilter = THREE.NearestFilter; t.minFilter = THREE.NearestMipmapNearestFilter;
   t.colorSpace = THREE.SRGBColorSpace; t.generateMipmaps = true; t.userData.colour = colour;
   return t;
 }
 /** Paint what textures are still to be painted, for `ms`. Whether any is left. */
-export function paintSome(ms) { for (const end = performance.now() + ms; UNPAINTED.size; ) { const [c, rows] = UNPAINTED.entries().next().value; if (rows.next().done) UNPAINTED.delete(c); if (performance.now() >= end) break; } return UNPAINTED.size > 0; }
+export function paintSome(ms) { for (const end = performance.now() + ms; UNPAINTED.size; ) { UNPAINTED.values().next().value(); if (performance.now() >= end) break; } return UNPAINTED.size > 0; }
 // ---- a room built a little at a time --------------------------------------------------------------------------------------
 // In the game nothing may hold the page for long (page.js's warm; 2026-12-26: a room built during the first question stopped a phone for a third of a second). compile(draw, upTo, ms) builds for so many ms; false: it stopped part of the way. Then goOn(ms) builds on until it says true, and
 // compile is asked again. What may stop is a generator run by inParts; scripts/world3d/steps.mjs makes generators of the scenes' and the ways' long functions as they are packed.
@@ -142,9 +143,11 @@ let UNTIL = Infinity, STOPPED = null;
 function run(o) { while (!o.done) { let q; try { q = o.steps.next(); } catch (e) { q = { done: true }; o.failed = e; } if (q.done) { o.done = true; o.value = q.value; } else if (performance.now() >= UNTIL) return false; } return true; } // (what fails is thrown to whoever asks for it)
 const turn = (ms, f) => { if (UNTIL !== Infinity) throw new Error('three kit: a turn inside a turn'); UNTIL = performance.now() + ms; try { return f(); } finally { UNTIL = Infinity; } };
 /** What steps() (a generator) returns. While a room is being built it may stop part of the way (compile catches that); asked again for the same picture (the first argument says which: a shot, a name), it goes on.
- * `who` has one under way at a time. */
+ * `who` has one under way at a time: a building turn that asks for another is a mistake. A picture on the screen (no turn's time runs) may come between two turns: what it asks for is there whole when it is drawn. If that is what is
+ * half built, it is finished for both; if it is another (the room at another moment), it is made beside it, and what is half built goes on afterwards as if nothing had been. So two of steps() may be under way: what they share must be right after each step. */
 export function inParts(who, [of], steps) {
-  const key = JSON.stringify(of); let o = OPEN.get(who); if (o && o.key !== key) throw new Error(`three kit: asked for ${key} while ${o.key} is half built`);
+  const key = JSON.stringify(of); let o = OPEN.get(who); if (o && o.key !== key && UNTIL === Infinity && !SHOT?.compile) return through(steps());
+  if (o && o.key !== key) throw new Error(`three kit: asked for ${key} while ${o.key} is half built`);
   if (!o) OPEN.set(who, (o = { key, steps: steps(), done: false }));
   if (!run(o)) { STOPPED = o; throw LATER; }
   OPEN.delete(who); if (o.failed) throw o.failed; return o.value;

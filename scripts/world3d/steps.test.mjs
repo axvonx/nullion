@@ -1,3 +1,6 @@
+import { readFileSync } from 'node:fs';
+import { setFlagsFromString } from 'node:v8';
+import { runInNewContext } from 'node:vm';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import * as T3 from '../../design/fidelity/three/kit.js';
 import { sceneInSteps, wayInSteps } from './steps.mjs';
@@ -91,4 +94,70 @@ describe('building in turns', () => {
     expect(T3.goOn(100)).toBe(true);
     expect(done).toHaveLength(10);
   });
+});
+
+/** A room that stands is drawn at moving times while its floor and its way down are still built at the one time they were asked for (room.ts, open). */
+describe('a picture on the screen between two turns of building', () => {
+  /** The air of Libraries as its source has it (scenes/libraries/a2.js): the one thing in steps that asks for a moment, not a name. */
+  const airOf = () => {
+    const text = readFileSync(new URL('../../design/fidelity/scenes/libraries/a2.js', import.meta.url), 'utf8');
+    const from = text.indexOf('const NX = 22'), to = text.indexOf('// Motes on the effects layer');
+    expect(from > 0 && to > from).toBe(true);
+    const { hash2 } = T3, cl = (v) => Math.max(0, Math.min(1, v));
+    const vnoise = (x, y) => { const i = Math.floor(x), j = Math.floor(y), u = x - i, v = y - j; return (hash2(i, j) * (1 - u) + hash2(i + 1, j) * u) * (1 - v) + (hash2(i, j + 1) * (1 - u) + hash2(i + 1, j + 1) * u) * v; };
+    return new Function('hash2', 'vnoise', 'clamp01', `${text.slice(from, to).replace('WARM = 40', 'WARM = 4')}\nreturn { airAt, airTo };`)(hash2, vnoise, cl);
+  };
+  const state = (a) => ({ n: a.n, mx: [...a.mx], my: [...a.my], vx: [...a.vx], T: [...a.T] });
+
+  it('is drawn whole at its own moment, and leaves what is half built to go on', () => {
+    const plain = airOf(), room = airOf(), dust = {};
+    const at = (t) => state(T3.inParts(dust, [t], () => room.airTo(t)));
+    const build = (t) => { let got; const draw = () => { got = at(t); }; return { draw, got: () => got }; };
+    const b = build(3);
+    expect(T3.compile(b.draw, 'critters', 0)).toBe(false);
+    let t = 3, live = 0, whole = false;
+    for (let n = 0; n < 600 && !whole; n++) { // a turn of building, a picture, a turn
+      if (n % 8 === 0) { t += 0.3; expect(at(t)).toEqual(state(plain.airAt(t))); live++; }
+      if (T3.goOn(0)) whole = T3.compile(b.draw, 'critters', Infinity);
+    }
+    expect(whole).toBe(true);
+    expect(live).toBeGreaterThan(5);
+    expect(b.got()).toEqual(state(airOf().airAt(3)));
+    expect(at(t + 1)).toEqual(state(plain.airAt(t + 1)));
+  });
+  it('takes over what is half built if it is the same thing', () => {
+    const who = {}; let built = 0;
+    const ask = () => T3.inParts(who, ['way'], function* () { built++; yield; yield; return 'way'; });
+    expect(T3.compile(ask, 'critters', 0)).toBe(false);
+    expect(ask()).toBe('way');
+    expect(T3.goOn(0)).toBe(true);
+    expect(built).toBe(1);
+  });
+});
+
+describe('a painted texture', () => {
+  const painted = (how) => {
+    const g = { createImageData: (w, h) => ({ data: new Uint8ClampedArray(w * h * 4) }), putImageData() {} };
+    vi.stubGlobal('document', { createElement: () => ({ width: 0, height: 0, getContext: () => g }) });
+    vi.stubGlobal('SP_GAME', true);
+    let wall = new Array(16).fill(0.5);
+    const points = new WeakRef(wall), t = ((w) => T3.canvasTex(4, (x, y) => w[y * 4 + x]))(wall);
+    wall = null;
+    expect(typeof Object.getOwnPropertyDescriptor(t.source, 'data').get).toBe('function'); // only asked for
+    how(t);
+    return { t, points };
+  };
+  afterEach(() => vi.unstubAllGlobals());
+  for (const [name, how] of [['in turns', () => { while (T3.paintSome(0)); }], ['at once, for whoever wears it first', (t) => t.source.data]]) {
+    it(`lets go of its painter once it is painted ${name}`, async () => {
+      const { t, points } = painted(how);
+      expect(Object.getOwnPropertyDescriptor(t.source, 'data').value).toBe(t.image);
+      expect(t.image.width).toBe(4);
+      setFlagsFromString('--expose-gc');
+      await new Promise((r) => setTimeout(r, 0)); // a WeakRef holds until the task is over
+      runInNewContext('gc')();
+      expect(points.deref()).toBeUndefined();
+      expect(t.image).toBeTruthy();
+    });
+  }
 });
