@@ -115,7 +115,7 @@ In the 3D rooms the marks are solid things in the room itself (`docs/world3d.md`
 
 ## What critters and props do: finished recordings
 
-In the rooms named in `HEARD` (`src/render/world3d/acts.ts`; so far every room of the daily but Ring −2, where time has stopped, and Endless down to PCI Express but for the Block layer and Interrupts) an act has one recording on that act's own clock:
+In the rooms named in `HEARD` (`src/render/world3d/acts.ts`; so far every room of the daily but Ring −2, where time has stopped, and Endless down to PCI Express) an act has one recording on that act's own clock:
 `src/audio/acts/<key>.flac`, listed in `acts.json`, read by `src/audio/acts.ts`, played by `playAct` in `src/audio/sound.ts`.
 
 - **Who is heard:** `director`: at most `OFTEN.most` at once, each place given away about `gap` seconds after it falls quiet, whoever has waited longest first. An act that
