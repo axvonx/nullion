@@ -1,6 +1,7 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { sound } from '../audio/sound';
+import { loading } from '../loading/screen';
 import type { StackMode } from '../core/layers';
 import { layerIndexAt, layersFor, rulesFor } from '../core/modes';
 import type { TierId } from '../core/tiers';
@@ -8,6 +9,7 @@ import { looks } from '../looks';
 import { crossingInto } from './world3d/crossings';
 import { Dive, WAITED_FOR_MS } from './world3d/dive';
 import { PACKED } from './world3d/files';
+import { mountWorld } from './world3d/mount';
 import { ROOM_WAIT_MS, Scene, diveLeadMs } from './scene';
 
 /**
@@ -108,6 +110,50 @@ async function dive(o: { screen?: keyof typeof SCREENS; mode: StackMode; from: n
   world.dispose();
   return result;
 }
+
+describe('behind the loading screen', () => {
+  it('rooms are built in long turns, and in short ones as soon as the player is let in, a room half built included', async () => {
+    const [w, h, dpr] = SCREENS['an upright phone'];
+    Object.assign(window, { innerWidth: w, innerHeight: h, devicePixelRatio: dpr });
+    vi.stubGlobal('requestAnimationFrame', (f: (t: number) => void) => setTimeout(() => f(performance.now()), 40));
+    Object.defineProperty(document, 'fonts', { configurable: true, value: { load: async () => [] } });
+    vi.spyOn(Image.prototype, 'decode' as never).mockReturnValue(new Promise(() => undefined) as never);
+    vi.spyOn(sound, 'wantWays').mockImplementation(() => undefined);
+    Object.assign(machine, { ms: 4000, turns: null });
+    machine.waits = () => loading.underWay;
+    const scene = new Scene(document.createElement('canvas'));
+    scene.setStackMode('daily');
+    const run = async (ms: number) => {
+      for (const end = performance.now() + ms; performance.now() < end; ) {
+        await vi.advanceTimersByTimeAsync(20);
+        scene.tick(performance.now());
+      }
+    };
+    const world = mountWorld(scene, 'daily', 1, { source: { ...PACKED, fetch: async () => {} } });
+    try {
+      loading.start('application', 1, 'title');
+      scene.setTarget(0, true);
+      await run(3000);
+      expect(machine.took.length).toBeGreaterThan(4);
+      expect(new Set(machine.took.map((t) => t.waits))).toEqual(new Set([true]));
+      expect(Math.max(...machine.took.map((t) => t.turn))).toBe(WAITED_FOR_MS);
+      const half = machine.built.at(-1)!.id;
+      expect(half).toBe('application');
+      expect((world as unknown as { busy: boolean }).busy).toBe(true); // in the middle of the first room
+      loading.ready({ stands: () => false, leave: () => {} }, true); // the player is let in
+      expect(loading.underWay).toBe(false);
+      machine.took.length = 0;
+      await run(3000);
+      expect(machine.built.at(-1)!.id).toBe(half); // still at the same room
+      expect(machine.took.length).toBeGreaterThan(10);
+      expect(Math.max(...machine.took.map((t) => t.turn))).toBe(4);
+    } finally {
+      loading.drop();
+      world.dispose();
+      vi.unstubAllGlobals();
+    }
+  });
+});
 
 describe('a long dive on a phone', () => {
   it.each(Object.keys(SCREENS) as (keyof typeof SCREENS)[])('plays the way into every room it passes, on %s, a quick answer on the first prompt included', async (screen) => {

@@ -1,6 +1,7 @@
 import type { StackMode } from '../../core/layers';
 import { layersFor } from '../../core/modes';
 import { sound } from '../../audio/sound';
+import { loading } from '../../loading/screen';
 import type { Scene } from '../scene';
 import { crossingInto } from './crossings';
 import { Dive } from './dive';
@@ -41,6 +42,7 @@ export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountO
     source: o.source ?? PACKED,
     ...(o.onWindow ? { onWindow: o.onWindow } : {}),
     quiet,
+    loading: () => loading.underWay,
     acts: { want: (keys) => sound.wantActs(keys), play: (key, at) => sound.playAct(key, at), hush: () => sound.hushActs() },
     stage: { want: () => sound.wantStage(), cue: (secs) => sound.cueStage(secs), follow: (at) => sound.followStage(at), now: () => sound.stageNow() },
     goal: () => scene.goal,

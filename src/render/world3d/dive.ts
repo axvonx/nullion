@@ -161,8 +161,8 @@ const FRAME_MS = 16;
  */
 export const buildingShare = (own: number) => Math.max(8, own / 2);
 /**
- * How long a step of building may be while a dive waits for the room, in ms: the camera stands still then, and what counts is how soon
- * it goes on. As long as the longest step was before rooms were built in small ones.
+ * How long a step of building may be, in ms, while the player waits for a room: a dive stands still for it, or the loading screen is up.
+ * What counts then is how soon it is there. As long as the longest step was before rooms were built in small ones.
  */
 export const WAITED_FOR_MS = 300;
 /** The next frame, or 100 ms: a page that just went out of sight has no frames. */
@@ -248,6 +248,8 @@ export interface DiveOptions extends RoomHooks {
   stillOnly: boolean;
   /** A phone or tablet, whose browser closes a page that takes much memory. */
   touch?: boolean;
+  /** The loading screen has not let the player in yet. */
+  loading?(): boolean;
   /** The rooms were given up on this machine, and why. */
   onGiveUp(why: string, slow: boolean): void;
 }
@@ -466,7 +468,7 @@ export class Dive implements Backdrop {
     }
     if (!next) return this.sendFor(want);
     const p = this.place(this.stack.findIndex((l) => l.id === next));
-    const room = (p.live = new Room(next, this.opts.day, this.framing, { ...this.opts, quiet: () => this.quiet(), turn: () => (this.waiting ? WAITED_FOR_MS : undefined) }));
+    const room = (p.live = new Room(next, this.opts.day, this.framing, { ...this.opts, quiet: () => this.quiet(), turn: () => (this.waitedFor ? WAITED_FOR_MS : undefined) }));
     room.framed = this.view / this.high;
     this.busy = true;
     room.open(() => ({ w: this.wide, h: this.high }))
@@ -492,14 +494,19 @@ export class Dive implements Backdrop {
     return !this.held && (this.waiting || (!this.moving && performance.now() - this.movedAt >= LANDED_MS));
   }
 
+  /** The player can do nothing but wait for a room: a dive stands still for the next, or the game is not let go yet. */
+  private get waitedFor(): boolean {
+    return this.waiting || this.opts.loading?.() === true;
+  }
+
   /** A moment when a long step is not seen: nobody types and nothing plays. */
   private async quiet() {
     this.worked += performance.now() - this.wentOn; // since the last one was let go: a wait in between counts too, which only makes it wait for a frame
     await this.opts.quiet();
     while (!this.settled && !this.off) await new Promise((r) => setTimeout(r, 60));
-    // (A dive that waits for this room is watched standing still: the sooner it is built the better, and nothing waits for a frame.)
+    // (A dive that waits for this room is watched standing still, and behind the loading screen nobody plays yet: the sooner it is built the better, and nothing waits for a frame.)
     // Some steps a frame at least, more only while the frame has room: a row of short steps would hold it up as one long one does.
-    if (!this.waiting && this.worked >= this.share && performance.now() - this.frameAt > FRAME_MS && !document.hidden) {
+    if (!this.waitedFor && this.worked >= this.share && performance.now() - this.frameAt > FRAME_MS && !document.hidden) {
       const { frameAt } = this;
       await nextFrame();
       if (this.frameAt === frameAt) this.frameAt = performance.now(); // the world was not drawn: the frame is all ours
