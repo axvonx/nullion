@@ -6,6 +6,13 @@ them by hand. Tick or delete items as they're done; tell Claude which ones passe
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
 
+## Endless's last screen (online since 0.41.0-alpha)
+
+The tilted disc with "Goodbye, world!", as you picked it. Yours to decide:
+
+- **On your own phone:** checked at a phone's size on a computer only. Is it smooth, and are the words easy to read?
+- **The Void's hole** (debug only) now floats at the top right of this screen, over the share button on a phone. It needs a place of its own before it ships.
+
 ## The new Field Manual (online since 0.38.0-alpha)
 
 You tried it on your phone and had it published (2026-12-25). Left for you, none of it urgent:

@@ -1,11 +1,9 @@
 import { clamp } from '../core/math';
 import { ENDLESS_LAYERS, type LayerId } from '../core/layers';
-import { TIER_INK, TIERS, type TierId } from '../core/tiers';
 import { LAYER_ART } from '../layers';
 import { look, reducedMotion } from '../looks';
 import { sound } from '../audio/sound';
-import { FORMS, type FormId } from '../ui/forms';
-import { backingScale, toCss, uiZoom } from '../ui/ui-scale';
+import { toCss, uiZoom } from '../ui/ui-scale';
 import type { Band } from './art-common';
 import { drawEntity, setPaint } from './v4/kit';
 import { V4_LIBRARIES } from './v4/libraries';
@@ -14,6 +12,7 @@ import { LANDAUER_DROP, LENS_PHASES, LensWarpGL, lensFrame, type LensGeom, type 
 import { ORBIT_PULL_MS, ORBIT_WAKE_MS, OrbitPull, orbitScoreBed, type OrbitStack } from './singularity-orbit';
 import { HOLE, setHoleActive, type HoleSpot, type HoleWake, type OrbitWarp } from './black-hole';
 import { worldArtTime } from './art-v4';
+import { Ending } from './ending/ending';
 import './singularity.css';
 
 /**
@@ -43,25 +42,14 @@ interface LensRun {
   snap: HTMLCanvasElement;
 }
 
-/** One answered (or timed-out) round to replay in the tilted background columns. */
-export interface SingularityClip {
-  prompt: string;
-  answer: string;
-  tier?: TierId;
-  pushed: number;
-  timedOut?: boolean;
-  /** The Endless layer this round was answered in (drives the clip's setpiece backdrop & console form). */
-  layer?: LayerId;
-}
-
 export interface SingularityOpts {
   /** Root `#app` element whose UI panels are pulled into the singularity. */
   root: HTMLElement;
-  /** Clips from the run (real answers, re-rendered with their layer setpiece + authentic console prompt box). */
-  clips: readonly SingularityClip[];
+  /** What the last screen says, painted on the hole's disc. */
+  words: string;
   /** Returns the singularity's screen point in CSS px (the center of the Landauer circle / cursor mark). */
   origin?: () => { x: number; y: number };
-  /** Called right after the white emergence clears so the Victory End Card appears. */
+  /** Called once the last screen shows through the white: its card comes up over it. */
   onShowCard: () => void;
   /** The real RHS stack, complete for the run (the orbit look pops its blocks off one by one). */
   stack?: OrbitStack;
@@ -75,8 +63,6 @@ export interface SingularityOpts {
   wake?: (w: HoleWake | undefined) => void;
   /** Slide the world's view down (scene px; 0 restores): the orbit look centres the hole with it. */
   viewShift?: (px: number) => void;
-  /** Returns the live screen rect of the victory card so foreground props bounce gently around its perimeter. */
-  cardRect: () => DOMRect | null;
 }
 
 
@@ -91,35 +77,6 @@ const CENTRE_MS = 1600;
 const REDUCED_PULL_MS = 700;
 const REDUCED_BLACKOUT_MS = 350;
 const REDUCED_EMERGE_MS = 550;
-
-interface ReplayColumn {
-  /** Center X in viewport CSS px. */
-  x: number;
-  width: number;
-  angle: number;
-  dir: -1 | 1;
-  speed: number;
-  offset: number;
-  cardH: number;
-  gap: number;
-  clips: SingularityClip[];
-  /** Phase offset per card so each card types & scores out of sync. */
-  phase: number;
-}
-
-interface BouncingProp {
-  img: HTMLCanvasElement;
-  w: number;
-  h: number;
-  r: number;
-  x: number;
-  y: number;
-  vx: number;
-  vy: number;
-  rot: number;
-  vrot: number;
-  alpha: number;
-}
 
 interface SavedStyle {
   el: HTMLElement;
@@ -144,34 +101,6 @@ function mulberry32(seed: number): () => number {
   };
 }
 
-
-/** Bake a diverse batch of crisp pixel props from across the Endless layers onto tiny offscreen canvases. */
-function bakeProps(count: number, rng: () => number): { img: HTMLCanvasElement; w: number; h: number }[] {
-  const layers: LayerId[] = ENDLESS_LAYERS.map((l) => l.id);
-  const out: { img: HTMLCanvasElement; w: number; h: number }[] = [];
-  for (let i = 0; i < count; i++) {
-    const layer = layers[Math.floor(rng() * layers.length)]!;
-    const lib = V4_LIBRARIES[layer];
-    const pool = lib?.near?.length ? lib.near : lib?.anchors ?? [];
-    if (!pool.length) continue;
-    const def = pool[Math.floor(rng() * pool.length)]!;
-    const [sw, sh] = def.sizes[0]!;
-    const scale = sw > 26 || sh > 26 ? 2 : 3;
-    const c = document.createElement('canvas');
-    c.width = sw * scale;
-    c.height = sh * scale;
-    const ctx = c.getContext('2d');
-    if (!ctx) continue;
-    ctx.imageSmoothingEnabled = false;
-    ctx.save();
-    ctx.scale(scale, scale);
-    setPaint(LAYER_ART[layer].palette, undefined);
-    drawEntity(ctx, def, 0, 1, 0, 0, false, 0);
-    ctx.restore();
-    out.push({ img: c, w: c.width, h: c.height });
-  }
-  return out;
-}
 
 /** Render one layer's authentic background + architectural setpiece (no entities) into a canvas slice. */
 function renderLayerBackdrop(ctx: CanvasRenderingContext2D, id: LayerId, top: number, h: number, w: number, totalH: number) {
@@ -304,22 +233,6 @@ function bakeTraversedStackStrip(sceneCanvas: HTMLCanvasElement | null, vw: numb
     renderLayerBackdrop(ctx, 'landauer', stackH, screenH, stripW, totalH);
   }
 
-  return c;
-}
-
-/** Pre-bake a miniature full-screen layer render (background + setpiece, no entities) for one replay clip layer. */
-function bakeLayerMiniScreen(id: LayerId): HTMLCanvasElement {
-  const w = 180;
-  const h = 112;
-  const c = document.createElement('canvas');
-  c.width = w;
-  c.height = h;
-  const ctx = c.getContext('2d');
-  if (!ctx) return c;
-  ctx.imageSmoothingEnabled = false;
-  ctx.fillStyle = '#07060d';
-  ctx.fillRect(0, 0, w, h);
-  renderLayerBackdrop(ctx, id, 0, h, w, h);
   return c;
 }
 
@@ -574,9 +487,7 @@ class SingularityWarpGL {
 
 export class SingularityFinale {
   private bgCanvas: HTMLCanvasElement | null = null;
-  private fgCanvas: HTMLCanvasElement | null = null;
   private bgCtx: CanvasRenderingContext2D | null = null;
-  private fgCtx: CanvasRenderingContext2D | null = null;
   private stackStrip: HTMLCanvasElement | null = null;
   private warpGL: SingularityWarpGL | null = null;
   private lens: LensRun | null = null;
@@ -590,26 +501,20 @@ export class SingularityFinale {
   private bgScale = 1;
   /** Act 1 length for the active look (the orbit look runs longer). */
   private pullMs = PULL_MS;
-  private layerThumbs = new Map<LayerId, HTMLCanvasElement>();
   private raf = 0;
   private active = false;
   private startedAt = 0;
-  private lastAt = 0;
   private reduced = false;
   private blackoutPlayed = false;
   private explodePlayed = false;
   private cardShown = false;
   private root: HTMLElement | null = null;
   private savedStyles: SavedStyle[] = [];
-  private columns: ReplayColumn[] = [];
-  private props: BouncingProp[] = [];
+  /** What is there once the black has passed. */
+  private ending: Ending | null = null;
   private opts: SingularityOpts | null = null;
   private vw = 0;
   private vh = 0;
-  private cachedVig: CanvasGradient | null = null;
-  private cachedVigKey = '';
-  private cachedCardRect: DOMRect | null = null;
-  private cardRectAt = -Infinity;
   private onResizeBound: () => void;
 
   constructor() {
@@ -620,6 +525,11 @@ export class SingularityFinale {
     return this.active;
   }
 
+  /** The black has come: from here on nothing of the world shows. */
+  get hidesWorld(): boolean {
+    return this.active && this.blackoutPlayed;
+  }
+
   start(opts: SingularityOpts) {
     this.stop();
     this.active = true;
@@ -627,7 +537,6 @@ export class SingularityFinale {
     this.root = opts.root;
     this.reduced = reducedMotion();
     this.startedAt = performance.now();
-    this.lastAt = this.startedAt;
     this.blackoutPlayed = false;
     this.explodePlayed = false;
     this.cardShown = false;
@@ -637,14 +546,9 @@ export class SingularityFinale {
     const bg = document.createElement('canvas');
     bg.className = 'sg-bg';
     bg.setAttribute('aria-hidden', 'true');
-    const fg = document.createElement('canvas');
-    fg.className = 'sg-fg';
-    fg.setAttribute('aria-hidden', 'true');
-    this.root.append(bg, fg);
+    this.root.append(bg);
     this.bgCanvas = bg;
-    this.fgCanvas = fg;
     this.bgCtx = bg.getContext('2d');
-    this.fgCtx = fg.getContext('2d');
 
     this.resize();
     window.addEventListener('resize', this.onResizeBound);
@@ -680,10 +584,8 @@ export class SingularityFinale {
       sceneCanvas.style.opacity = '0';
     }
 
-    // Build tilted background replay columns, pre-bake per-layer setpiece mini-screens, and pre-bake foreground props.
-    const rng = mulberry32(Math.floor(this.startedAt) ^ (opts.clips.length * 2654435761));
-    this.buildColumns(opts.clips, rng);
-    this.buildProps(rng);
+    this.ending = new Ending(this.reduced);
+    this.ending.fetchAhead();
 
     if (!this.centring) sound.singularityPull((this.reduced ? REDUCED_PULL_MS : this.pullMs) / 1000);
 
@@ -696,7 +598,7 @@ export class SingularityFinale {
   }
 
   stop() {
-    if (!this.active && !this.bgCanvas && !this.fgCanvas) return;
+    if (!this.active && !this.bgCanvas) return;
     this.active = false;
     cancelAnimationFrame(this.raf);
     this.raf = 0;
@@ -707,53 +609,34 @@ export class SingularityFinale {
       this.opts?.viewShift?.(0);
     }
     this.bgCanvas?.remove();
-    this.fgCanvas?.remove();
     this.bgCanvas = null;
-    this.fgCanvas = null;
     this.bgCtx = null;
-    this.fgCtx = null;
     this.releaseAct1Resources();
-    this.layerThumbs.clear();
+    this.ending?.dispose();
+    this.ending = null;
     this.root?.classList.remove('in-singularity');
     this.root = null;
     this.opts = null;
-    this.columns = [];
-    this.props = [];
-    this.cachedVig = null;
-    this.cachedVigKey = '';
-    this.cachedCardRect = null;
-    this.cardRectAt = -Infinity;
   }
 
   private resize() {
-    if (!this.bgCanvas || !this.fgCanvas) return;
+    if (!this.bgCanvas) return;
     const vw = Math.max(1, Math.round(toCss(window.innerWidth || 1024)));
     const vh = Math.max(1, Math.round(toCss(window.innerHeight || 768)));
     this.vw = vw;
     this.vh = vh;
     const dpr = Math.min(2, window.devicePixelRatio || 1);
-    // Cap Act 1/4 background canvas to 1x on mobile (<=640px) to cut pixel fill work 4x; foreground sprites stay crisp at native DPR.
+    // The pull is drawn at 1x on phones (<=640px), a quarter of the pixels to fill.
     const bgScale = vw <= 640 ? 1 : Math.min(2, dpr * uiZoom());
     this.bgScale = bgScale;
     this.bgCanvas.width = Math.max(1, Math.round(vw * bgScale));
     this.bgCanvas.height = Math.max(1, Math.round(vh * bgScale));
-    this.cachedVig = null;
-    this.cachedVigKey = '';
-    this.cardRectAt = -Infinity;
     this.bgCanvas.style.width = `${vw}px`;
     this.bgCanvas.style.height = `${vh}px`;
     this.bgCtx?.setTransform(bgScale, 0, 0, bgScale, 0, 0);
     this.warpGL?.resize(this.bgCanvas.width, this.bgCanvas.height);
 
-    const fgScale = backingScale(window.devicePixelRatio || 1, uiZoom());
-    this.fgCanvas.width = Math.max(1, Math.round(vw * fgScale));
-    this.fgCanvas.height = Math.max(1, Math.round(vh * fgScale));
-    this.fgCanvas.style.width = `${vw}px`;
-    this.fgCanvas.style.height = `${vh}px`;
-    if (this.fgCtx) {
-      this.fgCtx.setTransform(fgScale, 0, 0, fgScale, 0, 0);
-      this.fgCtx.imageSmoothingEnabled = false;
-    }
+    this.ending?.resize();
   }
 
   private originPoint(): { x: number; y: number } {
@@ -823,92 +706,7 @@ export class SingularityFinale {
     if (!keepHiddenExceptConsole) this.savedStyles = [];
   }
 
-  private buildColumns(rawClips: readonly SingularityClip[], rng: () => number) {
-    const fallbackLayers: LayerId[] = ['application', 'runtime', 'userspace', 'kernel', 'firmware', 'ring-1', 'ring-2', 'ring-3'];
-    const clips: SingularityClip[] =
-      rawClips.length > 0
-        ? rawClips.map((c, i) => ({
-            ...c,
-            layer: c.layer ?? ENDLESS_LAYERS[i % ENDLESS_LAYERS.length]!.id,
-          }))
-        : [
-            { prompt: 'Name a type of lock', answer: 'futex', tier: 'race', pushed: 5, layer: 'kernel' },
-            { prompt: 'Name a memory allocator', answer: 'jemalloc', tier: 'leak', pushed: 3, layer: 'libraries' },
-            { prompt: 'Name a Linux syscall', answer: 'io_uring_enter', tier: 'heisenbug', pushed: 8, layer: 'userspace' },
-            { prompt: 'Name a CPU scheduling algorithm', answer: 'EEVDF', tier: 'bitflip', pushed: 13, layer: 'firmware' },
-            { prompt: 'Name a browser engine', answer: 'Servo', tier: 'race', pushed: 5, layer: 'application' },
-            { prompt: 'Name a bus protocol', answer: 'PCIe', tier: 'npe', pushed: 2, layer: 'drivers' },
-            { prompt: 'Name a virtualization extension', answer: 'VT-x', tier: 'heisenbug', pushed: 8, layer: 'ring-1' },
-            { prompt: 'Name a logic gate', answer: 'XNOR', tier: 'leak', pushed: 3, layer: 'ring-3' },
-          ];
-
-    // Pre-bake miniature layer setpiece screens once per unique layer in the run.
-    this.layerThumbs.clear();
-    for (const clip of clips) {
-      const lid = clip.layer ?? fallbackLayers[0]!;
-      if (!this.layerThumbs.has(lid)) {
-        this.layerThumbs.set(lid, bakeLayerMiniScreen(lid));
-      }
-    }
-
-    const narrow = this.vw <= 640;
-    const count = narrow ? 4 : Math.min(7, Math.max(5, Math.round(this.vw / 210)));
-    this.columns = [];
-    const span = this.vw + 260;
-    for (let i = 0; i < count; i++) {
-      const width = narrow ? 168 + Math.round(rng() * 34) : 196 + Math.round(rng() * 58);
-      const cardH = Math.round(width * 0.64);
-      const x = -130 + ((i + 0.5) / count) * span + (rng() - 0.5) * 40;
-      const angle = ((rng() < 0.5 ? -1 : 1) * (7 + rng() * 11) * Math.PI) / 180;
-      const dir: -1 | 1 = i % 2 === 0 ? -1 : 1;
-      const speed = 22 + rng() * 20;
-      const shift = Math.floor(rng() * clips.length);
-      const colClips: SingularityClip[] = [];
-      for (let k = 0; k < Math.max(8, clips.length); k++) {
-        colClips.push(clips[(shift + k) % clips.length]!);
-      }
-      this.columns.push({
-        x,
-        width,
-        angle,
-        dir,
-        speed,
-        offset: rng() * 600,
-        cardH,
-        gap: 14,
-        clips: colClips,
-        phase: rng() * 10,
-      });
-    }
-  }
-
-  private buildProps(rng: () => number) {
-    const narrow = this.vw <= 640;
-    const count = narrow ? 10 : 20;
-    const sprites = bakeProps(count, rng);
-    const { x: cx, y: cy } = this.originPoint();
-    this.props = sprites.map((sp, i) => {
-      const ang = (i / Math.max(1, sprites.length)) * Math.PI * 2 + (rng() - 0.5) * 0.35;
-      const burst = 260 + rng() * 260;
-      return {
-        img: sp.img,
-        w: sp.w,
-        h: sp.h,
-        r: Math.max(sp.w, sp.h) * 0.48,
-        x: cx,
-        y: cy,
-        vx: Math.cos(ang) * burst,
-        vy: Math.sin(ang) * burst,
-        rot: (rng() - 0.5) * 0.6,
-        vrot: (rng() - 0.5) * 1.4,
-        alpha: 0,
-      };
-    });
-  }
-
   private tick(now: number) {
-    const dt = Math.min(0.05, Math.max(0.001, (now - this.lastAt) / 1000));
-    this.lastAt = now;
     const elapsed = now - this.startedAt;
     const pullMs = this.reduced ? REDUCED_PULL_MS : this.pullMs;
     const blackoutMs = this.reduced ? REDUCED_BLACKOUT_MS : BLACKOUT_MS;
@@ -916,10 +714,8 @@ export class SingularityFinale {
     const showCardAt = pullMs + blackoutMs + (this.reduced ? 250 : CARD_AFTER_BLACKOUT_MS);
 
     const bg = this.bgCtx;
-    const fg = this.fgCtx;
-    if (!bg || !fg) return;
+    if (!bg) return;
     bg.clearRect(0, 0, this.vw, this.vh);
-    fg.clearRect(0, 0, this.vw, this.vh);
 
     // Orbit look, before Act 1: the intact screen scrolls (world and cursor together) until the hole is centred.
     if (this.centring) {
@@ -947,6 +743,9 @@ export class SingularityFinale {
         this.releaseAct1Resources();
         // The orbit look's score carries its own tail through the black beat.
         if (!this.orbitLook) sound.singularityBlackout(blackoutMs / 1000);
+        this.renderBlackout(bg);
+        this.mountEndingSoon();
+        return;
       }
       this.renderBlackout(bg);
       return;
@@ -970,11 +769,17 @@ export class SingularityFinale {
     const postMs = elapsed - (pullMs + blackoutMs);
     const emergeP = Math.min(1, postMs / emergeMs);
 
-    this.renderReplayColumns(bg, dt, now, emergeP);
-    if (emergeP < 1) {
-      this.renderWhiteEmergence(bg, emergeP);
-    }
-    this.stepAndRenderProps(fg, dt, emergeP);
+    this.ending?.draw(now);
+    if (emergeP < 1) this.renderWhiteEmergence(bg, emergeP);
+  }
+
+  /** Two frames on, so that the black is on the screen before the last screen is made under it (that holds the page a moment). */
+  private mountEndingSoon() {
+    const { root, opts, ending } = this;
+    if (!root || !opts || !ending) throw new Error('singularity: blacked out before it started');
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      if (this.ending === ending) ending.mount(root, opts.words); // else it was stopped meanwhile
+    }));
   }
 
   /** Copy the live scene at its own pixel grid and find the hole on it (scene px), with the scene's CSS rect. */
@@ -1273,7 +1078,7 @@ export class SingularityFinale {
 
   /**
    * Act 3: Pure white emergence straight out of the singularity point (no white circles or shockwave rings).
-   * Blooms from a pinpoint glare at `(cx, cy)` into a full white screen, then smoothly dissolves into the living background.
+   * Blooms from a pinpoint glare at `(cx, cy)` into a full white screen, then smoothly dissolves into the last screen.
    */
   private renderWhiteEmergence(ctx: CanvasRenderingContext2D, p: number) {
     if (this.reduced) {
@@ -1301,518 +1106,9 @@ export class SingularityFinale {
       return;
     }
 
-    // Dissolve smoothly from pure white into the living replay background
+    // Dissolve smoothly from pure white into the last screen
     const fade = 1 - Math.pow((p - 0.28) / 0.72, 1.35);
     ctx.fillStyle = `rgba(255, 255, 255, ${clamp(fade, 0, 1).toFixed(3)})`;
     ctx.fillRect(0, 0, this.vw, this.vh);
-  }
-
-  /** Act 3–4 Background: tilted columns emerging from the singularity, replaying real layer screens + enlarged authentic prompt boxes. */
-  private renderReplayColumns(ctx: CanvasRenderingContext2D, dt: number, now: number, emergeP: number) {
-    ctx.fillStyle = '#07060d';
-    ctx.fillRect(0, 0, this.vw, this.vh);
-
-    const { x: cx, y: cy } = this.originPoint();
-    // Emerge smoothly outward from the singularity point (0.08 -> 1.0)
-    const zoom = this.reduced ? 1 : 0.08 + 0.92 * (1 - Math.pow(1 - emergeP, 2.8));
-    const colAlpha = this.reduced ? emergeP : clamp((emergeP - 0.14) / 0.55, 0, 1);
-
-    ctx.save();
-    ctx.globalAlpha = colAlpha;
-    if (zoom < 0.999) {
-      ctx.translate(cx, cy);
-      ctx.scale(zoom, zoom);
-      ctx.translate(-cx, -cy);
-    }
-
-    const tSec = now / 1000;
-    for (const col of this.columns) {
-      if (!this.reduced) col.offset += col.dir * col.speed * dt;
-      const step = col.cardH + col.gap;
-      const totalH = step * col.clips.length;
-      const wrapped = ((col.offset % totalH) + totalH) % totalH;
-
-      ctx.save();
-      ctx.translate(col.x, cy);
-      ctx.rotate(col.angle);
-
-      const halfDiag = Math.hypot(this.vw, this.vh) * 0.7;
-      const startIdx = Math.floor((-halfDiag - wrapped) / step) - 1;
-      const endIdx = Math.ceil((halfDiag - wrapped) / step) + 1;
-
-      for (let idx = startIdx; idx <= endIdx; idx++) {
-        const y = idx * step + wrapped;
-        if (y + col.cardH < -halfDiag || y > halfDiag) continue;
-        const clipIdx = ((idx % col.clips.length) + col.clips.length) % col.clips.length;
-        const clip = col.clips[clipIdx]!;
-        this.drawReplayClip(ctx, -col.width / 2, y, col.width, col.cardH, clip, tSec + col.phase + clipIdx * 1.37);
-      }
-
-      ctx.restore();
-    }
-
-    // Soft center darkening so the Victory Card stays legible over the vibrant replay wall (cached per viewport/origin)
-    const vigKey = `${this.vw}|${this.vh}|${Math.round(cx)}|${Math.round(cy)}`;
-    if (!this.cachedVig || this.cachedVigKey !== vigKey) {
-      const vig = ctx.createRadialGradient(cx, cy, Math.min(this.vw, this.vh) * 0.16, cx, cy, Math.max(this.vw, this.vh) * 0.74);
-      vig.addColorStop(0, 'rgba(7, 6, 13, 0.54)');
-      vig.addColorStop(1, 'rgba(7, 6, 13, 0.22)');
-      this.cachedVig = vig;
-      this.cachedVigKey = vigKey;
-    }
-    ctx.fillStyle = this.cachedVig;
-    ctx.fillRect(0, 0, this.vw, this.vh);
-    ctx.restore();
-  }
-
-  /**
-   * One replay clip: renders the real miniature screen for that round's layer (background + architectural setpiece,
-   * no entities) with an enlarged, authentic in-game prompt box styled to that layer's console form in front of it,
-   * re-typing the real answer and flashing/popping the tier score.
-   */
-  private drawReplayClip(
-    ctx: CanvasRenderingContext2D,
-    x: number,
-    y: number,
-    w: number,
-    h: number,
-    clip: SingularityClip,
-    cycleT: number,
-  ) {
-    const layerId: LayerId = clip.layer ?? 'kernel';
-    const form: FormId = LAYER_ART[layerId].form;
-    const accent = clip.tier ? TIER_INK[clip.tier] : '#ff5f7a';
-
-    // 4.2s loop: 0..2.1s typing, 2.1..3.5s score pop + flash, 3.5..4.2s settle
-    const c = ((cycleT % 4.2) + 4.2) % 4.2;
-    const typing = !this.reduced && c < 2.1;
-    const scored = this.reduced || c >= 2.1;
-    const flash = !this.reduced && c >= 2.1 && c < 2.55 ? 1 - (c - 2.1) / 0.45 : 0;
-
-    // 1. Full miniature screen render of the layer's background + setpiece (crisp pixel art, no entities)
-    ctx.save();
-    ctx.beginPath();
-    ctx.rect(x, y, w, h);
-    ctx.clip();
-
-    const thumb = this.layerThumbs.get(layerId);
-    if (thumb) {
-      ctx.imageSmoothingEnabled = false;
-      ctx.drawImage(thumb, 0, 0, thumb.width, thumb.height, x, y, w, h);
-    } else {
-      ctx.fillStyle = '#0f0d18';
-      ctx.fillRect(x, y, w, h);
-    }
-
-    // Subtle dark scrim over the setpiece backdrop so the enlarged in-game prompt box pops cleanly
-    ctx.fillStyle = 'rgba(0, 0, 0, 0.22)';
-    ctx.fillRect(x, y, w, h);
-
-    // 2. Enlarged authentic in-game prompt box scaled to fit prominently in front of the setpiece
-    const padX = Math.max(8, Math.round(w * 0.06));
-    const boxW = w - padX * 2;
-    const boxH = Math.round(h * 0.64);
-    const boxX = x + padX;
-    const boxY = y + h - boxH - Math.max(7, Math.round(h * 0.08));
-
-    this.drawFormPromptBox(ctx, boxX, boxY, boxW, boxH, form, clip, accent, typing, scored, flash, c, cycleT);
-
-    // Outer frame border of the screen clip
-    ctx.strokeStyle = scored && flash > 0 ? accent : 'rgba(0, 0, 0, 0.85)';
-    ctx.lineWidth = scored && flash > 0 ? 2 : 1.5;
-    ctx.strokeRect(x + 0.75, y + 0.75, w - 1.5, h - 1.5);
-    ctx.restore();
-  }
-
-  /** Draw the enlarged prompt box in the exact visual idiom of `form` (`gui`, `repl`, `shell`, `serial`, `bios`, `hyper`, `smm`, `raw`). */
-  private drawFormPromptBox(
-    ctx: CanvasRenderingContext2D,
-    x: number,
-    y: number,
-    w: number,
-    h: number,
-    form: FormId,
-    clip: SingularityClip,
-    accent: string,
-    typing: boolean,
-    scored: boolean,
-    flash: number,
-    c: number,
-    cycleT: number,
-  ) {
-    // Palette per console form (mirrors src/style.css console[data-form=...])
-    let bg = 'rgba(16, 14, 22, 0.96)';
-    let border = '#34303f';
-    let promptCol = '#ffb000';
-    let caretCol = '#ffb000';
-    let inkCol = '#ebe6d6';
-    let wdCol = '#ffb000';
-    let inputBg: string | null = null;
-    let inputInk = inkCol;
-
-    switch (form) {
-      case 'gui':
-        bg = '#d4d0c8';
-        border = '#808080';
-        promptCol = '#16141c';
-        caretCol = '#16141c';
-        inkCol = '#16141c';
-        inputBg = '#ffffff';
-        inputInk = '#16141c';
-        break;
-      case 'repl':
-        promptCol = '#f5d76e';
-        caretCol = '#7ec8e3';
-        break;
-      case 'shell':
-        bg = 'rgba(4, 10, 6, 0.96)';
-        promptCol = '#7ee0a1';
-        caretCol = '#ebe6d6';
-        break;
-      case 'serial':
-        bg = 'rgba(12, 9, 4, 0.96)';
-        promptCol = '#ffb000';
-        caretCol = '#8a7344';
-        break;
-      case 'bios':
-        bg = '#0000aa';
-        border = '#aaaaaa';
-        promptCol = '#ffffff';
-        caretCol = '#ffffff';
-        inkCol = '#ffffff';
-        inputBg = '#aaaaaa';
-        inputInk = '#0000aa';
-        break;
-      case 'hyper':
-        bg = 'rgba(2, 14, 6, 0.97)';
-        border = '#1ea046';
-        promptCol = '#8cff9c';
-        caretCol = '#3fae5e';
-        break;
-      case 'smm':
-        bg = 'rgba(12, 12, 12, 0.97)';
-        border = '#828282';
-        promptCol = '#f0f0f0';
-        caretCol = '#9a9a9a';
-        wdCol = '#bebebe';
-        break;
-      case 'raw':
-        bg = '#000000';
-        border = '#e8eeff';
-        promptCol = '#e8eeff';
-        caretCol = '#e8eeff';
-        wdCol = '#e8eeff';
-        break;
-    }
-
-    // Hard drop shadow + panel fill
-    ctx.fillStyle = 'rgba(0, 0, 0, 0.65)';
-    ctx.fillRect(x + 3, y + 3, w, h);
-    ctx.fillStyle = bg;
-    ctx.fillRect(x, y, w, h);
-
-    // Score flash tint inside the prompt box
-    if (flash > 0) {
-      ctx.save();
-      ctx.globalAlpha *= flash * 0.26;
-      ctx.fillStyle = accent;
-      ctx.fillRect(x, y, w, h);
-      ctx.restore();
-    }
-
-    // Form borders (BIOS double frame, GUI bevel, Debugger chrome bezel)
-    ctx.strokeStyle = '#000000';
-    ctx.lineWidth = 2;
-    ctx.strokeRect(x, y, w, h);
-    ctx.strokeStyle = scored && flash > 0 ? accent : border;
-    ctx.lineWidth = 1;
-    ctx.strokeRect(x + 1.5, y + 1.5, w - 3, h - 3);
-    if (form === 'bios') {
-      ctx.strokeStyle = '#aaaaaa';
-      ctx.strokeRect(x + 4, y + 4, w - 8, h - 8);
-    }
-
-    let topY = y + 2;
-
-    // GUI classic blue titlebar with [x] button
-    if (form === 'gui') {
-      const tbH = 11;
-      ctx.fillStyle = '#1d3f8f';
-      ctx.fillRect(x + 2, topY, w - 4, tbH);
-      ctx.fillStyle = '#d4d0c8';
-      ctx.fillRect(x + w - 12, topY + 2, 8, 7);
-      ctx.fillStyle = '#16141c';
-      ctx.font = '7px "Silkscreen", monospace';
-      ctx.fillText('x', x + w - 10, topY + 8);
-      topY += tbH;
-    }
-
-    // Watchdog progress strip
-    const wdRatio = typing ? Math.max(0.08, 1 - c / 2.25) : 0;
-    ctx.fillStyle = form === 'bios' ? '#000055' : form === 'gui' ? '#808080' : '#000000';
-    ctx.fillRect(x + 2, topY, w - 4, 3);
-    if (wdRatio > 0) {
-      ctx.fillStyle = wdCol;
-      ctx.fillRect(x + 2, topY, (w - 4) * wdRatio, 3);
-    }
-    topY += 5;
-
-    // Prompt line
-    const innerPad = form === 'bios' ? 8 : 6;
-    const promptSize = Math.max(10, Math.round(h * 0.2));
-    ctx.font = `${promptSize}px "VT323", monospace`;
-    ctx.fillStyle = promptCol;
-    const maxPromptChars = Math.max(12, Math.floor((w - innerPad * 2) / (promptSize * 0.52)));
-    const promptText = clip.prompt.length > maxPromptChars ? `${clip.prompt.slice(0, maxPromptChars - 1)}…` : clip.prompt;
-    ctx.fillText(promptText, x + innerPad, topY + promptSize);
-
-    // Input line (re-typing the real answer in the layer's exact caret idiom)
-    const inputY = topY + promptSize + 5;
-    const inputH = Math.max(14, Math.round(h * 0.27));
-    const caret = FORMS[form].caret();
-    const fullAns = clip.timedOut ? 'TIMEOUT' : clip.answer;
-    const shownLen = typing ? Math.max(1, Math.floor((c / 2.0) * fullAns.length)) : fullAns.length;
-    const typed = fullAns.slice(0, shownLen);
-    const blink = typing && form !== 'smm' && Math.floor(cycleT * 6) % 2 === 0 ? '▌' : '';
-
-    if (inputBg) {
-      const boxInputW = form === 'gui' ? w - innerPad * 2 - 22 : w - innerPad * 2;
-      ctx.fillStyle = inputBg;
-      ctx.fillRect(x + innerPad, inputY, boxInputW, inputH);
-      if (form === 'gui') {
-        // Classic GUI "OK" button on the right
-        ctx.fillStyle = '#d4d0c8';
-        ctx.fillRect(x + innerPad + boxInputW + 3, inputY, 19, inputH);
-        ctx.strokeStyle = '#404040';
-        ctx.lineWidth = 1;
-        ctx.strokeRect(x + innerPad + boxInputW + 3.5, inputY + 0.5, 18, inputH - 1);
-        ctx.fillStyle = '#16141c';
-        ctx.font = '7px "Silkscreen", monospace';
-        ctx.fillText('OK', x + innerPad + boxInputW + 5, inputY + inputH - 4);
-      }
-    } else {
-      // Bottom input rule for terminal/shell/serial/raw/repl forms
-      ctx.fillStyle = form === 'raw' ? '#e8eeff' : '#34303f';
-      ctx.fillRect(x + innerPad, inputY + inputH, w - innerPad * 2, 1.5);
-    }
-
-    const ansSize = Math.max(11, Math.round(h * 0.22));
-    ctx.font = `${ansSize}px "VT323", monospace`;
-    const prefix = caret ? `${caret} ` : '';
-    const suffix = form === 'bios' ? ' ]' : '';
-    const maxAnsChars = Math.max(10, Math.floor((w - innerPad * 2 - (form === 'gui' ? 24 : 4)) / (ansSize * 0.5)));
-    const startX = x + innerPad + (inputBg ? 3 : 0);
-    const baseY = inputY + inputH - 3;
-    let curX = startX;
-    if (prefix) {
-      ctx.fillStyle = inputBg ? inputInk : caretCol;
-      ctx.fillText(prefix, curX, baseY);
-      curX += ctx.measureText(prefix).width;
-    }
-    const bodyLine = `${typed}${blink}${suffix}`.slice(0, Math.max(4, maxAnsChars - prefix.length));
-    ctx.fillStyle = clip.timedOut ? '#ff5f7a' : inputBg ? inputInk : inkCol;
-    ctx.fillText(bodyLine, curX, baseY);
-
-    // Score + tier readout at bottom of prompt box (pops in when scored)
-    if (scored) {
-      const popLift = !this.reduced && c < 2.5 ? Math.round((1 - (c - 2.1) / 0.4) * 3) : 0;
-      const footY = y + h - 5 - popLift;
-      ctx.font = '8px "Silkscreen", monospace';
-      // Keep legibility on light GUI / bright BIOS panels
-      if (form === 'gui' || form === 'bios') {
-        ctx.fillStyle = '#16141c';
-        ctx.fillRect(x + innerPad - 1, footY - 8, w - innerPad * 2 + 2, 10);
-      }
-      ctx.fillStyle = accent;
-      const tierLabel = clip.tier ? TIERS[clip.tier].name : 'Time’s up';
-      const rightLabel = clip.timedOut ? '+0' : `+${clip.pushed}`;
-      const maxTierChars = Math.max(8, Math.floor((w - innerPad * 2 - 28) / 5.5));
-      ctx.fillText(tierLabel.slice(0, maxTierChars), x + innerPad, footY);
-      const rw = ctx.measureText(rightLabel).width;
-      ctx.fillText(rightLabel, x + w - innerPad - rw, footY);
-    }
-  }
-
-  /** Act 3–4 Foreground: crisp pixel props bouncing off each other, screen edges, and the Victory Card's perimeter. */
-  private stepAndRenderProps(ctx: CanvasRenderingContext2D, dt: number, emergeP: number) {
-    const pad = 8;
-    // Poll card bounding rect at most 4x/sec instead of forcing a 60Hz layout read every frame.
-    if (this.lastAt - this.cardRectAt >= 250) {
-      this.cachedCardRect = this.opts?.cardRect() ?? null;
-      this.cardRectAt = this.lastAt;
-    }
-    const rawCard = this.cachedCardRect;
-    const card =
-      rawCard && rawCard.width > 20 && rawCard.height > 20
-        ? {
-            left: toCss(rawCard.left) - 10,
-            right: toCss(rawCard.right) + 10,
-            top: toCss(rawCard.top) - 10,
-            bottom: toCss(rawCard.bottom) + 10,
-          }
-        : null;
-
-    const settling = emergeP >= 0.7;
-
-    // 1. Integrate velocities with gentle drag after initial burst
-    for (const pr of this.props) {
-      pr.alpha = Math.min(1, pr.alpha + dt * 3.5);
-      if (this.reduced) {
-        pr.x = clamp(pr.x + pr.vx * dt * 0.25, pad + pr.r, Math.max(pad + pr.r, this.vw - pad - pr.r));
-        pr.y = clamp(pr.y + pr.vy * dt * 0.25, pad + pr.r, Math.max(pad + pr.r, this.vh - pad - pr.r));
-        pr.vx *= 0.85;
-        pr.vy *= 0.85;
-        continue;
-      }
-
-      pr.x += pr.vx * dt;
-      pr.y += pr.vy * dt;
-      pr.rot += pr.vrot * dt;
-
-      const spd = Math.hypot(pr.vx, pr.vy);
-      if (settling && spd > 92) {
-        const damp = Math.exp(-dt * 2.4);
-        pr.vx *= damp;
-        pr.vy *= damp;
-      } else if (settling && spd < 34 && spd > 0.1) {
-        const boost = 1 + dt * 0.8;
-        pr.vx *= boost;
-        pr.vy *= boost;
-      }
-    }
-
-    // 2. Pairwise elastic circle-circle prop collisions FIRST (before boundary & card clamping)
-    if (!this.reduced) {
-      for (let i = 0; i < this.props.length; i++) {
-        const a = this.props[i]!;
-        for (let j = i + 1; j < this.props.length; j++) {
-          const b = this.props[j]!;
-          const dx = b.x - a.x;
-          const dy = b.y - a.y;
-          const minDist = a.r + b.r;
-          const d2 = dx * dx + dy * dy;
-          if (d2 >= minDist * minDist || d2 < 0.001) continue;
-          const dist = Math.sqrt(d2);
-          const nx = dx / dist;
-          const ny = dy / dist;
-          const overlap = (minDist - dist) * 0.5;
-          a.x -= nx * overlap;
-          a.y -= ny * overlap;
-          b.x += nx * overlap;
-          b.y += ny * overlap;
-
-          const rvx = b.vx - a.vx;
-          const rvy = b.vy - a.vy;
-          const vn = rvx * nx + rvy * ny;
-          if (vn < 0) {
-            const imp = -0.94 * vn;
-            a.vx -= imp * nx;
-            a.vy -= imp * ny;
-            b.vx += imp * nx;
-            b.vy += imp * ny;
-            if (settling && Math.abs(vn) > 25) {
-              const pan = (((a.x + b.x) * 0.5) / Math.max(1, this.vw)) * 2 - 1;
-              sound.singularityBounce(pan, Math.min(1, Math.abs(vn) / 150));
-            }
-          }
-        }
-      }
-    }
-
-    // 3. Victory Card perimeter bounce + viewport edge clamping (with viewport-clearance filtering for narrow mobile screens)
-    if (!this.reduced) {
-      for (const pr of this.props) {
-        const spd = Math.hypot(pr.vx, pr.vy);
-        let bounced = false;
-
-        if (card) {
-          const closestX = clamp(pr.x, card.left, card.right);
-          const closestY = clamp(pr.y, card.top, card.bottom);
-          const dx = pr.x - closestX;
-          const dy = pr.y - closestY;
-          const dist2 = dx * dx + dy * dy;
-          if (dist2 < pr.r * pr.r) {
-            if (dist2 < 0.01) {
-              // Inside the card rect: only consider perimeter edges that have enough room inside the viewport.
-              const candidates: { edge: 'l' | 'r' | 't' | 'b'; dist: number }[] = [];
-              if (card.left - pr.r >= pad) candidates.push({ edge: 'l', dist: Math.abs(pr.x - card.left) });
-              if (card.right + pr.r <= this.vw - pad) candidates.push({ edge: 'r', dist: Math.abs(card.right - pr.x) });
-              if (card.top - pr.r >= pad) candidates.push({ edge: 't', dist: Math.abs(pr.y - card.top) });
-              if (card.bottom + pr.r <= this.vh - pad) candidates.push({ edge: 'b', dist: Math.abs(card.bottom - pr.y) });
-              if (candidates.length > 0) {
-                candidates.sort((a, b) => a.dist - b.dist);
-                const best = candidates[0]!.edge;
-                if (best === 'l') {
-                  pr.x = card.left - pr.r;
-                  pr.vx = -Math.max(48, Math.abs(pr.vx));
-                } else if (best === 'r') {
-                  pr.x = card.right + pr.r;
-                  pr.vx = Math.max(48, Math.abs(pr.vx));
-                } else if (best === 't') {
-                  pr.y = card.top - pr.r;
-                  pr.vy = -Math.max(48, Math.abs(pr.vy));
-                } else {
-                  pr.y = card.bottom + pr.r;
-                  pr.vy = Math.max(48, Math.abs(pr.vy));
-                }
-              }
-            } else {
-              const dist = Math.sqrt(dist2);
-              const nx = dx / dist;
-              const ny = dy / dist;
-              const pushX = closestX + nx * pr.r;
-              const pushY = closestY + ny * pr.r;
-              // Only push out if destination stays within viewport bounds (prevents narrow-mobile pinching)
-              if (pushX - pr.r >= pad && pushX + pr.r <= this.vw - pad && pushY - pr.r >= pad && pushY + pr.r <= this.vh - pad) {
-                pr.x = pushX;
-                pr.y = pushY;
-              }
-              const dot = pr.vx * nx + pr.vy * ny;
-              if (dot < 0) {
-                pr.vx -= 1.9 * dot * nx;
-                pr.vy -= 1.9 * dot * ny;
-                bounced = true;
-              }
-            }
-          }
-        }
-
-        if (pr.x - pr.r < pad) {
-          pr.x = pad + pr.r;
-          pr.vx = Math.abs(pr.vx) * 0.92;
-          bounced = true;
-        } else if (pr.x + pr.r > this.vw - pad) {
-          pr.x = Math.max(pad + pr.r, this.vw - pad - pr.r);
-          pr.vx = -Math.abs(pr.vx) * 0.92;
-          bounced = true;
-        }
-        if (pr.y - pr.r < pad) {
-          pr.y = pad + pr.r;
-          pr.vy = Math.abs(pr.vy) * 0.92;
-          bounced = true;
-        } else if (pr.y + pr.r > this.vh - pad) {
-          pr.y = Math.max(pad + pr.r, this.vh - pad - pr.r);
-          pr.vy = -Math.abs(pr.vy) * 0.92;
-          bounced = true;
-        }
-
-        if (bounced && settling) {
-          const pan = (pr.x / Math.max(1, this.vw)) * 2 - 1;
-          sound.singularityBounce(pan, Math.min(1, spd / 160));
-        }
-      }
-    }
-
-    // 4. Draw crisp pixel props in foreground
-    ctx.imageSmoothingEnabled = false;
-    for (const pr of this.props) {
-      if (pr.alpha <= 0.01) continue;
-      ctx.save();
-      ctx.globalAlpha = pr.alpha;
-      ctx.translate(Math.round(pr.x), Math.round(pr.y));
-      ctx.rotate(pr.rot);
-      ctx.drawImage(pr.img, Math.round(-pr.w / 2), Math.round(-pr.h / 2), pr.w, pr.h);
-      ctx.restore();
-    }
   }
 }

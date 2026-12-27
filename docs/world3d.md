@@ -54,7 +54,7 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
   whatever did not stand when the dive set off was passed by the usual fall: after a quick answer, everything. Now `Dive.plan` goes only as far as the rooms stand; the
   cursor rests at the top of the last one, rooms left behind are let go, the next is built although the reaction goes on (`waiting`), and the dive goes on, each stretch a passage with sounds of its own
   (`Scene.setOff`). While it waits it is the wait that counts, not the frame: the room is built in steps of up to 300 ms (`WAITED_FOR_MS`, `SP_TURN`) without waiting for frames, and the one it rests in
-  is drawn less often on a machine that needs the time (`WAITED_SHARE`). It waits at most `ROOM_WAIT_MS` for a room, 14 s (owner, 2026-12-26: "up to 14 I'd say"; 8 s until 0.40.1), then takes the usual falls for what is left. A dive into the next layer alone never waits, nor does one while nothing may be built (the intro) or
+  is drawn less often on a machine that needs the time (`WAITED_SHARE`). It waits at most `ROOM_WAIT_MS` for a room, 14 s (owner, 2026-12-26: "up to 14 I'd say"; 8 s until 0.41.0), then takes the usual falls for what is left. A dive into the next layer alone never waits, nor does one while nothing may be built (the intro) or
   where there are only stills. `phone-dives.test.ts` plays it on phones and tablets with rooms that take 4 s each, and slower ones; how long a real phone takes is not measured.
 - **Short building turns can make a waiting dive stand longer** than building rooms whole did: less is ready when the answer comes, and the dive waits for the rest. The owner accepts it for
   very long early dives on slow phones (2026-12-26). In the test's model of a slow phone, with rooms of 4 s, a Bit Flip as the first answer took 23.5 s in place of 23.1 when given at once,
@@ -115,7 +115,7 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 The workshop is `.lavish/fidelity/` (not in git; tracked copy in `design/fidelity/`). After rebuilding `layer-<id>.html`:
 
 1. `node scripts/world3d/pack.mjs`: every page into `public/world/`, shared code once, names by content, and `rooms.json`.
-2. `scripts/world3d/stills.mjs <id>` (its header says how), if the room's look changed.
+2. `scripts/world3d/stills.mjs <id>` and `scripts/world3d/ending.mjs <id>` (their headers say how), if the room's look changed: the second takes its picture for Endless's last screen (`docs/modes.md`).
 3. Commit `public/world/` and `rooms.json` together; `dive.test.ts` fails if a file is missing.
 
 What a scene or a way must keep to for its steps: its long functions use neither `this` nor `arguments` (packing fails otherwise), and what a canvasTex painter

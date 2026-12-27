@@ -3,9 +3,9 @@ import { describe, expect, it } from 'vitest';
 import { CELL_H, CELL_W, GAP, GLYPHS, SPACE, layoutWord, wordWidth, wordmarkCanvas } from './wordmark';
 
 describe('wordmark', () => {
-  it('every glyph is a 7x9 grid', () => {
+  it('every glyph is a 7x9 grid, or 7x11 where it hangs below the line', () => {
     for (const [k, rows] of Object.entries(GLYPHS)) {
-      expect(rows, k).toHaveLength(CELL_H);
+      expect(rows, k).toHaveLength('y,'.includes(k) ? 11 : CELL_H);
       for (const r of rows) expect(r, k).toHaveLength(CELL_W);
     }
   });

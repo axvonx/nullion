@@ -189,7 +189,7 @@ export function diveMs(frames: number, fast = false): number {
 /**
  * A dive through several layers waits this long at most, in the layer it has reached, for the 3D room of the next one to be
  * built; then it goes on by the usual falls. A phone builds a room in some seconds and holds only a few at once.
- * 14 s: the owner, 2026-12-26 ("up to 14 I'd say"). It was 8 until 0.40.1; rooms are built in short turns since, and a wait starts with more left to build.
+ * 14 s: the owner, 2026-12-26 ("up to 14 I'd say"). It was 8 until 0.41.0; rooms are built in short turns since, and a wait starts with more left to build.
  */
 export const ROOM_WAIT_MS = 14_000;
 

@@ -40,7 +40,7 @@ import { wordmarkCanvas } from './wordmark';
 import { mountUiScale, toCss } from './ui-scale';
 import { recordMiss } from '../game/misses';
 import { InvalidRecord, store, type Codec } from '../storage';
-import { prepareSingularityScore, SingularityFinale, type SingularityClip } from '../render/singularity';
+import { prepareSingularityScore, SingularityFinale } from '../render/singularity';
 
 /** The answer being typed, kept across a reload of the same round (`k` is the round's draftScope). */
 interface Draft {
@@ -1048,9 +1048,9 @@ ${REVEAL_HTML}`;
     });
   }
 
-  /** Whether the world can be seen: the intro covers it for most of its length, and then the scene need not draw. */
+  /** Whether the world can be seen: the intro covers it for most of its length, and Endless's last screen for good, and then the scene need not draw. */
   get worldShows(): boolean {
-    return this.intro?.worldShows ?? true;
+    return (this.intro?.worldShows ?? true) && !this.singularity.hidesWorld;
   }
 
   /** Whether the world may take steps long enough to be seen: not while the intro's film runs. */
@@ -1551,32 +1551,18 @@ ${REVEAL_HTML}`;
     return this.singularityTriggered || this.singularity.isActive;
   }
 
-  /** Play the 4-act Landauer Limit Singularity Finale, culminating in the Endless Victory Card. */
+  /** Play the Landauer limit's finale: the pull, the black, then Endless's last screen with the run's card under it. */
   playSingularity(rows: RecordRow[], depth: number, puzzle: number, onCardRendered?: () => void) {
     if (!this.scene) throw new Error('Hud.playSingularity before bind()');
     if (this.singularityTriggered || this.singularity.isActive) return;
     this.singularityTriggered = true;
     this.reveal.close(false);
-    let cumDepth = 0;
-    const clips: SingularityClip[] = [];
-    for (const r of rows) {
-      const pushed = r.kind === 'answer' ? r.pushed : 0;
-      const layer = layerAt(cumDepth, 'endless').id;
-      if (r.prompt) {
-        clips.push(
-          r.kind === 'answer'
-            ? { prompt: r.prompt, answer: r.name, tier: r.tier, pushed, layer }
-            : { prompt: r.prompt, answer: '', pushed, timedOut: r.miss === 'timeout', layer },
-        );
-      }
-      cumDepth += pushed;
-    }
     // The stack holds new layers back during play; show the run's whole stack before the finale unwinds it.
     this.layerStack.flushTo(depth, 'endless');
     this.layerStack.setFrames(framesLabel(depth));
     this.singularity.start({
       root: this.root,
-      clips,
+      words: text('end-card.ending.message'),
       cursorWarp: (warp) => this.scene!.setCursorWarp(warp),
       worldWarp: (warp) => this.scene!.setWorldWarp(warp),
       hole: () => this.scene!.landauerHoleCss(),
@@ -1595,7 +1581,6 @@ ${REVEAL_HTML}`;
         if (onCardRendered) void this.cardEntranceDone().then(onCardRendered);
         this.announceCardSettled();
       },
-      cardRect: () => (this.card.isShown && !this.card.isStowed ? this.els.console.getBoundingClientRect() : null),
     });
   }
 

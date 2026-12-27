@@ -18,6 +18,11 @@ player-facing release notes, when they exist, live in `writing/`.
 - World and Field Manual: the golem and the leshy are drawn three to four times as fast and look the same, so the game keeps its frames on days when one of them is in the room. (patch)
 - Field Manual: if one creature's 3D drawing fails, the game carries on with its flat picture instead of showing the error page. (patch)
 
+## 0.41.0-alpha — 2026-12-26
+
+- Endless: a new last screen. The rooms of the stack come out of the Landauer hole as rings, with “Goodbye, world!” painted on its turning disc; scroll down for the run, its answers lying in the rooms they were given in. The wall of replays, the bouncing props and the grey true endless button are gone. (minor)
+- Endless: the shared result of a run that reached the bottom says “The end of endless: all 33 layers”. (patch)
+
 ## 0.40.1-alpha — 2026-12-26
 
 - Endless: a run that reaches the bottom ends there. Re-enter endless starts a new run instead of dropping you back at the black hole, and the run counts: its depth can be your best, and it joins the log of finished runs. (patch)

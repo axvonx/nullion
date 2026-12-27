@@ -22,7 +22,7 @@ const machine = vi.hoisted(() => ({ ms: 0, broken: false as boolean, up: new Set
   /** How the work is cut up: hardly (undefined: WHOLE_MS), as the game says (null), or in turns of so many ms. */
   turns: undefined as undefined | null | number, took: [] as { waits: boolean; turn: number }[], waits: (): boolean => false, rested: 0,
   own: 0, due: 0, busy: 0, frames: [] as ((t: number) => void)[] }));
-/** The longest steps rooms were built in until 0.40.1, on a computer slowed four times. */
+/** The longest steps rooms were built in until 0.41.0, on a computer slowed four times. */
 const WHOLE_MS = 400;
 vi.mock('./world3d/room', async (importReal) => {
   const real = await importReal<typeof import('./world3d/room')>();
@@ -224,7 +224,7 @@ describe('a long dive on a phone', () => {
 
   it.each([0, 1000, 3000, 6000, 9000, 15_000])('loses no way down to the short turns of the question, answered %i ms after the game opened', async (idle) => {
     const o = { mode: 'daily', from: 0, tier: 'bitflip', ms: 4000, idle, own: 40, loaded: true } as const;
-    const whole = await dive(o); // as rooms were built until 0.40.1
+    const whole = await dive(o); // as rooms were built until 0.41.0
     expect(machine.ways).toEqual(whole.passed);
     machine.turns = null;
     const r = await dive(o);
@@ -237,7 +237,7 @@ describe('a long dive on a phone', () => {
     expect(r.took).toBeLessThan(whole.took + 1000 + idle / 2); // the question's short turns get half as much done, or more
   }, 30_000);
 
-  // [a room, answered after, a picture, the loading screen was seen out]: each lost every way down at 8 s (until 0.40.1)
+  // [a room, answered after, a picture, the loading screen was seen out]: each lost every way down at 8 s (until 0.41.0)
   it.each([
     [5500, 5000, 40, false], [6500, 9000, 40, false], [5500, 1000, 40, false], [6500, 1000, 40, false], [6500, 3000, 40, false],
     [5500, 1000, 40, true], [6500, 1000, 40, true], [6500, 3000, 40, true],
