@@ -131,18 +131,28 @@ class Air {
 }
 // The air at time t: same t, same picture. Snapshots every 10 s let a step back (a thumbnail drawn at t = 0 while the
 // page runs) resume from the nearest earlier state instead of the start.
-const SIM = { cur: null, snaps: new Map() };
+// In the game nobody sees the air while the room waits for the player or the page is away, and stepping through all of
+// that in the next picture held a phone for a third of a second in the middle of a fall (2026-12-26). So there the air
+// stands still over a gap: MOST steps after the last picture it stops, and goes on with the next one. The gaps are kept,
+// so a moment asked for again has the picture it had. The workshop, which jumps about in time, has every step.
+const MOST = 12;                                           // steps: a second, more than any pause between two pictures somebody watches
+const SIM = { cur: null, head: null, snaps: new Map(), asked: 0, gaps: [] }; // head: the furthest air so far; asked: the furthest moment, in steps with the gaps in; gaps: { from, to, lost: steps left out up to its end }
+/** How many steps the air has taken at time t. */
+function stepsAt(t) {
+  const at = Math.max(0, Math.round((t + WARM) / STEP)), { asked, gaps } = SIM;
+  if (globalThis.SP_GAME && asked && at > asked + MOST) gaps.push({ from: asked + MOST, to: at, lost: (gaps.at(-1)?.lost ?? 0) + at - asked - MOST });
+  SIM.asked = Math.max(asked, at);
+  for (let k = gaps.length - 1; k >= 0; k--) if (at > gaps[k].from) return Math.max(at, gaps[k].to) - gaps[k].lost;
+  return at;
+}
 function airAt(t) { const s = airTo(t); for (;;) { const q = s.next(); if (q.done) return q.value; } }
 /** The same, a few steps at a time (three/kit.js, inParts). It works on an air of its own until it is done: a picture of another moment may be drawn in between, which moves SIM.cur on. */
 function* airTo(t) {
-  const target = Math.max(0, Math.round((t + WARM) / STEP));
-  let a = SIM.cur;
-  if (a && a.n < target) a = a.clone();
-  if (!a || a.n > target) {
-    let best = -1; for (const k of SIM.snaps.keys()) if (k <= target && k > best) best = k;
-    a = best >= 0 ? SIM.snaps.get(best).clone() : new Air();
-  }
+  const target = stepsAt(t); let a = null;
+  for (const s of [SIM.cur, SIM.head, ...SIM.snaps.values()]) if (s && s.n <= target && (!a || s.n > a.n)) a = s;
+  a = !a ? new Air() : a.n < target ? a.clone() : a;
   while (a.n < target) { a.step(); if (a.n % SNAP_EVERY === 0 && !SIM.snaps.has(a.n) && SIM.snaps.size < 400) SIM.snaps.set(a.n, a.clone()); yield; }
+  if (!SIM.head || a.n > SIM.head.n) SIM.head = a;
   return (SIM.cur = a);
 }
 

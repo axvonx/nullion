@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { setFlagsFromString } from 'node:v8';
 import { runInNewContext } from 'node:vm';
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import * as T3 from '../../design/fidelity/three/kit.js';
 import { sceneInSteps, wayInSteps } from './steps.mjs';
 
@@ -105,11 +105,12 @@ describe('a picture on the screen between two turns of building', () => {
     expect(from > 0 && to > from).toBe(true);
     const { hash2 } = T3, cl = (v) => Math.max(0, Math.min(1, v));
     const vnoise = (x, y) => { const i = Math.floor(x), j = Math.floor(y), u = x - i, v = y - j; return (hash2(i, j) * (1 - u) + hash2(i + 1, j) * u) * (1 - v) + (hash2(i, j + 1) * (1 - u) + hash2(i + 1, j + 1) * u) * v; };
-    return new Function('hash2', 'vnoise', 'clamp01', `${text.slice(from, to).replace('WARM = 40', 'WARM = 4')}\nreturn { airAt, airTo };`)(hash2, vnoise, cl);
+    return new Function('hash2', 'vnoise', 'clamp01', `${text.slice(from, to).replace('WARM = 40', 'WARM = 4')}\nreturn { airAt, airTo, Air };`)(hash2, vnoise, cl);
   };
   const state = (a) => ({ n: a.n, mx: [...a.mx], my: [...a.my], vx: [...a.vx], T: [...a.T] });
 
-  it('is drawn whole at its own moment, and leaves what is half built to go on', () => {
+  it.each([['workshop', false], ['game', true]])('is drawn whole at its own moment, and leaves what is half built to go on (%s)', (_where, game) => {
+    vi.stubGlobal('SP_GAME', game);
     const plain = airOf(), room = airOf(), dust = {};
     const at = (t) => state(T3.inParts(dust, [t], () => room.airTo(t)));
     const build = (t) => { let got; const draw = () => { got = at(t); }; return { draw, got: () => got }; };
@@ -124,6 +125,55 @@ describe('a picture on the screen between two turns of building', () => {
     expect(live).toBeGreaterThan(5);
     expect(b.got()).toEqual(state(airOf().airAt(3)));
     expect(at(t + 1)).toEqual(state(plain.airAt(t + 1)));
+    vi.unstubAllGlobals();
+  });
+  describe('the dust of Libraries, in the game', () => {
+    beforeEach(() => vi.stubGlobal('SP_GAME', true));
+    afterEach(() => vi.unstubAllGlobals());
+    /** The air, and how many steps `f` made it take. */
+    const counted = () => {
+      const air = airOf(), { step } = air.Air.prototype; let n = 0;
+      air.Air.prototype.step = function () { n++; step.call(this); };
+      return { ...air, cost: (f) => { const was = n; f(); return n - was; } };
+    };
+    const SECOND = 12;
+
+    it('does not catch up on the time nobody saw', () => {
+      const a = counted();
+      a.airAt(3);
+      for (const t of [63, 64, 400, 4000]) expect(a.cost(() => a.airAt(t)), `at ${t} s`).toBeLessThanOrEqual(SECOND);
+    });
+    it('goes on from the air it had, at its usual pace', () => {
+      const a = airOf(), whole = airOf(), { n } = a.airAt(3);
+      expect(state(a.airAt(63))).toEqual(state(whole.airAt(3 + 1))); // a second on, not sixty
+      for (let k = 1; k <= 40; k++) expect(state(a.airAt(63 + k / 8))).toEqual(state(whole.airAt(4 + k / 8)));
+      expect(a.airAt(68).n).toBe(n + 6 * SECOND);
+    });
+    it('leaves out nothing while somebody watches, however seldom it is drawn', () => {
+      const a = airOf(), whole = airOf();
+      for (const t of [3, 3.04, 3.2, 3.7, 4.7, 5.7]) expect(a.airAt(t).n).toBe(whole.airAt(t).n);
+      expect(a.airAt(5.7).n - a.airAt(3).n).toBe(Math.round(2.7 * SECOND));
+    });
+    it('has the same picture for the same moment, gap or no gap', () => {
+      const a = counted(), had = [3, 4, 63, 64, 200, 201].map((t) => [t, state(a.airAt(t))]);
+      for (const [t, s] of [...had].reverse()) expect(state(a.airAt(t)), `at ${t} s`).toEqual(s);
+      expect(a.cost(() => a.airAt(0))).toBeLessThanOrEqual(120); // a look back starts from a snapshot
+      expect(a.cost(() => a.airAt(201.5))).toBeLessThanOrEqual(SECOND); // and leaves the newest air where it was
+      expect(a.airAt(30).n).toBe(a.airAt(63).n); // in the gap it stands still
+    });
+    it('is not pulled back by one that was half built when the pictures went on', () => {
+      const a = counted(), half = a.airTo(3);
+      half.next();
+      a.airAt(3.5);
+      const { n } = a.airAt(60);
+      T3.through(half);
+      expect(a.cost(() => expect(a.airAt(60.5).n).toBe(n + 6))).toBeLessThanOrEqual(SECOND);
+    });
+  });
+  it('has every step of the dust in the workshop, which jumps about in time', () => {
+    const a = airOf();
+    a.airAt(0);
+    expect(state(a.airAt(20))).toEqual(state(airOf().airAt(20)));
   });
   it('takes over what is half built if it is the same thing', () => {
     const who = {}; let built = 0;
