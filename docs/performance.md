@@ -52,7 +52,7 @@ What is left is one halt of 100 to 200 ms at the first Enter, in both: the sound
 Firefox 162 and WebKit 27.2 (Playwright's build, not Safari itself) stand their rooms in workers too.
 
 **Memory:** the page takes about 170 MB more at a phone's size (640 against 470 MB with three rooms standing) and 210 MB more at a computer's (`memory.mjs`). After a garbage collection the two are alike (377 and 372 MB):
-an idle worker leaves its garbage lying. All of Endless in one walk never had more than 5 workers.
+an idle worker leaves its garbage lying. Over a long game workers hold less, as an ended worker takes everything with it: after one walk through all of Endless the page held 990 MB, against 1,330 MB with frames (one walk each), and never had more than 5 workers.
 
 **Not known:** how a phone with little memory takes that; Safari itself. A floor asked for in the middle of a fall comes a moment late, and the still picture's is shown until then.
 
