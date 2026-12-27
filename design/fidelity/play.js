@@ -20,8 +20,10 @@ const CLASH = new Set(window.SP_CLASH ?? []), clashes = (o) => { let n = 0; for 
 function out(n) {
   const awake = new Set(), list = deal(n).map((x) => x.c.k).filter((k) => { const p = L.pairs[k]?.prop; if (p && awake.has(p)) return false; awake.add(p); return true; }); // two critters of one prop (the sweeper cart, the phantom wall): only the first comes that day,
   const common = (turn) => { const more = all.filter((c) => c.r === 'common' && !own[c.k] && !L.pairs[c.k] && !L.walk?.who[c.k] && !L.own?.[c.k] && !list.includes(c.k)); return more[Math.floor(rng(n * 104729 + turn * 7)() * more.length)].k; };
+  const V = L.visits, grand = V && (n === window.SP_GUEST_DAY || rng(n * 6151 + 17)() < 1 / V.days); // somebody with a stage: those who walk, and those who would stand on it, stay home
+  if (grand) { for (let i = list.length - 1; i >= 0; i--) if (L.walk?.who[list[i]] || L.own?.[list[i]] || own[list[i]]) list.splice(i, 1); while (list.length > 2) list.pop(); list.unshift(V.k); }
   if (list.length < 3) list.push(common(0)); // and a common one in the other's stead when fewer than three would be left
-  const at = (q) => { const taken_ = new Set(list.flatMap((k) => L.mine?.[k]?.takes ?? [])), sp = spotsFor(n, q).filter((s) => !taken_.has(s.id)); let i = 0; return list.map((k) => ({ k, spot: own[k] ? null : L.own?.[k]?.id ?? sp[i++].id })); }; // where one of the game's own walks, nobody stands
+  const at = (q) => { const taken_ = new Set(list.flatMap((k) => (L.mine?.[k] ?? L.own?.[k])?.takes ?? [])), sp = spotsFor(n, q).filter((s) => !taken_.has(s.id)); let i = 0; return list.map((k) => ({ k, spot: own[k] ? null : L.own?.[k]?.id ?? sp[i++].id })); }; // where one of the game's own walks, nobody stands
   let o, least; for (let swap = 0; swap < 9; swap++) { o = at(0); least = clashes(o); for (let q = 1; least && q < 60; q++) { const p = at(q), c = clashes(p); if (c < least) { o = p; least = c; } } // places are dealt again while two would stand in each other's picture
     if (!least) break; const bad = o.findLast((e) => o.some((f) => clashes([e, f]))), k = list.indexOf(bad.k); if (list.length > 3) list.splice(k, 1); else list[k] = common(swap + 1); } // no way to stand them: the later one stays home, a common one comes when three would not be left
   if (least) throw new Error(`day ${n}: no places without an overlap`);

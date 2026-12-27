@@ -55,6 +55,8 @@ for layer, near in LAYERS.items():
 for c in json.load(open('ideas/night/cast.json')):
     if c['layer'] in DAILY or c['layer'] not in ENDLESS: raise SystemExit(f"{c['id']}: {c['layer']} is no Endless layer")
     out[c['layer']].append(dict(k=c['id'], name=c['name'], r=c['rarity'], l=c['layer'], a=[], src='ideas/night/sketches.js', id=c['id'], webp=f"ideas/night/{c['id']}.webp", how=c['means']))
+# the Audio Driver (owner, 2026-12-26): its room draws it from dj.js on the music's clock (build.py); this entry is for the Field Manual's model
+out['drivers'].append(dict(k='audio-driver-drivers', name='Audio Driver', r='epic', l='drivers', a=[], src='props3t/dj.sketch.js', id='audio-driver', how='Keeps the sound buffer filled.', stage=True))
 if bad: raise SystemExit('nothing written, the drawing of these is not known:\n' + '\n'.join(sorted(set(bad))))
 W = {'manifest.json': {**out, 'pool': [{q: c[q] for q in 'krla'} for c in R if c['k'] not in PROPS]}, 'endless.json': ENDLESS}
 for f, v in W.items():

@@ -123,8 +123,8 @@ if a.props3t:
         if a.play: # the critter page's drawings, who they are, and where they stand
             import subprocess, tempfile
             with tempfile.TemporaryDirectory() as td:
-                subprocess.run(['node', str(d / 'props3t/critters/build.mjs'), layer, td + '/s.js'], check=True, stdout=subprocess.DEVNULL); _s = pathlib.Path(td + '/s.js').read_text(); js.append(_s.replace('</script', '<\\/script'))
-            _m = json.loads((d / 'props3t/critters/manifest.json').read_text()); js.append('window.SP_ROSTER = ' + json.dumps({layer: [c for c in _m[layer] if not c.get('prop')]}, ensure_ascii=False) + '; window.SP_POOL = ' + json.dumps(_m['pool']) + ';')
+                subprocess.run(['node', str(d / 'props3t/critters/build.mjs'), layer, td + '/s.js'], check=True, stdout=subprocess.DEVNULL); _s = pathlib.Path(td + '/s.js').read_text() + ''.join((d / 'props3t' / f).read_text() for f in (['dj.data.js', 'dj.js'] if layer == 'drivers' else [])); js.append(_s.replace('</script', '<\\/script'))
+            _m = json.loads((d / 'props3t/critters/manifest.json').read_text()); js.append('window.SP_ROSTER = ' + json.dumps({layer: [c for c in _m[layer] if not c.get('prop') and not c.get('stage')] + ([{'k': 'audio-driver-drivers', 'name': 'Audio Driver', 'r': 'epic', 'a': [], 'how': 'A blob disc jockey in headphones, on a stage of its own: the kick moves it, the speakers and the lights.'}] if layer == 'drivers' else [])}, ensure_ascii=False) + '; window.SP_POOL = ' + json.dumps(_m['pool']) + ';')
             _cl = d / 'props3t/critters/clash' / f'{layer}.json'; js.append('window.SP_CLASH = ' + (_cl.read_text().strip() if _cl.exists() else '[]') + ';')  # who may not stand beside whom (tools/props/clash.mjs)
             # what each critter takes up over its loop, measured once (tools/props/measure.mjs) and kept until a drawing, a pair or the measuring changes; without it the page measures on opening, which took seconds
             import hashlib

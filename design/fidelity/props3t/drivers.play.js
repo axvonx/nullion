@@ -5,11 +5,14 @@ const PAIRS = {}, V = 0.37; // no pair settled
 P3C.layer('drivers', { vid: VID, title: 'Drivers', solo: 'r1', glow: 0.8, floor: 0, critters: window.SP_ROSTER['drivers'], pairs: PAIRS, still: {}, mine: { 'crit-beetle@drivers': { day: ['crit1'] } }, // it runs its long trace right through the bay
   // natural sizes: small animals and hand-held things smaller than the big ones
   size: { 'relay-moth-drivers': 0.88, 'stuck-bell-drivers': 0.82, 'frog-drivers': 0.88, 'fever-haze-uarch': 0.88, 'gremlin-drivers': 0.92, 'posted-swift-bus-fabric': 0.88 },
-  own: { gecko: { id: 'board', at: [1.06, 0.56, 6.8], room: [1.02, 1.2, 0.5], w: 30, h: 24, clears: ['aisle', 'base'] }, // the gecko runs over its own board, which stands on the deck; its drawing goes a little below its feet, so the place is that much higher
+  visits: { k: 'audio-driver-drivers', days: 16 }, // the Audio Driver comes about one day in sixteen (play.js), beside the day's draw
+  own: { // its stage stands on the slab before the great gears, which turn behind it; nobody crosses there that day, and nobody stands on the deck behind it or by the rock wall, where the speakers would hide them
+    'audio-driver-drivers': { id: 'stage', at: [0.68, 0, 5.15], room: [2.9, 3, 1.6], w: 220, h: 160, clears: ['aisle', 'base', 'rock'], takes: ['r1', 'r2', 'r3'] },
+    gecko: { id: 'board', at: [1.06, 0.56, 6.8], room: [1.02, 1.2, 0.5], w: 30, h: 24, clears: ['aisle', 'base'] }, // the gecko runs over its own board, which stands on the deck; its drawing goes a little below its feet, so the place is that much higher
     // who crosses the slab has it to itself: no prop stands there that day, and nobody else ever does (the places are the deck, the crate, the stone's step, the left and the rock wall)
     'centipede-bus-fabric': { id: 'way1', clears: ['aisle'] }, 'posted-swift-bus-fabric': { id: 'way2', clears: ['aisle'] }, 'crit-beetle@drivers': { id: 'way3', clears: ['aisle'] } },
   // lamplight on brown stone and brass
-  tone: { ramp: ['#14100c', '#7c6a50', '#f6e2b0'], keep: 0.72, keepOf: { 'eels-bus-fabric': 0.45 } },
+  tone: { ramp: ['#14100c', '#7c6a50', '#f6e2b0'], keep: 0.72, keepOf: { 'eels-bus-fabric': 0.45, 'audio-driver-drivers': 1 } },
   // a deck of boards over the machine's base, before the gears, for two to stand on; a low pallet by the rock wall, so that who stands there is above them too; an iron-bound crate before the motor's bed, for one to stand on; a chain hoist under the ceiling beam, for the props that hang
   dress: ({ K, PAL }) => { const wood = K.mat(PAL.band('pipe'), '#8a7a58'), dark = K.mat(PAL.band('steel'), '#4c473f'), iron = K.mat(PAL.band('steel'), '#847c70'), out = [], b = (...a) => out.push(K.box(...a));
     b(-5.44, -4.54, 0.04, 0.58, 4.2, 4.84, wood); b(-5.48, -4.5, 0.56, 0.62, 4.16, 4.88, iron); b(-5.48, -4.5, 0, 0.06, 4.16, 4.88, dark); for (const x of [-5.3, -4.8]) b(x, x + 0.08, 0.06, 0.56, 4.17, 4.2, dark); b(-5.44, -4.54, 0.29, 0.31, 4.19, 4.2, dark);

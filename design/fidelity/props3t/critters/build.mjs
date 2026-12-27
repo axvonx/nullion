@@ -6,7 +6,7 @@
 import { rolldown } from '/Users/axvon/nullion/node_modules/rolldown/dist/index.mjs';
 import fs from 'node:fs'; import path from 'node:path';
 const [layer, out, card] = process.argv.slice(2), F = path.resolve(import.meta.dirname, '../..');
-const L = JSON.parse(fs.readFileSync(`${F}/props3t/critters/manifest.json`, 'utf8'))[layer]; if (!L) throw new Error(`no layer ${layer} in manifest.json`);
+const L = JSON.parse(fs.readFileSync(`${F}/props3t/critters/manifest.json`, 'utf8'))[layer]?.filter((c) => card || !c.stage); if (!L) throw new Error(`no layer ${layer} in manifest.json`); // `stage`: the room has it from build.py, with its own clock (dj.js)
 const kit = card ? `${F}/ideas/lib/kit.js` : `${F}/props3t/critters/kit-scene.js`, three = `${F}/three/three.module.min.js`;
 const pack = async (input, plugin) => { const b = await rolldown({ input, logLevel: 'silent', plugins: [plugin] }), r = await b.generate({ format: 'iife', name: 'SP_X', minify: { mangle: false, compress: false } }); await b.close(); return `{\n${r.output[0].code}\n}\n`; };
 const names = [...new Set([...fs.readFileSync(kit, 'utf8').matchAll(/^export const (.+)$/gm)].flatMap((x) => x[1].startsWith('W =') ? ['W', 'H', 'TAU', 'sin', 'cos', 'max', 'min', 'floor', 'S'] : [x[1].match(/^\w+/)[0], ...(x[1].startsWith('INK') ? ['PALE'] : [])]))].filter((n) => n !== 'sketch');
