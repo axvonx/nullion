@@ -13,12 +13,12 @@
       ],
       "parts": [
         "start.ec951c100b.js",
-        "application-1.d9e7fa8ec2.js",
+        "application-1.4584316ccb.js",
         "phone.66544b1672.js",
         "application-3.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "application-6.92100ff22b.js"
+        "application-6.7b1a109faf.js"
       ],
       "way": "way-application.e6695bcd06.js"
     },
@@ -32,12 +32,12 @@
       ],
       "parts": [
         "start.ec951c100b.js",
-        "runtime-1.1646089f1c.js",
+        "runtime-1.1be4117aae.js",
         "phone.66544b1672.js",
         "runtime-3.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "runtime-6.1a56b85b68.js"
+        "runtime-6.63216d32de.js"
       ],
       "way": "way-runtime.12023b3d42.js"
     },
@@ -58,7 +58,7 @@
         "libraries-3.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "libraries-6.75fc7b4da4.js"
+        "libraries-6.94ad1949e4.js"
       ],
       "way": "way-libraries.4ac8fa2c27.js"
     },
@@ -78,7 +78,7 @@
         "userspace-3.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "userspace-6.b7065ce13b.js"
+        "userspace-6.a66881e8f3.js"
       ],
       "way": "way-userspace.03bfbab2a6.js"
     },
@@ -94,12 +94,12 @@
       ],
       "parts": [
         "start.ec951c100b.js",
-        "kernel-1.1ff3a6adb5.js",
+        "kernel-1.0b1c5d648b.js",
         "phone.66544b1672.js",
         "kernel-3.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "kernel-6.ad564a8ec6.js"
+        "kernel-6.3d658f4dd4.js"
       ],
       "way": "way-kernel.59a587f78b.js"
     },
@@ -113,12 +113,13 @@
       ],
       "parts": [
         "start.ec951c100b.js",
-        "drivers-1.2501c3cb02.js",
+        "drivers-1.a18ccbbe83.js",
         "phone.66544b1672.js",
-        "drivers-3.09b97a4522.js",
+        "drivers-phone.acc342e683.js",
+        "drivers-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "drivers-6.86ccdf8647.js"
+        "drivers-7.d0cc8061bf.js"
       ],
       "way": "way-drivers.02317b852c.js"
     },
@@ -133,12 +134,12 @@
       ],
       "parts": [
         "start.ec951c100b.js",
-        "firmware-1.304cdbbf56.js",
+        "firmware-1.9c3910e7e9.js",
         "phone.66544b1672.js",
         "firmware-3.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "firmware-6.928254946a.js"
+        "firmware-6.47ba0a15d8.js"
       ],
       "way": "way-firmware.91063c36f0.js"
     },
@@ -156,7 +157,7 @@
         "ring-1-3.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "ring-1-6.b764eb4df6.js"
+        "ring-1-6.ed4929ff9b.js"
       ],
       "way": "way-ring-1.3e2a81852d.js"
     },
@@ -176,7 +177,7 @@
         "ring-2-3.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "ring-2-6.1020dcf583.js"
+        "ring-2-6.0275a396b6.js"
       ],
       "way": "way-ring-2.66982a3bf8.js"
     },
@@ -195,7 +196,7 @@
         "ring-3-3.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "ring-3-6.214a346269.js"
+        "ring-3-6.cd53362324.js"
       ],
       "way": "way-ring-3.6d89ffc1d6.js"
     },
@@ -217,7 +218,7 @@
         "internet-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "internet-7.31ab8f388f.js"
+        "internet-7.e68f4f80d3.js"
       ],
       "way": null
     },
@@ -231,13 +232,13 @@
       ],
       "parts": [
         "start.ec951c100b.js",
-        "browser-1.d60f14a283.js",
+        "browser-1.38a92d2b5d.js",
         "phone.66544b1672.js",
         "browser-phone.fd2e3a166e.js",
         "browser-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "browser-7.6d19628a32.js"
+        "browser-7.6e183a04ee.js"
       ],
       "way": "way-browser.d7a6d63cfa.js"
     },
@@ -257,7 +258,7 @@
         "bytecode-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "bytecode-7.7595eb2b6e.js"
+        "bytecode-7.802f82a6a3.js"
       ],
       "way": "way-bytecode.053d09aec8.js"
     },
@@ -272,13 +273,13 @@
       ],
       "parts": [
         "start.ec951c100b.js",
-        "jit-1.713ba0cdc4.js",
+        "jit-1.8cdc862dd4.js",
         "phone.66544b1672.js",
         "jit-phone.d400853259.js",
         "jit-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "jit-7.e8c9597ec0.js"
+        "jit-7.0478786e37.js"
       ],
       "way": "way-jit.114b6f6e49.js"
     },
@@ -299,7 +300,7 @@
         "linker-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "linker-7.30d6d096ee.js"
+        "linker-7.d6e207e2ba.js"
       ],
       "way": "way-linker.45ecf6fd39.js"
     },
@@ -318,7 +319,7 @@
         "kernel-entry-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "kernel-entry-7.8406b86a73.js"
+        "kernel-entry-7.d9576584cc.js"
       ],
       "way": "way-kernel-entry.f586a5daca.js"
     },
@@ -339,7 +340,7 @@
         "kernel-vfs-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "kernel-vfs-7.56b8d745d3.js"
+        "kernel-vfs-7.51c65f67fa.js"
       ],
       "way": "way-kernel-vfs.7a66dbba4d.js"
     },
@@ -359,7 +360,7 @@
         "kernel-mm-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "kernel-mm-7.3eadb813c5.js"
+        "kernel-mm-7.a04d127a67.js"
       ],
       "way": "way-kernel-mm.4de87e674f.js"
     },
@@ -373,13 +374,13 @@
       ],
       "parts": [
         "start.ec951c100b.js",
-        "kernel-block-1.62dfc091b5.js",
+        "kernel-block-1.170abf4d8f.js",
         "phone.66544b1672.js",
         "kernel-block-phone.6139549855.js",
         "kernel-block-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "kernel-block-7.c21d98e613.js"
+        "kernel-block-7.1ad4bdf45f.js"
       ],
       "way": "way-kernel-block.d6c575f67e.js"
     },
@@ -399,7 +400,7 @@
         "kernel-sched-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "kernel-sched-7.523aade5e7.js"
+        "kernel-sched-7.4008021205.js"
       ],
       "way": "way-kernel-sched.a8c0ba21e1.js"
     },
@@ -419,7 +420,7 @@
         "kernel-arch-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "kernel-arch-7.130c61272c.js"
+        "kernel-arch-7.8c04c75104.js"
       ],
       "way": "way-kernel-arch.bf148352d6.js"
     },
@@ -439,7 +440,7 @@
         "bus-fabric-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "bus-fabric-7.c413ffcf85.js"
+        "bus-fabric-7.f1a4a447c4.js"
       ],
       "way": "way-bus-fabric.41c8d4b2f0.js"
     },
@@ -458,7 +459,7 @@
         "vmm-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "vmm-7.98211c63d7.js"
+        "vmm-7.03fa86c133.js"
       ],
       "way": "way-vmm.7838174f69.js"
     },
@@ -477,7 +478,7 @@
         "ept-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "ept-7.ecc1340c62.js"
+        "ept-7.2a786137eb.js"
       ],
       "way": "way-ept.6d973bc266.js"
     },
@@ -496,7 +497,7 @@
         "smram-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "smram-7.811a758417.js"
+        "smram-7.5879d0eb11.js"
       ],
       "way": "way-smram.c6b07282d4.js"
     },
@@ -516,7 +517,7 @@
         "me-minix-user-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "me-minix-user-7.a07db4ca13.js"
+        "me-minix-user-7.89467bc012.js"
       ],
       "way": "way-me-minix-user.2127c3518a.js"
     },
@@ -537,7 +538,7 @@
         "me-minix-kern-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "me-minix-kern-7.d47f992840.js"
+        "me-minix-kern-7.03fcc58b70.js"
       ],
       "way": "way-me-minix-kern.d247ae3e29.js"
     },
@@ -557,7 +558,7 @@
         "microcode-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "microcode-7.aa99b89233.js"
+        "microcode-7.975170a163.js"
       ],
       "way": "way-microcode.ca3f126aac.js"
     },
@@ -576,7 +577,7 @@
         "uarch-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "uarch-7.f9bfda8c3a.js"
+        "uarch-7.5b9ad6e8c7.js"
       ],
       "way": "way-uarch.bd8387bad9.js"
     },
@@ -597,7 +598,7 @@
         "rtl-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "rtl-7.a619e8f1df.js"
+        "rtl-7.11c143c305.js"
       ],
       "way": "way-rtl.71f8bc62a7.js"
     },
@@ -618,7 +619,7 @@
         "cmos-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "cmos-7.c643be65c1.js"
+        "cmos-7.915c066675.js"
       ],
       "way": "way-cmos.7df75ec53d.js"
     },
@@ -638,7 +639,7 @@
         "litho-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "litho-7.4f92b97dcf.js"
+        "litho-7.f15c32ded7.js"
       ],
       "way": "way-litho.5a49033a1c.js"
     },
@@ -658,7 +659,7 @@
         "bandgap-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "bandgap-7.756631fbb6.js"
+        "bandgap-7.e9370435f2.js"
       ],
       "way": "way-bandgap.c53ae23f13.js"
     },
@@ -682,7 +683,7 @@
         "landauer-4.09b97a4522.js",
         "page.baf0f3a5a0.js",
         "full.845c783017.js",
-        "landauer-7.2aa3dc5383.js"
+        "landauer-7.e187f3d66b.js"
       ],
       "way": "way-landauer.f0536d2497.js"
     }
@@ -693,8 +694,8 @@
       "phone": "still-application-phone.3161993dc0.webp"
     },
     "runtime": {
-      "wide": "still-runtime-wide.ea707c8dee.webp",
-      "phone": "still-runtime-phone.835279078d.webp"
+      "wide": "still-runtime-wide.a2e3ca104c.webp",
+      "phone": "still-runtime-phone.e8f847be2f.webp"
     },
     "libraries": {
       "wide": "still-libraries-wide.25173dbbb3.webp",

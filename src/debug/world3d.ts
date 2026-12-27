@@ -44,7 +44,7 @@ export function mountWorld3d(live: { scene: Scene; game: () => Game; day: number
   const style = q.get('dive') ?? 'own';
   enforce(style === 'fall' || style === 'own', `world3d: ?dive=${style}`);
   clock.rule(window);
-  const w = mountWorld(live.scene, live.mode, day, { onWindow: (win) => clock.rule(win), ...(from === 'workshop' ? { source: WORKSHOP } : {}) });
+  const w = mountWorld(live.scene, live.mode, day, { onWindow: (win) => { clock.rule(win); if (q.has('dj')) (win as unknown as { SP_GUEST_DAY: number }).SP_GUEST_DAY = day; }, ...(from === 'workshop' ? { source: WORKSHOP } : {}) });
   w.style = style as Dive['style'];
   // the recorder plays the real game through these
   const tools = Object.assign(w, live, { clock, loaded: false });

@@ -1,6 +1,6 @@
 # Owner review queue
 
-Updated 2026-12-26 (0.39.0-alpha). Things only the owner can decide, most important first. Read and decide the sheets
+Updated 2026-12-26 (0.39.1-alpha). Things only the owner can decide, most important first. Read and decide the sheets
 in `npm run review` (http://127.0.0.1:4871: ticks, holds, objections and notes go straight into the sheet), or edit
 them by hand. Tick or delete items as they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
@@ -20,13 +20,23 @@ Every layer a dive passes plays its own way down, at your word (2026-12-26). To 
 
 - **The time in the rooms between** is what a dive into the next room gives them, about 0.2 s. Long enough, or should they linger?
 - **How long the longest are:** 10 s in the daily, 20 to 25 s for a Bit Flip in the deep of Endless. There is no way to skip one.
+- **On your phone** (since 0.39.1-alpha): a dive waits up to 8 seconds in a layer for the next room. If it still falls past layers, open /debug/, tap the ladybug, and send the first line: it says how many rooms stand and how many the phone took away.
+
+## The Audio Driver (settled 2026-12-26, playing your track)
+
+Settled: the music drops back while the player types, its loudness, silence at rest outside its room, about one day in sixteen, and the
+white flash on the beat (off under reduced motion). Left for you, none of it urgent:
+
+- **Its Field Manual words** are a placeholder of Claude's: `writing/manual/drivers/audio-driver-drivers.md`.
+- **On your own phone, with headphones:** checked by measurement on a computer only, never on a real phone. Does the music come up from below
+  and leave overhead there too?
 
 ## Waiting since 2026-12-25
 
 1. **Endless in 3D** is online since 0.33.0-alpha, with the way you picked into every room; the 24 new ways use the usual fall's sounds until theirs are made (item 4). Phones: the blank lower quarter and the "not an upright picture" crash are fixed, checked on emulated phones and tablets only. If anything odd is left on your own phone, the model, browser and message are what's needed.
 2. **Achievements:** the look (G2, your brightness) and an Error rarity, for the perfect day only, are settled. Still yours: the names and ticks on `REVIEW-achievements.md`, which has 16 new ideas since 2026-12-25.
 3. **The words** of the new Field Manual pages (now Endless's too) are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
-4. **Sounds for the 3D rooms.** The daily's nine ways down are online since 0.32.0-alpha, refitted to the longer falls; give them a listen at those lengths (the clocks hold nearly half a second of silence before their last note). The **Application room**'s 19 critter and prop sounds and 3D sound marks are online since 0.35.0-alpha: the room is "Right" and the volume on your phone approved (owner, 2026-12-25). **Every other room of the daily but Ring −2** (173 sounds), all 24 of Endless's rooms (208) with six walkers other rooms lend out, your own settings for how often and how many at once, and **the last 14 ways of Endless** are approved (owner, 2026-12-26); they wait on branch `room-sounds` for your yes to release. Open: should Ring −2's critters be heard, although time has stopped there? Later: the vault door, rings and furnace as set pieces.
+4. **Sounds for the 3D rooms.** The daily's nine ways down are online since 0.32.0-alpha, refitted to the longer falls; give them a listen at those lengths (the clocks hold nearly half a second of silence before their last note). The **Application room**'s 19 critter and prop sounds and 3D sound marks are online since 0.35.0-alpha: the room is "Right" and the volume on your phone approved (owner, 2026-12-25). **Every other room of the daily but Ring −2** (173 sounds), all 24 of Endless's rooms (208) with six walkers other rooms lend out, your own settings for how often and how many at once, and **the last 14 ways of Endless** are approved (owner, 2026-12-26); they wait on branch `room-sounds`, already merged with 0.40.1-alpha, for your yes to release. Open: should Ring −2's critters be heard, although time has stopped there? Later: the vault door, rings and furnace as set pieces.
 5. **Three critters are one drawing in the Field Manual's stills and another in the rooms:** the Bounce frog (Drivers), the Step-and-repeat mushroom (Silicon lattice) and the Callout turtle (SMRAM). The stills show version 2, the rooms and the manual's new models version 3. Version 2 is what your settled picks record: "keep", `v2`, for all three (`design/fidelity/ideas/reviews/picks.json`; `design/fidelity/README.md`, "the owner settled 243 picks", 2026-12-24). It was also the version the reviewers had put first. The rooms got version 3 because the list they are built from took the newest drawing (`design/fidelity/props3t/critters/manifest.py`). Recommended: **version 2 in the rooms and models**, as picked; or keep version 3 and make three new stills. Until then the picture changes to the other drawing when a model takes its place. See both: `.lavish/fidelity/ideas/versions/<frog-drivers, mushroom-litho or tortoise-smram>/v2.webp` and `v3.webp`.
 
 ## Review sheets, most important first

@@ -4,10 +4,12 @@ import { beforeAll, describe, expect, it, vi } from 'vitest';
 import type { StackMode } from '../../core/layers';
 import { layerIndexAt, layersFor, rulesFor } from '../../core/modes';
 import type { TierId } from '../../core/tiers';
+import type { StageAt } from '../../audio/stage-music';
 import type { Passage } from '../scene';
 import { CROSSINGS, crossingInto } from './crossings';
 import { Dive, pictureFor, poseOf } from './dive';
 import { moduleOf, PACKED } from './files';
+import { STAGE_KEY } from './room';
 import rooms from './rooms.json';
 
 const DAILY = layersFor('daily');
@@ -424,6 +426,111 @@ describe('a dive through several rooms', () => {
   });
 });
 
+describe("the Audio Driver's music", () => {
+  beforeAll(() => {
+    // no canvas in happy-dom: a context that takes everything and hands out blank pictures
+    const ctx = new Proxy({}, { get: (_, k) => (k === 'getImageData' || k === 'createImageData' ? (a: number, b: number, w = a, h = b) => ({ data: new Uint8ClampedArray(w * h * 4), width: w, height: h }) : () => undefined), set: () => true });
+    vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockReturnValue(ctx as never);
+  });
+  /** A camera with every room standing and the stage in Drivers (or nowhere), and what it told the sound. */
+  function world(here = true) {
+    const heard: (StageAt | null)[] = [];
+    const cues: number[] = [];
+    const stage = { want() {}, cue: (s: number) => cues.push(s), follow: (at: StageAt | null) => heard.push(at), now: () => undefined };
+    const d = new Dive({ mode: 'daily', day: 1, goal: () => 0, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {}, stage });
+    DAILY.forEach((l, i) => {
+      (d as unknown as { place(i: number): { live: unknown } }).place(i).live = {
+        id: l.id, ready: true, failed: undefined, warm: true, pic: document.createElement('canvas'), picTop: 0, gone: 0, want: {}, seen: [], way: undefined,
+        stage: here && l.id === 'drivers' ? { x: 0.8, y: 0.6 } : undefined,
+        draw() {}, shows: () => true, enter() {}, sounds() {}, belowFrom: () => undefined, drawBelow() {}, point() {}, close() {},
+      };
+    });
+    const step = (depth: number, o: object = {}) => {
+      d.draw(document.createElement('canvas').getContext('2d')!, { W: 96, H: 60, depth, dt: 1 / 30, frozen: false, reduced: false, mode: 'daily', ...o });
+      return heard.at(-1)!;
+    };
+    const fall = (to: number) => {
+      const way = d.plan(to, 2000);
+      const n = Math.ceil(way.ms / (1000 / 30));
+      return Array.from({ length: n + 1 }, (_, i) => {
+        const s = step(way.depth(i / n), { dive: { way, p: i / n } });
+        return { s, room: d.at };
+      });
+    };
+    return { d, step, fall, cues };
+  }
+  const drivers = DAILY.findIndex((l) => l.id === 'drivers');
+
+  it('comes up from below as a dive nears its room, and goes away overhead as one leaves', () => {
+    const w = world();
+    w.step(17);
+    const down = w.fall(25);
+    const coming = down.filter((q) => q.room < drivers);
+    expect(coming.every((q) => q.s.up < 0)).toBe(true);
+    for (let i = 1; i < coming.length; i++) expect(coming[i]!.s.near).toBeGreaterThanOrEqual(coming[i - 1]!.s.near);
+    expect(down.at(-1)!.s.near).toBe(1);
+    expect(w.cues).toHaveLength(1);
+    w.step(25);
+    const away = w.fall(33).filter((q) => q.room > drivers + 0.5);
+    expect(away.length).toBeGreaterThan(5);
+    expect(away.filter((q) => !(q.s.up > 0)).map((q) => [q.room, q.s.up])).toEqual([]);
+    for (let i = 1; i < away.length; i++) expect(away[i]!.s.near).toBeLessThanOrEqual(away[i - 1]!.s.near);
+  });
+
+  it('is not heard from the next rooms by a player who stands there', () => {
+    const w = world();
+    for (const depth of [15, 21, 31, 41]) {
+      let s = w.step(depth);
+      for (let i = 0; i < 240; i++) s = w.step(depth);
+      expect(s.near, `depth ${depth}`).toBe(0);
+    }
+    const down = world(); // and what is left of it at the end of a fall dies away
+    down.step(25);
+    down.fall(33);
+    let s = down.step(33);
+    for (let i = 0; i < 240; i++) s = down.step(33);
+    expect(s.near).toBe(0);
+  });
+
+  it('stands back behind the prompt after a while, and is let out again while pointed at', () => {
+    const w = world();
+    w.step(17);
+    w.fall(25);
+    let s = w.step(25);
+    for (let i = 0; i < 30 * 12; i++) s = w.step(25);
+    expect(s.open).toBeLessThan(0.05);
+    w.d.point({ layer: 'drivers', key: STAGE_KEY } as never, true);
+    for (let i = 0; i < 60; i++) s = w.step(25);
+    expect(s.open).toBeGreaterThan(0.9);
+    for (let i = 0; i < 180; i++) s = w.step(25, { covered: true });
+    expect(s.open).toBeLessThan(0.05); // the reveal lies over it
+  });
+
+  it('keeps its drop on the arrival where a dive had to wait for the room', () => {
+    const cues: number[] = [];
+    const stage = { want() {}, cue: (s: number) => cues.push(s), follow() {}, now: () => undefined };
+    const d = new Dive({ mode: 'daily', day: 1, goal: () => 25, source: PACKED, quiet: async () => {}, stillOnly: false, onGiveUp: () => {}, stage });
+    const inside = d as unknown as { place(i: number): { live: unknown } };
+    const stand = (i: number) => (inside.place(i).live = { ready: true, warm: true, failed: undefined, stage: i === drivers ? { x: 0.8, y: 0.6 } : undefined });
+    for (let i = 0; i < drivers; i++) stand(i);
+    d.at = drivers - 1.5;
+    const first = d.plan(25, 1840, true)!;
+    expect([first.to, cues]).toEqual([DAILY[drivers - 1]!.from, []]); // rests in the room above, with nothing promised
+    d.at = drivers - 1;
+    expect(d.plan(25, 1840, true)).toBeUndefined();
+    stand(drivers);
+    const on = d.plan(25, 1840, true)!;
+    expect(cues).toEqual([on.crossings.at(-1)!.ends / 1000]);
+  });
+
+  it('is nothing on a day without it', () => {
+    const w = world(false);
+    expect(w.step(25)).toBeNull();
+    w.fall(33);
+    expect(w.cues).toEqual([]);
+  });
+});
+
 describe('which rooms stand ahead', () => {
   const ahead = (mode: StackMode, depth: number, shape: 'wide' | 'phone', touch: boolean) => {
     const d = new Dive({ mode, day: 1, goal: () => depth, source: PACKED, quiet: async () => {}, stillOnly: true, touch, onGiveUp: () => {} });
@@ -438,17 +545,54 @@ describe('which rooms stand ahead', () => {
     const to = Math.min(FLOOR[mode as 'daily'], from + rulesFor(mode).framesFor('bitflip', from));
     return layersFor(mode).slice(layerIndexAt(from, mode), layerIndexAt(to, mode) + 1).map((l) => l.id);
   };
-  it.each(STACKS)('on a computer, every room any answer in %s could pass', (mode) => {
-    for (let from = 0; from < FLOOR[mode]; from++) expect(ahead(mode, from, 'wide', false).ids, `${from}`).toEqual(expect.arrayContaining(passed(mode, from)));
+  it.each(STACKS)('on a computer, every room any answer in %s could pass, but for the sixth on', (mode) => {
+    for (let from = 0; from < FLOOR[mode]; from++) {
+      const { ids, keep } = ahead(mode, from, 'wide', false);
+      expect(ids, `${from}`).toEqual(expect.arrayContaining(passed(mode, from).slice(0, 6)));
+      expect(keep * 2, 'graphics contexts, of the 16 a browser allows').toBeLessThanOrEqual(12);
+    }
   });
   it('stays within the memory a phone and a tablet had before', () => {
     for (const mode of STACKS) for (let from = 0; from < FLOOR[mode]; from += 5) {
-      expect(ahead(mode, from, 'phone', true).keep).toBe(4);
+      expect(ahead(mode, from, 'phone', true).keep).toBe(4); // two graphics contexts each at most, of the 8 Android allows
       expect(ahead(mode, from, 'wide', true).keep).toBe(5);
     }
   });
   it('on an upright phone, all of them for every answer of the daily but one: a Bit Flip from the last frame of the first room', () => {
     const short = Array.from({ length: LAST }, (_, from) => from).filter((from) => passed('daily', from).some((id) => !ahead('daily', from, 'phone', true).ids.includes(id)));
     expect(short).toEqual([2]);
+  });
+});
+
+describe('a dive that waits for its rooms', () => {
+  const world = (standing: readonly string[], goal: number, o: { held?: boolean } = {}) => {
+    const d = new Dive({ mode: 'daily', day: 1, goal: () => goal, source: PACKED, quiet: async () => {}, stillOnly: false, onGiveUp: () => {} });
+    const inside = d as unknown as { place(i: number): { live: unknown } };
+    DAILY.forEach((l, i) => { if (standing.includes(l.id)) inside.place(i).live = { ready: true, warm: true, failed: undefined }; });
+    d.held = o.held ?? false;
+    return d;
+  };
+  it('goes as far as the rooms stand, and rests at the top of the last of them', () => {
+    const d = world(['application', 'runtime', 'libraries'], 15);
+    d.at = 0.5; // depth 2
+    const first = d.plan(15, 1840, true)!;
+    expect(first.crossings.map((c) => c.id)).toEqual(['ledge', 'stair']);
+    expect([first.to, first.depth(1)]).toEqual([6, 6]);
+    d.at = 2;
+    expect(d.plan(15, 1840, true)).toBeUndefined();
+    expect(d.plan(15, 1840)!.crossings.map((c) => c.id)).toEqual([undefined, undefined]); // out of patience: the usual falls
+  });
+  it('is one dive where all of them stand', () => {
+    const d = world(DAILY.map((l) => l.id), 15);
+    d.at = 0.5;
+    expect(d.plan(15, 1840, true)!.to).toBe(15);
+  });
+  it('waits for nothing while nothing may be built (the intro), nor where there are only stills', () => {
+    const d = world([], 15, { held: true });
+    d.at = 0.5;
+    expect(d.plan(15, 1840, true)!.to).toBe(15);
+    const s = new Dive({ mode: 'daily', day: 1, goal: () => 15, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} });
+    s.at = 0.5;
+    expect(s.plan(15, 1840, true)!.to).toBe(15);
   });
 });

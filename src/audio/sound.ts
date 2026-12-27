@@ -1,5 +1,6 @@
 import { makeBus, playSingularityBloom, playSingularityScore, renderScoreBed, type ScoreBed, type ScoreCues } from './singularity-score';
 import { enforce } from '../core/enforce';
+import { StageMusic, type StageAt } from './stage-music';
 import { playIntroBeat, type IntroBeat } from './intro-sounds';
 import type { LayerId } from '../core/layers';
 import { C_MAJOR, C_PENTATONIC, hzOf, nearestInKey, sfxHz, type NoteName } from './tonal';
@@ -415,7 +416,9 @@ export class SoundEngine {
     if (!this.ambienceEnabled) {
       this.stopHum();
       this.hushActs();
+      this.stage.stop();
     }
+    if (this.stageWanted) this.wantStage();
     this.applyMasterGain();
     void this.fetchWays();
     void this.fetchActs();
@@ -1752,6 +1755,25 @@ export class SoundEngine {
   levelActs(gain: number) {
     this.actsGain = gain;
     if (this.actsLevel) this.actsLevel.gain.setTargetAtTime(gain, this.actsLevel.context.currentTime, 0.05);
+  }
+
+  /** The Audio Driver's music (docs/sound.md, "Music from the stage"): it follows the ambience switch, like all the world's sounds. */
+  private readonly stage = new StageMusic();
+  private stageWanted = false;
+  wantStage() {
+    this.stageWanted = true;
+    if (this.enabled && this.ambienceEnabled) void this.stage.want();
+  }
+  cueStage(secs: number) {
+    this.stage.cue(secs);
+  }
+  /** Every frame: where the stage is, or null when it isn't in this world. */
+  followStage(at: StageAt | null) {
+    const ctx = this.worldCtx();
+    this.stage.follow(ctx, ctx ? this.recordedOut(ctx) : undefined, at, this.ambienceFrozen, window.matchMedia?.('(pointer: coarse)').matches ?? false);
+  }
+  stageNow(): number | undefined {
+    return this.stage.now();
   }
 
   /** Those sounding now fade: something bigger begins, or the player leaves. */

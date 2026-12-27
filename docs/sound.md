@@ -155,6 +155,23 @@ Every way down between rooms, the daily's nine and Endless's 24 (`src/render/wor
   Endless's in `round5/` and `more/`.
 - **Credits:** `public/sound-credits.txt`, linked from the foot of Settings, names every recording used. CC0 and CC BY only.
 
+## Music from the stage: the Audio Driver
+
+One visitor plays music: the Audio Driver, in Drivers on about one day in sixteen (`visits` in `props3t/drivers.play.js`). It is the one track in the world
+(owner, 2026-12-26: "so it comes and goes directionally in the player's head phones as the layers pass and transitions happen").
+`Dive.hearStage` (`src/render/world3d/dive.ts`) says each frame where the stage is; `src/audio/stage-music.ts` plays it.
+
+- **From where it stands.** Each speaker tower is a source of its own round the player's head (HRTF). A dive hears it from below, first only its kick
+  through the floor, then in front where the stage stands, then overhead as it is left behind.
+- **On the drop.** A dive that ends in or passes its room starts the track so that the drop falls as the room arrives.
+- **Behind the prompt.** After an arrival it is let out for some seconds, then stands back, low and dull, while the player thinks. Pointing at the
+  stage lets it out again. Under the reveal it stands back too.
+- **A player at rest hears it only in its room,** where its cause can be seen.
+- **The picture follows the sound:** the stage reads the place in the track (`SP_SONG`), so kick, lights and face stay on it. Under reduced motion no strobe.
+- **It follows the ambience switch,** mute and volume, and stops while the world is frozen. It bypasses the compressor.
+- **The file:** `src/audio/stage/audio-driver.m4a`, 154 BPM, 32 bars, A minor (the notes of C major). It holds a little of its end before its start and of its
+  start after its end, so the codec's padding stays out of the loop (`audio-driver.json`). Fetched only on its day.
+
 ## Background noise: what is acceptable
 
 - **No layer has a bed** (owner, 2026-12-06, SFX lab: "I don't want to make constant drones everywhere, even when it
@@ -174,6 +191,8 @@ Every way down between rooms, the daily's nine and Endless's 24 (`src/render/wor
 
 ## Checked in code
 
+- `src/audio/stage-music.test.ts` and `src/render/world3d/dive.test.ts` check the Audio Driver's music: its side, below before and above after, silent
+  from the next rooms at rest, back behind the prompt, whole bars in the loop.
 - `src/audio/sound-key.test.ts` plays every game sound effect into a recorder and fails if a note starts off C major
   (beyond a chorus detune of 10 cents, the Race copy aside).
 - `src/audio/tonal.test.ts` checks four things:

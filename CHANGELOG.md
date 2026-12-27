@@ -16,6 +16,20 @@ player-facing release notes, when they exist, live in `writing/`.
 - World: the sound mark of something that hangs high in the picture, or on a rod that runs out of it, stays in view; in Virtual devices and Microarchitecture the marks stand where the sound is. (patch)
 - Sound: a critter or prop that is heard late in its act no longer keeps the rest of its room silent until then. (patch)
 
+## 0.40.1-alpha — 2026-12-26
+
+- Endless: a run that reaches the bottom ends there. Re-enter endless starts a new run instead of dropping you back at the black hole, and the run counts: its depth can be your best, and it joins the log of finished runs. (patch)
+
+## 0.40.0-alpha — 2026-12-26
+
+- Drivers: now and then the Audio Driver sets up its stage and plays. Its track comes up from below as you dive toward the room, from the stage while you stand there, and goes away overhead. (minor)
+
+## 0.39.1-alpha — 2026-12-26
+
+- World, on phones: a long dive plays the way down into every layer there too. It waits, in the layer it has reached, for a 3D room that isn't built yet, up to 8 seconds, instead of falling past it. (patch)
+- World, on phones: rooms whose graphics the browser takes away (after another app was open, or with too many of them) are built again, instead of still pictures until the page is loaded again. (patch)
+- World: a machine is no longer given still pictures for a week because its ways down, not its rooms, are slow to draw. (patch)
+
 ## 0.39.0-alpha — 2026-12-26
 
 - World: a dive through several layers plays the way down into every one of them, each at its own length and with its own sound, instead of only the last; the landing, the reveal and the intro's fall wait for it. Rarer answers fall for longer: up to 10 s in the daily and 25 s in Endless. (minor)
