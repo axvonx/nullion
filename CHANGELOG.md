@@ -8,7 +8,7 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
-- World: the rooms ahead are built in small steps, so the first question no longer stutters while they are made; 0.39.0 stopped a slow phone for up to a third of a second. (patch)
+- World: the rooms ahead are built in small steps, so the first question stutters far less on slow devices while they are made: on a slow phone the longest halt went from a third of a second to about a tenth. (patch)
 
 ## 0.39.0-alpha — 2026-12-26
 
