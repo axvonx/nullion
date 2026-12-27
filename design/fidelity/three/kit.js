@@ -432,6 +432,7 @@ function stage(scale = 1) {
   const canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H;
   const r = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: false, powerPreference: 'high-performance' });
   if (!r.capabilities.isWebGL2) throw new Error('three kit: WebGL2 unavailable');
+  r.debug.checkShaderErrors = !globalThis.SP_GAME; // asking for a shader's log makes the page wait for the graphics chip: in the workshop only
   r.setPixelRatio(1); r.setSize(W, H, false);
   r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap; r.shadowMap.autoUpdate = false;
   r.outputColorSpace = THREE.SRGBColorSpace; r.toneMapping = THREE.NoToneMapping;
@@ -639,13 +640,72 @@ function finishGone(S) { if (!S.fin) return; for (const t of [S.fin.snap, S.fin.
 // Drawing them again is a good part of a picture's time, and the camera's own moves never change them. Where the game asks (SP_SHADOW_EVERY, in seconds), they are drawn again only when something that casts one, or a lamp,
 // has moved, and then at most that often; at once when something came, went, or was hidden. Without it (the workshop) every picture draws them.
 const CAST = new WeakMap(); // scene -> { at, n, m: the places of all that matters }
-function shadowsDue(scene, meshes) {
+function shadowsDue(scene, meshes) { // everything is placed (frame() has seen to it)
   const every = globalThis.SP_SHADOW_EVERY ?? 0; if (!every) return true;
-  scene.updateMatrixWorld(); const who = meshes.filter((m) => m.castShadow), lamps = (scene.userData.lamps ??= (() => { const l = []; scene.traverse((o) => { if (o.isLight) l.push(o); }); return l; })()), all = [...who, ...lamps, ...lamps.map((l) => l.target).filter(Boolean)];
-  const now = performance.now() / 1000, C = CAST.get(scene), M = new Float32Array(all.length * 16); all.forEach((o, i) => M.set(o.matrixWorld.elements, i * 16));
-  const other = !C || C.who.length !== all.length || all.some((o, i) => C.who[i] !== o); if (!other && (now - C.at < every || M.every((v, i) => v === C.m[i]))) return false;
+  const who = meshes.filter((m) => m.castShadow), lamps = (scene.userData.lamps ??= (() => { const l = []; scene.traverse((o) => { if (o.isLight) l.push(o); }); return l; })()), all = [...who, ...lamps, ...lamps.map((l) => l.target).filter(Boolean)];
+  const now = performance.now() / 1000, C = CAST.get(scene), other = !C || C.who.length !== all.length || all.some((o, i) => C.who[i] !== o); if (!other && now - C.at < every) return false;
+  const M = new Float32Array(all.length * 16); all.forEach((o, i) => M.set(o.matrixWorld.elements, i * 16)); if (!other && M.every((v, i) => v === C.m[i])) return false;
   CAST.set(scene, { at: now, who: all, m: M }); return true;
 }
+
+// ---- what stands still, drawn together -----------------------------------------------------------------------------------
+// A room is hundreds of small things, and each is a call to the graphics chip of its own, twice a picture (its colour, and who is where) and once more in the shadows: on a phone those calls, not the pixels, are most of a picture's time.
+// Most of them never move. gather() puts those of one material into one thing, in the places they have; frame() draws that in place of them. The scene keeps its own things and never sees these.
+// Before each picture every one of them is looked at: one that has moved, changed or gone is taken out of its group (its triangles are blanked) and drawn by itself as ever, and is put back when it is again as it was. So it is always right, whatever a reaction does.
+const TOGETHER = new WeakMap(); // scene -> { was: thing -> its place when first drawn, or null once it has moved; groups, of: thing -> its part (once gathered) }
+const MOST_POINTS = 4000, PLAIN = new Set(['position', 'normal', 'uv', 'uv1', 'uv2', 'color']);
+let LAST = null; // the scene last drawn, and what was in it
+const samePlace = (a, b) => { for (let i = 0; i < 16; i++) if (a[i] !== b[i]) return false; return true; };
+const edits = (g) => { let n = g.index ? g.index.version : 0; for (const k in g.attributes) n += g.attributes[k].version; return n; };
+const OWN = ['onBeforeRender', 'onAfterRender', 'onBeforeShadow', 'onAfterShadow', 'customDepthMaterial', 'customDistanceMaterial'];
+/** Whether a thing may be drawn as part of a group: nothing about it is its own but its shape and place. `userData.alone`: it lies in one plane with something else, and which of the two shows hangs on a hair. */
+function gathers(m) {
+  const xs = [m.userData.mat].flat(), g = m.geometry; if (m.userData.alone || m.isInstancedMesh || m.isSkinnedMesh || m.isBatchedMesh || m.userData.fx || m.renderOrder || m.layers.mask !== 1 || OWN.some((k) => Object.hasOwn(m, k) && m[k] !== undefined)) return false;
+  if (xs.some((x) => !x || x.transparent || x.wireframe || x.isShaderMaterial || x.displacementMap || x.userData.onFlags || x.userData.idAs || x.userData.cut || Object.hasOwn(x, 'onBeforeCompile'))) return false; // a shader of its own may ask where a point is in the thing itself
+  if (g.attributes.position.count > MOST_POINTS || Object.keys(g.morphAttributes).length || g.drawRange.start || g.drawRange.count !== Infinity || Object.entries(g.attributes).some(([k, a]) => !PLAIN.has(k) || a.isInterleavedBufferAttribute)) return false;
+  for (let p = m.parent; p; p = p.parent) if (p.renderOrder) return false; return true;
+}
+function* gathering({ scene, meshes, lens }) {
+  const T = TOGETHER.get(scene), by = new Map(), far = (m) => new THREE.Vector3().setFromMatrixPosition(m.matrixWorld).applyMatrix4(lens).z;
+  for (const m of meshes) { if (!T.was.get(m) || !gathers(m)) continue; const xs = m.userData.mat, g = m.geometry, all = (g.index ?? g.attributes.position).count; // one of many materials (a box with six faces) goes to several groups
+    for (const { start, count, materialIndex } of Array.isArray(xs) ? g.groups : [{ start: 0, count: all, materialIndex: -1 }]) { const x = materialIndex < 0 ? xs : xs[materialIndex], c = Math.min(count, all - start); if (!x || c <= 0) continue;
+      const k = `${x.uuid} ${+m.castShadow}${+m.receiveShadow} ${Object.entries(g.attributes).map(([n, a]) => n + a.itemSize).sort()}`; (by.get(k) ?? by.set(k, []).get(k)).push({ m, x, start, c, z: far(m) }); } }
+  yield; const groups = [], of = new Map(), nm = new THREE.Matrix3(), v = new THREE.Vector3();
+  for (const list of by.values()) { if (list.length < 2) continue; list.sort((a, b) => a.z - b.z || a.m.id - b.m.id); // near to far, as the renderer draws them: where two lie in one plane the later one shows
+    for (const q of list) { const { index } = q.m.geometry, at = new Map(); q.corners = Array.from({ length: q.c }, (_, i) => { const p = index ? index.getX(q.start + i) : q.start + i; if (!at.has(p)) at.set(p, at.size); return at.get(p); }); q.points = [...at.keys()]; }
+    yield; const points = list.reduce((n, q) => n + q.points.length, 0), corners = list.reduce((n, q) => n + q.c, 0), first = list[0], G = new THREE.BufferGeometry(), idx = new (points > 65535 ? Uint32Array : Uint16Array)(corners), parts = [];
+    const attrs = Object.entries(first.m.geometry.attributes).map(([k, a]) => [k, a.itemSize, new Float32Array(points * a.itemSize)]); let p0 = 0, i0 = 0;
+    for (const { m, points: from, corners: round, c } of list) { const g = m.geometry, M = m.matrixWorld, turned = M.determinant() < 0; nm.getNormalMatrix(M);
+      for (const [k, size, out] of attrs) { const a = g.attributes[k]; for (let i = 0; i < from.length; i++) { const o = (p0 + i) * size; if (k === 'position' || k === 'normal') { v.fromBufferAttribute(a, from[i]); if (k === 'position') v.applyMatrix4(M); else v.applyNormalMatrix(nm); out[o] = v.x; out[o + 1] = v.y; out[o + 2] = v.z; } else for (let q = 0; q < size; q++) out[o + q] = a.getComponent(from[i], q); } }
+      for (let i = 0; i < c; i++) idx[i0 + i] = p0 + round[turned ? i - (i % 3) + 2 - (i % 3) : i]; // a mirrored thing shows its other side: its corners go round the other way
+      parts.push({ m, from: i0, corners: idx.slice(i0, i0 + c), on: true }); p0 += from.length; i0 += c; yield; }
+    for (const [k, size, out] of attrs) G.setAttribute(k, new THREE.BufferAttribute(out, size)); G.setIndex(new THREE.BufferAttribute(idx, 1)); G.index.setUsage(THREE.DynamicDrawUsage);
+    const all = new THREE.Mesh(G, first.x); all.userData.mat = first.x; all.castShadow = first.m.castShadow; all.receiveShadow = first.m.receiveShadow; all.frustumCulled = false; all.matrixAutoUpdate = all.matrixWorldAutoUpdate = false;
+    groups.push({ all, parts }); yield; }
+  // a thing is drawn by its groups or by itself, never by halves: one with a face that found no group stays out
+  const faces = new Map(); for (const list of by.values()) for (const { m } of list) faces.set(m, (faces.get(m) ?? 0) + (list.length < 2 ? Infinity : 1));
+  for (const g of groups) for (const p of g.parts) { const { m } = p; if (faces.get(m) === Infinity) { p.of = null; continue; } let t = of.get(m); if (!t) of.set(m, (t = { here: false, place: Float64Array.from(m.matrixWorld.elements), mat: m.userData.mat, geometry: m.geometry, edits: edits(m.geometry), cast: m.castShadow, receive: m.receiveShadow })); p.of = t; }
+  Object.assign(T, { groups, of, was: null }); // all at once: a picture drawn meanwhile had them one by one
+}
+let GATHER = null;
+/** Gather what has stood still in every picture so far, `ms` at a time; whether it is done. The game asks once, when a room is ready. */
+export function gather(ms = Infinity) {
+  if (!LAST) throw new Error('three kit: nothing has been drawn yet'); if (TOGETHER.get(LAST.scene)?.groups) return true; GATHER ??= gathering(LAST);
+  for (const t0 = performance.now(); ;) { if (GATHER.next().done) { GATHER = null; return true; } if (performance.now() - t0 >= ms) return false; }
+}
+/** What this picture draws in place of `meshes`: the groups, and whatever is not in one. The rest is out of the camera's sight until apart(). */
+function together(scene, meshes, camera) {
+  let T = TOGETHER.get(scene); if (!T) TOGETHER.set(scene, (T = { was: new Map(), groups: null, of: null, hid: [] }));
+  if (!T.groups) { for (const m of meshes) { const w = T.was.get(m); if (w === undefined) T.was.set(m, Float64Array.from(m.matrixWorld.elements)); else if (w && !samePlace(w, m.matrixWorld.elements)) T.was.set(m, null); } LAST = { scene, meshes, lens: new THREE.Matrix4().multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse) }; return meshes; }
+  const drawn = [], { of, groups } = T; for (const p of of.values()) p.here = false;
+  for (const m of meshes) { const p = of.get(m);
+    if (p && m.geometry === p.geometry && m.userData.mat === p.mat && !m.userData.fx && m.castShadow === p.cast && m.receiveShadow === p.receive && m.layers.mask === 1 && samePlace(p.place, m.matrixWorld.elements) && edits(p.geometry) === p.edits) { p.here = true; m.layers.mask = 0; T.hid.push(m); } else drawn.push(m); }
+  for (const g of groups) { if (!g.parts.some((p) => p.of?.here)) continue; const { index } = g.all.geometry;
+    for (const p of g.parts) { const here = !!p.of?.here; if (here === p.on) continue; p.on = here; if (here) index.array.set(p.corners, p.from); else index.array.fill(0, p.from, p.from + p.corners.length); index.addUpdateRange(p.from, p.corners.length); index.needsUpdate = true; }
+    scene.children.push(g.all); g.all.parent = scene; drawn.push(g.all); }
+  return drawn;
+}
+function apart(scene) { const T = TOGETHER.get(scene); if (!T?.groups) return; for (const m of T.hid) m.layers.mask = 1; T.hid.length = 0; scene.children = scene.children.filter((o) => { if (!T.groups.some((g) => g.all === o)) return true; o.parent = null; return false; }); }
 
 // frame(scene, camera, img, o): render, post-process, and write the pixels into img (an ImageData W × H).
 // o: { fl (pass flags), pal (from palette()), mask (Uint8Array W*H: 1 = leave that pixel alone), spread, grain, edge,
@@ -695,11 +755,14 @@ export function frame(scene, camera, img, o) {
   const t0 = performance.now();
   const meshes = [];
   scene.traverseVisible((m) => { if (m.isMesh) meshes.push(m); });
-  for (const m of meshes) {
-    m.userData.mat ??= m.material;
+  for (const m of meshes) m.userData.mat ??= m.material;
+  const only = !!globalThis.SP_MASK_ONLY && !o.mask; // a check that only asks where things are (blinkcheck.mjs): no colour, no light, no shadow
+  // everything is placed once a picture, here
+  const moves = scene.matrixWorldAutoUpdate; if (!SHOT?.compile && moves) { scene.updateMatrixWorld(); scene.matrixWorldAutoUpdate = false; }
+  const drawn = globalThis.SP_GAME && !SHOT?.compile && fl.light !== false && fl.tex !== false ? together(scene, meshes, camera) : meshes;
+  for (const m of drawn) {
     m.material = Array.isArray(m.userData.mat) ? m.userData.mat.map((x) => variant(x, fl)) : variant(m.userData.mat, fl);
   }
-  const only = !!globalThis.SP_MASK_ONLY && !o.mask; // a check that only asks where things are (blinkcheck.mjs): no colour, no light, no shadow
   // compile: nothing is drawn, only the shaders this picture will need are handed to the driver (shoot's 'compile')
   const paint = SHOT?.compile ? (sc, cam) => { SHOT.passes.push(passOf(S.r, sc, cam, sc === scene ? meshes : null)); } : (sc, cam) => r.render(sc, cam);
     if (!only) { r.shadowMap.needsUpdate = !!SHOT?.compile || shadowsDue(scene, meshes);
@@ -708,11 +771,12 @@ export function frame(scene, camera, img, o) {
   // a picture on a plane (userData.cut): only where it has something counts as the critter
   const idFor = (x, m) => { if (x.userData.idAs) { x.userData.idAs.uniforms.band.value = bandOf(x) + fxb(m); return x.userData.idAs; } if (!x.userData.cut) return S.idMat(bandOf(x) + fxb(m), x.side); const c = (x.userData.cutId ??= new THREE.ShaderMaterial({ uniforms: { band: { value: 0 }, map: { value: x.map } }, vertexShader: 'varying vec2 vU; void main() { vU = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }', fragmentShader: 'uniform float band; uniform sampler2D map; varying vec2 vU; void main() { if (texture2D(map, vU).a < 0.5) discard; gl_FragColor = vec4(0.5, 0.5, 1.0, band / 255.0); }' })); c.uniforms.band.value = bandOf(x) + fxb(m); return c; };
   const fxb = (m) => (m.userData.fx ? 32 : 0); // an in-world indicator's mesh, or the prop it marks (props3t-fx.js)
-  for (const m of meshes) m.material = Array.isArray(m.material) ? m.material.map((x) => idFor(x, m)) : idFor(m.material, m);
-  const fog = scene.fog, moves = scene.matrixWorldAutoUpdate; scene.fog = null; if (!only) scene.matrixWorldAutoUpdate = false; // nothing has moved since the picture just drawn
+  for (const m of drawn) m.material = Array.isArray(m.material) ? m.material.map((x) => idFor(x, m)) : idFor(m.material, m);
+  const fog = scene.fog; scene.fog = null;
   r.setRenderTarget(S.rtId); r.setClearColor(0x808080, 0); paint(scene, camera);
   scene.fog = fog; scene.matrixWorldAutoUpdate = moves;
-  for (const m of meshes) m.material = m.userData.mat;
+  for (const m of drawn) m.material = m.userData.mat;
+  if (drawn !== meshes) apart(scene);
   if (nudge) { camera.position.copy(at0); camera.quaternion.copy(rot0); camera.updateMatrixWorld(); }
   const invProj = camera.projectionMatrixInverse.clone();
   if (down) { vw.offsetY -= (down * vw.height) / H; camera.updateProjectionMatrix(); }
@@ -794,8 +858,10 @@ export const first = (ms) => work(() => piecemeal(5, (p, some) => {
   try { r.render(sc, cam); } finally { sc.matrixWorldAutoUpdate = moves; list.forEach(([m], i) => { m.layers.mask = was[i]; }); }
 }, fresh), ms) && !(PASSES = null);
 const SEEN = new WeakSet();
-export const compiled = () => stage().r.info.programs.every((p) => p.isReady());
-export function settle() { const p = stage().r.info.programs.find((q) => !SEEN.has(q)); if (!p) return false; SEEN.add(p); p.getUniforms(); p.getAttributes(); return true; }
+const ALSO = new Set(); /** Another renderer whose shaders are waited for with the room's (the flat critters'). */ export const also = (r) => { ALSO.add(r); };
+const shaders = () => [stage().r, ...ALSO].flatMap((r) => r.info.programs);
+export const compiled = () => shaders().every((p) => p.isReady());
+export function settle() { const p = shaders().find((q) => !SEEN.has(q)); if (!p) return false; SEEN.add(p); p.getUniforms(); p.getAttributes(); return true; }
 export function shoot(draw, later = false) {
   if (SHOT) throw new Error('three kit: a picture inside a picture');
   const jobs = [], scale = SCALE; SHOT = { later, jobs }; try { draw(); } finally { SHOT = null; } const left = globalThis.SP_LEFT;

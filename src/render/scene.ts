@@ -1435,7 +1435,6 @@ export class Scene {
     const dt = Math.min(0.1, this.lastNow ? (now - this.lastNow) / 1000 : 0) * this.timeScale;
     this.lastNow = now;
     const reduced = reducedMotion();
-    ensureWorldV4(this.worldSpec());
     this.critters.ensureSeed(this.scatterSeed);
 
     const dv = this.moveCursor(now, dt, reduced);
@@ -1469,7 +1468,7 @@ export class Scene {
     this.drawCursorPass(f);
     this.postProcess(f);
     this.slideCanvas();
-    if (!this.diving && !this.vignette.on) prewarmNextBand(layerIdx, 2);
+    if (!this.backdropOn && !this.diving && !this.vignette.on) prewarmNextBand(layerIdx, 2);
   }
 
   /** Slide the canvas up by the camera's sub-pixel fraction, in whole device pixels; 0 (no transform) at rest. */
@@ -1613,6 +1612,7 @@ export class Scene {
       return;
     }
     // 1. Layer bands (+ living biosphere critters).
+    ensureWorldV4(this.worldSpec());
     takeHums(); // drop any left over from drawing outside this pass
     let hum: HumAt | null = null;
     for (let i = 0; i < stack.length; i++) {

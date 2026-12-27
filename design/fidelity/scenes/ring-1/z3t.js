@@ -251,7 +251,7 @@ function cottage(G, cx, cz) {                                          // a smal
 }
 // the cable trunk: a raised steel duct down the middle with a lid every 4 m, and a drop from it to every guest
 function trunk(G, guests) {
-  bx(G, -0.9, 0.9, 0, 0.45, 4, HZ1 - 3, MT.plate, 1.5);
+  bx(G, -0.9, 0.9, 0, 0.45, 4, HZ1 - 3, MT.plate, 1.5); G.children.at(-1).userData.alone = true; // its top is level with the disc's
   for (let z = 6; z < HZ1 - 3; z += 4) bx(G, -1.0, 1.0, 0.45, 0.52, z, z + 0.15, MT.steelPlain, 0);
   for (const [gx, gz, w] of guests) {
     const sx = gx > 0 ? 1 : -1, ex = gx - sx * (w / 2 + 0.2);
@@ -314,7 +314,7 @@ function heroes(G, anim) {
   dome.visible = false;
   for (let k = 0; k < 8; k++) { const a = (k / 8) * Math.PI; const rb = new THREE.Mesh(new THREE.TorusGeometry(7.4, 0.16, 6, 32, Math.PI), MT.brass); rb.scale.y = 0.62; rb.position.copy(V(dx, 0.4, dz)); rb.rotation.y = a; G.add(rb); }
   for (const [h, rr] of [[0.25, 0.97], [0.55, 0.83], [0.8, 0.6]]) { const lr = new THREE.Mesh(new THREE.TorusGeometry(7.4 * rr, 0.13, 6, 40), MT.brass); lr.rotation.x = Math.PI / 2; lr.position.copy(V(dx, 0.4 + 7.4 * 0.62 * h * 1.15, dz)); G.add(lr); }
-  cyl(G, dx, 0, 0.45, dz, 7.7, MT.brass, 32); cyl(G, dx, 0.45, 0.55, dz, 7.5, MT.neon, 32, 7.5);
+  cyl(G, dx, 0, 0.45, dz, 7.7, MT.brass, 32).userData.alone = true; cyl(G, dx, 0.45, 0.55, dz, 7.5, MT.neon, 32, 7.5);
   // hanging banners with painted signage and a neon frame round the portal, screens on the gallery wall
   for (const [bxx, bzz] of [[-17, 8], [17, 8], [-17, 30], [17, 30]]) { bx(G, bxx - 1.2, bxx + 1.2, 6.2, 12.2, bzz - 0.05, bzz + 0.05, MT.cloth, 0); bx(G, bxx - 1.3, bxx + 1.3, 12.2, 12.4, bzz - 0.1, bzz + 0.1, MT.brass, 0); }
   bx(G, -5.2, 5.2, 0, 0.2, HZ1 - 2.3, HZ1 - 2.1, MT.neon, 0); bx(G, -5.2, -5.0, 0, 8.2, HZ1 - 2.3, HZ1 - 2.1, MT.neon, 0); bx(G, 5.0, 5.2, 0, 8.2, HZ1 - 2.3, HZ1 - 2.1, MT.neon, 0); bx(G, -5.2, 5.2, 8.0, 8.2, HZ1 - 2.3, HZ1 - 2.1, MT.neon, 0);

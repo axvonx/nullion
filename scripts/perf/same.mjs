@@ -1,0 +1,12 @@
+// same2.mjs <ids,...>: any room by name, by itself: batched against not at the same moment, at rest, leaking, flipped and on its way down; and its draws
+import { open, wait } from './lib.mjs'; const ids = process.argv[2].split(',');
+const B = await open(`http://127.0.0.1:5310/?world=3d&noviewer`); await B.until('world', '[...world3d.places.values()].some((p) => p.live?.warm)');
+await B.ev(`(() => { const w = world3d; window.ROOM = [...w.places.values()].find((p) => p.live).live.constructor; window.HOOK = { source: w.opts.source, quiet: async () => {} }; w.draw = () => true; w.tend = () => {}; return 1; })()`);
+for (const id of ids) { try {
+  console.log(id.padEnd(14), await B.ev(`(async () => { const id = '${id}', room = new ROOM(id, 5, 'phone', HOOK); const say = []; await Promise.race([room.open(() => ({ w: 206, h: 459 })), new Promise((k, no) => setTimeout(() => no(new Error('not standing in 25 s')), 25000))]); const win = room.win, L = win.SP_LAYERS[id], r = win.SP_T3.renderer();
+    let clock = win.performance.now(); win.performance.now = () => clock; win.SP_SHADOW_EVERY = 0; const o = { ...win.SP_FULL.get(), px: 4, outline: 1 }; let calls = 0; const real = r.render; r.render = function (s, c) { real.call(r, s, c); calls += r.info.render.calls; };
+    const pic = (on) => { calls = 0; win.SP_GAME = on; const c = L.paintPhone(clock / 1000, 206, 459, o).canvas; win.SP_GAME = true; return c.getContext('2d').getImageData(0, 0, c.width, c.height).data.slice(); };
+    const still = async () => { for (let i = 0; i < 3; i++) { pic(true); await new Promise((k) => setTimeout(k, 30)); } }; const diff = (a, b) => { let n = 0, big = 0; for (let i = 0; i < a.length; i += 4) { const e = Math.max(Math.abs(a[i] - b[i]), Math.abs(a[i + 1] - b[i + 1]), Math.abs(a[i + 2] - b[i + 2])); if (e) n++; if (e > 48) big++; } return n + '/' + big; };
+    for (const what of [null, 'leak', 'flip', 'way']) { win.P3R.want = what && what !== 'way' ? { [what]: true } : {}; win.SP_DESCENT = undefined; await still(); clock += 900; if (what === 'way') { const W = Object.keys(win.SP_DESCENTS ?? {}); } await still(); const x = pic(true), n1 = calls, a = pic(false), n0 = calls, b = pic(false); say.push((what ?? 'rest') + ' ' + diff(x, a) + (diff(a, b) === '0/0' ? '' : ' noise ' + diff(a, b)) + ' [' + n0 + '>' + n1 + ']'); clock += 2500; }
+    room.close(); return say.join('  '); })()`)); } catch (e) { console.log(id, 'FAIL', e.message.slice(0, 200)); } }
+if (B.errs.length) console.log(B.errs[0].slice(0, 300)); B.close(); process.exit();

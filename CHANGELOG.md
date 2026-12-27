@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- World: whatever stands still in a room is drawn in one go, so falls take less work and look smoother on slow devices; the critters drawn as flat pictures no longer make the game wait for the graphics chip. (patch)
+
 ## 0.42.2-alpha — 2026-12-26
 
 - World: falling into Libraries no longer halts part of the way: its dust caught up in one picture on all the time since the room was built, nearly half a second on a slow phone after a minute, and the same on coming back to the page. It now goes on from where it was last drawn. (patch)

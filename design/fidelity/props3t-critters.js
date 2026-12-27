@@ -14,18 +14,37 @@ const yawOf = (o) => (o.flat ? -0.25 : YAW); // a thing on a wall is drawn nearl
 const st = (a, b, v) => { const k = Math.min(1, Math.max(0, (v - a) / (b - a))); return k * k * (3 - 2 * k); };
 P3C.DUR = DUR;
 let PR = null; // the picture renderer, for drawings that also work on the finished picture
-function picture(THREE, G, half, cy) { // as ideas/lib/kit.js shot(), outline included
-  const W = 150, H = 120;
-  if (!PR) { const r = new THREE.WebGLRenderer({ alpha: true, antialias: false, preserveDrawingBuffer: true }); r.setSize(W, H); r.setClearColor(0, 0);
+const W = 150, H = 120;
+/** Have the picture renderer look at a drawing: f(renderer, scene, lens). */
+function facing(THREE, G, half, cy, f) {
+  if (!PR) { const r = new THREE.WebGLRenderer({ alpha: true, antialias: false, preserveDrawingBuffer: true }); r.debug.checkShaderErrors = !window.SP_GAME; r.setSize(W, H); r.setClearColor(0, 0);
     const s = new THREE.Scene(); s.add(new THREE.AmbientLight('#8d95c0', 0.9)); const a = new THREE.DirectionalLight('#fff2dc', 2.6); a.position.set(2, 4, 3.5); const b = new THREE.DirectionalLight('#7fa8ff', 0.7); b.position.set(-3, 2, -2); s.add(a, b); PR = { r, s, c: new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 50) }; }
   const { r, s, c } = PR, d = 12; Object.assign(c, { left: -half * W / H, right: half * W / H, top: half, bottom: -half }); c.updateProjectionMatrix();
   c.position.set(d * Math.sin(YAW) * Math.cos(PITCH), cy + d * Math.sin(PITCH), d * Math.cos(YAW) * Math.cos(PITCH)); c.lookAt(0, cy, 0);
-  s.add(G); r.render(s, c); s.remove(G);
-  const k = document.createElement('canvas'); k.width = W; k.height = H; const g = k.getContext('2d', { willReadFrequently: true }); g.drawImage(r.domElement, 0, 0);
-  const im = g.getImageData(0, 0, W, H), src = im.data.slice(), D = [[1, 0], [-1, 0], [0, 1], [0, -1]];
-  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const i = (y * W + x) * 4; if (src[i + 3] > 127) { im.data[i + 3] = 255; continue; }
-    const hit = D.some(([a, b]) => { const X = x + a, Y = y + b; return X >= 0 && Y >= 0 && X < W && Y < H && src[(Y * W + X) * 4 + 3] > 127; }); im.data[i] = 11; im.data[i + 1] = 12; im.data[i + 2] = 18; im.data[i + 3] = hit ? 255 : 0; }
-  g.putImageData(im, 0, 0); return k;
+  s.add(G); try { return f(r, s, c); } finally { s.remove(G); }
+}
+let sheet = null; // what every picture is worked on: M.post is done with it before the next is asked for
+/** A picture's pixels, its outline round it, on a canvas. `src`: RGBA, colours not multiplied by their cover, the top row first; it is changed. */
+function outlined(src) {
+  sheet ??= (() => { const k = document.createElement('canvas'); k.width = W; k.height = H; return { k, g: k.getContext('2d', { willReadFrequently: true }), im: new ImageData(W, H), full: new Uint8Array(W * H) }; })();
+  const { k, g, im, full } = sheet, d = im.data, n = W * H; for (let i = 0; i < n; i++) full[i] = src[i * 4 + 3] > 127 ? 1 : 0;
+  for (let y = 0, i = 0; y < H; y++) for (let x = 0; x < W; x++, i++) { const p = i * 4; if (full[i]) { d[p] = src[p]; d[p + 1] = src[p + 1]; d[p + 2] = src[p + 2]; d[p + 3] = 255; continue; }
+    d[p] = 11; d[p + 1] = 12; d[p + 2] = 18; d[p + 3] = (x + 1 < W && full[i + 1]) || (x && full[i - 1]) || (y + 1 < H && full[i + W]) || (y && full[i - W]) ? 255 : 0; }
+  g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; g.putImageData(im, 0, 0); return k;
+}
+function picture(THREE, G, half, cy) { // as ideas/lib/kit.js shot(), outline included
+  return facing(THREE, G, half, cy, (r, s, c) => { r.render(s, c); const k = document.createElement('canvas'); k.width = W; k.height = H; const g = k.getContext('2d', { willReadFrequently: true }); g.drawImage(r.domElement, 0, 0); return outlined(g.getImageData(0, 0, W, H).data); });
+}
+/** The same without waiting for the graphics chip: drawn now, and its pixels taken once they are there. Reading them at once held the page up until the chip had done everything asked of it. */
+function pictureLater(THREE, G, half, cy, had) {
+  return facing(THREE, G, half, cy, (r, s, c) => { r.render(s, c); const gl = r.getContext(), n = W * H * 4, P = had ?? { b: null, raw: new Uint8Array(n), out: new Uint8Array(n) };
+    if (!P.b) { P.b = gl.createBuffer(); gl.bindBuffer(gl.PIXEL_PACK_BUFFER, P.b); gl.bufferData(gl.PIXEL_PACK_BUFFER, n, gl.STREAM_READ); } else gl.bindBuffer(gl.PIXEL_PACK_BUFFER, P.b);
+    gl.readPixels(0, 0, W, H, gl.RGBA, gl.UNSIGNED_BYTE, 0); gl.bindBuffer(gl.PIXEL_PACK_BUFFER, null); P.fence = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0); if (!P.fence) throw new Error('critters: no fence (the graphics context is lost?)'); gl.flush();
+    P.ready = () => gl.getSyncParameter(P.fence, gl.SYNC_STATUS) === gl.SIGNALED;
+    P.drop = () => { if (P.fence) gl.deleteSync(P.fence); P.fence = null; };
+    P.take = () => { gl.bindBuffer(gl.PIXEL_PACK_BUFFER, P.b); gl.getBufferSubData(gl.PIXEL_PACK_BUFFER, 0, P.raw); gl.bindBuffer(gl.PIXEL_PACK_BUFFER, null); P.drop();
+      const { raw, out } = P; for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const i = ((H - 1 - y) * W + x) * 4, o = (y * W + x) * 4, a = raw[i + 3], k = a ? 255 / a : 0; out[o] = raw[i] * k + 0.5; out[o + 1] = raw[i + 1] * k + 0.5; out[o + 2] = raw[i + 2] * k + 0.5; out[o + 3] = a; } return outlined(out); };
+    return P; });
 }
 /** The room a drawing takes over its loop, in its own units, as its card shows it: [left, right, bottom, top] round its origin (the feet). */
 function room(THREE, o, M, pair) {
@@ -142,7 +161,12 @@ function buildForm(layer, k, o, THREE, band, alt = false) {
   const run = (u) => { tickAlone(M, u); glow?.(u, outer.scale.x); walk?.after?.(M, u); for (const q of words) q.userData.word.material.color.copy(q.material.color); if (!plane) claim(G, band, tone); };
   let taken = null; // what it was doing when its flat picture was last drawn
   // SP_HOLD (the game, while a phone's camera falls): the picture stands still, a fifth to a third of the room's whole time, unless it has fallen asleep, woken, come or gone since
-  const snap = (u, e) => { if (!plane) return; const doing = `${e?.ev ?? ''} ${!!e?.asleep}`; if (window.SP_HOLD && taken === doing) return; taken = doing; M.G.updateMatrixWorld(true); const g = tex.image.getContext('2d'); g.clearRect(0, 0, 150, 120); g.drawImage(M.post(picture(THREE, G, o.half, o.cy), u), 0, 0); tex.needsUpdate = true; };
+  const show = (k, u) => { const g = tex.image.getContext('2d'); g.clearRect(0, 0, W, H); g.drawImage(M.post(k, u), 0, 0); tex.needsUpdate = true; };
+  let later = null; // in the game: a picture under way { P, u }, shown at the next one. What it is doing has changed: at once, so that it never shows a pose of before
+  const snap = (u, e) => { if (!plane) return; const doing = `${e?.ev ?? ''} ${!!e?.asleep}`; if (window.SP_HOLD && taken === doing) return; M.G.updateMatrixWorld(true);
+    if (T3.building()) { facing(THREE, G, o.half, o.cy, (r, q, c) => { r.compile(q, c); T3.also(r); }); return; } // its shaders, beside the page like the room's
+    if (!window.SP_GAME || taken !== doing) { taken = doing; later?.P.drop(); show(picture(THREE, G, o.half, o.cy), u); return; }
+    if (later?.P.fence) { if (!later.P.ready()) return; show(later.P.take(), later.u); } later = { P: pictureLater(THREE, G, o.half, o.cy, later?.P), u }; };
   live.pose = (e, t) => { // e: this critter's place in the state, or null (the inspector): it just plays
     const h = (box[3] - box[2]); inner.position.set(0, 0, 0); inner.scale.setScalar(1); bits.forEach((b) => { b.visible = false; });
     const T = Math.max(0, t - (e?.at ?? 0)), dt = e?.ev ? t - e.ev0 : 0, d = DUR[e?.ev] ?? 1, k1 = Math.min(1, Math.max(0, dt / d));

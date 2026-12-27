@@ -99,6 +99,8 @@ export interface RoomWindow extends Window {
   /** How long such a step may take now, in ms (page.js, `STEP`). */
   SP_TURN?: () => number | undefined;
   SP_BUILD_ALL(): number;
+  /** The kit (three/kit.js). `gather`: a few ms of putting together what stands still, to be drawn as one; whether it is done. */
+  SP_T3: { gather(ms: number): boolean };
   SP_FULL: { get(): Record<string, unknown> };
   SP_PLAYER: {
     showDay(n: number, move?: boolean): void;
@@ -170,6 +172,8 @@ export function pictureRate(took: readonly number[], moving: boolean, waited = f
   return Math.max(LEAST_FPS, Math.min(FPS, can));
 }
 
+/** How long a step of gathering what stands still may take. */
+const GATHER_MS = 4;
 /** How long a room works on its sums before the page has its turn again. */
 const STEP_MS = 6;
 /**
@@ -364,6 +368,12 @@ export class Room {
       if (this.closed) return;
       if (this.failed) throw this.failed;
     }
+    // what has stood still in all of these pictures is drawn together from now on
+    do {
+      await quiet();
+      if (this.closed) return;
+      if (this.failed) throw this.failed;
+    } while (!win.SP_T3.gather(this.hooks.turn?.() ?? GATHER_MS));
     this.warm = true;
     if (this.stage) this.hooks.stage?.want();
     if (this.acts) this.hooks.acts?.want([...win.SP_PLAYER.S.out.map((e) => e.k), ...Object.values(win.SP_PLAYER.S.props)]);
