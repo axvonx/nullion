@@ -407,6 +407,7 @@ async function boot() {
   if (DEBUG && new URLSearchParams(location.search).get('world') === '3d') scene.backdrop = (await import('./debug/world3d')).mountWorld3d({ scene, game: () => game, day: puzzleNumber(new Date()), mode: endlessDebugMode === 'endless' ? 'endless' : 'daily' });
   scene.markStarted();
   if (playIntro) {
+    sound.prepare(); // makes the page wait, so before the film's first picture
     // Marked as seen before it plays; where that can't be kept it doesn't play, rather than play on every visit.
     if (introLink || store.record('intro.seen', sameShape({ on: true })).write({ on: true }) === 'ok') hud.playIntro();
     else hud.dropIntro();
@@ -444,6 +445,7 @@ async function boot() {
     );
   };
 
+  let soundStands = false;
   const tick = (now: number) => {
     const wall = clock();
     if (game.tick(wall)) hud.onPhaseChange();
@@ -461,6 +463,11 @@ async function boot() {
     } else {
       sound.setHum(null);
       scene.backdrop?.unseen();
+    }
+    // It makes the page wait: behind the loading screen, and only once the first room is on its way in its worker, which this must not hold up.
+    if (!soundStands && (!world || (drawn.get(world.dive) ?? 0) >= 2)) {
+      soundStands = true;
+      sound.prepare();
     }
     hud.update(now, scene.displayDepth, wall);
     requestAnimationFrame(tick);

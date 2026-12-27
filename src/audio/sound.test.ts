@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { ALL_LAYER_IDS } from '../core/layers';
 import { TIER_IDS } from '../core/tiers';
 import { LAYER_ART } from '../layers';
@@ -199,6 +199,68 @@ describe('sound engine', () => {
     } finally {
       (globalThis as unknown as { window: unknown }).window = prevWin;
     }
+  });
+
+  describe('built while the game loads (docs/sound.md)', () => {
+    /** A page nobody has touched yet; `made` lists the contexts the engine made. */
+    const untouched = (run: (engine: SoundEngine, made: { state: string }[], work: () => number, touch: () => void) => void) => {
+      const { MockAudioContext, counts } = makeMockAudioContext();
+      const made: { state: string }[] = [];
+      let convolvers = 0;
+      class Counted extends MockAudioContext {
+        constructor() {
+          super();
+          made.push(this);
+        }
+        override createConvolver() {
+          convolvers++;
+          return super.createConvolver();
+        }
+      }
+      const userActivation = { hasBeenActive: false };
+      vi.stubGlobal('window', { AudioContext: Counted });
+      vi.stubGlobal('navigator', { userActivation });
+      try {
+        run(new SoundEngine(), made, () => convolvers + counts().oscCount + counts().noiseCount, () => (userActivation.hasBeenActive = true));
+      } finally {
+        vi.unstubAllGlobals();
+      }
+    };
+
+    it('stands asleep, and the first touch wakes that one: neither it nor the reverbs are built in the middle of play', () =>
+      untouched((engine, made, _work, touch) => {
+        engine.prepare();
+        expect(made.map((c) => c.state)).toEqual(['suspended']); // even where the browser would let it sound at once
+        const inner = engine as unknown as { worldBus: unknown; noiseBuf: unknown };
+        const { worldBus, noiseBuf } = inner;
+        expect(worldBus).toBeTruthy();
+        expect(noiseBuf).toBeTruthy();
+        touch();
+        engine.unlock();
+        engine.playTier('bitflip', 'kernel');
+        expect(made.map((c) => c.state)).toEqual(['running']);
+        expect(inner.worldBus).toBe(worldBus);
+        expect(inner.noiseBuf).toBe(noiseBuf);
+      }));
+
+    it('plays nothing before the first touch: it would all pile up on the stopped clock and burst out at once', () =>
+      untouched((engine, made, work) => {
+        engine.prepare();
+        const before = work();
+        engine.uiClick();
+        engine.playTier('bitflip', 'kernel');
+        engine.roundOpen('kernel');
+        engine.playIntro('key', 0);
+        expect(work()).toBe(before);
+        expect(made[0]!.state).toBe('suspended');
+      }));
+
+    it('is not built at all with sound off', () =>
+      untouched((engine, made) => {
+        engine.setMode('off');
+        engine.prepare();
+        expect(made).toEqual([]);
+      }));
   });
 
   it('one-shot voices start silent: no gain sits at 1 until an envelope that starts later (a sample would leak)', () => {

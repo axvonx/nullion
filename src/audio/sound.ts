@@ -397,7 +397,22 @@ export class SoundEngine {
     }
   }
 
-  /** Lazily create and unlock the AudioContext on a user gesture. */
+  /**
+   * Build the engine asleep while the game loads, for the first touch to wake. A page's first AudioContext makes the
+   * page wait for the browser to start its audio process (about 0.1 s on an M4; docs/performance.md), and the long
+   * reverb takes a frame too: both used to fall in the middle of the title and the first dive. Nothing sounds before
+   * the touch (`ensureCtx`), even where the browser would allow it.
+   */
+  prepare() {
+    if (!this.enabled || this.ctx) return;
+    const ctx = this.makeCtx();
+    if (!ctx) return;
+    void ctx.suspend();
+    this.worldBusFor(ctx);
+    this.noise(ctx);
+  }
+
+  /** Wake the AudioContext on a user gesture (and create it, if sound was off while the game loaded). */
   unlock() {
     this.unlocked = true;
     if (!this.enabled || this.backgrounded) return;
@@ -738,25 +753,31 @@ export class SoundEngine {
 
   private ensureCtx(): BaseAudioContext | null {
     if (!this.enabled || this.backgrounded) return null;
+    // Before any gesture nothing plays: on a context still asleep (`prepare`) sounds would pile up and burst out at the first touch.
+    const ua =
+      typeof navigator !== 'undefined'
+        ? (navigator as Navigator & { userActivation?: { hasBeenActive: boolean } }).userActivation
+        : undefined;
+    if (!this.unlocked && ua && !ua.hasBeenActive) return null;
     if (this.ctx) {
       if (this.unlocked && 'state' in this.ctx && (this.ctx as AudioContext).state === 'suspended') {
         void (this.ctx as AudioContext).resume();
       }
       return this.ctx;
     }
-    // In browsers with User Activation API, skip creating an AudioContext before any gesture to avoid autoplay warnings.
-    const ua =
-      typeof navigator !== 'undefined'
-        ? (navigator as Navigator & { userActivation?: { hasBeenActive: boolean } }).userActivation
-        : undefined;
-    if (!this.unlocked && ua && !ua.hasBeenActive) return null;
+    return this.makeCtx();
+  }
+
+  /** The live context, new; null in a browser without Web Audio. */
+  private makeCtx(): AudioContext | null {
     const Ctor =
       typeof window !== 'undefined'
         ? (window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext)
         : undefined;
     if (!Ctor) return null;
-    this.attachContext(new Ctor());
-    return this.ctx;
+    const ctx = new Ctor();
+    this.attachContext(ctx);
+    return ctx;
   }
 
   private noise(ctx: BaseAudioContext): AudioBuffer {

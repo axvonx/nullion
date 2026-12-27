@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Sound: the sound engine is built while the game loads, so the first touch no longer makes it stutter. (patch)
+
 ## 0.42.3-alpha — 2026-12-27
 
 - World: whatever stands still in a room is drawn in one go, so falls take less work and look smoother on slow devices; the critters drawn as flat pictures no longer make the game wait for the graphics chip. (patch)

@@ -46,7 +46,7 @@ Debug: `?rooms=frames` (saved; `?rooms=workers` ends it), or World → "3D rooms
 | Kernel ready after | 3.6 and 3.2 s | 1.9 and 1.9 s |
 | All time lost in halts | 768 and 517 ms | 200 and 100 ms |
 
-What is left is one halt of 100 to 200 ms at the first Enter, in both: the sound engine starting.
+What was left is one halt of 100 to 200 ms, in both: the sound engine starting (cured, below).
 
 **The same pictures:** all 34 rooms of Endless, at rest, leaking, flipped and at two moments of the way down, differ from a frame's no more than two frames do from each other (`apart.mjs`).
 Firefox 162 and WebKit 27.2 (Playwright's build, not Safari itself) stand their rooms in workers too.
@@ -55,6 +55,15 @@ Firefox 162 and WebKit 27.2 (Playwright's build, not Safari itself) stand their 
 an idle worker leaves its garbage lying. Over a long game workers hold less, as an ended worker takes everything with it: after one walk through all of Endless the page held 990 MB, against 1,330 MB with frames (one walk each), and never had more than 5 workers.
 
 **Not known:** how a phone with little memory takes that; Safari itself. A floor asked for in the middle of a fall comes a moment late, and the still picture's is shown until then.
+
+## The first touch: the sound engine (2026-12-27)
+
+A page's first `AudioContext` makes the page wait for Chrome to start its audio process: 90 to 160 ms on the M4 whether the page is slowed or not, as the page itself has nothing to do. A second one takes 0.5 ms, waking a sleeping one 0.2 ms.
+It fell at the player's first touch, in the middle of the title or the start of the first dive. (`play.mjs` shows it at the first Enter only because it presses buttons without touching them.) The world's 2.6 s reverb took another 15 to 25 ms at the first thing heard in the world.
+Now `SoundEngine.prepare` builds both asleep while the game loads, and the touch only wakes them. `main.ts` calls it once the first room is on its way in its worker (called earlier it held the room up,
+and a returning player's title came 0.5 s later on the slowed M4), or before the intro's first picture.
+Three plays each, alternated, slowed: the halt of 101 to 104 ms at the first tap before, none after. **Its price:** a returning player's title comes later by the wait itself, 0.13 s on the M4 and 0.2 s slowed.
+A player who turns sound on later still has the halt at that press. WebKit 27.2 (Playwright's build) wakes the sleeping engine at the first tap; there making one takes only 1 to 6 ms. Never measured on a phone.
 
 ## Measuring
 
@@ -66,7 +75,8 @@ Frame counts alone hide the worst of it: the page can run at 60 while the world'
 - `node scripts/perf/build.mjs <workers|frames>`: Kernel built again and again; `node scripts/perf/apart.mjs [rooms]`: rooms' pictures in workers against frames', run it after a change to `apart-page.ts` or the kit; `node scripts/perf/memory.mjs`: what they hold.
 - **Chrome's own slowdown (`--cpu`) reaches the page's thread only.** Beside it a worker runs at full speed, which flatters it by that factor. To compare the two use `--slow` (`slow.py`), which
   slows every thread of the page alike; 2.5 came to about four times slower on the M4.
-- Serve `dist-debug` on port 5310 first (`npx vite preview --outDir dist-debug --port 5310`).
+- `node scripts/perf/sound.mjs [--slow 2.5] [--back]`: what the sound engine costs and when, with real touches, for a new player or one who has been here.
+- Serve `dist-debug` on port 5310 first (`npx vite preview --outDir dist-debug --port 5310 --host 127.0.0.1`; without `--host` it may answer on IPv6 only).
 - **Not a stand-in for a phone:** `taskpolicy -c background`. macOS then holds timers back, frames come every 100 ms and no thread is busy.
 
 ## Reading
