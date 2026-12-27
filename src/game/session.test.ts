@@ -80,6 +80,37 @@ describe('Session', () => {
     expect(b.endless()).toEqual({ resume: false, best: { depth: b.game.depth, isNew: true } });
   });
 
+  it('a run that reaches the bottom ends there: the next one is new, and its depth is the best', () => {
+    const store = openStore(new MemStorage(), true);
+    const a = new Session(store, set, ENDLESS, () => 5, () => 1234);
+    const bottom = a.game.rules.singularityDepth!;
+    a.game.start(0);
+    let now = 0;
+    for (let guard = 0; a.game.depth < bottom; guard++) {
+      expect(guard).toBeLessThan(200);
+      expect(a.game.phase.kind).not.toBe('done');
+      if (a.game.phase.kind === 'between') a.game.advance(now);
+      now += READ_MS;
+      a.game.tick(now);
+      const es = set.entries(a.game.current()!.question.id);
+      expect(a.game.submit(es.find((e) => e.tier === 'bitflip')!.name, now).kind).toBe('accepted');
+    }
+    // a reload while the finale plays is still this run, at the bottom, about to end
+    a.flush();
+    const b = new Session(store, set, ENDLESS, () => 5, () => 999);
+    expect(b.game.seed).toBe(1234);
+    expect(b.game.endsAfterThisRound).toBe(true);
+    expect(b.game.upNext()).toEqual([]);
+    b.game.advance(now);
+    expect(b.game.phase.kind).toBe('done');
+    // the card asks before the next frame has flushed the save
+    expect(b.endless()).toEqual({ resume: false, best: { depth: b.game.depth, isNew: true } });
+    const next = new Session(store, set, ENDLESS, () => 5, () => 999);
+    expect(next.game.seed).toBe(999);
+    expect(next.game.phase.kind).toBe('ready');
+    expect(next.game.depth).toBe(0);
+  });
+
   it('only a finished real day reaches the stats', () => {
     const store = openStore(new MemStorage(), true);
     const s = new Session(store, set, DAY, () => 0);

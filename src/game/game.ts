@@ -224,13 +224,15 @@ export class Game {
 
   /**
    * The game ends when the player moves on from this round's reveal: Daily's last prompt, or (a mode with hearts)
-   * no hearts left. A pooled run adds its next round only after the reveal, so "is this the last round in the list"
+   * no hearts left, or the bottom reached (Endless's finale plays in place of that reveal). A pooled run adds its next round only after the reveal, so "is this the last round in the list"
    * is always true there and must never stand in for this.
    */
   get endsAfterThisRound(): boolean {
     const p = this.phase;
     if (p.kind !== 'between') return false;
-    return this.rules.promptSource === 'pool' ? this.rules.hearts !== null && this.hearts <= 0 : p.round + 1 >= this.rounds.length;
+    if (this.rules.promptSource === 'day') return p.round + 1 >= this.rounds.length;
+    const bottom = this.rules.singularityDepth;
+    return (this.rules.hearts !== null && this.hearts <= 0) || (bottom !== null && this.depth >= bottom);
   }
 
   /** Rounds that ended with an accepted answer. */
@@ -409,7 +411,7 @@ export class Game {
 
   private next(round: number, now: number) {
     if (this.rules.promptSource === 'pool') {
-      if (this.rules.hearts && this.hearts <= 0) {
+      if (this.endsAfterThisRound) {
         this.phase = { kind: 'done' };
         return;
       }

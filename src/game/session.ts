@@ -98,8 +98,9 @@ export class Session {
     this.savedRev = this.game.rev;
   }
 
-  /** The end card's Endless offer: a run to resume, and the best (new if this run just set it). */
+  /** The end card's Endless offer: a run to resume, and the best (new if this run just set it), with this game as it stands now. */
   endless(): EndlessInfo {
+    this.flush();
     const best = loadBest(this.store);
     return { resume: hasRun(this.store), best: best.kind === 'best' ? { depth: best.best.depth, isNew: this.newBest } : null };
   }
