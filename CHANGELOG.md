@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.42.1-alpha — 2026-12-26
+
 - World: the rooms ahead are built in small steps, so the first question stutters far less on slow devices while they are made: on a slow phone the longest halt went from a third of a second to about a tenth. (patch)
 - World: a long dive waits up to 14 seconds, instead of 8, for a 3D room that isn't built yet, so slow phones fall past fewer layers. (patch)
 - Field Manual: a lifted creature that is dear to draw (the golem, the leshy) no longer takes the game down to 20 frames a second, and turns smoothly; its still picture is there at once, before the model is built; and one that never moves asks for no work. (patch)
