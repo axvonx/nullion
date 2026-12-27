@@ -2,7 +2,7 @@ import type { LayerId } from '../../core/layers';
 import { ACT_SOUNDS, type ActSound } from '../../audio/acts';
 
 /** Rooms whose critters and props are heard: a room joins once its sounds are made and the owner has heard them. */
-export const HEARD: ReadonlySet<LayerId> = new Set<LayerId>(['application', 'runtime', 'libraries', 'userspace', 'kernel', 'drivers', 'firmware', 'ring-1', 'ring-3', 'internet', 'browser', 'bytecode', 'jit', 'linker', 'kernel-entry']);
+export const HEARD: ReadonlySet<LayerId> = new Set<LayerId>(['application', 'runtime', 'libraries', 'userspace', 'kernel', 'drivers', 'firmware', 'ring-1', 'ring-3', 'internet', 'browser', 'bytecode', 'jit', 'linker', 'kernel-entry', 'kernel-vfs', 'kernel-mm', 'kernel-sched', 'bus-fabric']);
 /** How often a room sounds (owner, 2026-12-26: "give backoff settings so they don't always play"). Seconds, but for the first and the two shares. */
 export interface Often {
   /** So many are heard at once, */
