@@ -27,7 +27,7 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 - **Building in steps:** a room is built while the player reads and thinks, so nothing in it may hold the page for long. Its long functions
   (`world` and what it calls, a way down's `build`) are packed as generators that stop between their statements (`scripts/world3d/steps.mjs`) and run
   4 ms at a time (`T3.inParts`, `STEP` in `page.js`); so do the props (one each), the painted textures (canvasTex in the kit, a row each), the shaders and the first drawing of
-  everything (`T3.ready`, `T3.first`), and a new room's first pictures are drawn in one step and finished in a few more (`Room.unhurried`). Once a frame has taken 16 ms, of which building at least 8, the next
+  everything (`T3.ready`, `T3.first`), and a new room's first pictures are drawn in one step and finished in a few more (`Room.unhurried`). Once a frame has taken 16 ms, of which building at least 8 (half of what the world's own picture took, if that is more: `buildingShare`), the next
   step waits for the frame after it (`Dive.quiet`), so on a slow phone a frame is the game's own work and a step or two, and a room takes longer to stand than it did in one go. Before that (0.39.0) Userspace's way down
   held a phone for a third of a second in the first question.
 - **Machines that can't:** no hardware WebGL 2, two rooms that fail, or a middle picture over 100 ms: stills only. For a slow

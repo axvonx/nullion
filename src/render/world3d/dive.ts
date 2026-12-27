@@ -137,9 +137,14 @@ const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k)
 
 /** How long after a landing no room is built: the reveal opens then, and half its frames were lost to it on a phone (2026-12-25). */
 const LANDED_MS = 1500;
-/** What a frame may take, and what building a room may take of a frame that is over that already, before the next step waits for the one after it. */
+/** What a frame may take before the next step of building a room waits for the one after it. */
 const FRAME_MS = 16;
-const SHARE_MS = 8;
+/**
+ * What building may have, in ms, of a frame that is over that already, when the world's own picture took `own`: half as long again, and 8 at
+ * least. With 8 always, rooms stood later on a computer slowed four times (Libraries at 10.6 s against 9.2, one run each, 2026-12-26)
+ * and the longest frame was no shorter; larger shares than this brought them no sooner.
+ */
+export const buildingShare = (own: number) => Math.max(8, own / 2);
 /** The next frame, or 100 ms: a page that just went out of sight has no frames. */
 const nextFrame = () =>
   new Promise<void>((done) => {
@@ -255,6 +260,7 @@ export class Dive implements Backdrop {
   /** When the last picture was begun, how long building has worked since, and from when its step is counted. */
   private frameAt = 0;
   private worked = 0;
+  private share = buildingShare(0);
   private wentOn = 0;
   /** The camera is on its way. */
   private falling = false;
@@ -441,7 +447,7 @@ export class Dive implements Backdrop {
     await this.opts.quiet();
     while (!this.settled && !this.off) await new Promise((r) => setTimeout(r, 60));
     // Some steps a frame at least, more only while the frame has room: a row of short steps would hold it up as one long one does.
-    if (this.worked >= SHARE_MS && performance.now() - this.frameAt > FRAME_MS && !document.hidden) {
+    if (this.worked >= this.share && performance.now() - this.frameAt > FRAME_MS && !document.hidden) {
       const { frameAt } = this;
       await nextFrame();
       if (this.frameAt === frameAt) this.frameAt = performance.now(); // the world was not drawn: the frame is all ours
@@ -584,6 +590,7 @@ export class Dive implements Backdrop {
     this.shift = f.shift ?? 0;
     this.paint(ctx, f, pic);
     this.wentOn = performance.now(); // the picture's own time is not building's
+    this.share = buildingShare(this.wentOn - this.frameAt);
     this.moving = this.falling || f.busy === true || this.shift !== 0 || this.woken !== undefined;
     for (const room of this.rooms.values()) room.sounds(room === this.facing && !this.moving && !f.frozen, f.reduced);
     if (this.moving) this.movedAt = performance.now();

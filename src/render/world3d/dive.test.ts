@@ -6,7 +6,7 @@ import { layerIndexAt, layersFor, rulesFor } from '../../core/modes';
 import type { TierId } from '../../core/tiers';
 import type { Passage } from '../scene';
 import { CROSSINGS, crossingInto } from './crossings';
-import { Dive, pictureFor, poseOf } from './dive';
+import { buildingShare, Dive, pictureFor, poseOf } from './dive';
 import { moduleOf, PACKED } from './files';
 import { Room, STILL } from './room';
 import rooms from './rooms.json';
@@ -348,33 +348,36 @@ describe('what Race condition will need in the room below', () => {
 });
 
 describe('building beside the game', () => {
-  const dive = () => new Dive({ mode: 'daily', day: 1, goal: () => 0, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} }) as unknown as { quiet(): Promise<void>; frameAt: number; worked: number; wentOn: number; movedAt: number };
-  it('takes a share of a frame that is full already, and all of one that has room', async () => {
-    const d = dive();
+  it('has 8 ms of a full frame, or half of what the picture took', () => {
+    expect([0, 10, 16, 20, 40, 100].map(buildingShare)).toEqual([8, 8, 8, 10, 20, 50]);
+  });
+  it('takes its share of a frame that is full already, and all of one that has room', async () => {
+    const d = new Dive({ mode: 'daily', day: 1, goal: () => 0, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} });
+    const { quiet } = d as unknown as { quiet(): Promise<void> };
     let frames = 0;
     let clock = 1000;
     let own = 40; // what the game's own picture takes: a slow phone's fills the frame
+    let left = 0;
     vi.spyOn(performance, 'now').mockImplementation(() => clock);
+    const ctx = new Proxy({}, { get: (_, k) => (k === 'fillRect' ? () => ((clock += left), (left = 0)) : () => undefined), set: () => true }) as CanvasRenderingContext2D;
     const frame = () => {
       frames++;
-      d.frameAt = clock; // what draw() does
-      d.worked = 0;
-      clock += own;
-      d.wentOn = clock;
+      left = own;
+      d.draw(ctx, { W: 24, H: 15, depth: 0, dt: 1 / 30, frozen: false, reduced: false, mode: 'daily' });
     };
     vi.stubGlobal('requestAnimationFrame', (f: () => void) => (frame(), queueMicrotask(f), 1));
     /** How many steps of 5 ms fit before a frame is waited for. */
     const steps = async () => {
       for (let n = 0, was = frames; ; n++) {
-        await d.quiet();
+        await quiet.call(d);
         if (frames > was) return n;
         clock += 5;
       }
     };
     try {
-      d.movedAt = -Infinity;
+      clock += 60_000; // long after any landing
       frame();
-      expect(await steps()).toBe(2); // 5 of the 8 ms are gone after the first
+      expect(await steps()).toBe(4); // 20 ms: half of what the picture took
       own = 2;
       frame();
       expect(await steps()).toBe(3);
