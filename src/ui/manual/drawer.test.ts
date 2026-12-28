@@ -5,6 +5,9 @@ import { castKeyOf, MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEnt
 import { manTag } from '../../game/manual-book';
 import { drawers, inOrder, letter, order, type Drawer } from '../../game/manual-file';
 import { DEFAULT_PREFS, prefs } from '../../prefs';
+import { sound } from '../../audio/sound';
+import { STUCK_SECS } from '../../game/stuck';
+import { text } from '../../text';
 import { DrawerView } from './drawer';
 import type { LivePlate } from './live';
 
@@ -73,13 +76,32 @@ describe('a drawer', () => {
     const cards = t.cards().slice(2);
     expect(new Set(cards.map((c) => c.outerHTML)).size).toBe(1); // all alike
     for (const e of unfound) for (const secret of [e.id, e.name, manTag(e), ...e.sightings.map((s) => castKeyOf(s) ?? e.id)]) expect(cards[0]!.outerHTML).not.toContain(secret);
-    // Lifted, it says the rumour, and still not what it is.
-    t.v.lift(2);
-    const e = unfound[0]!, said = t.q('.mn-card').outerHTML;
-    expect(t.title()).toBe('Not found yet');
-    expect(t.q('.mn-card').textContent).toContain(e.rumour ?? '');
-    for (const secret of [e.id, e.name, manTag(e), `is-${e.rarity}`]) expect(said).not.toContain(secret);
-    expect(t.plate.show.mock.calls.every(([key]) => key === null)).toBe(true);
+  });
+
+  it('keeps an unfound card where it is: tried, it shakes and slams once, and says only that it is stuck', () => {
+    reachAll();
+    logIn('firmware', 2);
+    const play = vi.spyOn(sound, 'playDrawer').mockImplementation(() => undefined), shake = vi.fn(), t = view(), d = drawerOf('firmware');
+    HTMLElement.prototype.animate = shake;
+    t.v.show(d, 'name');
+    const e = order(d, 'name', manualStore)[2]!, it = t.cards()[2]!;
+    it.click();
+    it.click(); // while it still shakes
+    expect(t.up()).toBe(false);
+    expect(shake).toHaveBeenCalledTimes(1);
+    const [steps, ms] = shake.mock.calls[0]! as [Keyframe[], number];
+    expect(steps[0]).toEqual(steps.at(-1));
+    expect(ms).toBe(STUCK_SECS * 1000);
+    expect(play.mock.calls.filter(([n]) => n === 'shut')).toHaveLength(1);
+    expect(t.q('[role="status"]').textContent).toBe(text('cabinet.drawer.stuck'));
+    expect(e.rumour).toBeTruthy();
+    expect(t.v.el.textContent).not.toContain(e.rumour);
+    // Nor is it reached from the last card that was found.
+    t.v.lift(1);
+    const { title } = t, last = title();
+    expect(t.qa('.mn-step').at(-1)!.getAttribute('aria-disabled')).toBe('true');
+    t.v.step(1);
+    expect(title()).toBe(last);
   });
 
   it('shows stills and drawings, loads them only as they are needed, and never a model', () => {
@@ -457,15 +479,15 @@ describe('the same drawer shown again', () => {
     expect(document.activeElement).toBe(was[2]);
   });
 
-  it('turns a lifted "?" into what it is once that is found', () => {
+  it('turns a "?" into what it is once that is found', () => {
     reachAll();
     const t = view();
     t.v.show(drawerOf('firmware'), 'name');
-    t.v.lift(5);
     const e = drawerOf('firmware').entries[5]!;
-    expect(t.title()).toBe('Not found yet');
+    expect(t.cards()[0]!.textContent).toBe('?');
     manualStore.log(e.id, 'firmware');
     t.v.show(drawerOf('firmware'), 'name');
+    t.v.lift(0);
     expect(t.title()).toBe(e.name);
     expect(entry(e.id).name).toBe(e.name);
   });

@@ -508,6 +508,8 @@ export class SingularityFinale {
   private blackoutPlayed = false;
   private explodePlayed = false;
   private cardShown = false;
+  private asideNow = false;
+  private lent = false;
   private root: HTMLElement | null = null;
   private savedStyles: SavedStyle[] = [];
   /** What is there once the black has passed. */
@@ -527,7 +529,22 @@ export class SingularityFinale {
 
   /** The black has come: from here on nothing of the world shows. */
   get hidesWorld(): boolean {
-    return this.active && this.blackoutPlayed;
+    return this.active && this.blackoutPlayed && !this.asideNow;
+  }
+
+  /** Step aside for the world, back in another room of the run, or be the last screen again. */
+  aside(on: boolean) {
+    this.asideNow = on;
+    this.ending?.show(!on);
+  }
+  get isAside(): boolean {
+    return this.asideNow;
+  }
+
+  /** The last screen as it is now, to be drawn in a room of the house: it is drawn for that, and not again this frame. */
+  picture(): HTMLCanvasElement | HTMLImageElement | null {
+    this.lent = true;
+    return this.ending?.picture(performance.now()) ?? null;
   }
 
   start(opts: SingularityOpts) {
@@ -539,7 +556,7 @@ export class SingularityFinale {
     this.startedAt = performance.now();
     this.blackoutPlayed = false;
     this.explodePlayed = false;
-    this.cardShown = false;
+    this.cardShown = this.asideNow = this.lent = false;
 
     this.root.classList.add('in-singularity');
 
@@ -599,7 +616,7 @@ export class SingularityFinale {
 
   stop() {
     if (!this.active && !this.bgCanvas) return;
-    this.active = false;
+    this.active = this.asideNow = false;
     cancelAnimationFrame(this.raf);
     this.raf = 0;
     window.removeEventListener('resize', this.onResizeBound);
@@ -763,13 +780,14 @@ export class SingularityFinale {
     if (!this.cardShown && elapsed >= showCardAt) {
       this.cardShown = true;
       this.opts?.onShowCard();
-      this.consoleShown(true);
+      this.restorePanels(); // the bar comes back with the card: how far it is in is the card's to say
     }
 
     const postMs = elapsed - (pullMs + blackoutMs);
     const emergeP = Math.min(1, postMs / emergeMs);
 
-    this.ending?.draw(now);
+    if (!this.asideNow && !this.lent) this.ending?.draw(now);
+    this.lent = false;
     if (emergeP < 1) this.renderWhiteEmergence(bg, emergeP);
   }
 

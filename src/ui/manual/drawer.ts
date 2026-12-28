@@ -2,6 +2,7 @@ import { STACK_ORDER } from '../../core/layers';
 import { enforce } from '../../core/enforce';
 import { castKeyOf, manualStore, type ManualEntry } from '../../game/manual';
 import { letter, order, type Drawer } from '../../game/manual-file';
+import { STILL, stuck, STUCK_SECS } from '../../game/stuck';
 import { reducedMotion } from '../../looks';
 import { text } from '../../text';
 import { manualIconSvg } from '../manual-icon';
@@ -11,6 +12,7 @@ import type { LivePlate } from './live';
 import { figureOf, stillPicture } from './plate';
 import { howToReach } from './reach';
 import { LetterStrip } from './strip';
+import { playStuck } from './stuck-sound';
 
 export type Order = 'name' | 'rarity';
 
@@ -20,6 +22,14 @@ const PICTURE = [88, 66] as const;
 const ABOVE = 10;
 /** A letter counts as reached this far before its card is at the top, in CSS px. */
 const NEAR = 60;
+/** How far a card's place gives when it is tried and nothing was found for it yet: in CSS px for each inch of a drawer. */
+const GIVES = 8;
+/** Its steps, evenly over that time; the first and the last are where it lies. */
+const STUCK_STEPS: Keyframe[] = Array.from({ length: 71 }, (_, i) => {
+  const { out, x, turn } = stuck((i / 70) * STUCK_SECS);
+  return { transform: `translate(${(x * GIVES * 2).toFixed(2)}px, ${(-out * GIVES).toFixed(2)}px) rotate(${(turn * 50).toFixed(2)}deg)` };
+});
+const STILL_STEPS: Keyframe[] = [0, 1].map(() => ({ transform: `translateY(${-STILL.out * GIVES}px)` }));
 
 export interface DrawerOptions {
   /** The manual's one plate, lent to the lifted card. Whoever wants it lowers the card first. */
@@ -49,6 +59,9 @@ export class DrawerView {
   /** Its cards as they lie. */
   private items: Item[] = [];
   private laid = new Map<Item, Laid>();
+  /** Until when each that was tried in vain still shakes. */
+  private readonly tried = new Map<Item, number>();
+  private readonly said = make('p', 'mn-stuck');
   /** The first card of each letter on the strip, by its place among the cards. */
   private stops: number[] = [];
   private up: Item | null = null;
@@ -59,7 +72,8 @@ export class DrawerView {
     this.sorts = new Switch<Order>('mn-sort', text('cabinet.sort.label'), [['name', text('cabinet.sort.name')], ['rarity', text('cabinet.sort.rarity')]], (by) => o.sort(by));
     this.card = new LiftedCard({ live: o.live, open: (e) => o.open(e), step: (by) => this.step(by), lower: () => this.lower() });
     const body = make('div', 'mn-drawer-body', this.grid, this.strip.el, this.strip.large, this.card.el);
-    this.el.append(make('div', 'mn-drawer-head', this.name, this.sorts.el), body);
+    this.el.append(make('div', 'mn-drawer-head', this.name, this.sorts.el), body, this.said);
+    this.said.setAttribute('role', 'status');
     this.grid.addEventListener('scroll', () => this.mark(), { passive: true });
   }
 
@@ -83,13 +97,13 @@ export class DrawerView {
     this.grid.scrollTop = top;
     this.mark();
     const at = this.up === null ? -1 : this.items.indexOf(this.up);
-    if (at < 0) this.lower();
+    if (at < 0 || at >= this.liftable) this.lower();
     else this.raise(at, !again);
   }
 
   /** Lifts the card at a place among those shown. */
   lift(i: number): void {
-    enforce(this.items[i], `Field Manual: no card ${i} in the drawer ${this.drawer?.id}`);
+    enforce(i >= 0 && i < this.liftable, `Field Manual: no card ${i} to lift in the drawer ${this.drawer?.id}`);
     this.raise(i, true);
   }
 
@@ -116,11 +130,16 @@ export class DrawerView {
     this.strip.dispose();
   }
 
+  /** How many of its cards can be lifted: those found, which lie first. */
+  private get liftable(): number {
+    return this.items.filter((item) => item === INTRO || manualStore.isFound(item.id)).length;
+  }
+
   /** From the lifted card to the next, or the one before; at either end it stays. */
   step(by: 1 | -1): void {
     if (this.up === null) return;
     const to = this.items.indexOf(this.up) + by;
-    if (this.items[to]) this.lift(to);
+    if (to >= 0 && to < this.liftable) this.lift(to);
   }
 
   private raise(i: number, view: boolean): void {
@@ -128,13 +147,24 @@ export class DrawerView {
     this.up = item;
     this.grid.querySelector('.is-lifted')?.classList.remove('is-lifted');
     el.classList.add('is-lifted');
-    this.card.show({ item, figure: item === INTRO ? null : figureOf(item, this.drawer!.id), first: i === 0, last: i === this.items.length - 1 });
+    this.card.show({ item, figure: item === INTRO ? null : figureOf(item, this.drawer!.id), first: i === 0, last: i === this.liftable - 1 });
     const { grid } = this, under = this.card.el.offsetHeight;
     grid.style.setProperty('--under', `${under}px`); // so that the last row can come out from under it
     if (!view) return;
     const top = el.offsetTop - ABOVE, foot = el.offsetTop + el.offsetHeight + ABOVE, room = grid.clientHeight - under;
     const to = foot > grid.scrollTop + room ? foot - room : grid.scrollTop, at = Math.min(top, to); // just into view; the top of it, where there is no room for all
     if (at !== grid.scrollTop) grid.scrollTo({ top: at, behavior: reducedMotion() ? 'auto' : 'smooth' });
+  }
+
+  /** Nothing was found for this place yet: it is pulled at, shakes and slams shut. */
+  private strain(item: Item, el: HTMLElement): void {
+    const now = performance.now(), still = reducedMotion(), ms = (still ? STILL.secs : STUCK_SECS) * 1000;
+    if (now < (this.tried.get(item) ?? 0)) return;
+    this.tried.set(item, now + ms);
+    this.lower();
+    el.animate(still ? STILL_STEPS : STUCK_STEPS, ms);
+    playStuck(0, still);
+    this.said.textContent = text('cabinet.drawer.stuck');
   }
 
   // ---- the cards
@@ -159,7 +189,7 @@ export class DrawerView {
     const figure = item === INTRO ? null : figureOf(item, d.id), isNew = item !== INTRO && manualStore.isUnread(item.id);
     const face = [d.id, item === INTRO || (figure && (castKeyOf(figure) ?? figure.layer)), isNew, tab].join('|'), had = this.laid.get(item);
     if (had?.face === face) return had;
-    const el = button('mn-it', () => this.liftItem(item));
+    const el = button('mn-it', () => (item === INTRO || figure ? this.liftItem(item) : this.strain(item, el)));
     if (item === INTRO) el.append(make('span', 'mn-it-pic', manualIconSvg(56)), make('span', 'mn-it-name', text('cabinet.intro.tag')));
     else if (!figure) {
       // Whatever is on this card a player could read, so there is nothing.

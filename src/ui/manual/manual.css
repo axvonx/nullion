@@ -59,6 +59,7 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
 .mn-it.is-unfound > .mn-it-pic { height: 100%; font-size: 40px; }
 /* A manila tab, standing out over its card. */
 .mn-it-tab { position: absolute; left: -4px; top: -7px; min-width: 21px; box-sizing: border-box; padding: 5px 5px 3px; background: linear-gradient(#f0d096, #dfb76f); box-shadow: 1px 2px 3px rgba(15, 5, 0, 0.5); color: #3a2206; font: 700 14px/1 var(--mono); }
+.mn-stuck { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } /* read out only */
 .mn-it.is-lifted { outline: 4px solid #d2392f; }
 .mn-new { position: absolute; right: 5px; top: 5px; width: 9px; height: 9px; border-radius: 50%; background: #d3281f; }
 /* A slip of card in a drawer with nothing to show. */
@@ -109,7 +110,7 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
 .mn-card :is(h3, p) { margin: 0; }
 .mn-card-pic { display: grid; place-items: center; height: 160px; overflow: hidden; background: var(--slate); box-shadow: inset 1px 2px 5px rgba(10, 12, 18, 0.55); }
 .mn-card-pic.is-drawn { background: #121116; }
-.mn-card-pic:is(.is-ghost, .is-intro) { background: #ebe1c9; box-shadow: inset 1px 2px 4px rgba(70, 40, 5, 0.3); color: #93825a; font-size: 90px; }
+.mn-card-pic.is-intro { background: #ebe1c9; box-shadow: inset 1px 2px 4px rgba(70, 40, 5, 0.3); color: #93825a; font-size: 90px; }
 .mn-card-pic canvas { display: block; image-rendering: pixelated; }
 .mn-card-pic > .mn-live { cursor: grab; }
 .mn-card-pic > .mn-live:active { cursor: grabbing; }

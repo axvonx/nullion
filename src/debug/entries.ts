@@ -8,7 +8,7 @@ import { DEFAULT_SETTINGS, settings, type Settings } from '../settings';
 import { MUSIC_PICKS } from '../render/world3d/music';
 import { FORM_IDS, FORM_NAMES, type FormId } from '../ui/forms';
 import { BANK_LABEL, VERSION_LABEL } from '../version';
-import { GLITCH_LINES, TABLE_CHECK_ANIMS, type Demos } from './demos';
+import { FINISHES, GLITCH_LINES, TABLE_CHECK_ANIMS, type Demos, type FinishHow } from './demos';
 import type { DebugHooks, StackChoice } from './menu';
 import { playerMode } from './player-mode';
 import { landInVoid } from './void-door';
@@ -295,6 +295,15 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
     },
     { id: 'events.sink', group: 'Events', label: 'Perfect-day sink (7 × 13)', kind: 'action', keywords: 'dive boundaries ring −3', run: () => demos.sink() },
     { id: 'events.sampleDay', group: 'Events', label: 'Play a sample day', kind: 'action', keywords: 'demo replay seven answers', run: () => demos.sampleDay() },
+    {
+      id: 'events.finishRun',
+      group: 'Events',
+      label: 'Finish this run',
+      kind: 'action',
+      keywords: 'end day over house way back stack',
+      args: [{ label: 'how', options: Object.fromEntries(Object.entries(FINISHES).map(([k, f]) => [k, f.label])) }],
+      run: ([how]) => void demos.finishRun(how as FinishHow),
+    },
     { id: 'events.endCard', group: 'Events', label: 'Show the end card', kind: 'action', keywords: 'result backtrace stats share endcard', run: () => demos.endCard() },
     {
       id: 'events.singularity',

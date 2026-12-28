@@ -115,3 +115,20 @@ how up-close it is, also do the art process so the enlarged look can still look 
   a ragged rock underside with sky, varied stones, stairs with a rail, real doorways, stepped smoke. Declined: flat tile tones (the owner asked for
   fuzzier) and a dormer (the little house has none).
 - Drawing it took about 0.25 s for a day and 0.45 s for 22 layers on this Mac. Not tried on a real phone.
+
+## Built into the game (2026-12-28)
+
+Owner, on round 8: "looks great! build it into the game and show recordings/stills here and we can work on polish and then we can commit/merge +
+push and bump". Built as `src/ui/house/` (`docs/house.md`), with old clay (no roof was picked, so Claude's) and Claude's picks for the open details:
+
+- pressing a room in Endless's open little house shows that room in the big one; the panel's answers are shortcuts while the house is open;
+- missed critters are not marked; the house ends at the deepest layer reached.
+
+What differs from the prototype: the room you are in is the live game instead of a filmed loop; the house fits any screen, not two sizes; the end
+card gets shorter below the little house instead of sliding down; keys and screen readers have a way through it.
+
+Owner, on the recordings: "(1) not yet [...] (2) that's still something I want to settle, I think the scroll down should bring the UI down too, and the
+other information like regular endless ends, so prototype and build that out, (3) remove it, no need, bring in the endless end iteration". So the plank is
+gone, and the last screen of Endless got the bar, the house and the usual card; the house zooms out of "Goodbye, world!", which is its lowest room.
+
+Owner, on the last screen's recordings (2026-12-28): "looks good, let's publish it". Online as 0.48.0-alpha.

@@ -671,21 +671,12 @@ status: draft
 
 not a thing
 
-## cabinet.slip.elsewhere
-where: a slip of paper that comes out of a locked drawer in the Card Catalog
-when: what lives there was found, but in another layer
-max: 80
+## cabinet.drawer.stuck
+where: the Card Catalog, read out by a screen reader
+when: a drawer that will not open was tried: what lives there was not found, or its layer was not reached
 status: draft
 
-you know this one, but not from here
-
-## cabinet.slip.nothing
-where: a slip of paper that comes out of a locked drawer in the Card Catalog
-when: what lives there was not found, and there is no rumour of it
-max: 80
-status: draft
-
-nobody has seen this one
+This drawer is stuck
 
 ## cabinet.page.shut
 where: the brass plate under an open drawer in the Card Catalog
