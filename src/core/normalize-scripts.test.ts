@@ -8,7 +8,7 @@ const SCRIPTS = [
   ['scripts/bank-dupes.py', 'norm'],
   ['scripts/bank/bankedit.py', 'game_key'],
 ] as const;
-const CASES = ['C++', 'C#', 'F#', 'A*', 'MIP*', 'SQL*Plus', 'Pro*C', 'Café Noir', 'ext4', 'Mutex-Lock'];
+const CASES = ['C++', 'C#', 'F#', 'A*', 'MIP*', 'SQL*Plus', 'Pro*C', 'Café Noir', 'ext4', 'Mutex-Lock', '🔥', '❤️', '👍🏽', '1️⃣', '#️⃣', '👩‍💻', '🇫🇷', '‼️', '™️', 'video game 🎮', '...', '— ?', ':thumbs_up:', ':+1:', ':-1:', ':flag-FR:', '::before'];
 
 describe('content scripts normalize like the game', () => {
   for (const [file, fn] of SCRIPTS) {

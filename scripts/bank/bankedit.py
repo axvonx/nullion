@@ -105,9 +105,16 @@ def game_key(s: str) -> str:
     """Exactly the game's normalize() (src/core/match.ts; src/core/normalize-scripts.test.ts keeps them equal): the
     game's CategoryIndex throws on an empty key or a key two entries share, so check() refuses both at write."""
     import unicodedata
+    keycap = re.fullmatch("([0-9#*])\ufe0f?\u20e3", s.strip())
+    if keycap:
+        return keycap[1] + "\u20e3"
+    code = re.fullmatch(r":([A-Za-z0-9_+-]+):", s.strip())
+    if code:
+        return ":" + re.sub(r"_|(?<=[a-z0-9])-", "", code[1].lower()) + ":"
+    raw = s
     s = "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.category(c).startswith("M"))
     s = s.lower().replace("+", "plus").replace("#", "sharp").replace("*", "star")
-    return "".join(c for c in s if unicodedata.category(c)[0] in "LN")
+    return "".join(c for c in s if unicodedata.category(c)[0] in "LN") or "".join(c for c in raw if not (c.isspace() or c < "\x80" or c in "\ufe0e\ufe0f" or "\U0001f3fb" <= c <= "\U0001f3ff"))
 
 
 def norm(n: str) -> str:
