@@ -1,0 +1,1136 @@
+[
+ {
+  "id": "billboard-internet",
+  "file": "writing/manual/internet/billboard-internet.md",
+  "name": "Advert-eyes",
+  "term": "viewability",
+  "also": "billboard with eyes",
+  "blurb": "Watches passers-by, then opens like one great eye to play an advertisement.",
+  "note": "Many web ads report back whether they were actually on screen, a measure advertisers call viewability.",
+  "link": {
+   "label": "Viewable impression, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Viewable_impression"
+  },
+  "takes": {
+   "text": "The eyes of Doctor T. J. Eckleburg, which look out from a faded billboard in The Great Gatsby.",
+   "url": "https://en.wikipedia.org/wiki/The_Great_Gatsby"
+  },
+  "bugs": null
+ },
+ {
+  "id": "b6-ept-screen-ept",
+  "file": "writing/manual/ring-1/b6-ept-screen-ept.md",
+  "name": "Sawflower",
+  "term": "EPT hook",
+  "also": "Two-faced screen",
+  "blurb": "Displays a flower to anyone looking and turns into a saw blade when it gets to work.",
+  "note": "A hypervisor can use extended page tables to serve one copy of a page to reads and another to instruction fetches.",
+  "link": {
+   "label": "Hypervisors for memory introspection, secret club",
+   "url": "https://secret.club/2025/06/02/hypervisors-for-memory-introspection-and-reverse-engineering.html"
+  },
+  "takes": {
+   "text": "Janus, the Roman god with two faces.",
+   "url": "https://en.wikipedia.org/wiki/Janus"
+  },
+  "bugs": null
+ },
+ {
+  "id": "late-frame-browser",
+  "file": "writing/manual/browser/late-frame-browser.md",
+  "name": "Masterpause",
+  "term": "lazy loading",
+  "also": "lazy picture",
+  "blurb": "An empty picture frame strolls about with a spinner inside until someone needs the picture.",
+  "note": "A lazily loaded image is not fetched until it is about to scroll into view.",
+  "link": {
+   "label": "Lazy loading, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Lazy_loading"
+  },
+  "takes": null,
+  "bugs": "Arrives just as the reader scrolls past."
+ },
+ {
+  "id": "frozen-snail-application",
+  "file": "writing/manual/application/frozen-snail-application.md",
+  "name": "Hangsnail",
+  "term": "not responding",
+  "also": "Not-responding snail",
+  "blurb": "Turns pale and stops dead while clicks pile up, then deals with all of them at once.",
+  "note": "A program that stays busy on the thread handling its events cannot respond to input until it finishes.",
+  "link": {
+   "label": "Hang (computing), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hang_(computing)"
+  },
+  "takes": null,
+  "bugs": null
+ },
+ {
+  "id": "sloth-application",
+  "file": "writing/manual/application/sloth-application.md",
+  "name": "Debouncer",
+  "term": "",
+  "also": "Debounce sloth",
+  "blurb": "Lets a whole flurry of clicks go by, then presses its own button once when the noise stops.",
+  "note": "Debouncing waits for a burst of events to go quiet and then acts a single time.",
+  "link": {
+   "label": "Debounce, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Glossary/Debounce"
+  },
+  "takes": null,
+  "bugs": "Has been about to respond for some time."
+ },
+ {
+  "id": "ant-libraries",
+  "file": "writing/manual/internet/ant-libraries.md",
+  "name": "Depend-ant",
+  "term": "left-pad",
+  "also": "load-bearing ant",
+  "blurb": "A very small ant stands at the bottom of a very tall tower and holds up all of it.",
+  "note": "In 2016 the removal of left-pad, a tiny package, from the npm registry broke software builds far and wide.",
+  "link": {
+   "label": "npm left-pad incident, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Npm_left-pad_incident"
+  },
+  "takes": {
+   "text": "Atlas, the Titan who holds up the sky.",
+   "url": "https://en.wikipedia.org/wiki/Atlas_(mythology)"
+  },
+  "bugs": "Has never been thanked, and has been thinking about leaving."
+ },
+ {
+  "id": "500-mile-mail-internet",
+  "file": "writing/manual/internet/500-mile-mail-internet.md",
+  "name": "Miles Short",
+  "term": "500-mile email",
+  "also": "500-mile letter",
+  "blurb": "A letter runs for the mailbox at the speed of light and is stopped short at the same milestone every time.",
+  "note": "In a tale told by Trey Harris, a mail timeout of about 3 milliseconds stopped email going much farther than 500 miles.",
+  "link": {
+   "label": "The original story, by Trey Harris",
+   "url": "https://www.ibiblio.org/harris/500milemail.html"
+  },
+  "takes": null,
+  "bugs": null
+ },
+ {
+  "id": "hedgehog-kernel-block",
+  "file": "writing/manual/kernel/hedgehog-kernel-block.md",
+  "name": "Mergehog",
+  "term": "request merging",
+  "also": "Request-merging hedgehog",
+  "blurb": "Rolls neighbouring parcels into one bundle on its spines before sending anything to the drive.",
+  "note": "The Linux block layer merges requests for adjacent sectors into a larger one before issuing it to the device.",
+  "link": {
+   "label": "Multi-queue block layer, Linux kernel",
+   "url": "https://www.kernel.org/doc/html/latest/block/blk-mq.html"
+  },
+  "takes": {
+   "text": "Medieval bestiaries, where hedgehogs roll on fallen grapes and carry them home on their spines.",
+   "url": "https://bestiary.ca/beasts/beast217.htm"
+  },
+  "bugs": null
+ },
+ {
+  "id": "tortoise-kernel-sched",
+  "file": "writing/manual/kernel/tortoise-kernel-sched.md",
+  "name": "Inheritortoise",
+  "term": "priority loan",
+  "also": "Priority-inheritance tortoise",
+  "blurb": "Holds the key a crowned bird is waiting for, and borrows the crown until the key is handed over.",
+  "note": "With priority inheritance, a task holding a lock runs at the priority of the most urgent task waiting for that lock.",
+  "link": {
+   "label": "Priority inheritance, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Priority_inheritance"
+  },
+  "takes": null,
+  "bugs": "Still a tortoise, crown or no crown."
+ },
+ {
+  "id": "centipede-ept",
+  "file": "writing/manual/ring-1/centipede-ept.md",
+  "name": "Walker Walker",
+  "term": "nested paging",
+  "also": "Two-walk centipede",
+  "blurb": "Takes a whole little walk before each of its own steps.",
+  "note": "With nested paging and four-level tables on both sides, one address translation can need up to 24 memory reads instead of 4.",
+  "link": {
+   "label": "Agile paging, a paper of 2016",
+   "url": "https://research.cs.wisc.edu/multifacet/papers/isca16_agile_paging.pdf"
+  },
+  "takes": {
+   "text": "The Centipede’s Dilemma, a poem about one that forgot how to walk once asked which leg goes first.",
+   "url": "https://en.wikipedia.org/wiki/The_Centipede%27s_Dilemma"
+  },
+  "bugs": "Gets there eventually, then caches the answer to avoid doing that again."
+ },
+ {
+  "id": "big-slippers-ept",
+  "file": "writing/manual/ring-1/big-slippers-ept.md",
+  "name": "Bigfoot",
+  "term": "huge pages",
+  "also": "Big-slipper walker",
+  "blurb": "Covers the floor in broad soft strides where others pick across tile by tile.",
+  "note": "A 2 MB page takes one page table entry where 4 KB pages take 512, and the page walk is one level shorter.",
+  "link": {
+   "label": "Transparent hugepages, Linux kernel",
+   "url": "https://www.kernel.org/doc/html/latest/admin-guide/mm/transhuge.html"
+  },
+  "takes": {
+   "text": "Bigfoot, of North American folklore.",
+   "url": "https://en.wikipedia.org/wiki/Bigfoot"
+  },
+  "bugs": "Claims the whole square even when it only wanted a corner."
+ },
+ {
+  "id": "squeezebox-internet",
+  "file": "writing/manual/internet/squeezebox-internet.md",
+  "name": "Congestina",
+  "term": "TCP congestion",
+  "also": "Squeezebox walker",
+  "blurb": "A walking concertina draws itself out little by little, then snaps to half its length when a button pops off.",
+  "note": "Classic TCP raises its sending rate gradually and cuts its congestion window in half when it detects a lost packet.",
+  "link": {
+   "label": "TCP congestion control, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/TCP_congestion_control"
+  },
+  "takes": null,
+  "bugs": null
+ },
+ {
+  "id": "marmot-internet",
+  "file": "writing/manual/internet/marmot-internet.md",
+  "name": "Wait-a-Marmot",
+  "term": "backoff",
+  "also": "Backoff marmot",
+  "blurb": "Two marmots that bump heads keep waiting, each time under a larger hourglass, until they come up one at a time.",
+  "note": "Classic Ethernet doubles the range of its random wait after each successive collision, up to a limit.",
+  "link": {
+   "label": "Exponential backoff, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Exponential_backoff"
+  },
+  "takes": {
+   "text": "Alphonse and Gaston, the comic-strip pair too polite to go first.",
+   "url": "https://en.wikipedia.org/wiki/Alphonse_and_Gaston"
+  },
+  "bugs": null
+ },
+ {
+  "id": "heron-kernel",
+  "file": "writing/manual/userspace/heron-kernel.md",
+  "name": "Grim Beaker",
+  "term": "OOM killer",
+  "also": "Reaper heron",
+  "blurb": "Watches the tray of blocks and plucks out a big one when the rest no longer fit.",
+  "note": "When Linux cannot free enough memory, its out-of-memory killer scores the processes, largely by memory use, and kills one.",
+  "link": {
+   "label": "Out of memory, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Out_of_memory"
+  },
+  "takes": {
+   "text": "The Grim Reaper.",
+   "url": "https://en.wikipedia.org/wiki/Personifications_of_death"
+  },
+  "bugs": null
+ },
+ {
+  "id": "warmup-moth-jit",
+  "file": "writing/manual/jit/warmup-moth-jit.md",
+  "name": "JITtermoth",
+  "term": "JIT warm-up",
+  "also": "Warm-up moth",
+  "blurb": "Shivers on the ground until it glows orange, and only then takes to the air.",
+  "note": "A just-in-time compiler turns code into machine code while the program runs, usually after seeing which parts run often.",
+  "link": {
+   "label": "Just-in-time compilation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Just-in-time_compilation"
+  },
+  "takes": {
+   "text": "Hawk moths, most of which shiver to warm their flight muscles before they fly.",
+   "url": "https://en.wikipedia.org/wiki/Sphingidae"
+  },
+  "bugs": "Every restart, the same shivering."
+ },
+ {
+  "id": "nan-moth-microcode",
+  "file": "writing/manual/bytecode/nan-moth-microcode.md",
+  "name": "Narcissn’t",
+  "term": "NaN",
+  "also": "not-a-number moth",
+  "blurb": "Tries the mirror again and again and never finds itself looking back.",
+  "note": "Under the IEEE 754 floating-point standard a NaN compares unequal to every value, including itself.",
+  "link": {
+   "label": "NaN, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/NaN"
+  },
+  "takes": {
+   "text": "Narcissus, who found his reflection and could not leave it.",
+   "url": "https://en.wikipedia.org/wiki/Narcissus_(mythology)"
+  },
+  "bugs": "Has tried squinting."
+ },
+ {
+  "id": "leshy-runtime",
+  "file": "writing/manual/browser/leshy-runtime.md",
+  "name": "Leshy",
+  "term": "polymorphism",
+  "also": null,
+  "blurb": "A shape-shifting forest spirit answers the same call differently in each of his forms.",
+  "note": "With polymorphism one method call runs different code according to the actual type of the object receiving it.",
+  "link": {
+   "label": "Polymorphism, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Polymorphism_(computer_science)"
+  },
+  "takes": {
+   "text": "The leshy of Slavic folklore, who keeps the forest and can stand as tall as a tree or as short as a blade of grass.",
+   "url": "https://en.wikipedia.org/wiki/Leshy"
+  },
+  "bugs": null
+ },
+ {
+  "id": "place-keeper-ring-2",
+  "file": "writing/manual/ring-2/place-keeper-ring-2.md",
+  "name": "Pindrop",
+  "term": "RSM",
+  "also": "Hooded walker",
+  "blurb": "Drops a pin, mops up a small puddle and walks back to exactly the same spot.",
+  "note": "On entry to SMM the processor writes its state to a save area, and the RSM instruction restores it on the way out.",
+  "link": {
+   "label": "RSM, x86 instruction reference",
+   "url": "https://www.felixcloutier.com/x86/rsm"
+  },
+  "takes": null,
+  "bugs": null
+ },
+ {
+  "id": "app-corner",
+  "file": "writing/manual/application/app-corner.md",
+  "name": "Near Miss",
+  "term": "screen saver",
+  "also": "Corner waiter",
+  "blurb": "A big screen on two posts whose slab bounces from edge to edge and now and then meets a corner exactly.",
+  "note": "Screen savers were made to keep a still picture from burning into the phosphor of a cathode-ray tube.",
+  "link": {
+   "label": "Screensaver, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Screensaver"
+  },
+  "takes": {
+   "text": "The bouncing DVD logo.",
+   "url": "https://en.wikipedia.org/wiki/DVD_screensaver"
+  },
+  "bugs": null
+ },
+ {
+  "id": "kv-eloop",
+  "file": "writing/manual/kernel-vfs/kv-eloop.md",
+  "name": "Roundabout",
+  "term": "ELOOP",
+  "also": "Eloop Signpost",
+  "blurb": "An arrow climbs from the board, bends round and comes back to point at its own post.",
+  "note": "Linux gives up after following 40 symbolic links in one path lookup and returns the error ELOOP.",
+  "link": {
+   "label": "path_resolution(7), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man7/path_resolution.7.html"
+  },
+  "takes": {
+   "text": "The ouroboros, an ancient sign of a snake eating its own tail.",
+   "url": "https://en.wikipedia.org/wiki/Ouroboros"
+  },
+  "bugs": "Too many levels of symbolic links, all of them this one."
+ },
+ {
+  "id": "bell-bird-application",
+  "file": "writing/manual/application/bell-bird-application.md",
+  "name": "Nagpie",
+  "term": "notification",
+  "also": "Notification bird",
+  "blurb": "Rings the bell on its own collar and wears a red badge that only ever counts up.",
+  "note": "A web page has to be granted permission before it can show system notifications.",
+  "link": {
+   "label": "Notifications API, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API"
+  },
+  "takes": null,
+  "bugs": "Considers every one of them urgent."
+ },
+ {
+  "id": "bin-bot-application",
+  "file": "writing/manual/application/bin-bot-application.md",
+  "name": "Undumpster",
+  "term": "recycle bin",
+  "also": "Bin bot",
+  "blurb": "Swallows a ball of paper and hands it back, whole, on request.",
+  "note": "Files in a recycle bin can be restored to where they came from until the bin is emptied.",
+  "link": {
+   "label": "Trash (computing), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Trash_(computing)"
+  },
+  "takes": null,
+  "bugs": "Has never once asked whether the paper was any good."
+ },
+ {
+  "id": "cat-application",
+  "file": "writing/manual/application/cat-application.md",
+  "name": "Flexbox",
+  "term": "",
+  "also": "Responsive cat",
+  "blurb": "Stretches long in a wide window, stands tall in a narrow one and curls up in a square one.",
+  "note": "CSS flexbox lets the items in a row or column grow to fill spare space, or shrink to fit when there is little.",
+  "link": {
+   "label": "Flexbox, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox"
+  },
+  "takes": null,
+  "bugs": "If it fits, it sits."
+ },
+ {
+  "id": "crit-butterfly",
+  "file": "writing/manual/application/crit-butterfly.md",
+  "name": "Flapocalypse",
+  "term": "chaos",
+  "also": "Two-tone butterfly",
+  "blurb": "Loops over the square on one pink wing and one gold, and never lands.",
+  "note": "In 1961 Edward Lorenz restarted a computer weather forecast from a slightly rounded number and got entirely different weather.",
+  "link": {
+   "label": "Butterfly effect, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Butterfly_effect"
+  },
+  "takes": {
+   "text": "Lorenz’s talk of 1972, which asked whether the flap of a butterfly in Brazil could set off a tornado in Texas.",
+   "url": null
+  },
+  "bugs": "Denies any connection with Texas."
+ },
+ {
+  "id": "drag-trunk-application",
+  "file": "writing/manual/application/drag-trunk-application.md",
+  "name": "Draggage",
+  "term": "drag and drop",
+  "also": "dragged trunk",
+  "blurb": "Lets a dashed outline follow the pointer, then jumps into it all at once when the pointer lets go.",
+  "note": "While something is dragged, the browser shows a see-through picture of it at the pointer and leaves the original in place.",
+  "link": {
+   "label": "Drag operations, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/Drag_operations"
+  },
+  "takes": null,
+  "bugs": "Has never enjoyed a single step of the way."
+ },
+ {
+  "id": "heisenbug-runtime",
+  "file": "writing/manual/application/heisenbug-runtime.md",
+  "name": "Heisenbug",
+  "term": "",
+  "also": null,
+  "blurb": "Misbehaves freely until a magnifying glass arrives, then sits as good as gold.",
+  "note": "Running a program under a debugger can change its timing, enough to make the fault vanish while someone looks for it.",
+  "link": {
+   "label": "Heisenbug, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Heisenbug"
+  },
+  "takes": {
+   "text": "Werner Heisenberg, by way of a pun: watching a thing changes it.",
+   "url": null
+  },
+  "bugs": "Could not be reproduced."
+ },
+ {
+  "id": "hermit-window",
+  "file": "writing/manual/application/hermit-window.md",
+  "name": "Dockapod",
+  "term": "minimise",
+  "also": "minimised crab",
+  "blurb": "Lives in a program window and folds itself down into an icon at a press of the yellow button.",
+  "note": "Minimising a window only hides it from view, and the program behind it usually keeps running.",
+  "link": {
+   "label": "Search: does a minimised window keep running",
+   "url": "https://www.google.com/search?q=does+a+minimized+window+keep+running"
+  },
+  "takes": null,
+  "bugs": "Believes nobody can see it looking out."
+ },
+ {
+  "id": "loading-hen-application",
+  "file": "writing/manual/application/loading-hen-application.md",
+  "name": "Broodband",
+  "term": "spinner",
+  "also": "Settling hen",
+  "blurb": "Turns round and round with a ring of lights for a tail until she is ready to sit.",
+  "note": "A spinner says that work is under way but, unlike a progress bar, not how much of it is left.",
+  "link": {
+   "label": "Throbber, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Throbber"
+  },
+  "takes": null,
+  "bugs": "Almost ready."
+ },
+ {
+  "id": "runs-on-anything-application",
+  "file": "writing/manual/application/runs-on-anything-application.md",
+  "name": "Omnimp",
+  "term": "porting",
+  "also": "Portable Imp",
+  "blurb": "Leaps from screen to screen and makes himself at home in whatever has one.",
+  "note": "Doom’s source code was released in 1997, and people have since made the game run on all manner of unlikely devices.",
+  "link": {
+   "label": "It runs Doom, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/It_runs_Doom"
+  },
+  "takes": null,
+  "bugs": "Was asked about a toaster once, and took it personally."
+ },
+ {
+  "id": "angler-browser",
+  "file": "writing/manual/browser/angler-browser.md",
+  "name": "Anglerphish",
+  "term": "phishing",
+  "also": "Phishing angler",
+  "blurb": "Dangles a friendly padlock in the dark and waits for the pointer to come and press it.",
+  "note": "The padlock beside an address only means the connection is encrypted, and nearly all phishing sites have one too.",
+  "link": {
+   "label": "An update on the lock icon, Chromium",
+   "url": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html"
+  },
+  "takes": {
+   "text": "The anglerfish, which fishes with a lure that grows from its own head.",
+   "url": "https://en.wikipedia.org/wiki/Anglerfish"
+  },
+  "bugs": null
+ },
+ {
+  "id": "cookie-mouse-browser",
+  "file": "writing/manual/browser/cookie-mouse-browser.md",
+  "name": "Remem-mouse",
+  "term": "cookie",
+  "also": "Cookie mouse",
+  "blurb": "Carries a cookie in, takes it home again and turns up with it on the next visit.",
+  "note": "A server leaves a cookie in the browser, which hands it back with every later request to that site.",
+  "link": {
+   "label": "HTTP cookie, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/HTTP_cookie"
+  },
+  "takes": {
+   "text": "If You Give a Mouse a Cookie, a picture book of 1985 in which the mouse keeps wanting more.",
+   "url": "https://en.wikipedia.org/wiki/If_You_Give_a_Mouse_a_Cookie"
+  },
+  "bugs": "Remembers visitors who have long forgotten the mouse."
+ },
+ {
+  "id": "dark-mode-pigeon-browser",
+  "file": "writing/manual/browser/dark-mode-pigeon-browser.md",
+  "name": "Duskdove",
+  "term": "dark mode",
+  "also": "Two-tone pigeon",
+  "blurb": "Wears white while the sun is up and changes to dark plumage when the moon takes over.",
+  "note": "A page can ask the browser whether the reader prefers a light or a dark look, and dress to suit.",
+  "link": {
+   "label": "prefers-color-scheme, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme"
+  },
+  "takes": null,
+  "bugs": "Is the same pigeon, and would rather it were not mentioned."
+ },
+ {
+  "id": "fetch-dog-browser",
+  "file": "writing/manual/browser/fetch-dog-browser.md",
+  "name": "Fetch",
+  "term": "HTTP GET",
+  "also": "Fetch retriever",
+  "blurb": "Runs off to the server cabinet and comes back with a page in its mouth.",
+  "note": "An HTTP GET request asks a server for something and is meant to leave everything there as it was.",
+  "link": {
+   "label": "Safe methods, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Glossary/Safe/HTTP"
+  },
+  "takes": null,
+  "bugs": "Brings back a 404 with exactly the same pride."
+ },
+ {
+  "id": "ghost-drawer-uarch",
+  "file": "writing/manual/browser/ghost-drawer-uarch.md",
+  "name": "Spectre",
+  "term": "speculation",
+  "also": "Drawer Ghost",
+  "blurb": "Vanishes when its work is cancelled, but leaves open the drawer it rummaged in.",
+  "note": "Spectre, made public in 2018, reads secrets from the traces that discarded, wrongly guessed work leaves in the cache.",
+  "link": {
+   "label": "Spectre, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spectre_(security_vulnerability)"
+  },
+  "takes": null,
+  "bugs": "Was never here, officially."
+ },
+ {
+  "id": "hoop-snake-browser",
+  "file": "writing/manual/browser/hoop-snake-browser.md",
+  "name": "Redirectile",
+  "term": "HTTP 302",
+  "also": "Redirect hoop snake",
+  "blurb": "Rolls from one address to another and straight back until it is too dizzy to go on.",
+  "note": "Browsers and tools such as curl follow only so many redirects, or a loop could hold them for ever.",
+  "link": {
+   "label": "HTTP redirects, Everything curl",
+   "url": "https://everything.curl.dev/http/redirects.html"
+  },
+  "takes": {
+   "text": "The hoop snake of American tall tales, which bites its own tail and rolls like a wheel.",
+   "url": "https://en.wikipedia.org/wiki/Hoop_snake"
+  },
+  "bugs": null
+ },
+ {
+  "id": "hot-potato-runtime",
+  "file": "writing/manual/browser/hot-potato-runtime.md",
+  "name": "Hot Potato",
+  "term": "exception",
+  "also": null,
+  "blurb": "Drops from step to step, and nobody there will hold it, until someone with a pan catches it.",
+  "note": "A thrown exception passes back up through the functions that called each other until one of them handles it.",
+  "link": {
+   "label": "Exception handling, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Exception_handling_(programming)"
+  },
+  "takes": {
+   "text": "The party game, in which nobody wants to be the one still holding it.",
+   "url": "https://en.wikipedia.org/wiki/Hot_potato"
+  },
+  "bugs": "Uncaught, it ends the whole evening."
+ },
+ {
+  "id": "private-fox-browser",
+  "file": "writing/manual/browser/private-fox-browser.md",
+  "name": "Incognifox",
+  "term": "private browsing",
+  "also": "No-trace fox",
+  "blurb": "Goes about in a hat and glasses, sweeping away its own paw prints as it walks.",
+  "note": "Private browsing keeps no history on the computer, but sites and the internet provider can still see the visit.",
+  "link": {
+   "label": "Private browsing, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Private_browsing"
+  },
+  "takes": null,
+  "bugs": "Is sure the hat also works on the internet provider."
+ },
+ {
+  "id": "refresh-finch-browser",
+  "file": "writing/manual/browser/refresh-finch-browser.md",
+  "name": "Refinch",
+  "term": "reload",
+  "also": "Reload finch",
+  "blurb": "Turns up tired and grey, flies one full circle and lands bright and new.",
+  "note": "On a reload the browser asks whether its copy is out of date, and a server can answer simply that nothing has changed.",
+  "link": {
+   "label": "HTTP caching, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching"
+  },
+  "takes": null,
+  "bugs": "Goes round again even when nothing was stale."
+ },
+ {
+  "id": "teapot-418-browser",
+  "file": "writing/manual/browser/teapot-418-browser.md",
+  "name": "I’m a Teapot",
+  "term": "error 418",
+  "also": "Error 418",
+  "blurb": "Turns down the coffee cup, shows its number and pours tea instead.",
+  "note": "Error 418 comes from a coffee pot protocol, published in earnest-looking form on 1 April 1998.",
+  "link": {
+   "label": "Hyper Text Coffee Pot Control Protocol, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hyper_Text_Coffee_Pot_Control_Protocol"
+  },
+  "takes": {
+   "text": "The nursery song, down to the handle and the spout.",
+   "url": "https://en.wikipedia.org/wiki/I%27m_a_Little_Teapot"
+  },
+  "bugs": "Is short and stout, and will not be drawn further on the matter."
+ },
+ {
+  "id": "tick-bot-browser",
+  "file": "writing/manual/browser/tick-bot-browser.md",
+  "name": "Notabot",
+  "term": "CAPTCHA",
+  "also": "Not-a-robot robot",
+  "blurb": "Looks over its shoulder, ticks the box and walks off innocently.",
+  "note": "CAPTCHA is short for a completely automated public Turing test to tell computers and humans apart.",
+  "link": {
+   "label": "CAPTCHA, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/CAPTCHA"
+  },
+  "takes": null,
+  "bugs": "Passed."
+ },
+ {
+  "id": "torn-chameleon-browser",
+  "file": "writing/manual/browser/torn-chameleon-browser.md",
+  "name": "Chame/leon",
+  "term": "screen tearing",
+  "also": "torn chameleon",
+  "blurb": "Walks off in halves, its legs already arrived while its head is still where it was.",
+  "note": "Screen tearing happens when a new picture arrives while the display is still halfway through drawing the last one.",
+  "link": {
+   "label": "Screen tearing, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Screen_tearing"
+  },
+  "takes": null,
+  "bugs": "Its two halves disagree about when lunch was."
+ },
+ {
+  "id": "cerberus-kernel-entry",
+  "file": "writing/manual/internet/cerberus-kernel-entry.md",
+  "name": "Cerberus",
+  "term": "seccomp",
+  "also": null,
+  "blurb": "Sleeps like an ordinary dog, grows two more heads for each visitor, and shuts the gate if any one of them says no.",
+  "note": "Linux runs every seccomp filter a program has installed against a system call, and the strictest answer wins.",
+  "link": {
+   "label": "seccomp(2), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man2/seccomp.2.html"
+  },
+  "takes": {
+   "text": "Cerberus, the three-headed dog of Greek myth who keeps the dead from leaving.",
+   "url": "https://en.wikipedia.org/wiki/Cerberus"
+  },
+  "bugs": "Two heads voting yes has never once helped."
+ },
+ {
+  "id": "cowboy-internet",
+  "file": "writing/manual/internet/cowboy-internet.md",
+  "name": "Yeehacker",
+  "term": "SSH",
+  "also": "network cowboy",
+  "blurb": "Lassoes a broken pipe, slaps on a plaster and strolls off just before the patch gives way.",
+  "note": "SSH opens a command line on a faraway machine, where one careless change to the network can cut off that very session.",
+  "link": {
+   "label": "Secure Shell, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Secure_Shell"
+  },
+  "takes": null,
+  "bugs": "Has no ticket, no plan and no memory of the previous patch."
+ },
+ {
+  "id": "crit-internet-drone",
+  "file": "writing/manual/internet/crit-internet-drone.md",
+  "name": "Overhead",
+  "term": "",
+  "also": "Survey Drone",
+  "blurb": "Sweeps from side to side at one height, its lamp blinking amber and green.",
+  "note": "Every packet carries addresses and other bookkeeping besides its message, and all of that extra is called overhead.",
+  "link": {
+   "label": "Overhead (computing), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Overhead_(computing)"
+  },
+  "takes": null,
+  "bugs": "Adds nothing to the message, and says so at length."
+ },
+ {
+  "id": "drone-internet",
+  "file": "writing/manual/internet/drone-internet.md",
+  "name": "Wi-Fly",
+  "term": "Wi-Fi",
+  "also": "parcel drone",
+  "blurb": "Ferries a parcel from router to laptop through the air, past a cable that is far too short.",
+  "note": "A Wi-Fi sender waits for a receipt for what it sent, and tries again if none comes back.",
+  "link": {
+   "label": "CSMA/CA, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_avoidance"
+  },
+  "takes": null,
+  "bugs": null
+ },
+ {
+  "id": "echo-hare-internet",
+  "file": "writing/manual/internet/echo-hare-internet.md",
+  "name": "Marco",
+  "term": "ping",
+  "also": "Echo hare",
+  "blurb": "Calls out in blue arcs and listens with both ears for the gold ones coming back.",
+  "note": "Ping sends a machine an echo request and times how long the reply takes to return.",
+  "link": {
+   "label": "Ping, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ping_(networking_utility)"
+  },
+  "takes": {
+   "text": "Marco Polo, the swimming pool game of calling out and listening for the answer.",
+   "url": "https://en.wikipedia.org/wiki/Marco_Polo_(game)"
+  },
+  "bugs": "Is still waiting for one from last week."
+ },
+ {
+  "id": "full-windsock-internet",
+  "file": "writing/manual/internet/full-windsock-internet.md",
+  "name": "Windsocket",
+  "term": "bufferbloat",
+  "also": "stuffed windsock",
+  "blurb": "Hangs out in the weather, where whatever goes in at one end has to leave by the other.",
+  "note": "Bufferbloat is the long delay that comes from network equipment queueing far too many packets.",
+  "link": {
+   "label": "Bufferbloat, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bufferbloat"
+  },
+  "takes": null,
+  "bugs": "Is very proud of never having dropped anything."
+ },
+ {
+  "id": "giraffe-internet",
+  "file": "writing/manual/internet/giraffe-internet.md",
+  "name": "Neckwork",
+  "term": "bandwidth-delay",
+  "also": "Long-haul giraffe",
+  "blurb": "Keeps a whole row of mouthfuls travelling down at once and never waits for the first to arrive.",
+  "note": "On a long, fast link a great deal of data is under way before word of the first arrival can get back.",
+  "link": {
+   "label": "Bandwidth-delay product, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bandwidth-delay_product"
+  },
+  "takes": null,
+  "bugs": "Finds out about lunch some time after lunch."
+ },
+ {
+  "id": "kitsune-browser",
+  "file": "writing/manual/internet/kitsune-browser.md",
+  "name": "Kitsune",
+  "term": "user agent",
+  "also": null,
+  "blurb": "Passes herself off as a gecko, but all nine tails refuse to stay hidden.",
+  "note": "Most browsers introduce themselves with the words “like Gecko”, whether or not they have anything to do with that engine.",
+  "link": {
+   "label": "User-Agent header, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/User-Agent_header"
+  },
+  "takes": {
+   "text": "The kitsune of Japanese folklore, a fox that takes other shapes and may have as many as nine tails.",
+   "url": "https://en.wikipedia.org/wiki/Kitsune"
+  },
+  "bugs": "Has been asked to explain the tails, and changed the subject."
+ },
+ {
+  "id": "mojibake-fish-libraries",
+  "file": "writing/manual/internet/mojibake-fish-libraries.md",
+  "name": "Mojibait",
+  "term": "mojibake",
+  "also": "question-mark fish",
+  "blurb": "Sings until its notes come out as black diamonds, then turns into one, scale by scale.",
+  "note": "Software often shows a question mark in a black diamond in place of bytes it cannot read as text.",
+  "link": {
+   "label": "Mojibake, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mojibake"
+  },
+  "takes": null,
+  "bugs": "The song was in tune when it left."
+ },
+ {
+  "id": "possum-internet",
+  "file": "writing/manual/internet/possum-internet.md",
+  "name": "NATasha",
+  "term": "NAT",
+  "also": "Masquerade opossum",
+  "blurb": "Sends her young out into the world behind one mask, and takes each one back onto her own back.",
+  "note": "A NAT router sends many devices’ traffic out under one address and remembers which reply belongs to which.",
+  "link": {
+   "label": "Network address translation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Network_address_translation"
+  },
+  "takes": null,
+  "bugs": "Signs every letter with her own name, whichever child wrote it."
+ },
+ {
+  "id": "satellite-internet",
+  "file": "writing/manual/internet/satellite-internet.md",
+  "name": "Sputnap",
+  "term": "latency",
+  "also": "satellite",
+  "blurb": "Calls down to everyone at once, then nods off before the answer gets back.",
+  "note": "A geostationary satellite is almost 36,000 km up, so a signal takes about a quarter of a second to go up and down.",
+  "link": {
+   "label": "Geostationary orbit, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Geostationary_orbit"
+  },
+  "takes": null,
+  "bugs": null
+ },
+ {
+  "id": "sheep-kernel-sched",
+  "file": "writing/manual/internet/sheep-kernel-sched.md",
+  "name": "Thundering Herd",
+  "term": "",
+  "also": null,
+  "blurb": "Wakes as one and charges at a single tuft of grass that only one sheep can eat.",
+  "note": "Waking every waiter for work that only one can take wastes processor time on all the others.",
+  "link": {
+   "label": "Thundering herd problem, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thundering_herd_problem"
+  },
+  "takes": null,
+  "bugs": "The sheep that lose go back to sleep and learn nothing."
+ },
+ {
+  "id": "shuffle-buntings-internet",
+  "file": "writing/manual/internet/shuffle-buntings-internet.md",
+  "name": "Pecking Order",
+  "term": "reordering",
+  "also": "Shuffling buntings",
+  "blurb": "Lands in a jumble and hops into line, pale to dark, before moving on.",
+  "note": "Packets can arrive out of order, and TCP numbers its data so that the far end can put it back in sequence.",
+  "link": {
+   "label": "Transmission Control Protocol, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+  },
+  "takes": null,
+  "bugs": "Has yet to land right the first time."
+ },
+ {
+  "id": "slime-mould-internet",
+  "file": "writing/manual/internet/slime-mould-internet.md",
+  "name": "Goo Goal Maps",
+  "term": "OSPF",
+  "also": "Shortest-path slime",
+  "blurb": "Feels its way toward food, thickens the short route and lets the long one wither.",
+  "note": "Routers that speak OSPF work out the cheapest path to every destination and send traffic that way.",
+  "link": {
+   "label": "Open Shortest Path First, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Open_Shortest_Path_First"
+  },
+  "takes": {
+   "text": "Physarum, a slime mould that grew a fair copy of the Tokyo rail network when fed oat flakes in a dish.",
+   "url": "https://en.wikipedia.org/wiki/Slime_mold"
+  },
+  "bugs": null
+ },
+ {
+  "id": "syn-penguins-internet",
+  "file": "writing/manual/internet/syn-penguins-internet.md",
+  "name": "Flippershake",
+  "term": "handshake",
+  "also": "Three-nod penguins",
+  "blurb": "Trade a hello, a hello back and a nod before anything is sent across the plank.",
+  "note": "TCP opens every connection with a three-way handshake: SYN, SYN-ACK, ACK.",
+  "link": {
+   "label": "Handshake (computing), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Handshake_(computing)"
+  },
+  "takes": null,
+  "bugs": "Repeat all of it if either one blinks."
+ },
+ {
+  "id": "two-generals-internet",
+  "file": "writing/manual/internet/two-generals-internet.md",
+  "name": "Two Generals",
+  "term": "",
+  "also": null,
+  "blurb": "Send messengers through the fog, and neither can ever be sure the other has agreed to attack.",
+  "note": "Over a link that can lose messages, no exchange can make both sides certain they agree, and this has been proved.",
+  "link": {
+   "label": "Two Generals’ Problem, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Two_Generals%27_Problem"
+  },
+  "takes": null,
+  "bugs": "Still confirming the confirmation."
+ },
+ {
+  "id": "blobfish-runtime",
+  "file": "writing/manual/runtime/blobfish-runtime.md",
+  "name": "Blobject",
+  "term": "dynamic typing",
+  "also": "Shapeless",
+  "blurb": "Answers to the name of x and turns into whatever it is told to be.",
+  "note": "In languages such as Python the type belongs to the value and not to the variable, and is checked as the program runs.",
+  "link": {
+   "label": "Type system, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dynamic_typing"
+  },
+  "takes": null,
+  "bugs": "Has been a cat, a mushroom and a teapot since breakfast."
+ },
+ {
+  "id": "fern-runtime",
+  "file": "writing/manual/runtime/fern-runtime.md",
+  "name": "Fernix",
+  "term": "resurrection",
+  "also": "Lazarus fern",
+  "blurb": "Rides dead toward the furnace and turns green again just short of the fire.",
+  "note": "A Python object can come back from the brink if its __del__ method makes a new reference to it.",
+  "link": {
+   "label": "object.__del__, Python documentation",
+   "url": "https://docs.python.org/3/reference/datamodel.html#object.__del__"
+  },
+  "takes": {
+   "text": "The resurrection fern, which shrivels in a drought and greens again with rain.",
+   "url": "https://en.wikipedia.org/wiki/Pleopeltis_polypodioides"
+  },
+  "bugs": null
+ },
+ {
+  "id": "hahakigami-kernel-mm",
+  "file": "writing/manual/runtime/hahakigami-kernel-mm.md",
+  "name": "Hahakigami",
+  "term": "kswapd",
+  "also": null,
+  "blurb": "Wakes, sweeps every fallen leaf into light, and goes back to being a broom.",
+  "note": "Linux wakes its kswapd thread when free memory runs low, and lets it sleep once there is enough to spare.",
+  "link": {
+   "label": "Memory management concepts, Linux kernel",
+   "url": "https://docs.kernel.org/admin-guide/mm/concepts.html"
+  },
+  "takes": {
+   "text": "The broom spirit of Japanese folklore, one of the household things said to wake after a hundred years.",
+   "url": "https://en.wikipedia.org/wiki/Tsukumogami"
+  },
+  "bugs": "A hundred years of service, and still no one else picks up a leaf."
+ },
+ {
+  "id": "hoop-snake-runtime",
+  "file": "writing/manual/runtime/hoop-snake-runtime.md",
+  "name": "Boa Constructor",
+  "term": "reference cycle",
+  "also": "Hoop snakes",
+  "blurb": "Hold on to each other and stay put long after everything else has let go.",
+  "note": "Counting references never frees two objects that point at each other, so Python also runs a collector for such cycles.",
+  "link": {
+   "label": "gc module, Python documentation",
+   "url": "https://docs.python.org/3/library/gc.html"
+  },
+  "takes": null,
+  "bugs": "Each is only waiting for the other to go first."
+ },
+ {
+  "id": "moss-back-runtime",
+  "file": "writing/manual/runtime/moss-back-runtime.md",
+  "name": "Mossback",
+  "term": "old generation",
+  "also": "Moss back",
+  "blurb": "Sleeps through the sweeping, a little greener each time the litter around it is cleared away.",
+  "note": "Most objects are dropped soon after they are made, so many collectors check the new ones often and the old ones seldom.",
+  "link": {
+   "label": "Tracing garbage collection, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection"
+  },
+  "takes": null,
+  "bugs": "Was going to be thrown out years ago."
+ },
+ {
+  "id": "one-key-runtime",
+  "file": "writing/manual/runtime/one-key-runtime.md",
+  "name": "Solo Trio",
+  "term": "GIL",
+  "also": "only key",
+  "blurb": "Share a single wind-up key, and only the one wearing it can play.",
+  "note": "In standard Python a single lock, the GIL, lets only one thread run Python code at a time.",
+  "link": {
+   "label": "Global interpreter lock, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Global_interpreter_lock"
+  },
+  "takes": null,
+  "bugs": "The other two have been practising in their heads."
+ },
+ {
+  "id": "pack-rat-runtime",
+  "file": "writing/manual/runtime/pack-rat-runtime.md",
+  "name": "Hoardent",
+  "term": "memory leak",
+  "also": "Pack rat",
+  "blurb": "Stuffs everything into a sack that only grows, until the sack bursts and it starts over.",
+  "note": "Even a program with a garbage collector leaks memory if it holds on to things it will never use again.",
+  "link": {
+   "label": "Memory leak, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Memory_leak"
+  },
+  "takes": {
+   "text": "The pack rat, which piles sticks and shiny things into its den.",
+   "url": "https://en.wikipedia.org/wiki/Pack_rat"
+  },
+  "bugs": "Might need it later."
+ },
+ {
+  "id": "pointer-dog-runtime",
+  "file": "writing/manual/runtime/pointer-dog-runtime.md",
+  "name": "Pointer",
+  "term": "",
+  "also": null,
+  "blurb": "Holds perfectly still, nose aimed at the ball, and leaves the fetching to others.",
+  "note": "A pointer holds the address of something in memory, and following it to what is stored there is called dereferencing.",
+  "link": {
+   "label": "Pointer, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pointer_(computer_programming)"
+  },
+  "takes": {
+   "text": "Pointing dogs, bred to freeze with the muzzle toward the game.",
+   "url": "https://en.wikipedia.org/wiki/Pointer_dog"
+  },
+  "bugs": "Will point just as firmly at where the ball used to be."
+ },
+ {
+  "id": "sandbox-jerboa-runtime",
+  "file": "writing/manual/runtime/sandbox-jerboa-runtime.md",
+  "name": "Jerbox",
+  "term": "sandbox",
+  "also": "Sandbox jerboa",
+  "blurb": "Hops freely about its tray of sand and stops at the glass every time.",
+  "note": "A WebAssembly program runs in a sandbox and can reach outside it only through what its host has provided.",
+  "link": {
+   "label": "Security, WebAssembly",
+   "url": "https://webassembly.org/docs/security/"
+  },
+  "takes": null,
+  "bugs": "Describes the arrangement as open plan."
+ },
+ {
+  "id": "whistle-bird-runtime",
+  "file": "writing/manual/runtime/whistle-bird-runtime.md",
+  "name": "Haltingale",
+  "term": "stop the world",
+  "also": "Whistle bird",
+  "blurb": "Blows one blast, and everything in play hangs where it is until the second.",
+  "note": "A stop-the-world collector halts the whole program so that memory holds still while it is cleaned.",
+  "link": {
+   "label": "Tracing garbage collection, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection"
+  },
+  "takes": null,
+  "bugs": "Insists the pause was very short."
+ },
+ {
+  "id": "yak-kernel",
+  "file": "writing/manual/runtime/yak-kernel.md",
+  "name": "Yakwards",
+  "term": "integer overflow",
+  "also": "endless yak",
+  "blurb": "Counts upward as it trots, then takes one step too many and arrives far below zero in the wrong colours.",
+  "note": "Add one to the largest number a signed integer can hold and it commonly wraps round to the most negative.",
+  "link": {
+   "label": "Integer overflow, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Integer_overflow"
+  },
+  "takes": null,
+  "bugs": "Looks as surprised every time."
+ },
+ {
+  "id": "br-endless-roll",
+  "file": "writing/manual/browser/br-endless-roll.md",
+  "name": "Infinite Scroll",
+  "term": "",
+  "also": "endless roll",
+  "blurb": "Pays out more pictures on its stand each time the pointer reaches the flag that says END.",
+  "note": "Infinite scrolling adds more to the bottom of a page as fast as the reader can get there.",
+  "link": {
+   "label": "Infinite scrolling, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Infinite_scrolling"
+  },
+  "takes": null,
+  "bugs": "The flag has been wrong every time so far."
+ },
+ {
+  "id": "rt-ladder",
+  "file": "writing/manual/runtime/rt-ladder.md",
+  "name": "Stepchild",
+  "term": "recursion",
+  "also": "Ladder that asks itself",
+  "blurb": "Too short for its beam, it lifts its top rung and lets out a smaller copy, until the pile comes down.",
+  "note": "A recursive function calls itself, and with nothing to stop it the calls pile up until the stack overflows.",
+  "link": {
+   "label": "Recursion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Recursion_(computer_science)"
+  },
+  "takes": null,
+  "bugs": "Asks a smaller version of itself for help, which asks a smaller version."
+ }
+]

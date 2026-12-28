@@ -6,6 +6,18 @@ them by hand. Tick or delete items as they're done; tell Claude which ones passe
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
 
+## Try the new critter names (branch `critter-names`, 2026-12-28)
+
+The 70 new names and their texts are in the real drawers, on a branch; nothing is published. In `~/nullion-wt-names`: `npm run dev`, then 🐞 → World → "Card Catalog: unlock all", then open the
+catalog. Good ones to open: Advert-eyes, NATasha, Leshy, Hahakigami; or type an old name, such as "billboard with eyes".
+
+- **Publish it?** Asked again before anything goes online, as you wanted.
+- **The page itself:** "also called …" under the name, the real term in the corner, the links with an arrow, and what was cut. A thing of one layer has no tab, so only
+  its room says where it lives.
+- **"Takes after" has no page for two:** Flapocalypse (Lorenz's talk) and Heisenbug stand without a link.
+- **Two new names share their first word with old ones:** Hot Potato (Hot-plug gecko, Hot Key Hook, Hot-Plug Latch) and Two Generals (eight old "Two-…" names). Claude's pick: the old ones change when their turn comes.
+- **New fixed words** are drafts: "also called …" and "Takes after" (`writing/cabinet.md`).
+
 ## Answers the game should take (2026-12-28)
 
 - **"Check your spelling":** the words shown when a short guess is one typo away from a rare answer (`writing/console.md`). Claude's draft.

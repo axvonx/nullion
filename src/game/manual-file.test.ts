@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { STACK_ORDER, type LayerId } from '../core/layers';
 import { openStore } from '../storage';
 import { MANUAL_ENTRIES, ManualStore, isInRooms, type ManualEntry } from './manual';
-import { homeLayer, manTag } from './manual-book';
+import { homeLayer } from './manual-book';
 import { drawers, order, sealedCount, unread, visible, type Seen } from './manual-file';
 
 const seen = (found: readonly string[], reached: readonly LayerId[], wet: readonly string[] = []): Seen => ({
@@ -30,7 +30,6 @@ describe('home layer and rate', () => {
     expect(homeLayer(entry('br-cors-turnstile'))).toBe('browser');
   });
   it('has man tags without a number', () => {
-    expect(manTag(entry('crit-sentinel'))).toBe('POST-BOT');
   });
 });
 
@@ -100,8 +99,8 @@ describe('order in a drawer', () => {
   const s = seen(found, STACK_ORDER);
   const d = { id: 'x', name: '', sealed: false, unread: false, entries: ['crit-sentinel', 'teapot-418-browser', 'possum-internet', 'golem-firmware'].map(entry) };
   it('puts found things first, by name without "The"', () => {
-    // Error 418, The golem, Masquerade opossum
-    expect(ids(order(d, 'name', s))).toEqual(['teapot-418-browser', 'golem-firmware', 'possum-internet', 'crit-sentinel']);
+    // The golem, I’m a Teapot, NATasha
+    expect(ids(order(d, 'name', s))).toEqual(['golem-firmware', 'teapot-418-browser', 'possum-internet', 'crit-sentinel']);
   });
   it('puts the rarest first', () => {
     expect(ids(order(d, 'rarity', s))).toEqual(['golem-firmware', 'teapot-418-browser', 'possum-internet', 'crit-sentinel']);

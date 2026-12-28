@@ -8,15 +8,22 @@ import { ALL_LAYER_IDS, type LayerId } from '../core/layers';
  *
  *   id: crit-songbird · tag: SONGBIRD(1) · kind: critter · rarity: common · status: approved · page: 1
  *
+ *   also: Titlebar sprite · term: animation      (optional line, either field or both)
+ *
  *   <!-- optional comment lines (kept for the editor, ignored by the game) -->
  *   Glides lazily over sunlit app windows and perches on anything with a flat titlebar.
  *
  *   > Represents lightweight UI animations and foreground events fluttering above the stack.
+ *   [Animation, MDN](https://developer.mozilla.org/en-US/docs/Glossary/Animation)      (optional, right under the note)
  *
  *   ## Sightings
  *   - application · critter · Sunlit blue & gold feathers gliding across the desktop sky.
  *   - application · app-spinner
  *   - application · topic:tp-dsa-tree · Appears on screens during Data Structures & Algorithms prompts.
+ *
+ *   ## Takes after  (optional: one line, and under it, optional, `<https://…>`)
+ *   Ariel, the airy spirit of The Tempest.
+ *   <https://en.wikipedia.org/wiki/Ariel_(The_Tempest)>
  *
  *   ## Bugs      (optional, one line)
  *   ## Rumour    (optional, one line)
@@ -26,6 +33,8 @@ import { ALL_LAYER_IDS, type LayerId } from '../core/layers';
  *   builds only), `preliminary` (ships, held to every style rule, but its words are an agent's and wait for the owner's
  *   rewrite: `npm run writing:report` lists them) or `approved`. `page` is optional: entries with one come first in their chapter, lowest first;
  *   the rest follow, by id.
+ * - `also` is a name it went by before, `term` the real term of computing it stands for. The link under the note is one
+ *   outside page on the real thing; `Takes after` is what it was borrowed from. Links are https.
  * - A sighting is `<layer> · <what> · <detail note>`; the detail note is optional and may itself contain " · ".
  *   `<what>` is `critter` (the layer's biosphere species), `topic:<topic prop id>` (a question-reactive display),
  *   `cast:<key>` (a critter or prop of that layer's 3D room, src/render/world3d/cast.json), or an entity id in that
@@ -55,9 +64,19 @@ export interface ManualSighting {
   detailNote?: string;
 }
 
+/** An outside page, https. */
+export interface ManualLink {
+  label: string;
+  url: string;
+}
+
 export interface ManualEntry {
   id: string;
   name: string;
+  /** The name it went by before: shown as "also called …", and searched for. */
+  also?: string;
+  /** The real term of computing it stands for, for the page's corner. */
+  term?: string;
   /** Playful Unix man-page tag, e.g. SMALL-BEN(2). */
   manTag: string;
   kind: ManualKind;
@@ -70,6 +89,10 @@ export interface ManualEntry {
   blurb: string;
   /** Plain-English "in real computers…" whisper for curious players. */
   note: string;
+  /** One page on the real thing. */
+  link?: ManualLink;
+  /** What it was borrowed from, in folklore, books or nature, with a page on that. */
+  takes?: { text: string; url?: string };
   /** Ordered highest (shallowest) layer first. */
   sightings: readonly ManualSighting[];
   /** The BUGS section: one dry line. Optional. */
@@ -90,6 +113,14 @@ export class ManualFormatError extends Error {
 const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const LAYERS = new Set<string>(ALL_LAYER_IDS);
 const SEP = ' · ';
+const LINK_RE = /^\[([^[\]]+)\]\((\S+)\)$/;
+const ADDRESS_RE = /^<(\S+)>$/;
+
+/** What is wrong with an address, or nothing. */
+function addressProblem(url: string): string | null {
+  if (!URL.canParse(url)) return `"${url}" is not an address`;
+  return new URL(url).protocol === 'https:' ? null : `"${url}" must be an https:// address`;
+}
 
 /** The layer folder and id a path names: `writing/manual/<layer>/<id>.md`, with any leading directories. */
 export function manualPathParts(path: string): { layer: string; id: string } | undefined {
@@ -149,6 +180,24 @@ export function parseManualFile(path: string, text: string): ManualEntry {
   if (page !== undefined && !(Number.isInteger(page) && page > 0 && String(page) === header.page)) fail(`page "${header.page}" must be a positive whole number`, headerAt);
   blank();
 
+  // Other names, optional.
+  const other: { also?: string; term?: string } = {};
+  if (/^(also|term):/.test(line())) {
+    const names = ['also', 'term'] as const;
+    let last = -1;
+    for (const p of line().split(SEP)) {
+      const k = names.findIndex((n) => p.startsWith(`${n}: `));
+      if (k < 0) fail(`"${p}" must be "also: <name>" or "term: <real term>"`);
+      if (k <= last) fail('this line is "also: <name> · term: <real term>", either or both, in that order');
+      last = k;
+      const value = p.slice(names[k]!.length + 2);
+      if (value.trim() === '') fail(`${names[k]!} is empty`);
+      other[names[k]!] = value;
+    }
+    i++;
+    blank();
+  }
+
   // Optional comment lines, then the blurb.
   while (line().startsWith('<!--')) {
     if (!line().endsWith('-->')) fail('a comment must open and close on one line');
@@ -164,6 +213,14 @@ export function parseManualFile(path: string, text: string): ManualEntry {
   const note = line().slice(2);
   if (note.trim() === '') fail('the note is empty');
   i++;
+  let link: ManualLink | undefined;
+  if (line() !== '') {
+    const m = LINK_RE.exec(line()) ?? fail('under the note goes a link, "[<label>](https://…)", or a blank line');
+    const wrong = addressProblem(m[2]!);
+    if (wrong) fail(wrong);
+    link = { label: m[1]!, url: m[2]! };
+    i++;
+  }
   blank();
 
   // Sightings.
@@ -200,10 +257,11 @@ export function parseManualFile(path: string, text: string): ManualEntry {
   if (first && first.id !== id) fail(`the file is named ${first.id}.md but its id is ${id}`, headerAt);
 
   // Optional sections, in a fixed order.
+  let takes: ManualEntry['takes'];
   let bugs: string | undefined;
   let rumour: string | undefined;
   let seeAlso: string[] | undefined;
-  const order = ['## Bugs', '## Rumour', '## See also'];
+  const order = ['## Takes after', '## Bugs', '## Rumour', '## See also'];
   let last = -1;
   while (i < lines.length) {
     blank();
@@ -213,12 +271,22 @@ export function parseManualFile(path: string, text: string): ManualEntry {
     if (k <= last) fail(`${h} is out of order or repeated (order: ${order.join(', ')})`);
     last = k;
     i++;
-    if (k < 2) {
+    if (h !== '## See also') {
       const text = line();
-      if (text === '' || text.startsWith('#') || text.startsWith('- ')) fail(`${h} needs one line of text`);
-      if (k === 0) bugs = text;
-      else rumour = text;
+      if (text === '' || /^(#|- |<)/.test(text)) fail(`${h} needs one line of text`);
       i++;
+      if (h === '## Bugs') bugs = text;
+      else if (h === '## Rumour') rumour = text;
+      else {
+        takes = { text };
+        if (i < lines.length && lines[i] !== '') {
+          const [, url] = ADDRESS_RE.exec(line()) ?? fail('under the text of ## Takes after goes its address, "<https://…>", or nothing');
+          const wrong = addressProblem(url!);
+          if (wrong) fail(wrong);
+          takes.url = url!;
+          i++;
+        }
+      }
     } else {
       seeAlso = [];
       while (i < lines.length && lines[i]!.startsWith('- ')) {
@@ -234,6 +302,7 @@ export function parseManualFile(path: string, text: string): ManualEntry {
   return {
     id,
     name,
+    ...other,
     manTag: header.tag!,
     kind,
     rarity,
@@ -241,6 +310,8 @@ export function parseManualFile(path: string, text: string): ManualEntry {
     ...(page !== undefined ? { page } : {}),
     blurb,
     note,
+    ...(link !== undefined ? { link } : {}),
+    ...(takes !== undefined ? { takes } : {}),
     sightings,
     ...(bugs !== undefined ? { bugs } : {}),
     ...(rumour !== undefined ? { rumour } : {}),
@@ -251,12 +322,15 @@ export function parseManualFile(path: string, text: string): ManualEntry {
 /** The file text for `e` (the inverse of parseManualFile), `comments` going under the header. */
 export function formatManualEntry(e: ManualEntry, comments: readonly string[] = []): string {
   const out = [`# ${e.name}`, '', ['id: ' + e.id, 'tag: ' + e.manTag, 'kind: ' + e.kind, 'rarity: ' + e.rarity, 'status: ' + e.status, ...(e.page !== undefined ? ['page: ' + e.page] : [])].join(SEP), ''];
+  const other = [...(e.also !== undefined ? ['also: ' + e.also] : []), ...(e.term !== undefined ? ['term: ' + e.term] : [])];
+  if (other.length) out.push(other.join(SEP), '');
   for (const c of comments) out.push(`<!-- ${c} -->`);
-  out.push(e.blurb, '', `> ${e.note}`, '', '## Sightings');
+  out.push(e.blurb, '', `> ${e.note}`, ...(e.link ? [`[${e.link.label}](${e.link.url})`] : []), '', '## Sightings');
   for (const s of e.sightings) {
     const what = s.critterLayer ? 'critter' : s.topicId ? `topic:${s.topicId}` : s.castKey ? `cast:${s.castKey}` : s.entityId;
     out.push(['- ' + s.layer, what, ...(s.detailNote !== undefined ? [s.detailNote] : [])].join(SEP));
   }
+  if (e.takes) out.push('', '## Takes after', e.takes.text, ...(e.takes.url !== undefined ? [`<${e.takes.url}>`] : []));
   if (e.bugs !== undefined) out.push('', '## Bugs', e.bugs);
   if (e.rumour !== undefined) out.push('', '## Rumour', e.rumour);
   if (e.seeAlso?.length) out.push('', '## See also', ...e.seeAlso.map((r) => `- ${r}`));

@@ -74,8 +74,3 @@ export function homeLayer(e: ManualEntry): LayerId {
   enforce(home, `manual-book: ${e.id} appears in no layer of the stack`);
   return home.layer;
 }
-
-/** The entry's man tag: its name as a manual page, e.g. LOCK-NESS. No number: players see none (owner, 2026-12-28). */
-export function manTag(e: ManualEntry): string {
-  return e.manTag.replace(/\(.*\)$/, '') || e.id.toUpperCase();
-}

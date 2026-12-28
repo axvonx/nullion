@@ -1,15 +1,21 @@
-# Long-haul giraffe
+# Neckwork
 
 id: giraffe-internet · tag: LONG-HAUL · kind: critter · rarity: rare · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Keeps a whole row of mouthfuls travelling down its neck and does not wait for the first to arrive.
+also: Long-haul giraffe · term: bandwidth-delay
 
-> The bandwidth-delay product, bandwidth times round-trip time, is how much data must be in flight to keep a link full.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Keeps a whole row of mouthfuls travelling down at once and never waits for the first to arrive.
+
+> On a long, fast link a great deal of data is under way before word of the first arrival can get back.
+[Bandwidth-delay product, Wikipedia](https://en.wikipedia.org/wiki/Bandwidth-delay_product)
 
 ## Sightings
 - internet · cast:giraffe-internet
 - application · cast:giraffe-internet
+
+## Bugs
+Finds out about lunch some time after lunch.
 
 ## Rumour
 the tick takes a while to come back up

@@ -36,6 +36,10 @@ are in `.lavish/field-guide-drawers` (not in git). The flat cabinet below is wha
   It strains more than it shakes (owner, 2026-12-28: the first shaking was "a bit too violent"): at most an inch out and a tenth of an inch to either side.
 - **The page** is the drawer unfolded: the creature alive in its layer's room (`public/catalog/rooms/`), its words on the sheets beside or below it, and tabs in the drawer's
   back for its other layers. While one is open the wall is not filed again; it is once that is shut.
+- **What a page says** (owner, 2026-12-28), in order: the name, "also called …", the description, In real life with a link out, Takes after, Bugs, See also,
+  then during what it was found, and the date. The real term stands in the corner. Not on it, for they said again what the tabs and the room show, or little: the layer's name, the man tag,
+  the sighting's detail note, Behavior, Lives in. The flat cabinet's page says the same. The unseen text for screen readers does name the layer.
+- **A link out** is underlined, with an arrow. A press on it clicks its unseen twin in `catalog.ts`, a real link that opens a new tab.
 - **Rarity** is an enamel key with its letter in the rarity's colour. An Error's is a glitching mess, and so is its card.
 - **Wear** (`wear.ts`): wood, paper and paint are worn by a seed from the drawer's own name, so no two hidden drawers have the same scratch in the same place.
 - **Handwriting** (`pen.ts`) is the game's own letters copied by hand, with every letter drawn a little differently.
@@ -94,12 +98,7 @@ It replaced the ring binder, and since the card catalog it is the fallback. Desi
 - **Rarity, under the left leaf's figures.** A hand-pencilled note, e.g. "rare · 20%", with the tier word
   scrawled over by a highlighter mark. There is no SYNOPSIS section.
 - **Right leaf**, as a man page:
-  - **NAME:** one line.
-  - **HABITAT:** a strip with a cell for each layer of the stack; layers not reached are hatched.
-  - **BEHAVIOR:** critters only, from the layer's `critters.motions`.
-  - **DESCRIPTION.**
-  - **BUGS:** one dry line.
-  - **SEE ALSO.**
+  - since 2026-12-28 in the order of "What a page says" above; until then NAME with the man tag, HABITAT, BEHAVIOR, DESCRIPTION, BUGS and SEE ALSO.
 - **The first-sighting stamp is a date only** (e.g. `26 NOV 2026`).
   - A fresh stamp is **wet**: bright and glossy until you view the page, then it dries.
   - The stamp thunks down, with a shake and a sound, the first time you open that page.
@@ -159,21 +158,27 @@ It replaced the ring binder, and since the card catalog it is the fallback. Desi
 
   id: crit-songbird · tag: SONGBIRD(1) · kind: critter · rarity: common · status: approved · page: 1
 
+  also: Titlebar sprite · term: animation
+
   <!-- optional comment lines -->
   Glides lazily over sunlit app windows and perches on anything with a flat titlebar.
 
   > Represents lightweight UI animations and foreground events fluttering above the stack.
+  [Animation, MDN](https://developer.mozilla.org/en-US/docs/Glossary/Animation)
 
   ## Sightings
   - application · critter · Sunlit blue & gold feathers gliding across the desktop sky.
   - application · app-spinner
   - application · topic:tp-dsa-tree · Appears on screens during Data Structures & Algorithms prompts.
 
+  ## Takes after  (optional, one line, and under it, optional, <https://…>)
   ## Bugs         (optional, one line)
   ## Rumour       (optional, one line)
   ## See also     (optional, "- <entry id>" lines)
   ```
 
+  - Optional too: `also` (its old name) and `term` (the real one), on one line, either or both, and the link under the note. What goes in
+    them: `docs/field-manual-style.md`, §3. Links are https; `npm run manual:links` asks each whether it still answers.
   - `page` is optional; entries with one come first in their chapter, lowest first, then the rest by id.
   - A sighting's second field is an entity id in that layer's library, `critter` (the layer's core
     species), `topic:<topic prop id>`, or `cast:<key>` (a critter or prop of that layer's 3D room). The detail note is optional. Sightings run shallowest layer first, one per layer.
@@ -190,7 +195,7 @@ It replaced the ring binder, and since the card catalog it is the fallback. Desi
 - **The style guide is `docs/field-manual-style.md`.** `styleProblems()` in `src/game/manual-style.ts`
   checks its rules. `manual-registry.test.ts` runs it over every loaded entry: approved entries must match their
   recorded `LEGACY_STYLE_DEBT` exactly (the debt can only shrink), and drafts are exempt only from the rules that need
-  hand-written prose (rumour, name wording, blurb and note shape and length, detail note length).
+  hand-written prose (name wording, blurb and note shape and length, detail note length).
 - The owner may hand-write the entries.
 
 ## The 3D rooms' cast (2026-12-25)

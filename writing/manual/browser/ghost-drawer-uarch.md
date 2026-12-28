@@ -1,11 +1,14 @@
-# Drawer Ghost
+# Spectre
 
 id: ghost-drawer-uarch · tag: SPECTRE · kind: critter · rarity: legendary · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-A ghost of cancelled work vanishes, but leaves open the drawer it rummaged in.
+also: Drawer Ghost · term: speculation
 
-> Spectre reads secrets from traces left in the processor cache by wrongly guessed, discarded instructions.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Vanishes when its work is cancelled, but leaves open the drawer it rummaged in.
+
+> Spectre, made public in 2018, reads secrets from the traces that discarded, wrongly guessed work leaves in the cache.
+[Spectre, Wikipedia](https://en.wikipedia.org/wiki/Spectre_(security_vulnerability))
 
 ## Sightings
 - browser · cast:ghost-drawer-uarch

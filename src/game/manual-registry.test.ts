@@ -41,151 +41,95 @@ const KNOWN_UNPAGED: Partial<Record<LayerId, readonly string[]>> = {
  * so the debt can only shrink. Delete an entry's row when its page is brought up to the guide.
  */
 const LEGACY_STYLE_DEBT: Record<string, readonly string[]> = {
-  'crit-songbird': [
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
-  ],
-  'crit-helper': [
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
-  ],
-  'crit-bookworm': [
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
-  ],
   'crit-daemon': [
     "manTag says chapter 8 but the home chapter (first Daily sighting, \"userspace\") is 4",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'crit-threadbot': [
     "manTag says chapter 0 but the home chapter (first Daily sighting, \"kernel\") is 5",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'crit-beetle': [
     "manTag says chapter 4 but the home chapter (first Daily sighting, \"drivers\") is 6",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'crit-sentinel': [
     "manTag says chapter 4 but the home chapter (first Daily sighting, \"firmware\") is 7",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'crit-wisp': [
     "manTag suffix \"(−1)\" must be the chapter number like (4); the manual adds it, so write the base alone",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'crit-ghost': [
     "manTag suffix \"(−2)\" must be the chapter number like (4); the manual adds it, so write the base alone",
     "blurb must be exactly one sentence (found 2)",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'crit-mote': [
     "manTag suffix \"(−3)\" must be the chapter number like (4); the manual adds it, so write the base alone",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'small-ben': [
     "manTag says chapter 2 but the home chapter (first Daily sighting, \"application\") is 1",
     "blurb addresses the reader as \"you\"",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'lock-ness': [
     "manTag suffix \"(−2)\" must be the chapter number like (4); the manual adds it, so write the base alone",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
-  ],
-  'chrono-glass': [
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'silicon-heart': [
     "manTag suffix \"(−3)\" must be the chapter number like (4); the manual adds it, so write the base alone",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'master-key': [
     "manTag suffix \"(−3)\" must be the chapter number like (4); the manual adds it, so write the base alone",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'cooling-spinner': [
     "manTag says chapter 4 but the home chapter (first Daily sighting, \"drivers\") is 6",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'watchdog-timer': [
     "manTag says chapter 0 but the home chapter (first Daily sighting, \"kernel\") is 5",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'interrupt-flag': [
     "manTag says chapter 4 but the home chapter (first Daily sighting, \"drivers\") is 6",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'spinner-wheel': [
     "blurb must be exactly one sentence (found 2)",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'trash-bin': [
     "blurb addresses the reader as \"you\"",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
-  ],
-  'gc-sweeper': [
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
-  ],
-  'stack-frame': [
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
-  ],
-  'quill-ink': [
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
-  ],
-  'card-cat': [
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'mailbox-ipc': [
     "manTag says chapter 8 but the home chapter (first Daily sighting, \"userspace\") is 4",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'kernel-furnace': [
     "manTag says chapter 0 but the home chapter (first Daily sighting, \"kernel\") is 5",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'oscilloscope': [
     "manTag says chapter 4 but the home chapter (first Daily sighting, \"drivers\") is 6",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'floppy-relic': [
     "manTag says chapter 4 but the home chapter (first Daily sighting, \"firmware\") is 7",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'vault-keeper': [
     "manTag says chapter 4 but the home chapter (first Daily sighting, \"firmware\") is 7",
     "note addresses the reader as \"you\"",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'twin-masks': [
     "manTag suffix \"(−1)\" must be the chapter number like (4); the manual adds it, so write the base alone",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'hypervisor-eye': [
     "manTag suffix \"(−1)\" must be the chapter number like (4); the manual adds it, so write the base alone",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'frozen-metro': [
     "manTag suffix \"(−2)\" must be the chapter number like (4); the manual adds it, so write the base alone",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'frozen-drop': [
     "manTag suffix \"(−2)\" must be the chapter number like (4); the manual adds it, so write the base alone",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'rf-tower': [
     "manTag suffix \"(−3)\" must be the chapter number like (4); the manual adds it, so write the base alone",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'transistor-node': [
     "manTag suffix \"(−3)\" must be the chapter number like (4); the manual adds it, so write the base alone",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'anom-bst': [
     "manTag says chapter 7 but the home chapter (first Daily sighting, \"application\") is 1",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
   'anom-sort': [
     "manTag says chapter 7 but the home chapter (first Daily sighting, \"runtime\") is 2",
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
-  ],
-  'anom-crypto': [
-    "rumour is missing; every entry needs a hand-written locked-page rumour",
   ],
 };
 

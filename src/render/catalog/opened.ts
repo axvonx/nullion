@@ -20,17 +20,28 @@ import { ownWear, reseed, scuff } from './wear';
  * that folded out. With other layers to it, tabs stand in the drawer's back, which folds up on its hinge.
  */
 
+interface Section {
+  title: string;
+  body: string;
+  /** To an outside page, set under the body, or in place of it. */
+  out?: { id: string; label: string; url: string };
+  /** To other creatures. */
+  links?: { id: string; label: string }[];
+}
+
 /** What is written on a page. It is made for the creature as it is in one layer. */
 export interface Page {
   key: string;
   name: string;
-  tag: string;
-  place: string;
+  /** What is written under the name, or nothing. */
+  also: string;
+  /** What stands in the corner, or nothing. */
+  corner: string;
   rarity: ManualRarity | null;
   /** Pencilled after the rarity, or nothing. */
   rate: string;
   lead: string[];
-  sections: { title: string; body: string; links?: { id: string; label: string }[] }[];
+  sections: Section[];
   stamp: { date: string; during: string; wet: boolean } | null;
   tabs: Tab[];
   layer: LayerId;
@@ -500,21 +511,22 @@ export class Opened {
     let at = 0, g = sheets[0]!, y = x + U;
     const ends: number[] = [];
 
-    g.fillStyle = RED;
-    const where = page.place;
     g.font = `700 ${U * 0.95}px ${TYPED}`;
-    const need_ = g.measureText(`${where}  ${page.tag}`).width;
-    if (need_ > wide) g.font = `700 ${(U * 0.95 * wide) / need_}px ${TYPED}`;
-    g.fillText(where, x, y);
     g.textAlign = 'right';
     g.fillStyle = '#6b665b';
-    g.fillText(page.tag, x + wide, y);
+    g.fillText(page.corner, x + wide, y, wide);
     g.textAlign = 'left';
     y += U * 2.3;
     g.fillStyle = ink;
     const longest = page.name.split(' ').reduce((a, b) => (a.length > b.length ? a : b)), big = Math.min(U * 2.3, fitted(g, longest, wide, Math.round(U * 2.3), 8));
     g.font = `700 ${big}px ${SERIF}`;
     y = run(g, page.name, x, y, wide, big * 1.02) + U * 0.35;
+    if (page.also) {
+      g.font = `italic ${U * 1.08}px ${SERIF}`;
+      g.fillStyle = '#5a554a';
+      y = run(g, page.also, x, y - U * 0.55, wide, U * 1.3) + U * 0.85;
+      g.fillStyle = ink;
+    }
     if (page.rarity) {
       const word = page.rarity, seed = Math.floor(chance(`${page.key}h`) * 5), size = U * 1.75, from = U * 2.3, long = from + penWidth(g, word, size, seed);
       g.fillStyle = RARITY[word].pale;
@@ -543,6 +555,39 @@ export class Opened {
       g.font = `${U * 1.08}px ${SERIF}`;
       y = run(g, body, x, y, wide, U * 1.42) + U * 0.75;
     };
+    // Underlined, with an arrow after it that says it leads out of the game; each line of it can be pressed, a finger's width high.
+    const lead = ({ id, label }: NonNullable<Section['out']>) => {
+      const px = U * 1.08, leading = U * 1.42, lines: string[] = [], arrow = U * 1.1;
+      g.font = `${px}px ${SERIF}`;
+      for (const word of label.split(' ')) {
+        const last = lines.at(-1);
+        // room for the arrow on every line, for any may be the last
+        if (last !== undefined && g.measureText(`${last} ${word}`).width <= wide - arrow) lines[lines.length - 1] = `${last} ${word}`;
+        else lines.push(word);
+      }
+      g.fillStyle = g.strokeStyle = '#2c3a70';
+      g.lineWidth = Math.max(1, U * 0.07);
+      lines.forEach((l, i) => {
+        const lw = g.measureText(l).width, end = i === lines.length - 1;
+        g.fillText(l, x, y);
+        g.beginPath();
+        g.moveTo(x, y + U * 0.2);
+        g.lineTo(x + lw, y + U * 0.2);
+        if (end) {
+          const a = x + lw + U * 0.35, s = U * 0.55; // drawn, for no font of the page has it
+          g.moveTo(a, y);
+          g.lineTo(a + s, y - s);
+          g.moveTo(a + s * 0.3, y - s);
+          g.lineTo(a + s, y - s);
+          g.lineTo(a + s, y - s * 0.3);
+        }
+        g.stroke();
+        const top = y - U * (i ? 1.05 : 1.35), bottom = y + U * (end ? 0.75 : 0.37);
+        links.push({ side: f.pages[at]!, id, x: x / W, y: top / H, w: (lw + (end ? arrow : 0)) / W, h: (bottom - top) / H });
+        y += leading;
+      });
+      y += U * 0.75;
+    };
     for (const l of page.lead) say('', l);
     if (two) {
       ends.push(y);
@@ -551,6 +596,10 @@ export class Opened {
     }
     for (const q of page.sections) {
       say(q.title, q.body);
+      if (q.out) {
+        if (q.body) y -= U * 0.45;
+        lead(q.out);
+      }
       if (!q.links) continue;
       let lx = x;
       const px = U * 1.05, tall = U * 2;

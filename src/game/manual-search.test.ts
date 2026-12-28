@@ -42,6 +42,22 @@ describe('search', () => {
     expect(ids('notify')).toContain('bell-bird-application'); // the word is nowhere else in its page
     expect(ids('notify', none)).toEqual([]);
   });
+  it('finds by the name it had before and by its real term, once it is found', () => {
+    for (const [q, id] of [['billboard with eyes', 'billboard-internet'], ['the billboard with eyes', 'billboard-internet'], ['viewability', 'billboard-internet'], ['Not-responding snail', 'frozen-snail-application'], ['oom killer', 'heron-kernel'], ['not a number moth', 'nan-moth-microcode']] as const) {
+      expect(ids(q)[0], q).toBe(id);
+      expect(ids(q, none), q).not.toContain(id);
+    }
+  });
+  it('finds a name with signs or capitals in it typed plainly', () => {
+    const plain = { 'possum-internet': ['natasha'], 'nan-moth-microcode': ['narcissnt', "narcissn't", 'narcissn’t'], 'torn-chameleon-browser': ['chameleon', 'chame leon', 'Chame/leon'], 'billboard-internet': ['adverteyes', 'advert eyes'], 'teapot-418-browser': ['im a teapot', "i'm a teapot"], 'marmot-internet': ['waitamarmot', 'wait a marmot'], 'drone-internet': ['wifly'] };
+    for (const [id, all_] of Object.entries(plain)) for (const q of all_) expect(ids(q)[0], q).toBe(id);
+  });
+  it('finds every entry by its name and by its old one', () => {
+    for (const e of MANUAL_ENTRIES) for (const q of [e.name, e.also]) if (q && !/\b(missing|found)\b/i.test(q)) expect(ids(q), q).toContain(e.id);
+  });
+  it('still takes an article alone for what it is', () => {
+    expect(ids('the').length).toBeGreaterThan(0);
+  });
   it('takes a rarity or kind by its first three letters or its plural, for found things', () => {
     expect(ids('leg')).toContain('teapot-418-browser');
     expect(ids('legendaries')).toContain('teapot-418-browser');

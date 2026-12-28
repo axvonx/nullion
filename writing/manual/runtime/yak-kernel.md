@@ -1,11 +1,14 @@
-# The endless yak
+# Yakwards
 
 id: yak-kernel · tag: WRAPAROUND · kind: critter · rarity: error · status: preliminary
+
+also: endless yak · term: integer overflow
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
 Counts upward as it trots, then takes one step too many and arrives far below zero in the wrong colours.
 
-> In wrapping two's complement arithmetic, adding one to the largest signed integer gives the most negative one.
+> Add one to the largest number a signed integer can hold and it commonly wraps round to the most negative.
+[Integer overflow, Wikipedia](https://en.wikipedia.org/wiki/Integer_overflow)
 
 ## Sightings
 - runtime · cast:yak-kernel

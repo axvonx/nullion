@@ -2,7 +2,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { STACK_ORDER, type LayerId } from '../../core/layers';
 import { castKeyOf, MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '../../game/manual';
-import { manTag } from '../../game/manual-book';
 import { drawers, inOrder, letter, order, type Drawer } from '../../game/manual-file';
 import { DEFAULT_PREFS, prefs } from '../../prefs';
 import { sound } from '../../audio/sound';
@@ -75,7 +74,7 @@ describe('a drawer', () => {
     expect(unfound).toEqual([...unfound].sort(inOrder(manualStore)));
     const cards = t.cards().slice(2);
     expect(new Set(cards.map((c) => c.outerHTML)).size).toBe(1); // all alike
-    for (const e of unfound) for (const secret of [e.id, e.name, manTag(e), ...e.sightings.map((s) => castKeyOf(s) ?? e.id)]) expect(cards[0]!.outerHTML).not.toContain(secret);
+    for (const e of unfound) for (const secret of [e.id, e.name, e.manTag, ...e.sightings.map((s) => castKeyOf(s) ?? e.id)]) expect(cards[0]!.outerHTML).not.toContain(secret);
   });
 
   it('keeps an unfound card where it is: tried, it shakes and slams once, and says only that it is stuck', () => {

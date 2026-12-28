@@ -1,12 +1,11 @@
 # Field Manual style guide
 
 The Field Manual is a cabinet of Unix-style manual pages (docs/field-manual.md). Each entry is one page:
-NAME, HABITAT, BEHAVIOR (critters only), DESCRIPTION, BUGS, SEE ALSO. This guide says how to write those pages.
+name, also called, description, In real life with its link, Takes after, Bugs, See also. This guide says how to write those pages.
 Every number below is a constant in `src/game/manual-style.ts`, and `styleProblems()` enforces the mechanical rules.
 Change a limit in the code and here together.
 
-Status: Daily entries (about 40) are being hand-written. The current `MANUAL_ENTRIES` are placeholders. They are
-useful only as examples of what to avoid, and they all fail the checker today.
+Status (2026-12-28): 70 pages follow the naming rules of §3 (`design/critter-names/batch-1.json`); the others keep their words until their turn.
 
 ## 1. Voice
 
@@ -22,43 +21,63 @@ useful only as examples of what to avoid, and they all fail the checker today.
 
 | Section | Field | Job | Limit (constant) |
 |---|---|---|---|
-| NAME | `name` | The display name, the thing's proper handle | ≤ 40 characters (`NAME_MAX`), ≤ 4 words (`NAME_MAX_WORDS`) |
-| NAME line | `tag — Name` as printed, e.g. `lock-ness — Lock Ness` | What the manual shows | within the tag and name limits (no separate limit) |
-| (man tag) | `manTag` | The tag in the page header | base ≤ 14 characters (`TAG_BASE_MAX`) |
-| HABITAT | from `sightings` | Drawn by the manual, not written | none |
-| BEHAVIOR | from the layer module's `critters.motions` | Drawn by the manual, critters only | none |
-| DESCRIPTION, part 1 | `blurb` | What the thing is and does, in the world | exactly 1 sentence, ≤ 140 characters (`BLURB_MAX`) |
-| DESCRIPTION, part 2 | `note` | The real computing fact | exactly 1 sentence, ≤ 160 characters (`NOTE_MAX`) |
-| BUGS | `bugs` | One dry line | exactly 1 sentence, ≤ 110 characters (`BUGS_MAX`); optional (§8) |
-| SEE ALSO | `seeAlso` | Other entries to read next | 0–3 existing ids (`SEE_ALSO_MAX`), never itself, no repeats |
-| Plate detail | `sightings[].detailNote` | One line per appearance (hover) | ≤ 90 characters (`DETAIL_NOTE_MAX`), one line |
+| Name | `name` | What it is called (§3) | ≤ 16 characters (`NEW_NAME_MAX`), ≤ 2 words (`NEW_NAME_MAX_WORDS`) |
+| Also called | `also` | What it was called before; optional | one line |
+| The corner | `term` | The real term of computing; optional | one line |
+| Description | `blurb` | What the thing is and does, in the world | exactly 1 sentence, ≤ 140 characters (`BLURB_MAX`) |
+| In real life | `note` | The real computing fact | exactly 1 sentence, ≤ 160 characters (`NOTE_MAX`) |
+| (its link) | `link` | One page on the real thing (§3) | https, checked by hand |
+| Takes after | `takes` | What it was borrowed from, with a page on that; optional (§3) | one line, https |
+| Bugs | `bugs` | One dry line | exactly 1 sentence, ≤ 110 characters (`BUGS_MAX`); optional (§8) |
+| See also | `seeAlso` | Other entries to read next, shown by name | 0–3 existing ids (`SEE_ALSO_MAX`), never itself, no repeats |
+| (not shown) | `sightings[].detailNote` | How it looks in one layer; off the page since 2026-12-28, write no new ones | ≤ 90 characters (`DETAIL_NOTE_MAX`), one line |
 
 - **Every sentence ends with a full stop.** Do not use abbreviations with stops ("e.g.", "i.e.", "etc."). They break
   the sentence count. Write "for example" and "and so on".
-- **DESCRIPTION is `blurb` then `note`**, so it is at most two sentences.
 - **BUGS is one sentence on one line.** No line breaks anywhere in any field.
 - **Rarity never appears in prose.** No percentages and no tier words (common, uncommon, rare, mythic). The manual
   shows the measured share itself. Do not write "rare" to hint at it.
 - **Reach is not rarity.** Do not write about how deep a thing is found as a chance. Say where it lives.
 
-## 3. Names and tags
+## 3. Names
 
-- **`id`** is a lowercase hyphenated slug, ≤ 40 characters, unique across the registry: `crit-songbird`.
-- **`name`** is the display name, ≤ 4 words, and it must read well as the first line of the page.
-  - Use a leading article ("The Hourglass") only; articles after the first word are refused.
-  - No filler words: thing, things, stuff, some, very, really, just, always, never, kind, sort, ones, one.
-    Every word of the NAME becomes a row in the permuted index, so a filler word is a useless row.
-  - No dash clause. The NAME line is `tag — Name`; do not put a description after the name.
-  - Names are unique, ignoring case.
-  - Puns are a judgement call (see open questions). A pun must still satisfy the rules above.
-- **`manTag`** is the man-page tag, `BASE`, where BASE is UPPERCASE words joined by hyphens, ≤ 14 characters, unique
-  across the registry: `LOCK-NESS`, `GC-BLOB`.
-  - Write the base only. The manual adds the chapter number from the entry's home layer (its shallowest Daily
-    sighting). A suffix is accepted only when it equals that chapter number, for example `SONGBIRD(1)`.
-  - Never a ring number. `(−2)` is refused: the chapter is 1–10, and rings are not chapters.
-  - Endless-only entries carry no suffix at all.
-- **The permuted index reads the name.** Pick names where the important word is also the most useful key
-  ("Lock Ness", "Heap Hopper"). Each word of the name is a row; a row must be worth finding.
+The naming rules of 2026-12-28 (owner: today's names were "often verbose and immemorable"). Stop at the first that fits:
+
+1. **It already has a name from folklore or history:** keep it, bare. Leshy, Cerberus, Kitsune.
+2. **The real term is already a picture:** use it. Hot Potato, Thundering Herd, Heisenbug.
+3. **Blend what is seen with what it does,** if that works said aloud. Advert-eyes, Hangsnail, Haltingale.
+4. **Else a given name, or two short plain words.** Marco, Near Miss.
+
+Then, for every name:
+
+- **One or two words, at most 16 characters** (`NEW_NAME_MAX`, `NEW_NAME_MAX_WORDS`), about five syllables. Only a real term or the
+  owner's own pick may run longer; those are listed with their reason in `LONG_NAMES`.
+- **No leading "The".**
+- **A hyphen only where the joke would be missed without it.** Advert-eyes, but Mergehog.
+- **An acronym hidden in a name keeps its capitals,** so that it is obvious (owner). NATasha, JITtermoth.
+- **An Error's name may be broken.** Chame/leon.
+- **No two names in the catalog share an animal or an opening word.**
+- **A prop follows the same rules, but takes a thing's name, not a person's.**
+- Names are unique, ignoring case, with no filler words (`NAME_FILLER`) and no dash clause.
+
+What goes with a name:
+
+- **`also`** is what it was called before, without "The". The page says "also called …" under the name, and search finds it. Leave it out
+  where the name is as good as unchanged.
+- **`term`** is the real term of computing, for the page's corner: "NAT", "OOM killer". Leave it out where the name is the term, or there is none.
+- **`id`** is a lowercase hyphenated slug, at most 40 characters, unique. Saves are keyed by it: a new name never changes it.
+- **`manTag`** stays in the files (`tag: BASE`, uppercase words joined by hyphens, at most 14 characters, unique) but is no longer shown,
+  only searched. A suffix is accepted only when it equals the home chapter's number.
+
+Pages from before the rules, which have none of the new fields, keep their names (at most 40 characters and four words) until they are renamed.
+
+### Links and "Takes after"
+
+- **The link under the note** is one page on the real thing, read before it is put in. A web search only where no good page exists. Its label
+  is the page's title and whose it is: "NaN, Wikipedia".
+- **"Takes after"** says what the thing was borrowed from, in folklore, a book, a game or nature, in one sentence, with a page on that. Only where there
+  is a real source; most pages have none.
+- Links are https. `npm run manual:links` asks each whether it still answers; it needs the network, so it is not in `npm test`.
 
 ## 4. The real-computing ground
 
@@ -78,9 +97,8 @@ useful only as examples of what to avoid, and they all fail the checker today.
   fun, wow, magical. Also "unlock", "discover", "collect", "don't miss".
 - **Exclamation marks and emoji.** Neither, anywhere.
 - **Second person.** No "you", "your", "yours", "yourself". The reader is not in the page.
-- **Restating the name.** The blurb must not open by re-saying the name ("A sky sprite glides..."). The note may
+- **Restating the name.** The blurb must not re-say the name ("A sky sprite glides..."). The note may
   name the concept it stands for ("a watchdog timer"), because that is the fact.
-- **Puns in NAME.** Not mechanically checkable. The reviewer should check each name against the page's voice.
 - **Filler and articles** in NAME (see section 3).
 - **Rarity words or percentages** in any prose field.
 - **Stacked clauses.** One sentence, one idea. If a blurb needs a semicolon and a dash, cut one.
@@ -89,7 +107,7 @@ useful only as examples of what to avoid, and they all fail the checker today.
 
 ## 6. Worked examples
 
-These rewrite current placeholder entries. Each "before" fails the checker for the reason shown.
+These rewrite placeholder entries, under the names they had in 2026-11. Each "before" fails the checker for the reason shown.
 
 **Heap Hopper** (`crit-helper`), a critter.
 
@@ -122,22 +140,22 @@ These rewrite current placeholder entries. Each "before" fails the checker for t
 
 ## 7. What the checker covers and what a reviewer covers
 
-The checker (`styleProblems`) catches: id, name and tag shape, uniqueness and lengths; filler
-and articles in NAME; one-sentence fields and their full stops; abbreviations with stops; emoji, exclamation marks,
+The checker (`styleProblems`) catches: id, name and tag shape, uniqueness and lengths; filler and articles in names; for a page with any of the
+new fields, the shorter name, no leading "The", and https links; one-sentence fields and their full stops; abbreviations with stops; emoji, exclamation marks,
 second person, marketing words, rarity words and percentages; a blurb that restates the name;
 SEE ALSO references; sighting order, layer names and the critter, anomaly and prop field rules.
 
 The checker cannot catch: whether a note's fact is true; whether a blurb is dry enough; whether a BUGS line is
-funny; whether a name is a pun; whether a critter's behaviour matches its species. A reviewer does those, and the
+funny; whether a name works said aloud, or shares an animal or an opening word with another; whether a link's page says what the note says. A reviewer does those, and the
 entry is not done until one has read the fact against a source.
 
 ## 8. Decisions (owner, 2026-11-27)
 
 1. **BUGS is optional.** Write one when there's a good line; never pad (`BUGS_REQUIRED = false`).
-2. **The NAME line prints `tag — Name`**, no internal id, and the permuted index rotates the display name only.
-3. **Rumours are hand-written**, one per entry: the `rumour` field, one line of at most `RUMOUR_MAX` characters,
-   pencil register (lowercase is fine), no "!". Nothing is generated; an entry without one shows a bare blank page.
+2. ~~The NAME line prints `tag — Name`.~~ The tag is no longer shown (owner, 2026-12-28).
+3. **No new rumours** (owner, 2026-12-28). The ones there are stay until the flat cabinet goes (`pins/remove-2d.md`): one line of at most
+   `RUMOUR_MAX` characters, no "!". An entry without one shows a bare blank page there.
 4. **No source field.** A checkable fact needs no citation unless it's very specific: "the first computer bug was a
    moth" is fine unsourced; an exact cycle count or a CVE number should name where it comes from in the note itself.
 5. **DESCRIPTION stays two fields**: `blurb` (in-world) and `note` (the fact).
-6. Still open: whether to ban a leading "The" in names, and whether pun names need a second reviewer.
+6. **Names (owner, 2026-12-28):** no leading "The", and a pun is welcome where it works said aloud (§3).

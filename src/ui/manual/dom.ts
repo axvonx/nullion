@@ -18,6 +18,16 @@ export function button(className: string, onClick: () => void, ...body: Body): H
   return b;
 }
 
+/** A link to a page outside the game, in a tab of its own. */
+export function outside(className: string, label: string, url: string, ...body: Body): HTMLAnchorElement {
+  const a = make('a', className, ...body);
+  a.href = url;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  a.setAttribute('aria-label', `${label} (opens a new tab)`);
+  return a;
+}
+
 /** Enter by itself, and not one that is held down or that ends a word being composed. */
 export function isPlainEnter(e: KeyboardEvent): boolean {
   return e.key === 'Enter' && !e.repeat && !e.isComposing && !e.altKey && !e.ctrlKey && !e.metaKey;

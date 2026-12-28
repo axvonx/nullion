@@ -17,8 +17,19 @@ const words = (s: string): string[] =>
     .split(/[^\p{L}\p{N}]+/u)
     .filter(Boolean);
 
+/** A name's words, and each of them run together where a sign parts it: Chame/leon is "chame", "leon" and "chameleon". */
+const spoken = (s: string): string[] => [...new Set([...words(s), ...joined(s)])];
+const joined = (s: string): string[] => s.split(/\s+/).map((w) => words(w).join('')).filter(Boolean);
+
+/** Left out of what must match when more is asked: a drawer once was "The billboard with eyes". */
+const ARTICLES = new Set(['a', 'an', 'the']);
+
 interface Indexed {
   name: string[];
+  /** The name in one line, each way it may be typed. */
+  whole: string[];
+  /** The name it had before, and its real term. */
+  other: string[];
   tag: string[];
   text: string[];
   /** Rarity and kind, one and many. */
@@ -35,7 +46,9 @@ function indexed(e: ManualEntry): Indexed {
   if (!x) {
     const home = homeLayer(e);
     x = {
-      name: words(e.name),
+      name: spoken(e.name),
+      whole: [words(e.name).join(' '), joined(e.name).join(' ')],
+      other: spoken(`${e.also ?? ''} ${e.term ?? ''}`),
       tag: words(e.manTag.replace(/\(.*\)$/, '') || e.id),
       text: words(`${e.blurb} ${e.note} ${e.bugs ?? ''}`),
       sort: [e.rarity, e.kind].flatMap((w) => [w, plural(w)]),
@@ -89,13 +102,15 @@ function score(e: ManualEntry, term: string, s: Seen, typos: boolean): number {
   if (found) {
     if (x.name.includes(term)) up(80);
     else if (starts(x.name)) up(60);
+    if (x.other.includes(term)) up(55);
+    else if (starts(x.other)) up(52);
     if (starts(x.tag)) up(50);
     if (term.length > 2 && starts(x.sort)) up(45);
     if (term.length > 2 && x.name.some((w) => w.includes(term))) up(25);
     if (term.length > 2 && starts(x.text)) up(10);
   }
   if (!best && typos && term.length > 3) {
-    const forgiving = [...(found ? [...x.name, ...x.tag, ...x.sort] : []), ...layers.flatMap((l) => l.name)];
+    const forgiving = [...(found ? [...x.name, ...x.other, ...x.tag, ...x.sort] : []), ...layers.flatMap((l) => l.name)];
     if (forgiving.some((w) => near(w, term))) up(18);
   }
   return best;
@@ -110,17 +125,17 @@ export function search(q: string, s: Seen, entries: readonly ManualEntry[] = MAN
   );
   const usual = inOrder(s);
   if (!terms.length) return from.sort(usual);
-  const whole = terms.join(' ');
+  const whole = terms.join(' '), telling = terms.filter((t) => !ARTICLES.has(t)), must = telling.length ? telling : terms;
   const rank = (typos: boolean) =>
     from.flatMap((e) => {
       let sum = 0;
-      for (const t of terms) {
+      for (const t of must) {
         const v = score(e, t, s, typos);
         if (!v) return [];
         sum += v;
       }
       // Found before unfound at the same score, and a name starting with the whole query well ahead.
-      if (s.isFound(e.id)) sum += indexed(e).name.join(' ').startsWith(whole) ? 30.5 : 0.5;
+      if (s.isFound(e.id)) sum += indexed(e).whole.some((n) => n.startsWith(whole)) ? 30.5 : 0.5;
       return [{ e, sum }];
     });
   let hits = rank(false);

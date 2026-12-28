@@ -4,6 +4,8 @@ import { ManualFormatError, formatManualEntry, manualPath, parseManualFile, type
 const FULL: ManualEntry = {
   id: 'lock-ness',
   name: 'Lock Ness',
+  also: 'Old Padlock',
+  term: 'mutual exclusion',
   manTag: 'LOCK-NESS(−2)',
   kind: 'prop',
   rarity: 'uncommon',
@@ -11,6 +13,8 @@ const FULL: ManualEntry = {
   page: 3,
   blurb: 'Keeps resurfacing deeper and deeper in the machine.',
   note: 'From file locks to hardware-sealed SMRAM, computing is locks all the way down.',
+  link: { label: 'Lock (computer science), Wikipedia', url: 'https://en.wikipedia.org/wiki/Lock_(computer_science)' },
+  takes: { text: 'The Loch Ness Monster.', url: 'https://en.wikipedia.org/wiki/Loch_Ness_Monster' },
   sightings: [
     { layer: 'kernel', entityId: 'kr-mutex', detailNote: 'Iron mutex · guarding a shared structure.' },
     { layer: 'ring-3', entityId: 'r3-ringosc' },
@@ -50,6 +54,7 @@ describe('parseManualFile', () => {
       rumour: undefined,
       seeAlso: undefined,
     };
+    for (const k of ['also', 'term', 'link', 'takes'] as const) delete e[k]; // an entry without any of them
     delete e.page;
     delete e.bugs;
     delete e.rumour;
@@ -79,10 +84,21 @@ describe('parseManualFile', () => {
     expectError(TEXT.replace('## Sightings\n- kernel · kr-mutex · Iron mutex · guarding a shared structure.\n- ring-3 · r3-ringosc\n', '## Sightings\n'), /needs at least one/);
     expectError(TEXT.replace('## Bugs', '## Rumour'), /out of order|repeated/);
     expectError(TEXT.replace('## See also\n- small-ben', '## See also'), /needs at least one/);
-    expectError(TEXT + '\n## Extras\nx\n', /expected one of ## Bugs/);
+    expectError(TEXT + '\n## Extras\nx\n', /expected one of ## Takes after, ## Bugs/);
     expectError(TEXT.replace('in the machine.', 'in the machine. '), /trailing spaces/);
     expectError(TEXT.replace('> From file', 'From file'), /expected the note/);
     expectError(TEXT.replace('\n\n> From', '\n> From'), /expected a blank line/);
+  });
+
+  it('reads each of the names, the link and Takes after on its own, and refuses a wrong one with its line', () => {
+    const { also: _a, link: _l, ...some } = FULL, bare: ManualEntry = { ...some, takes: { text: 'A lake.' } };
+    expect(parseManualFile(PATH, formatManualEntry(bare))).toEqual(bare);
+    expectError(TEXT.replace('also: Old Padlock · term: mutual exclusion', 'term: mutual exclusion · also: Old Padlock'), /:5: .*in that order/);
+    expectError(TEXT.replace('term: mutual', 'word: mutual'), /:5: "word: mutual exclusion" must be/);
+    expectError(TEXT.replace('(https://en.wikipedia.org/wiki/Lock_', '(http://en.wikipedia.org/wiki/Lock_'), /:10: "http:.*must be an https/);
+    expectError(TEXT.replace('[Lock (computer science), Wikipedia]', 'Lock '), /:10: under the note goes a link/);
+    expectError(TEXT.replace('<https://en.wikipedia.org/wiki/Loch_Ness_Monster>', 'https://en.wikipedia.org/wiki/Loch_Ness_Monster'), /:18: under the text of ## Takes after/);
+    expectError(TEXT.replace('<https://en.wikipedia.org/wiki/Loch_Ness_Monster>', '<loch>'), /:18: "loch" is not an address/);
   });
 
   it('checks the path against the content', () => {

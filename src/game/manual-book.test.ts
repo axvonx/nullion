@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { LAYERS, STACK_ORDER } from '../core/layers';
 import { MANUAL_ENTRIES, entryForCast, isInRooms } from './manual';
-import { chapterNo, homeLayer, isListed, manTag } from './manual-book';
+import { chapterNo, homeLayer, isListed } from './manual-book';
 import { drawers } from './manual-file';
 import { ROOM_CAST } from './manual-registry';
 
@@ -21,9 +21,7 @@ describe('Field Manual chapters', () => {
     }
     // Lock Ness: home in the Kernel, whatever drawer it is taken from. The turnstile is only in Browser.
     expect(homeLayer(entry('lock-ness'))).toBe('kernel');
-    expect(manTag(entry('lock-ness'))).toBe('LOCK-NESS');
     expect(homeLayer(entry('br-cors-turnstile'))).toBe('browser');
-    expect(manTag(entry('br-cors-turnstile'))).not.toMatch(/\(/);
     // Small Ben is also in the Kthread Kabin (True Endless), which has no drawer.
     expect(homeLayer(entry('small-ben'))).toBe('application');
   });

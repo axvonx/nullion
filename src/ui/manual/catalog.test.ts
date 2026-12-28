@@ -226,6 +226,63 @@ describe('the buttons on a phone', () => {
   });
 });
 
+describe('the page', () => {
+  const entry = (id: string) => MANUAL_ENTRIES.find((e) => e.id === id)!, titles = () => wall().page!.sections.map((s) => s.title);
+  const show = async (id: string) => {
+    const e = entry(id);
+    manualStore.log(id, homes(e)[0]!);
+    await opened(id);
+    return e;
+  };
+
+  it('has the old name, the term in the corner, and the sections in order', async () => {
+    const e = await show('possum-internet');
+    expect(wall().page).toMatchObject({ name: 'NATasha', also: text('cabinet.page.also', { name: e.also! }), corner: 'NAT', lead: [e.blurb] });
+    made[0]!.close();
+    await show('ant-libraries');
+    expect(titles().slice(0, 3)).toEqual([text('cabinet.page.note'), text('cabinet.page.takes'), text('cabinet.page.bugs')]);
+  });
+
+  // Owner, 2026-12-28: "Behavior" and "Lives in" are redundant.
+  it('has neither Behavior nor Lives in nor the note of a sighting, for a species of several layers', async () => {
+    const e = MANUAL_ENTRIES.find((x) => homes(x).length > 1 && x.sightings[0]!.critterLayer && x.sightings[0]!.detailNote)!;
+    await show(e.id);
+    expect(wall().page!.lead).toEqual([e.blurb]);
+    const usual = [text('cabinet.page.note'), text('cabinet.page.takes'), text('cabinet.page.bugs'), text('cabinet.page.see-also')];
+    expect(titles().filter((t) => !usual.includes(t))).toEqual([]);
+    expect(q('.ct-page')!.textContent).not.toContain(e.sightings[0]!.detailNote);
+  });
+
+  it('shows one that has none of the new fields', async () => {
+    await show('golem-firmware');
+    expect(wall().page).toMatchObject({ also: '', corner: '' });
+    expect(wall().page!.sections.some((s) => s.out)).toBe(false);
+    expect(document.querySelectorAll('.ct-page a')).toHaveLength(0);
+  });
+
+  it('leads out by a link one can press where it is drawn, and by a real one for the keyboard', async () => {
+    const e = await show('billboard-internet'), links = [...document.querySelectorAll<HTMLAnchorElement>('.ct-page a')], went: string[] = [];
+    expect(links.map((a) => a.href)).toEqual([e.link!.url, e.takes!.url]);
+    expect(links.every((a) => a.target === '_blank' && a.rel.includes('noopener'))).toBe(true);
+    for (const a of links) a.addEventListener('click', (c) => (c.preventDefault(), went.push(a.href)));
+    HTMLElement.prototype.setPointerCapture ??= () => undefined;
+    for (const id of wall().page!.sections.flatMap((s) => s.out?.id ?? [])) {
+      aim.at = { at: 'link', id };
+      point('pointerdown', 10, 10);
+      point('pointerup', 10, 10);
+    }
+    expect(went).toEqual([e.link!.url, e.takes!.url]);
+    expect(wall().page!.key).toBe(e.id); // and stays open
+  });
+
+  it('names what it refers to as its drawer does', async () => {
+    const e = MANUAL_ENTRIES.find((x) => x.seeAlso?.length && homes(x).length)!, other = entry(e.seeAlso![0]!);
+    manualStore.log(other.id, other.sightings[0]!.layer);
+    await show(e.id);
+    expect(wall().page!.sections.at(-1)!.links![0]!.label).toBe(other.name);
+  });
+});
+
 const point = (type: string, x: number, y: number, pointerType = 'mouse') => {
   const e = new Event(type, { bubbles: true, cancelable: true });
   Object.assign(e, { pointerId: 1, button: 0, clientX: x, clientY: y, pointerType, isPrimary: true });

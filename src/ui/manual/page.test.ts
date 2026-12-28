@@ -3,9 +3,10 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { sound } from '../../audio/sound';
 import { STACK_ORDER, type LayerId } from '../../core/layers';
 import { castKeyOf, MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '../../game/manual';
-import { isListed, layerName, manTag } from '../../game/manual-book';
+import { isListed, layerName } from '../../game/manual-book';
 import { inOrder } from '../../game/manual-file';
 import { DEFAULT_PREFS, prefs } from '../../prefs';
+import { text } from '../../text';
 import type { LivePlate } from './live';
 import { ManualPage } from './page';
 
@@ -70,19 +71,32 @@ describe('a found page', () => {
     const { p, q, qa } = page();
     log('space-goose-smram', 'kernel');
     p.show(entry('space-goose-smram'));
-    expect(qa('.mn-sec').map((h) => h.textContent)).toEqual(['Name', 'Habitat', 'Description', 'Bugs', 'See also']);
+    expect(qa('.mn-sec').map((h) => h.textContent)).toEqual(['Description', 'In real life', 'Bugs', 'See also']);
+    expect(q('.mn-words .mn-name')!.textContent).toBe(entry('space-goose-smram').name);
+    expect(qa('.mn-also, .mn-out')).toEqual([]); // named before there were any
     expect(q('.mn-words')!.lastElementChild!.querySelector('.mn-stamp')).not.toBeNull();
     expect(q('.mn-plate')!.lastElementChild).toBe(q('.mn-rarity'));
     expect(q('.mn-rarity')!.textContent).toBe('error0.4%');
     expect(q('.mn-words')!.textContent).toContain(entry('space-goose-smram').blurb);
   });
 
-  it('has behavior for a species, and leaves out what it has not', () => {
+  it('says neither how it behaves nor where it lives, which its figures show', () => {
     const { p, qa } = page();
     log('crit-sentinel', 'firmware');
     p.show(entry('crit-sentinel'));
-    expect(qa('.mn-sec').map((h) => h.textContent)).toEqual(['Name', 'Habitat', 'Behavior', 'Description']);
-    expect(qa('.mn-behav span').length).toBeGreaterThan(0);
+    expect(qa('.mn-sec').map((h) => h.textContent)).toEqual(['Description', 'In real life']);
+  });
+
+  it('has its old name under the new one, its term in the corner, and links out to the real thing and to what it takes after', () => {
+    const { p, q, qa } = page(), e = entry('billboard-internet');
+    log(e.id);
+    p.show(e);
+    expect(qa('.mn-sec').map((h) => h.textContent)).toEqual(['Description', 'In real life', 'Takes after']);
+    expect(q('.mn-also')!.textContent).toBe(text('cabinet.page.also', { name: e.also! }));
+    expect(q('.mn-head')!.textContent).toContain(e.term);
+    const links = qa('.mn-out') as HTMLAnchorElement[];
+    expect(links.map((a) => a.href)).toEqual([e.link!.url, e.takes!.url]);
+    expect(links.every((a) => a.target === '_blank' && a.rel.includes('noopener'))).toBe(true);
   });
 
   describe('under See also', () => {
@@ -100,7 +114,7 @@ describe('a found page', () => {
       log('space-goose-smram', 'kernel');
       log('lock-ness', 'kernel');
       const { links, goes } = shown(referring('kr-oops', 'space-goose-smram', 'lock-ness'));
-      expect(links.map((a) => a.textContent)).toEqual([manTag(entry('space-goose-smram')), manTag(entry('lock-ness')), 'Not found yet']);
+      expect(links.map((a) => a.textContent)).toEqual([entry('space-goose-smram').name, entry('lock-ness').name, 'Not found yet']);
       expect(goes()).toEqual(['space-goose-smram', 'lock-ness', 'kr-oops']);
     });
 
@@ -227,33 +241,6 @@ describe('layers not reached', () => {
       expect(f.disabled).toBe(true);
       expect(f.outerHTML).not.toMatch(/ring-|smram|uarch/i);
     }
-  });
-
-  it('are sealed in the strip of 34, where nothing says that it lives there', () => {
-    const { qa, q } = sealedPage();
-    const cells = qa('.mn-hab-cell'), at = (l: LayerId) => cells[STACK_ORDER.indexOf(l)]!;
-    expect(cells).toHaveLength(34);
-    cells.forEach((c, i) => expect(c.classList.contains('is-sealed'), STACK_ORDER[i]).toBe(!manualStore.hasReached(STACK_ORDER[i]!)));
-    expect(at('smram').outerHTML).toBe(at('rtl').outerHTML); // it lives in the first and not in the second
-    expect(at('kernel').className).toContain('is-shown');
-    expect(at('kernel-mm').className).toContain('is-home');
-    expect(q('.mn-hab')!.getAttribute('role')).toBe('img');
-    expect(q('.mn-hab')!.getAttribute('aria-label')).toBe(`Lives in ${layerName('kernel')}, ${layerName('kernel-mm')}, and 4 sealed layers`);
-  });
-
-  it('are told by a mouse to be sealed, and the others by name', () => {
-    const { qa, q } = sealedPage();
-    const over = (l: LayerId, pointerType = 'mouse') => {
-      const cell = qa('.mn-hab-cell')[STACK_ORDER.indexOf(l)]!;
-      cell.dispatchEvent(new PointerEvent('pointerenter', { pointerType }));
-      const said = q('.mn-pop')!.hidden ? null : q('.mn-pop')!.textContent;
-      cell.dispatchEvent(new PointerEvent('pointerleave', { pointerType }));
-      return said;
-    };
-    expect(over('kernel')).toContain(layerName('kernel'));
-    expect(over('smram')).toBe('Sealed');
-    expect(over('kernel', 'touch')).toBeNull();
-    expect(q('.mn-pop')!.hidden).toBe(true);
   });
 
   it('is not sealed where an old save has it found', () => {

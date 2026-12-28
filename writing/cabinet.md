@@ -25,7 +25,7 @@ status: draft
 Back to the drawer
 
 ## cabinet.page.head
-where: the running head of both leaves of a page in the Card Catalog, beside the man tag
+where: the running head of both leaves of a page in the Card Catalog, beside the computing term it stands for
 when: a page is open
 status: draft
 
@@ -40,32 +40,27 @@ status: draft
 {name} as observed in {layer}.
 
 ## cabinet.page.sealed
-where: a page in the Card Catalog: a figure, a cell of the habitat strip under the mouse, or the picture's place
+where: a page in the Card Catalog: a figure or the picture's place
 when: it stands for a layer the player has not reached yet
 status: draft
 
 Sealed
 
-## cabinet.page.name
-where: a page in the Card Catalog, section heading
-when: viewing the page of something logged
+## cabinet.page.also
+where: a page in the Card Catalog, under the name
+when: viewing the page of something logged that was called something else before
+vars: {name}
 status: draft
 
-Name
+also called {name}
 
-## cabinet.page.habitat
-where: a page in the Card Catalog, section heading over the strip of layers
-when: viewing the page of something logged
+## cabinet.page.takes
+where: a page in the Card Catalog, section heading over what it was borrowed from: folklore, a book, a real animal
+when: viewing the page of something logged that was modelled on something
+max: 24
 status: draft
 
-Habitat
-
-## cabinet.page.behavior
-where: a page in the Card Catalog, section heading
-when: viewing the page of a layer's own species
-status: draft
-
-Behavior
+Takes after
 
 ## cabinet.page.description
 where: a page in the Card Catalog, section heading
@@ -94,29 +89,6 @@ when: the page refers to something not logged yet that lives in a layer the play
 status: draft
 
 Not found yet
-
-## cabinet.page.lives-in
-where: the strip of layers on a page in the Card Catalog, read out by a screen reader
-when: viewing the page of something logged; {layers} is a list such as "Kernel, Drivers, and 3 sealed layers"
-vars: {layers}
-status: draft
-
-Lives in {layers}
-
-## cabinet.page.sealed-layer
-where: the end of the list in cabinet.page.lives-in
-when: it also lives in one layer the player has not reached yet
-status: draft
-
-1 sealed layer
-
-## cabinet.page.sealed-layers
-where: the end of the list in cabinet.page.lives-in
-when: it also lives in several layers the player has not reached yet
-vars: {count}
-status: draft
-
-{count} sealed layers
 
 ## cabinet.page.blank
 where: a page in the Card Catalog, in place of its words
@@ -687,31 +659,15 @@ status: draft
 Push it back
 
 ## cabinet.page.note
-where: the page in an open drawer of the Card Catalog, section heading
+where: a page in the Card Catalog, section heading over the real thing it stands for
 when: the page of something logged
 max: 24
 status: draft
 
 In real life
 
-## cabinet.page.layers
-where: the page in an open drawer of the Card Catalog, section heading
-when: it lives in several layers, and was not met in all of them
-max: 24
-status: draft
-
-Lives in
-
-## cabinet.page.to-meet
-where: the page in an open drawer of the Card Catalog, under Lives in
-when: it lives in several layers, and was not met in all of them
-vars: {count}, {left}
-status: draft
-
-{count} layers, {left} still to meet it in
-
 ## cabinet.guide.tag
-where: the first drawer of the wall in the Card Catalog, beside the name of its page
+where: the first drawer of the wall in the Card Catalog, in the corner of its page
 when: it is open
 max: 20
 status: draft

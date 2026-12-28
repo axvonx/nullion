@@ -1,11 +1,12 @@
-# Two generals
+# Two Generals
 
 id: two-generals-internet · tag: TWO-GENERALS · kind: critter · rarity: epic · status: preliminary
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Two commanders send messengers through the fog, and neither can ever be sure the other has agreed to attack.
+Send messengers through the fog, and neither can ever be sure the other has agreed to attack.
 
-> Over a link that can lose messages, no protocol can make two parties certain that they have agreed.
+> Over a link that can lose messages, no exchange can make both sides certain they agree, and this has been proved.
+[Two Generals’ Problem, Wikipedia](https://en.wikipedia.org/wiki/Two_Generals%27_Problem)
 
 ## Sightings
 - internet · cast:two-generals-internet

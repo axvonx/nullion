@@ -8,10 +8,9 @@ import { STACK_ORDER, type LayerId } from '../../core/layers';
 import { catalog, homes, HOWS, WHICHES, type How, type Section, type Seeing, type Slot, type Which } from '../../game/catalog-file';
 import { Drum } from '../../game/drum';
 import { castKeyOf, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
-import { layerName, manTag } from '../../game/manual-book';
+import { layerName } from '../../game/manual-book';
 import { inOrder, unread, visible } from '../../game/manual-file';
 import { rarityShare } from '../../game/rarity';
-import { LAYER_ART } from '../../layers';
 import { reducedMotion } from '../../looks';
 import type { Figure, Front, Tab } from '../../render/catalog/front';
 import type { Page } from '../../render/catalog/opened';
@@ -23,7 +22,7 @@ import { hasModel } from '../../render/models/files';
 import { text } from '../../text';
 import { manualIconSvg } from '../manual-icon';
 import { Bar, BAR } from './bar';
-import { button, isSecondFinger, make } from './dom';
+import { button, isSecondFinger, make, outside } from './dom';
 import { readPlace, writePlace } from './place';
 import { castUrl, figureOf, spriteFor } from './plate';
 import { stampDate } from './stamp';
@@ -576,20 +575,26 @@ export class Catalog {
     this.swap(i);
   }
 
+  /** A link was pressed where it is drawn: to an outside page by its unseen twin, which is a real link, or to another creature. */
+  private pressLink(id: string): void {
+    const out = this.page.querySelector<HTMLAnchorElement>(`a[data-id="link:${id}"]`);
+    if (out) out.click();
+    else this.follow(id);
+  }
+
   private written(e: ManualEntry, layer: LayerId, wet: ReadonlySet<LayerId>): Page {
-    const s = sightingIn(e, layer), tabs = tabsOf(e), left = tabs.filter((t) => !t.met).length, first = manualStore.firstSeen(e.id, layer), sections: Page['sections'] = [];
-    sections.push({ title: text('cabinet.page.note'), body: e.note });
+    const first = manualStore.firstSeen(e.id, layer), sections: Page['sections'] = [], { link, takes } = e;
+    sections.push({ title: text('cabinet.page.note'), body: e.note, ...(link ? { out: { id: 'out:link', ...link } } : {}) });
+    if (takes) sections.push({ title: text('cabinet.page.takes'), ...(takes.url === undefined ? { body: takes.text } : { body: '', out: { id: 'out:takes', label: takes.text, url: takes.url } }) });
     if (e.bugs) sections.push({ title: text('cabinet.page.bugs'), body: e.bugs });
-    if (s.critterLayer) sections.push({ title: text('cabinet.page.behavior'), body: LAYER_ART[s.critterLayer].critters.motions.join(', ') });
-    if (left && tabs.length > 1) sections.push({ title: text('cabinet.page.layers'), body: text('cabinet.page.to-meet', { count: tabs.length, left }) });
     const links = linksOf(e);
     if (links.length) sections.push({ title: text('cabinet.page.see-also'), body: '', links });
     return {
-      key: e.id, name: e.name, tag: manTag(e), place: layerName(layer), rarity: e.rarity,
+      key: e.id, name: e.name, also: e.also === undefined ? '' : text('cabinet.page.also', { name: e.also }), corner: e.term ?? '', rarity: e.rarity,
       rate: rarityShare(e.rarity),
-      lead: [e.blurb, ...(s.detailNote ? [s.detailNote] : [])], sections,
+      lead: [e.blurb], sections,
       stamp: first ? { date: first.at === null ? text('cabinet.page.logged').toUpperCase() : stampDate(first.at), during: first.prompt ? text('cabinet.page.found-during', { prompt: first.prompt.toLowerCase() }) : '', wet: wet.has(layer) } : null,
-      tabs, layer, room: roomOf(layer), figure: figured(s),
+      tabs: tabsOf(e), layer, room: roomOf(layer), figure: figured(sightingIn(e, layer)),
     };
   }
 
@@ -605,7 +610,7 @@ export class Catalog {
     page.hidden = !this.shown;
     if (!this.shown || !p || wall.opened.changing) return;
     const had = page.contains(document.activeElement) ? (document.activeElement as HTMLElement).dataset.id : undefined;
-    const spot = (b: HTMLButtonElement, id: string, at: [number, number] | null) => {
+    const spot = <T extends HTMLElement>(b: T, id: string, at: [number, number] | null) => {
       b.dataset.id = id;
       if (at) Object.assign(b.style, { left: `${at[0]}px`, top: `${at[1]}px` });
       return b;
@@ -620,8 +625,10 @@ export class Catalog {
     page.replaceChildren(
       go('back', text('cabinet.page.shut'), () => this.pushBack()), go('prev', text('cabinet.card.previous'), () => this.leaf(-1)), go('next', text('cabinet.card.next'), () => this.leaf(1)),
       ...(p.tabs.length > 1 ? p.tabs.map(tab) : []),
-      make('h3', '', p.name), make('p', '', [p.place, p.tag, p.rarity, p.rate].filter(Boolean).join(', ')), ...p.lead.map((l) => make('p', '', l)),
-      ...p.sections.flatMap((s) => [...(s.title ? [make('h4', '', s.title)] : []), ...(s.body ? [make('p', '', s.body)] : []), ...(s.links ?? []).map((l) => spot(button('ct-spot', () => this.follow(l.id), l.label), `link:${l.id}`, full ? wall.linkAt(l.id) : null))]),
+      make('h3', '', p.name), ...(p.also ? [make('p', '', p.also)] : []),
+      // the layer too, which is seen by its room
+      make('p', '', [p.corner, this.shown.entry ? layerName(p.layer) : '', p.rarity, p.rate].filter(Boolean).join(', ')), ...p.lead.map((l) => make('p', '', l)),
+      ...p.sections.flatMap((s) => [...(s.title ? [make('h4', '', s.title)] : []), ...(s.body ? [make('p', '', s.body)] : []), ...(s.out ? [spot(outside('ct-spot', s.out.label, s.out.url, s.out.label), `link:${s.out.id}`, full ? wall.linkAt(s.out.id) : null)] : []), ...(s.links ?? []).map((l) => spot(button('ct-spot', () => this.follow(l.id), l.label), `link:${l.id}`, full ? wall.linkAt(l.id) : null))]),
       ...(p.stamp ? [make('p', '', [p.stamp.date, p.stamp.during].filter(Boolean).join(', '))] : []),
     );
     if (had) [...page.querySelectorAll<HTMLElement>('[data-id]')].find((b) => b.dataset.id === had)?.focus({ preventScroll: true });
@@ -869,7 +876,7 @@ export class Catalog {
       if (hit.go === 'back') this.pushBack();
       else this.leaf(hit.go === 'next' ? 1 : -1);
     } else if (hit.at === 'tab') this.toTab(hit.tab);
-    else if (hit.at === 'link') this.follow(hit.id);
+    else if (hit.at === 'link') this.pressLink(hit.id);
     else if (hit.at === 'away') this.pushBack();
     else if (hit.at === 'turn') this.flip();
     else if (hit.at === 'latch') this.show(hit.to === null ? next(WHICHES, this.which) : WHICHES[hit.to]!);
@@ -937,19 +944,19 @@ const guide = (): Openable => ({ kind: 'guide', id: GUIDE, key: GUIDE, name: tex
 function guidePage(key: string): Page {
   const layer = STACK_ORDER[0]!;
   return {
-    key, name: text('cabinet.intro.name'), tag: text('cabinet.intro.tag'), place: text('cabinet.guide.tag'), rarity: null, rate: '', lead: [text('cabinet.intro.description')],
+    key, name: text('cabinet.intro.name'), also: '', corner: text('cabinet.guide.tag'), rarity: null, rate: '', lead: [text('cabinet.intro.description')],
     sections: [{ title: '', body: text('cabinet.intro.logging') }, { title: '', body: text('cabinet.intro.rarity') }], stamp: null, tabs: [], layer, room: roomOf(layer),
     figure: { id: GUIDE, model: null, still: drawnIcon },
   };
 }
 
 /**
- * The pages it refers to: what is found by its tag, in the order written. Of the rest, those with a drawer somewhere, all alike and in the
+ * The pages it refers to: what is found by its name, in the order written. Of the rest, those with a drawer somewhere, all alike and in the
  * order of the drawers, so that nothing tells which they are.
  */
 function linksOf(e: ManualEntry): { id: string; label: string }[] {
   const all = (e.seeAlso ?? []).map(known), found = all.filter((x) => manualStore.isFound(x.id)), rest = all.filter((x) => !manualStore.isFound(x.id) && visible(x, manualStore)).sort(inOrder(manualStore));
-  return [...found.map((x) => ({ id: x.id, label: manTag(x) })), ...rest.map((x) => ({ id: x.id, label: text('cabinet.page.not-found') }))];
+  return [...found.map((x) => ({ id: x.id, label: x.name })), ...rest.map((x) => ({ id: x.id, label: text('cabinet.page.not-found') }))];
 }
 
 const pictures = new Map<string, Promise<Picture>>();

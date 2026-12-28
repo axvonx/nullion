@@ -6,12 +6,12 @@ import type { ManualEntry, ManualSighting } from './manual';
  *
  * `styleProblems` checks one entry against the rules a computer can check: lengths, character classes, tag shape,
  * sentence counts, forbidden words, and references. It returns human-readable problems; an empty array is clean.
- * Judgement rules (voice, whether a fact is true, whether a NAME is a pun) stay in the guide for a reviewer.
+ * Judgement rules (voice, whether a fact is true, whether a name works said aloud) stay in the guide for a reviewer.
  *
  * Pure and DOM-free. The numeric limits are exported so the guide and the code name the same numbers.
  *
  * Drafts (`status: draft`, written by scripts/manual-from-desk.py) are exempt from the rules that need hand-written
- * prose, and only from those: the rumour, the name wording limits, blurb and note shape and length, the blurb
+ * prose, and only from those: the name wording limits, blurb and note shape and length, the blurb
  * restating the name, and detail note length. Everything else (identity, tag, kind, sightings, references, hygiene
  * such as "you", "!", emoji, rarity words) applies to them as to approved entries. `preliminary` pages ship, so they
  * get no exemption.
@@ -20,14 +20,22 @@ import type { ManualEntry, ManualSighting } from './manual';
 export const ID_MAX = 40;
 export const NAME_MAX = 40;
 export const NAME_MAX_WORDS = 4;
+/** For a page written by the naming rules of 2026-12-28 (`isRenamed`). */
+export const NEW_NAME_MAX = 16;
+export const NEW_NAME_MAX_WORDS = 2;
+/** The only names that may be longer, or have an article in them, and why. */
+export const LONG_NAMES: Readonly<Record<string, string>> = {
+  'teapot-418-browser': 'what the status code itself says',
+  'slime-mould-internet': "the owner's pick, 2026-12-28",
+};
 export const TAG_BASE_MAX = 14;
 export const BLURB_MAX = 140;
 export const NOTE_MAX = 160;
 export const BUGS_MAX = 110;
 export const BUGS_REQUIRED = false; // decided 2026-11-27: BUGS is optional
-/** The locked page's pencilled rumour: hand-written (decided 2026-11-27), one line. */
+/** The flat cabinet's locked page has a pencilled rumour, one line, where there is one. */
 export const RUMOUR_MAX = 80;
-export const RUMOUR_REQUIRED = true;
+export const RUMOUR_REQUIRED = false; // owner, 2026-12-28: no new ones are written
 export const SEE_ALSO_MAX = 3;
 export const DETAIL_NOTE_MAX = 90;
 
@@ -71,12 +79,17 @@ function sentenceCount(text: string): number {
   return text.trim().split(/(?<=[.?])\s+/).filter(Boolean).length;
 }
 
-/** Hygiene every authored string must pass: spacing, control characters, and a few banned characters and words. */
-function textProblems(label: string, text: string): string[] {
+function spacingProblems(label: string, text: string): string[] {
   const out: string[] = [];
   if (text !== text.trim()) out.push(`${label} has leading or trailing spaces`);
   if (text.includes('  ')) out.push(`${label} has a double space`);
   if (CONTROL.test(text)) out.push(`${label} contains a control character or a line break`);
+  return out;
+}
+
+/** Hygiene every authored string must pass: spacing, control characters, and a few banned characters and words. */
+function textProblems(label: string, text: string): string[] {
+  const out = spacingProblems(label, text);
   if (text.includes('!')) out.push(`${label} uses an exclamation mark`);
   if (EMOJI.test(text)) out.push(`${label} contains an emoji`);
   if (SECOND_PERSON.test(text)) out.push(`${label} addresses the reader as "you"`);
@@ -167,6 +180,24 @@ function registryOf(all: readonly ManualEntry[]): Registry {
   return r;
 }
 
+/** Named by the rules of 2026-12-28: it has any of the fields that came with them. */
+export const isRenamed = (e: ManualEntry): boolean => e.also !== undefined || e.term !== undefined || e.link !== undefined || e.takes !== undefined;
+
+/** The rest of the naming rules (a shared animal or opening word, whether it works said aloud) are a reviewer's. */
+function renamedProblems(e: ManualEntry): string[] {
+  const out: string[] = [], { name } = e, long = Object.hasOwn(LONG_NAMES, e.id);
+  if (!long && name.length > NEW_NAME_MAX) out.push(`name is ${name.length} characters; the limit is ${NEW_NAME_MAX}`);
+  if (!long && name.split(/\s+/).length > NEW_NAME_MAX_WORDS) out.push(`name has ${name.split(/\s+/).length} words; the limit is ${NEW_NAME_MAX_WORDS}`);
+  if (/^the\s/i.test(name)) out.push('name begins with "The"');
+  if (e.also?.toLowerCase() === name.toLowerCase()) out.push('also is the name itself');
+  for (const [label, text] of [['also', e.also], ['term', e.term]] as const) if (text !== undefined) out.push(...textProblems(label, text));
+  for (const [label, text] of [['link label', e.link?.label], ['takes', e.takes?.text]] as const)
+    if (text !== undefined) out.push(...spacingProblems(label, text)); // they quote titles, which may say "you" or shout
+  for (const [label, url] of [['link', e.link?.url], ['takes link', e.takes?.url]] as const)
+    if (url !== undefined && !/^https:\/\/\S+$/.test(url)) out.push(`${label} must be an https:// address`);
+  return out;
+}
+
 function tagProblems(e: ManualEntry, all: readonly ManualEntry[]): string[] {
   const out: string[] = [];
   const paren = e.manTag.indexOf('(');
@@ -213,11 +244,13 @@ export function styleProblems(e: ManualEntry, all: readonly ManualEntry[]): stri
     const bare = w.toLowerCase().replace(/[^\p{L}\p{N}-]/gu, '');
     if (draft) return;
     if (NAME_FILLER.has(bare)) out.push(`name uses filler word "${bare}"`);
-    if (i > 0 && ARTICLES.has(bare)) out.push(`name uses an article after the first word ("${w}")`);
+    if (i > 0 && ARTICLES.has(bare) && !Object.hasOwn(LONG_NAMES, e.id)) out.push(`name uses an article after the first word ("${w}")`);
   });
   if (name.includes('—') || name.includes(' - ')) out.push('name must not carry a dash clause; the manual prints the tag before the dash');
   const sameName = names.get(name.toLowerCase()) ?? 0;
   if (sameName > 1) out.push(`name "${name}" is shared with another entry`);
+
+  if (isRenamed(e)) out.push(...renamedProblems(e));
 
   out.push(...tagProblems(e, all));
 
@@ -234,7 +267,7 @@ export function styleProblems(e: ManualEntry, all: readonly ManualEntry[]): stri
 
   // Rumour: the hand-written pencil line on the locked page. Lowercase is fine (it's a note); still no "!" or emoji.
   if (e.rumour === undefined) {
-    if (RUMOUR_REQUIRED && !draft) out.push('rumour is missing; every entry needs a hand-written locked-page rumour');
+    if (RUMOUR_REQUIRED && !draft) out.push('rumour is missing; every entry needs one');
   } else {
     const r = e.rumour.trim();
     if (!r) out.push('rumour is empty');

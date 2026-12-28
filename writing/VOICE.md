@@ -7,7 +7,7 @@ Nullion’s house voice across UI chrome, reveals, tutorial, notices, and the Fi
 Two complementary registers that share the same dry, understated sensibility:
 
 - **The Debugger (UI, prompts, reveals, tutorial, notices):** A calm, observant debugger sitting beside the player. It knows the machine from applications down to silicon, speaks in short active sentences, reports observable behavior rather than guessing intent, and occasionally lets a dry smirk through.
-- **The Archivist (Field Manual & layer blurbs):** Dry Unix man-page register — third person, present tense, checkable facts straight in `DESCRIPTION`, deadpan humor in `BUGS` (see `docs/field-manual-style.md`).
+- **The Archivist (Field Manual & layer blurbs):** Dry Unix man-page register — third person, present tense, checkable facts straight in *In real life*, deadpan humor in *Bugs*, puns welcome in names (see `docs/field-manual-style.md`).
 
 ## What the game never says
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { BLURB_MAX, BUGS_MAX, DETAIL_NOTE_MAX, ID_MAX, NAME_MAX, NOTE_MAX, SEE_ALSO_MAX, styleProblems, RUMOUR_MAX } from './manual-style';
+import { BLURB_MAX, BUGS_MAX, DETAIL_NOTE_MAX, ID_MAX, LONG_NAMES, NAME_MAX, NEW_NAME_MAX, NOTE_MAX, SEE_ALSO_MAX, styleProblems, RUMOUR_MAX } from './manual-style';
 import type { ManualEntry } from './manual';
 
 // Synthetic entries only: the style rules are tested here, not the placeholder registry.
@@ -158,10 +158,31 @@ describe('styleProblems', () => {
     });
   });
 
+  describe('a page named by the rules of 2026-12-28', () => {
+    const NEW: ManualEntry = entry({ name: 'Songbyte', also: 'Sky Sprite', term: 'animation', link: { label: 'Animation, MDN', url: 'https://example.org/' }, takes: { text: 'If You Give a Mouse a Cookie.' } });
+    const flags = (patch: Partial<ManualEntry>, pattern: RegExp) => expectFlags({ ...NEW, ...patch }, pattern);
+    it('is clean when it keeps to them, whatever title it quotes', () => expect(problemsIn(NEW)).toEqual([]));
+    it(`has a name of at most ${NEW_NAME_MAX} characters and two words, without "The"`, () => {
+      flags({ name: 'x'.repeat(NEW_NAME_MAX + 1) }, /name is 17 characters/);
+      flags({ name: 'Big Sky Bird' }, /name has 3 words/);
+      flags({ name: 'The Songbyte' }, /begins with "The"/);
+      expect(problemsIn(entry({ name: 'The Sprite over Titlebars' }))).toEqual([]); // an old page is let be
+    });
+    it('lets only the listed ones run longer', () => {
+      const id = Object.keys(LONG_NAMES)[0]!;
+      expect(problemsIn({ ...NEW, id, name: 'I’m a Songbird' })).toEqual([]);
+    });
+    it('links by https only, and is not also called what it is called', () => {
+      flags({ link: { label: 'Animation', url: 'http://example.org/' } }, /link must be an https/);
+      flags({ takes: { text: 'Ariel.', url: 'ftp://example.org/' } }, /takes link must be an https/);
+      flags({ also: 'songbyte' }, /also is the name itself/);
+    });
+  });
+
   describe('rumour', () => {
-    it('is required and hand-written: one line, short, no "!"', () => {
+    it('is not wanted of a new page (owner, 2026-12-28); one there is, is one short line with no "!"', () => {
       const { rumour: _r, ...rest } = CLEAN;
-      expectFlags(rest as ManualEntry, /rumour is missing/);
+      expect(problemsIn(rest as ManualEntry)).toEqual([]);
       expectFlags(entry({ rumour: 'heard it\nsings' }), /rumour must be one line/);
       expectFlags(entry({ rumour: 'x'.repeat(RUMOUR_MAX + 1) }), /rumour is \d+ characters/);
       expectFlags(entry({ rumour: 'heard it sings!' }), /"!" or emoji/);

@@ -6,65 +6,26 @@ import { sound } from '../../audio/sound';
 import { enforce } from '../../core/enforce';
 import { STACK_ORDER, type LayerId } from '../../core/layers';
 import { castKeyOf, MANUAL_RARITIES, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
-import { layerName, manTag } from '../../game/manual-book';
+import { layerName } from '../../game/manual-book';
 import { inOrder, visible } from '../../game/manual-file';
 import { rarityShare } from '../../game/rarity';
-import { LAYER_ART } from '../../layers';
 import { reducedMotion } from '../../looks';
-import { GLYPH_H, GLYPH_W, WATERMARK_GLYPHS, lineWidth } from '../../render/v4/watermark';
 import { text } from '../../text';
 import { sqSep } from '../dom';
-import { button, make } from './dom';
+import { button, make, outside } from './dom';
 import { fitIn, type LivePlate } from './live';
 import { plateCanvas } from './plate';
 import { stampDate } from './stamp';
-
-/** A layer in at most four letters: what its cell of the habitat strip has room for. */
-const LAYER_CODE: Readonly<Partial<Record<LayerId, string>>> = {
-  application: 'APP',
-  runtime: 'RT',
-  libraries: 'LIB',
-  userspace: 'USER',
-  kernel: 'KERN',
-  drivers: 'DRV',
-  firmware: 'FW',
-  'ring-1': 'R-1',
-  'ring-2': 'R-2',
-  'ring-3': 'R-3',
-  internet: 'BGP',
-  browser: 'DOM',
-  bytecode: 'AST',
-  jit: 'JIT',
-  linker: 'ELF',
-  'kernel-entry': 'SYS',
-  'kernel-vfs': 'VFS',
-  'kernel-mm': 'MM',
-  'kernel-block': 'BLK',
-  'kernel-sched': 'SCHD',
-  'kernel-arch': 'IRQ',
-  'bus-fabric': 'DMA',
-  vmm: 'VMM',
-  ept: 'EPT',
-  smram: 'TSEG',
-  'me-minix-user': 'ME3U',
-  'me-minix-kern': 'ME3K',
-  microcode: 'UCOD',
-  uarch: 'UOP',
-  rtl: 'RTL',
-  cmos: 'CMOS',
-  litho: 'EUV',
-  bandgap: 'GAP',
-  landauer: 'KT',
-};
 
 /** The most a 2D drawing, a silhouette and a figure's picture take, in CSS px. */
 const DRAWING = [260, 170] as const, GHOST = [260, 190] as const, FIGURE = [58, 44] as const;
 /** How long a stamp falls, in ms: as `mn-thunk` in manual.css. */
 const THUNK = 300;
 
-const LIST = new Intl.ListFormat('en', { type: 'conjunction' });
-
 const section = (title: string, ...body: (Node | string)[]): Node[] => [make('h3', 'mn-sec', title), make('div', 'mn-said', ...body)];
+
+/** Out of the game. U+FE0E: an arrow of the text, not an emoji. */
+const leading = (label: string, url: string): HTMLElement => outside('mn-link mn-out', label, url, `${label}\u00A0↗\uFE0E`);
 
 export interface PageOptions {
   /** The manual's one plate, lent: the page places it, shows things on it and sizes it, and never disposes of it. */
@@ -153,7 +114,7 @@ export class ManualPage {
     else this.picture('is-drawn', plateCanvas(s, ...DRAWING, 'sprite', this.moving));
     this.enliven(key ?? null, e.name);
     const caption = make('p', 'mn-caption', text('cabinet.page.caption', { name: e.name, layer: layerName(s.layer) }));
-    this.lay(manTag(e), [caption, this.figures(e, all, s), this.rarity(e)], this.sections(e, all, s));
+    this.lay(e.term ?? '', [caption, this.figures(e, all, s), this.rarity(e)], this.sections(e, s));
   }
 
   /** A page not found yet: the silhouette from the shallowest layer reached, and the rumour. Where none is reached it is sealed, rumour and all. */
@@ -167,12 +128,12 @@ export class ManualPage {
   }
 
   /** Puts a page's parts on its two leaves. The mount never leaves its place, so what is turned or has the focus there keeps it. */
-  private lay(tag: string, plate: Node[], words: Node[]): void {
+  private lay(corner: string, plate: Node[], words: Node[]): void {
     const chosen = [...this.plate.querySelectorAll('.mn-fig')].findIndex((f) => f === document.activeElement);
     for (const n of [...this.plate.childNodes]) if (n !== this.mount) n.remove();
-    this.mount.before(this.head(tag, text('cabinet.page.head')));
+    this.mount.before(this.head(corner, text('cabinet.page.head')));
     this.mount.after(...plate);
-    this.words.replaceChildren(this.head(text('cabinet.page.head'), tag), ...words);
+    this.words.replaceChildren(this.head(text('cabinet.page.head'), corner), ...words);
     this.plate.querySelectorAll<HTMLElement>('.mn-fig')[chosen]?.focus({ preventScroll: true });
   }
 
@@ -250,14 +211,12 @@ export class ManualPage {
 
   // ---- the words
 
-  private sections(e: ManualEntry, all: ManualSighting[], s: ManualSighting): Node[] {
-    const out = [...section(text('cabinet.page.name'), make('b', '', manTag(e).replace(/\(.*\)$/, '').toLowerCase()), ` — ${e.name}`)];
-    out.push(...section(text('cabinet.page.habitat'), this.habitat(e, all, s)));
-    if (s.critterLayer) {
-      const motions = LAYER_ART[s.critterLayer].critters.motions.map((m) => make('span', '', m));
-      out.push(...section(text('cabinet.page.behavior'), make('div', 'mn-behav', ...motions)));
-    }
-    out.push(...section(text('cabinet.page.description'), `${e.blurb} ${e.note}`));
+  private sections(e: ManualEntry, s: ManualSighting): Node[] {
+    const { link, takes } = e, out: Node[] = [make('h3', 'mn-name', e.name)];
+    if (e.also !== undefined) out.push(make('p', 'mn-also', text('cabinet.page.also', { name: e.also })));
+    out.push(...section(text('cabinet.page.description'), e.blurb));
+    out.push(...section(text('cabinet.page.note'), e.note, ...(link ? [make('br'), leading(link.label, link.url)] : [])));
+    if (takes) out.push(...section(text('cabinet.page.takes'), takes.url === undefined ? takes.text : leading(takes.text, takes.url)));
     if (e.bugs) out.push(...section(text('cabinet.page.bugs'), e.bugs));
     const also = this.seeAlso(e);
     if (also.length) out.push(...section(text('cabinet.page.see-also'), ...also));
@@ -267,7 +226,7 @@ export class ManualPage {
   }
 
   /**
-   * Links to the pages it refers to: what is found by its tag, in the order written. Of the rest, those with a card in some drawer, all
+   * Links to the pages it refers to: what is found by its name, in the order written. Of the rest, those with a card in some drawer, all
    * alike and in the drawers' order, so that nothing tells which they are.
    */
   private seeAlso(e: ManualEntry): (Node | string)[] {
@@ -277,37 +236,7 @@ export class ManualPage {
       return other;
     });
     const isFound = (x: ManualEntry) => manualStore.isFound(x.id), rest = others.filter((x) => !isFound(x) && visible(x, manualStore)).sort(inOrder(manualStore));
-    return [...others.filter(isFound), ...rest].flatMap((x, i) => [i ? ', ' : '', button('mn-link', () => this.o.go(x.id), isFound(x) ? manTag(x) : text('cabinet.page.not-found'))]);
-  }
-
-  /** The whole stack, a cell for each layer: a picture, with a name and a note for the mouse. A layer not reached looks the same whether or not it lives there. */
-  private habitat(e: ManualEntry, all: ManualSighting[], shown: ManualSighting): HTMLElement {
-    const strip = make('div', 'mn-hab'), pop = make('div', 'mn-pop'), wrap = make('div', 'mn-hab-wrap', strip, pop);
-    pop.hidden = true;
-    pop.setAttribute('aria-hidden', 'true');
-    for (const l of STACK_ORDER) {
-      const sealed = this.isSealed(e, l), s = all.find((x) => x.layer === l), cell = make('span', 'mn-hab-cell');
-      if (sealed) cell.classList.add('is-sealed');
-      else {
-        if (s) cell.classList.add(s === shown ? 'is-shown' : 'is-home');
-        cell.style.setProperty('--accent', LAYER_ART[l].stackTheme.accent);
-        cell.append(bitmapCode(l));
-      }
-      cell.addEventListener('pointerenter', (ev) => {
-        if (ev.pointerType !== 'mouse') return;
-        pop.replaceChildren(...(sealed ? [text('cabinet.page.sealed')] : [make('b', '', layerName(l)), make('span', '', LAYER_ART[l].blurb), ...(s?.detailNote ? [make('i', '', s.detailNote)] : [])]));
-        pop.hidden = false;
-        pop.style.left = `${Math.max(0, Math.min(wrap.clientWidth - pop.offsetWidth, cell.offsetLeft + (cell.offsetWidth - pop.offsetWidth) / 2))}px`;
-        pop.style.top = `${cell.offsetTop + cell.offsetHeight + 8}px`;
-      });
-      cell.addEventListener('pointerleave', () => (pop.hidden = true));
-      strip.append(cell);
-    }
-    const open = all.filter((s) => !this.isSealed(e, s.layer)), count = all.length - open.length, layers = open.map((s) => layerName(s.layer));
-    if (count) layers.push(count === 1 ? text('cabinet.page.sealed-layer') : text('cabinet.page.sealed-layers', { count }));
-    strip.setAttribute('role', 'img');
-    strip.setAttribute('aria-label', text('cabinet.page.lives-in', { layers: LIST.format(layers) }));
-    return wrap;
+    return [...others.filter(isFound), ...rest].flatMap((x, i) => [i ? ', ' : '', button('mn-link', () => this.o.go(x.id), isFound(x) ? x.name : text('cabinet.page.not-found'))]);
   }
 
   /** The date it was first seen in a layer, and during what; none where it was not. */
@@ -347,28 +276,4 @@ function hash01(seed: string): number {
     h = Math.imul(h, 16777619);
   }
   return ((h >>> 0) % 1000) / 1000;
-}
-
-const codes = new Map<LayerId, SVGSVGElement>();
-/** A layer's code in the 5 x 7 pixel letters of the layer stack: one path, drawn once and copied, for a page has up to 34. */
-function bitmapCode(layer: LayerId): SVGSVGElement {
-  let svg = codes.get(layer);
-  if (!svg) codes.set(layer, (svg = drawCode(layer)));
-  return svg.cloneNode(true) as SVGSVGElement;
-}
-function drawCode(layer: LayerId): SVGSVGElement {
-  const ns = 'http://www.w3.org/2000/svg', code = LAYER_CODE[layer];
-  enforce(code, `Field Manual: ${layer} has no code for the habitat strip`);
-  const svg = document.createElementNS(ns, 'svg'), w = lineWidth(code), dots = document.createElementNS(ns, 'path');
-  for (const [k, v] of Object.entries({ viewBox: `0 0 ${w} ${GLYPH_H}`, width: w, height: GLYPH_H, 'shape-rendering': 'crispEdges' })) svg.setAttribute(k, String(v));
-  let d = '';
-  [...code].forEach((ch, i) => {
-    const rows = WATERMARK_GLYPHS[ch];
-    enforce(rows, `Field Manual: no pixel letter for ${ch}`);
-    for (let r = 0; r < GLYPH_H; r++) for (let k = 0; k < GLYPH_W; k++) if (rows[r]![k] === '1') d += `M${i * (GLYPH_W + 1) + k} ${r}h1v1h-1z`;
-  });
-  dots.setAttribute('d', d);
-  dots.setAttribute('fill', 'currentColor');
-  svg.append(dots);
-  return svg;
 }

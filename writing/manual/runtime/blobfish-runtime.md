@@ -1,11 +1,14 @@
-# Shapeless
+# Blobject
 
 id: blobfish-runtime · tag: DYNAMIC-TYPE · kind: critter · rarity: uncommon · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-A pink lump called x that turns into whatever it is told to be.
+also: Shapeless · term: dynamic typing
 
-> In a dynamically typed language such as Python, a type belongs to the value rather than the variable and is checked at run time.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Answers to the name of x and turns into whatever it is told to be.
+
+> In languages such as Python the type belongs to the value and not to the variable, and is checked as the program runs.
+[Type system, Wikipedia](https://en.wikipedia.org/wiki/Dynamic_typing)
 
 ## Sightings
 - runtime · cast:blobfish-runtime

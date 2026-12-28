@@ -1,11 +1,14 @@
-# Whistle bird
+# Haltingale
 
 id: whistle-bird-runtime · tag: STOP-WORLD · kind: critter · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-One blast on the whistle and everything in play hangs where it is until the second.
+also: Whistle bird · term: stop the world
 
-> A stop-the-world pause halts the threads of a program so that the garbage collector can work on a heap that holds still.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Blows one blast, and everything in play hangs where it is until the second.
+
+> A stop-the-world collector halts the whole program so that memory holds still while it is cleaned.
+[Tracing garbage collection, Wikipedia](https://en.wikipedia.org/wiki/Tracing_garbage_collection)
 
 ## Sightings
 - runtime · cast:whistle-bird-runtime
