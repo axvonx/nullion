@@ -1,14 +1,20 @@
-# Photoresist Trench
+# Trench Coat
 
 id: li-resist · tag: PHOTORESIST · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Light drops into one trench after another between the four standing walls.
+also: Photoresist Trench · term: photoresist
 
-> Exposed positive photoresist dissolves in the developer, whereas exposed negative photoresist is what stays behind.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Light drops into one channel after another between the four standing walls.
+
+> Some coatings wash away where the light fell on them, and others wash away everywhere else.
+[Photoresist, Wikipedia](https://en.wikipedia.org/wiki/Photoresist)
 
 ## Sightings
 - litho · cast:li-resist
+
+## Bugs
+Positively refuses, or negatively, depending on the brand.
 
 ## Rumour
 four walls left after the bath

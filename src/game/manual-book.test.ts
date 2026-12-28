@@ -9,7 +9,7 @@ const entry = (id: string) => MANUAL_ENTRIES.find((e) => e.id === id)!;
 it('says an old name as running text, whatever capitals it was filed with', () => {
   const said = { 'billboard with eyes': 'the billboard with eyes', 'Drawer Ghost': 'the drawer ghost', 'Priority-Inheritance tortoise': 'the priority-inheritance tortoise', 'ELOOP signpost': 'the ELOOP signpost', '500-mile letter': 'the 500-mile letter', 'NaN Moth': 'the NaN moth', 'Error 418': 'error 418', 'I/O Elevator': 'the I/O elevator', 'PS/2 Rodent': 'the PS/2 rodent', 'D_OPEN Keyway': 'the D_OPEN keyway', 'Nothing to see here': 'nothing to see here', "Silent Bob's guard dog": "Silent Bob's guard dog" };
   for (const [also, want] of Object.entries(said)) expect(oldName(also)).toBe(want);
-  for (const e of MANUAL_ENTRIES) if (e.also && !e.also.startsWith('Silent Bob')) expect(oldName(e.also), e.id).toMatch(/^(the )?([\p{Ll}\p{N}’', -]|\p{Lu}[\p{Lu}_]+#?|\p{Lu}\p{N}|\p{Lu}+\/[\p{Lu}\p{N}])+$/u);
+  for (const e of MANUAL_ENTRIES) if (e.also && !e.also.startsWith('Silent Bob')) expect(oldName(e.also), e.id).toMatch(/^(the )?([\p{Ll}\p{N}’', -]|\p{Lu}[\p{Lu}_]+#?|\p{Lu}\p{Ll}+\p{Lu}+|kT|\p{Lu}\p{N}|\p{Lu}+\/[\p{Lu}\p{N}])+$/u);
 });
 
 describe('Field Manual chapters', () => {

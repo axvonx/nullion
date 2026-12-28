@@ -79,7 +79,7 @@ describe('a found page', () => {
   });
 
   it('has no old name and no way out where the entry has none', () => {
-    const { p, qa } = page(), e = MANUAL_ENTRIES.find((x) => !x.also && !x.term && !x.link && !x.takes)!;
+    const { p, qa } = page(), { also: _a, term: _t, link: _l, takes: _k, ...e } = MANUAL_ENTRIES[0]!; // every shipped page has some of them
     log(e.id);
     p.show(e);
     expect(qa('.mn-also, .mn-out')).toEqual([]);

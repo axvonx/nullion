@@ -1,14 +1,20 @@
-# Ripple Tank
+# Standing Wave
 
 id: bg-wave-tank · tag: RIPPLE-TANK · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Its side crank turns, and the wave behind the glass heaves up and down without travelling.
+also: Ripple Tank
 
-> An electron confined to a small space has only certain allowed wave patterns, and so only certain energies.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Its side crank turns, and the hump behind the glass heaves up and down without travelling.
+
+> Shut in a small enough space, a particle can never be completely still, because its lowest energy is above zero.
+[Particle in a box, Wikipedia](https://en.wikipedia.org/wiki/Particle_in_a_box)
 
 ## Sightings
 - bandgap · cast:bg-wave-tank
+
+## Bugs
+Has been going for years and has got nowhere, happily.
 
 ## Rumour
 a wave that stays put

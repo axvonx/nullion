@@ -1,14 +1,20 @@
-# Brass Arithmometer
+# Summing Up
 
 id: ua-alu · tag: BRASS · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Cranks away on the quay, its six number wheels rolling on with each turn of the handle.
+also: Brass Arithmometer · term: ALU
 
-> An arithmetic logic unit carries out integer operations such as addition, comparison and bitwise logic.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A box with a crank, its six number wheels rolling on with each turn of the handle.
+
+> The part of a processor that does sums on whole numbers is separate from the one that handles fractions.
+[ALU, Wikipedia](https://en.wikipedia.org/wiki/Arithmetic_logic_unit)
 
 ## Sightings
 - uarch · cast:ua-alu
+
+## Bugs
+In conclusion, it says, and gives a number.
 
 ## Rumour
 one turn of the crank, one sum

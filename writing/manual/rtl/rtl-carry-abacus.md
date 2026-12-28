@@ -1,17 +1,20 @@
-# Carry Abacus
+# Carry On
 
 id: rtl-carry-abacus · tag: CARRY-ABACUS · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Counts on four rods, raised beads dropping as the carry is handed leftward from one to the next.
+also: Carry Abacus · term: ripple carry
 
-> In a ripple-carry adder each bit waits for the carry from the bit below, so wider numbers take longer to add.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Counts on four rods, raised beads dropping as each overflow is handed leftward to the next.
+
+> In the simplest adder each digit has to wait for the one before it, so wider numbers take longer.
+[Adder, Wikipedia](https://en.wikipedia.org/wiki/Adder_(electronics))
 
 ## Sightings
 - rtl · cast:rtl-carry-abacus
 
 ## Bugs
-Has been asked to hurry and cannot.
+The last rod always hears the news late.
 
 ## Rumour
 the leftmost bead is always the last to hear

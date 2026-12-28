@@ -1,0 +1,857 @@
+[
+ {
+  "id": "mk-grantkey",
+  "file": "writing/manual/me-minix-kern/mk-grantkey.md",
+  "name": "Keystone",
+  "term": "memory grant",
+  "also": "Grant Token",
+  "blurb": "It stands upright in its block, to be handed over before another program may open one piece of memory.",
+  "note": "In MINIX 3 a program can lend another an exact stretch of its memory, down to the byte, to read, to write or both.",
+  "link": {
+   "label": "Memory grants, MINIX 3",
+   "url": "https://wiki.minix3.org/doku.php?id=developersguide:memorygrants"
+  },
+  "takes": null,
+  "bugs": "Opens one drawer, and has been tried on all the others."
+ },
+ {
+  "id": "mk-microkern",
+  "file": "writing/manual/me-minix-kern/mk-microkern.md",
+  "name": "Hut Stuff",
+  "term": "microkernel",
+  "also": "Tanenbaum Model",
+  "blurb": "A small round house piped to four little ones, with everything that might break kept outside.",
+  "note": "MINIX 3 has a few thousand lines of kernel code, where systems such as Linux have millions.",
+  "link": {
+   "label": "MINIX 3, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Minix_3"
+  },
+  "takes": null,
+  "bugs": "Every extension so far has been refused planning permission."
+ },
+ {
+  "id": "mk-pneumatic",
+  "file": "writing/manual/me-minix-kern/mk-pneumatic.md",
+  "name": "Arch Rival",
+  "term": "SEND",
+  "also": "Pneumatic Tube",
+  "blurb": "A bent tube that takes a message up one pipe and brings it down the other.",
+  "note": "A MINIX 3 program that sends a message with SEND stands still until the message has been delivered.",
+  "link": {
+   "label": "Message passing, MINIX 3",
+   "url": "https://wiki.minix3.org/doku.php?id=developersguide:messagepassing"
+  },
+  "takes": null,
+  "bugs": "Its rival is the one at the other end."
+ },
+ {
+  "id": "mk-ringbuffer",
+  "file": "writing/manual/me-minix-kern/mk-ringbuffer.md",
+  "name": "Lazy Susan",
+  "term": "ring buffer",
+  "also": "Ring Carousel",
+  "blurb": "Cards are set on a turning tray by one side and lifted off by the other as they come round.",
+  "note": "When a ring buffer is full, a program either writes over the oldest entry or refuses the new one.",
+  "link": {
+   "label": "Circular buffer, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Circular_buffer"
+  },
+  "takes": null,
+  "bugs": "Whatever is wanted has always just gone past."
+ },
+ {
+  "id": "mk-sandbox",
+  "file": "writing/manual/me-minix-kern/mk-sandbox.md",
+  "name": "Cage Fright",
+  "term": "driver isolation",
+  "also": "Driver Bell",
+  "blurb": "Gears turning under a sealed dome, where a driver can fly apart without hurting anything outside.",
+  "note": "Andrew Tanenbaum, who created MINIX, reckons that drivers have three to seven times as many bugs as other programs.",
+  "link": {
+   "label": "MINIX 3, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Minix_3"
+  },
+  "takes": null,
+  "bugs": "Performs beautifully until somebody looks in."
+ },
+ {
+  "id": "mk-schedwheel",
+  "file": "writing/manual/me-minix-kern/mk-schedwheel.md",
+  "name": "Pawl Position",
+  "term": "priority queue",
+  "also": "Priority Ratchet",
+  "blurb": "A brass wheel on a dark frame, let on by one tooth at a time as its catch lifts.",
+  "note": "The MINIX 3 kernel keeps a queue for each priority and always runs the program at the front of the highest one.",
+  "link": {
+   "label": "User-space scheduling, MINIX 3",
+   "url": "https://wiki.minix3.org/doku.php?id=developersguide:userspacescheduling"
+  },
+  "takes": null,
+  "bugs": "Every tooth is a turn, and no turn comes back."
+ },
+ {
+  "id": "mk-watchdog",
+  "file": "writing/manual/me-minix-kern/mk-watchdog.md",
+  "name": "Wake-Up Call",
+  "term": "driver recovery",
+  "also": "Reincarnation Bell",
+  "blurb": "Turns its key and, now and then, has its side hammer strike the brass bell on top.",
+  "note": "When MINIX 3 restarts a disk driver nobody is meant to notice, but with a sound or printer driver somebody might.",
+  "link": {
+   "label": "MINIX 3, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Minix_3"
+  },
+  "takes": null,
+  "bugs": "Has no snooze button, on principle."
+ },
+ {
+  "id": "ua-alu",
+  "file": "writing/manual/uarch/ua-alu.md",
+  "name": "Summing Up",
+  "term": "ALU",
+  "also": "Brass Arithmometer",
+  "blurb": "A box with a crank, its six number wheels rolling on with each turn of the handle.",
+  "note": "The part of a processor that does sums on whole numbers is separate from the one that handles fractions.",
+  "link": {
+   "label": "ALU, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Arithmetic_logic_unit"
+  },
+  "takes": null,
+  "bugs": "In conclusion, it says, and gives a number."
+ },
+ {
+  "id": "ua-bpred",
+  "file": "writing/manual/uarch/ua-bpred.md",
+  "name": "Taking Sides",
+  "term": "branch predictor",
+  "also": "Switchman’s Lever",
+  "blurb": "A lever and signal arm where the little track forks, swinging to one way and later back.",
+  "note": "Some early processors made the simplest guess of all, that a branch would never be taken.",
+  "link": {
+   "label": "Branch predictor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Branch_predictor"
+  },
+  "takes": null,
+  "bugs": "Is very sure of itself, and mostly with reason."
+ },
+ {
+  "id": "ua-clock",
+  "file": "writing/manual/uarch/ua-clock.md",
+  "name": "Quartz Quake",
+  "term": "clock multiplier",
+  "also": "Quartz Crystal Canister",
+  "blurb": "Trembles without pause in its cut-open can, sending small arcs out to either side.",
+  "note": "A processor can multiply the beat it is given from outside, and take 10 steps, say, for every one of those.",
+  "link": {
+   "label": "CPU multiplier, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/CPU_multiplier"
+  },
+  "takes": null,
+  "bugs": "Has been offered a chair and keeps missing it."
+ },
+ {
+  "id": "ua-l1",
+  "file": "writing/manual/uarch/ua-l1.md",
+  "name": "Drawer Distance",
+  "term": "L1 cache",
+  "also": "Quick-Draw Cubby",
+  "blurb": "Three trays close to hand, the top one sliding out again and again to show its card.",
+  "note": "The cache closest to a processor core usually comes in two parts, one for instructions and one for data.",
+  "link": {
+   "label": "CPU cache, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/CPU_cache"
+  },
+  "takes": null,
+  "bugs": "Refuses to hold anything it cannot reach without looking."
+ },
+ {
+  "id": "ua-pipeline",
+  "file": "writing/manual/uarch/ua-pipeline.md",
+  "name": "Assembly Line",
+  "term": "pipeline",
+  "also": "Instruction Pipeline",
+  "blurb": "A short belt carries lit blocks under a stamp, a drill, a press and a lamp, one station per beat.",
+  "note": "A processor splits each instruction into steps, so that several can be under way at once, each at a different step.",
+  "link": {
+   "label": "Instruction pipelining, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Instruction_pipelining"
+  },
+  "takes": null,
+  "bugs": "Nobody on the belt has ever seen the finished thing."
+ },
+ {
+  "id": "ua-regfile",
+  "file": "writing/manual/uarch/ua-regfile.md",
+  "name": "Rename Game",
+  "term": "register renaming",
+  "also": "Pigeonhole Tag Rack",
+  "blurb": "Stamped tags hang on two rows of hooks, and one of them now and then moves to a free peg.",
+  "note": "Two results may share one register’s name by chance, so a processor puts them in different places and need not wait.",
+  "link": {
+   "label": "Register renaming, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Register_renaming"
+  },
+  "takes": null,
+  "bugs": "Three of the tags say R1, and all three are right."
+ },
+ {
+  "id": "ua-rob",
+  "file": "writing/manual/uarch/ua-rob.md",
+  "name": "Order Up",
+  "term": "reorder buffer",
+  "also": "In-Order Ticket Rail",
+  "blurb": "Tickets light as their jobs finish, in any sequence, yet leave the rail strictly from the front.",
+  "note": "Because results wait in line, a processor can stop at the exact instruction that failed and discard all that came after.",
+  "link": {
+   "label": "Re-order buffer, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Re-order_buffer"
+  },
+  "takes": null,
+  "bugs": "Table nine was ready first and has been told to wait."
+ },
+ {
+  "id": "ua-storebuf",
+  "file": "writing/manual/uarch/ua-storebuf.md",
+  "name": "Out Tray",
+  "term": "store buffer",
+  "also": "Outbox Card Tray",
+  "blurb": "A punched card slides off the slanted wire rack, and another soon drops into its place.",
+  "note": "A processor sets a write aside and carries on, instead of waiting for the line of memory it belongs in to arrive.",
+  "link": {
+   "label": "MESI protocol, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/MESI_protocol"
+  },
+  "takes": null,
+  "bugs": "Considers the matter dealt with."
+ },
+ {
+  "id": "ua-tlb",
+  "file": "writing/manual/uarch/ua-tlb.md",
+  "name": "Fan Mail",
+  "term": "TLB miss",
+  "also": "Page-Flipper Index",
+  "blurb": "A wheel of index cards flicks round a few places, stops, and offers up another entry.",
+  "note": "Looking up a remembered address takes about one tick of the clock, and a forgotten one can take from 10 to 100.",
+  "link": {
+   "label": "TLB, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Translation_lookaside_buffer"
+  },
+  "takes": null,
+  "bugs": "Answers only the letters it already knows by heart."
+ },
+ {
+  "id": "rtl-carry-abacus",
+  "file": "writing/manual/rtl/rtl-carry-abacus.md",
+  "name": "Carry On",
+  "term": "ripple carry",
+  "also": "Carry Abacus",
+  "blurb": "Counts on four rods, raised beads dropping as each overflow is handed leftward to the next.",
+  "note": "In the simplest adder each digit has to wait for the one before it, so wider numbers take longer.",
+  "link": {
+   "label": "Adder, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Adder_(electronics)"
+  },
+  "takes": null,
+  "bugs": "The last rod always hears the news late."
+ },
+ {
+  "id": "rtl-flip-latch",
+  "file": "writing/manual/rtl/rtl-flip-latch.md",
+  "name": "Face Value",
+  "term": "flip-flop",
+  "also": "Clocked Latch",
+  "blurb": "Its one card turns as the crank comes round, and stays put until the next turn.",
+  "note": "A flip-flop stores one bit, and its output changes only at the edge of a clock tick.",
+  "link": {
+   "label": "Flip-flop, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+  },
+  "takes": null,
+  "bugs": "Can be argued with, but only at the right moment."
+ },
+ {
+  "id": "rtl-htree",
+  "file": "writing/manual/rtl/rtl-htree.md",
+  "name": "Chime Zone",
+  "term": "clock tree",
+  "also": "Clock H-Tree",
+  "blurb": "On each tick a spark leaves the middle clock and reaches all four bells at the same instant.",
+  "note": "In a large processor, merely sending the clock signal everywhere can take over three tenths of all the power.",
+  "link": {
+   "label": "Clock signal, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Clock_signal"
+  },
+  "takes": null,
+  "bugs": "It is always the same time here, and loudly."
+ },
+ {
+  "id": "rtl-logic-analyzer",
+  "file": "writing/manual/rtl/rtl-logic-analyzer.md",
+  "name": "Making Waves",
+  "term": "logic analyser",
+  "also": "Logic Probe Bench",
+  "blurb": "Draws two square signals that march across its dark screen without end.",
+  "note": "A logic analyser records many signals at once, which became necessary when computers outgrew the oscilloscope.",
+  "link": {
+   "label": "Logic analyser, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Logic_analyzer"
+  },
+  "takes": null,
+  "bugs": "Has an eye for detail, and it is always the wrong channel."
+ },
+ {
+  "id": "rtl-nand-press",
+  "file": "writing/manual/rtl/rtl-nand-press.md",
+  "name": "NANDlebars",
+  "term": "NAND gate",
+  "also": "NAND Press",
+  "blurb": "Pulls its lit bolt in only when both levers on top are down at once.",
+  "note": "Every other logic function can be built from NAND gates alone.",
+  "link": {
+   "label": "NAND gate, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/NAND_gate"
+  },
+  "takes": null,
+  "bugs": "Agrees to everything except both."
+ },
+ {
+  "id": "rtl-shift-rack",
+  "file": "writing/manual/rtl/rtl-shift-rack.md",
+  "name": "Shift Worker",
+  "term": "shift register",
+  "also": "Bucket-Brigade Rack",
+  "blurb": "At every beat the sprung end feeds a tile onto the rail, and the one at the far end drops off.",
+  "note": "Shift registers that go round in a loop served as computer memory in the late 1960s and early 1970s.",
+  "link": {
+   "label": "Shift register, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shift_register"
+  },
+  "takes": null,
+  "bugs": "Clocks on, moves up one, clocks off."
+ },
+ {
+  "id": "rtl-state-drum",
+  "file": "writing/manual/rtl/rtl-state-drum.md",
+  "name": "Humdrum",
+  "term": "state machine",
+  "also": "State Drum",
+  "blurb": "Clicks round one column step at a time, showing a single pattern in its frame between ticks.",
+  "note": "A turnstile is a state machine with two states, locked and unlocked, and a coin or a push takes it from one to the other.",
+  "link": {
+   "label": "Finite-state machine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Finite-state_machine"
+  },
+  "takes": null,
+  "bugs": "Is always in some state or other."
+ },
+ {
+  "id": "rtl-track-switch",
+  "file": "writing/manual/rtl/rtl-track-switch.md",
+  "name": "Cart Blanche",
+  "term": "multiplexer",
+  "also": "Signal Switcher",
+  "blurb": "A lever swings over to choose which of two incoming rails sends its bright wagon out the far side.",
+  "note": "A multiplexer picks one of several signals to pass on, so that they can all share one line or one device.",
+  "link": {
+   "label": "Multiplexer, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Multiplexer"
+  },
+  "takes": null,
+  "bugs": "Free to go anywhere, provided it is one of two places."
+ },
+ {
+  "id": "rtl-truth-pegboard",
+  "file": "writing/manual/rtl/rtl-truth-pegboard.md",
+  "name": "Truth Table",
+  "term": "",
+  "also": "Truth Pegboard",
+  "blurb": "A pale frame slides from column to column over the board and stops to read each pair of pegs.",
+  "note": "Chips that can be rewired after they are made, called FPGAs, store small tables of answers instead of fixed gates.",
+  "link": {
+   "label": "Lookup table, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lookup_table"
+  },
+  "takes": null,
+  "bugs": "Has an answer for everything, as long as it is yes or no."
+ },
+ {
+  "id": "cm-busbar",
+  "file": "writing/manual/cmos/cm-busbar.md",
+  "name": "Bar None",
+  "term": "metal layers",
+  "also": "Metal Busbar Rack",
+  "blurb": "Small lights travel along three rails stacked one above another between porcelain posts.",
+  "note": "Until 1998 nearly all chips were wired with aluminium, and now most use copper.",
+  "link": {
+   "label": "Back end of line, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Back_end_of_line"
+  },
+  "takes": null,
+  "bugs": "Everyone is welcome aboard, one level at a time."
+ },
+ {
+  "id": "cm-capacitor",
+  "file": "writing/manual/cmos/cm-capacitor.md",
+  "name": "Charge Sheet",
+  "term": "capacitor",
+  "also": "Dielectric Sandwich",
+  "blurb": "A glow climbs both copper plates, waits there, and then drains away all at once.",
+  "note": "A capacitor gathers opposite charges on two plates, with an insulator between them that keeps the two apart.",
+  "link": {
+   "label": "Capacitor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Capacitor"
+  },
+  "takes": null,
+  "bugs": "Pleads guilty to holding, but not to handling."
+ },
+ {
+  "id": "cm-cmp",
+  "file": "writing/manual/cmos/cm-cmp.md",
+  "name": "Platenum",
+  "term": "CMP",
+  "also": "Planarizing Platen",
+  "blurb": "Spins a broad teal pad while a swaying arm holds a wafer face down against it.",
+  "note": "Until about 1990, chip makers thought polishing a wafer with grit too dirty for such fine work.",
+  "link": {
+   "label": "Chemical-mechanical polishing, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chemical-mechanical_polishing"
+  },
+  "takes": null,
+  "bugs": "Plays one side only, and takes it off."
+ },
+ {
+  "id": "cm-finfet",
+  "file": "writing/manual/cmos/cm-finfet.md",
+  "name": "Saddle Up",
+  "term": "FinFET",
+  "also": "FinFET Cell",
+  "blurb": "Little sparks run through the thin ridge whenever the gate straddling it lights up.",
+  "note": "A FinFET can have several fins side by side under one gate, and more of them make a stronger transistor.",
+  "link": {
+   "label": "FinFET, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fin_field-effect_transistor"
+  },
+  "takes": null,
+  "bugs": "The horse is 7 nanometres wide and very patient."
+ },
+ {
+  "id": "cm-mask",
+  "file": "writing/manual/cmos/cm-mask.md",
+  "name": "Easel Street",
+  "term": "mask set",
+  "also": "Quartz Reticle",
+  "blurb": "A glint now and then slides across the pattern in this framed sheet of glass.",
+  "note": "A chip is built up in layers, and each layer needs at least one pattern plate of its own.",
+  "link": {
+   "label": "Photomask, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Photomask"
+  },
+  "takes": null,
+  "bugs": "Visitors keep asking what it is meant to be, and it is a floor plan."
+ },
+ {
+  "id": "cm-probe",
+  "file": "writing/manual/cmos/cm-probe.md",
+  "name": "Touch Base",
+  "term": "wafer testing",
+  "also": "Wafer Microprobe",
+  "blurb": "Lowers a needle onto a contact, lights its lamp, and lifts away again.",
+  "note": "Chips that failed their test on the wafer once got a dot of ink, and today a file remembers which they were.",
+  "link": {
+   "label": "Wafer testing, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wafer_testing"
+  },
+  "takes": null,
+  "bugs": "Just checking in, it says, 40,000 times a day."
+ },
+ {
+  "id": "cm-tub",
+  "file": "writing/manual/cmos/cm-tub.md",
+  "name": "Twin Tub",
+  "term": "twin-well CMOS",
+  "also": "Complementary Tub",
+  "blurb": "Two basins, violet and orange, sit side by side with a teal wall standing between them.",
+  "note": "A Hitachi team led by Toshiaki Masuhara introduced a CMOS process with two kinds of well in 1978.",
+  "link": {
+   "label": "CMOS, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/CMOS"
+  },
+  "takes": null,
+  "bugs": "Keeps the colours apart, as the label says."
+ },
+ {
+  "id": "cm-viatower",
+  "file": "writing/manual/cmos/cm-viatower.md",
+  "name": "Viaduct",
+  "term": "via",
+  "also": "Metal Manhattan",
+  "blurb": "A lone lit plug hops from one crossing of the stacked wires to the next.",
+  "note": "A modern chip can have more than 10 layers of metal wiring on top of its transistors.",
+  "link": {
+   "label": "Back end of line, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Back_end_of_line"
+  },
+  "takes": null,
+  "bugs": "The top floor has a view of nothing but more floors."
+ },
+ {
+  "id": "cm-void",
+  "file": "writing/manual/cmos/cm-void.md",
+  "name": "Copper Out",
+  "term": "electromigration",
+  "also": "Electromigration Void",
+  "blurb": "Orange grains leave the pit in this metal bar and sail across to the heap further along.",
+  "note": "A formula by Jim Black of Motorola predicts how long a chip’s wires will last before the current wears them out.",
+  "link": {
+   "label": "Electromigration, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electromigration"
+  },
+  "takes": null,
+  "bugs": "Resigned one atom at a time, so nobody noticed."
+ },
+ {
+  "id": "li-boule",
+  "file": "writing/manual/litho/li-boule.md",
+  "name": "Boule Cut",
+  "term": "boule",
+  "also": "Silicon Boule",
+  "blurb": "Lies full length in its cradle, the thin seed still at its tip, while a glint runs along it.",
+  "note": "Silicon crystals for chips can be up to 2 metres long and weigh several hundred kilograms.",
+  "link": {
+   "label": "Czochralski method, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Czochralski_method"
+  },
+  "takes": null,
+  "bugs": "Asked for just a little off the end."
+ },
+ {
+  "id": "li-coater",
+  "file": "writing/manual/litho/li-coater.md",
+  "name": "Spin Doctor",
+  "term": "spin coating",
+  "also": "Spin Coater",
+  "blurb": "A single drop lands on the whirling wafer and spreads at once into a bright skin.",
+  "note": "A wafer is turned 20 to 80 times a second to spread its light-sensitive coating about a micrometre thick.",
+  "link": {
+   "label": "Spin coating, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spin_coating"
+  },
+  "takes": null,
+  "bugs": "Makes everything look smooth from every angle."
+ },
+ {
+  "id": "li-grating",
+  "file": "writing/manual/litho/li-grating.md",
+  "name": "Grate Divide",
+  "term": "diffraction",
+  "also": "Ruled Grating",
+  "blurb": "One ray strikes the grooved plate and leaves the other side as a widening fan.",
+  "note": "James Gregory saw light split by the fine lines of a bird’s feather in the 17th century, a grating made by nature.",
+  "link": {
+   "label": "Diffraction grating, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diffraction_grating"
+  },
+  "takes": null,
+  "bugs": "One idea goes in, and a committee comes out."
+ },
+ {
+  "id": "li-lattice",
+  "file": "writing/manual/litho/li-lattice.md",
+  "name": "Oddball",
+  "term": "crystal defect",
+  "also": "Silicon Lattice",
+  "blurb": "A pale stray hops among the gaps in an otherwise orderly frame of balls and rods.",
+  "note": "Small atoms can sit in the gaps of a crystal, in places where no atom belongs.",
+  "link": {
+   "label": "Crystallographic defect, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Crystallographic_defect"
+  },
+  "takes": null,
+  "bugs": "Was not in the drawing and has made friends anyway."
+ },
+ {
+  "id": "li-mask",
+  "file": "writing/manual/litho/li-mask.md",
+  "name": "Shady Pane",
+  "term": "photomask",
+  "also": "Bitwise Mask",
+  "blurb": "Its two openings fill with light from left to right while the rest of the plate stays dark.",
+  "note": "A mask for printing chips is usually a clear plate of fused silica, with the pattern on it in chromium.",
+  "link": {
+   "label": "Photomask, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Photomask"
+  },
+  "takes": null,
+  "bugs": "Lets in some light, and will not say whose."
+ },
+ {
+  "id": "li-resist",
+  "file": "writing/manual/litho/li-resist.md",
+  "name": "Trench Coat",
+  "term": "photoresist",
+  "also": "Photoresist Trench",
+  "blurb": "Light drops into one channel after another between the four standing walls.",
+  "note": "Some coatings wash away where the light fell on them, and others wash away everywhere else.",
+  "link": {
+   "label": "Photoresist, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Photoresist"
+  },
+  "takes": null,
+  "bugs": "Positively refuses, or negatively, depending on the brand."
+ },
+ {
+  "id": "li-reticle",
+  "file": "writing/manual/litho/li-reticle.md",
+  "name": "Zeroing In",
+  "term": "reticle",
+  "also": "Alignment Reticle",
+  "blurb": "Its inner rings drift off centre and then ease back until they sit on the cross.",
+  "note": "Masks for chips were once made by shrinking a much larger pattern 5 to 10 times and printing it over and over.",
+  "link": {
+   "label": "Stepper, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stepper"
+  },
+  "takes": null,
+  "bugs": "Has been nearly there since this morning."
+ },
+ {
+  "id": "li-wafer-boat",
+  "file": "writing/manual/litho/li-wafer-boat.md",
+  "name": "Row Boat",
+  "term": "wafer boat",
+  "also": "Wafer Boat",
+  "blurb": "Keeps its wafers upright in their slots, raising one now and then and setting it back.",
+  "note": "Wafers go into a furnace of 800 to 1,200 degrees many at a time, in a quartz rack that is really called a boat.",
+  "link": {
+   "label": "Thermal oxidation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thermal_oxidation"
+  },
+  "takes": null,
+  "bugs": "Seats twenty-five, and none of them has an oar."
+ },
+ {
+  "id": "bg-diagram",
+  "file": "writing/manual/bandgap/bg-diagram.md",
+  "name": "Gap Year",
+  "term": "band gap",
+  "also": "Valence Viaduct",
+  "blurb": "Five glass lifts carry beads from the lower deck to the upper one and later bring them down.",
+  "note": "The band gap is the energy it takes to lift an electron to where it can move and carry current.",
+  "link": {
+   "label": "Band gap, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Band_gap"
+  },
+  "takes": null,
+  "bugs": "They all come back, and talk about the top deck for ages."
+ },
+ {
+  "id": "bg-dopant-cruet",
+  "file": "writing/manual/bandgap/bg-dopant-cruet.md",
+  "name": "Pinch Hitter",
+  "term": "light doping",
+  "also": "Dopant Shaker",
+  "blurb": "A blue crystal now and then tumbles from the top of the shaker to lie beside it.",
+  "note": "Silicon counts as lightly doped when about one atom in 100 million has been swapped for another element.",
+  "link": {
+   "label": "Doping, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Doping_(semiconductor)"
+  },
+  "takes": null,
+  "bugs": "Season to taste, says the label, and wear gloves."
+ },
+ {
+  "id": "bg-fermi-gauge",
+  "file": "writing/manual/bandgap/bg-fermi-gauge.md",
+  "name": "Spirit Level",
+  "term": "Fermi level",
+  "also": "Fermi Sight-Glass",
+  "blurb": "Holds a column of blue liquid whose bright surface bobs a little beside the marks.",
+  "note": "A place for an electron right at the Fermi level has an even chance of being filled.",
+  "link": {
+   "label": "Fermi level, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fermi_level"
+  },
+  "takes": null,
+  "bugs": "Half full or half empty, it will not be drawn."
+ },
+ {
+  "id": "bg-hole",
+  "file": "writing/manual/bandgap/bg-hole.md",
+  "name": "Loophole",
+  "term": "electron hole",
+  "also": "Positive Absence",
+  "blurb": "The gap in this crystal model moves about as one neighbour after another fills it.",
+  "note": "A missing electron can be pictured as a bubble in a full bottle of water.",
+  "link": {
+   "label": "Electron hole, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electron_hole"
+  },
+  "takes": null,
+  "bugs": "Nobody has ever caught it, only the place where it was."
+ },
+ {
+  "id": "bg-led-bulb",
+  "file": "writing/manual/bandgap/bg-led-bulb.md",
+  "name": "LEDing Light",
+  "term": "LED",
+  "also": "Recombination Diode",
+  "blurb": "Glows on its two long legs, goes dark for a spell, and glows again.",
+  "note": "The colour of an LED depends on its band gap, the energy an electron gives up as it falls into a hole.",
+  "link": {
+   "label": "LED, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Light-emitting_diode"
+  },
+  "takes": null,
+  "bugs": "Has only one colour and calls it a signature."
+ },
+ {
+  "id": "bg-photon-lamp",
+  "file": "writing/manual/bandgap/bg-photon-lamp.md",
+  "name": "Prismotion",
+  "term": "photon energy",
+  "also": "Promotion Prism",
+  "blurb": "A ray goes in, three come out, and a bead rides up to the high shelf while the light lasts.",
+  "note": "Light knocks electrons out of a metal only above a certain frequency, however bright it is.",
+  "link": {
+   "label": "Photoelectric effect, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Photoelectric_effect"
+  },
+  "takes": null,
+  "bugs": "Red has been shouting for hours, and the bead has not moved."
+ },
+ {
+  "id": "bg-wave-tank",
+  "file": "writing/manual/bandgap/bg-wave-tank.md",
+  "name": "Standing Wave",
+  "term": "",
+  "also": "Ripple Tank",
+  "blurb": "Its side crank turns, and the hump behind the glass heaves up and down without travelling.",
+  "note": "Shut in a small enough space, a particle can never be completely still, because its lowest energy is above zero.",
+  "link": {
+   "label": "Particle in a box, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Particle_in_a_box"
+  },
+  "takes": null,
+  "bugs": "Has been going for years and has got nowhere, happily."
+ },
+ {
+  "id": "bg-zener-gate",
+  "file": "writing/manual/bandgap/bg-zener-gate.md",
+  "name": "Zener Peace",
+  "term": "Zener diode",
+  "also": "Avalanche Fuse",
+  "blurb": "A jagged arc jumps about inside the glass, between one metal cap and the other.",
+  "note": "A Zener diode is made to let current through backwards, once the voltage reaches a set level.",
+  "link": {
+   "label": "Zener diode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zener_diode"
+  },
+  "takes": null,
+  "bugs": "Calm up to 5.1 volts, and then a different person."
+ },
+ {
+  "id": "la-bellows",
+  "file": "writing/manual/landauer/la-bellows.md",
+  "name": "Last Gasp",
+  "term": "irreversibility",
+  "also": "Phase Bellows",
+  "blurb": "Squeezes now and then and lets out a few sparks, which never return.",
+  "note": "Computers in 2012 used about a billion times more energy per step than the least that physics demands.",
+  "link": {
+   "label": "Landauer’s principle, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Landauer%27s_principle"
+  },
+  "takes": null,
+  "bugs": "There is always one more, which spoils the effect."
+ },
+ {
+  "id": "la-calorimeter",
+  "file": "writing/manual/landauer/la-calorimeter.md",
+  "name": "Potboiler",
+  "term": "calorimeter",
+  "also": "Bomb Calorimeter",
+  "blurb": "Stays bolted shut on the rock while the needle on top twitches now and then.",
+  "note": "In 1780 Antoine Lavoisier used snow melted by a guinea pig’s warmth to show that breathing is a kind of burning.",
+  "link": {
+   "label": "Calorimeter, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Calorimeter"
+  },
+  "takes": null,
+  "bugs": "Three hundred pages in, the needle has moved."
+ },
+ {
+  "id": "la-demon",
+  "file": "writing/manual/landauer/la-demon.md",
+  "name": "Pandoormonium",
+  "term": "Maxwell’s demon",
+  "also": "Demon’s Trapdoor",
+  "blurb": "Its little hatch lifts just long enough to let one hot grain over to the hot side.",
+  "note": "James Clerk Maxwell never called his imaginary doorkeeper a demon, and Lord Kelvin was the first who did.",
+  "link": {
+   "label": "Maxwell’s demon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maxwell%27s_demon"
+  },
+  "takes": null,
+  "bugs": "Has to forget eventually, and dreads it."
+ },
+ {
+  "id": "la-pendulum",
+  "file": "writing/manual/landauer/la-pendulum.md",
+  "name": "Reverse Swing",
+  "term": "reversible",
+  "also": "Reversible Pendulum",
+  "blurb": "Goes out and back beneath its brass pivot and looks the same in either direction.",
+  "note": "Charles Bennett showed in 1973 that any computation can be done in a way that could be run backwards.",
+  "link": {
+   "label": "Reversible computing, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reversible_computing"
+  },
+  "takes": null,
+  "bugs": "Cannot remember whether it is coming or going, and it does not matter."
+ },
+ {
+  "id": "la-radiator",
+  "file": "writing/manual/landauer/la-radiator.md",
+  "name": "Heating Bill",
+  "term": "heat sink",
+  "also": "Fin Radiator",
+  "blurb": "A warm glow creeps along the six iron ribs while the valve wheel rocks to and fro.",
+  "note": "The fins of a heat sink work best standing upright and not too close together, so that air can flow between them.",
+  "link": {
+   "label": "Heat sink, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Heat_sink"
+  },
+  "takes": null,
+  "bugs": "Payable in full, by everyone, eventually."
+ },
+ {
+  "id": "la-szilard",
+  "file": "writing/manual/landauer/la-szilard.md",
+  "name": "Know-It-Haul",
+  "term": "Szilard’s engine",
+  "also": "Szilard Cylinder",
+  "blurb": "One rattling grain drives the piston outward and hoists the little weight on its cord.",
+  "note": "Leó Szilárd worked out in 1929 how merely knowing where a particle is could, in principle, be turned into work.",
+  "link": {
+   "label": "Entropy and information, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Entropy_in_thermodynamics_and_information_theory"
+  },
+  "takes": null,
+  "bugs": "Knows one thing, and never lets anyone forget it."
+ },
+ {
+  "id": "la-thermometer",
+  "file": "writing/manual/landauer/la-thermometer.md",
+  "name": "Forget-Me-Hot",
+  "term": "Landauer limit",
+  "also": "kT Thermometer",
+  "blurb": "Its column shoots up every few seconds and then sinks slowly back.",
+  "note": "The least energy it takes to erase a bit goes up with the temperature, so forgetting is cheaper in the cold.",
+  "link": {
+   "label": "Landauer’s principle, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Landauer%27s_principle"
+  },
+  "takes": null,
+  "bugs": "Rises whenever somebody walks into a room and wonders why."
+ }
+]

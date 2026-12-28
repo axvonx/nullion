@@ -253,10 +253,16 @@ describe('the page', () => {
   });
 
   it('shows one that has none of the new fields', async () => {
-    await show(MANUAL_ENTRIES.find((x) => homes(x).length && !x.also && !x.term && !x.link && !x.takes)!.id);
-    expect(wall().page).toMatchObject({ also: '', corner: '' });
-    expect(wall().page!.sections.some((s) => s.out)).toBe(false);
-    expect(document.querySelectorAll('.ct-page a')).toHaveLength(0);
+    const e = MANUAL_ENTRIES.find((x) => homes(x).length)!, whole = { ...e }; // every shipped page has some: take them off
+    for (const k of ['also', 'term', 'link', 'takes'] as const) delete e[k];
+    try {
+      await show(e.id);
+      expect(wall().page).toMatchObject({ also: '', corner: '' });
+      expect(wall().page!.sections.some((s) => s.out)).toBe(false);
+      expect(document.querySelectorAll('.ct-page a')).toHaveLength(0);
+    } finally {
+      Object.assign(e, whole);
+    }
   });
 
   it('leads out by a link one can press where it is drawn, and by a real one for the keyboard', async () => {

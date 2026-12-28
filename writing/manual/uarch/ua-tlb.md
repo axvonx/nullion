@@ -1,17 +1,20 @@
-# Page-Flipper Index
+# Fan Mail
 
 id: ua-tlb · tag: PAGE-FLIPPER · kind: prop · rarity: common · status: preliminary
+
+also: Page-Flipper Index · term: TLB miss
 
 <!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
 A wheel of index cards flicks round a few places, stops, and offers up another entry.
 
-> A translation lookaside buffer caches recent virtual-to-physical address translations to avoid walking the page tables.
+> Looking up a remembered address takes about one tick of the clock, and a forgotten one can take from 10 to 100.
+[TLB, Wikipedia](https://en.wikipedia.org/wiki/Translation_lookaside_buffer)
 
 ## Sightings
 - uarch · cast:ua-tlb
 
 ## Bugs
-A card that has gone stale must be thrown out by hand, by the kernel.
+Answers only the letters it already knows by heart.
 
 ## Rumour
 someone looked this address up a moment ago

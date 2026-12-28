@@ -1,11 +1,14 @@
-# Switchman's Lever
+# Taking Sides
 
 id: ua-bpred · tag: SWITCHMANS · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Where the little track forks, a lever and signal arm swing to one side and later back.
+also: Switchman’s Lever · term: branch predictor
 
-> A branch predictor guesses which way a branch will go before it is resolved, and a wrong guess discards the work done past it.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A lever and signal arm where the little track forks, swinging to one way and later back.
+
+> Some early processors made the simplest guess of all, that a branch would never be taken.
+[Branch predictor, Wikipedia](https://en.wikipedia.org/wiki/Branch_predictor)
 
 ## Sightings
 - uarch · cast:ua-bpred
