@@ -213,7 +213,7 @@ describe('a long dive on a phone', () => {
   it('does not wait at all where its rooms had the time to be built', async () => {
     const r = await dive({ mode: 'daily', from: 0, tier: 'bitflip', ms: 4000, idle: 20_000 });
     expect(machine.ways).toEqual(r.passed);
-    expect(r.took).toBeLessThan(r.made + 1500);
+    expect(r.took).toBeLessThan(r.made + 700 + 700 * (r.passed.length + 1)); // 0.7 s to go down each room
   });
 
   it('builds while it rests, never while it falls', async () => {

@@ -279,6 +279,7 @@ describe('the camera', () => {
         const way = d.plan(to, least);
         expect(way.ms, name).toBeGreaterThanOrEqual(least);
         expect(way.crossings.map((c) => c.into), name).toEqual(layersFor(mode).slice(layerIndexAt(from, mode) + 1, layerIndexAt(to, mode) + 1).map((l) => l.id));
+        // (only stills here: they have no way down to take time for)
         expect(way.ms, name).toBeLessThan(Math.max(least, 700 + 850 * way.crossings.length) + 1);
         let at = d.at;
         for (let p = 0; p <= 1; p += 1 / 40) {
@@ -762,6 +763,23 @@ describe('a dive through several rooms', () => {
         expect(between, `${name}: ${stack[i]!.id}`).toBeGreaterThan(150);
         expect(between, `${name}: ${stack[i]!.id}`).toBeLessThan(1000);
         expect(out!.begins, `${name}: ${stack[i]!.id}`).toBeLessThan(between + 160); // (setting off from a stand included)
+      }
+    }
+  });
+
+  it.each(STACKS)('in %s, takes its time to go down each room, and sets off and comes to rest softly in it', (mode) => {
+    const stack = layersFor(mode);
+    for (const { from, to, frames, name } of dives(mode)) {
+      const way = plan(mode, from, to, frames) as Passage & { at(p: number): number };
+      for (let k = 1; k < way.crossings.length; k++) {
+        const i = stack.findIndex((l) => l.id === way.crossings[k - 1]!.into);
+        if (stack[i]!.id === 'landauer') continue; // hardly moves
+        const [a, b] = [way.crossings[k - 1]!.ends, way.crossings[k]!.begins];
+        expect(b - a, `${name}: ${stack[i]!.id}`).toBeGreaterThan(690);
+        const down = (share: number) => (way.at((a + (b - a) * share) / way.ms) - i) * 2;
+        expect(down(0.1), `${name}: ${stack[i]!.id} sets off`).toBeLessThan(0.05);
+        expect(down(0.5), `${name}: ${stack[i]!.id} half way`).toBeCloseTo(0.5, 1);
+        expect(down(0.9), `${name}: ${stack[i]!.id} comes to rest`).toBeGreaterThan(0.95);
       }
     }
   });

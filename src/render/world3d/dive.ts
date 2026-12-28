@@ -95,6 +95,12 @@ const FALL = { least: 190, more: 1.9 };
 const GATHER = 0.4;
 /** The change between two rooms goes slower than the fall around it, or it is over before it is seen. */
 const BLEND_PACE = 0.55;
+/**
+ * Seconds a dive takes, at least, to go down a whole room of the usual zone it sees level first, softly from one end to the other (owner, 2026-12-27).
+ * It went at the fall's own speed, 0.2 to 0.35 s, from when that was a slide of 60 rows: the eye drops up to 3.5 m
+ * and tilts up in it since, which looked like a jump.
+ */
+const GO_DOWN = 0.7;
 /** Seconds in which a dive gathers speed, and comes to rest. */
 const SET_OFF = 0.22;
 const SETTLE = 0.3;
@@ -214,10 +220,12 @@ interface Leg {
   rows: number;
   out: number | undefined;
   way: Crossing | undefined;
+  /** Down a living room from its top, where it is seen level: slow and soft (GO_DOWN). A still picture has no such move, and nobody waits for it. */
+  down: boolean;
 }
 
 /**
- * How long each stretch of a dive takes, in seconds. A way down takes the time it was made for. The rest has a speed that
+ * How long each stretch of a dive takes, in seconds. A way down takes the time it was made for, a living room it goes down from the top at least its share of GO_DOWN. The rest has a speed that
  * grows with how far there is to go, but only as far as the next room: a dive through many rooms passes each at the pace of a
  * dive that ends there (owner, 2026-12-26: "make sure to not speed up the animations artificially, let them play out at regular
  * speed, same for the time spent in the layers").
@@ -230,7 +238,7 @@ function pace(legs: readonly Leg[]): number[] {
     if (l.way) return l.way.seconds * (l.to - l.from) * 2;
     if (l.out !== undefined) return l.rows / speed(own.get(k)!);
     const beside = [own.get(k - 1), own.get(k + 1)].filter((n) => n !== undefined);
-    return l.rows / speed(beside.length ? Math.min(...beside) : l.rows);
+    return Math.max(l.down ? (GO_DOWN * l.rows) / ZONE_USUAL : 0, l.rows / speed(beside.length ? Math.min(...beside) : l.rows));
   });
 }
 
@@ -643,13 +651,13 @@ export class Dive implements Backdrop {
     for (let i = Math.floor(a); i <= Math.floor(end); i++) {
       const top = Math.max(a, i);
       const mid = Math.min(end, i + 0.5);
-      if (mid > top) legs.push({ from: top, to: mid, rows: (mid - top) * 2 * zoneOf(stack[i]!.id), out: undefined, way: undefined });
+      if (mid > top) legs.push({ from: top, to: mid, rows: (mid - top) * 2 * zoneOf(stack[i]!.id), out: undefined, way: undefined, down: top === i && this.place(i).room !== undefined });
       const from = Math.max(a, i + 0.5);
       const upTo = Math.min(end, i + 1);
       if (upTo <= from) continue;
       const way = this.oneOff(i);
       if (way) own.set(i, way);
-      legs.push({ from, to: upTo, rows: way ? 0 : ((upTo - from) * 2 * REACH) / BLEND_PACE, out: i, way });
+      legs.push({ from, to: upTo, rows: way ? 0 : ((upTo - from) * 2 * REACH) / BLEND_PACE, out: i, way, down: false });
     }
     const secs = pace(legs);
     const sum = secs.reduce((n, s) => n + s, 0);
@@ -662,7 +670,8 @@ export class Dive implements Backdrop {
       if (p >= 1 || sum === 0) return end;
       let left = done(clamp01(p) * T) * sum;
       for (const [k, l] of legs.entries()) {
-        if (left <= secs[k]!) return l.from + (l.to - l.from) * (left / secs[k]!);
+        const share = left / secs[k]!;
+        if (share <= 1) return l.from + (l.to - l.from) * (l.down ? smooth(share) : share);
         left -= secs[k]!;
       }
       return end;

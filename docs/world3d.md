@@ -50,8 +50,9 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
   transition animations for every layer they pass through, not just the last, since those dives are accompanied by rare answers that would
   warrant a longer animation as a 'reward'"), if that room is warm. Until then only the last crossing had its own. **Nothing is hurried**
   ("let them play out at regular speed, same for the time spent in the layers"): a one-off takes the seconds it was made for whatever the
-  dive, and a room or a usual fall on the way takes what it takes in a dive that ends in the next room (`pace` in `dive.ts`). So the daily's longest dive, a Bit Flip
-  from depth 2 to Kernel, falls for 10.4 s through four one-offs, and Endless's longest for 25 s.
+  dive, and a room or a usual fall on the way takes what it takes in a dive that ends in the next room (`pace` in `dive.ts`). A living room it goes down from the top, where it is
+  seen level, takes 0.7 s at least, softly from end to end (`GO_DOWN`; owner, 2026-12-27: at the fall's own speed, 0.2 to 0.35 s, the drop and the tilt looked like a jump). So the daily's longest dive, a Bit Flip
+  from depth 2 to Kernel, falls for 11.8 s through four one-offs, and Endless's longest for about 27 s.
 - **A long dive waits for its rooms** (owner, 2026-12-26: "long dives don't work on mobile, allow them there"). A phone takes seconds to build a room and holds four, and until then
   whatever did not stand when the dive set off was passed by the usual fall: after a quick answer, everything. Now `Dive.plan` goes only as far as the rooms stand; the
   cursor rests at the top of the last one, rooms left behind are let go, the next is built although the reaction goes on (`waiting`), and the dive goes on, each stretch a passage with sounds of its own

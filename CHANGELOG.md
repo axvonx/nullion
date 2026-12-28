@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- World: on a dive the camera takes about 0.7 s to go down each room it comes into, softly, instead of 0.2 to 0.35 s, which looked like a jump. A dive through four rooms takes about 1.5 s longer. (patch)
+
 ## 0.43.0-alpha — 2026-12-27
 
 - Answers: a pasted emoji and a chat shortcode typed with its colons (:joy:) now count for "Name an emoji"; until now every pasted emoji was rejected. (minor)
