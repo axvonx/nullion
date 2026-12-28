@@ -1,14 +1,20 @@
-# Ring-Three Daemon
+# Minitor
 
 id: crit-me-minix-user · tag: RING-THREE · kind: critter · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
-A tiny amber monitor on two legs walks its lane in small steps, then stops to look back.
+also: Ring-Three Daemon · term: user-mode driver
 
-> MINIX 3 runs its system servers as ordinary processes in user mode, each with an address space of its own.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+Walks its lane in small steps on two brown legs, then stops to look back.
+
+> In MINIX 3 each device driver is an ordinary program with no special powers, so a crash stays its own problem.
+[MINIX 3, Wikipedia](https://en.wikipedia.org/wiki/Minix_3)
 
 ## Sightings
 - me-minix-user · cast:crit-me-minix-user
+
+## Bugs
+Lost in a maze of one corridor.
 
 ## Rumour
 a server with no special powers and a steady walk

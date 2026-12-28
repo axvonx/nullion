@@ -1,14 +1,20 @@
-# Capability Keyring
+# Keyring Circus
 
 id: ke-cred · tag: CAPABILITY · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Three differently cut keys dangle from a heavy brass ring on a wooden post.
+also: Capability Keyring · term: capabilities
 
-> Linux capabilities split the powers of root into separate units that can be granted or dropped one at a time.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Three keys on one ring, so that nobody has to be handed the lot.
+
+> Linux divides the powers of root into separate capabilities, which can be given to a program one by one.
+[capabilities(7), Linux manual](https://man7.org/linux/man-pages/man7/capabilities.7.html)
 
 ## Sightings
 - kernel-entry · cast:ke-cred
+
+## Bugs
+One of the three opens nearly everything.
 
 ## Rumour
 one key, one lock, and no master on the ring

@@ -1,17 +1,20 @@
-# Opcode Punch
+# Hole Story
 
 id: bc-punchcard · tag: OPCODE-PUNCH · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-As tall as a door, it stands in a brass holder, and the pattern of its holes is the order.
+also: Opcode Punch · term: Jacquard loom
 
-> The Jacquard loom read punched cards to choose its threads, an idea Charles Babbage borrowed for his Analytical Engine.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A tall card full of gaps, which are the only part that matters.
+
+> The punched cards of the Jacquard loom inspired Charles Babbage to use cards in his analytical engine.
+[Jacquard machine, Wikipedia](https://en.wikipedia.org/wiki/Jacquard_machine)
 
 ## Sightings
 - bytecode · cast:bc-punchcard
 
 ## Bugs
-Loses all meaning when the stack is dropped on the floor.
+Must on no account be folded.
 
 ## Rumour
 the holes are saying something to the loom

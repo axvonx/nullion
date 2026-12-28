@@ -1,14 +1,20 @@
-# The Libc Codex
+# Vitamin C
 
 id: lib-codex · tag: THE-LIBC-CODEX(3) · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-A heavy brown book with gold clasps that nearly every other book here refers to.
+also: Libc Codex · term: libc
 
-> The C standard library gives programs functions such as printf and malloc, and on Linux most programs link to it.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A heavy red book with gold clasps that nearly every other book here refers to.
+
+> The C library holds the standard functions that any C program can use, and other languages sometimes borrow them.
+[libc(7), Linux manual](https://man7.org/linux/man-pages/man7/libc.7.html)
 
 ## Sightings
 - libraries · cast:lib-codex
+
+## Bugs
+Best taken daily, with a null at the end.
 
 ## Rumour
 the thickest book on the shelf

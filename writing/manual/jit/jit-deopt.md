@@ -2,13 +2,19 @@
 
 id: jit-deopt · tag: UNCOMMON-TRAP · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Under a striped hood, a yellow lever drops now and then and the lit cross starts to blink.
+term: deoptimisation
 
-> When a guess made by the HotSpot compiler proves wrong, a planted trap drops the compiled code back to the interpreter.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A striped booth with a lever, and an X where nobody was expected to stand.
+
+> Java’s optimising compiler leaves a trap on paths it thinks unlikely, which drops the program back to the interpreter.
+[HotSpot glossary, OpenJDK](https://openjdk.org/groups/hotspot/docs/HotSpotGlossary.html)
 
 ## Sightings
 - jit · cast:jit-deopt
+
+## Bugs
+Somebody stands on it every day at noon.
 
 ## Rumour
 when the lever falls, somebody guessed wrong

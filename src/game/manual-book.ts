@@ -78,6 +78,6 @@ const PEOPLE = /\bSilent Bob\b/;
  */
 export function oldName(also: string): string {
   if (PEOPLE.test(also)) return also; // "Silent Bob's guard dog" is already somebody's
-  const said = also.replace(/[\p{L}\p{N}/]+/gu, (w) => (/\p{N}|^.+\p{Lu}/u.test(w) ? w : w.toLowerCase()));
+  const said = also.replace(/[\p{L}\p{N}/_]+/gu, (w) => (/\p{N}|^.+\p{Lu}/u.test(w) ? w : w.toLowerCase()));
   return PHRASES.has(also) || /\p{N}$/u.test(said) ? said : `the ${said}`;
 }

@@ -1,0 +1,857 @@
+[
+ {
+  "id": "us-tty",
+  "file": "writing/manual/userspace/us-tty.md",
+  "name": "Greenscreen",
+  "term": "TTY",
+  "also": "Teletype Terminal",
+  "blurb": "A boxy terminal with green text and a cursor that has been waiting a long time.",
+  "note": "The name TTY is short for teletype, a remote typewriter that served as a terminal before screens did.",
+  "link": {
+   "label": "Terminal devices, TLDP",
+   "url": "https://tldp.org/HOWTO/Text-Terminal-HOWTO-7.html"
+  },
+  "takes": null,
+  "bugs": "Would still like to know where the paper goes."
+ },
+ {
+  "id": "kr-buddyblocks",
+  "file": "writing/manual/kernel-mm/kr-buddyblocks.md",
+  "name": "Block Buddies",
+  "term": "buddy allocator",
+  "also": "Buddy Rack",
+  "blurb": "A steel rack for one whole, one half and two quarters that belong together.",
+  "note": "The buddy allocator splits a block of memory into two equal buddies, and joins them again when both are free.",
+  "link": {
+   "label": "Buddy allocation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Buddy_memory_allocation"
+  },
+  "takes": null,
+  "bugs": "Asked for five, it hands over eight."
+ },
+ {
+  "id": "kr-callboard",
+  "file": "writing/manual/kernel/kr-callboard.md",
+  "name": "Epollster",
+  "term": "epoll",
+  "also": "Epoll Annunciator",
+  "blurb": "A wooden call box with a row of shutters, one for each caller.",
+  "note": "The Linux epoll interface lets a program wait on many files at once, to hear which of them are ready.",
+  "link": {
+   "label": "epoll(7), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man7/epoll.7.html"
+  },
+  "takes": null,
+  "bugs": "Has never had to ask twice."
+ },
+ {
+  "id": "kr-irqbell",
+  "file": "writing/manual/kernel/kr-irqbell.md",
+  "name": "Ring Zero",
+  "term": "interrupt handler",
+  "also": "Interrupt Bell",
+  "blurb": "A yellow bell on a bracket that everything else stops for.",
+  "note": "An interrupt makes a processor put its work aside, save its place and run a handler for whatever rang.",
+  "link": {
+   "label": "Interrupt, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Interrupt"
+  },
+  "takes": null,
+  "bugs": "Considers every matter urgent."
+ },
+ {
+  "id": "kr-metronome",
+  "file": "writing/manual/kernel/kr-metronome.md",
+  "name": "Jiffy",
+  "term": "",
+  "also": "Jiffy Metronome",
+  "blurb": "An iron and brass metronome that has kept the same beat since the machine started.",
+  "note": "Linux measures time in jiffies, and how long one lasts was decided when the kernel was built.",
+  "link": {
+   "label": "time(7), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man7/time.7.html"
+  },
+  "takes": null,
+  "bugs": "Will be with everybody in one of itself."
+ },
+ {
+  "id": "kr-oops",
+  "file": "writing/manual/kernel/kr-oops.md",
+  "name": "Oopsitaph",
+  "term": "kernel oops",
+  "also": "Oops Stone",
+  "blurb": "A small grey headstone with a red crack running down its face.",
+  "note": "A Linux oops is a serious fault that the kernel may survive, though it can no longer be fully relied on.",
+  "link": {
+   "label": "Linux kernel oops, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Linux_kernel_oops"
+  },
+  "takes": null,
+  "bugs": "The deceased is still answering requests."
+ },
+ {
+  "id": "kr-pagetable",
+  "file": "writing/manual/kernel/kr-pagetable.md",
+  "name": "Quadrawer",
+  "term": "page table",
+  "also": "Four-Level Folio",
+  "blurb": "A cabinet of four drawers, each of which holds the way to the next.",
+  "note": "Linux keeps page tables as a hierarchy, now five levels deep, which leads from an address to its page.",
+  "link": {
+   "label": "Page tables, Linux kernel",
+   "url": "https://docs.kernel.org/mm/page_tables.html"
+  },
+  "takes": null,
+  "bugs": "The fifth drawer is on order."
+ },
+ {
+  "id": "kr-rationbox",
+  "file": "writing/manual/kernel-mm/kr-rationbox.md",
+  "name": "Quotable",
+  "term": "process containers",
+  "also": "Cgroup Locker",
+  "blurb": "Three bays of unequal width stand bolted apart, each filled to a level of its own.",
+  "note": "Control groups began at Google in 2006 as “process containers”, and were renamed because “container” meant too many things.",
+  "link": {
+   "label": "cgroups, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cgroups"
+  },
+  "takes": null,
+  "bugs": "Leaves a neighbour’s bay half empty while this one bursts."
+ },
+ {
+  "id": "kr-rolodex",
+  "file": "writing/manual/kernel-mm/kr-rolodex.md",
+  "name": "Rolodecode",
+  "term": "TLB",
+  "also": "TLB Rolodex",
+  "blurb": "A rotary file turned by a red knob, with the last few addresses at the front.",
+  "note": "A translation lookaside buffer remembers recent address translations, so they need not be worked out again.",
+  "link": {
+   "label": "TLB, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Translation_lookaside_buffer"
+  },
+  "takes": null,
+  "bugs": "Keeps quoting a stale card until somebody tells it to flush."
+ },
+ {
+  "id": "kr-schedwheel",
+  "file": "writing/manual/kernel/kr-schedwheel.md",
+  "name": "Fair’s Wheel",
+  "term": "time quantum",
+  "also": "Round-Robin Wheel",
+  "blurb": "A spoked wheel that gives each coloured square its turn at the top.",
+  "note": "A Linux thread under SCHED_RR that has used up its time goes to the end of the queue for its priority.",
+  "link": {
+   "label": "sched(7), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man7/sched.7.html"
+  },
+  "takes": null,
+  "bugs": "The view is excellent and always cut short."
+ },
+ {
+  "id": "kr-semaphore",
+  "file": "writing/manual/kernel/kr-semaphore.md",
+  "name": "Semaphore",
+  "term": "",
+  "also": "Dijkstra Signal",
+  "blurb": "A signal post with three lenses that lets only so many through before it turns red.",
+  "note": "Edsger Dijkstra invented the semaphore in the early 1960s, as a counter that says how many may go on.",
+  "link": {
+   "label": "Semaphore, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Semaphore_(programming)"
+  },
+  "takes": null,
+  "bugs": "Turns red out of principle now and then."
+ },
+ {
+  "id": "kr-slabtray",
+  "file": "writing/manual/kernel-mm/kr-slabtray.md",
+  "name": "Slab Lab",
+  "term": "slab allocator",
+  "also": "Slab Tray",
+  "blurb": "A steel bench with a place each for four brass bottles of exactly one size.",
+  "note": "The slab allocator keeps freed kernel objects ready for the next request for one of the same type.",
+  "link": {
+   "label": "Slab allocation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Slab_allocation"
+  },
+  "takes": null,
+  "bugs": "No other size of bottle has ever been discussed."
+ },
+ {
+  "id": "kr-teletype",
+  "file": "writing/manual/kernel/kr-teletype.md",
+  "name": "Dmessenger",
+  "term": "dmesg",
+  "also": "Dmesg Spooler",
+  "blurb": "A cast-iron machine that punches out the kernel’s remarks on a paper strip.",
+  "note": "The dmesg command prints the kernel’s ring buffer, where the messages it has logged are kept.",
+  "link": {
+   "label": "dmesg(1), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man1/dmesg.1.html"
+  },
+  "takes": null,
+  "bugs": "Says everything once and to nobody in particular."
+ },
+ {
+  "id": "kr-vfsmanifold",
+  "file": "writing/manual/kernel/kr-vfsmanifold.md",
+  "name": "Manifiled",
+  "term": "VFS",
+  "also": "VFS Manifold",
+  "blurb": "One red wheel on a pipe that divides, each branch in a colour of its own.",
+  "note": "SunOS had one of the first virtual file systems, in 1985, so that programs could use local and network files alike.",
+  "link": {
+   "label": "Virtual file system, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Virtual_file_system"
+  },
+  "takes": null,
+  "bugs": "One of the pipes goes to a network and is a little slow."
+ },
+ {
+  "id": "dr-dip",
+  "file": "writing/manual/drivers/dr-dip.md",
+  "name": "Big DIPper",
+  "term": "DIP switch",
+  "also": "DIP Switch",
+  "blurb": "A row of small levers, set by hand once and never explained.",
+  "note": "Old PC expansion cards had DIP switches to choose their interrupt line and memory address by hand.",
+  "link": {
+   "label": "DIP switch, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/DIP_switch"
+  },
+  "takes": null,
+  "bugs": "The leaflet that explains it is in another drawer."
+ },
+ {
+  "id": "dr-hdd",
+  "file": "writing/manual/drivers/dr-hdd.md",
+  "name": "Spinning Rust",
+  "term": "",
+  "also": null,
+  "blurb": "An open drive whose arm hurries across a platter that never stops turning.",
+  "note": "The magnetic layer on a hard disk is typically only 10 to 20 nanometres deep, under a skin of carbon.",
+  "link": {
+   "label": "Hard disk drive, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hard_disk_drive"
+  },
+  "takes": null,
+  "bugs": "Prefers not to be carried while thinking."
+ },
+ {
+  "id": "dr-knifeswitch",
+  "file": "writing/manual/drivers/dr-knifeswitch.md",
+  "name": "Blackout Blade",
+  "term": "runtime PM",
+  "also": "Knife switch",
+  "blurb": "Two copper blades on one handle that cut the power to a whole bay.",
+  "note": "Linux can put a device that is not in use into a low-power state while the rest of the machine runs.",
+  "link": {
+   "label": "Runtime PM, Linux kernel",
+   "url": "https://docs.kernel.org/power/runtime_pm.html"
+  },
+  "takes": null,
+  "bugs": "Whoever is still working in the bay finds out first."
+ },
+ {
+  "id": "dr-mmio",
+  "file": "writing/manual/drivers/dr-mmio.md",
+  "name": "Poker Face",
+  "term": "memory-mapped I/O",
+  "also": "MMIO Register Rack",
+  "blurb": "A rack of small switches and lamps that answers to addresses, as memory would.",
+  "note": "With memory-mapped I/O a device’s registers share the address space, so writing to memory can work a machine.",
+  "link": {
+   "label": "Memory-mapped I/O, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Memory-mapped_I/O_and_port-mapped_I/O"
+  },
+  "takes": null,
+  "bugs": "Reading a lamp twice may give two answers."
+ },
+ {
+  "id": "dr-mouse",
+  "file": "writing/manual/drivers/dr-mouse.md",
+  "name": "Click Bait",
+  "term": "mickey",
+  "also": "PS/2 Rodent",
+  "blurb": "A pale mouse on a long black cord, waiting for a hand.",
+  "note": "The distance that a computer mouse has moved is counted in units called mickeys.",
+  "link": {
+   "label": "Computer mouse, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Computer_mouse"
+  },
+  "takes": null,
+  "bugs": "Runs out of desk at the worst moment."
+ },
+ {
+  "id": "dr-ringbuf",
+  "file": "writing/manual/drivers/dr-ringbuf.md",
+  "name": "Carousend",
+  "term": "descriptor ring",
+  "also": "Descriptor Carousel",
+  "blurb": "A round frame of eight trays that carries packets past a gate and comes back for more.",
+  "note": "A network card has queues of descriptors, and one card may have several so that processors can share the work.",
+  "link": {
+   "label": "Scaling, Linux kernel",
+   "url": "https://docs.kernel.org/networking/scaling.html"
+  },
+  "takes": null,
+  "bugs": "Drops whatever arrives while every tray is taken."
+ },
+ {
+  "id": "dr-usb",
+  "file": "writing/manual/drivers/dr-usb.md",
+  "name": "USBackwards",
+  "term": "USB plug",
+  "also": "Third-Try Plug",
+  "blurb": "A flat plug that fits only after it has been turned over, and then turned back.",
+  "note": "USB-C was the USB plug that finally went in either way up.",
+  "link": {
+   "label": "USB-C, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USB-C"
+  },
+  "takes": null,
+  "bugs": "Was the right way round the first time."
+ },
+ {
+  "id": "oscilloscope",
+  "file": "writing/manual/drivers/oscilloscope.md",
+  "name": "Sine Language",
+  "term": "oscilloscope",
+  "also": "Wave Watcher",
+  "blurb": "A screen on a trolley, drawing one clean wave over and over.",
+  "note": "An oscilloscope draws how a voltage changes over time, to show what an electrical signal really does.",
+  "link": {
+   "label": "Oscilloscope, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oscilloscope"
+  },
+  "takes": null,
+  "bugs": "Every conversation with it goes up and down."
+ },
+ {
+  "id": "silicon-heart",
+  "file": "writing/manual/firmware/silicon-heart.md",
+  "name": "Dome Alone",
+  "term": "ME chip",
+  "also": "Silicon Heart",
+  "blurb": "A chip under a glass bubble, still busy in its drawer when the machine is off.",
+  "note": "Intel’s Management Engine keeps its own software in the same flash chip as the BIOS, in a part set aside for it.",
+  "link": {
+   "label": "Intel Management Engine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_Management_Engine"
+  },
+  "takes": null,
+  "bugs": "Nobody told it that the others had left."
+ },
+ {
+  "id": "floppy-relic",
+  "file": "writing/manual/firmware/floppy-relic.md",
+  "name": "Save Haven",
+  "term": "floppy disk",
+  "also": "Save Icon Relic",
+  "blurb": "A drawer that keeps one old floppy disk out of harm’s way.",
+  "note": "Programs went on drawing a floppy disk on the save button long after the disks themselves were gone.",
+  "link": {
+   "label": "Floppy disk, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Floppy_disk"
+  },
+  "takes": null,
+  "bugs": "Holds 1.44 megabytes and one very old school report."
+ },
+ {
+  "id": "fw-acpirelay",
+  "file": "writing/manual/firmware/fw-acpirelay.md",
+  "name": "Relay Tired",
+  "term": "ACPI sleep states",
+  "also": "ACPI Power Relay",
+  "blurb": "A magnetic switch whose bar drops with a clack when the machine goes to sleep.",
+  "note": "ACPI gives each kind of sleep a number, and in S3, the one usually called standby, the memory stays powered.",
+  "link": {
+   "label": "ACPI, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/ACPI"
+  },
+  "takes": null,
+  "bugs": "Counts S-states to drop off."
+ },
+ {
+  "id": "fw-bootdial",
+  "file": "writing/manual/firmware/fw-bootdial.md",
+  "name": "Dial-a-Boot",
+  "term": "BootOrder",
+  "also": "Boot Selector Dial",
+  "blurb": "A wall dial with four notches that decides which door is tried first.",
+  "note": "UEFI firmware keeps a variable called BootOrder, which an operating system may set to choose what starts next.",
+  "link": {
+   "label": "UEFI, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/UEFI"
+  },
+  "takes": null,
+  "bugs": "Has been turned back to itself by an update."
+ },
+ {
+  "id": "fw-cmos",
+  "file": "writing/manual/firmware/fw-cmos.md",
+  "name": "Cell-by Date",
+  "term": "CR2032",
+  "also": "CMOS Cell",
+  "blurb": "A round battery in a drawer that keeps the time while everything else is off.",
+  "note": "The name CR2032 is a measurement: this lithium cell is 20 mm across and 3.2 mm high.",
+  "link": {
+   "label": "Button cell, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Button_cell"
+  },
+  "takes": null,
+  "bugs": "Once it goes, it is the first of January again."
+ },
+ {
+  "id": "fw-dualbios",
+  "file": "writing/manual/firmware/fw-dualbios.md",
+  "name": "Plan BIOS",
+  "term": "spare BIOS chip",
+  "also": "Dual-BIOS Guard Switch",
+  "blurb": "Two levers side by side, one of them kept in case the other goes bad.",
+  "note": "A BIOS update that is cut short can leave a computer unusable, so some boards carry a second copy.",
+  "link": {
+   "label": "BIOS, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/BIOS"
+  },
+  "takes": null,
+  "bugs": "Nobody has checked that the spare works."
+ },
+ {
+  "id": "fw-jtag",
+  "file": "writing/manual/firmware/fw-jtag.md",
+  "name": "JTAG Along",
+  "term": "JTAG",
+  "also": "JTAG Header",
+  "blurb": "Ten bare pins in a green frame, open to anybody with the right cable.",
+  "note": "JTAG is named after the group that wrote it, the Joint Test Action Group, for testing finished circuit boards.",
+  "link": {
+   "label": "JTAG, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/JTAG"
+  },
+  "takes": null,
+  "bugs": "Tells a stranger everything if asked in the right order."
+ },
+ {
+  "id": "fw-postcard",
+  "file": "writing/manual/firmware/fw-postcard.md",
+  "name": "POSTcode",
+  "term": "POST card",
+  "also": "POST Card",
+  "blurb": "A dark green card that shows two characters and leaves others to work out what they mean.",
+  "note": "The original IBM BIOS sent progress codes to port 80, where a plug-in card could show how far starting up had got.",
+  "link": {
+   "label": "Power-on self-test, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Power-on_self-test"
+  },
+  "takes": null,
+  "bugs": "Wishes somebody were here with the manual."
+ },
+ {
+  "id": "fw-reset",
+  "file": "writing/manual/firmware/fw-reset.md",
+  "name": "Square One",
+  "term": "reset vector",
+  "also": "Reset Switch",
+  "blurb": "A round green button in a steel frame that sends everything back to the beginning.",
+  "note": "After a reset, a modern x86 processor starts at an address only 16 bytes below the 4 GB mark.",
+  "link": {
+   "label": "Reset vector, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reset_vector"
+  },
+  "takes": null,
+  "bugs": "Cannot remember ever having been pressed."
+ },
+ {
+  "id": "master-key",
+  "file": "writing/manual/firmware/master-key.md",
+  "name": "Skeleton Key",
+  "term": "Secure Boot",
+  "also": "Master Key",
+  "blurb": "A green key on a cord, for a lock that is meant to open only for signed firmware.",
+  "note": "In 2016 researchers found a “golden key” to Secure Boot: a signed file of Microsoft’s that could get round it.",
+  "link": {
+   "label": "UEFI, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/UEFI"
+  },
+  "takes": null,
+  "bugs": "There was only ever going to be one copy."
+ },
+ {
+  "id": "r1-ept",
+  "file": "writing/manual/ring-1/r1-ept.md",
+  "name": "Cognate",
+  "term": "EPT",
+  "also": "EPT Gear Translator",
+  "blurb": "Two meshed cogs mounted on a board, turning one kind of address into another.",
+  "note": "Intel’s processors gained a second layer of address translation, for virtual machines, with the Nehalem design.",
+  "link": {
+   "label": "SLAT, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_Level_Address_Translation"
+  },
+  "takes": null,
+  "bugs": "Loses nothing in translation except a little time."
+ },
+ {
+  "id": "r1-eptfault",
+  "file": "writing/manual/ring-1/r1-eptfault.md",
+  "name": "Trip Hazard",
+  "term": "MMIO fault",
+  "also": "EPT Trip Breaker",
+  "blurb": "A small breaker in an open box, its lever thrown because somebody reached for what is not there.",
+  "note": "When a guest touches the address of a pretend device, the page fault brings in KVM, which acts the device out.",
+  "link": {
+   "label": "KVM MMU, Linux kernel",
+   "url": "https://docs.kernel.org/virt/kvm/x86/mmu.html"
+  },
+  "takes": null,
+  "bugs": "Has been reset so often that the lever is shiny."
+ },
+ {
+  "id": "r1-msrdial",
+  "file": "writing/manual/ring-1/r1-msrdial.md",
+  "name": "Exit Poll",
+  "term": "exit reason",
+  "also": "VM-Exit MSR Dial",
+  "blurb": "A dial on a squat pedestal that points at the reason a guest stopped.",
+  "note": "Intel gives every reason for leaving a virtual machine a number: 10 is a CPUID question, and 12 is having nothing to do.",
+  "link": {
+   "label": "vmx.h, Linux source",
+   "url": "https://github.com/torvalds/linux/blob/master/arch/x86/include/uapi/asm/vmx.h"
+  },
+  "takes": null,
+  "bugs": "Nobody has ever answered “other”."
+ },
+ {
+  "id": "r1-postedirq",
+  "file": "writing/manual/ring-1/r1-postedirq.md",
+  "name": "Post Haste",
+  "term": "posted interrupt",
+  "also": "Posted-IRQ Annunciator",
+  "blurb": "A cabinet with three shutters that drops its flag without calling the porter.",
+  "note": "With posted interrupts, the processor itself notes an interrupt as pending for a virtual machine.",
+  "link": {
+   "label": "Intel manual, section 29.6",
+   "url": "https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1179.html"
+  },
+  "takes": null,
+  "bugs": "The porter has started to feel left out."
+ },
+ {
+  "id": "r1-sr-iov",
+  "file": "writing/manual/ring-1/r1-sr-iov.md",
+  "name": "Pipe Dream",
+  "term": "SR-IOV",
+  "also": "SR-IOV Manifold",
+  "blurb": "A heavy main that comes up through the floor and splits into four small ones.",
+  "note": "SR-IOV makes one PCI Express device appear as several, so that virtual machines can each be given one.",
+  "link": {
+   "label": "SR-IOV, Linux kernel",
+   "url": "https://docs.kernel.org/PCI/pci-iov-howto.html"
+  },
+  "takes": null,
+  "bugs": "All four are sure that they are the real one."
+ },
+ {
+  "id": "r1-vcpu",
+  "file": "writing/manual/ring-1/r1-vcpu.md",
+  "name": "V Sign",
+  "term": "vCPU",
+  "also": "vCPU Cartridge",
+  "blurb": "An upright cartridge with a white V, seated in a socket that it shares with others.",
+  "note": "A cloud host can hand out more virtual processors than it has real ones, at some cost in speed.",
+  "link": {
+   "label": "Overcommitting, OpenStack",
+   "url": "https://docs.openstack.org/arch-design/design-compute/design-compute-overcommit.html"
+  },
+  "takes": null,
+  "bugs": "Has not met the other tenants of its socket."
+ },
+ {
+  "id": "frozen-metro",
+  "file": "writing/manual/ring-2/frozen-metro.md",
+  "name": "Suspendulum",
+  "term": "SMI latency",
+  "also": "Stopped Metronome",
+  "blurb": "A metronome caught at the peak of its swing.",
+  "note": "Time taken by System Management Mode can ruin the timing of a system that has to answer at once.",
+  "link": {
+   "label": "SMM, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/System_Management_Mode"
+  },
+  "takes": null,
+  "bugs": "Is due to finish this beat any moment now."
+ },
+ {
+  "id": "r2-b2port",
+  "file": "writing/manual/ring-2/r2-b2port.md",
+  "name": "Press Gang",
+  "term": "port B2",
+  "also": "Bell push",
+  "blurb": "A round button on an iron plate that brings the whole machine to a halt.",
+  "note": "Software can often call up System Management Mode on purpose by writing to the I/O port numbered B2.",
+  "link": {
+   "label": "SMM, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/System_Management_Mode"
+  },
+  "takes": null,
+  "bugs": "Nobody admits to having leaned on it."
+ },
+ {
+  "id": "r2-coin",
+  "file": "writing/manual/ring-2/r2-coin.md",
+  "name": "Toss-Up",
+  "term": "one bit",
+  "also": "Unresolved Bit",
+  "blurb": "A coin stood on edge in a stone holder, showing a one for the time being.",
+  "note": "The answer to a question with two equally likely outcomes holds one shannon of information.",
+  "link": {
+   "label": "Shannon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shannon_(unit)"
+  },
+  "takes": null,
+  "bugs": "Both sides have already claimed it."
+ },
+ {
+  "id": "r2-cracks",
+  "file": "writing/manual/ring-2/r2-cracks.md",
+  "name": "Crack Timing",
+  "term": "time stamp counter",
+  "also": "Skewed Chrono",
+  "blurb": "A pocket watch with split glass, showing a time that nobody else agrees with.",
+  "note": "Linux checks that the clocks of all cores agree, because firmware has been known to set one of them wrong.",
+  "link": {
+   "label": "tsc_sync.c, Linux source",
+   "url": "https://github.com/torvalds/linux/blob/master/arch/x86/kernel/tsc_sync.c"
+  },
+  "takes": null,
+  "bugs": "Is right, and it is everybody else who moved."
+ },
+ {
+  "id": "r2-domino",
+  "file": "writing/manual/ring-2/r2-domino.md",
+  "name": "Falling Short",
+  "term": "SMM",
+  "also": "Mid-Cascade",
+  "blurb": "Four dominoes caught partway through toppling over.",
+  "note": "Every interrupt that an operating system normally handles is switched off as System Management Mode begins.",
+  "link": {
+   "label": "Intel manual, section 34.1",
+   "url": "https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1251.html"
+  },
+  "takes": null,
+  "bugs": "The last one has been bracing itself for years."
+ },
+ {
+  "id": "r2-smbase",
+  "file": "writing/manual/ring-2/r2-smbase.md",
+  "name": "Flagpause",
+  "term": "SMBASE",
+  "also": "Marker flag",
+  "blurb": "A flag stopped in the middle of a flap by a wind that has gone.",
+  "note": "SMBASE marks where a core’s hidden code begins: always the same address after a reset, until the firmware moves it.",
+  "link": {
+   "label": "Intel manual, section 34.11",
+   "url": "https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1264.html"
+  },
+  "takes": null,
+  "bugs": "Marks the spot that it is not supposed to mention."
+ },
+ {
+  "id": "r2-smi-latch",
+  "file": "writing/manual/ring-2/r2-smi-latch.md",
+  "name": "SMItch",
+  "term": "SMI# pin",
+  "also": "SMI Pin Latch",
+  "blurb": "A sprung lever on a wall plate, the only way into this room.",
+  "note": "The only way into System Management Mode is its own interrupt, sent to a pin of the processor or over the bus.",
+  "link": {
+   "label": "Intel manual, section 34.2",
+   "url": "https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1252.html"
+  },
+  "takes": null,
+  "bugs": "There is no lever on the inside."
+ },
+ {
+  "id": "r2-spark",
+  "file": "writing/manual/ring-2/r2-spark.md",
+  "name": "Arc Arrest",
+  "term": "latched NMI",
+  "also": "Latched Pulse",
+  "blurb": "A spark between two metal balls, stopped in the middle of its flash.",
+  "note": "An NMI that arrives during System Management Mode is held until the processor leaves, and only one is kept.",
+  "link": {
+   "label": "Intel manual, section 34.8",
+   "url": "https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1263.html"
+  },
+  "takes": null,
+  "bugs": "A second spark called and was not written down."
+ },
+ {
+  "id": "r2-tseg-fence",
+  "file": "writing/manual/ring-2/r2-tseg-fence.md",
+  "name": "Keep-Outpost",
+  "term": "TSEG",
+  "also": "TSEG Barricade",
+  "blurb": "A short iron fence around ground that is said not to exist.",
+  "note": "System Management Mode’s memory must be guarded from devices too, for many can reach memory without the processor.",
+  "link": {
+   "label": "CHIPSEC SMM DMA check",
+   "url": "https://chipsec.github.io/modules/chipsec.modules.common.smm_dma.html"
+  },
+  "takes": null,
+  "bugs": "The sign on it has been left blank for security reasons."
+ },
+ {
+  "id": "r3-align",
+  "file": "writing/manual/ring-3/r3-align.md",
+  "name": "Cross Purpose",
+  "term": "overlay",
+  "also": "Alignment Mark",
+  "blurb": "A square target with two lines meeting in it, never meant for customers to see.",
+  "note": "A chip is made in many layers, and the pattern of each has to line up with those already there.",
+  "link": {
+   "label": "Overlay control, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Overlay_control"
+  },
+  "takes": null,
+  "bugs": "Is the only part that everybody looks at and nobody uses."
+ },
+ {
+  "id": "r3-bondwire",
+  "file": "writing/manual/ring-3/r3-bondwire.md",
+  "name": "Overarching",
+  "term": "wire bonding",
+  "also": "Gold Bondwire",
+  "blurb": "A thin arch of wire from the edge of the chip to the outside world.",
+  "note": "The wires that join a chip to its package can be under 10 micrometres thick, and makers are moving from gold to copper.",
+  "link": {
+   "label": "Wire bonding, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wire_bonding"
+  },
+  "takes": null,
+  "bugs": "Carries everything and is thanked for nothing."
+ },
+ {
+  "id": "r3-bootrom",
+  "file": "writing/manual/ring-3/r3-bootrom.md",
+  "name": "MasqueROM",
+  "term": "mask ROM",
+  "also": "Mask ROM",
+  "blurb": "A sealed chip on metal legs, whose contents were settled at the factory.",
+  "note": "What a mask ROM holds is part of the pattern printed on the chip, so correcting it means making a new one.",
+  "link": {
+   "label": "Read-only memory, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Read-only_memory"
+  },
+  "takes": null,
+  "bugs": "Stands by every word, having no choice."
+ },
+ {
+  "id": "r3-capbank",
+  "file": "writing/manual/ring-3/r3-capbank.md",
+  "name": "Capacitrio",
+  "term": "decoupling",
+  "also": "Capacitor Bank",
+  "blurb": "Three matching cells that hand out charge when somebody nearby needs it in a hurry.",
+  "note": "A decoupling capacitor is a small local store of energy, which covers a circuit’s sudden demands.",
+  "link": {
+   "label": "Decoupling capacitor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Decoupling_capacitor"
+  },
+  "takes": null,
+  "bugs": "Gives at once and asks for it straight back."
+ },
+ {
+  "id": "r3-mailbox",
+  "file": "writing/manual/ring-3/r3-mailbox.md",
+  "name": "Chit Chute",
+  "term": "HECI",
+  "also": "HECI Chute",
+  "blurb": "An armoured box with a slot, for letters between two processors on one board.",
+  "note": "A computer talks to its Intel Management Engine over HECI, which Linux sees as a PCI device.",
+  "link": {
+   "label": "Intel MEI, Linux kernel",
+   "url": "https://docs.kernel.org/driver-api/mei/mei.html"
+  },
+  "takes": null,
+  "bugs": "Replies are short and never signed."
+ },
+ {
+  "id": "r3-probe",
+  "file": "writing/manual/ring-3/r3-probe.md",
+  "name": "Needle Point",
+  "term": "probe station",
+  "also": "Microprobe Needle",
+  "blurb": "A fine metal point resting on a bare chip, taking down what passes underneath.",
+  "note": "A probe station sets very thin needles on a bare chip to pick up the signals inside it.",
+  "link": {
+   "label": "Probe station, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mechanical_probe_station"
+  },
+  "takes": null,
+  "bugs": "Coughing nearby is discouraged."
+ },
+ {
+  "id": "r3-thermal",
+  "file": "writing/manual/ring-3/r3-thermal.md",
+  "name": "Diodegrees",
+  "term": "thermal diode",
+  "also": "Thermal Diode",
+  "blurb": "A pale stem that notices the heat before anybody else does.",
+  "note": "The voltage across a diode falls as it warms, which is how many processors take their own temperature.",
+  "link": {
+   "label": "Thermal diode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thermal_diode"
+  },
+  "takes": null,
+  "bugs": "Always knows and is rarely asked."
+ },
+ {
+  "id": "rf-tower",
+  "file": "writing/manual/ring-3/rf-tower.md",
+  "name": "Beaconstant",
+  "term": "AMT ports",
+  "also": "Hidden Beacon",
+  "blurb": "A white mast that sends rings out from the bottom of the machine while it sleeps.",
+  "note": "Intel’s remote management picks messages for ports 16992 to 16995 out of the computer’s own network traffic.",
+  "link": {
+   "label": "Intel AMT, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_Active_Management_Technology"
+  },
+  "takes": null,
+  "bugs": "The machine upstairs has no idea who is calling."
+ },
+ {
+  "id": "net-cable",
+  "file": "writing/manual/internet/net-cable.md",
+  "name": "High Fibre",
+  "term": "submarine cable",
+  "also": "Abyssal Trunkline",
+  "blurb": "A sawn-off length of cable, thick as a barrel, with lit threads of glass at its cut end.",
+  "note": "Sharks have been recorded biting submarine cables, and in 1873 a whale damaged one in the Persian Gulf.",
+  "link": {
+   "label": "Submarine cables, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Submarine_communications_cable"
+  },
+  "takes": null,
+  "bugs": "Spends its repair budget on anchors and fishing gear."
+ },
+ {
+  "id": "net-cipher",
+  "file": "writing/manual/internet/net-cipher.md",
+  "name": "Secret Handshake",
+  "term": "TLS handshake",
+  "also": "TLS Cipher Drum",
+  "blurb": "Three notched rings in a brass cradle that turn until both ends have the same setting.",
+  "note": "In a TLS handshake two ends agree on a cipher and a shared key, on a line that others may be listening to.",
+  "link": {
+   "label": "TLS, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Transport_Layer_Security"
+  },
+  "takes": null,
+  "bugs": "Nobody else can follow, including the person who set it."
+ }
+]

@@ -1,14 +1,20 @@
-# Unmaskable Flare
+# Flare Enough
 
 id: ka-nmi · tag: UNMASKABLE · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-An alarm beacon on a short stem, built without an off switch.
+also: Unmaskable Flare · term: NMI
 
-> A non-maskable interrupt is not held off when the processor disables ordinary interrupts, so it can catch a hung core.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A red alarm beacon on a short stem, built without an off switch.
+
+> Some interrupts cannot be ignored by the usual means, and are often kept for hardware faults that need attention at once.
+[Non-maskable interrupt, Wikipedia](https://en.wikipedia.org/wiki/Non-maskable_interrupt)
 
 ## Sightings
 - kernel-arch · cast:ka-nmi
+
+## Bugs
+The complaints box was fitted out of earshot.
 
 ## Rumour
 it rings for those who stopped listening

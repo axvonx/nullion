@@ -1,0 +1,857 @@
+[
+ {
+  "id": "net-ixp",
+  "file": "writing/manual/internet/net-ixp.md",
+  "name": "Cordial",
+  "term": "internet exchange",
+  "also": "Peering Exchange",
+  "blurb": "A patch board where networks are plugged into one another with coloured leads.",
+  "note": "At an internet exchange point networks hand traffic straight to each other, with no third network in between.",
+  "link": {
+   "label": "Internet exchange, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Internet_exchange_point"
+  },
+  "takes": null,
+  "bugs": "Nobody dares to tidy the leads."
+ },
+ {
+  "id": "net-milestone",
+  "file": "writing/manual/internet/net-milestone.md",
+  "name": "Numbstone",
+  "term": "AS number",
+  "also": "AS Milestone",
+  "blurb": "A roadside marker with snow on its shoulders and a brass plate that reads AS1.",
+  "note": "Each large network on the internet has a number, and until 2007 there was room for only 65,536 of them.",
+  "link": {
+   "label": "Autonomous system, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Autonomous_system_(Internet)"
+  },
+  "takes": null,
+  "bugs": "Does not say how far it is to AS2."
+ },
+ {
+  "id": "net-parcel",
+  "file": "writing/manual/internet/net-parcel.md",
+  "name": "Packet Lunch",
+  "term": "best effort",
+  "also": "Datagram Parcel",
+  "blurb": "A box tied with string and sealed with wax, still waiting to be collected.",
+  "note": "The Internet Protocol promises only its best effort, so a packet may be lost, repeated or late.",
+  "link": {
+   "label": "Internet Protocol, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Internet_Protocol"
+  },
+  "takes": null,
+  "bugs": "Marked fragile, which nobody downstream reads."
+ },
+ {
+  "id": "net-rolodex",
+  "file": "writing/manual/internet/net-rolodex.md",
+  "name": "Name Dropper",
+  "term": "DNS",
+  "also": "DNS Rolodex",
+  "blurb": "A rotary card file, stuffed to bursting, that knows where everybody lives.",
+  "note": "The Domain Name System is often likened to a phone book, as it turns the names of computers into addresses.",
+  "link": {
+   "label": "Domain Name System, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+  },
+  "takes": null,
+  "bugs": "Is blamed for everything, and is guilty about half the time."
+ },
+ {
+  "id": "net-router",
+  "file": "writing/manual/internet/net-router.md",
+  "name": "Gatewayward",
+  "term": "default gateway",
+  "also": "Default Gateway",
+  "blurb": "A box with two aerials that takes whatever nobody else knows how to deliver.",
+  "note": "A computer sends traffic to its default gateway when no other route matches the address.",
+  "link": {
+   "label": "Default gateway, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Default_gateway"
+  },
+  "takes": null,
+  "bugs": "Works again after a short rest."
+ },
+ {
+  "id": "net-signpost",
+  "file": "writing/manual/internet/net-signpost.md",
+  "name": "Hearsay Post",
+  "term": "BGP",
+  "also": "BGP Signpost",
+  "blurb": "A post whose arms point to other networks, on the word of the networks next door.",
+  "note": "With BGP, networks tell one another which addresses they can reach, and a false claim can lead traffic astray.",
+  "link": {
+   "label": "BGP, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Border_Gateway_Protocol"
+  },
+  "takes": null,
+  "bugs": "One of the arms was put up by somebody just passing."
+ },
+ {
+  "id": "spinner-wheel",
+  "file": "writing/manual/application/spinner-wheel.md",
+  "name": "Spinterval",
+  "term": "throbber",
+  "also": "Eternal Spinner",
+  "blurb": "A ring of dots on a stand, with a glow that goes round and never arrives.",
+  "note": "The Mosaic browser of the early 1990s showed that it was busy with a logo that moved while a page downloaded.",
+  "link": {
+   "label": "Throbber, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Throbber"
+  },
+  "takes": null,
+  "bugs": "Has been nearly there since lunch."
+ },
+ {
+  "id": "trash-bin",
+  "file": "writing/manual/application/trash-bin.md",
+  "name": "Bin There",
+  "term": "deleted file",
+  "also": "Recycle Goblin",
+  "blurb": "A teal dustbin on two orange feet, with its lid on tight.",
+  "note": "A deleted file often stays on the disk until other files take its place, which is how recovery tools find it.",
+  "link": {
+   "label": "File deletion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/File_deletion"
+  },
+  "takes": null,
+  "bugs": "Will not say what is inside, but it rattles."
+ },
+ {
+  "id": "br-box-matryoshka",
+  "file": "writing/manual/browser/br-box-matryoshka.md",
+  "name": "Nesting Instinct",
+  "term": "box model",
+  "also": "Box-Model Dolls",
+  "blurb": "Three painted dolls in a row, each made to fit around the next.",
+  "note": "In CSS every element is a box within boxes: its content, then padding, then a border, then a margin.",
+  "link": {
+   "label": "The box model, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model"
+  },
+  "takes": null,
+  "bugs": "The smallest one does all the work."
+ },
+ {
+  "id": "br-cookie",
+  "file": "writing/manual/browser/br-cookie.md",
+  "name": "Smart Cookie",
+  "term": "third-party cookie",
+  "also": "Third-Party Crumb",
+  "blurb": "A large biscuit on a stand with one bite out of it, which it can describe in detail.",
+  "note": "A third-party cookie is set by a site other than the one being visited, so it can follow a reader between sites.",
+  "link": {
+   "label": "Third-party cookies, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/Privacy/Guides/Third-party_cookies"
+  },
+  "takes": null,
+  "bugs": "Would like to be accepted."
+ },
+ {
+  "id": "br-cors-turnstile",
+  "file": "writing/manual/browser/br-cors-turnstile.md",
+  "name": "CORStile",
+  "term": "CORS preflight",
+  "also": "Preflight Turnstile",
+  "blurb": "A gate with three arms and a red lamp, where visitors from other sites are checked first.",
+  "note": "Before some requests to another site, a browser first sends a small one to ask whether the real one is allowed.",
+  "link": {
+   "label": "CORS, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS"
+  },
+  "takes": null,
+  "bugs": "Turns away its own staff more often than strangers."
+ },
+ {
+  "id": "br-dom-bonsai",
+  "file": "writing/manual/browser/br-dom-bonsai.md",
+  "name": "Root Element",
+  "term": "DOM",
+  "also": "DOM Bonsai",
+  "blurb": "A small tree in a pot, with a label hung on every branch.",
+  "note": "A browser holds a page as a tree called the DOM, in which every branch ends in a node.",
+  "link": {
+   "label": "Document Object Model, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model"
+  },
+  "takes": null,
+  "bugs": "Has been pruned by a script while nobody was looking."
+ },
+ {
+  "id": "br-paint-roller",
+  "file": "writing/manual/browser/br-paint-roller.md",
+  "name": "Wet Paint",
+  "term": "repaint",
+  "also": "Repaint Roller",
+  "blurb": "A roller in a tray of green, ready for the next change to the page.",
+  "note": "A browser repaints a page when its look changes, often after working out afresh where everything goes.",
+  "link": {
+   "label": "Repaint, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Glossary/Repaint"
+  },
+  "takes": null,
+  "bugs": "Has touched up the same corner sixty times this second."
+ },
+ {
+  "id": "br-perf-recorder",
+  "file": "writing/manual/browser/br-perf-recorder.md",
+  "name": "Jankograph",
+  "term": "jank",
+  "also": "Frame Seismograph",
+  "blurb": "A chart recorder whose bars turn red whenever a page stumbles.",
+  "note": "Jank is sluggishness in a page, usually caused by a long task that keeps the browser from drawing.",
+  "link": {
+   "label": "Jank, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Glossary/Jank"
+  },
+  "takes": null,
+  "bugs": "Its own bench wobbles."
+ },
+ {
+  "id": "br-shadow-screen",
+  "file": "writing/manual/browser/br-shadow-screen.md",
+  "name": "Shadow Cabinet",
+  "term": "shadow DOM",
+  "also": "Shadow-DOM Screen",
+  "blurb": "A folding screen of frosted glass, with somebody’s outline standing behind it.",
+  "note": "Parts of a page can live in a shadow DOM, where the styles of the page outside do not reach them.",
+  "link": {
+   "label": "Shadow DOM, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_shadow_DOM"
+  },
+  "takes": null,
+  "bugs": "Whoever is behind it dresses to other rules."
+ },
+ {
+  "id": "br-viewport",
+  "file": "writing/manual/browser/br-viewport.md",
+  "name": "Cropped Top",
+  "term": "above the fold",
+  "also": "Fold",
+  "blurb": "A billboard-sized window that shows the start of a page and nothing below it.",
+  "note": "Web designers borrowed “above the fold” from newspapers, which are displayed folded with the top half showing.",
+  "link": {
+   "label": "Above the fold, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Above_the_fold"
+  },
+  "takes": null,
+  "bugs": "Has heard that there is a footer."
+ },
+ {
+  "id": "br-worker-pager",
+  "file": "writing/manual/browser/br-worker-pager.md",
+  "name": "Page Turner",
+  "term": "service worker",
+  "also": "Service-Worker Pager",
+  "blurb": "A pocket beeper on a stand that stays on call for a site.",
+  "note": "A service worker is a script that runs apart from the page and can answer its requests when there is no network.",
+  "link": {
+   "label": "Service workers, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API"
+  },
+  "takes": null,
+  "bugs": "Beeps to say that nothing has happened."
+ },
+ {
+  "id": "bc-bonsai",
+  "file": "writing/manual/bytecode/bc-bonsai.md",
+  "name": "Bonsyntax",
+  "term": "abstract syntax",
+  "also": "Syntax Bonsai",
+  "blurb": "A small potted tree, trimmed until only the parts that mean something are left.",
+  "note": "A compiler’s syntax tree leaves out brackets, because the shape of the tree already shows what belongs together.",
+  "link": {
+   "label": "Abstract syntax tree, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Abstract_syntax_tree"
+  },
+  "takes": null,
+  "bugs": "One missing semicolon and it will not grow at all."
+ },
+ {
+  "id": "bc-chopper",
+  "file": "writing/manual/bytecode/bc-chopper.md",
+  "name": "Lexecutioner",
+  "term": "lexer",
+  "also": "Token Guillotine",
+  "blurb": "A blade on a bench that cuts a long strip of code into short coloured pieces.",
+  "note": "A lexer turns program text into tokens such as names, operators and brackets, before anything else reads it.",
+  "link": {
+   "label": "Lexical analysis, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lexical_analysis"
+  },
+  "takes": null,
+  "bugs": "Leaves the meaning to whoever is next on the bench."
+ },
+ {
+  "id": "bc-compass",
+  "file": "writing/manual/bytecode/bc-compass.md",
+  "name": "Dividing Line",
+  "term": "line numbers",
+  "also": "Offset Caliper",
+  "blurb": "A pair of brass dividers that measures how far along a piece of code is.",
+  "note": "A Java class file can hold a table that leads a debugger from the bytecode back to a line of the source.",
+  "link": {
+   "label": "Class file format, Java",
+   "url": "https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html"
+  },
+  "takes": null,
+  "bugs": "Points firmly at the line after the mistake."
+ },
+ {
+  "id": "bc-constpool",
+  "file": "writing/manual/bytecode/bc-constpool.md",
+  "name": "Cubbyhold",
+  "term": "constant pool",
+  "also": "Constant Cubbies",
+  "blurb": "A case of pigeonholes with one fixed thing in each.",
+  "note": "Java bytecode refers to names and constants by their place in a table that every class file carries.",
+  "link": {
+   "label": "Class file format, Java",
+   "url": "https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html"
+  },
+  "takes": null,
+  "bugs": "Will not hear of anything being moved."
+ },
+ {
+  "id": "bc-metronome",
+  "file": "writing/manual/bytecode/bc-metronome.md",
+  "name": "Beat Counter",
+  "term": "program counter",
+  "also": "Bytecode Metronome",
+  "blurb": "A blue metronome on brass feet that moves on by one instruction with each swing.",
+  "note": "A program counter usually goes up by one step as each instruction is fetched, and a jump writes a new place into it.",
+  "link": {
+   "label": "Program counter, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Program_counter"
+  },
+  "takes": null,
+  "bugs": "Loses count at every jump and never admits it."
+ },
+ {
+  "id": "bc-parsetree",
+  "file": "writing/manual/bytecode/bc-parsetree.md",
+  "name": "Treetotal",
+  "term": "parse tree",
+  "also": "Parse Tree",
+  "blurb": "A tree of boxes on arms, with one square at the top and a row of small ones below.",
+  "note": "In a parse tree the inner nodes are categories of the grammar, and the leaves are the words themselves.",
+  "link": {
+   "label": "Parse tree, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Parse_tree"
+  },
+  "takes": null,
+  "bugs": "Reads everything twice when it is ambiguous."
+ },
+ {
+  "id": "bc-pez",
+  "file": "writing/manual/bytecode/bc-pez.md",
+  "name": "Stack Snack",
+  "term": "max_stack",
+  "also": "Operand Dispenser",
+  "blurb": "A spring-loaded dispenser that always gives out the one that went in last.",
+  "note": "Every compiled Java method states in advance how deep its stack of values will ever get.",
+  "link": {
+   "label": "Class file format, Java",
+   "url": "https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html"
+  },
+  "takes": null,
+  "bugs": "The one at the bottom has been there since the start."
+ },
+ {
+  "id": "bc-punchcard",
+  "file": "writing/manual/bytecode/bc-punchcard.md",
+  "name": "Hole Story",
+  "term": "Jacquard loom",
+  "also": "Opcode Punch",
+  "blurb": "A tall card full of gaps, which are the only part that matters.",
+  "note": "The punched cards of the Jacquard loom inspired Charles Babbage to use cards in his analytical engine.",
+  "link": {
+   "label": "Jacquard machine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jacquard_machine"
+  },
+  "takes": null,
+  "bugs": "Must on no account be folded."
+ },
+ {
+  "id": "bc-switchyard",
+  "file": "writing/manual/bytecode/bc-switchyard.md",
+  "name": "Point Taken",
+  "term": "branch",
+  "also": "Branch Switch",
+  "blurb": "Two tall levers beside a fork in the track, with a lamp for each way.",
+  "note": "A branch instruction sends a program elsewhere, either always or only if some condition holds.",
+  "link": {
+   "label": "Branch, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Branch_(computer_science)"
+  },
+  "takes": null,
+  "bugs": "The other track is purely theoretical today."
+ },
+ {
+  "id": "gc-sweeper",
+  "file": "writing/manual/runtime/gc-sweeper.md",
+  "name": "Barrowed Time",
+  "term": "garbage collection",
+  "also": "Collector",
+  "blurb": "A rusty cart of rubble with a broom leaned against it, ready for the next round.",
+  "note": "John McCarthy invented garbage collection around 1959, to make memory simpler to manage in Lisp.",
+  "link": {
+   "label": "Garbage collection, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)"
+  },
+  "takes": null,
+  "bugs": "Everything stops when it comes through."
+ },
+ {
+  "id": "rt-eventloop",
+  "file": "writing/manual/runtime/rt-eventloop.md",
+  "name": "Loopwatch",
+  "term": "event loop",
+  "also": "Event Loop",
+  "blurb": "A round hanging clock with one hand, which asks what is next each time it comes about.",
+  "note": "A JavaScript event loop finishes each job completely before it takes up the next one.",
+  "link": {
+   "label": "Execution model, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model"
+  },
+  "takes": null,
+  "bugs": "One slow job, and it is quarter past for everybody."
+ },
+ {
+  "id": "rt-finalizer",
+  "file": "writing/manual/runtime/rt-finalizer.md",
+  "name": "Departure Lounge",
+  "term": "finalizer",
+  "also": "Finalizer Queue",
+  "blurb": "A shelf where three crates queue for a small door that may or may not open.",
+  "note": "A finalizer is meant to tidy up after an object, but it may be called late or not at all.",
+  "link": {
+   "label": "Finalizer, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Finalizer"
+  },
+  "takes": null,
+  "bugs": "The red crate has started to unpack."
+ },
+ {
+  "id": "rt-hashmap",
+  "file": "writing/manual/runtime/rt-hashmap.md",
+  "name": "Hashelf",
+  "term": "hash table",
+  "also": "Hash Map",
+  "blurb": "A narrow cabinet of five drawers that knows at once which one to open.",
+  "note": "A hash table works out from a key where its value belongs, so finding it takes about as long however many there are.",
+  "link": {
+   "label": "Hash table, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hash_table"
+  },
+  "takes": null,
+  "bugs": "Two things wanted the same drawer, and it is awkward."
+ },
+ {
+  "id": "rt-interp",
+  "file": "writing/manual/bytecode/rt-interp.md",
+  "name": "Arrow Dynamic",
+  "term": "PEP 659",
+  "also": "Bytecode Interpreter",
+  "blurb": "Three stone tiles that say up, round again and down, and are taken one at a time.",
+  "note": "Newer versions of Python swap a busy instruction for a faster one made for the types it keeps meeting.",
+  "link": {
+   "label": "PEP 659, Python",
+   "url": "https://peps.python.org/pep-0659/"
+  },
+  "takes": null,
+  "bugs": "Takes “round again” rather literally."
+ },
+ {
+  "id": "rt-refcount",
+  "file": "writing/manual/runtime/rt-refcount.md",
+  "name": "Counterweight",
+  "term": "sys.getrefcount",
+  "also": "Reference Counter",
+  "blurb": "A blue block hung in a frame, with a red tag for how many are still holding on.",
+  "note": "Ask Python how many references an object has and the answer is usually one too many, since asking makes another.",
+  "link": {
+   "label": "sys.getrefcount, Python",
+   "url": "https://docs.python.org/3/library/sys.html#sys.getrefcount"
+  },
+  "takes": null,
+  "bugs": "Comes down with a bump at zero."
+ },
+ {
+  "id": "jit-deopt",
+  "file": "writing/manual/jit/jit-deopt.md",
+  "name": "Uncommon Trap",
+  "term": "deoptimisation",
+  "also": null,
+  "blurb": "A striped booth with a lever, and an X where nobody was expected to stand.",
+  "note": "Java’s optimising compiler leaves a trap on paths it thinks unlikely, which drops the program back to the interpreter.",
+  "link": {
+   "label": "HotSpot glossary, OpenJDK",
+   "url": "https://openjdk.org/groups/hotspot/docs/HotSpotGlossary.html"
+  },
+  "takes": null,
+  "bugs": "Somebody stands on it every day at noon."
+ },
+ {
+  "id": "jit-forge",
+  "file": "writing/manual/jit/jit-forge.md",
+  "name": "Hearthrob",
+  "term": "Strongtalk",
+  "also": "Hotspot Hearth",
+  "blurb": "A lilac furnace with a bright grate, fed with whatever code is used the most.",
+  "note": "The technology behind Java’s HotSpot was first built for another language, a version of Smalltalk called Strongtalk.",
+  "link": {
+   "label": "HotSpot, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/HotSpot_(virtual_machine)"
+  },
+  "takes": null,
+  "bugs": "Has no time for code that runs once."
+ },
+ {
+  "id": "jit-inline-cache",
+  "file": "writing/manual/jit/jit-inline-cache.md",
+  "name": "Key Witness",
+  "term": "inline cache",
+  "also": "Hot Key Hook",
+  "blurb": "A brass latch-opener framed on a post, exactly where it was needed the last time.",
+  "note": "An inline cache remembers what a method lookup found, right at the place in the code that asked.",
+  "link": {
+   "label": "Inline caching, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Inline_caching"
+  },
+  "takes": null,
+  "bugs": "Will swear to it until somebody new turns up."
+ },
+ {
+  "id": "jit-megamorphic",
+  "file": "writing/manual/jit/jit-megamorphic.md",
+  "name": "Dialemma",
+  "term": "megamorphic",
+  "also": "Many-Way Dial",
+  "blurb": "A wheel with eight brass studs and one pointer, which has stopped trying to choose.",
+  "note": "When one spot in a program has met too many shapes of object, V8 calls it megamorphic and stops tracking them.",
+  "link": {
+   "label": "Monomorphism, mrale.ph",
+   "url": "https://mrale.ph/blog/2015/01/11/whats-up-with-monomorphism.html"
+  },
+  "takes": null,
+  "bugs": "Answers every question with “it depends”."
+ },
+ {
+  "id": "jit-osr-switch",
+  "file": "writing/manual/jit/jit-osr-switch.md",
+  "name": "Sidetracked",
+  "term": "OSR",
+  "also": "Mid-Run Switch",
+  "blurb": "A lever beside a short railway, with a wagon already on its way over the points.",
+  "note": "Java can move a loop that is already running from the interpreter to compiled code, without starting it again.",
+  "link": {
+   "label": "HotSpot glossary, OpenJDK",
+   "url": "https://openjdk.org/groups/hotspot/docs/HotSpotGlossary.html"
+  },
+  "takes": null,
+  "bugs": "The passengers noticed only that it got quieter."
+ },
+ {
+  "id": "jit-register-anvil",
+  "file": "writing/manual/jit/jit-register-anvil.md",
+  "name": "Anvilable",
+  "term": "register spill",
+  "also": "Register Anvil",
+  "blurb": "A lilac block with room for four hot bars at once, and one of them always glowing.",
+  "note": "A processor has few registers, so a compiler has to spill what does not fit into memory, which is far slower.",
+  "link": {
+   "label": "Register allocation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Register_allocation"
+  },
+  "takes": null,
+  "bugs": "A fifth bar has been waiting on the floor since morning."
+ },
+ {
+  "id": "jit-trace-recorder",
+  "file": "writing/manual/jit/jit-trace-recorder.md",
+  "name": "Highlight Reel",
+  "term": "trace guard",
+  "also": "Spark Reel",
+  "blurb": "A film spool that holds one glowing strip, the path a loop took last time.",
+  "note": "A recorded trace has guards in it, quick checks that things are still as they were when it was made.",
+  "link": {
+   "label": "Tracing JIT, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tracing_just-in-time_compilation"
+  },
+  "takes": null,
+  "bugs": "Leaves out every wrong turn."
+ },
+ {
+  "id": "jit-warmup-bellows",
+  "file": "writing/manual/jit/jit-warmup-bellows.md",
+  "name": "Bellow Average",
+  "term": "warm-up time",
+  "also": "Warmup Bellows",
+  "blurb": "A big wedge on legs that puffs away at a small bowl of coals.",
+  "note": "A program on a JIT compiler may start slowly, and the harder the compiler works the longer that first delay is.",
+  "link": {
+   "label": "JIT compilation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Just-in-time_compilation"
+  },
+  "takes": null,
+  "bugs": "By the time it is ready, the benchmark is over."
+ },
+ {
+  "id": "ld-abi-gauge",
+  "file": "writing/manual/linker/ld-abi-gauge.md",
+  "name": "Caliperfect",
+  "term": "struct padding",
+  "also": "ABI Caliper",
+  "blurb": "A pair of yellow jaws that closes on a part to see whether it will fit.",
+  "note": "Compilers leave unused bytes between the parts of a record, so that each part sits where the processor reads it best.",
+  "link": {
+   "label": "Data alignment, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Data_structure_alignment"
+  },
+  "takes": null,
+  "bugs": "Off by one byte is off."
+ },
+ {
+  "id": "ld-elf-canister",
+  "file": "writing/manual/linker/ld-elf-canister.md",
+  "name": "Abracanister",
+  "term": "ELF magic",
+  "also": "ELF Header Canister",
+  "blurb": "A riveted metal flask with a label that says what is in it before anybody opens the lid.",
+  "note": "Every ELF file, the usual kind of Linux program, opens with four magic bytes: 7F and then the letters E, L and F.",
+  "link": {
+   "label": "elf(5), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man5/elf.5.html"
+  },
+  "takes": null,
+  "bugs": "Says the word itself and is impressed each time."
+ },
+ {
+  "id": "ld-got-rack",
+  "file": "writing/manual/linker/ld-got-rack.md",
+  "name": "GOT Hooked",
+  "term": "offset table",
+  "also": "GOT Key-Rack",
+  "blurb": "A dark board of hooks, one for every name that the program will have to look up.",
+  "note": "The Global Offset Table lets a program run correctly wherever in memory it has been loaded.",
+  "link": {
+   "label": "Global Offset Table, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Global_Offset_Table"
+  },
+  "takes": null,
+  "bugs": "The large one opens nothing and is there for show."
+ },
+ {
+  "id": "ld-lazy",
+  "file": "writing/manual/linker/ld-lazy.md",
+  "name": "Spring Break",
+  "term": "RTLD_LAZY",
+  "also": "Deferred Resolver",
+  "blurb": "A sprung arm held back by a pin, which will do its work when somebody finally asks.",
+  "note": "Only functions can wait to be looked up at their first call; a library’s variables are all settled as it loads.",
+  "link": {
+   "label": "dlopen(3), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man3/dlopen.3.html"
+  },
+  "takes": null,
+  "bugs": "Is not late, because nobody has needed it."
+ },
+ {
+  "id": "ld-plt-jumper",
+  "file": "writing/manual/linker/ld-plt-jumper.md",
+  "name": "Jump Lead",
+  "term": "PLT",
+  "also": "PLT Jump-Jack",
+  "blurb": "A copper hoop from one terminal to the next, for calls that have to go somewhere else.",
+  "note": "A call to a library function often goes to a small stub first, which reads the real address and jumps there.",
+  "link": {
+   "label": "PLT, MaskRay",
+   "url": "https://maskray.me/blog/2021-09-19-all-about-procedure-linkage-table"
+  },
+  "takes": null,
+  "bugs": "Adds one hop and expects to be thanked."
+ },
+ {
+  "id": "ld-rpath-post",
+  "file": "writing/manual/linker/ld-rpath-post.md",
+  "name": "RPATHfinder",
+  "term": "RPATH",
+  "also": "RPATH Signpost",
+  "blurb": "A signpost with three arms, which are always tried in the same order.",
+  "note": "A Linux program can carry its own list of places to look for libraries, called RPATH or the newer RUNPATH.",
+  "link": {
+   "label": "ld.so(8), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man8/ld.so.8.html"
+  },
+  "takes": null,
+  "bugs": "All three arms point to a folder on somebody else’s laptop."
+ },
+ {
+  "id": "ld-splicer",
+  "file": "writing/manual/linker/ld-splicer.md",
+  "name": "Splice Rack",
+  "term": "relocation",
+  "also": "Relocation Splicer",
+  "blurb": "A bench with two reels and a blade, for joining pieces that were made apart.",
+  "note": "Relocation gives each part of a program its address, then corrects the code and data that refer to it.",
+  "link": {
+   "label": "Relocation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Relocation_(computing)"
+  },
+  "takes": null,
+  "bugs": "The join is invisible unless somebody mentions it."
+ },
+ {
+  "id": "ld-switchboard",
+  "file": "writing/manual/linker/ld-switchboard.md",
+  "name": "Switchblades",
+  "term": "weak symbol",
+  "also": "Symbol Switchboard",
+  "blurb": "A dark board of copper blades, each one open or closed onto a name.",
+  "note": "When two parts of a program define the same name, a strong symbol can override a weak one.",
+  "link": {
+   "label": "Weak symbol, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Weak_symbol"
+  },
+  "takes": null,
+  "bugs": "The weak ones never complain, and are listed anyway."
+ },
+ {
+  "id": "ke-cred",
+  "file": "writing/manual/kernel-entry/ke-cred.md",
+  "name": "Keyring Circus",
+  "term": "capabilities",
+  "also": "Capability Keyring",
+  "blurb": "Three keys on one ring, so that nobody has to be handed the lot.",
+  "note": "Linux divides the powers of root into separate capabilities, which can be given to a program one by one.",
+  "link": {
+   "label": "capabilities(7), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man7/capabilities.7.html"
+  },
+  "takes": null,
+  "bugs": "One of the three opens nearly everything."
+ },
+ {
+  "id": "ke-gatehouse",
+  "file": "writing/manual/kernel-entry/ke-gatehouse.md",
+  "name": "Syscastle",
+  "term": "SYSCALL",
+  "also": "Syscall Gatehouse",
+  "blurb": "A stone gate with two towers, the one way in from the programs outside.",
+  "note": "The x86 SYSCALL instruction jumps to one address, which the kernel has put in a register for the purpose.",
+  "link": {
+   "label": "SYSCALL, x86 reference",
+   "url": "https://www.felixcloutier.com/x86/syscall"
+  },
+  "takes": null,
+  "bugs": "The guards ask for a number and never a name."
+ },
+ {
+  "id": "ke-ioctl",
+  "file": "writing/manual/kernel-entry/ke-ioctl.md",
+  "name": "Wheeler Dealer",
+  "term": "ioctl",
+  "also": "Ioctl Valve Manifold",
+  "blurb": "A fat pipe with three hand valves, for whatever reading and writing cannot do.",
+  "note": "The ioctl call covers what reading and writing cannot say, such as telling a CD drive to eject its disc.",
+  "link": {
+   "label": "ioctl, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ioctl"
+  },
+  "takes": null,
+  "bugs": "Nobody remembers what the third valve is for."
+ },
+ {
+  "id": "ke-ptrace",
+  "file": "writing/manual/kernel-entry/ke-ptrace.md",
+  "name": "Eyeful Tower",
+  "term": "ptrace",
+  "also": "Ptrace Periscope",
+  "blurb": "A yellow periscope on three legs that looks into other programs as they run.",
+  "note": "With ptrace, one Linux process can watch and steer another, which is how debuggers set breakpoints.",
+  "link": {
+   "label": "ptrace(2), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man2/ptrace.2.html"
+  },
+  "takes": null,
+  "bugs": "Whoever is being watched has stopped to wave."
+ },
+ {
+  "id": "ke-seccomp",
+  "file": "writing/manual/kernel-entry/ke-seccomp.md",
+  "name": "Strainer Danger",
+  "term": "strict mode",
+  "also": "Syscall Sieve",
+  "blurb": "A yellow hopper over three sieves that lets very little fall through.",
+  "note": "In its strict mode, seccomp leaves a thread four calls: read, write, exit and return from a signal.",
+  "link": {
+   "label": "seccomp(2), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man2/seccomp.2.html"
+  },
+  "takes": null,
+  "bugs": "What is caught in it is not given back."
+ },
+ {
+  "id": "ke-uaccess",
+  "file": "writing/manual/kernel-entry/ke-uaccess.md",
+  "name": "Copy Desk",
+  "term": "copy_from_user",
+  "also": "Uaccess Inspection Desk",
+  "blurb": "A customs counter with a lamp, where things from outside are copied and never touched.",
+  "note": "The kernel does not follow a pointer from a program directly, but uses routines that copy the data across.",
+  "link": {
+   "label": "Hacking guide, Linux kernel",
+   "url": "https://docs.kernel.org/kernel-hacking/hacking.html"
+  },
+  "takes": null,
+  "bugs": "Holds everything at arm’s length, including lunch."
+ },
+ {
+  "id": "ke-vdso",
+  "file": "writing/manual/kernel-entry/ke-vdso.md",
+  "name": "Inner Tube",
+  "term": "vsyscall",
+  "also": "vDSO Pneumatic Tube",
+  "blurb": "A bent yellow pipe with a small window, for messages that need not go through the gate.",
+  "note": "An earlier shortcut, vsyscall, had room for only four calls at a fixed address, so Linux moved on to a small library.",
+  "link": {
+   "label": "vDSO, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/VDSO"
+  },
+  "takes": null,
+  "bugs": "Still gets post for the pipe that was here before."
+ },
+ {
+  "id": "ke-fdtable",
+  "file": "writing/manual/kernel-vfs/ke-fdtable.md",
+  "name": "Deli Counter",
+  "term": "file descriptor",
+  "also": "FD Ticket Dispenser",
+  "blurb": "A red ticket dispenser under a sign that says three.",
+  "note": "When a Linux program opens a file it gets a number, the lowest that is not already in use.",
+  "link": {
+   "label": "open(2), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man2/open.2.html"
+  },
+  "takes": null,
+  "bugs": "Numbers 0, 1 and 2 were taken before it opened."
+ },
+ {
+  "id": "ke-vfs-mount",
+  "file": "writing/manual/kernel-vfs/ke-vfs-mount.md",
+  "name": "Mount Point",
+  "term": "",
+  "also": "VFS Mount Signpost",
+  "blurb": "A post with three coloured arms, each for a file system that has been attached there.",
+  "note": "Mounting a disk over a folder hides whatever was in it, and it comes back once the disk is unmounted.",
+  "link": {
+   "label": "mount(8), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man8/mount.8.html"
+  },
+  "takes": null,
+  "bugs": "Something important is still underneath."
+ }
+]

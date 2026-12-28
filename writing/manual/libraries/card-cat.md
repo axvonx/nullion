@@ -1,10 +1,16 @@
-# Card Catalogue
+# Top Drawer
 
 id: card-cat · tag: SYMBOL-IDX(3) · kind: prop · rarity: common · status: approved · page: 24
 
-Dozens of tiny wooden drawers, each pointing to an exact function buried in the stacks.
+also: Card Catalogue · term: symbol hashing
 
-> Linkers look up exported symbol tables just like a library card catalogue.
+A wooden cabinet of small cards, each saying where one function is to be found.
+
+> Many Linux libraries carry a small filter that can say at once that a name is not in there, which saves a search.
+[GNU hash, MaskRay](https://maskray.me/blog/2022-08-21-glibc-and-dt-gnu-hash)
 
 ## Sightings
 - libraries · cast:lib-catalogue
+
+## Bugs
+The answer is usually no, but a very quick no.

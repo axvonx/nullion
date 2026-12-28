@@ -1,17 +1,20 @@
-# DNS Rolodex
+# Name Dropper
 
 id: net-rolodex · tag: DNS-ROLODEX · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-A barrel-sized card index spins and stops at the card that pairs a name with its number.
+also: DNS Rolodex · term: DNS
 
-> The Domain Name System looks up records for a name, such as the IP address that goes with it.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A rotary card file, stuffed to bursting, that knows where everybody lives.
+
+> The Domain Name System is often likened to a phone book, as it turns the names of computers into addresses.
+[Domain Name System, Wikipedia](https://en.wikipedia.org/wiki/Domain_Name_System)
 
 ## Sightings
 - internet · cast:net-rolodex
 
 ## Bugs
-Now and then hands out a card that was correct an hour ago.
+Is blamed for everything, and is guilty about half the time.
 
 ## Rumour
 ask it a name; it has a number

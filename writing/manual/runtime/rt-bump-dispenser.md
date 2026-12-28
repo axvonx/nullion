@@ -1,14 +1,20 @@
-# Bump Dispenser
+# Speed Bump
 
 id: rt-bump-dispenser · tag: BUMP-DISPENSER(2) · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Hands out the next stretch of paper and moves its brass pointer along by the same length.
+also: Bump Dispenser · term: bump allocation
 
-> A bump allocator serves a request by moving one pointer forward, which makes allocation very cheap until the space runs out.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A paper dispenser on a tall stool that hands out the next stretch and moves along by the same length.
+
+> A bump allocator hands out memory by moving one pointer forward, which is about as quick as it gets.
+[Region-based memory, Wikipedia](https://en.wikipedia.org/wiki/Region-based_memory_management)
 
 ## Sightings
 - runtime · cast:rt-bump-dispenser
+
+## Bugs
+Does not take anything back.
 
 ## Rumour
 take a ticket; the pointer moves up

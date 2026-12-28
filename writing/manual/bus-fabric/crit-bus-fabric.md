@@ -1,14 +1,20 @@
-# Bus Flit
+# Flitterbug
 
 id: crit-bus-fabric · tag: BUS-FLIT · kind: critter · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
-A magenta packet on four legs runs the grating to and fro, white end first.
+also: Bus Flit · term: flit
 
-> From version 6.0, PCI Express sends its traffic in flits of a fixed size, 256 bytes each.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+Runs the grating to and fro on four legs, white end first.
+
+> PCI Express 6.0 sends everything in blocks of one fixed size, 256 bytes, called flits.
+[PCI Express, Wikipedia](https://en.wikipedia.org/wiki/PCI_Express)
 
 ## Sightings
 - bus-fabric · cast:crit-bus-fabric
+
+## Bugs
+Has never been longer or shorter, even after lunch.
 
 ## Rumour
 two pace, two dart, all the same length

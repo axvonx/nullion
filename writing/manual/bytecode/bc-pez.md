@@ -1,17 +1,20 @@
-# Operand Dispenser
+# Stack Snack
 
 id: bc-pez · tag: OPERAND · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Blocks ride a spring inside a brass chute, and only the top one can be reached.
+also: Operand Dispenser · term: max_stack
 
-> In a stack machine, an add instruction names no operands; it pops the top two values and pushes their sum.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A spring-loaded dispenser that always gives out the one that went in last.
+
+> Every compiled Java method states in advance how deep its stack of values will ever get.
+[Class file format, Java](https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html)
 
 ## Sightings
 - bytecode · cast:bc-pez
 
 ## Bugs
-Refuses to discuss the block at the bottom.
+The one at the bottom has been there since the start.
 
 ## Rumour
 last one in is first one out

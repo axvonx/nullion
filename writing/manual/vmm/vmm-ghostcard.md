@@ -1,14 +1,20 @@
-# Phantom PCI
+# Etherreal
 
 id: vmm-ghostcard · tag: PHANTOM-PCI · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-An old network card stands on its gold edge, although the machine holds no such card.
+also: Phantom PCI · term: NE2000
 
-> QEMU emulates the NE2000 network card closely enough for a guest to run it with an ordinary driver.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+An old network card on its gold edge, in a machine that holds no such card.
+
+> Novell brought out low-cost network cards in 1987, and their popularity did much to spread computer networks.
+[NE1000, Wikipedia](https://en.wikipedia.org/wiki/NE1000)
 
 ## Sightings
 - vmm · cast:vmm-ghostcard
+
+## Bugs
+The driver has never suspected a thing.
 
 ## Rumour
 the driver never suspects

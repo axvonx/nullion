@@ -1,0 +1,860 @@
+[
+ {
+  "id": "crit-songbird",
+  "file": "writing/manual/application/crit-songbird.md",
+  "name": "Titlebird",
+  "term": "title bar",
+  "also": "Sky Sprite",
+  "blurb": "Glides over the windows and perches on anything with a flat top.",
+  "note": "The title bar runs along the top of a window, and is part of the frame that a window manager draws around it.",
+  "link": {
+   "label": "Window, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Window_(computing)"
+  },
+  "takes": null,
+  "bugs": "Leaves when the window is closed, and takes it personally."
+ },
+ {
+  "id": "crit-helper",
+  "file": "writing/manual/runtime/crit-helper.md",
+  "name": "Heap-Hop",
+  "term": "reachability",
+  "also": "Heap Hopper",
+  "blurb": "A blue blob bounces from the top of one object to the next and never flies.",
+  "note": "A garbage collector follows references from object to object, and whatever it cannot reach that way is garbage.",
+  "link": {
+   "label": "Tracing collection, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection"
+  },
+  "takes": null,
+  "bugs": "Has never looked down between two objects."
+ },
+ {
+  "id": "crit-bookworm",
+  "file": "writing/manual/libraries/crit-bookworm.md",
+  "name": "Hatcover",
+  "term": "header file",
+  "also": "Bookworm Blob",
+  "blurb": "Hops softly between the shelves with a red book on its head, and stops to read the footnotes.",
+  "note": "A C header file lists what other code has to offer, so that a compiler knows how to call it.",
+  "link": {
+   "label": "Include directive, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Include_directive"
+  },
+  "takes": null,
+  "bugs": "Has read the contents page of everything."
+ },
+ {
+  "id": "crit-daemon",
+  "file": "writing/manual/userspace/crit-daemon.md",
+  "name": "Beelzebulb",
+  "term": "cron",
+  "also": "Horned Daemon",
+  "blurb": "Patrols the skyline at a brisk trot, horns up and lantern out.",
+  "note": "The cron daemon checks every minute to see whether any job on its list is due.",
+  "link": {
+   "label": "cron(8), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man8/cron.8.html"
+  },
+  "takes": null,
+  "bugs": "Has never once been late, and never once been thanked."
+ },
+ {
+  "id": "crit-threadbot",
+  "file": "writing/manual/kernel/crit-threadbot.md",
+  "name": "Threadroid",
+  "term": "kernel worker",
+  "also": "Thread-Bot",
+  "blurb": "Zips about in short bursts with its visor lit, and steps aside politely in between.",
+  "note": "Linux keeps worker threads that take small jobs from a queue, do them one after another and go idle when it is empty.",
+  "link": {
+   "label": "Workqueues, Linux kernel",
+   "url": "https://docs.kernel.org/core-api/workqueue.html"
+  },
+  "takes": null,
+  "bugs": "Loses its place if anyone says hello."
+ },
+ {
+  "id": "crit-wisp",
+  "file": "writing/manual/ring-1/crit-wisp.md",
+  "name": "Mirrorball",
+  "term": "lockstep",
+  "also": "Mirror-Wisp",
+  "blurb": "Moves left exactly when its double moves right, never a moment apart.",
+  "note": "Lockstep computers run the same steps at the same time, so that a difference between them gives a fault away.",
+  "link": {
+   "label": "Lockstep, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lockstep_(computing)"
+  },
+  "takes": null,
+  "bugs": "Neither of the two will say who is leading."
+ },
+ {
+  "id": "crit-ghost",
+  "file": "writing/manual/ring-2/crit-ghost.md",
+  "name": "Polterfrost",
+  "term": "SMI timeout",
+  "also": "Frozen Ghost",
+  "blurb": "A grey slab hangs tilted in the air, caught in mid-flight when the clock stopped.",
+  "note": "Linux and Windows set a time limit for System Management Mode to hand the processor back.",
+  "link": {
+   "label": "System Management Mode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/System_Management_Mode"
+  },
+  "takes": null,
+  "bugs": "Was about to say something."
+ },
+ {
+  "id": "crit-mote",
+  "file": "writing/manual/ring-3/crit-mote.md",
+  "name": "Onesie",
+  "term": "bit",
+  "also": "Bit-Mote",
+  "blurb": "A white tile with a black stroke steps along unseen rails, flickering between 1 and 0.",
+  "note": "The word bit is short for binary digit, and John Tukey wrote it that way in a Bell Labs memo of 1947.",
+  "link": {
+   "label": "Bit, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bit"
+  },
+  "takes": null,
+  "bugs": "Is nothing at all about half of the time."
+ },
+ {
+  "id": "crit-internet",
+  "file": "writing/manual/internet/crit-internet.md",
+  "name": "IPigeon",
+  "term": "RFC 1149",
+  "also": "RFC 1149 Carrier",
+  "blurb": "A plump white bird glides over the snow, then folds its wings on a boulder.",
+  "note": "RFC 1149, published on 1 April 1990, sets out how to carry internet packets by bird.",
+  "link": {
+   "label": "RFC 1149",
+   "url": "https://www.rfc-editor.org/rfc/rfc1149"
+  },
+  "takes": {
+   "text": "The carrier pigeons of RFC 1149, an April Fools’ joke in the form of a standard.",
+   "url": "https://www.rfc-editor.org/rfc/rfc1149"
+  },
+  "bugs": "High delay, low throughput, feathers."
+ },
+ {
+  "id": "crit-browser",
+  "file": "writing/manual/browser/crit-browser.md",
+  "name": "InDIVidual",
+  "term": "div",
+  "also": "Floating Div",
+  "blurb": "A small green box with a tab for a hat floats over the square and settles on crates to rest.",
+  "note": "A div is a plain box on a web page that changes nothing about how the page looks until it is given a style.",
+  "link": {
+   "label": "The div element, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/div"
+  },
+  "takes": null,
+  "bugs": "Drifts until something gives it a position."
+ },
+ {
+  "id": "crit-bytecode",
+  "file": "writing/manual/bytecode/crit-bytecode.md",
+  "name": "Framily Tree",
+  "term": "syntax tree",
+  "also": "Gilded Nodelet",
+  "blurb": "A narrow navy doorway with a yellow light inside hops along, flicking the tab at each side.",
+  "note": "A compiler turns source code into a tree, in which every node stands for one piece of the program.",
+  "link": {
+   "label": "Syntax tree, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Abstract_syntax_tree"
+  },
+  "takes": null,
+  "bugs": "Has two arms free and no children yet."
+ },
+ {
+  "id": "crit-jit",
+  "file": "writing/manual/jit/crit-jit.md",
+  "name": "HotSpot",
+  "term": "",
+  "also": "Cinder Dart",
+  "blurb": "A square ember skids across the sand in bursts, then sits a moment and dims.",
+  "note": "HotSpot, a virtual machine for running Java, looks for the parts of a program that run most and speeds those up.",
+  "link": {
+   "label": "HotSpot, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/HotSpot_(virtual_machine)"
+  },
+  "takes": null,
+  "bugs": "Still warm from the last loop."
+ },
+ {
+  "id": "crit-linker",
+  "file": "writing/manual/linker/crit-linker.md",
+  "name": "Dongle Beetle",
+  "term": "LD_BIND_NOW",
+  "also": "Bind-Time Beetle",
+  "blurb": "A boxy brown insect carries a plug ahead of it up and down the floor.",
+  "note": "Linux normally looks up a library function at its first call, and LD_BIND_NOW has them all looked up at the start.",
+  "link": {
+   "label": "ld.so(8), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man8/ld.so.8.html"
+  },
+  "takes": null,
+  "bugs": "Is looking for the socket with its name on."
+ },
+ {
+  "id": "crit-kernel-entry",
+  "file": "writing/manual/kernel-entry/crit-kernel-entry.md",
+  "name": "Clerkroach",
+  "term": "system call ABI",
+  "also": "Syscall Clerk",
+  "blurb": "Trots about with a brass key on its front and stops now and then to blink.",
+  "note": "Once Linux has gained a system call it has to support it for good, so each new one is argued over first.",
+  "link": {
+   "label": "Adding a system call, Linux kernel",
+   "url": "https://docs.kernel.org/process/adding-syscalls.html"
+  },
+  "takes": null,
+  "bugs": "Expected to outlive every program that asks it for anything."
+ },
+ {
+  "id": "crit-kernel-arch",
+  "file": "writing/manual/kernel-arch/crit-kernel-arch.md",
+  "name": "False Alarmite",
+  "term": "spurious interrupt",
+  "also": "Spurious Bug",
+  "blurb": "Dashes across the floor in a grey helmet, stops dead and waits for somebody to have called it.",
+  "note": "A spurious interrupt is one whose source cannot be found, and electrical noise is one of the causes.",
+  "link": {
+   "label": "Interrupt, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Interrupt"
+  },
+  "takes": null,
+  "bugs": "Everybody looked up, and nobody had rung."
+ },
+ {
+  "id": "crit-bus-fabric",
+  "file": "writing/manual/bus-fabric/crit-bus-fabric.md",
+  "name": "Flitterbug",
+  "term": "flit",
+  "also": "Bus Flit",
+  "blurb": "Runs the grating to and fro on four legs, white end first.",
+  "note": "PCI Express 6.0 sends everything in blocks of one fixed size, 256 bytes, called flits.",
+  "link": {
+   "label": "PCI Express, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/PCI_Express"
+  },
+  "takes": null,
+  "bugs": "Has never been longer or shorter, even after lunch."
+ },
+ {
+  "id": "crit-vmm",
+  "file": "writing/manual/vmm/crit-vmm.md",
+  "name": "Duperbug",
+  "term": "page merging",
+  "also": "VMM Mimic",
+  "blurb": "A green beetle and its reflection glide apart, then come together and fold their wings as one.",
+  "note": "Linux can find pages of memory with the same contents, in several virtual machines for example, and keep only one.",
+  "link": {
+   "label": "Page merging, Linux kernel",
+   "url": "https://docs.kernel.org/admin-guide/mm/ksm.html"
+  },
+  "takes": null,
+  "bugs": "Only one of the pair is made of anything."
+ },
+ {
+  "id": "crit-ept",
+  "file": "writing/manual/ept/crit-ept.md",
+  "name": "Paneful Walk",
+  "term": "page walk",
+  "also": "Twin-Pane Strider",
+  "blurb": "Steps along in short square paces while its twin does the same in mirror image.",
+  "note": "Finding an address inside a virtual machine can take twice as many levels of tables as finding one outside.",
+  "link": {
+   "label": "Address translation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_Level_Address_Translation"
+  },
+  "takes": null,
+  "bugs": "Counts every step twice, once for each of them."
+ },
+ {
+  "id": "crit-smram",
+  "file": "writing/manual/smram/crit-smram.md",
+  "name": "Levitault",
+  "term": "BIOS lock",
+  "also": "Vault Core",
+  "blurb": "A silver cube with a lit white face sweeps to and fro at an even pace and does not land.",
+  "note": "A PC can be set so that only System Management Mode may write to the chip that holds its firmware.",
+  "link": {
+   "label": "BIOS write protection, CHIPSEC",
+   "url": "https://chipsec.github.io/modules/chipsec.modules.common.bios_wp.html"
+  },
+  "takes": null,
+  "bugs": "Level, unhurried and locked."
+ },
+ {
+  "id": "crit-me-minix-user",
+  "file": "writing/manual/me-minix-user/crit-me-minix-user.md",
+  "name": "Minitor",
+  "term": "user-mode driver",
+  "also": "Ring-Three Daemon",
+  "blurb": "Walks its lane in small steps on two brown legs, then stops to look back.",
+  "note": "In MINIX 3 each device driver is an ordinary program with no special powers, so a crash stays its own problem.",
+  "link": {
+   "label": "MINIX 3, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Minix_3"
+  },
+  "takes": null,
+  "bugs": "Lost in a maze of one corridor."
+ },
+ {
+  "id": "crit-me-minix-kern",
+  "file": "writing/manual/me-minix-kern/crit-me-minix-kern.md",
+  "name": "Pouchling",
+  "term": "fixed-size message",
+  "also": "Fixed-Size Mite",
+  "blurb": "Dashes across the flags with a cream bag at its side and stops dead.",
+  "note": "Messages inside MINIX 3 all have a fixed length, which rules out one that overruns the space kept for it.",
+  "link": {
+   "label": "MINIX 3, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/MINIX_3"
+  },
+  "takes": null,
+  "bugs": "Long letters go some other way."
+ },
+ {
+  "id": "crit-uarch",
+  "file": "writing/manual/microcode/crit-uarch.md",
+  "name": "Slot Machine",
+  "term": "superscalar",
+  "also": "Micro-Op",
+  "blurb": "A small white chip with a dark gap for a face darts about in bursts.",
+  "note": "A superscalar processor can start more than one instruction in a single tick of its clock.",
+  "link": {
+   "label": "Superscalar processor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Superscalar_processor"
+  },
+  "takes": null,
+  "bugs": "Pays out several at a time and never in coins."
+ },
+ {
+  "id": "crit-rtl",
+  "file": "writing/manual/rtl/crit-rtl.md",
+  "name": "Scuttlebit",
+  "term": "propagation delay",
+  "also": "Gate Scuttler",
+  "blurb": "A flat white body hurries along the rock in straight runs and square turns.",
+  "note": "A logic gate’s output changes a short time after its input does, and in a chain of gates those waits add up.",
+  "link": {
+   "label": "Logic gate, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Logic_gate"
+  },
+  "takes": null,
+  "bugs": "One eye, six legs, no curves."
+ },
+ {
+  "id": "crit-cmos",
+  "file": "writing/manual/cmos/crit-cmos.md",
+  "name": "Electrawn",
+  "term": "electron",
+  "also": "Stray Electron",
+  "blurb": "A copper prawn scuttles over the quarry floor, or tucks in its lugs and floats.",
+  "note": "Electrons move through silicon about three times as easily as holes, so the transistors that use them switch faster.",
+  "link": {
+   "label": "PMOS logic, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/PMOS_logic"
+  },
+  "takes": null,
+  "bugs": "Is not being difficult, only charged that way."
+ },
+ {
+  "id": "crit-litho",
+  "file": "writing/manual/litho/crit-litho.md",
+  "name": "Specktator",
+  "term": "killer defect",
+  "also": "Killer Defect",
+  "blurb": "A dark grain in a white crown flits through the cavern, flickering lighter and darker.",
+  "note": "Chip makers count killer defects, the flaws that stop a chip from working, by the square centimetre of wafer.",
+  "link": {
+   "label": "Chip making, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Semiconductor_device_fabrication"
+  },
+  "takes": null,
+  "bugs": "Watches the whole show from one square micrometre."
+ },
+ {
+  "id": "crit-bandgap",
+  "file": "writing/manual/bandgap/crit-bandgap.md",
+  "name": "Quantum Dot",
+  "term": "",
+  "also": "Tunnel Drifter",
+  "blurb": "A dark hollow frame with a bright white core drifts through the air, or snaps from point to point.",
+  "note": "A quantum dot is a speck of semiconductor so small that its size decides the colour of the light it gives off.",
+  "link": {
+   "label": "Quantum dot, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Quantum_dot"
+  },
+  "takes": null,
+  "bugs": "Is in there somewhere, on average."
+ },
+ {
+  "id": "crit-landauer",
+  "file": "writing/manual/landauer/crit-landauer.md",
+  "name": "Bitter Cold",
+  "term": "thermal flip",
+  "also": "Maxwell Demon",
+  "blurb": "A blue tile turns between one and zero as it crosses the black water, then drops into the glowing disk.",
+  "note": "In a small enough speck of magnet, heat alone can flip a stored bit, which limits how much a hard disk can hold.",
+  "link": {
+   "label": "Superparamagnetism, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Superparamagnetism"
+  },
+  "takes": null,
+  "bugs": "Comes back a moment later, as either."
+ },
+ {
+  "id": "app-batterypack",
+  "file": "writing/manual/application/app-batterypack.md",
+  "name": "HiccUPS",
+  "term": "UPS",
+  "also": "Power Brick",
+  "blurb": "A squat box under the desk with a lamp, a charge bar and a coiled white cable.",
+  "note": "An uninterruptible power supply runs a computer on battery for a few minutes, enough to shut it down properly.",
+  "link": {
+   "label": "Uninterruptible supply, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Uninterruptible_power_supply"
+  },
+  "takes": null,
+  "bugs": "Is only noticed when everything else goes dark."
+ },
+ {
+  "id": "app-bell",
+  "file": "writing/manual/application/app-bell.md",
+  "name": "Bell Character",
+  "term": "",
+  "also": "Push Chime",
+  "blurb": "A gold dome on a wooden stand, waiting for somebody to strike it.",
+  "note": "Text has a control code that shows nothing and was made to ring a real bell on the machine at the other end.",
+  "link": {
+   "label": "Bell character, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bell_character"
+  },
+  "takes": null,
+  "bugs": "Makes a sound in every alphabet."
+ },
+ {
+  "id": "app-corkboard",
+  "file": "writing/manual/application/app-corkboard.md",
+  "name": "Corkography",
+  "term": "geolocation",
+  "also": "Pinboard",
+  "blurb": "A framed panel that holds a map in place with a single red pin.",
+  "note": "A web page has to get permission before the browser tells it where the device is.",
+  "link": {
+   "label": "Geolocation, MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API"
+  },
+  "takes": null,
+  "bugs": "Accurate to the width of the pin."
+ },
+ {
+  "id": "app-intercom",
+  "file": "writing/manual/application/app-intercom.md",
+  "name": "Squawk Box",
+  "term": "push-to-talk",
+  "also": "Ping Box",
+  "blurb": "A desk speaker with one red key to hold down.",
+  "note": "On a line that carries one voice at a time, a button switches between listening and speaking.",
+  "link": {
+   "label": "Push-to-talk, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Push-to-talk"
+  },
+  "takes": null,
+  "bugs": "Most of what it hears is somebody forgetting to let go."
+ },
+ {
+  "id": "app-launcher",
+  "file": "writing/manual/application/app-launcher.md",
+  "name": "Icon Artist",
+  "term": "desktop entry",
+  "also": "Exec Grid",
+  "blurb": "A white board of coloured tiles under a search bar, all of them waiting to be started.",
+  "note": "On Linux desktops a small text file gives the menu a program’s name, its icon and the command that starts it.",
+  "link": {
+   "label": "Desktop entries, freedesktop.org",
+   "url": "https://specifications.freedesktop.org/desktop-entry-spec/latest/"
+  },
+  "takes": null,
+  "bugs": "Promises a dozen programs and has not run one."
+ },
+ {
+  "id": "app-odometer",
+  "file": "writing/manual/application/app-odometer.md",
+  "name": "Reel Progress",
+  "term": "progress bar",
+  "also": "Progress Drum",
+  "blurb": "A steel box with four white number wheels behind a narrow window.",
+  "note": "A progress bar can show how far along a job is only when the size of the whole job is known.",
+  "link": {
+   "label": "Progress bar, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Progress_bar"
+  },
+  "takes": null,
+  "bugs": "The last number takes as long as all the others."
+ },
+ {
+  "id": "app-palette",
+  "file": "writing/manual/application/app-palette.md",
+  "name": "Palette Swap",
+  "term": "",
+  "also": "Theme Palette",
+  "blurb": "An oval board on a low stand, with four dabs of paint that never dry.",
+  "note": "Old games often made a new character by drawing an existing one again in different colours.",
+  "link": {
+   "label": "Palette swap, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Palette_swap"
+  },
+  "takes": null,
+  "bugs": "The green one is stronger, for no reason ever given."
+ },
+ {
+  "id": "rt-bump-dispenser",
+  "file": "writing/manual/runtime/rt-bump-dispenser.md",
+  "name": "Speed Bump",
+  "term": "bump allocation",
+  "also": "Bump Dispenser",
+  "blurb": "A paper dispenser on a tall stool that hands out the next stretch and moves along by the same length.",
+  "note": "A bump allocator hands out memory by moving one pointer forward, which is about as quick as it gets.",
+  "link": {
+   "label": "Region-based memory, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Region-based_memory_management"
+  },
+  "takes": null,
+  "bugs": "Does not take anything back."
+ },
+ {
+  "id": "rt-card-table",
+  "file": "writing/manual/runtime/rt-card-table.md",
+  "name": "Card Table",
+  "term": "",
+  "also": "Dirty Card Rack",
+  "blurb": "Two rows of white slips on a wall, with the touched ones left standing up in red.",
+  "note": "A card table marks which parts of old memory were written to, so a quick collection can skip the rest.",
+  "link": {
+   "label": "Card marking, Aleksey Shipilëv",
+   "url": "https://shipilev.net/jvm/anatomy-quarks/13-intergenerational-barriers/"
+  },
+  "takes": null,
+  "bugs": "Nobody has ever been dealt in."
+ },
+ {
+  "id": "rt-intern-rack",
+  "file": "writing/manual/runtime/rt-intern-rack.md",
+  "name": "Hookkeeper",
+  "term": "string interning",
+  "also": "Intern Key Board",
+  "blurb": "An iron rack of brass keys, no two of them alike.",
+  "note": "Interning keeps a single copy of each different string, so equal strings can share it.",
+  "link": {
+   "label": "String interning, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/String_interning"
+  },
+  "takes": null,
+  "bugs": "A second copy is politely shown to the first."
+ },
+ {
+  "id": "rt-nursery",
+  "file": "writing/manual/runtime/rt-nursery.md",
+  "name": "Nursery",
+  "term": "",
+  "also": "Eden Nursery",
+  "blurb": "A green box where the newest blocks lie close together and few stay long.",
+  "note": "Most objects in a program are needed only briefly, so many collectors look among the newest ones first.",
+  "link": {
+   "label": "Tracing collection, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection"
+  },
+  "takes": null,
+  "bugs": "The lullabies are kept short."
+ },
+ {
+  "id": "rt-safepoint-whistle",
+  "file": "writing/manual/runtime/rt-safepoint-whistle.md",
+  "name": "Whistle-Stop",
+  "term": "safepoint",
+  "also": "Safepoint Whistle",
+  "blurb": "A cream referee’s pipe on a wooden stand, with a cord to hang it by.",
+  "note": "A safepoint is a place where a thread can be paused with every one of its references known.",
+  "link": {
+   "label": "Safepoints, Aleksey Shipilëv",
+   "url": "https://shipilev.net/jvm/anatomy-quarks/22-safepoint-polls/"
+  },
+  "takes": null,
+  "bugs": "Everyone is quick to stop except the one in the long loop."
+ },
+ {
+  "id": "rt-tricolor-signal",
+  "file": "writing/manual/runtime/rt-tricolor-signal.md",
+  "name": "Grey Area",
+  "term": "tri-colour marking",
+  "also": "Tri-Color Signal",
+  "blurb": "A small lantern on a tall post, with a dark lens, a pale one and one in between.",
+  "note": "A collector can mark objects white for unseen, grey for found but not yet looked into, and black for done.",
+  "link": {
+   "label": "Tracing collection, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection"
+  },
+  "takes": null,
+  "bugs": "Stopping at white means being thrown away."
+ },
+ {
+  "id": "card-cat",
+  "file": "writing/manual/libraries/card-cat.md",
+  "name": "Top Drawer",
+  "term": "symbol hashing",
+  "also": "Card Catalogue",
+  "blurb": "A wooden cabinet of small cards, each saying where one function is to be found.",
+  "note": "Many Linux libraries carry a small filter that can say at once that a name is not in there, which saves a search.",
+  "link": {
+   "label": "GNU hash, MaskRay",
+   "url": "https://maskray.me/blog/2022-08-21-glibc-and-dt-gnu-hash"
+  },
+  "takes": null,
+  "bugs": "The answer is usually no, but a very quick no."
+ },
+ {
+  "id": "chrono-glass",
+  "file": "writing/manual/libraries/chrono-glass.md",
+  "name": "Time Waister",
+  "term": "steal time",
+  "also": "Hourglass",
+  "blurb": "A brass-framed sandglass that measures out quiet, one grain after another.",
+  "note": "Linux counts as stolen the time that a virtual machine was ready to run while its host was busy with others.",
+  "link": {
+   "label": "proc_stat(5), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man5/proc_stat.5.html"
+  },
+  "takes": null,
+  "bugs": "Has nothing left at the top and all the time in the world below."
+ },
+ {
+  "id": "lib-abi-seal",
+  "file": "writing/manual/libraries/lib-abi-seal.md",
+  "name": "Law-ABIding",
+  "term": "ABI",
+  "also": "ABI Wax Seal",
+  "blurb": "A hanging scroll with a round of crimson wax that must not be broken.",
+  "note": "An application binary interface is how pieces of compiled code fit together, so changing it can break finished programs.",
+  "link": {
+   "label": "Binary interface, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Application_binary_interface"
+  },
+  "takes": null,
+  "bugs": "The clause on padding is longer than the rest."
+ },
+ {
+  "id": "lib-cart",
+  "file": "writing/manual/libraries/lib-cart.md",
+  "name": "Volume Control",
+  "term": "dependencies",
+  "also": "Autoloader Cart",
+  "blurb": "A two-tier book trolley that brings along whatever the last book asked for.",
+  "note": "Before a program starts, Linux loads the libraries it needs, then the libraries those need in turn.",
+  "link": {
+   "label": "ld.so(8), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man8/ld.so.8.html"
+  },
+  "takes": null,
+  "bugs": "Went to fetch one book."
+ },
+ {
+  "id": "lib-codex",
+  "file": "writing/manual/libraries/lib-codex.md",
+  "name": "Vitamin C",
+  "term": "libc",
+  "also": "Libc Codex",
+  "blurb": "A heavy red book with gold clasps that nearly every other book here refers to.",
+  "note": "The C library holds the standard functions that any C program can use, and other languages sometimes borrow them.",
+  "link": {
+   "label": "libc(7), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man7/libc.7.html"
+  },
+  "takes": null,
+  "bugs": "Best taken daily, with a null at the end."
+ },
+ {
+  "id": "lib-globe",
+  "file": "writing/manual/libraries/lib-globe.md",
+  "name": "Global Variable",
+  "term": "locale",
+  "also": "Locale Globe",
+  "blurb": "A small world on a wooden stand, turned to whichever country is reading.",
+  "note": "A locale tells a program how to write dates, numbers and money, and LANG is one of the variables that choose it.",
+  "link": {
+   "label": "locale(7), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man7/locale.7.html"
+  },
+  "takes": null,
+  "bugs": "Give it a spin and the commas move."
+ },
+ {
+  "id": "lib-lectern",
+  "file": "writing/manual/libraries/lib-lectern.md",
+  "name": "Manual Labour",
+  "term": "man page",
+  "also": "Manpage Lectern",
+  "blurb": "A wooden lectern with one large book open at the page somebody needed last.",
+  "note": "Unix manual pages are filed in numbered sections, and library functions are in section 3.",
+  "link": {
+   "label": "man(1), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man1/man.1.html"
+  },
+  "takes": null,
+  "bugs": "The example is on the next page, which is missing."
+ },
+ {
+  "id": "lib-scales",
+  "file": "writing/manual/libraries/lib-scales.md",
+  "name": "Tipping Point",
+  "term": "AVL tree",
+  "also": "AVL Balance",
+  "blurb": "Brass scales that shift their weights whenever one side hangs too low.",
+  "note": "An AVL tree lets the two sides of any branch differ in height by one at most, and turns branches to keep it so.",
+  "link": {
+   "label": "AVL tree, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/AVL_tree"
+  },
+  "takes": null,
+  "bugs": "Never more than one step out of level."
+ },
+ {
+  "id": "quill-ink",
+  "file": "writing/manual/libraries/quill-ink.md",
+  "name": "Well Written",
+  "term": "qsort",
+  "also": "Archivist’s Inkwell",
+  "blurb": "A feather in a stone inkpot, kept fresh for the clerks who look after the old indexes.",
+  "note": "The sorting function of C is called qsort, but the standard does not say that it has to be quicksort.",
+  "link": {
+   "label": "qsort, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Qsort"
+  },
+  "takes": null,
+  "bugs": "Everything it wrote is still in use, blots included."
+ },
+ {
+  "id": "us-callbox",
+  "file": "writing/manual/userspace/us-callbox.md",
+  "name": "Local Call",
+  "term": "vDSO",
+  "also": "Syscall Booth",
+  "blurb": "A blue booth by the road, with a lamp on top and a line to the kernel.",
+  "note": "Linux lends every program a little code of its own, so that asking for the time needs no trip into the kernel.",
+  "link": {
+   "label": "vdso(7), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man7/vdso.7.html"
+  },
+  "takes": null,
+  "bugs": "Answers on the first ring, because it is the same person."
+ },
+ {
+  "id": "us-container",
+  "file": "writing/manual/userspace/us-container.md",
+  "name": "Contain Yourself",
+  "term": "chroot",
+  "also": "Shipping Container",
+  "blurb": "A blue steel crate that is convinced it is the only one in the yard.",
+  "note": "Since 1979, Unix has had chroot, which gives a program its own root folder and keeps it from naming files outside.",
+  "link": {
+   "label": "chroot, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chroot"
+  },
+  "takes": null,
+  "bugs": "Knock, and it will say it is alone."
+ },
+ {
+  "id": "us-fork",
+  "file": "writing/manual/userspace/us-fork.md",
+  "name": "Forked Tongue",
+  "term": "fork",
+  "also": "Fork Signpost",
+  "blurb": "A signpost with two green arms that point in opposite directions.",
+  "note": "The fork call returns twice: the new process is told zero, and the old one gets the number of its child.",
+  "link": {
+   "label": "fork(2), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man2/fork.2.html"
+  },
+  "takes": null,
+  "bugs": "One road in, two roads out, and both feel like the original."
+ },
+ {
+  "id": "us-hydrant",
+  "file": "writing/manual/userspace/us-hydrant.md",
+  "name": "Standard Spout",
+  "term": "stdout",
+  "also": "Stdout Hydrant",
+  "blurb": "A red hydrant with a white 1 on its front, quiet for a while and then all at once.",
+  "note": "A program’s output is often held back and written in blocks, but on a terminal it comes out line by line.",
+  "link": {
+   "label": "stdin(3), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man3/stdin.3.html"
+  },
+  "takes": null,
+  "bugs": "The last drop comes out only when the program ends well."
+ },
+ {
+  "id": "us-logdrum",
+  "file": "writing/manual/userspace/us-logdrum.md",
+  "name": "Journalist",
+  "term": "systemd journal",
+  "also": "Journal Ticker",
+  "blurb": "A desk machine that types what every service says onto one long strip of paper, down into a basket.",
+  "note": "On many Linux systems the messages of services and of the kernel are gathered in one indexed journal.",
+  "link": {
+   "label": "systemd-journald(8), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man8/systemd-journald.service.8.html"
+  },
+  "takes": null,
+  "bugs": "Prints both sides of every story and reads neither."
+ },
+ {
+  "id": "us-meter",
+  "file": "writing/manual/userspace/us-meter.md",
+  "name": "Metered Response",
+  "term": "cgroups",
+  "also": "Usage Meter",
+  "blurb": "A grey box on a post, its green bars counting what each process has used.",
+  "note": "Linux can put processes in a group and limit how much processor time and memory the whole group may use.",
+  "link": {
+   "label": "Control groups, Linux kernel",
+   "url": "https://docs.kernel.org/admin-guide/cgroup-v2.html"
+  },
+  "takes": null,
+  "bugs": "Does not take coins, and does not take excuses."
+ },
+ {
+  "id": "us-pidpunch",
+  "file": "writing/manual/userspace/us-pidpunch.md",
+  "name": "CuPID",
+  "term": "process ID",
+  "also": "PID Ticket Dispenser",
+  "blurb": "A red kerbside box that gives every new arrival a ticket.",
+  "note": "Linux hands out process numbers in rising order, and starts again from low ones once it reaches the limit.",
+  "link": {
+   "label": "Process identifier, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Process_identifier"
+  },
+  "takes": null,
+  "bugs": "It is not personal, and 412 has been told so."
+ },
+ {
+  "id": "us-signal",
+  "file": "writing/manual/userspace/us-signal.md",
+  "name": "Red Flag",
+  "term": "signals",
+  "also": "Signal Pennant",
+  "blurb": "A pennant on a tall pole, raised to tell a process that something has happened.",
+  "note": "A process can ignore most signals or handle them itself, but SIGKILL and SIGSTOP leave it no choice.",
+  "link": {
+   "label": "signal(7), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man7/signal.7.html"
+  },
+  "takes": null,
+  "bugs": "Seen by everyone and discussed by no one."
+ }
+]

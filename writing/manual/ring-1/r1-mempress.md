@@ -1,14 +1,20 @@
-# Balloon Compactor
+# Squeeze Box
 
 id: r1-mempress · tag: BALLOON(8) · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-A green press that squeezes a guest until some memory comes out.
+also: Balloon Compactor · term: overcommitment
 
-> Memory ballooning uses a driver inside the guest to claim pages, which the host can then give to somebody else.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A glowing press that leans on a guest until some memory comes out.
+
+> A host can promise its virtual machines more memory than it has, because they seldom all use their share at once.
+[Memory overcommitment, Wikipedia](https://en.wikipedia.org/wiki/Memory_overcommitment)
 
 ## Sightings
 - ring-1 · cast:r1-mempress
+
+## Bugs
+It only looks as if it is giving something back.
 
 ## Rumour
 it only looks like it is giving something back

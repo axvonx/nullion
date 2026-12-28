@@ -8,6 +8,7 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Card Catalog: 228 more critters and props have new, shorter names and new words. (minor)
 ## 0.49.0-alpha — 2026-12-28
 
 - Card Catalog: 335 critters and props have new, shorter names (the billboard with eyes is Advert-eyes) and new words. A page says what else a thing was called, has the real term in its corner, links out to a page on the real thing, and says what it takes after, from folklore, books or nature. (minor)

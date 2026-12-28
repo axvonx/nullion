@@ -29,7 +29,6 @@ const LEGACY_STYLE_DEBT: Record<string, readonly string[]> = {
   ],
   'crit-ghost': [
     "manTag suffix \"(−2)\" must be the chapter number like (4); the manual adds it, so write the base alone",
-    "blurb must be exactly one sentence (found 2)",
   ],
   'crit-mote': [
     "manTag suffix \"(−3)\" must be the chapter number like (4); the manual adds it, so write the base alone",
@@ -42,12 +41,6 @@ const LEGACY_STYLE_DEBT: Record<string, readonly string[]> = {
   ],
   'interrupt-flag': [
     "manTag suffix \"(4)\" on an Endless-only entry; write the base alone",
-  ],
-  'spinner-wheel': [
-    "blurb must be exactly one sentence (found 2)",
-  ],
-  'trash-bin': [
-    "blurb addresses the reader as \"you\"",
   ],
   'oscilloscope': [
     "manTag says chapter 4 but the home chapter (first Daily sighting, \"drivers\") is 6",

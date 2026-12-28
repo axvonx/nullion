@@ -1,14 +1,20 @@
-# Translation Matrix
+# Bridgework
 
 id: ept-matrix · tag: TRANSLATION · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Two towers and one bridge, between the addresses a guest believes in and the real ones.
+also: Translation Matrix · term: shadow page table
 
-> With four levels of guest tables and four of extended tables, one page walk can read up to 24 table entries.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Two towers and one crossing, between the addresses that a guest believes in and the real ones.
+
+> Before processors helped, a hypervisor kept a shadow copy of each guest’s page tables and updated it at every change.
+[SLAT, Wikipedia](https://en.wikipedia.org/wiki/Second_Level_Address_Translation)
 
 ## Sightings
 - ept · cast:ept-matrix
+
+## Bugs
+Every crossing is paid for twice.
 
 ## Rumour
 every crossing is paid for twice over

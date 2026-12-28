@@ -1,17 +1,20 @@
-# Deferred Resolver
+# Spring Break
 
 id: ld-lazy · tag: DEFERRED · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Its sprung arm waits behind a yellow pin, and goes over only when the pin is pulled.
+also: Deferred Resolver · term: RTLD_LAZY
 
-> With lazy binding, the address of a library function is looked up on its first call and kept for later ones.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A sprung arm held back by a pin, which will do its work when somebody finally asks.
+
+> Only functions can wait to be looked up at their first call; a library’s variables are all settled as it loads.
+[dlopen(3), Linux manual](https://man7.org/linux/man-pages/man3/dlopen.3.html)
 
 ## Sightings
 - linker · cast:ld-lazy
 
 ## Bugs
-Saves up every missing symbol for the worst possible moment.
+Is not late, because nobody has needed it.
 
 ## Rumour
 nothing moves until somebody actually asks

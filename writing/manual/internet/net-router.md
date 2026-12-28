@@ -1,14 +1,20 @@
-# Default Gateway
+# Gatewayward
 
 id: net-router · tag: DEFAULT · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Lamps blink amber and green along its front for each thing that passes on the way out.
+also: Default Gateway · term: default gateway
 
-> A host sends a packet to its default gateway when it has no more specific route to the destination.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A box with two aerials that takes whatever nobody else knows how to deliver.
+
+> A computer sends traffic to its default gateway when no other route matches the address.
+[Default gateway, Wikipedia](https://en.wikipedia.org/wiki/Default_gateway)
 
 ## Sightings
 - internet · cast:net-router
+
+## Bugs
+Works again after a short rest.
 
 ## Rumour
 two aerials up means it is taking all comers

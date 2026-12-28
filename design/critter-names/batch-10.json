@@ -1,0 +1,857 @@
+[
+ {
+  "id": "interrupt-flag",
+  "file": "writing/manual/kernel-arch/interrupt-flag.md",
+  "name": "Bolt Upright",
+  "term": "interrupt",
+  "also": "Interrupt Flag",
+  "blurb": "Four striped posts on a box, crackling white whenever some device wants the processor at once.",
+  "note": "Interrupts were introduced so that a computer need not keep asking its devices whether something had happened.",
+  "link": {
+   "label": "Interrupt, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Interrupt"
+  },
+  "takes": null,
+  "bugs": "Has never once waited for a good moment."
+ },
+ {
+  "id": "ka-apicbank",
+  "file": "writing/manual/kernel-arch/ka-apicbank.md",
+  "name": "Call Waiting",
+  "term": "I/O APIC",
+  "also": "Vector Annunciator",
+  "blurb": "A steel board of tiles under five lamps, lit one at a time.",
+  "note": "An I/O APIC keeps a table that says which processor each incoming interrupt should go to.",
+  "link": {
+   "label": "APIC, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Advanced_Programmable_Interrupt_Controller"
+  },
+  "takes": null,
+  "bugs": "Everyone’s matter is urgent, and tile nine means it."
+ },
+ {
+  "id": "ka-cas",
+  "file": "writing/manual/kernel-arch/ka-cas.md",
+  "name": "Swaplock",
+  "term": "compare-and-swap",
+  "also": "Swap Interlock",
+  "blurb": "A padlock with a key on either side, which turns only if the first one still fits.",
+  "note": "Compare-and-swap writes a new value only if the place still holds the expected old one, all in one step.",
+  "link": {
+   "label": "Compare-and-swap, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Compare-and-swap"
+  },
+  "takes": null,
+  "bugs": "Cannot tell if the lock was changed and then changed back."
+ },
+ {
+  "id": "ka-fence",
+  "file": "writing/manual/kernel-arch/ka-fence.md",
+  "name": "Memory Barrier",
+  "term": "",
+  "also": null,
+  "blurb": "A striped arm across the way under a red lamp, and nothing behind it goes first.",
+  "note": "Processors may reorder their reads and writes, and one of these keeps those before it ahead of those after it.",
+  "link": {
+   "label": "Memory barrier, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Memory_barrier"
+  },
+  "takes": null,
+  "bugs": "The queue has been told, and the queue disagrees."
+ },
+ {
+  "id": "ka-ipi",
+  "file": "writing/manual/kernel-arch/ka-ipi.md",
+  "name": "Corespondent",
+  "term": "IPI",
+  "also": "Core Telegraph",
+  "blurb": "A telegraph key on a stone plinth, for one processor to tap when it wants another to listen.",
+  "note": "One processor can interrupt another, for example to have it drop address translations that have gone out of date.",
+  "link": {
+   "label": "Inter-processor interrupt, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Inter-processor_interrupt"
+  },
+  "takes": null,
+  "bugs": "All of its messages say stop, and mean it."
+ },
+ {
+  "id": "ka-nmi",
+  "file": "writing/manual/kernel-arch/ka-nmi.md",
+  "name": "Flare Enough",
+  "term": "NMI",
+  "also": "Unmaskable Flare",
+  "blurb": "A red alarm beacon on a short stem, built without an off switch.",
+  "note": "Some interrupts cannot be ignored by the usual means, and are often kept for hardware faults that need attention at once.",
+  "link": {
+   "label": "Non-maskable interrupt, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Non-maskable_interrupt"
+  },
+  "takes": null,
+  "bugs": "The complaints box was fitted out of earshot."
+ },
+ {
+  "id": "ka-rcu",
+  "file": "writing/manual/kernel-arch/ka-rcu.md",
+  "name": "Grace Period",
+  "term": "RCU",
+  "also": "Grace-Period Switch",
+  "blurb": "A lever beside two short rails, which sends newcomers down the new track while the old one still has traffic.",
+  "note": "Under read-copy-update, old data is removed only after everyone who might still be reading it has finished.",
+  "link": {
+   "label": "Read-copy-update, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Read-copy-update"
+  },
+  "takes": null,
+  "bugs": "Waits politely for a reader who went to lunch."
+ },
+ {
+  "id": "ka-spinlock",
+  "file": "writing/manual/kernel-arch/ka-spinlock.md",
+  "name": "Spinlock",
+  "term": "",
+  "also": "Busy Wheel",
+  "blurb": "A wheel round a red padlock, always turning while somebody waits for it to open.",
+  "note": "Waiting in a loop for a lock pays off when the wait is short, and becomes wasteful when the lock is held for long.",
+  "link": {
+   "label": "Spinlock, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spinlock"
+  },
+  "takes": null,
+  "bugs": "Free yet, it asks, several million times a second."
+ },
+ {
+  "id": "bf-crossbar",
+  "file": "writing/manual/bus-fabric/bf-crossbar.md",
+  "name": "Cord Blimey",
+  "term": "crossbar switch",
+  "also": "Fabric Patchbay",
+  "blurb": "Two loops of cable across a cabinet of sockets, joining two pairs at the same moment.",
+  "note": "A crossbar switch can join several pairs at once, because one connection does not block the others.",
+  "link": {
+   "label": "Crossbar switch, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Crossbar_switch"
+  },
+  "takes": null,
+  "bugs": "Everyone talks, and nobody gets a crossed line."
+ },
+ {
+  "id": "bf-dmaring",
+  "file": "writing/manual/bus-fabric/bf-dmaring.md",
+  "name": "Whirligigabit",
+  "term": "descriptor ring",
+  "also": "PCIe Descriptor Carousel",
+  "blurb": "Eight cards ride the rim of a big wheel, waiting their turn to be taken and worked.",
+  "note": "Linux’s driver for some Intel network cards keeps 256 notes by default, each pointing to space for incoming data.",
+  "link": {
+   "label": "e1000 driver, Linux kernel",
+   "url": "https://docs.kernel.org/networking/device_drivers/ethernet/intel/e1000.html"
+  },
+  "takes": null,
+  "bugs": "Nobody has ever got off at the top."
+ },
+ {
+  "id": "bf-iommu",
+  "file": "writing/manual/bus-fabric/bf-iommu.md",
+  "name": "Toll Order",
+  "term": "IOMMU",
+  "also": "IOMMU Tollbooth",
+  "blurb": "A booth with a striped arm, where a device stops before it may write to memory.",
+  "note": "An IOMMU can keep a faulty or malicious device away from memory that it was never given.",
+  "link": {
+   "label": "IOMMU, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Input%E2%80%93output_memory_management_unit"
+  },
+  "takes": null,
+  "bugs": "Waves everything through when nobody has switched it on."
+ },
+ {
+  "id": "bf-lane",
+  "file": "writing/manual/bus-fabric/bf-lane.md",
+  "name": "Credit Score",
+  "term": "flow control",
+  "also": "Credit Clicker",
+  "blurb": "A counter as big as a safe, keeping track of how much room the far side still has.",
+  "note": "A PCI Express device may send a packet only while the other end has said that it has room.",
+  "link": {
+   "label": "PCI Express, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/PCI_Express"
+  },
+  "takes": null,
+  "bugs": "At zero it goes quiet, and no amount of tapping helps."
+ },
+ {
+  "id": "bf-mmio",
+  "file": "writing/manual/bus-fabric/bf-mmio.md",
+  "name": "Stilt Life",
+  "term": "memory-mapped I/O",
+  "also": "MMIO Pigeonhole",
+  "blurb": "Six labelled slots on long legs, each of which looks to the processor like one more place in memory.",
+  "note": "Besides reaching devices as if they were memory, x86 processors have two special instructions for it, in and out.",
+  "link": {
+   "label": "Memory-mapped I/O, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Memory-mapped_I/O_and_port-mapped_I/O"
+  },
+  "takes": null,
+  "bugs": "Write in the third hole and a fan starts up somewhere."
+ },
+ {
+  "id": "bf-pcieswitch",
+  "file": "writing/manual/bus-fabric/bf-pcieswitch.md",
+  "name": "Portfolio",
+  "term": "root complex",
+  "also": "Root Complex",
+  "blurb": "Ten sockets in two rows, from which all the machine’s cards and drives hang.",
+  "note": "A computer finds its PCI Express devices by asking along each branch who is there, and gives each a range of memory.",
+  "link": {
+   "label": "Root complex, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Root_complex"
+  },
+  "takes": null,
+  "bugs": "Diversified early, and has one empty socket to show for it."
+ },
+ {
+  "id": "bf-retimer",
+  "file": "writing/manual/bus-fabric/bf-retimer.md",
+  "name": "Latch Resort",
+  "term": "retention latch",
+  "also": "Hot-Plug Latch",
+  "blurb": "A lever holds a card in its slot until somebody asks properly for it back.",
+  "note": "Parts made to be swapped while the power is on may have handles or levers to help them in and out.",
+  "link": {
+   "label": "Hot swapping, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hot_swapping"
+  },
+  "takes": null,
+  "bugs": "Holds the card firmly, and the impatient hand not at all."
+ },
+ {
+  "id": "bf-tlp",
+  "file": "writing/manual/bus-fabric/bf-tlp.md",
+  "name": "Capsule Wardrobe",
+  "term": "TLP",
+  "also": "TLP Capsule",
+  "blurb": "A pink-striped pill in its cradle, sealed and ready for the bus.",
+  "note": "Each PCI Express packet carries a sequence number and a checksum, so that the other end can tell if one is bad or missing.",
+  "link": {
+   "label": "PCI Express, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/PCI_Express"
+  },
+  "takes": null,
+  "bugs": "Nothing goes on this bus unwrapped."
+ },
+ {
+  "id": "r1-dolls",
+  "file": "writing/manual/ring-1/r1-dolls.md",
+  "name": "Nest Egg",
+  "term": "nested guest",
+  "also": "Matryoshka Hypervisor",
+  "blurb": "Three glowing domes, each with a smaller one inside that thinks it is the largest.",
+  "note": "A virtual machine can run inside another one, which takes a hypervisor inside a hypervisor.",
+  "link": {
+   "label": "Nested guests, Linux kernel",
+   "url": "https://docs.kernel.org/virt/kvm/x86/running-nested-guests.html"
+  },
+  "takes": null,
+  "bugs": "The smallest one is saving up for a guest of its own."
+ },
+ {
+  "id": "r1-hypercall",
+  "file": "writing/manual/ring-1/r1-hypercall.md",
+  "name": "Guest Appeal",
+  "term": "hypercall",
+  "also": "VMCALL Uplink",
+  "blurb": "Two frames joined by one bright stem, the lower one waiting for a question.",
+  "note": "A system that knows it runs in a virtual machine can ask the hypervisor directly, which Xen calls a hypercall.",
+  "link": {
+   "label": "Xen, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Xen"
+  },
+  "takes": null,
+  "bugs": "All requests are heard, and most are granted by the floor below."
+ },
+ {
+  "id": "r1-iommu",
+  "file": "writing/manual/ring-1/r1-iommu.md",
+  "name": "Pillar Box",
+  "term": "DMA remapping",
+  "also": "DMA Gatekeeper",
+  "blurb": "A tall column with four slots, checking every parcel a device tries to deliver.",
+  "note": "By translating the addresses that a device uses, an IOMMU lets a virtual machine drive real hardware with ordinary drivers.",
+  "link": {
+   "label": "IOMMU, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Input%E2%80%93output_memory_management_unit"
+  },
+  "takes": null,
+  "bugs": "Collections are at nine, at noon and at every single write."
+ },
+ {
+  "id": "r1-mempress",
+  "file": "writing/manual/ring-1/r1-mempress.md",
+  "name": "Squeeze Box",
+  "term": "overcommitment",
+  "also": "Balloon Compactor",
+  "blurb": "A glowing press that leans on a guest until some memory comes out.",
+  "note": "A host can promise its virtual machines more memory than it has, because they seldom all use their share at once.",
+  "link": {
+   "label": "Memory overcommitment, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Memory_overcommitment"
+  },
+  "takes": null,
+  "bugs": "It only looks as if it is giving something back."
+ },
+ {
+  "id": "r1-trapdoor",
+  "file": "writing/manual/ring-1/r1-trapdoor.md",
+  "name": "Hatch Job",
+  "term": "sensitive code",
+  "also": "Trap-and-Emulate",
+  "blurb": "A round lid in a glowing floor, which opens under anyone who tries a forbidden step.",
+  "note": "In the Pentium, 18 instructions that a hypervisor needs to catch could slip past it without raising an alarm.",
+  "link": {
+   "label": "Popek and Goldberg, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Popek_and_Goldberg_virtualization_requirements"
+  },
+  "takes": null,
+  "bugs": "Opens for everyone except the eighteen on its list."
+ },
+ {
+  "id": "r1-vswitch",
+  "file": "writing/manual/ring-1/r1-vswitch.md",
+  "name": "Switchcraft",
+  "term": "virtual switch",
+  "also": "Soft-Bridge Hub",
+  "blurb": "A wide glowing bar with five ports along its front, passing messages on with no hardware behind it.",
+  "note": "Virtual machines can be joined by a network switch made of software, and one switch can span several computers.",
+  "link": {
+   "label": "Open vSwitch, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Open_vSwitch"
+  },
+  "takes": null,
+  "bugs": "Five ports, no moving parts, no parts."
+ },
+ {
+  "id": "vmm-balloon",
+  "file": "writing/manual/vmm/vmm-balloon.md",
+  "name": "Inflatuation",
+  "term": "auto-ballooning",
+  "also": "Balloon Pump",
+  "blurb": "A folded bellows on a wooden cross, puffed up when the host wants some memory back.",
+  "note": "A project for Linux had the host take back spare memory by itself, and return some when a guest ran short.",
+  "link": {
+   "label": "Automatic ballooning, KVM",
+   "url": "https://www.linux-kvm.org/page/Projects/auto-ballooning"
+  },
+  "takes": null,
+  "bugs": "Takes the memory back with a perfectly straight face."
+ },
+ {
+  "id": "vmm-ghostcard",
+  "file": "writing/manual/vmm/vmm-ghostcard.md",
+  "name": "Etherreal",
+  "term": "NE2000",
+  "also": "Phantom PCI",
+  "blurb": "An old network card on its gold edge, in a machine that holds no such card.",
+  "note": "Novell brought out low-cost network cards in 1987, and their popularity did much to spread computer networks.",
+  "link": {
+   "label": "NE1000, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/NE1000"
+  },
+  "takes": null,
+  "bugs": "The driver has never suspected a thing."
+ },
+ {
+  "id": "vmm-ovmf",
+  "file": "writing/manual/vmm/vmm-ovmf.md",
+  "name": "Bootleg",
+  "term": "OVMF",
+  "also": "Boot Cartridge",
+  "blurb": "A cartridge in a slot, holding the first thing that a virtual machine runs.",
+  "note": "A virtual machine needs firmware to start from, and OVMF is one made for that from the open EDK II code.",
+  "link": {
+   "label": "OVMF, EDK II",
+   "url": "https://github.com/tianocore/edk2/blob/master/OvmfPkg/README"
+  },
+  "takes": null,
+  "bugs": "There is no chip to start from, so one was carried in."
+ },
+ {
+  "id": "vmm-qemu",
+  "file": "writing/manual/vmm/vmm-qemu.md",
+  "name": "Bunkmates",
+  "term": "QEMU",
+  "also": "Machine Emulator",
+  "blurb": "One cabinet with two shelves, and on each a small computer that believes it is alone.",
+  "note": "The emulator QEMU can also run a single program that was made for another kind of processor.",
+  "link": {
+   "label": "QEMU, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/QEMU"
+  },
+  "takes": null,
+  "bugs": "The upper one has heard noises and blames the fan."
+ },
+ {
+  "id": "vmm-serial",
+  "file": "writing/manual/vmm/vmm-serial.md",
+  "name": "Pin Pal",
+  "term": "serial console",
+  "also": "Null-Modem Plug",
+  "blurb": "A nine-hole plug on a thick cable, still talking when fancier devices are not.",
+  "note": "Linux can show its messages on several consoles at once, such as the screen and a serial port.",
+  "link": {
+   "label": "Serial console, Linux kernel",
+   "url": "https://docs.kernel.org/admin-guide/serial-console.html"
+  },
+  "takes": null,
+  "bugs": "Writes long letters, one character at a time."
+ },
+ {
+  "id": "vmm-snapshot",
+  "file": "writing/manual/vmm/vmm-snapshot.md",
+  "name": "Instant Replay",
+  "term": "disk overlay",
+  "also": "State Polaroid",
+  "blurb": "A camera that keeps the whole machine as it stands at one moment.",
+  "note": "A virtual disk can leave the original untouched and keep only the changes, in a second file.",
+  "link": {
+   "label": "qcow, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Qcow"
+  },
+  "takes": null,
+  "bugs": "Faithfully restores the bug along with the rest."
+ },
+ {
+  "id": "vmm-vfio",
+  "file": "writing/manual/vmm/vmm-vfio.md",
+  "name": "Plumb Line",
+  "term": "VFIO",
+  "also": "Passthrough Coupler",
+  "blurb": "A straight pipe through a brick wall, handing a real device to the guest.",
+  "note": "Linux can let an ordinary program drive a real device by itself, while the hardware limits which memory it reaches.",
+  "link": {
+   "label": "VFIO, Linux kernel",
+   "url": "https://docs.kernel.org/driver-api/vfio.html"
+  },
+  "takes": null,
+  "bugs": "The one thing in this room that is not pretending."
+ },
+ {
+  "id": "vmm-virtio",
+  "file": "writing/manual/vmm/vmm-virtio.md",
+  "name": "Conveyor Bluff",
+  "term": "virtio",
+  "also": "Ring Conveyor",
+  "blurb": "Crates on a short belt from guest to host, with no pretence of real hardware.",
+  "note": "Virtio is an open standard for how a guest’s drivers talk to devices that exist only in the hypervisor.",
+  "link": {
+   "label": "Virtio, Linux kernel",
+   "url": "https://docs.kernel.org/driver-api/virtio/virtio.html"
+  },
+  "takes": null,
+  "bugs": "Both ends know, and neither has brought it up."
+ },
+ {
+  "id": "vmm-watchdog",
+  "file": "writing/manual/vmm/vmm-watchdog.md",
+  "name": "Bellicose",
+  "term": "guest watchdog",
+  "also": "Watchdog Bell",
+  "blurb": "A round desk ringer with its hammer raised, for a guest that has stopped giving signs of life.",
+  "note": "QEMU normally resets a guest whose watchdog runs out, but can be told to pause it or shut it down.",
+  "link": {
+   "label": "QEMU manual",
+   "url": "https://www.qemu.org/docs/master/system/invocation.html"
+  },
+  "takes": null,
+  "bugs": "Say something, it suggests, or be restarted."
+ },
+ {
+  "id": "ept-canister",
+  "file": "writing/manual/ept/ept-canister.md",
+  "name": "Canisterrupt",
+  "term": "posted interrupt",
+  "also": "Interrupt Canister",
+  "blurb": "A message tube for a guest, delivered without stopping the machine.",
+  "note": "Since about 2012, processors have had features that make interrupts cheaper for virtual machines.",
+  "link": {
+   "label": "x86 virtualization, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/X86_virtualization"
+  },
+  "takes": null,
+  "bugs": "Delivered, and nobody had to come to the door."
+ },
+ {
+  "id": "ept-fault-reel",
+  "file": "writing/manual/ept/ept-fault-reel.md",
+  "name": "Tattle Tape",
+  "term": "DMA fault",
+  "also": "Fault Tape Reel",
+  "blurb": "A reel that gets one more punched line each time a device reaches for memory it was never given.",
+  "note": "When a device breaks its memory limits, Linux prints which device it was and what it did wrong.",
+  "link": {
+   "label": "IOMMU, Linux kernel",
+   "url": "https://docs.kernel.org/arch/x86/iommu.html"
+  },
+  "takes": null,
+  "bugs": "Names names, in the order they misbehaved."
+ },
+ {
+  "id": "ept-matrix",
+  "file": "writing/manual/ept/ept-matrix.md",
+  "name": "Bridgework",
+  "term": "shadow page table",
+  "also": "Translation Matrix",
+  "blurb": "Two towers and one crossing, between the addresses that a guest believes in and the real ones.",
+  "note": "Before processors helped, a hypervisor kept a shadow copy of each guest’s page tables and updated it at every change.",
+  "link": {
+   "label": "SLAT, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_Level_Address_Translation"
+  },
+  "takes": null,
+  "bugs": "Every crossing is paid for twice."
+ },
+ {
+  "id": "ept-pigeonhole",
+  "file": "writing/manual/ept/ept-pigeonhole.md",
+  "name": "Sorted Affair",
+  "term": "nested paging",
+  "also": "Two-Level Mail Sorter",
+  "blurb": "A cabinet in two tiers, where one lit parcel has to be looked up in both.",
+  "note": "What a guest takes for a real address is looked up once more, as if it too were a virtual one.",
+  "link": {
+   "label": "SLAT, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_Level_Address_Translation"
+  },
+  "takes": null,
+  "bugs": "The address on the parcel is never the final one."
+ },
+ {
+  "id": "ept-root-plaque",
+  "file": "writing/manual/ept/ept-root-plaque.md",
+  "name": "Keyhole Surgery",
+  "term": "root page",
+  "also": "Root Pointer Plaque",
+  "blurb": "One lit slot for a key in an iron plate, marking where a guest’s tables begin.",
+  "note": "A register in the processor points to the top page of the tables, and KVM will not free that page while it does.",
+  "link": {
+   "label": "KVM shadow MMU, Linux kernel",
+   "url": "https://docs.kernel.org/virt/kvm/x86/mmu.html"
+  },
+  "takes": null,
+  "bugs": "Lose this one and every other table is lost too."
+ },
+ {
+  "id": "ept-switchstand",
+  "file": "writing/manual/ept/ept-switchstand.md",
+  "name": "Stand Apart",
+  "term": "IOMMU group",
+  "also": "DMA Switchstand",
+  "blurb": "A railway lever on its post, which keeps each device’s traffic on the line it was given.",
+  "note": "The hardware cannot always keep two devices apart, so Linux hands such devices to a virtual machine only as a group.",
+  "link": {
+   "label": "VFIO, Linux kernel",
+   "url": "https://docs.kernel.org/driver-api/vfio.html"
+  },
+  "takes": null,
+  "bugs": "The cards have asked to choose their own rails, and been heard."
+ },
+ {
+  "id": "ept-tlb-stamp",
+  "file": "writing/manual/ept/ept-tlb-stamp.md",
+  "name": "Rubber Stamp",
+  "term": "TLB flush",
+  "also": "Cached Address Stamp",
+  "blurb": "A big hand press over its ink pad, ready with an answer already worked out once.",
+  "note": "The Intel 80386 had to forget all its remembered address translations whenever it switched to another address space.",
+  "link": {
+   "label": "TLB, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Translation_lookaside_buffer"
+  },
+  "takes": null,
+  "bugs": "Keeps approving the old address until told the news."
+ },
+ {
+  "id": "ept-walker",
+  "file": "writing/manual/ept/ept-walker.md",
+  "name": "Flight Plan",
+  "term": "five-level paging",
+  "also": "Page Walker",
+  "blurb": "Four stone steps down to a lantern, and only the last one knows the place.",
+  "note": "A fifth level of page tables lets a program address 128 pebibytes of memory, where four levels stop at 256 tebibytes.",
+  "link": {
+   "label": "Intel 5-level paging, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_5-level_paging"
+  },
+  "takes": null,
+  "bugs": "Has been measured for a fifth step and is nervous."
+ },
+ {
+  "id": "sm-dopen",
+  "file": "writing/manual/smram/sm-dopen.md",
+  "name": "Open Secret",
+  "term": "D_OPEN",
+  "also": "D_OPEN Keyway",
+  "blurb": "A key switch with the key left in, letting all comers into the hidden room until it is turned back.",
+  "note": "One bit in Intel’s old chipsets, D_OPEN, let code outside System Management Mode get at that mode’s memory.",
+  "link": {
+   "label": "Phrack 65, archived",
+   "url": "https://web.archive.org/web/2023/http://phrack.org/issues/65/7.html"
+  },
+  "takes": null,
+  "bugs": "Somebody meant to come back for the key."
+ },
+ {
+  "id": "sm-handler",
+  "file": "writing/manual/smram/sm-handler.md",
+  "name": "Desk Jockey",
+  "term": "SMI handler",
+  "also": "SMI Dispatch Desk",
+  "blurb": "A counter with one lit window, where every alarm ends up and is told what it was about.",
+  "note": "Among the jobs of System Management Mode is dealing with errors reported by the memory or the chipset.",
+  "link": {
+   "label": "System Management Mode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/System_Management_Mode"
+  },
+  "takes": null,
+  "bugs": "Has never met the system it works for."
+ },
+ {
+  "id": "sm-rsm",
+  "file": "writing/manual/smram/sm-rsm.md",
+  "name": "Resume Speed",
+  "term": "RSM",
+  "also": "RSM Latch",
+  "blurb": "A heavy bolt with a single lever, thrown when the pause is over.",
+  "note": "If the saved state turns out to be invalid when System Management Mode ends, the processor shuts itself down.",
+  "link": {
+   "label": "RSM, x86 instruction reference",
+   "url": "https://www.felixcloutier.com/x86/rsm"
+  },
+  "takes": null,
+  "bugs": "There is a plan B, and it is the off switch."
+ },
+ {
+  "id": "sm-savestate",
+  "file": "writing/manual/smram/sm-savestate.md",
+  "name": "Register Office",
+  "term": "save state",
+  "also": "Save-State Drawer",
+  "blurb": "A steel drawer with an index plate for each value, filed away for later.",
+  "note": "Going into System Management Mode is slow, because the processor’s state must be stored and its caches emptied.",
+  "link": {
+   "label": "System Management Mode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/System_Management_Mode"
+  },
+  "takes": null,
+  "bugs": "Everything in hand goes in the drawer, sandwiches included."
+ },
+ {
+  "id": "sm-smbase",
+  "file": "writing/manual/smram/sm-smbase.md",
+  "name": "Base Camp",
+  "term": "SMBASE",
+  "also": "SMBASE Compass",
+  "blurb": "A compass on three legs, its needle set on where the hidden room begins in memory.",
+  "note": "Each core gets its own place for System Management Mode, so that they do not write over one another’s saved state.",
+  "link": {
+   "label": "Through the SMM-class, Synacktiv",
+   "url": "https://www.synacktiv.com/en/publications/through-the-smm-class-and-a-vulnerability-found-there"
+  },
+  "takes": null,
+  "bugs": "Every core insists that its own north is the real one."
+ },
+ {
+  "id": "sm-smi-bell",
+  "file": "writing/manual/smram/sm-smi-bell.md",
+  "name": "Peal Estate",
+  "term": "SMI lock",
+  "also": "SMI# Klaxon",
+  "blurb": "A bell on an iron stand, and when it rings every core drops what it holds and comes in.",
+  "note": "Firmware can lock the switch that turns system management interrupts on and off, so that no later program can change it.",
+  "link": {
+   "label": "SMI check, CHIPSEC",
+   "url": "https://chipsec.github.io/modules/chipsec.modules.common.bios_smi.html"
+  },
+  "takes": null,
+  "bugs": "No program hears it, and all of them stop."
+ },
+ {
+  "id": "sm-tseg",
+  "file": "writing/manual/smram/sm-tseg.md",
+  "name": "Bulkheadstrong",
+  "term": "SMRAM",
+  "also": "TSEG Bulkhead",
+  "blurb": "A riveted double door, shut early in the boot to fence off a piece of memory.",
+  "note": "System Management Mode has no memory chip of its own, only a zone of the ordinary memory that firmware reserves for it.",
+  "link": {
+   "label": "Through the SMM-class, Synacktiv",
+   "url": "https://www.synacktiv.com/en/publications/through-the-smm-class-and-a-vulnerability-found-there"
+  },
+  "takes": null,
+  "bugs": "The map says memory, and the door says no."
+ },
+ {
+  "id": "sm-vaultdoor",
+  "file": "writing/manual/smram/sm-vaultdoor.md",
+  "name": "Safe Space",
+  "term": "SMRR",
+  "also": "TSEG Vault Door",
+  "blurb": "A round door with a wheel, shut to the whole system however often it tries.",
+  "note": "Researchers once fooled System Management Mode through the processor’s cache, and special range registers now prevent it.",
+  "link": {
+   "label": "SMRR check, CHIPSEC",
+   "url": "https://chipsec.github.io/modules/chipsec.modules.common.smrr.html"
+  },
+  "takes": null,
+  "bugs": "The combination was thrown away at start-up."
+ },
+ {
+  "id": "mx-amt-intercom",
+  "file": "writing/manual/me-minix-user/mx-amt-intercom.md",
+  "name": "Intercomeback",
+  "term": "serial over LAN",
+  "also": "Out-of-Band Intercom",
+  "blurb": "A brass speaker box with a line of its own, answering while the rest of the computer sleeps.",
+  "note": "Intel’s remote management can carry a computer’s text console over the network, to somebody sitting elsewhere.",
+  "link": {
+   "label": "Intel AMT, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_Active_Management_Technology"
+  },
+  "takes": null,
+  "bugs": "Always thinks of the perfect reply, and sends it."
+ },
+ {
+  "id": "mx-httpd-dispenser",
+  "file": "writing/manual/me-minix-user/mx-httpd-dispenser.md",
+  "name": "Slip Service",
+  "term": "AMT web page",
+  "also": "Port 16992 Dispenser",
+  "blurb": "A machine that hands out pages the computer’s own system never hears about.",
+  "note": "Intel’s remote management has a web page of its own, which can be opened even while the computer is asleep.",
+  "link": {
+   "label": "Intel AMT, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_Active_Management_Technology"
+  },
+  "takes": null,
+  "bugs": "Now serving a visitor who has not been announced upstairs."
+ },
+ {
+  "id": "mx-ipc-capsule",
+  "file": "writing/manual/me-minix-user/mx-ipc-capsule.md",
+  "name": "Tube Station",
+  "term": "message payload",
+  "also": "Pneumatic Dispatch",
+  "blurb": "A desk where a server drops a short note into the pipe and waits for the reply.",
+  "note": "A MINIX 3 message has room for 56 bytes of data, and anything bigger has to go another way.",
+  "link": {
+   "label": "Message passing, MINIX 3",
+   "url": "https://wiki.minix3.org/doku.php?id=developersguide:messagepassing"
+  },
+  "takes": null,
+  "bugs": "Mind the gap, says a note of exactly 56 bytes."
+ },
+ {
+  "id": "mx-pm-timeclock",
+  "file": "writing/manual/me-minix-user/mx-pm-timeclock.md",
+  "name": "Clock Watcher",
+  "term": "process manager",
+  "also": "Process Timeclock",
+  "blurb": "A punch machine that stamps every process in, and stamps it out when it ends.",
+  "note": "MINIX 3 survives the loss of many of its parts, but if its process server fails, the whole system goes down.",
+  "link": {
+   "label": "MINIX 3, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Minix_3"
+  },
+  "takes": null,
+  "bugs": "Has not taken a day off, for everyone’s sake."
+ },
+ {
+  "id": "mx-rs-starter",
+  "file": "writing/manual/me-minix-user/mx-rs-starter.md",
+  "name": "Cranky",
+  "term": "parent process",
+  "also": "Reincarnation Crank",
+  "blurb": "A box with a starting handle, turned whenever a part of this small system falls over.",
+  "note": "In MINIX 3 the reincarnation server is the parent of all drivers and servers, so it learns when one of them exits.",
+  "link": {
+   "label": "MINIX 3, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Minix_3"
+  },
+  "takes": null,
+  "bugs": "Has revived the same driver nine times and still not asked why."
+ },
+ {
+  "id": "mx-tcp-manifold",
+  "file": "writing/manual/me-minix-user/mx-tcp-manifold.md",
+  "name": "Manifoldaway",
+  "term": "management engine",
+  "also": "Packet Manifold",
+  "blurb": "Pipes and a gauge that turn this hidden system’s packets off the shared line before the rest go by.",
+  "note": "Intel’s Management Engine has a network address of its own, apart from the one that the computer uses.",
+  "link": {
+   "label": "Intel Management Engine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_Management_Engine"
+  },
+  "takes": null,
+  "bugs": "The firewall upstairs never saw a thing."
+ },
+ {
+  "id": "mx-vfs-rolodex",
+  "file": "writing/manual/me-minix-user/mx-vfs-rolodex.md",
+  "name": "Cardwheel",
+  "term": "VFS server",
+  "also": "VFS Rotary Index",
+  "blurb": "A drum of index slips with a knob, turned by one server for whoever asks for a file by name.",
+  "note": "In MINIX 3 one server checks each request to read a file, then passes it to the server for that file system.",
+  "link": {
+   "label": "VFS internals, MINIX 3",
+   "url": "https://wiki.minix3.org/doku.php?id=developersguide:vfsinternals"
+  },
+  "takes": null,
+  "bugs": "Knows where everything is and has read none of it."
+ },
+ {
+  "id": "mx-watchdog-clock",
+  "file": "writing/manual/me-minix-user/mx-watchdog-clock.md",
+  "name": "Cog Nuisance",
+  "term": "watchdog timer",
+  "also": "Escapement Watchdog",
+  "blurb": "A bare clockwork in a frame, which somebody has to reset again and again to show all is well.",
+  "note": "A space probe that hangs cannot be reached to press a button, so a watchdog timer has to restart it.",
+  "link": {
+   "label": "Watchdog timer, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Watchdog_timer"
+  },
+  "takes": null,
+  "bugs": "Takes silence very badly."
+ },
+ {
+  "id": "mk-annunciator",
+  "file": "writing/manual/me-minix-kern/mk-annunciator.md",
+  "name": "Drop Notice",
+  "term": "NOTIFY",
+  "also": "Drop Annunciator",
+  "blurb": "A panel of little flags that fall to show a lit square, while nobody stands waiting for an answer.",
+  "note": "Besides messages that make the sender wait, MINIX 3 has some that let it carry on at once.",
+  "link": {
+   "label": "Message passing, MINIX 3",
+   "url": "https://wiki.minix3.org/doku.php?id=developersguide:messagepassing"
+  },
+  "takes": null,
+  "bugs": "A flag has fallen, and somebody will look in due course."
+ },
+ {
+  "id": "mk-endpoint",
+  "file": "writing/manual/me-minix-kern/mk-endpoint.md",
+  "name": "Jackpoint",
+  "term": "endpoint",
+  "also": "Endpoint Jack",
+  "blurb": "A switchboard with many sockets and one cord, where a message goes to a number.",
+  "note": "In MINIX 3 a program’s address includes a generation number, so a later one in the same place is not mistaken for it.",
+  "link": {
+   "label": "Message passing, MINIX 3",
+   "url": "https://wiki.minix3.org/doku.php?id=developersguide:messagepassing"
+  },
+  "takes": null,
+  "bugs": "The previous holder of this number still gets post."
+ }
+]

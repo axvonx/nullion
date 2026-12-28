@@ -1,14 +1,20 @@
-# Bytecode Interpreter
+# Arrow Dynamic
 
 id: rt-interp · tag: BYTECODE2 · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Three tiles in a row with an arrow on each, waiting for somebody to read them one at a time.
+also: Bytecode Interpreter · term: PEP 659
 
-> A bytecode interpreter fetches one instruction, does what it says and goes on to the next, without turning any of it into machine code.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Three stone tiles that say up, round again and down, and are taken one at a time.
+
+> Newer versions of Python swap a busy instruction for a faster one made for the types it keeps meeting.
+[PEP 659, Python](https://peps.python.org/pep-0659/)
 
 ## Sightings
 - bytecode · cast:bc-rt-interp
+
+## Bugs
+Takes “round again” rather literally.
 
 ## Rumour
 step where the arrow points, then again

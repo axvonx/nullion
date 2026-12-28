@@ -1,11 +1,14 @@
-# State Polaroid
+# Instant Replay
 
 id: vmm-snapshot · tag: STATE-POLAROID · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-An instant camera that keeps the whole machine as it stands at one moment.
+also: State Polaroid · term: disk overlay
 
-> A virtual machine snapshot can save memory, processor and device state with the disks, to be restored later.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A camera that keeps the whole machine as it stands at one moment.
+
+> A virtual disk can leave the original untouched and keep only the changes, in a second file.
+[qcow, Wikipedia](https://en.wikipedia.org/wiki/Qcow)
 
 ## Sightings
 - vmm · cast:vmm-snapshot

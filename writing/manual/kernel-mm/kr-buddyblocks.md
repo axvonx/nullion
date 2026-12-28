@@ -1,14 +1,20 @@
-# Buddy Rack
+# Block Buddies
 
 id: kr-buddyblocks · tag: BUDDY-RACK · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-A steel rack holds a whole block, a half and two quarters that close up and part again.
+also: Buddy Rack · term: buddy allocator
 
-> The buddy allocator splits memory into blocks of power-of-two sizes and rejoins a freed block with its free twin.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A steel rack for one whole, one half and two quarters that belong together.
+
+> The buddy allocator splits a block of memory into two equal buddies, and joins them again when both are free.
+[Buddy allocation, Wikipedia](https://en.wikipedia.org/wiki/Buddy_memory_allocation)
 
 ## Sightings
 - kernel-mm · cast:kr-buddyblocks
+
+## Bugs
+Asked for five, it hands over eight.
 
 ## Rumour
 two quarters that belong together

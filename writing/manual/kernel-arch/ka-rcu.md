@@ -1,11 +1,14 @@
-# Grace-Period Switch
+# Grace Period
 
 id: ka-rcu · tag: GRACE-PERIOD · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Beside two short rails, a lever that sends newcomers to the new track while the old one still carries traffic.
+also: Grace-Period Switch · term: RCU
 
-> Under read-copy-update, readers take no lock, and an old copy is freed only after every earlier reader has finished.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A lever beside two short rails, which sends newcomers down the new track while the old one still has traffic.
+
+> Under read-copy-update, old data is removed only after everyone who might still be reading it has finished.
+[Read-copy-update, Wikipedia](https://en.wikipedia.org/wiki/Read-copy-update)
 
 ## Sightings
 - kernel-arch · cast:ka-rcu

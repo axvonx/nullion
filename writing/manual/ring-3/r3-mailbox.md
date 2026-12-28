@@ -1,14 +1,20 @@
-# HECI Chute
+# Chit Chute
 
 id: r3-mailbox · tag: HECI-CHUTE(10) · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-An armoured chute with a hinged slot, for letters between two processors that share a board.
+also: HECI Chute · term: HECI
 
-> The host talks to Intel's Management Engine through an interface named HECI, also called MEI.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+An armoured box with a slot, for letters between two processors on one board.
+
+> A computer talks to its Intel Management Engine over HECI, which Linux sees as a PCI device.
+[Intel MEI, Linux kernel](https://docs.kernel.org/driver-api/mei/mei.html)
 
 ## Sightings
 - ring-3 · cast:r3-mailbox
+
+## Bugs
+Replies are short and never signed.
 
 ## Rumour
 letters go in and answers come out, sometimes

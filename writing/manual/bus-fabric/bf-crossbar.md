@@ -1,14 +1,20 @@
-# Fabric Patchbay
+# Cord Blimey
 
 id: bf-crossbar · tag: FABRIC · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Two cords loop across a cabinet of sockets, joining two pairs at the same moment.
+also: Fabric Patchbay · term: crossbar switch
 
-> A crossbar switch can carry several transfers at once, so long as no two need the same input or output port.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Two loops of cable across a cabinet of sockets, joining two pairs at the same moment.
+
+> A crossbar switch can join several pairs at once, because one connection does not block the others.
+[Crossbar switch, Wikipedia](https://en.wikipedia.org/wiki/Crossbar_switch)
 
 ## Sightings
 - bus-fabric · cast:bf-crossbar
+
+## Bugs
+Everyone talks, and nobody gets a crossed line.
 
 ## Rumour
 everyone talks, nobody crosses wires

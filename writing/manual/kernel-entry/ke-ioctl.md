@@ -1,17 +1,20 @@
-# Ioctl Valve Manifold
+# Wheeler Dealer
 
 id: ke-ioctl · tag: IOCTL-VALVE · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Three brass handwheels take turns spinning along a cast iron pipe.
+also: Ioctl Valve Manifold · term: ioctl
 
-> The ioctl system call carries commands for a device that do not fit reading or writing, each chosen by a number.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A fat pipe with three hand valves, for whatever reading and writing cannot do.
+
+> The ioctl call covers what reading and writing cannot say, such as telling a CD drive to eject its disc.
+[ioctl, Wikipedia](https://en.wikipedia.org/wiki/Ioctl)
 
 ## Sightings
 - kernel-entry · cast:ke-ioctl
 
 ## Bugs
-Takes any argument at all and lets the driver work out what it meant.
+Nobody remembers what the third valve is for.
 
 ## Rumour
 for everything else, turn the right wheel

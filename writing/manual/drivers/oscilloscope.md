@@ -1,10 +1,16 @@
-# Wave Watcher
+# Sine Language
 
 id: oscilloscope · tag: SCOPE(4) · kind: prop · rarity: uncommon · status: approved · page: 27
 
-Hums quietly on the workbench, drawing a crisp cyan sine wave that never misses a beat.
+also: Wave Watcher · term: oscilloscope
 
-> Hardware engineers use oscilloscopes to see real voltage waves on circuit-board pins.
+A screen on a trolley, drawing one clean wave over and over.
+
+> An oscilloscope draws how a voltage changes over time, to show what an electrical signal really does.
+[Oscilloscope, Wikipedia](https://en.wikipedia.org/wiki/Oscilloscope)
 
 ## Sightings
 - drivers · cast:dr-scope
+
+## Bugs
+Every conversation with it goes up and down.

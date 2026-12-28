@@ -1,17 +1,20 @@
-# Register Anvil
+# Anvilable
 
 id: jit-register-anvil · tag: REGISTER-ANVIL · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Four slots across its face light in turn as work is laid on the iron.
+also: Register Anvil · term: register spill
 
-> Register allocation decides which values are kept in the few processor registers and which are spilled to memory.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A lilac block with room for four hot bars at once, and one of them always glowing.
+
+> A processor has few registers, so a compiler has to spill what does not fit into memory, which is far slower.
+[Register allocation, Wikipedia](https://en.wikipedia.org/wiki/Register_allocation)
 
 ## Sightings
 - jit · cast:jit-register-anvil
 
 ## Bugs
-Always has one value more than it has slots.
+A fifth bar has been waiting on the floor since morning.
 
 ## Rumour
 there is never quite room for everything on it

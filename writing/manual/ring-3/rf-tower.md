@@ -1,10 +1,16 @@
-# Hidden Beacon
+# Beaconstant
 
 id: rf-tower · tag: AMT-BEACON(−3) · kind: prop · rarity: mythic · status: approved · page: 34
 
-Broadcasts silent 1-bit pings from the bottom of the silicon die, even when the machine is asleep.
+also: Hidden Beacon · term: AMT ports
 
-> Out-of-band management engines can answer network pings while the main CPU is powered down.
+A white mast that sends rings out from the bottom of the machine while it sleeps.
+
+> Intel’s remote management picks messages for ports 16992 to 16995 out of the computer’s own network traffic.
+[Intel AMT, Wikipedia](https://en.wikipedia.org/wiki/Intel_Active_Management_Technology)
 
 ## Sightings
 - ring-3 · cast:r3-guard
+
+## Bugs
+The machine upstairs has no idea who is calling.

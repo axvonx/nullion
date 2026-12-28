@@ -1,14 +1,20 @@
-# Passthrough Coupler
+# Plumb Line
 
 id: vmm-vfio · tag: PASSTHROUGH · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-One pipe runs straight through the wall, handing a real device to the guest.
+also: Passthrough Coupler · term: VFIO
 
-> VFIO lets a program such as QEMU drive a physical device directly, with the IOMMU confining its memory access.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A straight pipe through a brick wall, handing a real device to the guest.
+
+> Linux can let an ordinary program drive a real device by itself, while the hardware limits which memory it reaches.
+[VFIO, Linux kernel](https://docs.kernel.org/driver-api/vfio.html)
 
 ## Sightings
 - vmm · cast:vmm-vfio
+
+## Bugs
+The one thing in this room that is not pretending.
 
 ## Rumour
 one thing here is not pretend

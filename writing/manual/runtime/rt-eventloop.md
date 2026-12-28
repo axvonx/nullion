@@ -1,14 +1,20 @@
-# Event Loop
+# Loopwatch
 
 id: rt-eventloop · tag: EVENT-LOOP(2) · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-A dark dial whose hand goes round and round, stopping only when there is something to do.
+also: Event Loop · term: event loop
 
-> An event loop takes one task at a time and runs it to completion before it picks up the next.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A round hanging clock with one hand, which asks what is next each time it comes about.
+
+> A JavaScript event loop finishes each job completely before it takes up the next one.
+[Execution model, MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model)
 
 ## Sightings
 - runtime · cast:rt-eventloop · A dark circular dial with four tick marks and a yellow hand pointing downward.
+
+## Bugs
+One slow job, and it is quarter past for everybody.
 
 ## Rumour
 round it goes, one job at a time

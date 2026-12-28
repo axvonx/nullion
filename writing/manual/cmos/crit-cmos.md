@@ -1,14 +1,20 @@
-# Stray Electron
+# Electrawn
 
 id: crit-cmos · tag: STRAY-ELECTRON · kind: critter · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
-A copper mite with two dark eyes scuttles over the quarry floor, or tucks in its lugs and floats.
+also: Stray Electron · term: electron
 
-> In an n-channel transistor, electrons carry the current from source to drain when the gate voltage lets them.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A copper prawn scuttles over the quarry floor, or tucks in its lugs and floats.
+
+> Electrons move through silicon about three times as easily as holes, so the transistors that use them switch faster.
+[PMOS logic, Wikipedia](https://en.wikipedia.org/wiki/PMOS_logic)
 
 ## Sightings
 - cmos · cast:crit-cmos
+
+## Bugs
+Is not being difficult, only charged that way.
 
 ## Rumour
 small, orange and negative

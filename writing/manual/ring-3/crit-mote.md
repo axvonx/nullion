@@ -1,10 +1,16 @@
-# Bit-Mote
+# Onesie
 
 id: crit-mote · tag: BIT-MOTE(−3) · kind: critter · rarity: common · status: approved · page: 10
 
-Steps strictly along invisible 4-pixel silicon rails, flickering between pure 0 and pure 1.
+also: Bit-Mote · term: bit
 
-> At the deepest management core, everything reduces to raw 1-bit logic pulses on bare silicon.
+A white tile with a black stroke steps along unseen rails, flickering between 1 and 0.
+
+> The word bit is short for binary digit, and John Tukey wrote it that way in a Bell Labs memo of 1947.
+[Bit, Wikipedia](https://en.wikipedia.org/wiki/Bit)
 
 ## Sightings
 - ring-3 · cast:crit-mote · Stark 1-bit white glyph stepping on the die grid.
+
+## Bugs
+Is nothing at all about half of the time.

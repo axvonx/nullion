@@ -1,14 +1,20 @@
-# DOM Bonsai
+# Root Element
 
 id: br-dom-bonsai · tag: DOM-BONSAI · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Paper tags sway from the branches of a little tree clipped into three flat pads.
+also: DOM Bonsai · term: DOM
 
-> The Document Object Model represents a page as a tree of nodes that scripts can read and change.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A small tree in a pot, with a label hung on every branch.
+
+> A browser holds a page as a tree called the DOM, in which every branch ends in a node.
+[Document Object Model, MDN](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model)
 
 ## Sightings
 - browser · cast:br-dom-bonsai
+
+## Bugs
+Has been pruned by a script while nobody was looking.
 
 ## Rumour
 a very small tree where every branch is labelled

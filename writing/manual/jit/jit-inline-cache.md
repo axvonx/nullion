@@ -1,14 +1,20 @@
-# Hot Key Hook
+# Key Witness
 
 id: jit-inline-cache · tag: HOT-KEY-HOOK · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-A single key, long as an arm, swings from a hook on its board.
+also: Hot Key Hook · term: inline cache
 
-> An inline cache records at a call site which method the last kind of object led to, to skip the next lookup.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A brass latch-opener framed on a post, exactly where it was needed the last time.
+
+> An inline cache remembers what a method lookup found, right at the place in the code that asked.
+[Inline caching, Wikipedia](https://en.wikipedia.org/wiki/Inline_caching)
 
 ## Sightings
 - jit · cast:jit-inline-cache
+
+## Bugs
+Will swear to it until somebody new turns up.
 
 ## Rumour
 one key, kept by the door it opens

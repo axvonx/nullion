@@ -1,14 +1,20 @@
-# AVL Balance
+# Tipping Point
 
 id: lib-scales · tag: AVL-BALANCE(3) · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-A brass balance that shifts its weights whenever one side hangs too low.
+also: AVL Balance · term: AVL tree
 
-> An AVL tree keeps the heights of any two sibling subtrees within one of each other by rotating nodes after a change.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Brass scales that shift their weights whenever one side hangs too low.
+
+> An AVL tree lets the two sides of any branch differ in height by one at most, and turns branches to keep it so.
+[AVL tree, Wikipedia](https://en.wikipedia.org/wiki/AVL_tree)
 
 ## Sightings
 - libraries · cast:lib-scales
+
+## Bugs
+Never more than one step out of level.
 
 ## Rumour
 never more than one step out of level

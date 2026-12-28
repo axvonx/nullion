@@ -1,11 +1,14 @@
-# IOMMU Tollbooth
+# Toll Order
 
 id: bf-iommu · tag: IOMMU · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-A booth and striped barrier where a device stops before it may write to memory.
+also: IOMMU Tollbooth · term: IOMMU
 
-> An IOMMU translates the addresses that devices use and blocks any access that has no permitted mapping.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A booth with a striped arm, where a device stops before it may write to memory.
+
+> An IOMMU can keep a faulty or malicious device away from memory that it was never given.
+[IOMMU, Wikipedia](https://en.wikipedia.org/wiki/Input%E2%80%93output_memory_management_unit)
 
 ## Sightings
 - bus-fabric · cast:bf-iommu

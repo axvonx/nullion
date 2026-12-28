@@ -8,7 +8,7 @@ queue current").
 
 ## The new critter names (2026-12-28)
 
-335 names and texts are settled. **Not all of the 3D rooms:** another 285 pages stand in them (258 props, 27 critters) and were never on a naming page, because Claude's list took only pages with a `cast:` line; they keep their old names and words. Owner, before this was known: "Publish them in a release with the 2D removals, closing out". Until that release they are on the branch `critter-names`.
+563 of 620 names and texts are settled; the last 57 are on the Lavish page. The first 335 are online since 0.49.0-alpha; the other 285 go online together (owner, page one: "Yes, together").
 
 - **"Takes after" has no page for two:** Flapocalypse (Lorenz's talk) and Heisenbug stand without a link.
 - **New fixed words** are drafts: "also called …" and "Takes after" (`writing/cabinet.md`).

@@ -1,17 +1,20 @@
-# The Fold
+# Cropped Top
 
 id: br-viewport · tag: ABOVE-THE-FOLD · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-A page creeps upward behind a window frame on two posts, showing only what fits.
+also: Fold · term: above the fold
 
-> The part of a page seen without scrolling is called above the fold, a phrase borrowed from folded newspapers.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A billboard-sized window that shows the start of a page and nothing below it.
+
+> Web designers borrowed “above the fold” from newspapers, which are displayed folded with the top half showing.
+[Above the fold, Wikipedia](https://en.wikipedia.org/wiki/Above_the_fold)
 
 ## Sightings
 - browser · cast:br-viewport
 
 ## Bugs
-Puts the one thing wanted just below the bottom edge.
+Has heard that there is a footer.
 
 ## Rumour
 the rest of the page is down there, waiting its turn

@@ -1,14 +1,20 @@
-# Gold Bondwire
+# Overarching
 
 id: r3-bondwire · tag: GOLD-BONDWIRE(10) · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-A thin gold arch from the edge of the die to the outside world.
+also: Gold Bondwire · term: wire bonding
 
-> Wire bonding joins a chip's pads to its package with fine wires, traditionally made of gold.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A thin arch of wire from the edge of the chip to the outside world.
+
+> The wires that join a chip to its package can be under 10 micrometres thick, and makers are moving from gold to copper.
+[Wire bonding, Wikipedia](https://en.wikipedia.org/wiki/Wire_bonding)
 
 ## Sightings
 - ring-3 · cast:r3-bondwire · A 16x10 arched gold wire connecting a die pad to the package leadframe.
+
+## Bugs
+Carries everything and is thanked for nothing.
 
 ## Rumour
 a gold bridge thinner than a hair

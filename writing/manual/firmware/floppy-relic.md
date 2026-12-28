@@ -1,10 +1,16 @@
-# Save Icon Relic
+# Save Haven
 
 id: floppy-relic · tag: FLOPPY(4) · kind: prop · rarity: uncommon · status: approved · page: 28
 
-Younger users swear someone 3D-printed the Save icon and hid it in the BIOS vault.
+also: Save Icon Relic · term: floppy disk
 
-> For decades, 3.5-inch floppy disks booted machines and flashed BIOS updates.
+A drawer that keeps one old floppy disk out of harm’s way.
+
+> Programs went on drawing a floppy disk on the save button long after the disks themselves were gone.
+[Floppy disk, Wikipedia](https://en.wikipedia.org/wiki/Floppy_disk)
 
 ## Sightings
 - firmware · cast:floppy-relic
+
+## Bugs
+Holds 1.44 megabytes and one very old school report.

@@ -1,17 +1,20 @@
-# Shadow-DOM Screen
+# Shadow Cabinet
 
 id: br-shadow-screen · tag: SHADOW-DOM · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Somebody's shape shifts behind the middle panel of frosted glass, too blurred to make out.
+also: Shadow-DOM Screen · term: shadow DOM
 
-> A page's ordinary style selectors do not match elements inside a shadow tree, which keeps a component's insides apart.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A folding screen of frosted glass, with somebody’s outline standing behind it.
+
+> Parts of a page can live in a shadow DOM, where the styles of the page outside do not reach them.
+[Shadow DOM, MDN](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_shadow_DOM)
 
 ## Sightings
 - browser · cast:br-shadow-screen
 
 ## Bugs
-Lets inherited fonts and colours walk straight through.
+Whoever is behind it dresses to other rules.
 
 ## Rumour
 someone is behind the glass, keeping to themselves

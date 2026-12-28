@@ -1,14 +1,20 @@
-# Machine Emulator
+# Bunkmates
 
 id: vmm-qemu · tag: MACHINE · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-One cabinet, two shelves, and on each a small computer that believes it is alone.
+also: Machine Emulator · term: QEMU
 
-> QEMU can emulate a whole machine, processor included, or use KVM to run guest code on the real processor.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+One cabinet with two shelves, and on each a small computer that believes it is alone.
+
+> The emulator QEMU can also run a single program that was made for another kind of processor.
+[QEMU, Wikipedia](https://en.wikipedia.org/wiki/QEMU)
 
 ## Sightings
 - vmm · cast:vmm-qemu
+
+## Bugs
+The upper one has heard noises and blames the fan.
 
 ## Rumour
 neither one knows about the shelf

@@ -19,7 +19,7 @@ export const NAME_MAX_WORDS = 4;
 /** For a page written by the naming rules of 2026-12-28 (`isRenamed`). */
 export const NEW_NAME_MAX = 16;
 export const NEW_NAME_MAX_WORDS = 2;
-/** The only names that may be longer, or have an article in them, and why. */
+/** The only names that may be longer, have an article in them or say "yourself", and why. */
 export const LONG_NAMES: Readonly<Record<string, string>> = {
   'teapot-418-browser': 'what the status code itself says',
   'slime-mould-internet': "the owner's pick, 2026-12-28",
@@ -27,6 +27,7 @@ export const LONG_NAMES: Readonly<Record<string, string>> = {
   'km-pagecache': "the owner's pick, 2026-12-28",
   'km-swaptank': "the owner's pick, 2026-12-28",
   'halt-catch-fire-microcode': 'the real term, kept whole',
+  'us-container': "Contain Yourself, the owner's pick, 2026-12-28",
   'unknown-stain-rtl': "the owner's pick, 2026-12-28",
 };
 export const TAG_BASE_MAX = 14;
@@ -229,7 +230,7 @@ export function styleProblems(e: ManualEntry, all: readonly ManualEntry[]): stri
   if (!KINDS.has(e.kind)) out.push(`kind "${e.kind}" is not critter or prop`);
 
   const name = e.name;
-  out.push(...textProblems('name', name));
+  out.push(...textProblems('name', name).filter((p) => !(Object.hasOwn(LONG_NAMES, e.id) && p.includes('addresses the reader'))));
   if (name.trim() === '') out.push('name is empty');
   if (name.length > NAME_MAX) out.push(`name is ${name.length} characters; the limit is ${NAME_MAX}`);
   const nameWords = name.split(/\s+/).filter(Boolean);

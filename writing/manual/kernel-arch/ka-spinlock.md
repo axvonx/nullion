@@ -1,14 +1,20 @@
-# Busy Wheel
+# Spinlock
 
 id: ka-spinlock · tag: BUSY-WHEEL · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-The wheel round a red padlock never stops turning while somebody waits for it to open.
+also: Busy Wheel
 
-> A spinlock waits by testing the lock in a loop, which pays off only when the holder will let go very soon.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A wheel round a red padlock, always turning while somebody waits for it to open.
+
+> Waiting in a loop for a lock pays off when the wait is short, and becomes wasteful when the lock is held for long.
+[Spinlock, Wikipedia](https://en.wikipedia.org/wiki/Spinlock)
 
 ## Sightings
 - kernel-arch · cast:ka-spinlock
+
+## Bugs
+Free yet, it asks, several million times a second.
 
 ## Rumour
 free yet. free yet. free yet.

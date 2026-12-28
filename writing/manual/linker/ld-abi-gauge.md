@@ -1,17 +1,20 @@
-# ABI Caliper
+# Caliperfect
 
 id: ld-abi-gauge · tag: ABI-CALIPER · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-Jaws as broad as a bench close on a block, with the proper width marked in yellow on the beam.
+also: ABI Caliper · term: struct padding
 
-> An application binary interface fixes details such as which registers carry arguments and how structures are laid out.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A pair of yellow jaws that closes on a part to see whether it will fit.
+
+> Compilers leave unused bytes between the parts of a record, so that each part sits where the processor reads it best.
+[Data alignment, Wikipedia](https://en.wikipedia.org/wiki/Data_structure_alignment)
 
 ## Sightings
 - linker · cast:ld-abi-gauge
 
 ## Bugs
-Finds the misfit only after both halves have shipped.
+Off by one byte is off.
 
 ## Rumour
 built apart, measured with the same jaws

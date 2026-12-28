@@ -1,11 +1,14 @@
-# Balloon Pump
+# Inflatuation
 
 id: vmm-balloon · tag: BALLOON-PUMP · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-A folded bellows hangs from a wooden cross until the host wants some memory back.
+also: Balloon Pump · term: auto-ballooning
 
-> A virtio balloon driver claims pages inside a guest and reports them to the host, which can use that memory elsewhere.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A folded bellows on a wooden cross, puffed up when the host wants some memory back.
+
+> A project for Linux had the host take back spare memory by itself, and return some when a guest ran short.
+[Automatic ballooning, KVM](https://www.linux-kvm.org/page/Projects/auto-ballooning)
 
 ## Sightings
 - vmm · cast:vmm-balloon

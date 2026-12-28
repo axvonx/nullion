@@ -1,17 +1,20 @@
-# Token Guillotine
+# Lexecutioner
 
 id: bc-chopper · tag: TOKEN · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-A brass arm on an iron table chops a ribbon of paper into coloured chits.
+also: Token Guillotine · term: lexer
 
-> Before parsing, a lexer cuts source text into tokens such as names, numbers and operators.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A blade on a bench that cuts a long strip of code into short coloured pieces.
+
+> A lexer turns program text into tokens such as names, operators and brackets, before anything else reads it.
+[Lexical analysis, Wikipedia](https://en.wikipedia.org/wiki/Lexical_analysis)
 
 ## Sightings
 - bytecode · cast:bc-chopper
 
 ## Bugs
-Cuts wherever it was told to, even through the middle of a good idea.
+Leaves the meaning to whoever is next on the bench.
 
 ## Rumour
 mind your fingers near the paper

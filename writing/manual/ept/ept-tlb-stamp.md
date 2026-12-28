@@ -1,17 +1,20 @@
-# Cached Address Stamp
+# Rubber Stamp
 
 id: ept-tlb-stamp · tag: CACHED-ADDRESS · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-A big rubber stamp over its pad, ready with an answer already worked out once.
+also: Cached Address Stamp · term: TLB flush
 
-> A translation lookaside buffer caches recent address translations, so most accesses need no page walk.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A big hand press over its ink pad, ready with an answer already worked out once.
+
+> The Intel 80386 had to forget all its remembered address translations whenever it switched to another address space.
+[TLB, Wikipedia](https://en.wikipedia.org/wiki/Translation_lookaside_buffer)
 
 ## Sightings
 - ept · cast:ept-tlb-stamp
 
 ## Bugs
-Keeps stamping the old address until told the news.
+Keeps approving the old address until told the news.
 
 ## Rumour
 why walk twice when it can be stamped

@@ -1,14 +1,20 @@
-# Parse Tree
+# Treetotal
 
 id: bc-parsetree · tag: PARSE-TREE · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-One framed box stands over two and then four, and a light works down from the top.
+also: Parse Tree · term: parse tree
 
-> A parser builds a tree from tokens by the rules of a grammar, so operator precedence shows in how branches nest.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A tree of boxes on arms, with one square at the top and a row of small ones below.
+
+> In a parse tree the inner nodes are categories of the grammar, and the leaves are the words themselves.
+[Parse tree, Wikipedia](https://en.wikipedia.org/wiki/Parse_tree)
 
 ## Sightings
 - bytecode · cast:bc-parsetree
+
+## Bugs
+Reads everything twice when it is ambiguous.
 
 ## Rumour
 your sum, standing up with its parts apart

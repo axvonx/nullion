@@ -1,14 +1,20 @@
-# ACPI Power Relay
+# Relay Tired
 
 id: fw-acpirelay · tag: ACPI-POWER(7) · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
-A relay on a stand whose bar drops with a clack when the machine goes to sleep.
+also: ACPI Power Relay · term: ACPI sleep states
 
-> ACPI numbers a computer's sleep states from S1 to S5, where S3 keeps memory powered and S5 is off.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A magnetic switch whose bar drops with a clack when the machine goes to sleep.
+
+> ACPI gives each kind of sleep a number, and in S3, the one usually called standby, the memory stays powered.
+[ACPI, Wikipedia](https://en.wikipedia.org/wiki/ACPI)
 
 ## Sightings
 - firmware · cast:fw-acpirelay
+
+## Bugs
+Counts S-states to drop off.
 
 ## Rumour
 clack, and the lights go down
