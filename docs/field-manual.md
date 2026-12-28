@@ -33,6 +33,7 @@ are in `.lavish/field-guide-drawers` (not in git). The flat cabinet below is wha
   visitor: the same drawer in red wood. Filed any other way it has one drawer.
 - **Not found:** a keyhole. **Not reached:** one sealed drawer a layer. Either, when tried, gives a little, catches, shakes three times and slams shut, and says nothing (owner, 2026-12-28;
   it gave a slip of paper with a hint before): `src/game/stuck.ts` has the motion and its timing, `src/ui/manual/stuck-sound.ts` its sounds.
+  It strains more than it shakes (owner, 2026-12-28: the first shaking was "a bit too violent"): at most an inch out and a tenth of an inch to either side.
 - **The page** is the drawer unfolded: the creature alive in its layer's room (`public/catalog/rooms/`), its words on the sheets beside or below it, and tabs in the drawer's
   back for its other layers. While one is open the wall is not filed again; it is once that is shut.
 - **Rarity** is an enamel key with its letter in the rarity's colour. An Error's is a glitching mess, and so is its card.
