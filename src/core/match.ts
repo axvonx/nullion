@@ -339,6 +339,8 @@ export type CheckResult =
 /** Fast lookup over one category's entries. Duplicate keys within a category are a data bug. */
 export class CategoryIndex {
   private byKey = new Map<string, CategoryEntry>();
+  /** The byKey entries a typo is measured against: all but pasted emoji and shortcodes. */
+  private readonly typoKeys: [string, CategoryEntry][] = [];
   /**
    * Each entry's names with the prompt's noun or a generic one dropped off the end ("lorenz" for "Lorenz cipher"),
    * where that is no entry's own key and only one entry shortens to it (null: two do, so it is ambiguous).
@@ -387,6 +389,7 @@ export class CategoryIndex {
         this.byKey.set(k, e);
       }
     }
+    for (const [k, e] of this.byKey) if (!isSymbolKey(k)) this.typoKeys.push([k, e]);
     // A category whose answers are letters (RISC-V's M, V, Q) takes a one-letter short form ("P" for "P extension");
     // elsewhere a single letter is no answer ("v" for the V operating system, "z" for Z shell).
     const letterNamed = entries.filter((e) => normalize(e.name).length === 1).length >= 2;
@@ -472,7 +475,7 @@ export class CategoryIndex {
 
   /** Every key a typo may be measured against: the entries' own keys, then their unambiguous short forms. */
   private *candidates(): Iterable<[string, CategoryEntry]> {
-    for (const [k, e] of this.byKey) if (!isSymbolKey(k)) yield [k, e];
+    yield* this.typoKeys;
     for (const [k, e] of this.byShort) if (e) yield [k, e];
   }
 

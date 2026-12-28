@@ -80,11 +80,12 @@ function deletes(s: string, d: number): Set<string> {
 /** Delete-strings held before matching: far enough below the 2^24 limit that one more whole category still fits. */
 const INDEX_MAX = 6_000_000;
 
-async function generate(): Promise<Record<string, string[]>> {
-  const ids = BANK_QUESTIONS.map((q) => q.id);
+async function generate(only: readonly string[]): Promise<Record<string, string[]>> {
+  const ids = BANK_QUESTIONS.map((q) => q.id).filter((id) => only.length === 0 || only.includes(id));
+  for (const id of only) if (!ids.includes(id)) throw new Error(`NEAR_ONLY: ${id} is not an approved category`);
   const terms = await loadBankTerms(ids);
   // Without the current refusals, or the names they refuse would drop out of the new list.
-  const qs = withBankStrip(BANK_QUESTIONS).map((q) => ({ ...q, refuse: undefined }));
+  const qs = withBankStrip(BANK_QUESTIONS.filter((q) => ids.includes(q.id))).map((q) => ({ ...q, refuse: undefined }));
   const set = buildAnswerSet('bank', 'bank', terms, qs);
   const names = [...new Set([...bankNames(), ...wikiNames()])].filter((n) => n.length >= 4);
   const out: Record<string, string[]> = Object.fromEntries(ids.map((id) => [id, []]));
@@ -129,7 +130,11 @@ async function generate(): Promise<Record<string, string[]>> {
 
 describe('bank/near.json', () => {
   it.runIf(process.env.NEAR === '1')('regenerates (npm run bank:near)', async () => {
-    const near = await generate();
+    // NEAR_ONLY=emoji,calculator: only the categories an edit touched, merged into the file (90 s of work, not many minutes; a
+    // name that edit made known to the other categories waits for the next full run).
+    const only = (process.env.NEAR_ONLY ?? '').split(',').filter(Boolean);
+    const kept = only.length ? (JSON.parse(readFileSync(OUT, 'utf8')) as Record<string, string[]>) : {};
+    const near = Object.fromEntries(Object.entries({ ...kept, ...(await generate(only)) }).sort(([a], [b]) => a.localeCompare(b)));
     writeFileSync(OUT, JSON.stringify(near, null, 0).replace(/\],"/g, '],\n"') + '\n');
   }, 3_600_000);
 
