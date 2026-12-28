@@ -75,3 +75,16 @@ current layer over total layers, not sure)"; "make a few ideas for that endless 
   scroll it. A room opens the big house and glides there; the roof opens it where you are. On a phone the first tap opens it.
 - A blind read (an AI agent, before the last fixes) read the number plate at once but not what it counted, and missed that the open house scrolls: hence
   the arrows and the roll as it opens. It has not seen the fixed version.
+
+## Round 5: little again (2026-12-28)
+
+Owner: "the little house is also quite big now, graphically speaking. try to slim it down with the textures, keep it honest to the "little
+house" so it looks charming rather than imposing and daunting, and texture things too (not sure how much that helps with 2D though, but maybe
+at least a little)". Read as the hanging house first; the big one was calmed to match (Claude's extension).
+
+- **Hanging house, daily and Endless:** about two thirds the size on each side. Sagging mossy roof, crooked brick chimney, plank grain, grass, a
+  bush, roots under the rock; brown outlines instead of black. Signs use figures three pixels wide so they can stay small.
+- **House number** became a fraction on one plate (22 over 33).
+- **Big house:** thin frames and posts, one course of field stones instead of two of cut stone, a lower mossy roof with square attic windows, ivy,
+  bushes, a letter box, flecks in every material.
+- Scripts are now built into the page: an old copy open in a tab had loaded newer files and broken.
