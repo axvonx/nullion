@@ -38,8 +38,8 @@ You tried it on your phone and had it published (2026-12-25). Left for you, none
 
 ## The Void and the art process (2026-12-26)
 
-- **The slimmer art process, and an episode process:** drafts in `design/process-draft/` (start with its `README.md`). Nothing live has changed; approve, or say what is wrong.
-- **The Void as an anthology:** working notes in `design/void/anthology.md`, for you to correct. Preliminary; nothing is being built.
+- **The slimmer art process, and an episode process:** drafts in `design/process-draft/` (start with its `README.md`). Nothing live has changed. Not yet (owner, 2026-12-28: "I still want to stay in sketching/planning"); no answer needed until you're ready.
+- **The Void as an anthology:** working notes in `design/void/anthology.md`, for you to correct; since 2026-12-28 with bite-sized mysteries and six case sketches. Preliminary; nothing is being built.
 
 ## Long dives (online since 0.39.0-alpha)
 
