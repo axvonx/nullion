@@ -10,6 +10,13 @@ player-facing release notes, when they exist, live in `writing/`.
 
 - World: on most days a critter plays a tune, the squeezebox in Application or the barrel organ in Userspace: Daisy Bell or Idle loop, whichever the day brings, and the other one in Endless. It holds back while you type, and a dive leaves it behind overhead. (minor)
 - Sound: on a phone the first touch starts the sound wherever it lands. (patch)
+- World: the marks round the Bounce frog no longer cover the room in gray, and pointing beside it no longer counts as pointing at it: a part a critter has put away is left out of its size. (patch)
+
+## 0.43.0-alpha — 2026-12-27
+
+- Answers: a pasted emoji and a chat shortcode typed with its colons (:joy:) now count for "Name an emoji"; until now every pasted emoji was rejected. (minor)
+- World: the camera no longer jumps to the level view and back when the page changes size, in a room or on a way down. (patch)
+- World: in a 3D room that is ready only after you have landed in it, the camera goes down to its low, upward view in half a second instead of jumping there. (patch)
 
 ## 0.42.4-alpha — 2026-12-27
 

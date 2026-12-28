@@ -24,9 +24,16 @@ GENERIC = ["algorithm", "algo", "language", "lang", "filesystem", "file system",
 
 
 def norm(s: str) -> str:
+    keycap = re.fullmatch("([0-9#*])\ufe0f?\u20e3", s.strip())
+    if keycap:
+        return keycap[1] + "\u20e3"
+    code = re.fullmatch(r":([A-Za-z0-9_+-]+):", s.strip())
+    if code:
+        return ":" + re.sub(r"_|(?<=[a-z0-9])-", "", code[1].lower()) + ":"
+    raw = s
     s = unicodedata.normalize("NFKD", s)
     s = "".join(ch for ch in s if not unicodedata.combining(ch)).lower().replace("+", "plus").replace("#", "sharp").replace("*", "star")
-    return re.sub(r"[\W_]", "", s)
+    return re.sub(r"[\W_]", "", s) or "".join(c for c in raw if not (c.isspace() or c < "\x80" or c in "\ufe0e\ufe0f" or "\U0001f3fb" <= c <= "\U0001f3ff"))
 
 
 def subject(prompt: str) -> str:

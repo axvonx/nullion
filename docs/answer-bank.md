@@ -36,6 +36,8 @@ A guess is tried in this order. Ambiguity is always rejected, never guessed. The
 
 1. **Exact name or alias**, normalized: accents and punctuation dropped, but `+`, `#` and `*` spelled out (C++, C#, A\*
    are their own names). The Python scripts' `key()`/`norm()` must match (`src/core/normalize-scripts.test.ts`).
+   A pasted emoji keeps its symbols (skin tone and variation selector dropped) and a shortcode keeps its colons
+   (`:bow:` says nothing about "bow"); both match exactly or not at all, never as a typo (2026-12-27).
 2. **Other phrasings, as exact:** a leading a/an/the, a plural, then the prompt's own noun or a generic one on the end
    ("mutex locks", "ext4 filesystem"), smallest change first, only when it names one entry. A trailing bracket in a
    prompt is examples, never its noun (`promptSubject`).

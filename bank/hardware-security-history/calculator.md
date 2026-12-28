@@ -24,6 +24,7 @@ strip: calculator
 - Casio Mini (auto)
 - Casio fx-570 (auto)
 - TI-34 | TI-34 MultiView (auto)
+- Difference engine | Babbage's Difference Engine | Difference Engine No. 1 | Difference Engine No. 2 | Difference Engine 2 | Babbage Difference Engine 2 | Difference Engine No. 1 demonstration piece | Babbage's Difference Engine No. 1 demonstration piece (auto)
 
 ## Memory leak
 - TI-Nspire | TI-Nspire series | TI-Nspire CAS | TI-Nspire CX | TI-Nspire CX CAS | TI-Nspire CX II | TI-Nspire CX II CAS | Nspire (auto)
@@ -256,6 +257,27 @@ strip: calculator
 - TI-108 (auto)
 - TI-1030 (auto)
 - TI-7 MathMate (auto)
+- Scheutz difference engine | Scheutz engine | Scheutz calculating engine (auto)
+- Wiberg difference engine (auto)
+- Grant's difference engine (auto)
+- Müller's difference engine (auto)
+- Müller's calculating machine (auto)
+- Burkhardt arithmometer (auto)
+- Poleni's calculating machine (auto)
+- Staffel's calculating machine (auto)
+- Stanhope's calculating machine (auto)
+- Hahn's calculating machine (auto)
+- Morland's adding machine (auto)
+- Fowler's ternary calculating machine | Thomas Fowler's ternary calculating machine (auto)
+- Addometer (auto)
+- Golden Gem (auto)
+- Lightning Portable Adding Machine (auto)
+- Locke Adder (auto)
+- Webb Adder (auto)
+- Troncet Arithmographe (auto)
+- Promptuary | Napier's promptuary (auto)
+- Boykin RotaRule | RotaRule (auto)
+- Loga calculator (auto)
 
 ## Bit Flip
 - Elektronika B3-34 | B3-34

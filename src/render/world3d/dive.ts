@@ -98,6 +98,8 @@ const BLEND_PACE = 0.55;
 /** Seconds in which a dive gathers speed, and comes to rest. */
 const SET_OFF = 0.22;
 const SETTLE = 0.3;
+/** Seconds in which the camera goes down from the still picture's view, always the level one, in a room that stands only after the camera came. */
+const TAKE_OVER = 0.5;
 /** The largest share of the picture a thing may cover and still be shaken or copied by a reaction. */
 const MOST_OF = 0.12;
 /** Upright phones: the share of the screen the approved shot is framed in; the answer box stands before the rest, where the room's floor goes on. */
@@ -182,6 +184,8 @@ class Place {
   live: Living | undefined;
   /** The loading screen's drawing of it, while the player who skipped watches it get finished. */
   sketch: Drawing | undefined;
+  /** How far the camera has gone from the still picture's view to its own place: 0 while the still is all there is to see. */
+  taken = 1;
 
   constructor(readonly id: LayerId, framing: Framing) {
     this.still = new StillRoom(id, framing);
@@ -196,9 +200,11 @@ class Place {
   paint(g: CanvasRenderingContext2D, x: number, y: number, top: number, { w, h, view }: Picture) {
     this.still.paint(g, x, y - top, w, view);
     const r = this.room;
-    if (r && r.pic.width === w && r.pic.height === h) {
-      if (r.below && r.below.pic.width === w && r.below.pic.height === h) g.drawImage(r.below.pic, x, y + r.below.top - top);
-      g.drawImage(r.pic, x, y + r.picTop - top);
+    if (r) {
+      // of another size only until the next one is there (the page has just changed its own): stretched, as the still is seen from elsewhere
+      const put = (pic: HTMLCanvasElement, from: number) => g.drawImage(pic, x, y + Math.round((from * h) / pic.height) - top, w, h);
+      if (r.below) put(r.below.pic, r.below.top);
+      put(r.pic, r.picTop);
     }
     this.sketch?.paint(g, x, y - top, w, h);
   }
@@ -906,14 +912,16 @@ export class Dive implements Backdrop {
       this.shown = main;
       if (main !== i || t === 0) this.place(main).room?.enter();
     }
+    if (!old.room) old.taken = 0;
+    else if (t <= 0) old.taken = f.reduced ? 1 : Math.min(1, old.taken + f.dt / TAKE_OVER);
     if (t <= 0) {
-      const q = clamp01(local * 2);
+      const q = clamp01(local * 2) * smooth(old.taken);
       const top = -Math.round(this.shift);
       const pose = poseOf(old.id, q);
       this.restTop = top;
       this.restPose = pose;
       if (old.room) old.room.waited = this.waiting;
-      old.room?.draw(w, h, pose, top, now, f.frozen, gap !== 0 || this.sliding || this.woken !== undefined);
+      old.room?.draw(w, h, pose, top, now, f.frozen, gap !== 0 || old.taken < 1 || this.sliding || this.woken !== undefined);
       // the living picture is a moment behind the lens: at rest it is exactly there
       this.topShown = gap === 0 && !this.sliding && old.room ? old.room.picTop : top;
       old.paint(ctx, x, y, this.topShown, pic);
@@ -930,7 +938,9 @@ export class Dive implements Backdrop {
         this.crossed = i;
         room.draw(w, h, STILL, 0, now, f.frozen, true);
         room.way = undefined;
-        if (old.room && !old.room.shows(0, bottom)) old.room.draw(w, h, bottom, 0, now, false, true);
+        // (a room that stood only now stays where its still was seen from)
+        const last = poseOf(old.id, smooth(old.taken));
+        if (old.room && (!old.room.shows(0, last) || old.room.pic.width !== w || old.room.pic.height !== h)) old.room.draw(w, h, last, 0, now, false, true);
         // the old room rests on the one below: its floor ends where that one's top begins (in the picture as last drawn)
         const gone = Math.round((room.gone * h) / PIC_H);
         if (room.gone > 0) ctx.drawImage(room.pic, x, y);

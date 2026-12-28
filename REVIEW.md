@@ -6,6 +6,21 @@ them by hand. Tick or delete items as they're done; tell Claude which ones passe
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
 
+## Answers the game should take (2026-12-27)
+
+- **`REVIEW-scope.md`:** 30 places where a category's own rule rejects answers players would fairly expect (WhatsApp, Amazon S3, "pathfinding"). 24 need you.
+- **`REVIEW-emoji-words.md`:** the everyday words for emoji ("sad", "gift") and the emoji each counts as, for your veto. One group is held until the emoji tiers are rescored.
+- **Stress-testing category rules:** what to build so these are caught before players meet them: `docs/research/boundary-stress-test.md`.
+- **Short typos and rare answers:** measured, not built. Refusing to correct guesses under 7 letters into a Race condition or deeper would turn away about 1 in 50 typos that are corrected rightly today.
+
+## The cutaway, your way back up the stack (prototype, 2026-12-27)
+
+You picked the cutaway, entered by a little house that hangs from the top panel. Both houses are now drawn: `.lavish/way-back/index.html`, notes in `design/way-back/README.md`. Yours to decide:
+
+- **The green light** to plan the build for the game.
+- **Four details, set to Claude's picks on the page:** the panel's answers as shortcuts, no mark for missed critters, the house ending at your deepest layer, and Endless's quick jump using the same house.
+- **The words on the plank** ("Your whole stack" is a placeholder).
+
 ## Endless's last screen (online since 0.41.0-alpha)
 
 The tilted disc with "Goodbye, world!", as you picked it. Yours to decide:

@@ -15,7 +15,7 @@ A named calculator model or product line, electronic or mechanical, current or h
 
 ## In
 - Any named model or product line, current or historical, from any maker.
-- Mechanical and analog devices that compute (Curta, Pascaline, slide rules by model).
+- Mechanical and analog devices that compute (Curta, Pascaline, slide rules by model), difference engines included (Babbage's, Scheutz's, Wiberg's: owner, 2026-12-27; the draft of this scope had ruled them out).
 - Calculators with computer algebra or programming features, since they are still sold as calculators (TI-89, HP-50g, ClassPad).
 - A model family when that is how people say it (TI-30, Casio fx-991 series).
 
@@ -23,7 +23,7 @@ A named calculator model or product line, electronic or mechanical, current or h
 - Calculator software and apps (Windows Calculator, Qalculate!, Soulver, PCalc, bc, dc, Wolfram Alpha).
 - Emulators of calculators (Free42, Emu48, Nspire emulator).
 - General-purpose computers and microcomputers, even when marketed as programmable (Apple II, Commodore PET, Altair 8800).
-- Difference and analytical engines and early room-sized computers (Babbage's Difference Engine, ENIAC, Z3): computers, not calculators.
+- General-purpose computer designs and early room-sized computers (Babbage's Analytical Engine, ENIAC, Z3): computers, not calculators.
 - Makers or brands alone (Texas Instruments, Casio, Hewlett-Packard).
 - Programming languages and OS for calculators (TI-BASIC, RPL, HP RPN as a concept).
 - Individual units and serial numbers, accessories, and chips (Intel 4004, TMS0100).

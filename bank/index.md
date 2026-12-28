@@ -103,7 +103,7 @@
 | educational-software | Name a classic educational game or learning program (like Oregon Trail or Duolingo) | everyday-computing | approved | 510 | 508 | 9 |
 | electronic-toy | Name an electronic toy | everyday-computing | draft | 160 | 159 | 7 |
 | email-client | Name an email client or service | everyday-computing | approved | 206 | 205 | 0 |
-| emoji | Name an emoji | everyday-computing | approved | 1704 | 1703 | 6 |
+| emoji | Name an emoji | everyday-computing | approved | 1713 | 1712 | 5 |
 | emoticon | Name an emoticon | everyday-computing | draft | 0 | 0 | 0 |
 | emulator | Name an emulator | everyday-computing | approved | 290 | 288 | 43 |
 | fictional-hacker | Name a fictional hacker or programmer | everyday-computing | approved | 108 | 107 | 42 |
@@ -189,7 +189,7 @@
 | bluetooth-profile | Name a Bluetooth profile | hardware-security-history | approved | 91 | 90 | 1 |
 | bootloader | Name a bootloader | hardware-security-history | approved | 142 | 141 | 0 |
 | bus-standard | Name a computer bus or peripheral interface standard | hardware-security-history | approved | 345 | 343 | 14 |
-| calculator | Name a calculator model (a physical one, not an app) | hardware-security-history | approved | 245 | 244 | 1 |
+| calculator | Name a calculator model (a physical one, not an app) | hardware-security-history | approved | 267 | 266 | 1 |
 | cartridge-chip | Name a cartridge enhancement chip or mapper | hardware-security-history | approved | 113 | 111 | 1 |
 | certificate-authority | Name a certificate authority | hardware-security-history | approved | 90 | 89 | 6 |
 | chess-engine | Name a chess engine | hardware-security-history | draft | 902 | 901 | 118 |

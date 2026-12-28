@@ -1,0 +1,11 @@
+// close.mjs <outdir> <wide|phone>: the stage alone at its full size, a few moments.
+import fs from 'node:fs'; import http from 'node:http'; import path from 'node:path'; import { open } from '/Users/axvon/nullion/.lavish/fidelity/dive/cdp.mjs';
+const [out, k] = process.argv.slice(2), root = '/Users/axvon/nullion/.lavish/way-back', [w, h] = k === 'wide' ? [1280, 800] : [390, 844], wait = (t) => new Promise((r) => setTimeout(r, t));
+const srv = http.createServer((q, a) => { const f = path.join(root, decodeURIComponent(q.url.split('?')[0])); if (!fs.existsSync(f)) { a.statusCode = 404; return a.end(); } a.setHeader('content-type', { '.html': 'text/html', '.js': 'text/javascript' }[path.extname(f)] ?? 'application/octet-stream'); a.end(fs.readFileSync(f)); });
+await new Promise((r) => srv.listen(0, '127.0.0.1', r)); const B = await open('/dev/null', true);
+try { await B.send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: false }); await B.send('Page.navigate', { url: `http://127.0.0.1:${srv.address().port}/index.html` }); for (let i = 0; i < 60 && !(await B.ev('window.OK').catch(() => 0)); i++) await wait(150);
+  await B.ev(`(()=>{const s=document.createElement('style');s.textContent='.stage{position:fixed!important;inset:0;z-index:99;border:0!important;margin:0!important}.stage canvas{max-width:none!important;max-height:none!important;width:${w}px;height:${h}px}';document.head.append(s);STAGE.dropIn()})()`);
+  const shot = async (n) => fs.writeFileSync(`${out}/c-${k}-${n}.png`, Buffer.from((await B.send('Page.captureScreenshot', { format: 'png' })).result.data, 'base64'));
+  await wait(260); await shot('0-falls'); await wait(500); await shot('1-lights'); await wait(1600); await shot('2-card'); await B.ev('STAGE.press()'); await wait(500); await shot('3-back'); await wait(1300); await shot('4-house'); for (const [n, i] of [['5-top', 0], ['6-mid', 3]]) { await B.ev(`STAGE.glide=${i};1`); await wait(1700); await shot(n); } await B.ev('STAGE.enter(1);1'); await wait(1600); await shot('7-room');
+  await B.ev(`STAGE.setRun('endless')`); await wait(2600); await shot('8-endless');
+} finally { await B.close(); srv.close(); srv.closeAllConnections?.(); }

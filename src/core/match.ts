@@ -1,9 +1,23 @@
 import { enforce } from './enforce';
 import type { TierId } from './tiers';
 
-/** Lowercase, strip diacritics, drop everything that isn't a letter or digit. */
+/** A keycap emoji (1️⃣, #️⃣): a digit, # or *, an optional variation selector, then the enclosing keycap. */
+const KEYCAP = /^([0-9#*])\uFE0F?\u20E3$/u;
+/** A chat shortcode, typed with its colons (:joy:, :+1:, :flag-fr:). */
+const SHORTCODE = /^:([\w+-]+):$/;
+
+/**
+ * Lowercase, strip diacritics, drop everything that isn't a letter or digit. Text with neither (a pasted emoji) keeps
+ * its symbols, so "🔥" can be an alias like any other name: spaces, ASCII, variation selectors and skin tones go
+ * ("👍🏽" is "👍"), and a keycap stays apart from its digit. Pasted emoji normalized to nothing until 2026-12-27.
+ * A shortcode keeps its colons, so ":bow:" (a person bowing) says nothing about the word "bow".
+ */
 export function normalize(s: string): string {
-  return s
+  const keycap = KEYCAP.exec(s.trim());
+  if (keycap) return `${keycap[1]}\u20E3`;
+  const code = SHORTCODE.exec(s.trim());
+  if (code) return `:${code[1]!.toLowerCase().replace(/_|(?<=[a-z0-9])-/g, '')}:`;
+  const text = s
     .normalize('NFKD')
     .replace(/\p{M}/gu, '')
     .toLowerCase()
@@ -12,6 +26,12 @@ export function normalize(s: string): string {
     .replace(/#/g, 'sharp')
     .replace(/\*/g, 'star')
     .replace(/[^\p{L}\p{N}]/gu, '');
+  return text || s.replace(/[\s\x00-\x7F\uFE0E\uFE0F\u{1F3FB}-\u{1F3FF}]/gu, '');
+}
+
+/** True for a normalized key of a pasted emoji or a shortcode: exact matches only, never a typo of another one. */
+function isSymbolKey(k: string): boolean {
+  return k.startsWith(':') || k.endsWith('\u20E3') || !/[\p{L}\p{N}]/u.test(k);
 }
 
 /** Edit distance where swapping two adjacent letters counts as one typo (optimal string alignment). */
@@ -319,6 +339,8 @@ export type CheckResult =
 /** Fast lookup over one category's entries. Duplicate keys within a category are a data bug. */
 export class CategoryIndex {
   private byKey = new Map<string, CategoryEntry>();
+  /** The byKey entries a typo is measured against: all but pasted emoji and shortcodes. */
+  private readonly typoKeys: [string, CategoryEntry][] = [];
   /**
    * Each entry's names with the prompt's noun or a generic one dropped off the end ("lorenz" for "Lorenz cipher"),
    * where that is no entry's own key and only one entry shortens to it (null: two do, so it is ambiguous).
@@ -367,6 +389,7 @@ export class CategoryIndex {
         this.byKey.set(k, e);
       }
     }
+    for (const [k, e] of this.byKey) if (!isSymbolKey(k)) this.typoKeys.push([k, e]);
     // A category whose answers are letters (RISC-V's M, V, Q) takes a one-letter short form ("P" for "P extension");
     // elsewhere a single letter is no answer ("v" for the V operating system, "z" for Z shell).
     const letterNamed = entries.filter((e) => normalize(e.name).length === 1).length >= 2;
@@ -452,7 +475,7 @@ export class CategoryIndex {
 
   /** Every key a typo may be measured against: the entries' own keys, then their unambiguous short forms. */
   private *candidates(): Iterable<[string, CategoryEntry]> {
-    yield* this.byKey;
+    yield* this.typoKeys;
     for (const [k, e] of this.byShort) if (e) yield [k, e];
   }
 
@@ -461,6 +484,11 @@ export class CategoryIndex {
     if (n.length === 0) return { kind: 'rejected', normalized: n };
     const exact = this.byKey.get(n);
     if (exact) return { kind: 'accepted', entry: exact, corrected: false };
+    if (isSymbolKey(n)) {
+      // A shortcode nobody listed may still be an answer's own name (":rocket:").
+      const bare = n.startsWith(':') ? this.byKey.get(normalize(n.slice(1, -1))) : undefined;
+      return bare ? { kind: 'accepted', entry: bare, corrected: false } : { kind: 'rejected', normalized: n };
+    }
 
     // Same answer, other phrasing (article, plural, then the prompt's noun on the end): exact, if a round names
     // exactly one entry. Two entries in a round is ambiguous: rejected rather than guessed.

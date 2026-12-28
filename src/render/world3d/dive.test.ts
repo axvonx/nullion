@@ -9,7 +9,7 @@ import type { Passage } from '../scene';
 import { CROSSINGS, crossingInto } from './crossings';
 import { buildingShare, Dive, pictureFor, poseOf } from './dive';
 import { moduleOf, PACKED } from './files';
-import { Room, STAGE_KEY, STILL } from './room';
+import { poseKey, Room, STAGE_KEY, STILL, type Nudge } from './room';
 import rooms from './rooms.json';
 
 const DAILY = layersFor('daily');
@@ -150,6 +150,83 @@ describe('the camera', () => {
       expect(d.at, `depth ${depth}`).toBeGreaterThan(before);
       before = d.at;
     }
+  });
+
+  describe('between a room\'s still picture, always seen level, and its living one', () => {
+    /** A living room, made up: its picture is there as soon as it is asked for, unless `slow`. */
+    const living = (w: number, h: number) => {
+      const r = {
+        ready: true, warm: false, failed: undefined, pic: { width: w, height: h }, picTop: 0, below: undefined, gone: 0, seen: [], want: {}, slow: false,
+        pose: poseKey(STILL), poses: [] as Nudge[],
+        draw(W: number, H: number, n: Nudge) { r.poses.push(n); if (!r.slow) Object.assign(r, { pic: { width: W, height: H }, pose: poseKey(n) }); },
+        shows: (_: number, n: Nudge = STILL) => r.pose === poseKey(n),
+        belowFrom: () => undefined, drawBelow() {}, enter() {}, sounds() {}, point() {}, close() {}, prepareBelow: async () => {}, ahead: () => false,
+      };
+      return r;
+    };
+    const stand = (d: Dive, i: number, r: ReturnType<typeof living>) => void ((d as unknown as { place(i: number): { live: unknown } }).place(i).live = r);
+    const SIZE = { W: 320, H: 200 };
+    const foot = DAILY[1]!.from - 1; // the last frame of the first room: the camera is all the way down
+
+    it('goes down from the still\'s view when the room stands late, instead of jumping', () => {
+      const d = dive(() => foot);
+      go(d, foot, SIZE); // only its still so far
+      const r = living(pictureFor(320, 200, 0).w, pictureFor(320, 200, 0).h);
+      stand(d, 0, r);
+      for (let k = 0; k < 40; k++) go(d, foot, SIZE);
+      const sinks = r.poses.map((n) => n.sink ?? 0);
+      const steps = sinks.map((s, k) => s - (sinks[k - 1] ?? 0));
+      expect(Math.min(...steps)).toBeGreaterThanOrEqual(0);
+      expect(Math.max(...steps)).toBeLessThan(0.15);
+      expect(r.poses.at(-1)).toEqual(poseOf('application', 1));
+      expect(d.arrived).toBe(true);
+    });
+
+    it('is where it belongs at once in a room that stood when the camera came, and under reduced motion', () => {
+      const { w, h } = pictureFor(320, 200, 0);
+      const d = dive(() => foot);
+      const r = living(w, h);
+      stand(d, 0, r);
+      go(d, foot, SIZE);
+      expect(r.poses[0]).toEqual(poseOf('application', 1));
+      const calm = dive(() => foot);
+      go(calm, foot, { ...SIZE, reduced: true });
+      const c = living(w, h);
+      stand(calm, 0, c);
+      go(calm, foot, { ...SIZE, reduced: true });
+      expect(c.poses[0]).toEqual(poseOf('application', 1));
+    });
+
+    it('keeps the living picture, stretched, until there is one of the page\'s new size', () => {
+      const d = dive(() => foot);
+      const { w, h } = pictureFor(320, 200, 0);
+      const r = living(w, h);
+      stand(d, 0, r);
+      go(d, foot, SIZE);
+      r.slow = true; // in a worker: the next one takes a few frames
+      const drawn: unknown[][] = [];
+      const seen = new Proxy({}, { get: (_, k) => (k === 'drawImage' ? (...a: unknown[]) => void drawn.push(a) : () => undefined), set: () => true }) as CanvasRenderingContext2D;
+      const pic = pictureFor(400, 250, 0);
+      d.draw(seen, { W: 400, H: 250, depth: foot, dt: 1 / 30, frozen: false, reduced: false, mode: 'daily' });
+      const mine = drawn.filter((a) => a[0] === r.pic);
+      expect(mine).toHaveLength(1);
+      expect(mine[0]!.slice(3)).toEqual([pic.w, pic.h]);
+    });
+
+    it('has the room it leaves drawn again when the page changes size on a way down', () => {
+      const goal = DAILY[1]!.from;
+      const d = dive(() => goal);
+      const { w, h } = pictureFor(320, 200, 0);
+      const [a, b] = [living(w, h), living(w, h)];
+      a.warm = b.warm = true;
+      stand(d, 0, a);
+      stand(d, 1, b);
+      d.at = 0.7;
+      go(d, goal, SIZE);
+      expect(a.pose).toBe(poseKey(poseOf('application', 1)));
+      go(d, goal, { W: 400, H: 250 });
+      expect(a.pic).toEqual({ width: pictureFor(400, 250, 0).w, height: pictureFor(400, 250, 0).h });
+    });
   });
 
   it('waits at the top of a room while the loading screen draws it, then goes down to where the run stands', () => {

@@ -42,6 +42,8 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
   sign out the top. Alongside the camera drop, the cursor itself sinks downward on screen (`CURSOR_SINK_FRAC` in
   `src/render/cursor-geom.ts`, driven by `Dive.sink()`) and eases back up across crossings into the next room. Whole
   depths always rest inside one room.
+- **From a still to its living room:** the stills are only ever the approved, level view, so changing between the two with the camera sunk is a jump. A room that stands late starts at the
+  still's view and goes down from there (`Place.taken`, `TAKE_OVER`), and a living picture of another size is stretched until the next one is there, since a worker takes a few frames (`Place.paint`).
 - **The usual fall** (`blend`): both rooms slide up, their colours drift together, the new one comes through along a wide
   uneven front, its lit things last.
 - **A dive plays the one-off into every room it passes** (owner, 2026-12-26: "I want dives that go through multiple layers to show the
@@ -76,6 +78,9 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
   card; a known thing new to the layer blinks; one logged already shakes its head; now and then a glint hints at something new. The one
   flat thing is a known thing's name. Reduced motion keeps the flat versions. Its sound rings and
   one-at-a-time sound icons are not in use; the sound marks below took their place.
+- **How large a thing is** (`P3.boxOf` in the workshop's `props3t-kit.js`): what the pointer hits and what every mark is sized by. Hidden parts and parts shrunk to
+  nothing do not count: drawings put a part away by shrinking it and parking it 90 units off, and the Bounce frog's brackets once covered Drivers in gray that way
+  (2026-12-27). `boxes.test.ts` pins the measurement; after a new critter or prop, `tools/props/slot.sh node dive/boxcheck.mjs <rooms>` looks at everybody on the roster.
 - **Sound marks** (`FX.sound` in `props3t-fx.js`; owner, 2026-12-25: "build the little asterisk-like sound icons into the game as 3D
   elements that exist in the world"): whoever sounds lets a small solid thing out, in the colours of the flat cues: a note, a spark (the
   asterisk), a burst, a puff. It stands in the scene, so what is in front hides it; it sways as it rises for about a second, up to twelve at
