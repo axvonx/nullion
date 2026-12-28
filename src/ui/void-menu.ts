@@ -22,7 +22,7 @@ import './void-menu.css';
 export const VOID_MENU_TEXT = {
   head: 'Nothing is ticking.',
   stroll: 'Keep strolling',
-  manual: 'The Field Manual',
+  manual: 'The Card Catalog',
   summon: 'Summon the Landauer limit',
   confirm: 'Summon it? Choose again to go back up.',
   notYet: 'Not built yet.',

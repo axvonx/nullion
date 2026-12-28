@@ -857,6 +857,8 @@ describe("the Audio Driver's music", () => {
   it('is let go of when the world is covered: nothing in it is heard', () => {
     const w = world();
     expect(w.step(25)).not.toBeNull();
+    w.d.unseen(true); // behind the card catalog it goes on
+    expect(w.last()).not.toBeNull();
     w.d.unseen();
     expect(w.last()).toBeNull();
   });

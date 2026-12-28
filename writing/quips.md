@@ -413,7 +413,7 @@ status: draft
 
 ## quips.one-off.priorities
 where: the reveal line under the answer
-when: the player clicks Field Manual props during the reveal right after a timeout or RAM stick loss (Daily too: no RAM-stick words)
+when: the player clicks Card Catalog props during the reveal right after a timeout or RAM stick loss (Daily too: no RAM-stick words)
 max: 60
 status: draft
 

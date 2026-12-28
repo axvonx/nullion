@@ -88,7 +88,7 @@ const camOf = (P) => {
 const BANDS = [band1('void'), band2('conc'), band2('steel'), band1('paint'), band1('signal'), band2('ore'), band1('lamp'), band1('tube'), band1('patina'), band1('wet'), band1('blue'), band1('cyan'), band1('magenta'), band1('rock')];
 // props page only in effect: the critters' own band (the Syscall Clerk's cyan, brass and grey; the courier's magenta, pale and red),
 // used by nothing in the set piece
-const CRIT_RAMPS = (() => { const p = SP_PAL['cga16-muted']; return [p.cyan.slice(), p.warm.slice(2), p.grey.slice(2, 6), [p.grey[0], p.grey[1]], p.magenta.slice(), [p.warm[4], p.warm[5], p.grey[6]], p.red.slice(1)]; })();
+const CRIT_RAMPS = (() => { const p = SP_PAL['cga16-muted']; return [p.cyan.slice(), p.warm.slice(2), p.grey.slice(2, 6), [p.grey[0], p.grey[1]], p.magenta.slice(), [p.warm[4], p.warm[5], p.grey[6]], p.red.slice(1), p.blue.slice()]; })(); // blue: the courier's coat here
 R.critter = CRIT_RAMPS.flat(); BANDS.push({ name: 'critter', ramp: 'steel', ramps: CRIT_RAMPS, cool: false }); // ramp: the material id the grade sees
 let PAL = null, MT = null;
 function init() {

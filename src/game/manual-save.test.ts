@@ -87,7 +87,7 @@ describe('Field Manual save v2', () => {
       expect(store.foundCount()).toBe(0);
       expect(s.raw.has(MANUAL_V2_KEY)).toBe(false);
       expect(s.raw.get('nullion.quarantine.manual.v2')).toBe(bad);
-      expect(store.takeLoadNotice(), bad).toMatch(/Field Manual/);
+      expect(store.takeLoadNotice(), bad).toMatch(/Card Catalog/);
       expect(store.takeLoadNotice()).toBeUndefined(); // reported once
     }
   });

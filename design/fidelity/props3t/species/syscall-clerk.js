@@ -69,10 +69,18 @@ function shell(w, h, d, r, m) {
   g.translate(0, 0, -(d - 2 * r) / 2);
   return sh(new THREE.Mesh(g, m));
 }
-const mats = (M) => {
+// The courier's coat says which layer it is at work in (owner, 2026-12-28: "painted in a few different colors for the different layers so it
+// doesn't look identical"): the sprite's magenta at the system call's desk, signal green on the railway, blue in the block layer's bunkers.
+const COATS = {
+  'kernel-entry': { hood: '#b074aa', robe: '#8c4f8a', robeD: '#633360' },
+  // strong enough that the rooms' own colours keep them green and blue: a quieter coat is drawn grey there
+  'kernel-vfs': { hood: '#58c470', robe: '#2e9a48', robeD: '#1c6430' },
+  'kernel-block': { hood: '#5a8ff0', robe: '#2d5fd0', robeD: '#1c3c8c' },
+};
+const mats = (M, coat = COATS['kernel-entry']) => {
   const c = (colour, o = {}) => M('critter', { colour, fill: 0.34, ...o });
   return { cyan: c('#5ba7a9'), cyanD: c('#367e84'), brass: c('#deb95c', { emissive: '#6a5220' }), grey: c('#b3b1aa', { fill: 0.62 }), greyD: c('#595e64'), ink: c('#08090c', { fill: 0 }),
-    hood: c('#b074aa'), robe: c('#8c4f8a'), robeD: c('#633360'), face: c('#efdf91', { fill: 0.45 }), paper: c('#e1ded5', { fill: 0.4 }), seal: c('#bd6251', { fill: 0.45 }) };
+    hood: c(coat.hood), robe: c(coat.robe), robeD: c(coat.robeD), face: c('#efdf91', { fill: 0.45 }), paper: c('#e1ded5', { fill: 0.4 }), seal: c('#bd6251', { fill: 0.45 }) };
 };
 
 // ---- the clerk: sprite rows 0-1 head (5 px), 2-5 shell (7 px), 6 feet; 1 px = 0.11 m at scale 1 --------------------------
@@ -122,8 +130,8 @@ function clerk({ M }, state, scale) {
 }
 
 // ---- the courier: hood rows 0-1, robe 2-5, face window rows 2-3, scroll at the leading side -----------------------------
-function courier({ M }, state, scale) {
-  const m = mats(M), G = new THREE.Group(), R = new THREE.Group(); G.add(R);
+function courier({ M }, state, scale, coat) {
+  const m = mats(M, coat), G = new THREE.Group(), R = new THREE.Group(); G.add(R);
   const lathe = (pts, mat) => sh(new THREE.Mesh(new THREE.LatheGeometry(pts.map(([r, y]) => new THREE.Vector2(r, y)), 20), mat));
   const feet = [-1, 1].map((sx) => { const f = box(-0.07, 0.07, 0, 0.11, -0.2, 0.08, m.greyD); f.position.x = sx * 0.13; R.add(f); return f; });
   const B = new THREE.Group(); R.add(B);
@@ -157,6 +165,8 @@ function courier({ M }, state, scale) {
 /** Define the two species for a layer and seat their routes (one per individual) on the version. */
 function register(layer, vid, { scale, clerks, courier: cr, labels }) {
   const suffix = layer === 'kernel-entry' ? '' : '@' + layer;
+  const coat = COATS[layer];
+  if (!coat) throw new Error(`syscall clerk: the courier has no coat for ${layer}`);
   const ids = { clerk: 'crit-kernel-entry' + suffix, courier: 'crit-kernel-entry-alt' + suffix };
   if (clerks.length !== 3) throw new Error(`syscall clerk: ${layer} needs 3 clerk routes`);
   // no two ever meet: every pair that shares a height, at every 1/40 s of the loop, keeps its footprints apart
@@ -174,8 +184,8 @@ function register(layer, vid, { scale, clerks, courier: cr, labels }) {
     how: 'The layer’s own critter: a little upright gatekeeper beetle, cyan shell with a brass key-crest on its front, a grey head with two dark eyes and two thin wire antennae; it patrols the floor at a steady trot, its dark feet stepping in and out, and stops to settle and blink.',
     build: ({ M, k }) => clerk({ M }, clerks[k], scale) });
   P3.def(ids.courier, { layer, name: 'Hooded courier', game: 'Dentry Runner', mount: 'roam', count: 1, rare: 3,
-    how: 'The rarer critter: a robed courier in a magenta hood with a pale face window, a wax-sealed scroll under one arm; it sits, then hops to its next spot.',
-    build: ({ M }) => courier({ M }, cr, scale) });
+    how: 'The rarer critter: a robed courier in a hood, its coat the colour of its layer, with a pale face window, a wax-sealed scroll under one arm; it sits, then hops to its next spot.',
+    build: ({ M }) => courier({ M }, cr, scale, coat) });
   const path = (f) => (t) => { const s = f(t); return { at: [s.x, s.y, s.z], yaw: s.yaw }; };
   P3.seat(vid, [
     ...clerks.map((f, k) => ({ id: 'clerk' + k, mount: 'roam', only: [ids.clerk], label: labels.clerks[k], path: path(f) })),

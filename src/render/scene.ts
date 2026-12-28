@@ -175,7 +175,7 @@ export interface Backdrop {
   /** No long steps now, whatever the world itself thinks of the moment (the intro is playing over it). */
   held: boolean;
   /** A frame in which it is covered and not drawn: it may still get its rooms ready. */
-  unseen(): void;
+  unseen(heard?: boolean): void;
   /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. `busy`: a reaction or a dive is playing, so a long step would show. `waiting`: a dive stands still until the next room is there. `shift`: the view slid down by so many pixels (setViewShift). */
   draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; waiting?: boolean; covered?: boolean; shift?: number }): boolean;
 }

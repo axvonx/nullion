@@ -205,7 +205,7 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
     {
       id: 'world.manual',
       group: 'World',
-      label: 'Open Field Manual',
+      label: 'Open Card Catalog',
       kind: 'action',
       keywords: 'book drawers cabinet critters entries',
       run: () => {
@@ -216,7 +216,7 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
     {
       id: 'world.unlock',
       group: 'World',
-      label: 'Field Manual: unlock all',
+      label: 'Card Catalog: unlock all',
       kind: 'toggle',
       keywords: 'book entries discoveries',
       get: () => manualStore.isDebugUnlocked,

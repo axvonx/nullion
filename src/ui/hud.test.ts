@@ -198,7 +198,7 @@ describe('the menu', () => {
     expect(buttons.map((b) => [b.textContent, b.disabled])).toEqual([
       ['Resume ▾', false],
       ['Restart', true],
-      ['Field Manual', false],
+      ['Card Catalog', false],
       ['Settings', false],
     ]);
     // The clock never stops: the game times the round out under the menu.

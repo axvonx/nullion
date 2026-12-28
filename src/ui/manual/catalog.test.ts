@@ -1,0 +1,279 @@
+// @vitest-environment happy-dom
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { STACK_ORDER, type LayerId } from '../../core/layers';
+import { homes } from '../../game/catalog-file';
+import { MANUAL_ENTRIES, manualStore } from '../../game/manual';
+import { isListed } from '../../game/manual-book';
+import type { Front } from '../../render/catalog/front';
+import type { Page } from '../../render/catalog/opened';
+import { Missing } from '../../render/models/missing';
+import { store } from '../../storage';
+import { text } from '../../text';
+import { PLACE } from './place';
+
+/** The wall without its pictures: what it was told, and hooks that answer at once. */
+const walls = vi.hoisted(() => [] as FakeWall[]);
+interface FakeWall {
+  list: Front[];
+  told: string | null;
+  page: Page | null;
+  out: number;
+  disposed: boolean;
+}
+vi.mock('../../render/catalog/wall', () => ({
+  Wall: class {
+    list: Front[] = []; told: string | null = null; out = -1; picked = -1; over = -1; cols = 5; at = 0; goal = 0; rowPx = 100; rolling = false; calm = false; disposed = false; view = {}; hub = [0, 0];
+    panel = { invite() {}, twist() {}, drop: () => 0 };
+    opened: { t: number; page: Page | null; changing: boolean; unfold(): void; shut(): void; pull(): void; turn(): void; rattle: (l: string) => void; turnTo(p: Page): void };
+    constructor(_c: unknown, _g: unknown, hooks: { shut(): void; landed(): void }) {
+      this.opened = { t: 0, page: null, changing: false, unfold: () => { this.opened.t = 1; hooks.landed(); }, shut: () => { this.opened.t = 0; hooks.shut(); }, pull() {}, turn() {}, rattle: vi.fn(), turnTo: (p) => { this.opened.page = p; } };
+      walls.push(this as unknown as FakeWall);
+    }
+    get page() { return this.opened.page; }
+    file(list: Front[], { row }: { row: number }) { this.list = list; this.at = this.goal = row; this.told = null; }
+    refresh(list: Front[]) { this.list = list; }
+    take(i: number, _f: Front, p: Page) { this.out = i; this.opened.page = p; }
+    change(i: number, _f: Front, p: Page) { this.out = i; this.opened.page = p; }
+    tell(_i: number, words: string) { this.told = words; }
+    scrollTo(r: number) { this.at = this.goal = r; }
+    rect() { return { x: 0, y: 0, w: 10, h: 100 }; }
+    openedAt() { return [0, 0]; } tabAt() { return [0, 0]; } linkAt() { return [0, 0]; }
+    phone = narrow.on; size() {} set() {} reveal() {} wake() {} point() {} hold() {} hit() { return aim.at; }
+    dispose() { this.disposed = true; }
+  },
+}));
+/** Whether the window is a phone's. */
+const narrow = vi.hoisted(() => ({ on: false }));
+/** What the pointer is over. */
+const aim = vi.hoisted(() => ({ at: { at: 'nothing' } as object }));
+const files = vi.hoisted(() => ({ get: () => Promise.resolve({}) as Promise<unknown> }));
+vi.mock('../../render/catalog/stuff', () => ({ stuffFiles: () => files.get() }));
+
+const { FieldManual } = await import('./manual');
+
+const many = MANUAL_ENTRIES.find((e) => homes(e).length >= 4 && isListed(e, () => false))!, [first, second] = homes(many) as [LayerId, LayerId];
+const wall = () => walls.at(-1)!, thing = (f: Front) => f.kind === 'thing', q = (sel: string) => document.querySelector<HTMLElement>(sel);
+const press = (key: string) => (document.activeElement ?? document.body).dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }));
+const made: InstanceType<typeof FieldManual>[] = [];
+async function opened(entry?: string, layer?: LayerId) {
+  const m = new FieldManual(document.body);
+  made.push(m);
+  m.open(entry, layer);
+  await vi.dynamicImportSettled();
+  await new Promise((r) => setTimeout(r, 0));
+  return m;
+}
+
+beforeEach(() => {
+  vi.stubGlobal('WebGL2RenderingContext', class {});
+  document.body.replaceChildren();
+  walls.length = 0;
+  aim.at = { at: 'nothing' };
+  narrow.on = false;
+  files.get = () => Promise.resolve({});
+  manualStore.reset();
+  store.record('manual.spread', PLACE).remove();
+});
+afterEach(() => {
+  for (const m of made.splice(0)) {
+    m.close();
+    m.dispose();
+  }
+  vi.unstubAllGlobals();
+  vi.restoreAllMocks();
+});
+
+describe('the card catalog', () => {
+  it('opens at a creature in the layer it was met in, and its page is read', async () => {
+    manualStore.log(many.id, first);
+    manualStore.log(many.id, second);
+    await opened(many.id, second);
+    expect(wall().page).toMatchObject({ key: many.id, layer: second, stamp: { wet: true } });
+    expect(wall().list[wall().out]).toMatchObject({ kind: 'thing', key: many.id, lit: second, visitor: true });
+    expect(manualStore.isUnread(many.id)).toBe(false);
+    expect(q('.ct-page h3')!.textContent).toBe(many.name);
+  });
+
+  it('turns to another layer by its tab, and only where it was met', async () => {
+    manualStore.log(many.id, first);
+    manualStore.log(many.id, second);
+    await opened(many.id, first);
+    press('ArrowDown');
+    expect(wall().page!.layer).toBe(second);
+    press('ArrowDown');
+    expect(wall().page!.layer).toBe(second);
+    q(`.ct-page [data-id="${homes(many)[2]}"]`)!.click();
+    expect(wall().page!.layer).toBe(second);
+  });
+
+  it('gives nothing away of what was not found: a locked drawer has no name, and tells its rumour', async () => {
+    STACK_ORDER.forEach((l) => manualStore.noteReached(l));
+    await opened(many.id);
+    expect(wall().out).toBe(-1);
+    expect(wall().told).toBeTruthy();
+    expect(wall().list.some(thing)).toBe(false);
+    for (const f of wall().list) if (f.kind === 'locked') expect(Object.keys(f)).not.toContain('name');
+  });
+
+  it('steps back with Escape: the drawer, then the manual', async () => {
+    manualStore.log(many.id, first);
+    const m = await opened(many.id);
+    press('Escape');
+    expect([wall().out, m.isOpen]).toEqual([-1, true]);
+    press('Escape');
+    expect(m.isOpen).toBe(false);
+  });
+
+  it('files again what was found while a drawer was open, once that is shut', async () => {
+    const other = MANUAL_ENTRIES.find((e) => e !== many && homes(e)[0] === first)!;
+    manualStore.log(many.id, first);
+    await opened(many.id);
+    manualStore.log(other.id, first);
+    expect(wall().list.filter(thing)).toHaveLength(1);
+    press('Escape');
+    expect(wall().list.filter(thing)).toHaveLength(2);
+  });
+});
+
+describe('the buttons on a phone', () => {
+  const key = (k: string) => q(`.cb-key.is-${k}`)!, said = (k: string) => key(k).querySelector('b')!.textContent, rows = () => [...document.querySelectorAll<HTMLElement>('.cb-go')];
+  beforeEach(() => {
+    narrow.on = true;
+    vi.spyOn(HTMLElement.prototype, 'clientWidth', 'get').mockReturnValue(390);
+    vi.spyOn(HTMLElement.prototype, 'clientHeight', 'get').mockReturnValue(844);
+    STACK_ORDER.forEach((l) => manualStore.noteReached(l));
+    manualStore.log(many.id, first);
+  });
+
+  it('stand in place of the dial and the drum, which a phone does not have', async () => {
+    await opened();
+    expect(q('.cb')!.hidden).toBe(false);
+    expect([...document.querySelectorAll<HTMLElement>('.ct-key, .ct-drum')].every((c) => c.hidden)).toBe(true);
+  });
+  it('go to a layer, whose name then stands on the button', async () => {
+    await opened();
+    key('place').click();
+    expect(rows()).toHaveLength(STACK_ORDER.length);
+    const name = rows()[5]!.querySelector('b')!.textContent!;
+    rows()[5]!.click();
+    expect(rows()).toHaveLength(0);
+    expect(said('place')).toContain(name);
+  });
+  it('sort, turn the order round and show only what was found', async () => {
+    await opened();
+    const all = wall().list.length;
+    key('sort').click();
+    rows()[2]!.click();
+    expect(said('sort')).toBe(text('cabinet.filing.rarity'));
+    key('sort').click();
+    q('.cb-order [aria-pressed="false"]')!.click();
+    key('sort').click();
+    expect(q('.cb-order [aria-pressed="true"]')!.textContent).toBe(text('cabinet.order.rare'));
+    key('show').click();
+    rows()[1]!.click();
+    expect(said('show')).toBe(text('cabinet.which.found'));
+    expect(wall().list.length).toBeLessThan(all);
+  });
+  it('close their list with Escape, which gives the button the focus back, and not the catalog', async () => {
+    const m = await opened();
+    key('show').click();
+    press('Escape');
+    expect([rows().length, m.isOpen, document.activeElement]).toEqual([0, true, key('show')]);
+  });
+});
+
+const point = (type: string, x: number, y: number, pointerType = 'mouse') => {
+  const e = new Event(type, { bubbles: true, cancelable: true });
+  Object.assign(e, { pointerId: 1, button: 0, clientX: x, clientY: y, pointerType, isPrimary: true });
+  q('.ct-canvas')!.dispatchEvent(e);
+};
+const cell = (id: string) => wall().list.findIndex((f) => f.kind === 'thing' && f.key === id);
+
+describe('the hand and the keys', () => {
+  beforeEach(() => {
+    HTMLElement.prototype.setPointerCapture ??= () => undefined;
+    manualStore.log(many.id, first);
+  });
+
+  it('lets go of a drawer that Escape puts back while the mouse still pulls it', async () => {
+    await opened(undefined, first);
+    aim.at = { at: 'drawer', i: cell(many.id) };
+    point('pointerdown', 10, 10);
+    point('pointermove', 10, 60);
+    expect(wall().out).toBe(cell(many.id));
+    press('Escape');
+    expect(wall().out).toBe(-1);
+    point('pointermove', 10, 160);
+    point('pointerup', 10, 160);
+    expect(wall().out).toBe(-1);
+  });
+
+  it('turns to the next drawer by a swipe across, not by one up or down', async () => {
+    const other = MANUAL_ENTRIES.find((e) => e !== many && homes(e)[0] === first)!;
+    manualStore.log(other.id, first);
+    await opened(many.id, first);
+    const at = wall().out;
+    aim.at = { at: 'page' };
+    point('pointerdown', 200, 200, 'touch');
+    point('pointerup', 195, 90, 'touch');
+    expect(wall().out).toBe(at);
+    point('pointerdown', 200, 200, 'touch');
+    point('pointerup', 90, 195, 'touch');
+    expect(wall().out).not.toBe(at);
+  });
+
+  it('searches for what was just typed before Enter opens the first of it', async () => {
+    await opened(undefined, first);
+    const line = q('.ct-line') as HTMLInputElement;
+    line.focus();
+    line.value = many.name;
+    line.dispatchEvent(new Event('input', { bubbles: true }));
+    press('Enter');
+    expect(wall().page!.key).toBe(many.id);
+    expect(wall().list[0]!.kind).toBe('title');
+  });
+
+  it('goes on from the drawer that was open', async () => {
+    await opened(many.id, first);
+    const at = wall().out;
+    press('Escape');
+    press('Enter');
+    expect(wall().out).toBe(at);
+  });
+
+  it('has the cursor in its search line when that is asked for with a drawer open', async () => {
+    const m = await opened(many.id, first);
+    m.find();
+    expect(document.activeElement).toBe(q('.ct-line'));
+  });
+});
+
+describe('where it cannot be drawn', () => {
+  it('shows the flat cabinet when its pictures did not arrive', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    files.get = () => Promise.reject(new Missing('catalog: wood did not arrive'));
+    await opened();
+    expect(q('.ct')).toBeNull();
+    expect(q('.mn-drawer-name')).not.toBeNull();
+    expect(warn).toHaveBeenCalledOnce();
+    // and asks for them again the next time
+    files.get = () => Promise.resolve({});
+    made[0]!.close();
+    made[0]!.open();
+    await vi.dynamicImportSettled();
+    await new Promise((r) => setTimeout(r, 0));
+    expect(q('.ct')).not.toBeNull();
+  });
+
+  it('shows the flat cabinet, at the same page, when WebGL is taken away', async () => {
+    manualStore.log(many.id, first);
+    await opened(many.id);
+    q('.ct-canvas')!.dispatchEvent(new Event('webglcontextlost'));
+    await vi.dynamicImportSettled();
+    await new Promise((r) => setTimeout(r, 0));
+    expect(wall().disposed).toBe(true);
+    expect(q('.ct')).toBeNull();
+    expect(q('.mn-box')!.classList.contains('is-catalog')).toBe(false);
+    expect(q('.mn-box')!.textContent).toContain(many.name);
+  });
+});

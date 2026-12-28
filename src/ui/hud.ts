@@ -26,7 +26,7 @@ import { mountTactileChrome } from './tactile';
 import { TitleLogo } from './title-logo';
 import { titlePlace } from './title-place';
 import { LayerStack, makeLayerIcon } from './layer-stack';
-import { hudBookSvg } from './manual-icon';
+import { manualIconSvg } from './manual-icon';
 import { Finder, isFinderKey } from './manual/finder';
 import { FieldManual } from './manual/manual';
 import { manualStore } from '../game/manual';
@@ -247,7 +247,7 @@ export class Hud {
     mount.innerHTML = `
       <canvas class="scene" aria-label="Your cursor descending through the software stack"></canvas>
       <header class="bar" data-el="bar">
-        <span class="bar-left float" data-el="barLeft"><button type="button" class="hud-book" data-el="hudBook" aria-label="Field Manual"><span class="hud-book-badge" data-el="hudBookBadge" hidden></span></button><button type="button" class="ui-key ui-key--icon help-btn" data-el="helpBtn" aria-label="How to play" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">?</button></span>
+        <span class="bar-left float" data-el="barLeft"><button type="button" class="hud-book" data-el="hudBook" aria-label="Card Catalog"><span class="hud-book-badge" data-el="hudBookBadge" hidden></span></button><button type="button" class="ui-key ui-key--icon help-btn" data-el="helpBtn" aria-label="How to play" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">?</button></span>
         <span class="bar-mid"><span class="chip slots float" data-el="slots" aria-label="Round scores"></span><span class="chip hearts float" data-el="hearts" hidden></span></span>
       </header>
       <div class="notice" data-el="notice" role="alert" hidden><span data-el="noticeText"></span><button type="button" class="ui-key ui-key--icon notice-close" data-el="noticeClose" aria-label="Dismiss">×</button></div>
@@ -381,14 +381,14 @@ ${REVEAL_HTML}`;
     window.addEventListener('keydown', (ev) => {
       if (this.root.isConnected && isFinderKey(ev) && this.find()) ev.preventDefault(); // else it is the browser's
     });
-    this.els.hudBook.prepend(hudBookSvg(32));
+    this.els.hudBook.prepend(manualIconSvg(32));
     this.els.hudBook.addEventListener('click', () => this.openManual());
     const syncManualBadges = () => {
       const unread = manualStore.unreadCount();
       this.els.hudBookBadge.textContent = String(unread);
       this.els.hudBookBadge.hidden = unread === 0;
       this.els.hudBook.classList.toggle('has-unread', unread > 0);
-      this.els.hudBook.setAttribute('aria-label', unread > 0 ? `Field Manual (${unread} new)` : 'Field Manual');
+      this.els.hudBook.setAttribute('aria-label', unread > 0 ? `Card Catalog (${unread} new)` : 'Card Catalog');
     };
     syncManualBadges();
     manualStore.subscribe(syncManualBadges);
@@ -1132,6 +1132,11 @@ ${REVEAL_HTML}`;
       landed: this.landings(),
       arrived: this.arrivedDone || this.finalePlayed, // it comes in with the bar there
     };
+  }
+
+  /** Whether the Field Manual's card catalog stands over all of the window. */
+  get manualHidesWorld(): boolean {
+    return this.manual.hidesAll;
   }
 
   /** Whether the world may take steps long enough to be seen: not while the intro's film runs. */

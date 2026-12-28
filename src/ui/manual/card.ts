@@ -1,7 +1,7 @@
 import { castKeyOf, MANUAL_RARITIES, type ManualEntry, type ManualSighting } from '../../game/manual';
 import { reducedMotion } from '../../looks';
 import { text } from '../../text';
-import { hudBookSvg } from '../manual-icon';
+import { manualIconSvg } from '../manual-icon';
 import { button, isSecondFinger, make, whenLetGo } from './dom';
 import { fitIn, type LivePlate } from './live';
 import { plateCanvas } from './plate';
@@ -114,7 +114,7 @@ export class LiftedCard {
     if (now === this.pictured) return;
     this.pictured = now;
     this.picture.className = `mn-card-pic ${!e ? 'is-intro' : !figure ? 'is-ghost' : key ? 'is-room' : 'is-drawn'}`;
-    this.picture.replaceChildren(key ? live.el : figure ? plateCanvas(figure, ...DRAWING, 'sprite', new Set()) : e ? make('b', '', '?') : hudBookSvg(112));
+    this.picture.replaceChildren(key ? live.el : figure ? plateCanvas(figure, ...DRAWING, 'sprite', new Set()) : e ? make('b', '', '?') : manualIconSvg(112));
     live.show(key ?? null, key && e ? e.name : '');
     this.fit();
   }

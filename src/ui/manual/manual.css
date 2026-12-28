@@ -1,9 +1,6 @@
 /* What lies in the Field Manual: the switches, the wheel, a drawer, a lifted card and a page. Its frame is shell.css. The wheel (wheel.ts) sets its
    height upright, --pitch, from one notch to the next, and --turned, how far it has turned. */
 
-@font-face { font-family: 'TeX Gyre Termes'; src: url('../../assets/fonts/texgyretermes-regular.woff') format('woff'); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: 'TeX Gyre Termes'; src: url('../../assets/fonts/texgyretermes-bold.woff') format('woff'); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: 'TeX Gyre Termes'; src: url('../../assets/fonts/texgyretermes-italic.woff') format('woff'); font-weight: 400; font-style: italic; font-display: swap; }
 
 /* The desk: the filing, the drawer and the wheel, one under the other on a phone, with the wheel within a thumb's reach. A page covers it. */
 .mn-cabinet, .mn-cover { position: absolute; inset: 0; }

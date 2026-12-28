@@ -1,14 +1,15 @@
-import { DAILY_LAYERS, ENDLESS_LAYERS, STACK_ORDER, type Layer } from '../../core/layers';
+import { STACK_ORDER } from '../../core/layers';
 import { enforce } from '../../core/enforce';
 import { castKeyOf, manualStore, type ManualEntry } from '../../game/manual';
 import { letter, order, type Drawer } from '../../game/manual-file';
 import { reducedMotion } from '../../looks';
 import { text } from '../../text';
-import { hudBookSvg } from '../manual-icon';
+import { manualIconSvg } from '../manual-icon';
 import { INTRO, LiftedCard, type Item } from './card';
 import { button, make, Switch } from './dom';
 import type { LivePlate } from './live';
 import { figureOf, stillPicture } from './plate';
+import { howToReach } from './reach';
 import { LetterStrip } from './strip';
 
 export type Order = 'name' | 'rarity';
@@ -159,7 +160,7 @@ export class DrawerView {
     const face = [d.id, item === INTRO || (figure && (castKeyOf(figure) ?? figure.layer)), isNew, tab].join('|'), had = this.laid.get(item);
     if (had?.face === face) return had;
     const el = button('mn-it', () => this.liftItem(item));
-    if (item === INTRO) el.append(make('span', 'mn-it-pic', hudBookSvg(56)), make('span', 'mn-it-name', text('cabinet.intro.tag')));
+    if (item === INTRO) el.append(make('span', 'mn-it-pic', manualIconSvg(56)), make('span', 'mn-it-name', text('cabinet.intro.tag')));
     else if (!figure) {
       // Whatever is on this card a player could read, so there is nothing.
       el.classList.add('is-unfound');
@@ -209,13 +210,5 @@ const hidden = (tag: 'b' | 'i', className: string, words = ''): HTMLElement => {
 };
 
 function sealed(d: Drawer): HTMLElement {
-  const from = (stack: readonly Layer[]) => stack.find((l) => l.id === d.id)?.from, daily = from(DAILY_LAYERS), endless = from(ENDLESS_LAYERS);
-  let how: string;
-  if (daily !== undefined && endless !== undefined) how = text('cabinet.sealed.both', { daily, endless });
-  else if (daily !== undefined) how = text('cabinet.sealed.daily', { daily });
-  else {
-    enforce(endless !== undefined, `Field Manual: the sealed drawer ${d.id} is no layer of the stack`);
-    how = text('cabinet.sealed.endless', { endless });
-  }
-  return make('div', 'mn-sealed', make('p', '', text('cabinet.sealed.heading')), make('p', '', how));
+  return make('div', 'mn-sealed', make('p', '', text('cabinet.sealed.heading')), make('p', '', howToReach(d.id)));
 }

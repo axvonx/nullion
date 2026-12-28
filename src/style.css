@@ -178,7 +178,7 @@ body {
 .bar .bar-left > *:active { background: #0c0a11; }
 .bar .bar-left > *:focus-visible { outline: 2px solid var(--signal); outline-offset: -2px; }
 
-/* The Field Manual's key: a small pixel book (docs/ui-style.md §7.2). */
+/* The Card Catalog's key: one of its drawers (docs/ui-style.md §7.2). */
 .hud-book { cursor: pointer; padding: 0; }
 .hud-book.is-catching { animation: hud-book-catch 340ms steps(4); }
 @keyframes hud-book-catch {
@@ -1178,7 +1178,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
   .bar { top: 8px; left: 4px; right: 4px; }
   .bar .chip { padding: 0 2px; }
   .bar-left { --kw: 30px; --kh: 32px; }
-  .hud-book-svg { width: 26px; height: 26px; }
+  .hud-book-svg { width: 24px; height: 24px; } /* one and a half to a pixel: even on a phone's fine screen */
   .slots, .hearts { min-height: 32px; }
   .slots { font-size: 15px; gap: 0; }
   .slot.pending { min-width: 12px; }
