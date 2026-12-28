@@ -94,3 +94,24 @@ As drawn in round 7:
   ivy, moss or garden. The attic stays.
 - **No name tabs.** The rooms' own signs name them; only the last Endless room (the black hole) has none.
 - Scripts are built into the page: an old copy open in a tab had loaded newer files and broken.
+
+## Round 8: the big house drawn like the rooms (2026-12-28)
+
+Owner: "this is much better, but the house does feel rather comically uptight and close, so give it some breathing room and also make the roof
+tiles fuzzier/more according to our other art styles [...] do texturing, post-processing, the chimney smoke is tiny for the size of the house and
+how up-close it is, also do the art process so the enlarged look can still look cozy and small [...] as for picks, I say "One window" for endless".
+
+**Settled: One window** hangs in Endless. The other three faces stay in `way-in/endless.js` but are off the page.
+
+- **Drawing:** `way-in/cottage.js` replaces the old `buildHouse`. Everything is painted per pixel in passes: shapes, light, texture, then the rooms'
+  finish (grain and the 4x4 weave), with a soft vignette on top.
+- **Room to breathe:** smaller rooms with wider bands between them, sky beside and above the house, a strip of wall beside the stairs.
+- **Three roofs to pick from:** old clay (Claude's pick: the little house's tiles), mossy shakes, thatch. They stood in for thumbnails: the
+  composition was already fixed by the little house.
+- **Takes** (credits on the page): Allingham, no ruled line, colour in patches (yes); Corrany hut, every tile its own red (yes); old clay roof, round
+  lips, gaps, lichen (yes); Van Gogh, straw strokes down the slope (yes); Vahto sauna, smoke as wide as the roof (partly: it does not sink over the roof);
+  Dursley chimney, wide at the foot (partly: a slight taper, to stay near the little house).
+- **Fresh review** (an AI agent, before the last fixes; it has not seen them). Taken: firmer tile edges, moss in joints and at the eaves, ridge tiles,
+  a ragged rock underside with sky, varied stones, stairs with a rail, real doorways, stepped smoke. Declined: flat tile tones (the owner asked for
+  fuzzier) and a dormer (the little house has none).
+- Drawing it took about 0.25 s for a day and 0.45 s for 22 layers on this Mac. Not tried on a real phone.
