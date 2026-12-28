@@ -8,6 +8,9 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- World: on most days a critter plays a tune, the squeezebox in Application or the barrel organ in Userspace: Daisy Bell or Idle loop, whichever the day brings, and the other one in Endless. It holds back while you type, and a dive leaves it behind overhead. (minor)
+- Sound: on a phone the first touch starts the sound wherever it lands. (patch)
+
 ## 0.42.4-alpha — 2026-12-27
 
 - Sound: the sound engine is built while the game loads, so the first touch no longer makes it stutter. (patch)

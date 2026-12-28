@@ -43,6 +43,11 @@ white flash on the beat (off under reduced motion). Left for you, none of it urg
 - **On your own phone, with headphones:** checked by measurement on a computer only, never on a real phone. Does the music come up from below
   and leave overhead there too?
 
+## Critters that play the day's tune (built 2026-12-27 on the branch `musical-critters`, not released)
+
+- **Release it?** It is a minor version. To try it first: `?music=squeeze-daisy` or `squeeze-idle` in Application, `?depth=11&music=organ-daisy` or `organ-idle` in Userspace.
+- **By ear:** is it pleasant over a whole day's play, is 20 s of rest right, and is it loud enough on your phone? Checked by measurement on a computer only.
+
 ## Waiting since 2026-12-25
 
 1. **Endless in 3D** is online since 0.33.0-alpha, with the way you picked into every room; the 24 new ways use the usual fall's sounds until theirs are made (item 4). Phones: the blank lower quarter and the "not an upright picture" crash are fixed, checked on emulated phones and tablets only. If anything odd is left on your own phone, the model, browser and message are what's needed.

@@ -117,6 +117,7 @@ async function boot() {
   // `nullion.version` in the browser console says which build is running (quote it in bug reports).
   (window as unknown as { nullion: { version: string; bank: typeof BANK } }).nullion = { version: VERSION, bank: BANK };
   window.addEventListener('pointerdown', () => sound.unlock(), { once: true });
+  window.addEventListener('pointerup', () => sound.unlock(), { once: true }); // a finger may start sound only as it lifts
   window.addEventListener('keydown', () => sound.unlock(), { once: true });
 
   // A new player (nothing of the game's saved in this browser) gets the intro once, over the day once it has loaded.
@@ -428,7 +429,7 @@ async function boot() {
     loading.drop();
     hud.uncover(true);
   }
-  if (DEBUG) Object.assign((window as unknown as { nullion: object }).nullion, { loading, progress, game: () => game, world: () => world?.dive }); // for the recorder
+  if (DEBUG) Object.assign((window as unknown as { nullion: object }).nullion, { loading, progress, game: () => game, world: () => world?.dive, song: () => sound.stageNow() }); // for the recorder and scripts/perf
 
   // Endless has the answers to what it may ask next fetched while the round before is played.
   let looked: { game: Game; rev: number } | undefined;

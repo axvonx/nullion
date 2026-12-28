@@ -157,7 +157,7 @@ Every way down between rooms, the daily's nine and Endless's 24 (`src/render/wor
 
 ## Music from the stage: the Audio Driver
 
-One visitor plays music: the Audio Driver, in Drivers on about one day in sixteen (`visits` in `props3t/drivers.play.js`). It is the one track in the world
+One visitor plays music: the Audio Driver, in Drivers on about one day in sixteen (`visits` in `props3t/drivers.play.js`). It was the first track in the world
 (owner, 2026-12-26: "so it comes and goes directionally in the player's head phones as the layers pass and transitions happen").
 `Dive.hearStage` (`src/render/world3d/dive.ts`) says each frame where the stage is; `src/audio/stage-music.ts` plays it.
 
@@ -171,6 +171,27 @@ One visitor plays music: the Audio Driver, in Drivers on about one day in sixtee
 - **It follows the ambience switch,** mute and volume, and stops while the world is frozen. It bypasses the compressor.
 - **The file:** `src/audio/stage/audio-driver.m4a`, 154 BPM, 32 bars, A minor (the notes of C major). It holds a little of its end before its start and of its
   start after its end, so the codec's padding stays out of the loop (`audio-driver.json`). Fetched only on its day.
+
+## Critters that play
+
+On about 85 % of days one critter plays the day's tune (owner, 2026-12-27; design: `docs/superpowers/specs/2026-12-27-musical-critters-in-game-design.md`):
+the squeezebox walker in Application or the barrel organ in Userspace.
+
+- **Which tune** is the day's (`tuneOf`, `src/game/music.ts`): Daisy Bell and Idle loop take turns, Endless has the other one, the Audio Driver's days and
+  about one day in eleven have none. **Who plays** is the room's: the organ if Userspace has it that day, else the squeezebox (`musician` in the workshop's
+  `play.js`). The two draws together put exactly one of them there on every day with a tune.
+- **The sound** is the Audio Driver's player with another track and other levels (`StageMusic`, `TUNE` in `stage-music.ts`): from below as a dive nears, in
+  front in its room, overhead as it is left. It begins with the first prompt, not at the title.
+- **A phrase of 19 to 24 s, then about 20 s of rest** (`REST`, `laidOut` in `src/audio/tracks.ts`). It is half as loud while the player types, until 2 s after the last
+  key, and while an answer is shown, but goes on through it.
+- **The others make room:** during a phrase one other critter is heard at a time, not three (`few` in `acts.ts`), and the player has no other sound. A mark
+  comes out of it as each phrase begins.
+- **The picture follows the sound** (`SP_MUSIC`, `SP_SONG`; `design/fidelity/props3t/music/`). Without sound it plays silently.
+- **Debug:** World → "Who plays the day's tune" and "Rest between its phrases", or `?music=organ-daisy` (saved; `?music=day` ends it). The organ at once:
+  `?depth=11&music=organ-daisy`.
+- **The files:** `src/audio/music/*.m4a` and `tracks.json`, written by `design/musical/src/game.mjs`. Only the day's own is fetched.
+- **Checks:** `src/render/world3d/music.test.ts`, `dive.test.ts`, `lost.test.ts`; in the running game `scripts/perf/tune.mjs`; the rooms over two years
+  `design/musical/src/check-rooms.mjs`.
 
 ## Background noise: what is acceptable
 

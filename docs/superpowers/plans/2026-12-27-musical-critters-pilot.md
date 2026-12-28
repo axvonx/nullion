@@ -13,13 +13,13 @@
 ## Files
 | File | Does |
 |---|---|
-| `src/tunes.mjs` | both tunes as notes and chords, two phrases each, 3/4 and 4/4 |
-| `src/synth.mjs` | the reed and the wooden pipe, sample by sample |
-| `src/render.mjs` | notes to a player's 4 recordings (rest, phrase 1, rest, phrase 2) and `score.json`, the times the picture follows |
-| `src/critters.js` | the two drawings, moved by the score |
-| `src/app.js`, `src/page.src.html`, `src/build.mjs` | the page |
-| `src/save-server.mjs` | keeps picks and notes in `saves/`, this Mac and the owner's Tailscale only |
-| `src/check-sound.mjs`, `src/check-page.mjs` | the checks below |
+| `design/musical/src/tunes.mjs` | both tunes as notes and chords, two phrases each, 3/4 and 4/4 |
+| `design/musical/src/synth.mjs` | the reed and the wooden pipe, sample by sample |
+| `design/musical/src/render.mjs` | notes to a player's 4 recordings (rest, phrase 1, rest, phrase 2) and `score.json`, the times the picture follows |
+| `design/musical/src/squeeze.js`, `design/musical/src/organ.js` | the two drawings, moved by the score |
+| `design/musical/src/app.js`, `design/musical/src/page.src.html`, `design/musical/src/build.mjs` | the page |
+| `design/musical/src/save-server.mjs` | keeps picks and notes in `saves/`, this Mac and the owner's Tailscale only |
+| `design/musical/src/check-sound.mjs`, `design/musical/src/check-page.mjs` | the checks below |
 
 ## Tasks
 - [x] 1. Tunes and instruments. Check: every bar is full, every phrase 15 to 25 s, every rendered note within 10 cents of the
