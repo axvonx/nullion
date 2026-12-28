@@ -35,14 +35,14 @@ class FakeScene {
 }
 
 function setup() {
-  document.body.innerHTML = `<div id="app">${REVEAL_HTML}<button data-el="rvShow" hidden>show</button><button data-el="rvNext">next</button></div>`;
+  document.body.innerHTML = `<div id="app"><span class="bar-mid"></span>${REVEAL_HTML}<section class="console"></section><button data-el="rvShow" hidden>show</button><button data-el="rvNext">next</button></div>`;
   const root = document.getElementById('app')!;
   const scene = new FakeScene();
   let now = 0;
   const reveal = new Reveal(root, {
     scene: () => scene as unknown as Scene,
     game: () => undefined,
-    layerStack: { landRarity() {}, closeRarity() {} } as unknown as LayerStack,
+    layerStack: { tipNewest() {} } as unknown as LayerStack,
     isDemo: () => false,
     isScrollMode: () => false,
     clock: () => now,
@@ -79,7 +79,7 @@ describe('Reveal', () => {
     expect(t.q('.rv-name').textContent).toBe('Bit Flip');
     expect(t.q('.rv-answer').textContent).toBe('Mercator+13 stack frames');
     expect(t.q('.rv-answer .sq-sep')).not.toBeNull();
-    // The rarity is the RHS stack's tier gauge (LayerStack.showRarity), so the reveal shows no pips of its own.
+    // The rarity is the line's to show (reveal-line.ts), so the reveal shows no pips.
     expect(t.q('.rv-pips').hidden).toBe(true);
     expect(t.root.classList.contains('unwinding')).toBe(true);
     expect(t.scene.vignette.at(-1)).toBe(true);
@@ -115,7 +115,7 @@ describe('Reveal', () => {
       expect(t.q('.rv-pips').querySelectorAll('.rv-pip.on')).toHaveLength(1);
       expect(t.q('.rv-pips').classList.contains('is-womm')).toBe(true);
     } finally {
-      looks.set({ rarity: 'stack' });
+      looks.set({ rarity: 'line' });
     }
   });
 

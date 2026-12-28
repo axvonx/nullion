@@ -636,9 +636,9 @@ describe('typo correction', () => {
     expect(h.game.current()!.locked!.entry.name).toBe(name);
   });
 
-  it('the Settings modal opens from the top-right gear key, updates switches and 4-bar volume, and closes on Escape or backdrop click', () => {
+  it('the Settings modal opens from the gear key in the header, updates switches and 4-bar volume, and closes on Escape or backdrop click', () => {
     const h = setup();
-    const gear = h.$<HTMLButtonElement>('.bar-right .prefs-btn');
+    const gear = h.$<HTMLButtonElement>('.bar-left .prefs-btn');
     const modal = h.$<HTMLElement>('.prefs-modal');
     expect(modal.hidden).toBe(true);
     // Standalone header mute chip and top-left puzzle chip are retired.
@@ -938,12 +938,12 @@ describe('end card', () => {
     let now = 0;
     endless.start(now);
     h.hud.update(now, 0);
-    const sticks = () => [...h.mount.querySelectorAll<HTMLElement>('.bar-right .hearts .heart')];
+    const sticks = () => [...h.mount.querySelectorAll<HTMLElement>('.bar-mid .hearts .heart')];
     expect(sticks().map((f) => f.dataset.alive)).toEqual(['true', 'true', 'true']);
     expect(sticks().every((f) => f.querySelector('svg.ram-svg') !== null)).toBe(true);
     expect(h.$('[data-el="hearts"]').getAttribute('aria-label')).toBe('3 of 3 RAM sticks');
-    // RAM sticks chip sits in the top-right bar immediately to the left of the `?` How-to-play key.
-    expect(h.$('[data-el="hearts"]').nextElementSibling).toBe(h.$('[data-el="helpBtn"]'));
+    // The RAM sticks sit beside the history, in the middle of the header.
+    expect(h.$('[data-el="hearts"]').previousElementSibling).toBe(h.$('[data-el="slots"]'));
 
     // The watchdog blows every RAM stick
     for (let s = 1; s <= 3; s++) {
@@ -1097,7 +1097,6 @@ describe('title screen', () => {
     expect(mount.querySelector<HTMLElement>('[data-el="tutTiersCard"]')!.hidden).toBe(true);
     expect(mount.querySelector('.layer-stack')!.classList.contains('tut-spot')).toBe(true);
     expect(mount.querySelector('.layer-stack [data-el="depth"]')).not.toBeNull();
-    expect(mount.querySelector('.bar-right .depth')).toBeNull();
     // 1 frame is Application, as in the game; the next layer down shows greyed out for "deeper" to point at.
     expect(mount.querySelectorAll('.layer-stack .ls-block:not(.ls-ghost)')).toHaveLength(1);
     expect(mount.querySelector<HTMLElement>('.layer-stack .ls-ghost')!.dataset.layer).toBe('runtime');

@@ -91,7 +91,7 @@ export class GameMenu {
   ) {
     this.key = document.createElement('button');
     this.key.type = 'button';
-    this.key.className = 'ui-key ui-key--icon menu-key float';
+    this.key.className = 'ui-key ui-key--icon menu-key';
     this.key.setAttribute('aria-label', 'Menu');
     this.key.setAttribute('aria-haspopup', 'dialog');
     this.key.setAttribute('aria-expanded', 'false');

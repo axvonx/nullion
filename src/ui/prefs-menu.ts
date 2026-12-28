@@ -277,7 +277,7 @@ function buildSearchRow(): HTMLElement {
 export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement): { open(): void } {
   const btn = document.createElement('button');
   btn.type = 'button';
-  btn.className = 'ui-key ui-key--icon prefs-btn float';
+  btn.className = 'ui-key ui-key--icon prefs-btn';
   btn.setAttribute('aria-label', 'Settings');
   btn.setAttribute('aria-haspopup', 'dialog');
   btn.setAttribute('aria-expanded', 'false');

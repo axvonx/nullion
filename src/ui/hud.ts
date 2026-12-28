@@ -130,7 +130,6 @@ export function pixelRamSvg(alive: boolean): SVGSVGElement {
 const HUD_ELS = [
   'bar',
   'barLeft',
-  'barRight',
   'caret',
   'console',
   'feedback',
@@ -221,7 +220,6 @@ export class Hud {
   private titleTimer = 0;
   private topicKey = '';
   /** Cached bottom edge of the top HUD bar (CSS px), updated on resize/slot change to avoid 60Hz forced reflow. */
-  private barBottomCss = 52;
   private readonly reveal: Reveal;
   private readonly card: EndCard;
   private readonly tableCheck: TableCheck;
@@ -245,9 +243,8 @@ export class Hud {
     mount.innerHTML = `
       <canvas class="scene" aria-label="Your cursor descending through the software stack"></canvas>
       <header class="bar" data-el="bar">
-        <span class="bar-left" data-el="barLeft"><button type="button" class="hud-book float" data-el="hudBook" aria-label="Field Manual"><span class="hud-book-badge" data-el="hudBookBadge" hidden></span></button></span>
-        <span class="bar-mid"><span class="chip slots float" data-el="slots" aria-label="Round scores"></span></span>
-        <span class="bar-right" data-el="barRight"><span class="chip hearts float" data-el="hearts" hidden></span><button type="button" class="ui-key ui-key--icon help-btn float" data-el="helpBtn" aria-label="How to play" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">?</button></span>
+        <span class="bar-left float" data-el="barLeft"><button type="button" class="hud-book" data-el="hudBook" aria-label="Field Manual"><span class="hud-book-badge" data-el="hudBookBadge" hidden></span></button><button type="button" class="ui-key ui-key--icon help-btn" data-el="helpBtn" aria-label="How to play" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">?</button></span>
+        <span class="bar-mid"><span class="chip slots float" data-el="slots" aria-label="Round scores"></span><span class="chip hearts float" data-el="hearts" hidden></span></span>
       </header>
       <div class="notice" data-el="notice" role="alert" hidden><span data-el="noticeText"></span><button type="button" class="ui-key ui-key--icon notice-close" data-el="noticeClose" aria-label="Dismiss">×</button></div>
       <nav class="chip te-nav float" data-el="teNav" hidden aria-label="True Endless realms"></nav>
@@ -390,7 +387,7 @@ ${REVEAL_HTML}`;
     this.els.titleHowNote.textContent = text('title.how.midgame');
     this.buildTitleRules();
     this.buildTitleTiers();
-    const prefsMenu = mountPrefsMenu(mount, this.els.barRight);
+    const prefsMenu = mountPrefsMenu(mount, this.els.barLeft);
     this.menu = new GameMenu(mount, this.els.barLeft, {
       game: () => this.game,
       clock: () => this.clock(),
@@ -409,16 +406,6 @@ ${REVEAL_HTML}`;
     // The zoom first: the viewport tracker converts its pixels with it (and its resize listener runs after).
     mountUiScale();
     mountVisualViewport();
-    this.measureBarBottom();
-    if (typeof ResizeObserver !== 'undefined') {
-      new ResizeObserver(() => this.measureBarBottom()).observe(this.els.bar);
-    }
-    window.addEventListener('resize', () => this.measureBarBottom());
-  }
-
-  private measureBarBottom() {
-    const b = Math.ceil(toCss(this.els.bar.getBoundingClientRect().bottom));
-    if (b > 0) this.barBottomCss = b;
   }
 
   /** The rules, with every number read from the game's own constants. */
@@ -497,8 +484,6 @@ ${REVEAL_HTML}`;
   bind(scene: Scene, now: () => number) {
     this.scene = scene;
     this.clock = now;
-    scene.onDive = (tier, from, to) => this.layerStack.showRarity(tier, from, to);
-    // Entering a layer (on a dive, in the replay, at boot) shows its name card.
     const submitGuess = () => {
       if (this.tutorial.handleSubmit(this.input.value, now())) return;
       if (this.singularityTriggered || this.singularity.isActive) return;
@@ -808,7 +793,6 @@ ${REVEAL_HTML}`;
     this.slotsSig = sig;
     const wrap = this.els.slots;
     wrap.replaceChildren(...g.rounds.map((r, i) => this.roundSlot(r, i, state(i), active)));
-    this.measureBarBottom();
   }
 
   /**
@@ -845,13 +829,13 @@ ${REVEAL_HTML}`;
   }
 
   /**
-   * Endless's bar: the hearts, then the answer history (the last 14 rounds, 7 on a phone; once a run is longer, a
+   * Endless's bar: the hearts, then the answer history (the last 14 rounds, 7 on a narrow screen; once a run is longer, a
    * dropdown on the left picks older ones by number: "1–14", "15–28", …), then the round counter.
    */
   private syncEndlessBar(g: Game, active: number, state: (i: number) => string) {
     const hearts = g.rules.hearts;
     enforce(hearts, `mode ${g.mode} counts hearts but has no heart rules`);
-    const per = window.matchMedia('(max-width: 480px)').matches ? HISTORY_PHONE : HISTORY_DESKTOP;
+    const per = window.matchMedia('(max-width: 1000px)').matches ? HISTORY_PHONE : HISTORY_DESKTOP;
     const n = g.rounds.length;
     const pages = Math.ceil(n / per);
     if (this.historyPage !== 'latest' && this.historyPage >= pages) this.historyPage = 'latest';
@@ -866,7 +850,7 @@ ${REVEAL_HTML}`;
     const wrap = this.els.slots;
     wrap.replaceChildren();
     wrap.setAttribute('aria-label', `Rounds ${from + 1} to ${to} of ${n}`);
-    // The RAM sticks sit in their own chip in the top-right bar (12×8 Pixel DIMMs).
+    // The RAM sticks sit in their own chip beside the history (12×8 Pixel DIMMs).
     const heartsEl = this.els.hearts;
     heartsEl.replaceChildren();
     heartsEl.setAttribute('aria-label', `${left} of ${hearts.max} RAM sticks`);
@@ -1028,7 +1012,6 @@ ${REVEAL_HTML}`;
       input: this.input,
       reset: () => {
         this.endDemo();
-        this.layerStack.closeRarity(0);
         this.layerStack.flushTo(0, g.mode);
       },
       toTitle: () => {
@@ -1140,14 +1123,14 @@ ${REVEAL_HTML}`;
     this.updateMotion(now, depthShown);
     this.mirrorReaction(now);
     this.reveal.update(now);
-    this.layerStack.tickRarity(depthShown);
     this.layerStack.setRightReserve(this.scene?.uiReserveRightCss ?? 0);
-    this.layerStack.setTopOffset(this.barBottomCss > 0 ? Math.max(50, this.barBottomCss + 6) : 52);
     this.layerStack.setVisible(!this.titleOpen && look('layerStack') === 'on');
-    // In active play (and the interactive tutorial), hold the RHS stack during dives so newly reached layers appear only when triggered.
-    // The intro's fall is only a taste: its stack stays as it is.
+    // In play the stack follows the dive, but no further than the answer goes: a landing overshoots a little.
+    // The tutorial adds its own layer when it comes to explain them, and the intro's fall is only a taste: its stack stays as it is.
     if (!this.tutorial.isActive && !this.intro && (this.scrollMode || this.demo || !this.game || this.game.phase.kind === 'ready')) {
       this.layerStack.sync(depthShown, activeMode, { animate: !this.scrollMode, reduced: reducedMotion() });
+    } else if (!this.tutorial.isActive && !this.intro && this.game) {
+      this.layerStack.follow(Math.min(depthShown, this.game.depth), activeMode, reducedMotion());
     }
     if (rulesFor(activeMode).realmNav && !this.els.teNav.hidden) {
       const curId = layerAt(Math.max(0, depthShown), activeMode).id;
@@ -1417,7 +1400,7 @@ ${REVEAL_HTML}`;
     } else if (this.root.style.transform) {
       this.root.style.transform = '';
     }
-    const panels = [this.els.console, this.els.hudBook, this.layerStack.el];
+    const panels = [this.els.console, this.els.barLeft, this.layerStack.el];
     panels.forEach((el, i) => {
       if (fx.jiggle <= 0) {
         if (el.style.translate !== this.lagStr) el.style.translate = this.lagStr;
@@ -1559,6 +1542,7 @@ ${REVEAL_HTML}`;
     this.reveal.close(false);
     // The stack holds new layers back during play; show the run's whole stack before the finale unwinds it.
     this.layerStack.flushTo(depth, 'endless');
+    this.layerStack.foldPicture();
     this.layerStack.setFrames(framesLabel(depth));
     this.singularity.start({
       root: this.root,

@@ -174,7 +174,7 @@ export interface PlayerIconHandle {
 export function mountPlayerIcon(dock: HTMLElement, look: CursorLook): PlayerIconHandle {
   const btn = document.createElement('button');
   btn.type = 'button';
-  btn.className = 'hud-player float';
+  btn.className = 'hud-player';
   btn.setAttribute('aria-label', 'You');
   const canvas = document.createElement('canvas');
   canvas.width = ICON_W;

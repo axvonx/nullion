@@ -1,8 +1,8 @@
 // @vitest-environment happy-dom
 import { describe, expect, it, vi } from 'vitest';
-import { ALL_LAYER_IDS, DAILY_LAYERS } from '../core/layers';
+import { ALL_LAYER_IDS, ENDLESS_LAYERS, LAYERS, TRUE_ENDLESS_LAYERS } from '../core/layers';
 import { LAYER_ART } from '../layers';
-import { LayerStack, createLayerBadge } from './layer-stack';
+import { LayerStack, createLayerBadge, hasThumb } from './layer-stack';
 
 describe('LayerStack', () => {
   it('defines a valid 9x9 theme and icon for every daily and endless layer', () => {
@@ -82,7 +82,7 @@ describe('LayerStack', () => {
     expect(endlessBlocks[0]!.classList.contains('is-strata')).toBe(true);
     expect(endlessBlocks[endlessBlocks.length - 1]!.classList.contains('is-strata')).toBe(false);
     expect(endlessBlocks[endlessBlocks.length - 1]!.classList.contains('is-current')).toBe(true);
-    expect(DAILY_LAYERS[0]!.id).toBe('application');
+    expect(LAYERS[0]!.id).toBe('application');
   });
 
   it('auto-shows the plain-English tooltip after entrance and pins/unpins on click', () => {
@@ -117,90 +117,66 @@ describe('LayerStack', () => {
     }
   });
 
-  it('creates standalone badges, flies newly reached layers into the stack in order, and flushes cleanly', () => {
+  it('creates standalone badges for the end card', () => {
+    const b = createLayerBadge(LAYERS[1]!);
+    expect(b.classList.contains('ls-badge')).toBe(true);
+    expect(b.dataset.layer).toBe('runtime');
+    expect(b.querySelector('.ls-icon')).toBeTruthy();
+    expect(b.querySelector('.ls-bitmap path')).toBeTruthy();
+  });
+
+  it('flushTo snaps to a depth, dropping whatever is still landing', () => {
+    const stack = new LayerStack();
+    stack.sync(0, 'daily', { animate: false, reduced: false });
+    stack.sync(3, 'daily', { animate: true, reduced: false });
+    stack.flushTo(10, 'daily');
+    const blocks = [...stack.el.querySelectorAll<HTMLElement>('.ls-block')];
+    expect(blocks.map((b) => b.dataset.layer)).toEqual(['application', 'runtime', 'libraries', 'userspace']);
+    expect(stack.el.querySelector('.ls-enter')).toBeNull();
+  });
+});
+
+describe('LayerStack during a dive', () => {
+  const ids = (stack: LayerStack) => [...stack.el.querySelectorAll<HTMLElement>('.ls-block')].map((b) => b.dataset.layer);
+
+  it('adds each layer as the cursor comes into it, and the bounce of the landing takes none away', () => {
+    const stack = new LayerStack(undefined, { runtime: 'x', libraries: 'y' });
+    stack.flushTo(0, 'daily');
+    stack.follow(2.9, 'daily', true);
+    expect(ids(stack)).toEqual(['application']);
+    stack.follow(3, 'daily', true);
+    expect(ids(stack)).toEqual(['application', 'runtime']);
+    stack.follow(6.1, 'daily', true);
+    stack.follow(5.9, 'daily', true);
+    expect(ids(stack)).toEqual(['application', 'runtime', 'libraries']);
+  });
+
+  it('keeps the new layer from explaining itself until it is asked to, after the reveal', () => {
     vi.useFakeTimers();
     try {
-      const stack = new LayerStack(undefined, {
-        runtime: 'The engine that runs your code and tidies up its memory',
-        libraries: 'Shared code every program leans on',
-      });
-      document.body.append(stack.el);
-      stack.sync(0, 'daily', { animate: false, reduced: false });
-
-      const runtimeLayer = DAILY_LAYERS[1]!;
-      const librariesLayer = DAILY_LAYERS[2]!;
-      const b1 = createLayerBadge(runtimeLayer);
-      const b2 = createLayerBadge(librariesLayer);
-      expect(b1.classList.contains('ls-badge')).toBe(true);
-      expect(b1.dataset.layer).toBe('runtime');
-      expect(b1.querySelector('.ls-icon')).toBeTruthy();
-      expect(b1.querySelector('.ls-bitmap path')).toBeTruthy();
-
-      stack.flyIntoStack(b1, runtimeLayer, 'daily', { reduced: true, showTip: false });
-      expect(b1.classList.contains('ls-badge-gone')).toBe(true);
-      expect([...stack.el.querySelectorAll('.ls-block')].map((el) => el.getAttribute('data-layer'))).toEqual([
-        'application',
-        'runtime',
-      ]);
-
-      stack.flyIntoStack(b2, librariesLayer, 'daily', { reduced: true, showTip: true });
-      expect(b2.classList.contains('ls-badge-gone')).toBe(true);
-      const blocks = [...stack.el.querySelectorAll('.ls-block')];
-      expect(blocks.map((el) => el.getAttribute('data-layer'))).toEqual(['application', 'runtime', 'libraries']);
-      expect(blocks[2]!.classList.contains('is-current')).toBe(true);
-
-      // flushTo snaps cleanly to any target depth and clears pending timers.
-      stack.flushTo(10, 'daily');
-      expect([...stack.el.querySelectorAll('.ls-block')].map((el) => el.getAttribute('data-layer'))).toEqual([
-        'application',
-        'runtime',
-        'libraries',
-        'userspace',
-      ]);
-      stack.el.remove();
+      const stack = new LayerStack(undefined, { runtime: 'x' });
+      stack.flushTo(0, 'daily');
+      stack.follow(3, 'daily', false);
+      vi.advanceTimersByTime(2000);
+      expect(stack.el.querySelector('.is-tip-auto')).toBeNull();
+      stack.tipNewest();
+      vi.advanceTimersByTime(400);
+      expect(stack.el.querySelector<HTMLElement>('.is-tip-auto')!.dataset.layer).toBe('runtime');
     } finally {
       vi.useRealTimers();
     }
   });
-});
 
-describe('LayerStack tier gauge (the reveal rarity)', () => {
-  // happy-dom has no canvas: the tier icons draw on one.
-  const ctx = new Proxy({}, { get: () => () => undefined, set: () => true });
-  HTMLCanvasElement.prototype.getContext = (() => ctx) as never;
-  HTMLCanvasElement.prototype.toDataURL = () => 'data:,';
-
-  it('stays shut until an answer, follows the dive down the tiers, lights on landing and shuts on unwind', () => {
+  it('shows a bare number for the frames, with the words for a screen reader', () => {
     const stack = new LayerStack();
-    stack.sync(0, 'daily', { animate: false, reduced: false });
-    const el = stack.el.querySelector<HTMLElement>('.ls-rarity')!;
-    expect(el.classList.contains('open')).toBe(false);
-    expect(el.querySelectorAll('.lr-row')).toHaveLength(0);
+    stack.setFrames('18 stack frames');
+    expect(stack.depthEl.textContent).toBe('18 stack frames');
+    expect(stack.depthEl.firstChild!.textContent).toBe('18');
+    expect(() => stack.setFrames('deep')).toThrow();
+  });
 
-    // Race condition, from depth 0 to 5: row 4 of 7.
-    stack.showRarity('race', 0, 5);
-    expect(el.classList.contains('open')).toBe(true);
-    const rows = [...el.querySelectorAll<HTMLElement>('.lr-row')];
-    expect(rows.map((r) => r.dataset.tier)).toEqual(['off-by-one', 'womm', 'npe', 'leak', 'race', 'heisenbug', 'bitflip']);
-    expect(rows.every((r) => r.querySelector('img.lr-icon'))).toBe(true);
-    const box = el.querySelector<HTMLElement>('.lr-box')!;
-    expect(box.dataset.tier).toBe('off-by-one');
-    // Half way down the dive the box is half way to its row.
-    stack.tickRarity(2.5);
-    expect(box.dataset.tier).toBe('npe');
-    stack.tickRarity(5);
-    expect(box.dataset.tier).toBe('race');
-    expect(rows[4]!.classList.contains('lit')).toBe(false);
-
-    stack.landRarity();
-    expect(rows[4]!.classList.contains('lit')).toBe(true);
-    expect(rows.filter((r) => r.classList.contains('lit'))).toHaveLength(1);
-
-    stack.closeRarity(1020);
-    expect(el.classList.contains('open')).toBe(false);
-    expect(el.style.getPropertyValue('--lr-shut-ms')).toBe('1020ms');
-    // Shut, it no longer follows anything.
-    stack.tickRarity(0);
-    expect(box.dataset.tier).toBe('race');
+  it('has a picture of every room of the daily and of Endless, and none for a layer without a room', () => {
+    for (const l of [...LAYERS, ...ENDLESS_LAYERS]) expect(hasThumb(l.id), l.id).toBe(true);
+    for (const l of TRUE_ENDLESS_LAYERS) expect(hasThumb(l.id), l.id).toBe(false);
   });
 });
