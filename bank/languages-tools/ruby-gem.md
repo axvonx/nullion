@@ -1,6 +1,6 @@
 # Name a Ruby gem
 id: ruby-gem · domain: languages-tools · status: approved
-> A gem published on RubyGems.org with a notable download count (rails, rake, bundler, rspec, devise, nokogiri), but not Ruby standard library modules, class names inside a gem, or low-download gems.
+> A gem published on RubyGems.org with a notable download count (rails, rake, bundler, rspec, devise, nokogiri), but not Ruby standard library modules, class names inside a gem, or gems that are neither widely downloaded nor well known.
 
 ## Off-by-one
 - rake | ruby make (auto)
@@ -272,6 +272,7 @@ id: ruby-gem · domain: languages-tools · status: approved
 - therubyracer (auto)
 - terminal-notifier (auto)
 - winrm (auto)
+- gosu (auto)
 
 ## Race condition
 - actionmailbox (auto)
@@ -528,6 +529,7 @@ id: ruby-gem · domain: languages-tools · status: approved
 - sentry-raven (auto)
 - skylight (auto)
 - xcpretty (auto)
+- discordrb (auto)
 
 ## Bit Flip
 - camping

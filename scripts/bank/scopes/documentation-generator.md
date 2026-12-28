@@ -48,7 +48,7 @@ A program or project that builds documentation (an API reference, a documentatio
 - npe: TypeDoc, rustdoc, pdoc, Docusaurus, help2man
 - leak: Epydoc, Natural Docs, gtk-doc, Widdershins, mdBook
 - race: ROBODoc, Antora, Docsify, ronn, pod2man
-- heisenbug: Texinfo's makeinfo, DocBook XSL, txt2man, RDoc, phpDocumentor
+- heisenbug: DocBook XSL, txt2man, RDoc, phpDocumentor
 
 ## Rulings
 - 2026-12-14 · VuePress is in · by: align (two Sonnet calls agreed) · owner may veto

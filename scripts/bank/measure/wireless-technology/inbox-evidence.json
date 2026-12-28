@@ -170,6 +170,13 @@
    "when": "2026-12-06"
   }
  ],
+ "GPS": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "IEEE 802.15.6": [
   {
    "source": "model memory",

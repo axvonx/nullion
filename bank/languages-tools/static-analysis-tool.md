@@ -83,6 +83,9 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - Clair (auto)
 - Oxc | Oxidation Compiler (auto)
 - Pyrefly (auto)
+- Ghidra (auto)
+- IDA Pro | IDA | Interactive Disassembler (auto)
+- radare2 | r2 | radare (auto)
 
 ## Memory leak
 - hadolint (auto)

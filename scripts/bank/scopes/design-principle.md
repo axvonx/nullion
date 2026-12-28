@@ -30,7 +30,7 @@ A named principle that guides how software is designed, structured, secured or e
 
 ## Examples
 - off-by-one: DRY, KISS, YAGNI, SOLID
-- npe: Law of Demeter, Postel's law, Tell, don't ask
+- npe: Law of Demeter, Postel's law, Tell don't ask
 - leak: principle of least privilege, information hiding, command–query separation
 - race: Conway's law, Brooks's law, Tesler's law
 - heisenbug: Gall's law, complete mediation, mechanical sympathy

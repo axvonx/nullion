@@ -55,6 +55,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Amazon S3": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "Azure Blob Storage": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "Backblaze": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "CERNBox": [
   {
    "source": "model memory",
@@ -69,6 +90,13 @@
    "under": "named by claude-opus-5-6-r1; also called CTERA Drive",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "Carbonite": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "Cloud Mail.ru": [
@@ -113,6 +141,13 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CrashPlan": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "Cx": [
@@ -236,6 +271,13 @@
    "under": "Wikipedia page: Comparison of file synchronization software (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Google Cloud Storage": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "HeyTap Cloud": [
@@ -670,6 +712,13 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "iDrive": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "sciebo": [

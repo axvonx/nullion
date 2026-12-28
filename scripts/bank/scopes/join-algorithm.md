@@ -1,6 +1,6 @@
 # Scope: Name a join algorithm
 id: join-algorithm · by: claude (draft: the owner may veto any line)
-subtitle: How rows get matched, not join types like inner or left; a bare family like Hash won't do
+subtitle: How a database runs a join, not SQL join types
 
 A method a database, query engine, stream processor or research paper names for combining rows from two or more relations on a key or condition. It covers the classic families (nested-loop, hash, sort-merge), their named variants, the adaptive and streaming joins, and the worst-case-optimal multiway joins. Sources are database internals texts, DBMS and engine documentation, Spark, Pig and Hadoop docs, and the join papers themselves. A join type or SQL keyword is not an algorithm, and neither is a query plan node that only names a generic method.
 

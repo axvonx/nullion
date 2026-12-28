@@ -1,0 +1,708 @@
+{
+ "rows": {
+  "amd-microarchitecture": [
+   {
+    "guess": "Vermeer",
+    "hot": false,
+    "clause": "It is a well-known AMD chip codename and the Accepts line invites die codenames, but the scope excludes it as a product-line name built on shared dies.",
+    "votes": [
+     [
+      "subtitle",
+      "core and die codenames, not product lines",
+      "Vermeer is a product-line codename on shared Zen 3 dies; the line is principled but not inferable."
+     ],
+     [
+      "subtitle",
+      "core or die codenames, not product lines",
+      "The exclusion is principled, since Vermeer is a product-line name over shared Zen 3 dies, but a player can't infer it."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "architectural-pattern": [
+   {
+    "guess": "singleton",
+    "hot": false,
+    "clause": "A sensible reading (GoF patterns) includes it, but the scope excludes class-level design patterns.",
+    "votes": [
+     [
+      "subtitle",
+      "no class-level GoF patterns",
+      "The subtitle already names Singleton as excluded; the rule is right, so state it more generally."
+     ],
+     [
+      "subtitle",
+      "no GoF class-level patterns",
+      "Subtitle already names Singleton as excluded; player can infer, rule is clear."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "arm-core": [
+   {
+    "guess": "Apple M1",
+    "hot": true,
+    "clause": "Plausible to read 'ARM core' as an ARM-based chip, but the scope excludes SoCs. Players who guess a famous chip feel cheated.",
+    "votes": [
+     [
+      "alias",
+      "Firestorm",
+      "Apple M1 is a chip; its performance cores are Firestorm, so score that."
+     ],
+     [
+      "redirect",
+      "other",
+      "M1 is a chip containing both Firestorm and Icestorm cores, so it maps to several answers."
+     ],
+     [
+      "redirect",
+      "other",
+      "M1 is a chip with Firestorm and Icestorm cores; maps to several."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "redirect (other)"
+   }
+  ],
+  "bluetooth-profile": [
+   {
+    "guess": "GATT",
+    "hot": true,
+    "clause": "GATT is a protocol/layer, and the scope excludes it. Two readers typed it, and the 'GATT profiles' reading (GATT-based LE profiles) is sensible, so they may feel cheated.",
+    "votes": [
+     [
+      "alias",
+      "Generic Attribute Profile",
+      "GATT is the acronym of the existing answer Generic Attribute Profile; the subtitle should drop GATT."
+     ],
+     [
+      "widen",
+      "Generic Attribute Profile",
+      "Its full name says Profile, and the answer bank already lists it."
+     ],
+     [
+      "alias",
+      "Generic Attribute Profile",
+      "Acronym of the listed Generic Attribute Profile; subtitle should stop citing GATT."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "alias of Generic Attribute Profile"
+   }
+  ],
+  "calculator": [
+   {
+    "guess": "abacus",
+    "hot": false,
+    "clause": "Commonly seen as an early calculator, but explicitly excluded.",
+    "votes": [
+     [
+      "subtitle",
+      "no abacuses or counting boards",
+      "Prompt says physical calculator model; abacus is a device, not a model or line."
+     ],
+     [
+      "subtitle",
+      "no abacuses or counting boards",
+      "Prompt says physical calculator; abacus exclusion is reasonable but not inferable, so subtitle must state it."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "classic-ai-program": [
+   {
+    "guess": "Clippy",
+    "hot": false,
+    "clause": "Clippy is the Office Assistant (1997), a character and feature inside general-purpose software that a gamer reasonably counts as an early AI. The scope excludes AI features inside general-purpose software, so the player is turned away.",
+    "votes": [
+     [
+      "subtitle",
+      "not features inside general software",
+      "Clippy is an Office feature; the subtitle's 'assistant characters' doesn't clearly cover it."
+     ],
+     [
+      "subtitle",
+      "not features inside general-purpose software",
+      "Subtitle already excludes assistant characters; Clippy is an Office feature, so say so."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "collision-detection-algorithm": [
+   {
+    "guess": "raycasting",
+    "hot": false,
+    "clause": "Gamers reasonably use raycasting for hit detection in games, but ray queries are excluded by the scope.",
+    "votes": [
+     [
+      "redirect",
+      "other",
+      "Ray queries are a different problem; subtitle already excludes rays, and it matches no listed answer."
+     ],
+     [
+      "redirect",
+      "other",
+      "Ray queries are a different technique; subtitle already says 'not rays', maps to no answer."
+     ]
+    ],
+    "outcome": "redirect (other)"
+   }
+  ],
+  "computational-geometry-algorithm": [
+   {
+    "guess": "k-d tree",
+    "hot": false,
+    "clause": "A data structure, excluded by scope, but spatial indexing is a sensible reading of the prompt.",
+    "votes": [
+     [
+      "subtitle",
+      "data structures, not algorithms",
+      "Player sees 'algorithm' prompt; a structure isn't a method, line is right but unstated."
+     ],
+     [
+      "subtitle",
+      "data structures, not algorithms",
+      "Player may count a structure as a method; subtitle should state the line."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "computer-port": [
+   {
+    "guess": "PCIe",
+    "hot": false,
+    "clause": "An embedded engineer reading 'interface' broadly would try it. The scope excludes internal bus slots, although SATA, U.2 and ATX 24-pin are in the bank.",
+    "votes": [
+     [
+      "subtitle",
+      "internal slots excluded",
+      "Prompt says 'connector'; subtitle already names PCIe, but internal bus slots need stating."
+     ],
+     [
+      "subtitle",
+      "internal slots, not external ports",
+      "PCIe is a slot, not a plug; the subtitle already names it, but the internal-slot rule isn't inferable."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "cpu-side-channel-attack": [
+   {
+    "guess": "cache attack",
+    "hot": false,
+    "clause": "A sensible reading accepts it, since cache attacks are a core side-channel family. But it is a generic category, not a named attack, and the scope excludes generic phrases. The bank accepts 'timing attack' and 'power analysis', so the player will feel cheated.",
+    "votes": [
+     [
+      "redirect",
+      "family",
+      "Generic category covering many answers (Flush+Reload, Prime+Probe); subtitle already excludes general techniques."
+     ],
+     [
+      "redirect",
+      "family",
+      "Generic family covering many answers (Flush+Reload, Prime+Probe); subtitle already bars general techniques."
+     ]
+    ],
+    "outcome": "redirect (family)"
+   }
+  ],
+  "css-framework": [
+   {
+    "guess": "Material UI",
+    "hot": false,
+    "clause": "MUI is a React component library; a sensible player calls it a UI/CSS framework, but scope excludes JS component sets, so the player will feel cheated.",
+    "votes": [
+     [
+      "subtitle",
+      "JS component libraries, not stylesheets",
+      "Subtitle names only React; MUI is a JS component set, so state it plainly."
+     ],
+     [
+      "subtitle",
+      "stylesheets, not JS component libraries",
+      "Players may not know MUI is React; subtitle should say JS libraries."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "jQuery UI",
+    "hot": false,
+    "clause": "A JS widget library with a CSS theme; a sensible reading of 'CSS framework' could include it as a UI toolkit, but the scope excludes it.",
+    "votes": [
+     [
+      "subtitle",
+      "JS component libraries, not stylesheets",
+      "JS widget library with a theme; subtitle must exclude non-React JS sets too."
+     ],
+     [
+      "subtitle",
+      "stylesheets, not JS component libraries",
+      "Subtitle names only React libraries; jQuery UI is a JS widget set."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "documentation-generator": [
+   {
+    "guess": "GitBook",
+    "hot": false,
+    "clause": "Sensible under the docs-site reading, but the scope excludes hosts and sites like GitBook.",
+    "votes": [
+     [
+      "subtitle",
+      "hosted platforms excluded, builders only",
+      "GitBook is a hosting platform; the subtitle should say hosted docs platforms are out."
+     ],
+     [
+      "redirect",
+      "brand",
+      "Hosted docs platform, already excluded by the subtitle's 'hosting sites'; maps to no generator."
+     ],
+     [
+      "widen",
+      "GitBook",
+      "Legacy open-source GitBook CLI built docs from Markdown; mdBook was modeled on it."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "GitBook"
+   }
+  ],
+  "domain-specific-language": [
+   {
+    "guess": "YAML",
+    "hot": false,
+    "clause": "A wide-reading player sees YAML as a config language, but the scope excludes data and serialization formats that carry data rather than instructions.",
+    "votes": [
+     [
+      "subtitle",
+      "data formats, even for config, don't count",
+      "YAML carries data, not instructions; players read it as config language."
+     ],
+     [
+      "subtitle",
+      "data formats, not languages",
+      "Data serialization format, excluded by the line; subtitle already says it, just stress it."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "electronic-component": [
+   {
+    "guess": "GPU",
+    "hot": false,
+    "clause": "It is commonly called a computer component, but the scope excludes complex chips and PC hardware.",
+    "votes": [
+     [
+      "subtitle",
+      "no complex chips or PC hardware",
+      "Complex chip and PC hardware; prompt only hints at PC exclusion, subtitle should state chips excluded."
+     ],
+     [
+      "subtitle",
+      "not complex chips like CPUs",
+      "Prompt excludes PC hardware, but complex chips being out isn't obvious."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "motherboard",
+    "hot": false,
+    "clause": "The PC-parts reading includes it, but the scope excludes whole boards and PC hardware.",
+    "votes": [
+     [
+      "subtitle",
+      "no whole boards or modules",
+      "Prompt says not PC hardware, but whole boards rule needs stating."
+     ],
+     [
+      "subtitle",
+      "not whole boards or PC parts",
+      "The prompt says not PC hardware, but whole boards being out isn't inferable."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "fuzzer": [
+   {
+    "guess": "Burp Suite",
+    "hot": true,
+    "clause": "A sensible reading (web/security fuzzing tool) includes Burp Intruder, but the scope explicitly excludes vulnerability scanners and web proxies even with a fuzzing feature; players will feel cheated.",
+    "votes": [
+     [
+      "redirect",
+      "program",
+      "Proxy/scanner suite, not a fuzzer; subtitle already excludes it"
+     ],
+     [
+      "redirect",
+      "other",
+      "Web proxy/scanner, not a fuzzer; the subtitle already excludes it."
+     ]
+    ],
+    "outcome": "redirect (program)"
+   },
+   {
+    "guess": "OWASP ZAP",
+    "hot": false,
+    "clause": "ZAP is a web proxy/scanner with a fuzzer add-on; scope excludes it, though a security-minded player reasonably thinks of it as a fuzzing tool.",
+    "votes": [
+     [
+      "redirect",
+      "program",
+      "Proxy/scanner suite, not a fuzzer; subtitle already excludes it"
+     ],
+     [
+      "redirect",
+      "other",
+      "Web proxy/scanner, not a fuzzer; the subtitle already excludes it."
+     ]
+    ],
+    "outcome": "redirect (program)"
+   }
+  ],
+  "ide": [
+   {
+    "guess": "unity",
+    "hot": false,
+    "clause": "A hobbyist sensibly reads Unity as a place where people make games and write code; the scope excludes game engine editors, so the player feels cheated.",
+    "votes": [
+     [
+      "redirect",
+      "brand",
+      "Unity is an engine brand; its editor is excluded and the subtitle already says so."
+     ],
+     [
+      "redirect",
+      "brand",
+      "Subtitle already excludes game engine editors; Unity is an engine brand, not an IDE answer."
+     ]
+    ],
+    "outcome": "redirect (brand)"
+   }
+  ],
+  "instruction-set-architecture": [
+   {
+    "guess": "Apple Silicon",
+    "hot": false,
+    "clause": "The gamer reading sensibly takes this as a processor brand or family, and the prompt allows product or brand answers. Apple Silicon is a family of SoCs that implement AArch64, so the scope excludes it as a chip, even though AArch64 is in the bank.",
+    "votes": [
+     [
+      "redirect",
+      "family",
+      "Family of SoCs implementing AArch64; maps to no single answer in particular."
+     ],
+     [
+      "redirect",
+      "brand",
+      "Chip brand whose SoCs implement AArch64; subtitle already excludes chip brands."
+     ]
+    ],
+    "outcome": "redirect (family)"
+   }
+  ],
+  "macos-command": [
+   {
+    "guess": "dtrace",
+    "hot": false,
+    "clause": "It ships with macOS and isn't standard on Linux, so it passes the prompt's parenthetical, but the scope excludes it for its Solaris origin and use on other systems.",
+    "votes": [
+     [
+      "widen",
+      "dtrace",
+      "Ships with macOS and isn't standard on Linux, so it fits the prompt's parenthetical."
+     ],
+     [
+      "widen",
+      "dtrace",
+      "Ships with macOS, not standard on Linux; fair players would count it."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "dtrace"
+   }
+  ],
+  "microprocessor": [
+   {
+    "guess": "Snapdragon",
+    "hot": false,
+    "clause": "An SoC marketing name. Many players think of it as a mobile CPU, but the scope excludes it.",
+    "votes": [
+     [
+      "redirect",
+      "brand",
+      "Product line spanning many chips; Snapdragon X Elite already an answer, none in particular."
+     ],
+     [
+      "redirect",
+      "brand",
+      "Product line spanning many chips, like Ryzen; maps to no single answer."
+     ]
+    ],
+    "outcome": "redirect (brand)"
+   },
+   {
+    "guess": "Snapdragon 8 Gen 3",
+    "hot": false,
+    "clause": "An SoC product name, excluded by the scope.",
+    "votes": [
+     [
+      "widen",
+      "Snapdragon 8 Gen 3",
+      "Specific application-class SoC, like accepted Kirin, Exynos 2100, Dimensity 9000."
+     ],
+     [
+      "widen",
+      "Snapdragon 8 Gen 3",
+      "Specific application-class SoC, like Snapdragon X Elite, Apple A14, Exynos 2100 already in."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Snapdragon 8 Gen 3"
+   }
+  ],
+  "storage-engine": [
+   {
+    "guess": "Redis",
+    "hot": false,
+    "clause": "A web dev reading 'database/key-value store' sensibly includes it, but it is a whole server, which the scope excludes.",
+    "votes": [
+     [
+      "subtitle",
+      "whole servers don't count",
+      "Redis is a server; subtitle should say servers excluded"
+     ],
+     [
+      "subtitle",
+      "not the server",
+      "Whole server products excluded; subtitle already says not the server"
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "MongoDB",
+    "hot": false,
+    "clause": "A whole database server, which the scope excludes. Only its engine (WiredTiger) counts, and a developer would plausibly try the product name.",
+    "votes": [
+     [
+      "subtitle",
+      "whole servers don't count",
+      "MongoDB is a server; subtitle should say servers excluded"
+     ],
+     [
+      "subtitle",
+      "not the server",
+      "Subtitle already excludes servers; players should read it as product, not engine"
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "stream-cipher": [
+   {
+    "guess": "AES-CTR",
+    "hot": false,
+    "clause": "CTR turns a block cipher into a keystream, so a developer sensibly wonders if it counts, but the scope excludes block-cipher modes.",
+    "votes": [
+     [
+      "subtitle",
+      "modes like AES-CTR excluded",
+      "The subtitle already names AES-CTR as excluded, so the player can infer the rule."
+     ],
+     [
+      "subtitle",
+      "block-cipher modes excluded",
+      "The subtitle already names AES-CTR as excluded; the rule is right and visible."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "template-engine": [
+   {
+    "guess": "m4",
+    "hot": false,
+    "clause": "A macro processor is a sensible reading of 'template engine' for a systems player, but the scope excludes macro processors unless the project calls itself a template engine.",
+    "votes": [
+     [
+      "redirect",
+      "other",
+      "m4 is a macro processor, not a template engine; maps to no answer"
+     ],
+     [
+      "subtitle",
+      "not macro tools or preprocessors",
+      "Subtitle already says macro tools, but the player's m4 guess shows the rule needs clearer wording."
+     ],
+     [
+      "subtitle",
+      "not macro tools",
+      "Macro processor; the subtitle already excludes macro tools, so keep that wording."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "subtitle"
+   }
+  ],
+  "timekeeping-bug": [
+   {
+    "guess": "timezone bug",
+    "hot": false,
+    "clause": "Time zones are explicitly excluded, though many players read 'timekeeping bug' as covering them.",
+    "votes": [
+     [
+      "subtitle",
+      "not time zones or DST",
+      "Subtitle already says 'not time zones', so the exclusion is inferable; but the guess is a fair miss."
+     ],
+     [
+      "subtitle",
+      "not time zones",
+      "Subtitle already says 'not time zones, DST'; rule is inferable, but players still guess it, so keep explicit."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "web-framework": [
+   {
+    "guess": "Bootstrap",
+    "hot": false,
+    "clause": "It is widely called a front-end or CSS framework, so a sensible reading includes it. The Accepts line (web applications or HTTP services) and the harvest sources (TechEmpower, TodoMVC) leave out CSS kits, so the player feels cheated.",
+    "votes": [
+     [
+      "subtitle",
+      "not CSS kits",
+      "Subtitle already says CSS kits excluded; Bootstrap is a CSS/UI kit, so rule stays"
+     ],
+     [
+      "subtitle",
+      "not CSS kits",
+      "Subtitle already says no CSS kits; Bootstrap is a CSS/UI kit, so out-rule stays."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "windows-command": [
+   {
+    "guess": "regedit",
+    "hot": false,
+    "clause": "It is commonly typed at cmd or the Run box and is a sensible 'Windows command', but the scope excludes GUI programs.",
+    "votes": [
+     [
+      "widen",
+      "regedit",
+      "Typed at the prompt and has CLI switches; the bank already counts GUI-launched mstsc and cleanmgr."
+     ],
+     [
+      "widen",
+      "Registry Editor",
+      "mstsc and cleanmgr are GUI tools already accepted; regedit is typed at cmd and has CLI switches."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "regedit"
+   }
+  ]
+ },
+ "subtitles": {
+  "amd-microarchitecture": [
+   "",
+   "Core designs like Zen or Bulldozer, not product lines like Ryzen or EPYC"
+  ],
+  "architectural-pattern": [
+   "System-level styles, not class-level patterns like Singleton",
+   "System-level styles, not class-level patterns like Singleton or other GoF patterns"
+  ],
+  "arm-core": [
+   "",
+   "Core names only, like Cortex-A78; chips built on ARM like Apple M1 don't count"
+  ],
+  "calculator": [
+   "",
+   "Physical devices only; no abacuses or counting boards"
+  ],
+  "classic-ai-program": [
+   "Named systems and toolkits, not techniques or assistant characters",
+   "Named systems and toolkits, not techniques, assistant characters or app features"
+  ],
+  "collision-detection-algorithm": [
+   "",
+   "Name a specific algorithm, not a technique; raycasting and similar names don't count"
+  ],
+  "computational-geometry-algorithm": [
+   "",
+   "Algorithms only, not data structures (e.g. Graham scan, not a k-d tree)"
+  ],
+  "computer-port": [
+   "Physical plugs only; not Ethernet, PCIe or wireless",
+   "Physical external plugs only; not Ethernet, PCIe, internal slots or wireless"
+  ],
+  "cpu-side-channel-attack": [
+   "A specific named attack, not a general technique or a fix",
+   "A specific named attack, not a family like cache attack, a general technique or a fix"
+  ],
+  "css-framework": [
+   "Stylesheet kits, not React component libraries or build tools",
+   "Stylesheet kits, not React or other JS component libraries, or build tools"
+  ],
+  "domain-specific-language": [
+   "",
+   "Data and config formats don't count"
+  ],
+  "electronic-component": [
+   "",
+   "Single parts only, like a capacitor; no chips, PC hardware, or whole boards"
+  ],
+  "fuzzer": [
+   "",
+   "(none) Tools only, not programs: Burp Suite and OWASP ZAP don't count"
+  ],
+  "ide": [
+   "Not plain text editors or game engine editors",
+   "Not plain text editors or game engine editors; brand names like Unity don't count"
+  ],
+  "instruction-set-architecture": [
+   "",
+   "Family names such as Apple Silicon don't count, only the architecture itself"
+  ],
+  "microprocessor": [
+   "A chip or design, not a brand like Ryzen or Core i7",
+   "A chip or design, not a brand like Ryzen, Core i7 or Snapdragon"
+  ],
+  "storage-engine": [
+   "Engine under a database, not the server, a file system or a B-tree",
+   "Engine under a database, not a whole server like MySQL, a file system or a B-tree"
+  ],
+  "stream-cipher": [
+   "A named keystream cipher, not a block cipher or mode like AES-CTR",
+   "A named keystream cipher, not a block cipher or mode like AES-CTR or CTR/GCM"
+  ],
+  "template-engine": [
+   "Text-templating libraries, not CMSs, site builders or macro tools",
+   "Text-templating libraries, not CMSs, site builders, macro tools or macro processors"
+  ],
+  "timekeeping-bug": [
+   "Date, leap or rollover bugs, not time zones, DST or clock drift",
+   "Date, leap or rollover bugs only, not time zone, DST or clock drift bugs"
+  ],
+  "web-framework": [
+   "Frameworks for building web apps, not CSS kits or CMSs",
+   "Frameworks for building web apps, not CSS kits (Bootstrap) or CMSs"
+  ]
+ }
+}

@@ -4649,6 +4649,13 @@
    "when": "2026-12-07"
   }
  ],
+ "rsync": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "rtc": [
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",

@@ -30,7 +30,7 @@ A Markov chain Monte Carlo method that draws samples from a target distribution,
 
 ## Examples
 - off-by-one: Metropolis, Gibbs sampling, Metropolis-Hastings, Swendsen-Wang, Hamiltonian Monte Carlo
-- npe: NUTS, slice sampling, parallel tempering, emcee's stretch move, elliptical slice sampling
+- npe: NUTS, slice sampling, parallel tempering, elliptical slice sampling
 - leak: random-walk Metropolis, MALA, DRAM, adaptive Metropolis, differential evolution MCMC
 - race: replica exchange, particle Gibbs, PMMH, SGLD, Wolff cluster algorithm
 - heisenbug: Wang-Landau, worm algorithm, multicanonical sampling, tempered transitions, reversible-jump MCMC

@@ -49,6 +49,7 @@ A guess is tried in this order. Ambiguity is always rejected, never guessed. The
    whole lead drops, fewer words win ("3.1" is Windows 3.1, not NT 3.1), and two entries in one round is a reject. A
    short form counts at any length with a digit, else at two letters or more, never a common two-letter word. Lead
    short forms are never typo bases.
+   The other way round, a guess may add the lead words to an exact name (`CONFIG_BPF`, `java.lang.Error`).
 5. **Known-name refusal:** a guess that is itself a known name is rejected, never corrected (StreamOS is not SteamOS).
    Known names are every bank name and alias (drafts, Inboxes, `design/inbox-rejected`) and the Wikipedia computing
    titles (`design/coverage/universe.tsv`). `npm run bank:near` writes the ones each category would otherwise correct

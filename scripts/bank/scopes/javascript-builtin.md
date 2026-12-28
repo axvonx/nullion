@@ -35,5 +35,5 @@ A built-in object, function, method or value that the ECMAScript specification (
 - off-by-one: Array, Object, String, Math, JSON
 - npe: undefined, parseInt, Promise, Map, push, Date
 - leak: WeakRef, Proxy, Reflect, Array.prototype.flat, toString, FinalizationRegistry
-- race: Atomics, SharedArrayBuffer, Atomics.waitAsync, Promise.allSettled, queueMicrotask-free async iterators, globalThis
+- race: Atomics, SharedArrayBuffer, Atomics.waitAsync, Promise.allSettled, globalThis
 - heisenbug: escape, getYear, substr, AggregateError, Intl.Segmenter, copyWithin

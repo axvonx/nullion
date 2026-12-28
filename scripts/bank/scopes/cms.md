@@ -41,7 +41,7 @@ A content management system or website builder: software for creating, editing a
 ## Examples
 - off-by-one: WordPress, Wix, Drupal, Joomla, Squarespace
 - npe: Shopify, Ghost, Webflow
-- leak: Strapi, Contentful, Magento, Discourse, Gatsby, Confluence
+- leak: Strapi, Contentful, Magento, Discourse, Gatsby
 - race: Wagtail, Sitecore, Craft CMS, Sanity
 - heisenbug: Habari, Dotclear, Hippo, Concrete CMS
 

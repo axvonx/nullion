@@ -331,6 +331,13 @@
    "when": "2026-12-24"
   }
  ],
+ "Controller": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "CookieContainer": [
   {
    "source": "github:dotnet/runtime src/libraries/System.Net.Primitives/ref/System.Net.Primitives.cs",
@@ -405,6 +412,13 @@
    "under": "named by claude-opus-5-6-r1; also called System.Data.Common.DbConnection",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "DbContext": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "Debug": [
@@ -599,6 +613,13 @@
    "under": "named by claude-opus-5-6-r1; also called System.IO.FileSystemWatcher",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "Form": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "FrozenDictionary": [
@@ -1515,6 +1536,13 @@
    "under": "named by claude-opus-5-6-r1; also called System.Numerics.Vector3",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "WebApplication": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "WebClient": [

@@ -32,4 +32,4 @@ A named measure that scores how alike two strings are, as a distance or a simila
 - npe: Damerau-Levenshtein, Needleman-Wunsch, Smith-Waterman, Sorensen-Dice coefficient, Monge-Elkan
 - leak: Tversky index, q-gram distance, overlap coefficient, Ratcliff/Obershelp, Editex
 - race: soft TF-IDF, Sift4, bag distance, Ochiai coefficient, Gotoh
-- heisenbug: Strike a Match, normalized compression distance, Ukkonen-cutoff-free... *(see below)*
+- heisenbug: Strike a Match, normalized compression distance

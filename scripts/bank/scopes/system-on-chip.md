@@ -109,7 +109,7 @@ A named integrated circuit design or product line that puts a processor and most
 - 2026-12-14 · the Out line on microprocessor tests the property, not the label (GitHub #9; was: "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).") · by: align (Sonnet, from the hybrids' rulings) · owner may veto
 
 ## Examples
-- off-by-one: Snapdragon, Apple M1, Exynos, Raspberry Pi's BCM2835, ESP32
+- off-by-one: Snapdragon, Apple M1, Exynos, ESP32
 - npe: Tegra, Kirin, OMAP, Zynq-7000, Allwinner A64, RK3399
 - leak: RP2040, Graviton, Apple A14, Rockchip RK3588, Ampere Altra, Cell Broadband Engine
 - race: Rocket Chip, PULPino, OpenTitan, Microchip PolarFire SoC, Marvell Octeon, Mobileye EyeQ5

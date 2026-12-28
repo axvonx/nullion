@@ -69,7 +69,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - SA-IS | Nong-Zhang-Chan (auto)
 - two-way string-matching | Two-way string-matching algorithm | Two-Way algorithm | Crochemore-Perrin | Crochemore-Perrin string-matching algorithm (auto)
 - Bitap | Bitap algorithm | Baeza-Yates-Gonnet (auto)
-- Burrows-Wheeler search | BWT search (auto)
+- Burrows-Wheeler search | BWT search | Burrows-Wheeler (auto)
 - Quick Search | Sunday algorithm | Quick Search algorithm (auto)
 - Zhu-Takaoka | Zhu–Takaoka string matching algorithm | Zhu-Takaoka string matching algorithm (auto)
 - Apostolico–Crochemore algorithm (auto)

@@ -195,6 +195,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Succinct data structure | Succint data structure (auto)
 - persistent data structure | persistant data structure (auto)
 - Memtable | memory table (auto)
+- lock-free queue (auto)
 
 ## Heisenbug
 - skew heap

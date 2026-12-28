@@ -1,6 +1,6 @@
 # Name a programming language
 id: programming-language · domain: languages-tools · status: approved
-> Any programming language, current or historical.
+> Any programming language, current or historical, hardware description languages included.
 
 ## Off-by-one
 - Python | Jython | CLPython | CircuitPython
@@ -109,6 +109,8 @@ id: programming-language · domain: languages-tools · status: approved
 - Raku | Perl 6 (auto)
 - V | vlang (auto)
 - *Lisp (auto)
+- Verilog (auto)
+- VHDL (auto)
 
 ## Memory leak
 - Erlang

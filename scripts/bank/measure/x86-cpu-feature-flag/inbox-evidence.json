@@ -1410,6 +1410,13 @@
    "when": "2026-12-21"
   }
  ],
+ "amx_tile": [
+  {
+   "source": "scope",
+   "via": "an example in the category's own rule that the game rejected",
+   "when": "2026-12-27"
+  }
+ ],
  "aperfmperf": [
   {
    "source": "github:torvalds/linux arch/x86/include/asm/cpufeatures.h",

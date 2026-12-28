@@ -1,0 +1,18 @@
+{
+ "id": "computer-port",
+ "prompt": "Name a computer port or connector",
+ "subtitle": "Physical plugs only; not Ethernet, PCIe or wireless",
+ "rows": [
+  {
+   "guess": "PCIe",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "An embedded engineer reading 'interface' broadly would try it. The scope excludes internal bus slots, although SATA, U.2 and ATX 24-pin are in the bank.",
+   "cost": 0,
+   "sibling": "bus-standard",
+   "shared": 41
+  }
+ ]
+}

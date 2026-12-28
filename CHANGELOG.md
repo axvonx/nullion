@@ -8,6 +8,7 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Answers: a kernel option typed with CONFIG_ in front, or a Java class with its package (java.lang.String), counts as that answer. (minor)
 - Answers: a guess under 7 letters is no longer corrected into a Race condition or deeper; the game says "Check your spelling" instead, so random short typing can't land on a rare answer. (minor)
 
 ## 0.43.0-alpha — 2026-12-27

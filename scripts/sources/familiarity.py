@@ -18,6 +18,7 @@ import concurrent.futures as cf
 import json
 import os
 import pathlib
+import re
 import sys
 import time
 import urllib.error
@@ -48,7 +49,8 @@ def tier_of(score: float) -> str:
 
 
 def label(a: dict) -> str:
-    al = [x for x in a["aliases"] if x.lower() != a["name"].lower()][:3]
+    # Names a player would type: not a pasted glyph, nor a chat shortcode (:joy:).
+    al = [x for x in a["aliases"] if x.lower() != a["name"].lower() and re.search(r"[^\W_]", x) and not re.fullmatch(r":\S+:", x)][:3]
     return f"'{a['name']}'" + (f" (also called {', '.join(al)})" if al else "")
 
 

@@ -1,17 +1,16 @@
 # Owner review queue
 
-Updated 2026-12-26 (0.39.1-alpha). Things only the owner can decide, most important first. Read and decide the sheets
+Updated 2026-12-28 (0.43.0-alpha). Things only the owner can decide, most important first. Read and decide the sheets
 in `npm run review` (http://127.0.0.1:4871: ticks, holds, objections and notes go straight into the sheet), or edit
 them by hand. Tick or delete items as they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
 
-## Answers the game should take (2026-12-27)
+## Answers the game should take (2026-12-28)
 
-- **`REVIEW-scope.md`:** 30 places where a category's own rule rejects answers players would fairly expect (WhatsApp, Amazon S3, "pathfinding"). 24 need you.
-- **`REVIEW-emoji-words.md`:** the everyday words for emoji ("sad", "gift") and the emoji each counts as, for your veto. One group is held until the emoji tiers are rescored.
-- **Stress-testing category rules:** what to build so these are caught before players meet them: `docs/research/boundary-stress-test.md`.
-- **Short typos and rare answers:** measured, not built. Refusing to correct guesses under 7 letters into a Race condition or deeper would turn away about 1 in 50 typos that are corrected rightly today.
+- **`REVIEW-boundaries.md`:** 8 decisions from the first run of the check that compares sibling categories (YAML, GATT, regedit). Nothing changed yet.
+- **"Check your spelling":** the words shown when a short guess is one typo away from a rare answer (`writing/console.md`). Claude's draft.
+- **Five plain emoji words still pay 8 frames:** doctor, boat, truck, mailbox, scooter. Unicode counts those emoji as used less than most.
 
 ## The cutaway, your way back up the stack (prototype, 2026-12-27)
 

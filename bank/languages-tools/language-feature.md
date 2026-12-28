@@ -71,6 +71,7 @@ id: language-feature · domain: languages-tools · status: approved
 - Type safety | Typing/Safe (auto)
 - Conditional | conditional statement (auto)
 - Strong typing | Typing/Strong (auto)
+- foreach loop | foreach | range-based for (auto)
 
 ## Null pointer exception
 - list comprehension | list comprehensions | ZF expression (auto)
@@ -151,7 +152,7 @@ id: language-feature · domain: languages-tools · status: approved
 - typedef (auto)
 - typeof (auto)
 - Virtual function (auto)
-- Algebraic data types (auto)
+- Algebraic data types | sum types (auto)
 - Borrow checker | borrowck (auto)
 - Currying (auto)
 - Optional chaining | Safe navigation operator | Null-conditional operator (auto)
@@ -291,7 +292,7 @@ id: language-feature · domain: languages-tools · status: approved
 - constexpr (auto)
 - Extension method (auto)
 - Function object (auto)
-- Futures and promises | Promise | promises (auto)
+- Futures and promises | Promise | promises | futures (auto)
 - Guard (auto)
 - Inline assembly | Inline assembler (auto)
 - JSX (auto)
@@ -315,12 +316,14 @@ id: language-feature · domain: languages-tools · status: approved
 - Type qualifier (auto)
 - volatile (auto)
 - Multidimensional arrays | Arrays Multidimensional Arrays (auto)
+- weak references | weak reference | weak pointers (auto)
+- ownership types | ownership (auto)
 
 ## Memory leak
 - static polymorphism | compile-time polymorphism (auto)
 - delimited continuations | composable continuations | Delimited continuation | composable continuation (auto)
 - multiple dispatch | multimethod (auto)
-- algebraic effects (auto)
+- algebraic effects | effect handlers (auto)
 - Autoload | Autoloading (auto)
 - Continuations | Continuation (auto)
 - Forward declaration (auto)
@@ -348,7 +351,7 @@ id: language-feature · domain: languages-tools · status: approved
 - Thunk (auto)
 - Call by name (auto)
 - Variable variables (auto)
-- Actor model (auto)
+- Actor model | actors (auto)
 - Broadcasting (auto)
 - green thread (auto)
 - Aggregate initialization (auto)
@@ -421,6 +424,8 @@ id: language-feature · domain: languages-tools · status: approved
 - Void safety | null safety (auto)
 - XML literals (auto)
 - Select | select statement (auto)
+- unowned references | unowned (auto)
+- region types | region-based memory management (auto)
 
 ## Race condition
 - derive macro | custom derive (auto)
@@ -673,6 +678,7 @@ id: language-feature · domain: languages-tools · status: approved
 - PL/I preprocessor (auto)
 - Predication | Predicated execution (auto)
 - Error set type (auto)
+- dynamic scope | dynamic scoping (auto)
 
 ## Bit Flip
 - macro hygiene

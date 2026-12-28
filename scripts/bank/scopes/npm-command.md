@@ -20,9 +20,9 @@ A subcommand of the npm command-line tool, current or removed, such as install, 
 - The "npm " prefix, and a subcommand typed with flags or arguments (npm install -g, npm run build, npm config set), normalised to the bare subcommand.
 - exec, because it is a built-in npm subcommand even though it is similar to npx.
 - Joke or removed commands such as xmas, and unpublish, which is still a real command.
+- npx: it ships with npm and is in npm's own command docs. (owner, 2026-12-27)
 
 ## Out
-- npx: a separate binary shipped with npm, not an npm subcommand. The Accepts line excludes it, so judges must not accept it. Its npm equivalent is exec.
 - Other tools' commands (yarn add, pnpm install, bun install), even where the word matches an npm subcommand. Without the npm context, only the bare word can be judged.
 - Script names that a package defines in package.json (build, lint, dev, serve). The command is run, not the script.
 - Lifecycle hooks: prestart, postinstall, prepublish, prepare, preinstall.

@@ -378,5 +378,17 @@
  "PA-RISC memory model": {
   "score": 0.54,
   "confidence": 0.74
+ },
+ "eventual consistency": {
+  "score": 3.83,
+  "confidence": 0.63
+ },
+ "strong consistency": {
+  "score": 3.54,
+  "confidence": 0.48
+ },
+ "read your writes": {
+  "score": 2.8,
+  "confidence": 0.66
  }
 }

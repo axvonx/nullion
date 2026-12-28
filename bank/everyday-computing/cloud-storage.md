@@ -1,12 +1,13 @@
 # Name a cloud storage or file sync service
 id: cloud-storage · domain: everyday-computing · status: approved
-> A cloud storage or file sync service or tool (Dropbox, Google Drive, OneDrive, iCloud, Mega, Syncthing, Nextcloud), hosted or self-hosted, current or defunct, but not one-click file lockers like Megaupload or RapidShare, or peer-to-peer file-sharing networks.
+> A cloud storage or file sync service or tool (Dropbox, Google Drive, OneDrive, iCloud, Mega, Syncthing, Nextcloud), object storage (Amazon S3) and cloud backup (Backblaze) included, hosted or self-hosted, current or defunct, but not one-click file lockers like Megaupload or RapidShare, or peer-to-peer file-sharing networks.
 
 ## Off-by-one
 - Google Drive | GDrive | google docs storage (auto)
 - OneDrive | Microsoft OneDrive | SkyDrive | onedrive for business (auto)
 - iCloud | Apple iCloud | icloud drive (auto)
 - Dropbox (auto)
+- Amazon S3 | S3 | AWS S3 | Simple Storage Service (auto)
 
 ## Null pointer exception
 - Mega | Mega (service) | mega.nz | megasync (auto)
@@ -26,6 +27,12 @@ id: cloud-storage · domain: everyday-computing · status: approved
 - MediaFire (auto)
 - Cloudreve (auto)
 - Ente Photos | Ente (auto)
+- Backblaze | Backblaze B2 (auto)
+- Google Cloud Storage | GCS (auto)
+- Carbonite (auto)
+- iDrive (auto)
+- Azure Blob Storage | Azure Blob (auto)
+- CrashPlan (auto)
 
 ## Memory leak
 - Resilio Sync | BitTorrent Sync | btsync | resilio (auto)

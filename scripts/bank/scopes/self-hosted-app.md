@@ -20,9 +20,10 @@ An end-user application that a person or small team installs and runs on their o
 - Bitwarden (and Vaultwarden), GitLab, Mastodon and WordPress, as self-hostable apps. This holds even though they overlap git-hosting-service and cms.
 - An app by its project name (Home Assistant, Pi-hole, Nextcloud).
 - Apps that are usually run in Docker, since how the app is deployed does not matter.
+- Server software run through its own web page: Proxmox, Jenkins. (owner, 2026-12-27)
 
 ## Out
-- Infrastructure and platform components: Docker, nginx, PostgreSQL, Proxmox. They are not end-user apps, and nginx is a general server daemon. CI runners are also out.
+- Infrastructure and platform components: Docker, nginx, PostgreSQL. They are not end-user apps, and nginx is a general server daemon.
 - Operating systems and hypervisors: Ubuntu Server, TrueNAS, unRAID.
 - Hosted-only SaaS with no self-host option: Dropbox, Notion, Slack, Netflix.
 - Dedicated game servers such as a Minecraft server, unless they are explicitly added as a separate reading.

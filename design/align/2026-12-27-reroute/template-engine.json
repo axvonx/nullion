@@ -1,0 +1,18 @@
+{
+ "id": "template-engine",
+ "prompt": "Name a template engine",
+ "subtitle": "Text-templating libraries, not CMSs, site builders or macro tools",
+ "rows": [
+  {
+   "guess": "m4",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "A macro processor is a sensible reading of 'template engine' for a systems player, but the scope excludes macro processors unless the project calls itself a template engine.",
+   "cost": 0,
+   "sibling": "file-extension",
+   "shared": 27
+  }
+ ]
+}

@@ -1750,5 +1750,21 @@
  "SerialPort": {
   "score": 2.01,
   "confidence": 0.65
+ },
+ "DbContext": {
+  "score": 3.22,
+  "confidence": 0.57
+ },
+ "Form": {
+  "score": 3.65,
+  "confidence": 0.24
+ },
+ "Controller": {
+  "score": 3.45,
+  "confidence": 0.15
+ },
+ "WebApplication": {
+  "score": 2.1,
+  "confidence": 0.44
  }
 }

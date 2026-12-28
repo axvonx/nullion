@@ -286,6 +286,7 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - TSC_KNOWN_FREQ (auto)
 - VIRT_SSBD (auto)
 - VNMI | Virtual NMI (auto)
+- amx_tile (auto)
 
 ## Bit Flip
 - MPX | Intel MPX | Memory Protection Extensions

@@ -19,6 +19,7 @@ A named wireless communication standard, protocol or technology that carries dat
 - IEEE designations (802.11, 802.15.4) as aliases of the Wi-Fi and Zigbee-family answers.
 - Spelling variants (WiFi, Wi Fi, Wi-Fi; Bluetooth LE, BLE).
 - Fixed-wireless standards such as WiMAX.
+- GPS: a wireless technology that is not cellular. (owner, 2026-12-27)
 
 ## Out
 - Cellular, including 3GPP IoT (NB-IoT, LTE-M), 2G through 5G, LTE, GSM, CDMA.
@@ -27,7 +28,7 @@ A named wireless communication standard, protocol or technology that carries dat
 - Sub-variants and generations as separate answers (802.11ac, 802.11n, Wi-Fi 6, Bluetooth 5.0); they fold into Wi-Fi or Bluetooth.
 - Frequency bands and spectrum (2.4 GHz, 5 GHz, ISM, sub-GHz).
 - Generic media and broadcast: radio, TV, AM/FM, DAB, ATSC.
-- Satellite, GPS and satellite services (Starlink, Iridium).
+- Satellite services sold to customers (Starlink, Iridium).
 - Hardware, chips and products (ESP32, Wi-Fi router, antenna).
 - Software APIs, drivers, profiles and config (BlueZ, wpa_supplicant, A2DP, SSID).
 

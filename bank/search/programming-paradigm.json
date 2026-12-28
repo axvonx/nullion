@@ -31,7 +31,6 @@
  "Object-based programming": "object-based programming paradigm",
  "Service-oriented programming": "service-oriented programming paradigm",
  "Message passing": "message passing concurrency programming",
- "literate programming": "literate programming paradigm",
  "constraint programming": "constraint programming paradigm",
  "stream processing": "stream processing programming model",
  "lambda calculus": "lambda calculus",
@@ -49,6 +48,7 @@
  "Structured concurrency": "structured concurrency programming",
  "nondeterministic programming": "nondeterministic programming paradigm",
  "quantum programming": "quantum programming paradigm",
+ "literate programming": "literate programming paradigm",
  "communicating sequential processes": "communicating sequential processes CSP",
  "inductive logic programming": "inductive logic programming",
  "generative programming": "generative programming paradigm",
@@ -70,7 +70,7 @@
  "SKI combinator calculus": "SKI combinator calculus",
  "Interaction nets": "interaction nets computation model",
  "stack-oriented programming": "stack-oriented programming concatenative paradigm",
- "Tuple spaces": "Tuple spaces Linda coordination model",
+ "transactional programming": "transactional programming paradigm",
  "concurrent constraint logic programming": "concurrent constraint logic programming",
  "probabilistic logic programming": "probabilistic logic programming",
  "macroprogramming": "macroprogramming paradigm",
@@ -155,5 +155,7 @@
  "Programming by example": "programming by example",
  "Signal programming": "Signal synchronous dataflow programming language",
  "Context-oriented programming": "context-oriented programming paradigm",
+ "Tuple spaces": "Tuple spaces Linda coordination model",
+ "homoiconic": "homoiconic programming language code as data",
  "choreographic programming": "choreographic programming paradigm"
 }

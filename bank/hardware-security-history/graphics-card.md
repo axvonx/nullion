@@ -59,7 +59,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - Radeon RX 5700 (auto)
 - Radeon RX 590 | RX 590 (auto)
 - Radeon RX 5700 XT | RX 5700 XT | Radeon RX 5700 XT 50th Anniversary Edition (auto)
-- V100 | Nvidia V100 (auto)
+- V100 | Nvidia V100 | Tesla V100 (auto)
 - Tesla P100 | P100 | Nvidia P100 (auto)
 - AMD Radeon RX 6000 series | AMD Radeon RX 6000 series § Mobile (auto)
 - AMD Radeon RX 7000 series | AMD Radeon RX 7000 series § Mobile (auto)

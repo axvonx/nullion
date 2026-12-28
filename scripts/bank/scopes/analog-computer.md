@@ -18,14 +18,13 @@ A specific, named analog computer or mechanical calculating device or aid from a
 - Babbage's Difference Engine and Analytical Engine, and the Leibniz Stepped Reckoner / Leibniz wheel, as mechanical calculating machines.
 - Spelling variants and aliases: differential analyzer/analyser, Stepped Reckoner, Pascal's calculator for Pascaline.
 - Mechanical or hydraulic analog machines such as the Norden bombsight and MONIAC.
-- Electronic analog computers, only those listed explicitly (Heathkit EC-1, EAI PACE).
+- Electronic analog computers (Heathkit EC-1, EAI PACE), and the op amp computer as their usual kind.
 
 ## Out
 - Electromechanical or relay machines such as the Harvard Mark I and Z1.
 - Cipher machines such as Enigma.
 - Generic device categories: mechanical calculator, cash register, odometer, adding machine. Only specific named machines count.
 - Electronic digital computers (ENIAC, Colossus) and electronic calculators (pocket calculators, the Cal-Tech).
-- Electronic analog computers not listed explicitly.
 - Software emulators, simulators and programming tools for these devices.
 
 ## Examples

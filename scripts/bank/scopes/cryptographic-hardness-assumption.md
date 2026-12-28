@@ -36,10 +36,10 @@ A named computational or decisional problem, taken to be hard, that a cryptograp
 
 ## Examples
 - off-by-one: factoring, discrete logarithm, RSA problem, Diffie-Hellman problem, ECDLP
-- npe: decisional Diffie-Hellman (DDH), Learning With Errors (LWE), Short Integer Solution (SIS), syndrome decoding, Learning Parity with Noise (LPN)
-- leak: Strong RSA, q-SDH, decisional linear (DLIN), Ring-LWE, MQ problem
-- race: shortest vector problem (SVP), gap Diffie-Hellman, co-CDH, subset sum, NTRU
-- heisenbug: supersingular isogeny problem (SIDH), CSIDH group action problem, knowledge of exponent, one-more RSA inversion, decisional composite residuosity (DCR)
+- npe: decisional Diffie-Hellman, Learning With Errors, Short Integer Solution (SIS), syndrome decoding, Learning Parity with Noise
+- leak: Strong RSA, q-SDH, decisional linear, Ring-LWE, MQ problem
+- race: shortest vector problem, gap Diffie-Hellman, co-CDH, subset sum, NTRU
+- heisenbug: supersingular isogeny problem, CSIDH group action problem, knowledge of exponent, one-more RSA inversion, decisional composite residuosity
 
 ## Levels
 - lattice problems: family → redirect (not built yet; no guess spent)

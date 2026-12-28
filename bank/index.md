@@ -21,16 +21,16 @@
 | computational-model | Name a computational model | data-graphics-algorithms | approved | 313 | 311 | 1 |
 | concurrency-control-protocol | Name a concurrency control protocol | data-graphics-algorithms | approved | 105 | 104 | 0 |
 | conflict-free-replicated-data-type | Name a conflict-free replicated data type | data-graphics-algorithms | approved | 73 | 72 | 7 |
-| consensus-protocol | Name a consensus protocol | data-graphics-algorithms | approved | 147 | 146 | 0 |
+| consensus-protocol | Name a consensus protocol | data-graphics-algorithms | approved | 149 | 148 | 0 |
 | cryptographic-hardness-assumption | Name a cryptographic hardness assumption | data-graphics-algorithms | approved | 149 | 148 | 5 |
 | cs-theorem | Name a theorem from computer science | data-graphics-algorithms | retired | 58 | 56 | 52 |
-| data-structure | Name a data structure | data-graphics-algorithms | approved | 559 | 385 | 6 |
+| data-structure | Name a data structure | data-graphics-algorithms | approved | 560 | 386 | 6 |
 | database | Name a database | data-graphics-algorithms | approved | 964 | 962 | 1 |
 | distributed-hash-table | Name a distributed hash table | data-graphics-algorithms | approved | 100 | 99 | 0 |
 | dynamic-programming-problem | Name a dynamic programming problem | data-graphics-algorithms | approved | 152 | 151 | 0 |
 | fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | approved | 99 | 98 | 1 |
 | fractal | Name a fractal | data-graphics-algorithms | draft | 87 | 85 | 1 |
-| game-ai-technique | Name a game AI technique | data-graphics-algorithms | approved | 203 | 201 | 5 |
+| game-ai-technique | Name a game AI technique | data-graphics-algorithms | approved | 204 | 202 | 5 |
 | game-engine | Name a game engine | data-graphics-algorithms | approved | 369 | 368 | 4 |
 | game-of-life-pattern | Name a Game of Life pattern | data-graphics-algorithms | draft | 65 | 64 | 117 |
 | gradient-based-optimizer | Name a gradient-based optimizer | data-graphics-algorithms | approved | 184 | 182 | 3 |
@@ -53,11 +53,11 @@
 | numerical-quadrature-rule | Name a numerical quadrature rule | data-graphics-algorithms | approved | 103 | 102 | 1 |
 | numerical-root-finding-method | Name a numerical root-finding method | data-graphics-algorithms | approved | 98 | 97 | 4 |
 | ode-solver | Name an ODE solver | data-graphics-algorithms | approved | 425 | 424 | 15 |
-| parsing-algorithm | Name a parsing algorithm | data-graphics-algorithms | approved | 85 | 83 | 1 |
+| parsing-algorithm | Name a parsing algorithm | data-graphics-algorithms | approved | 85 | 83 | 0 |
 | physics-engine | Name a physics engine | data-graphics-algorithms | approved | 110 | 109 | 0 |
 | probability-distribution | Name a probability distribution | data-graphics-algorithms | draft | 256 | 255 | 1 |
 | procedural-noise-function | Name a procedural noise function | data-graphics-algorithms | approved | 51 | 50 | 12 |
-| proof-system | Name a proof system | data-graphics-algorithms | approved | 93 | 92 | 0 |
+| proof-system | Name a proof system | data-graphics-algorithms | approved | 94 | 93 | 0 |
 | pseudorandom-number-generator | Name a pseudorandom number generator | data-graphics-algorithms | approved | 273 | 271 | 91 |
 | quantum-algorithm | Name a quantum algorithm | data-graphics-algorithms | approved | 144 | 142 | 1 |
 | query-optimization-technique | Name a query optimization technique | data-graphics-algorithms | retired | 0 | 0 | 7 |
@@ -74,7 +74,7 @@
 | video-codec | Name a video codec | data-graphics-algorithms | approved | 331 | 330 | 5 |
 | android-version | Name an Android version | everyday-computing | approved | 24 | 23 | 0 |
 | antivirus | Name an antivirus program | everyday-computing | approved | 130 | 129 | 1 |
-| app-store | Name an app store or game store | everyday-computing | approved | 139 | 137 | 0 |
+| app-store | Name an app store or game store | everyday-computing | approved | 141 | 139 | 0 |
 | apple-product | Name an Apple product that isn't a Mac | everyday-computing | approved | 224 | 223 | 1 |
 | arcade-game | Name an arcade video game | everyday-computing | draft | 366 | 364 | 1 |
 | archive-file-format | Name an archive file format | everyday-computing | draft | 70 | 69 | 2 |
@@ -85,7 +85,7 @@
 | character-encoding | Name a character encoding | everyday-computing | approved | 610 | 609 | 29 |
 | chatbot | Name a chatbot or AI assistant | everyday-computing | approved | 199 | 196 | 0 |
 | cheat-code | Name a video game cheat code | everyday-computing | draft | 60 | 59 | 11 |
-| cloud-storage | Name a cloud storage or file sync service | everyday-computing | approved | 132 | 131 | 0 |
+| cloud-storage | Name a cloud storage or file sync service | everyday-computing | approved | 139 | 138 | 0 |
 | collaboration-tool | Name a team collaboration app (e.g. team chat, a task board, project tracker or shared workspace) | everyday-computing | draft | 258 | 257 | 0 |
 | common-password | Name a common password | everyday-computing | draft | 9366 | 9364 | 5 |
 | computer-component | Name a physical component or part found inside a desktop computer case | everyday-computing | approved | 222 | 221 | 63 |
@@ -99,7 +99,7 @@
 | dos-game | Name an MS-DOS game | everyday-computing | approved | 2282 | 2281 | 10 |
 | dot-com-company | Name an internet company from the late-1990s dot-com bubble (founded or IPO'd 1995-2001), whether it crashed or survived | everyday-computing | approved | 438 | 437 | 7 |
 | e-reader | Name an e-reader | everyday-computing | approved | 118 | 117 | 0 |
-| early-video-game | Name a video game made before 1980 | everyday-computing | approved | 204 | 203 | 2 |
+| early-video-game | Name a video game made before 1980 | everyday-computing | approved | 205 | 204 | 1 |
 | educational-software | Name a classic educational game or learning program (like Oregon Trail or Duolingo) | everyday-computing | approved | 510 | 508 | 9 |
 | electronic-toy | Name an electronic toy | everyday-computing | draft | 160 | 159 | 7 |
 | email-client | Name an email client or service | everyday-computing | approved | 206 | 205 | 0 |
@@ -112,7 +112,7 @@
 | file-sharing | Name a file-sharing network or program | everyday-computing | approved | 209 | 207 | 3 |
 | game-company | Name a video game company | everyday-computing | approved | 2045 | 2043 | 8 |
 | game-developer | Name a video game designer or programmer | everyday-computing | draft | 395 | 394 | 3 |
-| game-graphics-setting | Name a graphics setting in a PC game's video options menu (e.g. anti-aliasing, V-Sync) | everyday-computing | approved | 143 | 142 | 24 |
+| game-graphics-setting | Name a graphics setting in a PC game's video options menu (e.g. anti-aliasing, V-Sync) | everyday-computing | approved | 144 | 143 | 24 |
 | gui-widget | Name a GUI widget | everyday-computing | approved | 189 | 187 | 0 |
 | image-file-format | Name an image file format | everyday-computing | approved | 773 | 772 | 47 |
 | information-unit | Name a unit of information | everyday-computing | approved | 83 | 82 | 0 |
@@ -120,19 +120,19 @@
 | internet-access-technology | Name an internet access technology | everyday-computing | approved | 114 | 113 | 0 |
 | internet-acronym | Name an internet slang acronym | everyday-computing | approved | 166 | 165 | 0 |
 | internet-meme | Name an internet meme | everyday-computing | approved | 307 | 305 | 0 |
-| isp | Name an internet service provider | everyday-computing | approved | 648 | 646 | 7 |
+| isp | Name an internet service provider | everyday-computing | approved | 651 | 649 | 7 |
 | it-outage | Name a famous IT outage | everyday-computing | approved | 155 | 153 | 1 |
 | keyboard-key | Name a keyboard key | everyday-computing | approved | 366 | 364 | 1 |
 | keyboard-layout | Name a keyboard layout | everyday-computing | approved | 368 | 366 | 20 |
 | killed-by-google | Name a Google product that was shut down | everyday-computing | approved | 293 | 292 | 7 |
 | killed-by-microsoft | Name a Microsoft product, service or device that Microsoft has discontinued (any Windows version, app, game, console or gadget) | everyday-computing | approved | 550 | 548 | 28 |
-| mac-bundled-app | Name a program that came with a Mac | everyday-computing | approved | 115 | 113 | 0 |
+| mac-bundled-app | Name a program that came with a Mac | everyday-computing | approved | 121 | 119 | 0 |
 | machine-translation | Name a machine translation system | everyday-computing | approved | 131 | 130 | 1 |
 | macos-version | Name a macOS or classic Mac OS version | everyday-computing | draft | 97 | 95 | 14 |
 | malware-type | Name a type of malware | everyday-computing | approved | 98 | 97 | 0 |
 | map-software | Name a map app or GIS program | everyday-computing | approved | 699 | 698 | 3 |
 | media-player | Name a media player | everyday-computing | approved | 232 | 230 | 1 |
-| mobile-game | Name a game that was released for phones (feature phone, iOS or Android), including ports | everyday-computing | approved | 1041 | 1039 | 0 |
+| mobile-game | Name a game that was released for phones (feature phone, iOS or Android), including ports | everyday-computing | approved | 1042 | 1040 | 0 |
 | mobile-network-standard | Name a mobile network standard | everyday-computing | approved | 85 | 84 | 3 |
 | mobile-operating-system | Name a smartphone or mobile operating system | everyday-computing | approved | 109 | 108 | 4 |
 | music-software | Name a music-making program | everyday-computing | approved | 404 | 403 | 2 |
@@ -164,7 +164,7 @@
 | top-level-domain | Name a top-level domain | everyday-computing | approved | 1576 | 1574 | 14 |
 | traffic-takedown | Name a site taken down by its own traffic | everyday-computing | retired | 0 | 0 | 0 |
 | vaporware | Name a piece of vaporware | everyday-computing | draft | 150 | 149 | 9 |
-| video-calling | Name an app or service used to make voice or video calls over the internet | everyday-computing | approved | 128 | 127 | 37 |
+| video-calling | Name an app or service used to make voice or video calls over the internet | everyday-computing | approved | 137 | 136 | 37 |
 | video-game-console | Name a video game console | everyday-computing | approved | 727 | 725 | 22 |
 | volunteer-computing | Name a volunteer computing project | everyday-computing | approved | 201 | 200 | 1 |
 | wearable | Name a smartwatch or fitness tracker line | everyday-computing | approved | 156 | 155 | 1 |
@@ -173,13 +173,13 @@
 | wiki | Name a wiki | everyday-computing | approved | 260 | 258 | 31 |
 | windows-accessory | Name a program that came with Windows | everyday-computing | approved | 240 | 238 | 0 |
 | windows-version | Name a Windows version | everyday-computing | approved | 147 | 145 | 38 |
-| wireless-technology | Name a wireless technology (not cellular) | everyday-computing | approved | 115 | 114 | 0 |
-| xr-headset | Name a VR or AR headset | everyday-computing | approved | 161 | 158 | 7 |
+| wireless-technology | Name a wireless technology (not cellular) | everyday-computing | approved | 116 | 115 | 0 |
+| xr-headset | Name a VR or AR headset | everyday-computing | approved | 162 | 159 | 6 |
 | 6502-instruction | Name a 6502 instruction | hardware-security-history | draft | 89 | 87 | 0 |
 | aapi-computing-pioneer | Name an Asian American or Pacific Islander computing pioneer | hardware-security-history | approved | 170 | 169 | 9 |
 | acpi-table | Name an ACPI table | hardware-security-history | approved | 101 | 100 | 7 |
 | amd-microarchitecture | Name an AMD CPU microarchitecture | hardware-security-history | approved | 141 | 140 | 17 |
-| analog-computer | Name an analog computer or mechanical calculating device | hardware-security-history | approved | 150 | 149 | 1 |
+| analog-computer | Name an analog computer or mechanical calculating device | hardware-security-history | approved | 151 | 150 | 1 |
 | apple-macintosh-model | Name an Apple Macintosh model | hardware-security-history | approved | 242 | 241 | 10 |
 | arcade-system-board | Name an arcade system board | hardware-security-history | draft | 82 | 81 | 5 |
 | arm-core | Name an ARM core | hardware-security-history | approved | 180 | 179 | 0 |
@@ -231,7 +231,7 @@
 | lgbtq-person-in-computing | Name an LGBTQ+ person in computing | hardware-security-history | approved | 73 | 72 | 0 |
 | logic-gate | Name a logic gate | hardware-security-history | retired | 0 | 0 | 7 |
 | malware-family | Name a famous piece of malware (like WannaCry or Stuxnet) | hardware-security-history | approved | 1266 | 1264 | 3 |
-| memory-technology | Name a computer memory technology | hardware-security-history | approved | 165 | 162 | 9 |
+| memory-technology | Name a computer memory technology | hardware-security-history | approved | 167 | 164 | 7 |
 | microprocessor | Name a microprocessor | hardware-security-history | approved | 873 | 871 | 24 |
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | approved | 2397 | 2396 | 100 |
 | personal-computer-1970s | Name a personal computer from the 1970s | hardware-security-history | approved | 88 | 87 | 0 |
@@ -256,7 +256,7 @@
 | web-attack | Name a web attack | hardware-security-history | approved | 202 | 200 | 0 |
 | win32-api-function | Name a Windows API function | hardware-security-history | approved | 3424 | 3423 | 63 |
 | woman-in-computing | Name a woman in computing | hardware-security-history | approved | 309 | 308 | 2 |
-| x86-cpu-feature-flag | Name an x86 CPU feature flag | hardware-security-history | approved | 276 | 275 | 1 |
+| x86-cpu-feature-flag | Name an x86 CPU feature flag | hardware-security-history | approved | 277 | 276 | 1 |
 | x86-instruction | Name an x86 instruction | hardware-security-history | approved | 1072 | 1070 | 0 |
 | apache-project | Name an Apache Software Foundation project | languages-tools | approved | 331 | 330 | 0 |
 | apple-framework | Name an Apple framework | languages-tools | approved | 149 | 148 | 0 |
@@ -268,13 +268,13 @@
 | build-tool | Name a build tool | languages-tools | approved | 154 | 153 | 1 |
 | c-stdlib-function | Name a C standard library function | languages-tools | approved | 581 | 580 | 0 |
 | ci-service | Name a continuous integration service | languages-tools | approved | 127 | 125 | 0 |
-| cms | Name a CMS or website builder | languages-tools | approved | 945 | 944 | 4 |
+| cms | Name a CMS or website builder | languages-tools | approved | 946 | 945 | 4 |
 | code-formatter | Name a code formatter | languages-tools | approved | 282 | 281 | 0 |
 | code-smell | Name a code smell | languages-tools | approved | 257 | 256 | 10 |
 | compiler | Name a compiler | languages-tools | approved | 492 | 490 | 10 |
 | compiler-optimization | Name a compiler optimization | languages-tools | approved | 195 | 194 | 0 |
-| cpp-stdlib-name | Name a C++ standard library component | languages-tools | approved | 379 | 378 | 0 |
-| cs-book | Name a famous book about computer science or programming | languages-tools | approved | 215 | 213 | 6 |
+| cpp-stdlib-name | Name a C++ standard library component | languages-tools | approved | 381 | 380 | 0 |
+| cs-book | Name a famous book about computer science or programming | languages-tools | approved | 218 | 216 | 6 |
 | css-framework | Name a CSS framework | languages-tools | approved | 222 | 220 | 7 |
 | debugger | Name a debugger | languages-tools | approved | 163 | 160 | 1 |
 | dependency-injection-framework | Name a dependency injection framework | languages-tools | approved | 222 | 221 | 2 |
@@ -282,7 +282,7 @@
 | design-principle | Name a software design principle | languages-tools | approved | 142 | 140 | 1 |
 | documentation-generator | Name a documentation generator | languages-tools | approved | 159 | 157 | 3 |
 | domain-specific-language | Name a domain-specific language | languages-tools | approved | 707 | 706 | 10 |
-| dotnet-class | Name a .NET class | languages-tools | approved | 439 | 438 | 0 |
+| dotnet-class | Name a .NET class | languages-tools | approved | 443 | 442 | 0 |
 | frontend-ui-library | Name a front-end UI library | languages-tools | approved | 264 | 262 | 24 |
 | garbage-collection-algorithm | Name a garbage collection algorithm | languages-tools | approved | 110 | 108 | 0 |
 | git-hosting-service | Name a git hosting service | languages-tools | approved | 119 | 118 | 7 |
@@ -291,15 +291,15 @@
 | gui-toolkit | Name a GUI toolkit | languages-tools | approved | 128 | 127 | 0 |
 | ide | Name an IDE | languages-tools | approved | 324 | 322 | 0 |
 | java-exception | Name a Java exception or error | languages-tools | approved | 272 | 271 | 0 |
-| java-stdlib-class | Name a Java standard library class | languages-tools | approved | 910 | 909 | 0 |
+| java-stdlib-class | Name a Java standard library class | languages-tools | approved | 961 | 960 | 0 |
 | javascript-builtin | Name a JavaScript built-in | languages-tools | approved | 391 | 390 | 1 |
 | javascript-engine | Name a JavaScript engine | languages-tools | approved | 86 | 84 | 8 |
 | language-designer | Name a programming language designer | languages-tools | approved | 329 | 328 | 22 |
-| language-feature | Name a programming language feature | languages-tools | approved | 663 | 662 | 17 |
+| language-feature | Name a programming language feature | languages-tools | approved | 669 | 668 | 17 |
 | logging-library | Name a logging library | languages-tools | approved | 158 | 156 | 1 |
 | markup-language | Name a markup language | languages-tools | approved | 346 | 345 | 1 |
 | nodejs-core-module | Name a Node.js core module | languages-tools | approved | 63 | 61 | 0 |
-| npm-command | Name an npm command | languages-tools | approved | 75 | 74 | 0 |
+| npm-command | Name an npm command | languages-tools | approved | 76 | 75 | 0 |
 | open-source-developer | Name a person who created or leads a well-known free or open-source software project | languages-tools | approved | 524 | 523 | 1 |
 | orm | Name an ORM | languages-tools | approved | 167 | 166 | 1 |
 | package-manager | Name a package manager | languages-tools | approved | 227 | 225 | 1 |
@@ -309,18 +309,18 @@
 | process-vm | Name a bytecode virtual machine | languages-tools | approved | 205 | 203 | 7 |
 | profiler | Name a profiler | languages-tools | approved | 228 | 226 | 1 |
 | programming-contest | Name a programming contest or online judge | languages-tools | approved | 198 | 196 | 4 |
-| programming-language | Name a programming language | languages-tools | approved | 2012 | 1990 | 7 |
-| programming-paradigm | Name a programming paradigm | languages-tools | approved | 157 | 155 | 0 |
+| programming-language | Name a programming language | languages-tools | approved | 2014 | 1992 | 7 |
+| programming-paradigm | Name a programming paradigm | languages-tools | approved | 159 | 157 | 0 |
 | python-builtin | Name a Python built-in | languages-tools | draft | 143 | 142 | 0 |
 | python-stdlib-module | Name a Python standard library module | languages-tools | approved | 419 | 416 | 1 |
 | refactoring | Name a refactoring | languages-tools | retired | 111 | 109 | 0 |
-| ruby-gem | Name a Ruby gem | languages-tools | approved | 515 | 513 | 0 |
+| ruby-gem | Name a Ruby gem | languages-tools | approved | 517 | 515 | 0 |
 | rust-crate | Name a Rust crate | languages-tools | approved | 1920 | 1919 | 16 |
 | software-license | Name a software license | languages-tools | approved | 993 | 990 | 6 |
 | software-metric | Name a software metric | languages-tools | approved | 186 | 185 | 0 |
 | sql-keyword | Name a SQL keyword | languages-tools | approved | 668 | 667 | 0 |
 | state-management-library | Name a state management library | languages-tools | approved | 194 | 192 | 3 |
-| static-analysis-tool | Name a static analysis tool | languages-tools | approved | 709 | 708 | 28 |
+| static-analysis-tool | Name a static analysis tool | languages-tools | approved | 712 | 711 | 28 |
 | static-site-generator | Name a static site generator | languages-tools | approved | 538 | 537 | 17 |
 | template-engine | Name a template engine | languages-tools | approved | 165 | 164 | 1 |
 | terminal-emulator | Name a terminal emulator | languages-tools | approved | 170 | 168 | 6 |
@@ -331,7 +331,7 @@
 | vim-command | Name a Vim command | languages-tools | draft | 687 | 686 | 4 |
 | vim-plugin | Name a Vim plugin | languages-tools | retired | 0 | 0 | 7 |
 | web-api | Name a Web API | languages-tools | draft | 183 | 182 | 2 |
-| web-framework | Name a web framework | languages-tools | approved | 286 | 285 | 0 |
+| web-framework | Name a web framework | languages-tools | approved | 287 | 286 | 0 |
 | web-server | Name a web server | languages-tools | approved | 165 | 163 | 0 |
 | android-permission | Name an Android manifest permission (e.g. INTERNET or android.permission.CAMERA) | os-systems | approved | 783 | 782 | 10 |
 | aws-service | Name an AWS service | os-systems | approved | 322 | 321 | 7 |
@@ -349,7 +349,7 @@
 | erasure-code | Name an erasure code | os-systems | retired | 0 | 0 | 7 |
 | etc-file | Name a file in /etc | os-systems | approved | 228 | 227 | 0 |
 | executable-format | Name an executable file format | os-systems | draft | 52 | 51 | 4 |
-| filesystem | Name a filesystem | os-systems | approved | 252 | 251 | 3 |
+| filesystem | Name a filesystem | os-systems | approved | 253 | 252 | 3 |
 | http-header | Name an HTTP header | os-systems | approved | 243 | 242 | 0 |
 | http-status-code | Name an HTTP status code | os-systems | approved | 64 | 62 | 0 |
 | identity-provider | Name an enterprise identity, directory or single sign-on software product or service (not a protocol) | os-systems | approved | 211 | 210 | 0 |
@@ -372,7 +372,7 @@
 | macho-load-command | Name a Mach-O load command | os-systems | retired | 0 | 0 | 7 |
 | macos-command | Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux) | os-systems | approved | 171 | 170 | 5 |
 | memory-allocator | Name a memory allocator | os-systems | approved | 141 | 140 | 1 |
-| memory-consistency-model | Name a memory consistency model | os-systems | approved | 95 | 94 | 0 |
+| memory-consistency-model | Name a memory consistency model | os-systems | approved | 98 | 97 | 0 |
 | microsoft-api | Name a Windows or .NET API or framework | os-systems | approved | 198 | 197 | 1 |
 | monitoring-system | Name a monitoring system | os-systems | approved | 439 | 437 | 118 |
 | network-protocol | Name a network protocol | os-systems | approved | 1401 | 1399 | 23 |
@@ -380,13 +380,13 @@
 | operating-system | Name an operating system | os-systems | approved | 3118 | 3096 | 21 |
 | routing-protocol | Name a routing protocol | os-systems | approved | 141 | 139 | 4 |
 | scheduling-algorithm | Name a scheduling algorithm | os-systems | approved | 248 | 246 | 3 |
-| self-hosted-app | Name a self-hosted app | os-systems | approved | 380 | 379 | 1 |
+| self-hosted-app | Name a self-hosted app | os-systems | approved | 382 | 381 | 1 |
 | socket-address-family | Name a socket address family | os-systems | approved | 101 | 99 | 0 |
 | sysinternals-tool | Name a Sysinternals tool | os-systems | approved | 99 | 98 | 0 |
 | systemd-directive | Name a systemd unit directive | os-systems | approved | 516 | 515 | 1 |
 | tcp-congestion-control-algorithm | Name a TCP congestion control algorithm | os-systems | approved | 112 | 111 | 2 |
 | tls-extension | Name a TLS extension | os-systems | retired | 0 | 0 | 7 |
-| unix-command | Name a Unix command | os-systems | approved | 1077 | 1074 | 8 |
+| unix-command | Name a Unix command | os-systems | approved | 1078 | 1075 | 8 |
 | unix-daemon | Name a Unix daemon | os-systems | approved | 1288 | 1286 | 0 |
 | unix-shell | Name a Unix shell | os-systems | approved | 90 | 88 | 6 |
 | unix-signal | Name a Unix signal | os-systems | approved | 69 | 67 | 10 |
@@ -397,4 +397,4 @@
 | windows-command | Name a Windows command | os-systems | approved | 429 | 427 | 0 |
 | windows-kernel-object-type | Name a Windows kernel object type | os-systems | retired | 0 | 0 | 7 |
 | windows-service | Name a Windows service | os-systems | draft | 356 | 355 | 6 |
-| windows-system-file | Name a file that ships with Windows or MS-DOS (a core system file such as a DLL, EXE, driver, boot or config file) | os-systems | approved | 1062 | 1060 | 3 |
+| windows-system-file | Name a file that ships with Windows or MS-DOS (a core system file such as a DLL, EXE, driver, boot or config file) | os-systems | approved | 1063 | 1061 | 3 |

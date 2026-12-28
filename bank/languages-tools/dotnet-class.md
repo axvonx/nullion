@@ -1,6 +1,6 @@
 # Name a .NET class
 id: dotnet-class · domain: languages-tools · status: approved
-> A public type in the .NET base class library (Console, List, Dictionary, StringBuilder, HttpClient, Span), with or without its namespace, but not exception types, or WinForms, WPF, ASP.NET or other app-framework types.
+> A public type in the .NET base class library (Console, List, Dictionary, StringBuilder, HttpClient, Span), with or without its namespace, Microsoft's app frameworks (WinForms, WPF, ASP.NET, Entity Framework) included, but not exception types.
 
 ## Off-by-one
 - Math | System.Math (auto)
@@ -199,6 +199,10 @@ id: dotnet-class · domain: languages-tools · status: approved
 - DbConnection (auto)
 - Queryable (auto)
 - SerialPort (auto)
+- DbContext (auto)
+- Form | Windows.Forms.Form (auto)
+- Controller (auto)
+- WebApplication (auto)
 
 ## Memory leak
 - Int128 | Int128 bit (auto)

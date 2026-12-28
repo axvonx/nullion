@@ -3,7 +3,7 @@ id: job-scheduler · domain: os-systems · status: approved
 > A job scheduler, batch system or workload manager that runs jobs at set times or across clusters (cron, Slurm, Windows Task Scheduler, Airflow, HTCondor, Control-M), workflow orchestrators included, but not OS CPU schedulers or CI/CD services.
 
 ## Off-by-one
-- cron | crond | vixie cron | cronie | dcron (auto)
+- cron | crond | vixie cron | cronie | dcron | crontab (auto)
 - Windows Task Scheduler | Task Scheduler | Windows Scheduled Tasks | Scheduled Tasks (auto)
 
 ## Null pointer exception

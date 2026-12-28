@@ -1,0 +1,18 @@
+{
+ "id": "arm-core",
+ "prompt": "Name an ARM core",
+ "subtitle": null,
+ "rows": [
+  {
+   "guess": "Apple M1",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "Plausible to read 'ARM core' as an ARM-based chip, but the scope excludes SoCs. Players who guess a famous chip feel cheated.",
+   "cost": 2,
+   "sibling": "microprocessor",
+   "shared": 23
+  }
+ ]
+}

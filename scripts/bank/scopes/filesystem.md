@@ -21,9 +21,9 @@ A named file system implementation that stores or serves a file hierarchy on a l
 - In-memory and pseudo filesystems that the kernel mounts as a file tree (procfs, sysfs, spufs).
 - Flash-based filesystems, and read-only or compressed images when they are a filesystem implementation.
 - Filesystems by their implementation name, as people say them (ext4, NTFS, ZFS).
+- Network and distributed filesystems: NFS, SMB/CIFS, AFS, Ceph, Lustre, GlusterFS, HDFS. (owner, 2026-12-27)
 
 ## Out
-- Network and distributed filesystems: NFS, SMB/CIFS, AFS, Ceph, Lustre, GlusterFS, sshfs.
 - Tools that create, check or repair a filesystem: mkfs, fsck, e2fsprogs, tune2fs, zdb.
 - Stacking and union layers that sit on top of another filesystem: overlayfs, aufs, unionfs, FUSE.
 - Block and volume layers beneath a filesystem: LVM, RAID, dm-crypt, ZFS pools as storage, device-mapper.

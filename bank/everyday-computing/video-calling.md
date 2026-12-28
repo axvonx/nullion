@@ -1,6 +1,6 @@
 # Name an app or service used to make voice or video calls over the internet
 id: video-calling · domain: everyday-computing · status: approved
-> An app or service whose main purpose is voice or video calls or meetings (Zoom, Skype, FaceTime, Webex, TeamSpeak, Mumble), VoIP and voice chat included, but not text messengers with a call feature like WhatsApp, or conferencing hardware like Polycom.
+> An app or service used for voice or video calls or meetings (Zoom, Skype, FaceTime, Webex, TeamSpeak, Mumble), VoIP, voice chat and messaging apps that place calls (WhatsApp) included, but not conferencing hardware like Polycom.
 
 ## Off-by-one
 - FaceTime | Apple FaceTime (auto)
@@ -8,6 +8,9 @@ id: video-calling · domain: everyday-computing · status: approved
 - Google Meet | Meet | GMeet | Hangouts Meet (auto)
 - Zoom | Zoom Cloud Meetings | Zoom Rooms | Zoom Communications | Zoom Meetings | Zoom Video (auto)
 - Skype | Skype for Business | Lync | Microsoft Lync | Microsoft Teams | Teams | MS Teams | Skype Technologies (auto)
+- WhatsApp (auto)
+- Facebook Messenger | Messenger (auto)
+- Slack | Slack huddle (auto)
 
 ## Null pointer exception
 - Google Hangouts | Hangouts (auto)
@@ -25,6 +28,11 @@ id: video-calling · domain: everyday-computing · status: approved
 - Dialpad Meetings | Dialpad | UberConference (auto)
 - JioMeet (auto)
 - Whereby | appear.in (auto)
+- Signal (auto)
+- Viber (auto)
+- Telegram (auto)
+- WeChat | Weixin (auto)
+- LINE (auto)
 
 ## Memory leak
 - Vonage | Vonage Business (auto)
@@ -46,6 +54,7 @@ id: video-calling · domain: everyday-computing · status: approved
 - Fluxer (auto)
 - Galene (auto)
 - Nautilus (auto)
+- KakaoTalk | Kakao (auto)
 
 ## Heisenbug
 - Roger Wilco (auto)

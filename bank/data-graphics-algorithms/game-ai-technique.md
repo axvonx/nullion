@@ -4,9 +4,10 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 
 ## Off-by-one
 - A* | A* search | A* search algorithm | A star | A* pathfinding (auto)
-- finite state machine | FSM | finite state automaton (auto)
+- finite state machine | FSM | finite state automaton | state machine (auto)
 - decision tree | decision trees | Choice tree | Decisional tree (auto)
 - neural network | artificial neural network | ANN (auto)
+- pathfinding | path finding | path planning (auto)
 
 ## Works on my machine
 - cheating

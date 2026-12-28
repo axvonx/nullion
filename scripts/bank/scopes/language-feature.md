@@ -31,7 +31,7 @@ A named construct or capability of a programming language, as its manual, specif
 
 ## Examples
 - off-by-one: lambda, enum, generics, foreach, closure
-- npe: nullable types, optional chaining, option types, sum types, result types
+- npe: nullable types, optional chaining, option types, sum types
 - leak: weak references, finalizers, unowned references, region types, ownership types
 - race: futures, channels, actors, software transactional memory, async/await
 - heisenbug: continuations, lazy evaluation, dynamic scope, delimited continuations, effect handlers

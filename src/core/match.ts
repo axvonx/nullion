@@ -374,6 +374,8 @@ export class CategoryIndex {
    * 2026-12-21: "3.5", "Vista", "95" were rejected for "Name a Windows version").
    */
   private byLead: Map<string, CategoryEntry | null>[] = [];
+  /** The `lead:` words, split, for a guess that adds them ("CONFIG_BPF", "java.lang.Error"). */
+  private readonly leads: readonly string[][];
   /** Each name's word multiset (wordBag) -> the one entry that has it (null: two entries do, so order matters). */
   private byBag = new Map<string, CategoryEntry | null>();
 
@@ -388,10 +390,11 @@ export class CategoryIndex {
      * of SteamOS. Such a guess is rejected, never corrected, so it is logged as a miss (bank/near/<id>.json, GitHub #10).
      */
     refuse: readonly string[] = [],
-    /** Words a player may leave off the front of this category's answers (the bank file's `lead:` line). */
+    /** Words a player may leave off, or put on, the front of this category's answers (the bank file's `lead:` line). */
     lead: readonly string[] = [],
   ) {
     this.refuse = new Set(refuse);
+    this.leads = lead.map((l) => l.split(' '));
     const own = subjectTails(prompt);
     // Longest first, so "memory allocator" is tried before "allocator".
     this.tails = [...new Set([...own, ...GENERIC_TAILS, ...strip])].sort((a, b) => b.length - a.length);
@@ -532,6 +535,14 @@ export class CategoryIndex {
       }
       if (shared || hits.size > 1) return { kind: 'rejected', normalized: n };
       if (hits.size === 1) return { kind: 'accepted', entry: [...hits][0]!, corrected: false };
+    }
+
+    // An answer's name with the category's lead words in front ("CONFIG_BPF" for "BPF"): the rest must be an exact name.
+    for (const words of this.leads) {
+      const rest = guess.trim().toLowerCase().split(/[^\p{L}\p{N}]+/u);
+      if (!words.every((w, i) => rest[i] === w)) continue;
+      const e = this.byKey.get(normalize(rest.slice(words.length).join(' ')));
+      if (e) return { kind: 'accepted', entry: e, corrected: false };
     }
 
     // An answer's name without the category's lead words ("Vista" for "Windows Vista"): the first round that knows

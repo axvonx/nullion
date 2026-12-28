@@ -32,4 +32,4 @@ A famous IT outage is a specific, named incident in which a computer system or o
 - npe: Healthcare.gov launch, PlayStation Network outage, Fastly outage, Pokémon Go launch
 - leak: Cloudflare outage (2019), Dyn DDoS, Rogers outage, GitLab database deletion
 - race: AT&T long-distance crash (1990), Diablo III Error 37, Delta outage (2016), Southwest meltdown
-- heisenbug: Allegro outage (2018), Roblox outage (2021), Knight-era NYSE halt (2015)
+- heisenbug: Allegro outage (2018), Roblox outage (2021), NYSE halt 2015

@@ -20,6 +20,7 @@ A named formal proof system or proof calculus used to establish theorems, in log
 - Proof assistant logics and kernels when people name them as systems (Coq's CIC, Lean's kernel, HOL Light).
 - Named proof techniques or certificates that are established systems in their own right (resolution, tableaux, Nullstellensatz certificates).
 - Abbreviated names used in the literature (LK, NK, NJ, LL, CIC, MLTT).
+- "Zero-knowledge proof", the kind of argument system players name first. (owner, 2026-12-27)
 
 ## Out
 - Individual proofs, theorems, or lemmas (Gödel's incompleteness proof, Cantor's diagonal argument).
@@ -33,7 +34,7 @@ A named formal proof system or proof calculus used to establish theorems, in log
 
 ## Examples
 - off-by-one: Hilbert system, Gentzen's NK, Coq's CIC, Lean's kernel, resolution
-- npe: Łukasiewicz's axiom calculus, LK, Martin-Löf type theory, Isabelle/HOL, separation logic
+- npe: Łukasiewicz's three-axiom calculus, LK, Martin-Löf type theory, Isabelle/HOL, separation logic
 - leak: Frege's Begriffsschrift, SLD resolution, Calculus of Constructions, Agda, Hoare logic
-- race: analytic tableaux, Girard's LL, Nullstellensatz certificates, HOL Light, dynamic logic (KeY)
+- race: analytic tableaux, Girard's LL, Nullstellensatz certificates, HOL Light, dynamic logic
 - heisenbug: Positivstellensatz refutations, Kleene's G3, Prawitz's natural deduction, Fitch-style deduction, Robinson resolution calculus

@@ -71,11 +71,32 @@
    "when": "2026-12-24"
   }
  ],
+ "Facebook Messenger": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "Guilded": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-24"
+  }
+ ],
+ "KakaoTalk": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "LINE": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "Line2": [
@@ -171,11 +192,25 @@
    "when": "2026-12-24"
   }
  ],
+ "Signal": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "Sipdroid": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-24"
+  }
+ ],
+ "Slack": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "Talkatone": [
@@ -215,6 +250,13 @@
    "when": "2026-12-24"
   }
  ],
+ "Telegram": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "VXT": [
   {
    "source": "batch-00.txt line 452",
@@ -222,6 +264,13 @@
    "under": "Wikipedia Category:Voice over IP (article titles)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "Viber": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "VoIP.ms": [
@@ -243,6 +292,20 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-24"
+  }
+ ],
+ "WeChat": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "WhatsApp": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "YY": [

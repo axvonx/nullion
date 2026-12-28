@@ -1,0 +1,18 @@
+{
+ "id": "ide",
+ "prompt": "Name an IDE",
+ "subtitle": "Not plain text editors or game engine editors",
+ "rows": [
+  {
+   "guess": "unity",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "A hobbyist sensibly reads Unity as a place where people make games and write code; the scope excludes game engine editors, so the player feels cheated.",
+   "cost": 0,
+   "sibling": "programming-language",
+   "shared": 76
+  }
+ ]
+}

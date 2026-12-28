@@ -1,6 +1,6 @@
 # Name a graphics setting in a PC game's video options menu (e.g. anti-aliasing, V-Sync)
 id: game-graphics-setting · domain: everyday-computing · status: approved
-> A graphics option found in PC game settings menus (anti-aliasing, V-Sync, ray tracing, motion blur, DLSS, anisotropic filtering), named techniques and upscalers included, but not display resolutions, hardware specs or performance overlays.
+> A graphics option found in PC game settings menus (anti-aliasing, V-Sync, ray tracing, motion blur, DLSS, anisotropic filtering), named techniques and upscalers included, resolution included, but not values like 1080p, hardware specs or performance overlays.
 
 ## Off-by-one
 - anti-aliasing | spatial anti-aliasing | AA | aliasing | Gamma-correct anti-aliasing (auto)
@@ -11,6 +11,7 @@ id: game-graphics-setting · domain: everyday-computing · status: approved
 - ray tracing | DirectX Raytracing | DXR | RTX | RT | hardware ray tracing (auto)
 - brightness | screen brightness | game brightness (auto)
 - motion blur | blur | motion blurring | camera motion blur | object motion blur | Per-object motion blur (auto)
+- resolution | screen resolution | display resolution (auto)
 
 ## Null pointer exception
 - borderless windowed | borderless | borderless window | borderless fullscreen | windowed fullscreen | fullscreen windowed (auto)

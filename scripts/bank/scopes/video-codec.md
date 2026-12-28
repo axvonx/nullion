@@ -29,7 +29,7 @@ Any named video compression codec, standardized, open-source, proprietary or his
 
 ## Examples
 - off-by-one: MPEG-2, H.264, VP8, Theora, ProRes
-- npe: MJPEG, Indeo, Cinepak, x264, libvpx
+- npe: MJPEG, Indeo, Cinepak, x264
 - leak: H.265/HEVC, VP9, Dirac, WMV, RealVideo
 - race: AV1, H.266/VVC, Snow, FFV1, Sorenson Spark
-- heisenbug: Daala, Thor, Smacker, Bink, Intel Indeo 2
+- heisenbug: Daala, Thor, Smacker, Bink

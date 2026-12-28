@@ -1,10 +1,11 @@
 # Name a wireless technology (not cellular)
 id: wireless-technology · domain: everyday-computing · status: approved
-> A non-cellular wireless communication technology or standard (Wi-Fi, Bluetooth, NFC, Zigbee, IrDA, LoRa, RFID), wireless charging like Qi included, but not cellular standards like LTE or 5G, or broadcast radio and TV.
+> A non-cellular wireless communication technology or standard (Wi-Fi, Bluetooth, NFC, Zigbee, IrDA, LoRa, RFID), GPS and wireless charging like Qi included, but not cellular standards like LTE or 5G, or broadcast radio and TV.
 
 ## Off-by-one
 - Bluetooth | Bluetooth Classic | IEEE 802.15.1 (auto)
 - Wi-Fi | 802.11 | IEEE 802.11 | Wireless LAN | WLAN | Wi-Fi 7 | wireless internet | Wi-Fi HaLow (auto)
+- GPS | Global Positioning System (auto)
 
 ## Null pointer exception
 - NFC | Near-field communication | near field | NFC Wireless Charging (auto)

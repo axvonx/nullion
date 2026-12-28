@@ -42,6 +42,8 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - 3D NAND | V-NAND (auto)
 - SO-DIMM | Small outline DIMM | MicroDIMM | DDR4 SO-DIMM | 260-pin used for SO-DIMM DDR4 SDRAM | DDR5 SO-DIMM | 262-pin used for SO-DIMM DDR5 SDRAM | DDR2 SO-DIMM | A 200-pin PC2-5300 DDR2 SO-DIMM | DDR3 SO-DIMM | A 204-pin PC3-10600 DDR3 SO-DIMM | 72-pin SO-DIMM | The original 72-pin SO-DIMM (auto)
 - NVRAM | non-volatile RAM (auto)
+- DDR2 SDRAM | DDR2 (auto)
+- DDR3 SDRAM | DDR3 (auto)
 
 ## Memory leak
 - High Bandwidth Memory | HBM | HBM2 | HBM3 | HBM ram (auto)
@@ -184,8 +186,6 @@ id: memory-technology · domain: hardware-security-history · status: approved
   note: The Apollo Guidance Computer's software was stored in core rope memory that Raytheon workers wove by hand, threading wires through or around magnetic cores to encode each bit, hence the nickname 'LOL memory' (little old lady).
 
 ## Inbox
-- DDR2 SDRAM | DDR2 (suggested: npe)
-- DDR3 SDRAM | DDR3 (suggested: npe)
 - BTDi (suggested: heisenbug)
 - DDR3L-RS (suggested: heisenbug)
 - DDR2 DIMM | DDR2 DIMM Memory (suggested: npe)

@@ -20,6 +20,9 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - weak ordering | Weak Memory Ordering (WMO) | WMO | Weak consistency (auto)
 - release-acquire model | Acquire release (auto)
 - RC11 | Repaired C11 (auto)
+- eventual consistency | eventually consistent (auto)
+- strong consistency | strongly consistent (auto)
+- read your writes | read-your-writes consistency | read your own writes (auto)
 
 ## Memory leak
 - ARMv7 (auto)
@@ -49,7 +52,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - RISC-V RVWMO | RVWMO | RISC-V memory model | RISC-V weak memory ordering (auto)
 - Linux kernel memory model | LKMM | Linux memory model | kernel memory model (auto)
 - PTX memory model | PTX | NVIDIA PTX memory model | CUDA memory model (auto)
-- IBM POWER memory model | POWER memory model | PowerPC memory model | POWER (auto)
+- IBM POWER memory model | POWER memory model | PowerPC memory model | POWER | IBM POWER (auto)
 - PRAM consistency | Pipelined RAM consistency | Pipelined RAM | PRAM | FIFO consistency (auto)
 - OpenCL memory model (auto)
 - DRF-0 | DRF-SC | Data-race-free (auto)

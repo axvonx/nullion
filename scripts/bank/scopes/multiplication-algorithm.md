@@ -30,4 +30,4 @@ A named method for multiplying two numbers, polynomials or residues, from the sc
 - npe: lattice multiplication, Toom-Cook, Barrett reduction, Dadda multiplier, Schönhage–Strassen
 - leak: Wallace tree, Ethiopian multiplication, Napier's bones, Baugh–Wooley, Booth-encoded Wallace tree
 - race: Fürer's algorithm, Harvey–van der Hoeven, Nussbaumer multiplication, Crandall's Mersenne-prime multiplication, array multiplier
-- heisenbug: Kronecker substitution, Chinese-remainder-theorem multiplication, Mersenne-prime multiplication
+- heisenbug: Kronecker substitution, Chinese-remainder-theorem multiplication

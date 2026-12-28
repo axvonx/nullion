@@ -32,4 +32,4 @@ A named Bluetooth SIG profile: a specification that defines how two devices use 
 - npe: HSP, AVRCP, OPP, FTP, PBAP
 - leak: MAP, HOGP, DUN, BIP, HDP
 - race: GAP, BAP, VCP, CCP, CAP
-- heisenbug: ICP, CTP, HCRP, VDP, PAP
+- heisenbug: ICP, CTP, HCRP, VDP

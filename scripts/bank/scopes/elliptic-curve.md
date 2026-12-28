@@ -19,9 +19,10 @@ A named elliptic curve over a finite field, as standardized, implemented or publ
 - Any curve named in a standard, library, RFC or paper, current or historical.
 - Common aliases of one curve, e.g. prime256v1 (OpenSSL) for P-256.
 - Curve families named by their family name when that is how people say it, e.g. Curve25519.
+- Ed25519 and X25519, as names for Curve25519. (owner, 2026-12-27)
 
 ## Out
-- Schemes and functions built on curves: ECDSA, EdDSA, ECDH, Ed25519 and X25519 as signature or key-exchange functions (name the curve instead).
+- Schemes and functions built on curves: ECDSA, EdDSA, ECDH, as signature or key-exchange functions (name the curve instead).
 - Protocols built on supersingular or isogeny curves: SIDH, SIKE, CSIDH.
 - Coordinate or model forms with no specific curve: Weierstrass, Montgomery form, Edwards form, Jacobi quartic.
 - Algorithms: Montgomery ladder, Schoof's algorithm, Miller loop, Pollard's rho.

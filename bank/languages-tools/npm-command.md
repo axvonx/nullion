@@ -1,6 +1,6 @@
 # Name an npm command
 id: npm-command · domain: languages-tools · status: approved
-> A subcommand of the npm CLI (install, run, init, publish, ci, audit), current or removed, with built-in aliases like i, but not npm packages, npx, or scripts defined in package.json.
+> A subcommand of the npm CLI (install, run, init, publish, ci, audit), current or removed, with built-in aliases like i, npx included, but not npm packages or scripts defined in package.json.
 
 ## Off-by-one
 - init | innit | create | npm init (auto)
@@ -10,6 +10,7 @@ id: npm-command · domain: languages-tools · status: approved
 - install | add | isntall | npm install | npm i (auto)
 - uninstall | remove | unlink | npm uninstall | npm rm (auto)
 - update | upgrade | npm update | npm up (auto)
+- npx (auto)
 
 ## Null pointer exception
 - audit | npm audit (auto)

@@ -79,7 +79,7 @@ id: windows-command · domain: os-systems · status: approved
 - whoami (auto)
 - gpupdate | group policy update (auto)
 - diskpart | disk partition (auto)
-- sfc | System File Checker | scannow (auto)
+- sfc | System File Checker | scannow | sfc /scannow (auto)
 - doskey (auto)
 - ftp (auto)
 - arp (auto)

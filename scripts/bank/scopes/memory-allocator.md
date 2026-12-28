@@ -31,4 +31,4 @@ A named dynamic memory allocator for C-style heaps: a program or library that ha
 - npe: buddy system, TLSF, obstack, first-fit, Apache APR pools
 - leak: Hoard, jemalloc, mimalloc, SLAB, FreeRTOS heap_4
 - race: snmalloc, rpmalloc, tcmalloc, SLUB, hardened_malloc
-- heisenbug: DieHarder, SLOB, TLSF, segregated free lists, Boehm GC
+- heisenbug: DieHarder, SLOB, TLSF, segregated free lists

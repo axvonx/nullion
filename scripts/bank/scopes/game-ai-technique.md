@@ -18,11 +18,12 @@ A named technique, algorithm, architecture or framework for making a non-player 
 - Named algorithms, data structures and architectures from the research or game-dev literature (MCTS, GOAP, behaviour trees, flocking, CFR).
 - Named engine or middleware features when they are the technique's name (EQS, Recast/Detour navmesh generation).
 - Variants and hybrids a paper or engine docs name as their own technique (Hierarchical Task Network, Rete, neuroevolution).
+- Pathfinding, as the family players name first; "state machine" is another name for finite state machine. (owner, 2026-12-27)
 
 ## Out
 - A specific game's AI or boss, such as "Pac-Man ghost AI" or "Halo's Flood behaviour".
 - Individual functions, parameters or API calls: `pathfind()`, `NavMeshAgent`, `ai.setState`.
-- Generic words that are not a technique: "AI", "bot", "NPC", "enemy", "pathfinding" alone, "state machine" alone (FSM is the name).
+- Generic words that are not a technique: "AI", "bot", "NPC", "enemy".
 - Game engines and tools as products (Unity, Godot, Unreal): only their named features count.
 - Chess engines and Go programs as products (Stockfish, AlphaGo): the technique counts, not the program.
 - General machine-learning and search algorithms that the game-AI literature does not name as its own (Kalman filter, policy gradient, breadth-first search, hidden Markov model): a general method counts only when it is listed under Sub-kinds or a game-AI source names it as a game technique (owner, 2026-12-03).

@@ -36,8 +36,8 @@ A named competition, contest series, or online judge/practice platform where peo
 - off-by-one: Codeforces, ICPC, LeetCode, HackerRank, IOI
 - npe: AtCoder, CodeChef, Google Code Jam, TopCoder, Advent of Code, SPOJ
 - leak: Kattis, Project Euler, Meta Hacker Cup, UVa Online Judge, DOMjudge
-- race: Timus, DMOJ, Codewars, Kick Start, CEOI, PC^2, Mooshak
-- heisenbug: e-olymp, ejudge, Stanford Local, Underhanded C Contest, CMS, APIO
+- race: Timus, DMOJ, Codewars, Kick Start, PC^2, Mooshak
+- heisenbug: e-olymp, ejudge, Underhanded C Contest
 
 ## Rulings
 - 2026-12-14 · Codeforces Round is a series, not one answer: out until the redirect exists · by: align · owner may veto

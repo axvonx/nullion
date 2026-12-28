@@ -20,9 +20,9 @@ A published book whose main subject is computer science, programming or software
 - Code (Petzold): it explains how computers work. Gödel, Escher, Bach: its treatment of formal systems, recursion and AI counts as computer science.
 - Titles without subtitles, and established nicknames or initialisms: K&R, Dragon Book, Wizard Book, Camel Book, CLRS, GoF book, TAOCP, AIMA.
 - Any edition or volume counts as the one work.
+- The famous true stories of computing: The Soul of a New Machine, Hackers, The Cuckoo's Egg. (owner, 2026-12-27)
 
 ## Out
-- Hackers: Heroes of the Computer Revolution, The Soul of a New Machine and The Cuckoo's Egg: narrative history, journalism and memoir about people and events, not CS or programming books.
 - The Innovators, Turing biographies and company histories: histories of people or businesses.
 - Novels, including computing-themed ones: Neuromancer, Snow Crash, Cryptonomicon, The Phoenix Project.
 - Papers, theses, standards documents and RFCs: "Go To Statement Considered Harmful", "On Computable Numbers".
@@ -32,6 +32,6 @@ A published book whose main subject is computer science, programming or software
 ## Examples
 - off-by-one: The C Programming Language, The Art of Computer Programming, Clean Code, Design Patterns
 - npe: SICP, Introduction to Algorithms, The Mythical Man-Month, The Pragmatic Programmer
-- leak: Compilers: Principles, Techniques, and Tools, Code Complete, Artificial Intelligence: A Modern Approach, Code
-- race: Programming Pearls, Peopleware, Structure and Interpretation of Computer Programs' rival How to Design Programs, The Unix Programming Environment
+- leak: Dragon Book, Code Complete, Artificial Intelligence: A Modern Approach, Code
+- race: Programming Pearls, Peopleware, The Unix Programming Environment
 - heisenbug: A Commentary on the UNIX Operating System, A Discipline of Programming, Algorithms + Data Structures = Programs, The Elements of Programming Style

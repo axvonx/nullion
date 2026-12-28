@@ -11,6 +11,7 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Martin-Löf type theory | MLTT | intuitionistic type theory | constructive type theory | Intuitionistic Theory of Types | Martin-Loef's type theory | Martin-Löf's type theory | Martin-Loef type theory (auto)
 - resolution | Resolution (logic) | resolution principle | Logical resolution | Robinson`s resolution principle | Method of resolution (auto)
 - Lean kernel | Lean's kernel | Lean | Lean 4 kernel (auto)
+- zero-knowledge proof | ZKP | zero knowledge (auto)
 
 ## Memory leak
 - Agda | Agda (programming language) | Agda type theory | Agda's type theory (auto)
@@ -62,7 +63,7 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - STARK | Scalable Transparent ARgument of Knowledge (auto)
 - Bulletproofs (auto)
 - Analytic tableaux (auto)
-- Gentzen's LK (auto)
+- Gentzen's LK | LK (auto)
 - Frege system | Frege proof system (auto)
 - Semantic tableaux (auto)
 - SLD resolution | SLD (auto)

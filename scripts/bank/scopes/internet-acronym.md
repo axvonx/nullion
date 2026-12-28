@@ -33,7 +33,7 @@ An acronym or initialism coined or popularised online and used in chat, forums, 
 
 ## Examples
 - off-by-one: LOL, BRB, BTW, OMG, AFK
-- npe: IDK, TBH, IMO, TL;DR, FYI
+- npe: IDK, TBH, IMO, TLDR, FYI
 - leak: RTFM, YMMV, ROFL, IRL, SMH
 - race: ELI5, NGL, ICYMI, FOMO, GG
 - heisenbug: PEBKAC, ID10T, IYKYK, ISTG, FTFY

@@ -1,6 +1,7 @@
 # Name a Java standard library class
 id: java-stdlib-class · domain: languages-tools · status: approved
-> A public class or interface in the Java SE standard library (String, ArrayList, HashMap, Optional, StringBuilder, java.awt.Robot), by simple or fully qualified name, but not exceptions or errors (Throwable subclasses), or jdk.internal and sun.misc classes.
+> A public class or interface in the Java SE standard library (String, ArrayList, HashMap, Optional, StringBuilder, java.awt.Robot), by simple or fully qualified name, exceptions and errors included, but not jdk.internal and sun.misc classes.
+lead: java lang, java io, java net, java util, java util concurrent, java sql, java nio file, java text, java time
 
 ## Off-by-one
 - Object | java.lang.Object (auto)
@@ -24,6 +25,10 @@ id: java-stdlib-class · domain: languages-tools · status: approved
 - BigDecimal (auto)
 - Override | java.lang.Override (auto)
 - Runnable | java.lang.Runnable (auto)
+- ArrayIndexOutOfBoundsException | AIOOBE | array index out of bounds | index out of bounds array (auto)
+- Exception | java exception | exception class (auto)
+- NullPointerException | NPE | null pointer (auto)
+- IOException (auto)
 
 ## Null pointer exception
 - Boolean (auto)
@@ -224,6 +229,53 @@ id: java-stdlib-class · domain: languages-tools · status: approved
 - Base64.Encoder (auto)
 - DriverManager (auto)
 - Base64.Decoder (auto)
+- IndexOutOfBoundsException | IOOBE | index out of bounds (auto)
+- ArithmeticException | divide by zero (auto)
+- IllegalArgumentException | IAE | illegal argument (auto)
+- RuntimeException (auto)
+- OutOfMemoryError | OOM | OOME | out of memory (auto)
+- StackOverflowError | stack overflow (auto)
+- FileNotFoundException | FNFE | file not found (auto)
+- ClassCastException | CCE | class cast (auto)
+- ClassNotFoundException | CNFE | class not found (auto)
+- Error | java error (auto)
+- IllegalStateException | ISE | illegal state (auto)
+- NumberFormatException | NFE (auto)
+- Throwable (auto)
+- UnsupportedOperationException | UOE | unsupported operation (auto)
+- NoSuchElementException | no such element (auto)
+- DateTimeParseException (auto)
+- StringIndexOutOfBoundsException | string index out of bounds (auto)
+- AssertionError (auto)
+- IllegalAccessException (auto)
+- NoSuchMethodException (auto)
+- SecurityException (auto)
+- EmptyStackException (auto)
+- InputMismatchException (auto)
+- EOFException | End of file (auto)
+- ConnectException (auto)
+- MalformedURLException | malformed url (auto)
+- SocketException (auto)
+- SocketTimeoutException | socket timeout (auto)
+- URISyntaxException (auto)
+- UnknownHostException | unknown host (auto)
+- SSLException (auto)
+- SSLHandshakeException (auto)
+- SQLException (auto)
+- InterruptedException | interrupted (auto)
+- NoSuchFieldException (auto)
+- NoSuchMethodError (auto)
+- UnsupportedClassVersionError (auto)
+- ConcurrentModificationException | CME | concurrent modification (auto)
+- TimeoutException (auto)
+- AccessDeniedException (auto)
+- NoSuchFileException (auto)
+- NoRouteToHostException (auto)
+- AccessControlException (auto)
+- NoClassDefFoundError | NCDFE | no class def found (auto)
+- ParseException (auto)
+- BufferOverflowException (auto)
+- RemoteException (auto)
 
 ## Memory leak
 - FunctionalInterface (auto)

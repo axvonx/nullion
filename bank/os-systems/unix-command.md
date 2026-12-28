@@ -222,6 +222,7 @@ id: unix-command · domain: os-systems · status: approved
 - zgrep (auto)
 - lspci (auto)
 - yes | /usr/bin/yes | Unix yes (auto)
+- rsync (auto)
 
 ## Memory leak
 - hardlink (auto)

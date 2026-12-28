@@ -18,6 +18,7 @@ A program that inspects source or compiled code without running it, to find bugs
 - Tools that analyse code without executing it, including those that read bytecode or compiled binaries (Infer on Java bytecode, SpotBugs).
 - Research tools and papers' named systems that experts cite as static analysers (Saturn, Lint, Splint, Lint-style checkers from the 1970s).
 - A tool by its project name when that is how people say it (Semgrep, mypy).
+- Reverse-engineering suites that analyse a binary without running it: Ghidra, IDA Pro, radare2. (owner, 2026-12-27)
 
 ## Out
 - Dynamic and runtime tools: Valgrind, AddressSanitizer, ThreadSanitizer, fuzzers, profilers, debuggers, KLEE.

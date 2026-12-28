@@ -185,7 +185,7 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - H6280 | HuC6280 (auto)
 - M88000 | Motorola 88000 | 88000 | m88k | Motorola 88000 series | Motorola 88000 line | Motorola 88000 family | 88K | MC88000 (auto)
 - CP1610 | General Instrument CP1610 | GI CP1610 (auto)
-- RCA 1802 | COSMAC | 1802 | CDP1802 | RCA COSMAC (auto)
+- RCA 1802 | COSMAC | 1802 | CDP1802 | RCA COSMAC | COSMAC 1802 (auto)
 - TMS9900 | TI TMS9900 | TI-9900 (auto)
 - Z8000 | Zilog Z8000 | Zilog Z16C01 | Zilog Z16C02 (auto)
 - Am29000 | AMD Am29000 | AMD Am292xx | AMD 292xx embedded processor | 29k | AMD 29000 | Amd29k | A29K (auto)
