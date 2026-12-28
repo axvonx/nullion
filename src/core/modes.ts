@@ -155,6 +155,9 @@ export interface ModeRules {
   readonly scroll: ScrollRules;
   /** Which dynamic-quip lines and rules the mode plays (src/game/quip-engine.ts). */
   readonly quips: 'daily' | 'endless';
+  /** What hangs from the round panel once a run is over, to go back up its stack by (src/ui/house): a house with a pane for
+   *  every room ('day'), one with a single pane and the layer's number ('run'), or nothing. */
+  readonly house: 'day' | 'run' | null;
   /** Depth where the cursor reaches the centre of the Landauer Limit's event horizon and the Singularity Finale takes
    *  over from the reveal (the dive camera stops there too); null: the mode has no finale. */
   readonly singularityDepth: number | null;
@@ -206,6 +209,7 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     forcesScrollMode: false,
     scroll: { capExtra: 4, snapGap: 24, wheelDivisor: 26, arrowStep: 2, pageStep: 12 },
     quips: 'daily',
+    house: 'day',
     singularityDepth: null,
   },
   endless: {
@@ -235,6 +239,7 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     forcesScrollMode: false,
     scroll: ENDLESS_SCROLL,
     quips: 'endless',
+    house: 'run',
     singularityDepth: ENDLESS_SINGULARITY_DEPTH,
   },
   'true-endless': {
@@ -266,6 +271,7 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     forcesScrollMode: true,
     scroll: { ...ENDLESS_SCROLL, capExtra: 30, snapGap: 24, wheelDivisor: 18 },
     quips: 'endless',
+    house: null, // its realms are flat, and scrolled through anyway
     singularityDepth: null, // its realms sit above the Landauer limit
   },
 };

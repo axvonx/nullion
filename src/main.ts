@@ -208,7 +208,7 @@ async function boot() {
         frames: rooms === 'frames',
         music: pick as MusicPick,
         rest: musicRest,
-        playing: () => settings.get().mode === 'scroll' || (DEBUG && new URLSearchParams(location.search).has('depth')) || (game.phase.kind !== 'ready' && game.phase.kind !== 'done'),
+        playing: () => settings.get().mode === 'scroll' || (DEBUG && new URLSearchParams(location.search).has('depth')) || (game.phase.kind !== 'ready' && game.phase.kind !== 'done') || hud.wandering,
         stillOnly: saved.kind === 'ok' && saved.value.until > day && saved.value.game === VERSION,
         onSlow: () => stillUntil.write({ until: day + STILL_DAYS, game: VERSION }),
       }),
@@ -471,7 +471,7 @@ async function boot() {
       sound.setHum(null);
       if (!teleport) world.dive.unseen();
     } else if (hud.manualHidesWorld && !scene.diving) {
-      scene.backdrop?.unseen(); // its hum goes on; a dive is let finish, for the round waits for it
+      scene.backdrop?.unseen(true); // its hum and music go on; a dive is let finish, for the round waits for it
     } else if (hud.worldShows) {
       scene.tick(now);
       if (world) drawn.set(world.dive, (drawn.get(world.dive) ?? 0) + 1);

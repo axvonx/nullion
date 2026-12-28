@@ -466,8 +466,9 @@ export class Dive implements Backdrop {
     return Math.round(-LAP * this.px) + this.high;
   }
 
-  /** Go on building while the world is covered and not drawn (the intro's black). */
-  unseen() {
+  /** Go on building while the world is covered and not drawn (the intro's black, Endless's last screen). Its music stops, unless it is still `heard` (the card catalog). */
+  unseen(heard = false) {
+    if (!heard) this.opts.stage?.follow(null);
     this.moving = false; // as last drawn, it may have been in the middle of a fall
     this.tend();
   }

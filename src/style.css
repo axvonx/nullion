@@ -622,7 +622,7 @@ body {
   100% { background: #fff; color: #fff; border-color: #fff; box-shadow: 0 0 24px 6px rgba(255, 255, 255, 0.7); }
 }
 .endless-whiteout {
-  position: fixed; inset: 0; z-index: 40; background: #fff; pointer-events: none;
+  position: fixed; inset: 0; z-index: 55; background: #fff; pointer-events: none; /* over Endless's last screen too */
   transform-origin: 0 0; will-change: transform;
   transition: transform 420ms cubic-bezier(0.5, 0, 0.75, 0);
 }

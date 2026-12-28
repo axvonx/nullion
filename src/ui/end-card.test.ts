@@ -35,6 +35,8 @@ function setup(game?: Game, endless: EndlessHook | null = null) {
     notify: (m) => notes.push(m),
     openManual: () => undefined,
     endless: () => endless,
+    ending: () => undefined,
+    atEnd: () => true,
   });
   const q = <T extends HTMLElement>(sel: string) => root.querySelector<T>(sel)!;
   return { card, q, notes, setNow: (n: number) => (now = n) };
@@ -297,6 +299,8 @@ describe('EndCard', () => {
       notify: () => undefined,
       openManual: () => undefined,
       endless: () => null,
+      ending: () => undefined,
+      atEnd: () => true,
     });
     expect(consoleEl.classList.contains('has-result')).toBe(false);
     card.show(ROWS, 35, 1);
