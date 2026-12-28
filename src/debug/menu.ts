@@ -18,7 +18,7 @@ import { PlayerMenu, type DataSource, type PlayerProfile } from '../ui/player-me
 import { openSampleAchievements, sampleExtras, sampleProfile } from './player-sample';
 import { enforce } from '../core/enforce';
 import { TIERS, type TierId } from '../core/tiers';
-import { makeDemos } from './demos';
+import { FINISHES, makeDemos, type FinishHow } from './demos';
 import { DEFAULT_PINS, debugEntries, playFinale, statusLine } from './entries';
 import { scrollFinale } from './scroll-finale';
 import { mountInspector } from './inspector';
@@ -93,6 +93,12 @@ export function mountDebugMenu(h: DebugHooks) {
   // `?endcard=1` goes straight to the sample day's end card (for looking at it without the three-minute demo),
   // after the first frame has picked a console form and the day's categories have loaded.
   if (new URLSearchParams(location.search).has('endcard')) window.setTimeout(() => demos.endCard(), 800);
+  // `?finish=usual` (or shallow, perfect) really ends the run that is up, with real answers.
+  const finish = new URLSearchParams(location.search).get('finish');
+  if (finish !== null) {
+    enforce(finish in FINISHES, `?finish=${finish}: no such way`);
+    window.setTimeout(() => void demos.finishRun(finish as FinishHow), 800);
+  }
   // `?tier=<id>` plays one tier's dive, reaction and reveal (Events → the tier demos), for screenshots: once the title
   // is gone (press its start button), so the reveal isn't under it.
   const tierParam = new URLSearchParams(location.search).get('tier');

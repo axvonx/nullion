@@ -11,19 +11,17 @@ queue current").
 - **"Check your spelling":** the words shown when a short guess is one typo away from a rare answer (`writing/console.md`). Claude's draft.
 - **Five plain emoji words still pay 8 frames:** doctor, boat, truck, mailbox, scooter. Unicode counts those emoji as used less than most.
 
-## The cutaway, your way back up the stack (prototype, 2026-12-27)
+## The house, your way back up the stack (online since 0.48.0-alpha)
 
-You picked the cutaway, entered by a little house that hangs from the top panel. Both houses are now drawn: `.lavish/way-back/index.html`, notes in `design/way-back/README.md`. Yours to decide:
+`docs/house.md`; published at your yes, 2026-12-28, with Endless's last screen as recorded. Yours to decide:
 
-- **The big house's roof:** old clay tiles, mossy shakes or thatch. Claude's pick: old clay, the little house's own tiles.
-- **Endless's little house** (you picked One window): what pressing a room in its open, scrollable form does. Claude's pick: open the big house and glide to that room.
-- **The green light for the rest** to plan the build for the game.
-- **Four details, set to Claude's picks on the page:** the panel's answers as shortcuts, no mark for missed critters, the house ending at your deepest layer, and Endless's quick jump using the same house.
-- **The words on the plank** ("Your whole stack" is a placeholder).
+- **On your own phone:** checked at a phone's size on a computer only. Is it smooth, and is the little house easy to hit?
+- **The three labels for screen readers** are drafts: `writing/house.md`.
+- **Quick jump** (`pins/quick-jump.md`) is still to be built; Claude's pick is that it uses this house.
 
 ## The new dive screen (online since 0.46.0-alpha)
 
-Your third round of `.lavish/dive-ui/index.html`, in the game itself: keys on one plate, the live stack with its pictures, and the rope (without its black boxes and rarer list since 0.47.1-alpha). Yours to decide:
+Your third round of `.lavish/dive-ui/index.html`, in the game itself: keys on one plate, the live stack with its pictures, and the rope (without its black boxes and rarer list since 0.48.1-alpha). Yours to decide:
 
 - **On your own phone:** checked at phone sizes on a computer only.
 

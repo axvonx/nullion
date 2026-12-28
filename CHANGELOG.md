@@ -10,6 +10,11 @@ player-facing release notes, when they exist, live in `writing/`.
 
 - Dive screen: the names on the rope lie on the result's own dither instead of black boxes, the rarer tiers are no longer listed below, and under Bit Flip the rope inverts with the screen. The count under the stack says "stack frames" again, small and grey, without its tab. On a phone a new layer no longer explains itself after Unwind further; tap its badge for that. (patch)
 
+## 0.48.0-alpha — 2026-12-28
+
+- World: when a day or an Endless run is over, a little house hangs from the round panel. Press it to step out into the whole house, every room you came through, and go back into any of them. (minor)
+- World: on Endless's last screen, scrolling down brings the top bar in, with the house, and the card has the title and the layers reached like every Endless card. The lowest room of that house is "Goodbye, world!" itself. (minor)
+
 ## 0.47.0-alpha — 2026-12-28
 
 - Field Manual: it is a 3D card catalog now. Every creature has a drawer in each layer it lives in, which you pull out and which unfolds into its page; a dial files the wall by layer, name, rarity or date, a switch turns it round, a latch leaves what is found or new, and a drum runs through it. Without WebGL the flat cabinet stays. (minor)
