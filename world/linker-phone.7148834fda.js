@@ -1,0 +1,1 @@
+P3PHONE.views.linker={cam:{ex:-2.25,eye:1.5,ez:.03,yaw:48.13,f:205,vx:-6,vy:128,fall:{ex:-.02,ez:2.03,f:128,vx:-16,vy:128}},spots:[{id:`l1`,px:[46,222],w:56,h:36},{id:`r1`,px:[146,222],w:56,h:36},{id:`l2`,px:[44,274],w:60,h:40},{id:`r2`,px:[150,274],w:55,h:40}],seats:{rack:true,desk:{px:[50,182],scale:.62},wall:{px:[146,180],scale:.54}}};

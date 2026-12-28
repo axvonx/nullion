@@ -1,0 +1,1 @@
+P3PHONE.views.rtl={cam:{ex:-2.8,eye:45,ez:0,pitch:-89.99,f:880,vx:97.5,vy:156,near:5,far:120},spots:[{id:`l1`,px:[33,236],w:52,h:38},{id:`r1`,px:[151,249],w:60,h:38},{id:`l2`,px:[33,282],w:52,h:38}],seats:{west:{px:[31,187],scale:.76},basin:{px:[151,154],scale:.9}}};

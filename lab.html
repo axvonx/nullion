@@ -1,0 +1,26 @@
+<!doctype html><meta charset="utf-8"><title>lab</title>
+<style>body{margin:0;background:#888;font:12px sans-serif}#f{display:flex;gap:8px;align-items:flex-start}iframe{border:0;transform-origin:0 0}#b button{margin:2px}</style>
+<div id="b"></div><div id="f"></div><pre id="o"></pre>
+<script>
+const P=new URLSearchParams(location.search),k=+(P.get('k')||1),fr=[];
+for(const s of (P.get('s')||'390x844').split(',')){const [w,h]=s.split('x').map(Number);const d=document.createElement('div');d.style.cssText=`width:${w*k}px;height:${h*k}px;overflow:hidden;flex:none`;const i=document.createElement('iframe');i.width=w;i.height=h;i.style.transform=`scale(${k})`;i.src='index.html?'+(P.get('q')||'finish=usual');d.append(i);f.append(d);fr.push(i);
+i.onload=()=>{const e=i.contentDocument.createElement('style');e.textContent='[class^="dbg"],[class*=" dbg"],aside{display:none!important}';i.contentDocument.head.append(e)}}
+const each=fn=>fr.map(i=>fn(i.contentWindow,i.contentDocument));
+const con=d=>d.querySelector('.console');
+const tgt=d=>d.querySelector('[data-el="wordmark"]')||con(d);
+const wheel=n=>each((w,d)=>tgt(d).dispatchEvent(new w.WheelEvent('wheel',{deltaY:n,bubbles:true,cancelable:true})));
+const touch=async(dy,end)=>{for(const i of fr){const w=i.contentWindow,d=i.contentDocument,t=tgt(d);const mk=(type,y)=>t.dispatchEvent(new w.TouchEvent(type,{bubbles:true,cancelable:true,touches:type==='touchend'?[]:[new w.Touch({identifier:1,target:t,clientX:100,clientY:y})]}));mk('touchstart',300);for(let y=0;y<=10;y++){mk('touchmove',300+dy*y/10);await new Promise(r=>setTimeout(r,16))}if(end)mk('touchend',300+dy)}};
+const A={
+ 'wheel up':()=>wheel(-120),'wheel down':()=>wheel(120),'pull 25 hold':()=>touch(25,false),'pull 60':()=>touch(60,true),'pull 8':()=>touch(8,true),
+ 'scroll 300':()=>each((w,d)=>con(d).scrollTop=300),'scroll 0':()=>each((w,d)=>con(d).scrollTop=0),
+ 'to card':()=>each((w,d)=>d.querySelector('[data-el="eodBody"]').scrollIntoView()),'to card -30':()=>each((w,d)=>{d.querySelector('[data-el="eodBody"]').scrollIntoView();con(d).scrollTop-=30}),'to card -120':()=>each((w,d)=>{d.querySelector('[data-el="eodBody"]').scrollIntoView();con(d).scrollTop-=120}),
+ 'press house':()=>each((w,d)=>d.querySelector('.house-key').click()),
+ 'tap house':()=>each((w,d)=>{const e=d.querySelector('.house-key'),b=e.getBoundingClientRect(),o={bubbles:true,cancelable:true,isPrimary:true,pointerId:1,pointerType:'touch',button:0,clientX:b.left+b.width/2,clientY:b.top+b.height/2};e.setPointerCapture=()=>{};e.dispatchEvent(new w.PointerEvent('pointerdown',o));e.dispatchEvent(new w.PointerEvent('pointerup',o))}),
+ 'big top':()=>each((w,d)=>{const e=d.querySelector('.house-big');for(let i=0;i<30;i++)e.dispatchEvent(new w.WheelEvent('wheel',{deltaY:-400,bubbles:true,cancelable:true}))}),
+ 'big end':()=>each((w,d)=>{const e=d.querySelector('.house-big');for(let i=0;i<30;i++)e.dispatchEvent(new w.WheelEvent('wheel',{deltaY:400,bubbles:true,cancelable:true}))}),
+ 'enter 1':()=>each((w,d)=>d.querySelectorAll('.house-rooms button')[1].click()),
+ 'show':()=>each((w,d)=>d.querySelector('[data-el="eodShow"]').click()),
+ 'measure':()=>{o.textContent=each((w,d)=>{const R=s=>{const e=d.querySelector(s);if(!e)return null;const b=e.getBoundingClientRect();return [b.left,b.top,b.right,b.bottom].map(v=>Math.round(v)).join(' ')};const st=d.querySelector('#app').style;const c=con(d);return JSON.stringify({win:w.innerWidth+'x'+w.innerHeight,key:R('.house-key'),card:R('.console'),word:R('[data-el="wordmark"]'),top:st.getPropertyValue('--card-top'),rest:st.getPropertyValue('--card-rest'),st:c&&c.scrollTop,ch:c&&c.clientHeight,sh:c&&c.scrollHeight,stack:R('.layer-stack'),slots:R('.slots')})}).join('\n')},
+};
+for(const n in A){const x=document.createElement('button');x.textContent=n;x.onclick=A[n];b.append(x)}
+</script>

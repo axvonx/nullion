@@ -1,0 +1,1 @@
+P3PHONE.views.vmm={cam:{ex:0,eye:3.2,ez:0,f:232,vx:97,vy:126},spots:[{id:`l1`,px:[47,288],floor:0,w:60,h:44},{id:`r1`,px:[150,288],floor:0,w:60,h:44},{id:`l2`,px:[66,208],w:38,h:36},{id:`r2`,px:[130,208],w:38,h:36}],seats:{disk:{at:[-2.05,.7,10.75],yaw:8,scale:.46},card:{at:[2,.7,10.75],yaw:-8,scale:.46}}};
