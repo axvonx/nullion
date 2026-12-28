@@ -263,7 +263,7 @@ export class House {
     const under = run.face === 'day' ? 4 : 14; // the daily's rock ends in a point, which may reach over the card's edge
     const { whole, fold } = this.sizes(run);
     const top = bar.offsetTop + Math.round(toCss(chip)) + 6 + under;
-    this.hangsTo = bar.offsetTop + Math.round(toCss(chip)) + HANG_TOP + 8 + whole * 2 + 12; // and the plate it hangs on
+    this.hangsTo = bar.offsetTop + Math.round(toCss(chip)) + HANG_TOP + 8 + whole * 2 + 24; // the plate it hangs on, and a little sky
     this.roomMade = this.up(run);
     this.root.style.setProperty('--card-top', `${top + (whole - this.roomMade) * 2}px`);
     this.root.style.setProperty('--card-rest', `${top + (whole - fold) * 2}px`);
