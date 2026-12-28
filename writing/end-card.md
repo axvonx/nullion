@@ -1,6 +1,6 @@
 # End card
 
-The end-of-day card: headlines, the next-day footer, the Field Manual button and row details.
+The end-of-day card: headlines, the next-day footer, the Card Catalog button and row details.
 
 ## end-card.headline.daily
 where: the share text’s headline, in the daily game
@@ -82,7 +82,7 @@ status: draft
 New stack ready {sq} reload
 
 ## end-card.manual.found
-where: the line under “Field Manual” on the end card button
+where: the line under “Card Catalog” on the end card button
 when: the day is over and at least one page is logged
 max: 80
 vars: {found}
@@ -91,7 +91,7 @@ status: draft
 {found} logged {sq} click characters & props to log more
 
 ## end-card.manual.none
-where: the line under “Field Manual” on the end card button
+where: the line under “Card Catalog” on the end card button
 when: the day is over and no page is logged yet
 max: 80
 status: draft

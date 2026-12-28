@@ -10,8 +10,8 @@ import type { Stuff } from './stuff';
 import { misprint, ownWear, scuff } from './wear';
 
 /**
- * What stands round the wall: a beam with the line to type on, and the controls. On a wide window those have a panel at the right: a dial,
- * a latch, a switch and a drum. On a phone they stand in one row along the bottom, each over a plate that says what it is set to.
+ * What stands round the wall: a beam with the line to type on, and the controls. Those have a panel at the right: a dial,
+ * a latch, a switch and a drum. A phone has plain buttons in their place (ui/manual/bar.ts), and here only the beam.
  */
 
 /** The dial's stops, in degrees from the top. */
@@ -20,8 +20,6 @@ const MOST = 125;
 /** The drum: its radius and width, and the angle from one name to the next. */
 const ROUND = 3.7, BROAD = 7.4, NOTCH = 0.42;
 const IDLE = '#4a3a26', SLOT = '#1b0f06';
-/** Layer of what is only felt, never drawn. */
-export const FELT = 2;
 
 export interface Name {
   no: string;
@@ -54,15 +52,11 @@ type Part = Control['at'];
 
 export interface Room {
   phone: boolean;
-  plain: boolean;
-  /** Inches: the window at the wall, the eye's distance, and the wall's left edge and width. */
+  /** Inches: the window at the wall, and the wall's left edge and width. */
   w: number;
   h: number;
-  far: number;
   left: number;
   wall: number;
-  /** How high the row at the bottom is. */
-  foot: number;
   /** The line to type on. */
   line: number;
   lineX: number;
@@ -86,8 +80,6 @@ export class Panel {
   private readonly lever: Mesh;
   private readonly ink: Record<'line' | 'dial' | 'latch' | 'turn' | 'drum', { g: Pen2D; t: Texture }>;
   private readonly lineOn: MeshStandardMaterial;
-  private readonly rows: Record<'dial' | 'turn' | 'latch', { plate: Group; g: Pen2D; t: Texture }>;
-  private readonly pads: Record<'turn' | 'latch', { group: Group; knob: Mesh }>;
   private readonly mine: BufferGeometry[] = [];
   private set_: Setting | null = null;
   private names: readonly Name[] = [];
@@ -141,29 +133,6 @@ export class Panel {
     this.turn.add(thing(holder(2.4, 6.24, 0.14), s.trim, 0, 0, 0.1), face('turn', new PlaneGeometry(2.4, 6.24), 0.12, 'turn'), this.lever);
     mark(this.turn, 'turn');
     this.buildDrum();
-
-    const plate = (part: Part) => {
-      const { g, t } = inked(400, 130), W = 2.35, group = new Group();
-      group.add(thing(holder(W, W * 0.325, 0.12), s.trim, 0, 0, 0.1), thing(new PlaneGeometry(W, W * 0.325), s.label(t), 0, 0, 0.12, false));
-      mark(group, part);
-      return { plate: group, g, t };
-    };
-    this.rows = { dial: plate('knob'), turn: plate('turn'), latch: plate('latch') };
-    const pad = (part: Part, stops: number) => {
-      const w = 2.2, h = 1.35, g = sheet(260, (260 * h) / w), mid = g.canvas.height / 2, group = new Group(), knob = thing(handle(0.5, 0.86), s.brass);
-      g.fillStyle = LABEL;
-      g.fillRect(0, 0, 260, g.canvas.height);
-      scuff(g, 260, g.canvas.height, stops);
-      g.fillStyle = SLOT;
-      g.beginPath();
-      g.roundRect(40, mid - 11, 180, 22, 11);
-      g.fill();
-      for (let i = 0; i < stops; i++) g.fillRect(46 + (i * 168) / (stops - 1) - 2, mid - 40, 4, 16);
-      group.add(thing(holder(w, h, 0.12), s.trim, 0, 0, 0.1), thing(new PlaneGeometry(w, h), s.card(g.canvas), 0, 0, 0.12, false), knob);
-      mark(group, part);
-      return { group, knob };
-    };
-    this.pads = { turn: pad('turn', 2), latch: pad('latch', 3) };
   }
 
   private buildDrum(): void {
@@ -209,9 +178,7 @@ export class Panel {
     beam.position.set(0, top - 2.35, 0);
     sill.add(own(block(3, v.h + 6, 2.2, 0.16, 'y', 57, FRAME), s.frame, v.left - 1.52, 0, 0.4));
     sill.visible = !v.phone;
-    if (v.plain) this.con.clear();
-    else if (v.phone) this.buildRow(v, own);
-    else {
+    if (!v.phone) {
       const right = v.left + v.wall, room = v.w / 2 - right;
       con.add(own(block(room + 1, v.h + 2, 2.4, 0.2, 'y', 54, FRAME), s.frame, 0.5, 0, 0.5));
       con.position.set(right + room / 2 + 0.1, 0, 0);
@@ -230,50 +197,12 @@ export class Panel {
     this.changed = true;
   }
 
-  /** The row stands well in front of the wall, so what is set in inches is moved to where the eye sees it. */
-  private buildRow(v: Room, own: (g: BufferGeometry, m: Stuff['frame'], x: number, y: number, z: number) => Mesh): void {
-    const { con } = this, edge = v.w / 2, cy = -v.h / 2 + v.foot / 2;
-    con.position.set(0, cy, 0);
-    con.add(own(block(v.w + 4, v.foot + 1, 2.4, 0.2, 'x', 53, 12), this.s.frame, 0, 0, 0.6));
-    const near = (y: number, z: number) => {
-      const f = (v.far - z) / v.far;
-      return [f, (y + cy) * f - cy] as const;
-    };
-    const put = (o: Object3D, x: number, y: number, k = 1, z = 1.8) => {
-      const [f, to] = near(y, z);
-      o.position.set(x * f, to, z);
-      o.scale.setScalar(k);
-      con.add(o);
-    };
-    // a finger has the whole column of a control, not only what is seen of it
-    const zone = (part: Part, x: number, w: number) => {
-      const [f, to] = near(-0.2, 1.9), m = new Mesh(new PlaneGeometry(w, 3.6));
-      m.position.set(x * f, to, 1.82);
-      m.userData.part = part;
-      m.layers.set(FELT);
-      this.mine.push(m.geometry);
-      con.add(m);
-    };
-    put(this.dial, -edge + 1.6, 0.6, 0.3);
-    put(this.rows.dial.plate, -edge + 1.6, -1.2);
-    put(this.pads.turn.group, -edge + 4.2, 0.6);
-    put(this.rows.turn.plate, -edge + 4.2, -1.2);
-    put(this.drum, 1.5, -0.1, 0.43, 0.5);
-    put(this.pads.latch.group, edge - 1.45, 0.6);
-    put(this.rows.latch.plate, edge - 1.45, -1.2);
-    zone('knob', -edge + 1.5, 3);
-    zone('turn', -edge + 4.35, 2.7);
-    zone('latch', edge - 1.5, 3);
-  }
-
   /** What a control takes up, as two corners in the world: for a finger, a cursor or a screen reader. */
   corners(part: 'line' | 'dial' | 'latch' | 'turn' | 'drum'): [Vector3, Vector3] {
     const of = (o: Object3D, w: number, h: number, z = 0) => [new Vector3(-w / 2, h / 2, z), new Vector3(w / 2, -h / 2, z)].map((p) => o.localToWorld(p)) as [Vector3, Vector3];
     this.group.updateMatrixWorld(true);
     if (part === 'line') return of(this.beam.children[2]!, this.line, 1.3);
     if (part === 'drum') return of(this.drum, BROAD, 2 * ROUND * 0.93, ROUND);
-    const felt = this.con.children.find((o) => o.layers.isEnabled(FELT) && o.userData.part === (part === 'dial' ? 'knob' : part));
-    if (felt) return of(felt, part === 'turn' ? 2.7 : 3, 3.6);
     return part === 'dial' ? of(this.dial, 7.6, 7.6) : part === 'latch' ? of(this.latch, 7.8, 1.9) : of(this.turn, 2.4, 6.24);
   }
   /** The middle of the dial. */
@@ -285,9 +214,9 @@ export class Panel {
   part(o: Object3D, uv: { x: number; y: number } | undefined): Control | null {
     const part = o.userData.part as Part | undefined;
     if (!part) return null;
-    if (part === 'latch') return { at: 'latch', to: this.phone || !uv ? null : clamp(Math.floor(uv.x * 3), 0, 2) };
+    if (part === 'latch') return { at: 'latch', to: !uv ? null : clamp(Math.floor(uv.x * 3), 0, 2) };
     if (part !== 'dial') return { at: part };
-    if (this.phone || !uv) return { at: 'dial', to: null };
+    if (!uv) return { at: 'dial', to: null };
     const x = uv.x - 0.5, y = uv.y - 0.5;
     return { at: 'dial', to: y > 0.05 ? (x < 0 ? 1 : 2) : y > -0.36 ? (x < 0 ? 0 : 3) : null };
   }
@@ -320,6 +249,7 @@ export class Panel {
 
   /** `pos`: where the drum is. `spinning`: it is drawn by itself, for it turns. True while anything moves. */
   step(dt: number, pos: number): boolean {
+    if (this.phone) return false; // nothing of it is there
     const to = (now: number, goal: number, near: number) => {
       const next = now + (goal - now) * (this.still ? 1 : Math.min(1, dt * 16));
       return Math.abs(goal - next) < near ? goal : next;
@@ -334,8 +264,6 @@ export class Panel {
     this.knob.rotation.z = (-this.angle * Math.PI) / 180;
     this.slider.position.set(-2.6 + this.latchAt * 2.6, -0.47, 0.1);
     this.lever.position.set(0, 0.62 - this.turnAt * 1.24, 0.1);
-    this.pads.turn.knob.position.x = -0.68 + this.turnAt * 1.36;
-    this.pads.latch.knob.position.x = -0.7 + this.latchAt * 0.7;
     this.spokes.rotation.x = -pos * NOTCH;
     this.inkDrum(pos);
     return moved;
@@ -365,16 +293,6 @@ export class Panel {
     this.inkDial();
     this.inkLatch();
     this.inkTurn();
-    const { hows, how, ends, turned, whiches, which } = this.set_;
-    for (const [k, words] of [['dial', hows[how]!], ['turn', ends[turned ? 1 : 0]], ['latch', whiches[which]!]] as const) {
-      const { g, t } = this.rows[k];
-      this.blank(g, 7);
-      g.fillStyle = RED;
-      g.textAlign = 'center';
-      fitted(g, words, 376, 84);
-      g.fillText(words, 200, 94);
-      t.needsUpdate = true;
-    }
     this.changed = true;
   }
 
@@ -413,7 +331,7 @@ export class Panel {
       g.lineTo(Math.cos(q) * (big ? 240 : 226), Math.sin(q) * (big ? 240 : 226));
       g.stroke();
     }
-    if (!this.phone) {
+    {
       g.textAlign = 'center';
       g.textBaseline = 'middle';
       hows.forEach((words, i) => {

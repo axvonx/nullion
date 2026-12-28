@@ -22,8 +22,8 @@ import { type Hit, Wall } from '../../render/catalog/wall';
 import { hasModel } from '../../render/models/files';
 import { text } from '../../text';
 import { manualIconSvg } from '../manual-icon';
+import { Bar, BAR } from './bar';
 import { button, isSecondFinger, make } from './dom';
-import { FOOT, PHONE_KIND, PhoneControls } from './phone';
 import { readPlace, writePlace } from './place';
 import { castUrl, figureOf, spriteFor } from './plate';
 import { howToReach } from './reach';
@@ -94,6 +94,8 @@ export class Catalog {
   private readonly keys: Record<'dial' | 'latch' | 'turn', HTMLButtonElement>;
   private readonly said = make('p', 'ct-said');
   private readonly page = make('section', 'ct-page');
+  /** What a phone has in place of the dial, the latch, the switch and the drum. */
+  private readonly bar = new Bar({ file: (i) => this.file(HOWS[i]!), flip: () => this.flip(), show: (i) => this.show(WHICHES[i]!), goTo: (i) => this.toSection(i) });
   private readonly wall: Wall;
   private readonly watch: ResizeObserver;
   private readonly life = new AbortController();
@@ -126,8 +128,6 @@ export class Catalog {
   private afterwards: (() => void) | null = null;
   private press: Press | null = null;
   private sized = '';
-  private phone: PhoneControls | null = null;
-  private slipped: string | null = null;
 
   /** `lost`: it cannot be drawn any more, and has to be given up. */
   constructor(grain: Grain, lost: () => void) {
@@ -145,7 +145,7 @@ export class Catalog {
     for (const [k, v] of Object.entries({ role: 'slider', 'aria-orientation': 'vertical', 'aria-label': text('cabinet.wheel.label') })) grip.setAttribute(k, v);
     said.setAttribute('role', 'status');
     page.hidden = true;
-    el.append(canvas, line, this.keys.dial, this.keys.latch, this.keys.turn, grip, page, said);
+    el.append(canvas, line, this.keys.dial, this.keys.latch, this.keys.turn, grip, this.bar.el, page, said);
 
     this.wall = new Wall(canvas, grain, {
       sound: (name, o) => sound.playDrawer(name as DrawerSound, o),
@@ -157,18 +157,6 @@ export class Catalog {
       missing: (e) => reportError(e),
     }, { back: text('cabinet.page.shut') });
     this.wall.calm = reducedMotion();
-    if (PHONE_KIND) {
-      this.wall.plain = { foot: FOOT[PHONE_KIND], rail: PHONE_KIND === 'rail' };
-      this.phone = new PhoneControls(PHONE_KIND, {
-        file: (i) => this.file(HOWS[i]!), flip: () => this.flip(), show: (i) => this.show(WHICHES[i]!), jump: (i) => this.jump(i),
-        open: (i) => {
-          this.slipped = null;
-          this.act(i);
-          return this.slipped;
-        },
-      });
-      el.append(this.phone.el);
-    }
     canvas.addEventListener('webglcontextlost', () => signal.aborted || lost(), { signal });
     void sound.wantDrawers();
 
@@ -199,7 +187,6 @@ export class Catalog {
     this.life.abort();
     clearTimeout(this.typing);
     this.watch.disconnect();
-    this.phone?.dispose();
     this.wall.dispose();
     this.el.remove();
   }
@@ -219,14 +206,15 @@ export class Catalog {
 
   /** One step back: from an open drawer to the wall, from a search to all of it. False when there is nothing to step back from. */
   back(): boolean {
-    if (this.phone?.close()) return true;
-    if (this.shown) this.pushBack();
+    if (this.bar.isUp) this.bar.shut();
+    else if (this.shown) this.pushBack();
     else if (this.query || this.line.value) this.search('');
     else return false;
     return true;
   }
 
   find(): void {
+    this.bar.shut();
     const go = () => {
       this.line.focus({ preventScroll: true });
       this.line.select();
@@ -277,7 +265,6 @@ export class Catalog {
     this.sort();
     this.wall.file(this.cells.map((c) => c.front), { row, roll, answers: this.query !== '' });
     this.settings();
-    this.phone?.fill(this.cells);
     this.byDrum = false;
     this.chosen = null;
     this.last = -1;
@@ -319,7 +306,7 @@ export class Catalog {
     this.keys.dial.setAttribute('aria-label', `${text('cabinet.filing.label')}: ${hows[HOWS.indexOf(how)]}`);
     this.keys.latch.setAttribute('aria-label', `${text('cabinet.wall.latch')}: ${whiches[WHICHES.indexOf(which)]}`);
     this.keys.turn.setAttribute('aria-label', `${text('cabinet.wall.order')}: ${ends[Number(this.turned[how])]}`);
-    this.phone?.set({ hows, how: HOWS.indexOf(how), ends, turned: this.turned[how], whiches, which: WHICHES.indexOf(which), sections: this.sections.map((section) => ({ section, note: noteOf(section, which) })) });
+    this.bar.set({ hows, how: HOWS.indexOf(how), ends, turned: this.turned[how], whiches, which: WHICHES.indexOf(which), sections: this.sections.map((section) => ({ section, note: noteOf(section, which) })) });
     this.grip.setAttribute('aria-valuemin', '1');
     this.grip.setAttribute('aria-valuemax', String(names.length));
   }
@@ -437,7 +424,6 @@ export class Catalog {
     this.last = i;
     sound.playDrawer('locked');
     sound.playDrawer('paper', { wait: 0.3, gain: 0.8 });
-    this.slipped = words;
     this.wall.tell(i, words);
     this.say(words);
   }
@@ -661,11 +647,11 @@ export class Catalog {
     const { el } = this, { clientWidth: w, clientHeight: h } = el, zoom = w ? el.getBoundingClientRect().width / w : 1, dense = window.devicePixelRatio * zoom, now = `${w}|${h}|${dense}`;
     if (!w || !h || now === this.sized) return;
     this.sized = now;
-    this.wall.size(w, h, dense, CLOSE);
-    if (this.phone) {
-      this.phone.el.hidden = !this.wall.phone;
-      el.classList.toggle('is-plain', this.wall.phone);
-    }
+    this.wall.size(w, h, dense, { corner: CLOSE, bar: BAR });
+    const { phone } = this.wall;
+    if (!phone) this.bar.shut();
+    this.bar.el.hidden = !phone;
+    for (const c of [this.grip, ...Object.values(this.keys)]) c.hidden = phone;
   }
 
   // ---- the drum
@@ -684,7 +670,7 @@ export class Catalog {
       const to = this.sectionAt();
       if (to !== this.drumTo) {
         this.drumTo = to;
-        drum.to(to);
+        if (!wall.phone) drum.to(to);
         this.announceDrum();
       }
     } else if (!drum.moving && wall.at === wall.goal) {
@@ -704,17 +690,18 @@ export class Catalog {
     this.last = -1;
     this.announceDrum();
   }
-  private jump(i: number): void {
-    sound.playDrawer('notch', { gap: 0.03 });
-    this.byDrum = false;
+  /** On a phone: at once to a section. */
+  private toSection(i: number): void {
+    sound.playDrawer('notch');
     this.last = -1;
     this.wall.scrollTo(this.rowOf(i ? this.starts[i]! : 0));
     this.chosen = { section: i, goal: this.wall.goal };
     this.drumTo = i;
-    this.phone?.scrollTo(i);
-    this.phone?.here(i);
+    this.announceDrum();
+    this.wall.wake();
   }
   private nudge(by: number): void {
+    if (this.wall.phone) return this.toSection(Math.max(0, Math.min(this.sections.length - 1, this.drumTo + by)));
     this.byDrum = true;
     this.drum.nudge(by);
     this.wall.wake();
@@ -726,7 +713,7 @@ export class Catalog {
   }
   private announceDrum(): void {
     const s = this.sections[this.drumTo];
-    this.phone?.here(this.drumTo);
+    this.bar.here(this.drumTo);
     this.grip.setAttribute('aria-valuenow', String(this.drumTo + 1));
     if (s) this.grip.setAttribute('aria-valuetext', s.sealed ? text('cabinet.wheel.sealed', { name: s.name }) : s.name);
   }

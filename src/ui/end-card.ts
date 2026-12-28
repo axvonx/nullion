@@ -83,7 +83,7 @@ export const END_CARD_HTML = `
           <ol class="record" data-el="record"></ol>
           <div class="result-share" data-el="share"><button type="button" class="ui-key ui-key--primary share-big" data-el="copy"></button><div class="endless-best" data-el="endlessBest" hidden></div><button type="button" class="ui-key ui-key--endless endless-go" data-el="endlessBtn" hidden></button><button type="button" class="ui-key ui-key--secondary endless-back" data-el="endlessBack" hidden></button></div>
           <div class="stats" data-el="stats" hidden></div>
-          <div class="result-manual"><button type="button" class="fm-end" data-el="manualEndBtn"><span class="fm-end-top"><span class="fm-end-book" data-el="manualEndBook"><span class="hud-book-badge" data-el="manualEndBadge" hidden></span></span><span class="fm-end-text"><strong data-el="manualEndTitle">Field Manual</strong><span class="fm-end-sub" data-el="manualEndSub"></span></span></span><span class="fm-end-photos" data-el="manualEndPhotos" hidden></span></button></div>
+          <div class="result-manual"><button type="button" class="fm-end" data-el="manualEndBtn"><span class="fm-end-top"><span class="fm-end-book" data-el="manualEndBook"><span class="hud-book-badge" data-el="manualEndBadge" hidden></span></span><span class="fm-end-text"><strong data-el="manualEndTitle">Card Catalog</strong><span class="fm-end-sub" data-el="manualEndSub"></span></span></span><span class="fm-end-photos" data-el="manualEndPhotos" hidden></span></button></div>
           <div class="result-links" data-el="resultLinks"></div>
           <button type="button" class="ui-key ui-key--quiet eod-hide" data-el="eodHide" aria-label="Hide this card to look at the world behind it">hide ▾</button>
           <div class="build-tag" data-el="buildTag"><span class="build-wm" data-wm="nullion">nullion</span> v${VERSION} · ${BANK_LABEL}</div>
@@ -259,7 +259,7 @@ export class EndCard {
       setSqText(this.els.manualEndSub, found > 0 ? text('end-card.manual.found', { found }) : text('end-card.manual.none'));
       this.els.manualEndBadge.textContent = String(unread);
       this.els.manualEndBadge.hidden = unread === 0;
-      this.els.manualEndBtn.setAttribute('aria-label', unread > 0 ? `Field Manual (${unread} new)` : 'Field Manual');
+      this.els.manualEndBtn.setAttribute('aria-label', unread > 0 ? `Card Catalog (${unread} new)` : 'Card Catalog');
       const recent = manualStore.recentSightings(MANUAL_PHOTOS);
       this.els.manualEndPhotos.replaceChildren(
         ...recent.map(({ entryId, layer }) => {

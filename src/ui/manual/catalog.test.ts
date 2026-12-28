@@ -8,6 +8,7 @@ import type { Front } from '../../render/catalog/front';
 import type { Page } from '../../render/catalog/opened';
 import { Missing } from '../../render/models/missing';
 import { store } from '../../storage';
+import { text } from '../../text';
 import { PLACE } from './place';
 
 /** The wall without its pictures: what it was told, and hooks that answer at once. */
@@ -37,10 +38,12 @@ vi.mock('../../render/catalog/wall', () => ({
     scrollTo(r: number) { this.at = this.goal = r; }
     rect() { return { x: 0, y: 0, w: 10, h: 100 }; }
     openedAt() { return [0, 0]; } tabAt() { return [0, 0]; } linkAt() { return [0, 0]; }
-    size() {} set() {} reveal() {} wake() {} point() {} hold() {} hit() { return aim.at; }
+    phone = narrow.on; size() {} set() {} reveal() {} wake() {} point() {} hold() {} hit() { return aim.at; }
     dispose() { this.disposed = true; }
   },
 }));
+/** Whether the window is a phone's. */
+const narrow = vi.hoisted(() => ({ on: false }));
 /** What the pointer is over. */
 const aim = vi.hoisted(() => ({ at: { at: 'nothing' } as object }));
 const files = vi.hoisted(() => ({ get: () => Promise.resolve({}) as Promise<unknown> }));
@@ -66,6 +69,7 @@ beforeEach(() => {
   document.body.replaceChildren();
   walls.length = 0;
   aim.at = { at: 'nothing' };
+  narrow.on = false;
   files.get = () => Promise.resolve({});
   manualStore.reset();
   store.record('manual.spread', PLACE).remove();
@@ -128,6 +132,53 @@ describe('the card catalog', () => {
     expect(wall().list.filter(thing)).toHaveLength(1);
     press('Escape');
     expect(wall().list.filter(thing)).toHaveLength(2);
+  });
+});
+
+describe('the buttons on a phone', () => {
+  const key = (k: string) => q(`.cb-key.is-${k}`)!, said = (k: string) => key(k).querySelector('b')!.textContent, rows = () => [...document.querySelectorAll<HTMLElement>('.cb-go')];
+  beforeEach(() => {
+    narrow.on = true;
+    vi.spyOn(HTMLElement.prototype, 'clientWidth', 'get').mockReturnValue(390);
+    vi.spyOn(HTMLElement.prototype, 'clientHeight', 'get').mockReturnValue(844);
+    STACK_ORDER.forEach((l) => manualStore.noteReached(l));
+    manualStore.log(many.id, first);
+  });
+
+  it('stand in place of the dial and the drum, which a phone does not have', async () => {
+    await opened();
+    expect(q('.cb')!.hidden).toBe(false);
+    expect([...document.querySelectorAll<HTMLElement>('.ct-key, .ct-drum')].every((c) => c.hidden)).toBe(true);
+  });
+  it('go to a layer, whose name then stands on the button', async () => {
+    await opened();
+    key('place').click();
+    expect(rows()).toHaveLength(STACK_ORDER.length);
+    const name = rows()[5]!.querySelector('b')!.textContent!;
+    rows()[5]!.click();
+    expect(rows()).toHaveLength(0);
+    expect(said('place')).toContain(name);
+  });
+  it('sort, turn the order round and show only what was found', async () => {
+    await opened();
+    const all = wall().list.length;
+    key('sort').click();
+    rows()[2]!.click();
+    expect(said('sort')).toBe(text('cabinet.filing.rarity'));
+    key('sort').click();
+    q('.cb-order [aria-pressed="false"]')!.click();
+    key('sort').click();
+    expect(q('.cb-order [aria-pressed="true"]')!.textContent).toBe(text('cabinet.order.rare'));
+    key('show').click();
+    rows()[1]!.click();
+    expect(said('show')).toBe(text('cabinet.which.found'));
+    expect(wall().list.length).toBeLessThan(all);
+  });
+  it('close their list with Escape, which gives the button the focus back, and not the catalog', async () => {
+    const m = await opened();
+    key('show').click();
+    press('Escape');
+    expect([rows().length, m.isOpen, document.activeElement]).toEqual([0, true, key('show')]);
   });
 });
 

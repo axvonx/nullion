@@ -46,7 +46,7 @@ Your saved stats could not be read ({reason}) and were reset.
 
 ## notices.storage.reset
 where: the dismissible notice bar at the top of the page (an error)
-when: saved data without a notice of its own (settings, the Endless run log or best, the Field Manual's place) was unreadable and is reset
+when: saved data without a notice of its own (settings, the Endless run log or best, the Card Catalog's place) was unreadable and is reset
 max: 160
 vars: {reason}
 status: draft
@@ -64,21 +64,21 @@ How to play could not load its answers ({reason}). Try again in a moment.
 
 ## notices.manual.unreadable
 where: the dismissible notice bar at the top of the page (an error)
-when: the page loads and the saved Field Manual is unreadable
+when: the page loads and the saved Card Catalog is unreadable
 max: 140
 vars: {reason}
 status: draft
 
-Your Field Manual could not be read ({reason}) and was reset.
+Your Card Catalog could not be read ({reason}) and was reset.
 
 ## notices.manual.dropped
 where: the dismissible notice bar at the top of the page (an error)
-when: the page loads and the saved Field Manual names pages that no longer exist
+when: the page loads and the saved Card Catalog names pages that no longer exist
 max: 200
 vars: {pages}
 status: draft
 
-Some Field Manual pages no longer exist and were removed: {pages}.
+Some Card Catalog pages no longer exist and were removed: {pages}.
 
 ## notices.manual.dropped-many
 where: the dismissible notice bar at the top of the page (an error)
@@ -87,7 +87,7 @@ max: 200
 vars: {count}, {pages}
 status: draft
 
-{count} Field Manual pages no longer exist and were removed, among them {pages}.
+{count} Card Catalog pages no longer exist and were removed, among them {pages}.
 
 ## notices.endless.invalid
 where: the dismissible notice bar at the top of the page (an error)

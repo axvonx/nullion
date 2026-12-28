@@ -10,6 +10,7 @@
 
 .ct-drum { position: absolute; touch-action: none; cursor: grab; }
 .ct-drum:active { cursor: grabbing; }
+.ct :is(.ct-key, .ct-drum)[hidden] { display: none; }
 .ct-key { position: absolute; padding: 0; border: 0; background: none; pointer-events: none; }
 :is(.ct-key, .ct-drum):focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
 .ct.is-open :is(.ct-line, .ct-drum, .ct-key) { visibility: hidden; }

@@ -20,12 +20,12 @@ status: draft
 Restart
 
 ## menu.manual
-where: a small menu button that opens the Field Manual, in the daily game
+where: a small menu button that opens the Card Catalog, in the daily game
 when: the menu is open during the day
 max: 16
 status: draft
 
-Field Manual
+Card Catalog
 
 ## menu.settings
 where: a small menu button that opens Settings, in the daily game

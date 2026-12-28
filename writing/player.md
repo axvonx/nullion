@@ -416,7 +416,7 @@ when: the tab is shown
 max: 16
 status: draft
 
-Field Manual
+Card Catalog
 
 ## player.achievements.group.secret
 where: a shelf heading on the Achievements tab

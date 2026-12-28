@@ -55,7 +55,7 @@ describe('EndCard', () => {
       expect(t.q('[data-el="manualEndPhotos"]').hidden).toBe(false);
       expect(t.q('[data-el="manualEndPhotos"]').querySelectorAll('.fm-photo canvas')).toHaveLength(1);
       expect(t.q('[data-el="manualEndBadge"]').textContent).toBe('1');
-      expect(t.q('[data-el="manualEndBtn"]').getAttribute('aria-label')).toBe('Field Manual (1 new)');
+      expect(t.q('[data-el="manualEndBtn"]').getAttribute('aria-label')).toBe('Card Catalog (1 new)');
     } finally {
       manualStore.reset();
     }

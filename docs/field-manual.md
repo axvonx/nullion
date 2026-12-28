@@ -24,7 +24,7 @@ current approved `writing/manual/**/*.md` entries (names, blurbs, notes) are sca
 
 ## The card catalog: a wall of drawers in 3D (2026-12-28)
 
-What players see, on computers and phones. Design: `docs/superpowers/specs/2026-12-28-card-catalog-design.md`; four rounds of prototype with the owner
+What players see, on computers and phones. They know it as the **Card Catalog** (owner, 2026-12-28); the code, its files and these docs still say Field Manual. Design: `docs/superpowers/specs/2026-12-28-card-catalog-design.md`; four rounds of prototype with the owner
 are in `.lavish/field-guide-drawers` (not in git). The flat cabinet below is what a browser without WebGL gets, or one that loses it.
 
 - **Three parts.** `src/game/catalog-file.ts` says which drawers stand where (no DOM). `src/render/catalog/` draws them. `src/ui/manual/catalog.ts` is what
@@ -39,7 +39,8 @@ are in `.lavish/field-guide-drawers` (not in git). The flat cabinet below is wha
 - **Handwriting** (`pen.ts`) is the game's own letters copied by hand, with every letter drawn a little differently.
 - **Kept as pictures** (`bake.ts`): a drawer that stands still is drawn once with its lamps and shadows, and a frame lays those pictures side by side. Only what moves is
   drawn live, and nothing is drawn when nothing moves. Anything new on the wall has to go through `Baker.shot`, or a phone pays for it every frame.
-- **On a phone** the controls stand in one row at the bottom, each with a place to touch larger than it looks.
+- **On a phone** (narrower than 620 px) three plain buttons stand under the wall in place of the dial, the latch, the switch and the drum: Go to, Sort, Show (`bar.ts`), each of which
+  raises a list (owner, 2026-12-28: "the phone should use something less tactile and more practical"). The wall and the drawers are the same.
 - **Sounds:** `docs/sound.md`, "The card catalog".
 
 ## The flat cabinet: drawers of cards, and paper pages (2026-12-25)

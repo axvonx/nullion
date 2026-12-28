@@ -245,7 +245,7 @@ export class Hud {
     mount.innerHTML = `
       <canvas class="scene" aria-label="Your cursor descending through the software stack"></canvas>
       <header class="bar" data-el="bar">
-        <span class="bar-left" data-el="barLeft"><button type="button" class="hud-book float" data-el="hudBook" aria-label="Field Manual"><span class="hud-book-badge" data-el="hudBookBadge" hidden></span></button></span>
+        <span class="bar-left" data-el="barLeft"><button type="button" class="hud-book float" data-el="hudBook" aria-label="Card Catalog"><span class="hud-book-badge" data-el="hudBookBadge" hidden></span></button></span>
         <span class="bar-mid"><span class="chip slots float" data-el="slots" aria-label="Round scores"></span></span>
         <span class="bar-right" data-el="barRight"><span class="chip hearts float" data-el="hearts" hidden></span><button type="button" class="ui-key ui-key--icon help-btn float" data-el="helpBtn" aria-label="How to play" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">?</button></span>
       </header>
@@ -380,7 +380,7 @@ ${REVEAL_HTML}`;
       this.els.hudBookBadge.textContent = String(unread);
       this.els.hudBookBadge.hidden = unread === 0;
       this.els.hudBook.classList.toggle('has-unread', unread > 0);
-      this.els.hudBook.setAttribute('aria-label', unread > 0 ? `Field Manual (${unread} new)` : 'Field Manual');
+      this.els.hudBook.setAttribute('aria-label', unread > 0 ? `Card Catalog (${unread} new)` : 'Card Catalog');
     };
     syncManualBadges();
     manualStore.subscribe(syncManualBadges);

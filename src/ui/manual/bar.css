@@ -1,0 +1,27 @@
+/* The card catalog's buttons on a phone (bar.ts). Everything a finger is meant for is 46px high at the least. */
+.cb { position: absolute; inset: 0; pointer-events: none; color: #f4e8cc; font: 17px/1.2 var(--serif); }
+.cb[hidden], .cb [hidden], .ct.is-open .cb { display: none; }
+.cb button { border: 0; padding: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.cb button:focus-visible { outline: 3px solid var(--ring); outline-offset: -3px; }
+.cb small { font-size: 14px; color: #c9b48c; }
+.cb-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 60px; display: flex; background: #20140b; box-shadow: inset 0 1px 0 #5a3f22; pointer-events: auto; }
+.cb .cb-key { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 2px; padding: 0 12px; box-shadow: inset 1px 0 0 #3c2a18; }
+.cb .cb-key.is-place { flex-grow: 2.1; box-shadow: none; }
+.cb-key > * { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cb .cb-key[aria-expanded='true'] { background: #f1e4c4; color: #b0302a; box-shadow: none; }
+
+.cb-sheet { position: absolute; inset: 0 0 60px; display: flex; flex-direction: column; justify-content: flex-end; pointer-events: auto; }
+.cb .cb-away { flex: 1 0 60px; background: rgba(8, 4, 0, 0.6); }
+.cb-list { flex: 0 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 8px 0; background: #20140b; border-top: 2px solid #d9b266; }
+.cb .cb-go { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 50px; padding: 0 18px; }
+.cb-go i { flex: none; width: 28px; font: 700 14px var(--mono); color: #e58b7c; }
+.cb-go i:empty { display: none; }
+.cb-go b { flex: 1; min-width: 0; font-size: 18px; }
+.cb-go[aria-current] { background: #f1e4c4; color: #b0302a; }
+.cb-go[aria-current] i { color: inherit; }
+.cb-go[aria-current] small, .cb-key[aria-expanded='true'] small { color: #6b4a2a; }
+.cb-go.is-sealed:not([aria-current]) b { color: #a8906a; }
+.cb-go.is-fresh small::after { content: ''; display: inline-block; width: 8px; height: 8px; margin-left: 8px; border-radius: 50%; background: #e2463b; }
+.cb .cb-order { display: flex; margin: 8px 16px; border: 1px solid #6b4d2b; }
+.cb .cb-order button { flex: 1; min-width: 0; min-height: 46px; text-align: center; font-size: 16px; }
+.cb .cb-order button[aria-pressed='true'] { background: #f1e4c4; color: #b0302a; font-weight: 700; }

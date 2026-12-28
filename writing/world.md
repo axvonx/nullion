@@ -4,7 +4,7 @@ Words drawn into the world itself: the pills that float up when a prop or critte
 
 ## world.toast.new-entry
 where: the small pill that floats up from a prop or critter clicked in the world
-when: the click logs a Field Manual entry for the first time
+when: the click logs a Card Catalog entry for the first time
 max: 40
 vars: {name}
 status: draft
