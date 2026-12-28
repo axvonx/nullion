@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.43.0-alpha — 2026-12-27
+
 - Answers: a pasted emoji and a chat shortcode typed with its colons (:joy:) now count for "Name an emoji"; until now every pasted emoji was rejected. (minor)
 - World: the camera no longer jumps to the level view and back when the page changes size, in a room or on a way down. (patch)
 - World: in a 3D room that is ready only after you have landed in it, the camera goes down to its low, upward view in half a second instead of jumping there. (patch)
