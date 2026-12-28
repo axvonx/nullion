@@ -20,7 +20,7 @@ describe('Field Manual chapters', () => {
 
   it('give every entry one home: its shallowest Daily layer, else its shallowest one', () => {
     for (const e of MANUAL_ENTRIES) {
-      const layers = e.sightings.map((s) => s.layer).filter((l) => STACK_ORDER.includes(l));
+      const layers = e.sightings.map((s) => s.layer);
       expect(homeLayer(e), e.id).toBe(layers.find((l) => DAILY.includes(l)) ?? layers[0]);
     }
     // The golem: home in the Kernel, whatever drawer it is taken from. The turnstile is only in Browser.

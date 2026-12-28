@@ -25,7 +25,7 @@ export interface InspectorUi {
   openDesk(): void;
 }
 
-const STACK_CHOICES: Record<StackChoice, string> = { off: 'Daily', endless: 'Endless', 'true-endless': 'True Endless' };
+const STACK_CHOICES: Record<StackChoice, string> = { off: 'Daily', endless: 'Endless' };
 
 /** One setting from `settings.ts`. Every setting change restarts the day (`settings.subscribe` in main.ts), so all are ↻. */
 function setting<K extends keyof Settings>(key: K): { get(): Settings[K]; set(v: Settings[K]): void; default: Settings[K]; restarts: true } {
@@ -70,7 +70,7 @@ export function statusLine(h: DebugHooks): string {
 export function stateLink(h: DebugHooks): { url: string; untravelled: string[] } {
   const q = new URLSearchParams();
   const stack = h.stackMode();
-  if (stack !== 'off') q.set('endless', stack === 'true-endless' ? 'true' : '1');
+  if (stack !== 'off') q.set('endless', '1');
   const lk = looks.get();
   for (const slot of Object.keys(LOOK_SLOTS) as LookSlot[]) if (lk[slot] !== LOOK_SLOTS[slot].default) q.set(`look.${slot}`, String(lk[slot]));
   const s = settings.get();
@@ -84,7 +84,7 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
   const tierOpts = opts(TIER_IDS, (t) => `${TIERS[t].name} (+${TIERS[t].frames})`);
 
   const run: Entry[] = [
-    { id: 'run.stack', group: 'Run', label: 'Stack mode', kind: 'select', keywords: 'endless true daily hearts', options: STACK_CHOICES, get: h.stackMode, set: (v) => h.setStackMode(v as StackChoice), default: 'off', restarts: true },
+    { id: 'run.stack', group: 'Run', label: 'Stack mode', kind: 'select', keywords: 'endless daily hearts', options: STACK_CHOICES, get: h.stackMode, set: (v) => h.setStackMode(v as StackChoice), default: 'off', restarts: true },
     { id: 'run.mode', group: 'Run', label: 'Answers', kind: 'select', keywords: 'scroll only browse play', options: { play: 'Play', scroll: 'Scroll only (no answers)' }, ...setting('mode') } as Entry,
     { id: 'run.date', group: 'Run', label: 'Date', kind: 'date', keywords: 'day puzzle override', ...setting('date') },
     { id: 'run.timer', group: 'Run', label: 'Watchdog timer', kind: 'toggle', keywords: 'clock countdown', ...setting('timer') },

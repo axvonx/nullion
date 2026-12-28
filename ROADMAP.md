@@ -8,8 +8,8 @@ Last updated 2026-12-21. This file is the single place for what's next. Locked d
   launch (owner, 2026-12-03). The plan it followed is in `docs/archive/roadmap-milestone-1.md`.
 - **What is open is the bank's quality:** picks, prompts, scopes and aliases on the review sheets (`REVIEW.md`), and the
   sources the harvest can't reach (`design/recall/source-gap/README.md`).
-- **GUI, world and code are ahead of content.** Endless is released (offered on the end card after the daily); True Endless
-  is debug-only and is becoming the Nulland Void (`docs/void.md`).
+- **GUI, world and code are ahead of content.** Endless is released (offered on the end card after the daily); what
+  lies past it, the Nulland Void (`docs/void.md`), is designed; True Endless, its old debug-only stand-in, is gone.
 - **Guesses outside the bank:** live judging is designed, not built (`docs/research/live-answer-judging.md`). The Wikipedia
   check stays debug-only (`src/game/outside-check.ts`).
 - **Field Manual (the Card Catalog): built.** 620 pages, one for each critter and prop of the 3D rooms; 23 approved, the rest in an agent's words.

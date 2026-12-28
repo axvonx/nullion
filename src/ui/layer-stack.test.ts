@@ -1,12 +1,12 @@
 // @vitest-environment happy-dom
 import { describe, expect, it, vi } from 'vitest';
-import { ALL_LAYER_IDS, ENDLESS_LAYERS, LAYERS, TRUE_ENDLESS_LAYERS } from '../core/layers';
+import { STACK_ORDER, ENDLESS_LAYERS, LAYERS } from '../core/layers';
 import { LAYER_ART } from '../layers';
 import { LayerStack, createLayerBadge, hasThumb } from './layer-stack';
 
 describe('LayerStack', () => {
   it('defines a valid 9x9 theme and icon for every daily and endless layer', () => {
-    for (const id of ALL_LAYER_IDS) {
+    for (const id of STACK_ORDER) {
       const t = LAYER_ART[id].stackTheme;
       expect(t).toBeDefined();
       expect(t.icon.length).toBe(9);
@@ -174,8 +174,7 @@ describe('LayerStack during a dive', () => {
     expect(stack.depthEl.children).toHaveLength(0); // nothing of it hidden
   });
 
-  it('has a picture of every room of the daily and of Endless, and none for a layer without a room', () => {
+  it('has a picture of every room of the daily and of Endless', () => {
     for (const l of [...LAYERS, ...ENDLESS_LAYERS]) expect(hasThumb(l.id), l.id).toBe(true);
-    for (const l of TRUE_ENDLESS_LAYERS) expect(hasThumb(l.id), l.id).toBe(false);
   });
 });

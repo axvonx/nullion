@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { sound } from '../../audio/sound';
-import { STACK_ORDER, type LayerId } from '../../core/layers';
+import { type LayerId } from '../../core/layers';
 import { MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '../../game/manual';
 import { layerName } from '../../game/manual-book';
 import { inOrder } from '../../game/manual-file';
@@ -53,7 +53,7 @@ describe('any page', () => {
     for (const e of MANUAL_ENTRIES) log(e.id);
     for (const e of MANUAL_ENTRIES) {
       expect(() => p.show(e), `${e.id} found`).not.toThrow();
-      expect(p.el.querySelectorAll('.mn-fig').length, e.id).toBe(e.sightings.filter((s) => STACK_ORDER.includes(s.layer)).length);
+      expect(p.el.querySelectorAll('.mn-fig').length, e.id).toBe(e.sightings.length);
     }
   }, 120_000);
 

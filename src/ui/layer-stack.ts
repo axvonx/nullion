@@ -4,7 +4,7 @@ import { LAYER_ART } from '../layers';
 import { GLYPH_H, GLYPH_W, SPACE_W, LETTERS, lineWidth } from '../render/pixel-letters';
 import { toCss } from './ui-scale';
 
-/** Each room's little picture (cut out of its still by scripts/world3d/thumbs.py). True Endless's flat layers have none. */
+/** Each room's little picture (cut out of its still by scripts/world3d/thumbs.py). */
 const THUMBS = Object.fromEntries(
   Object.entries(import.meta.glob<string>('./layer-thumbs/*.webp', { eager: true, import: 'default', query: '?url&no-inline' })).map(([path, url]) => [
     path.slice('./layer-thumbs/'.length, -'.webp'.length),
@@ -87,7 +87,7 @@ function bitmapPathData(text: string): string {
   return d;
 }
 
-export function makeLayerIcon(theme: LayerTheme): SVGSVGElement {
+function makeLayerIcon(theme: LayerTheme): SVGSVGElement {
   const svg = document.createElementNS(SVG_NS, 'svg');
   svg.setAttribute('viewBox', '0 0 9 9');
   svg.setAttribute('width', '14');

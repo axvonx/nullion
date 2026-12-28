@@ -1,4 +1,4 @@
-import { STACK_ORDER, type LayerId } from '../core/layers';
+import { type LayerId } from '../core/layers';
 import { MANUAL_ENTRIES, type ManualEntry } from './manual';
 import { homeLayer, layerAliases } from './manual-book';
 import { inOrder, visible, type Seen } from './manual-file';
@@ -52,10 +52,7 @@ function indexed(e: ManualEntry): Indexed {
       tag: words(e.manTag.replace(/\(.*\)$/, '') || e.id),
       text: words(`${e.blurb} ${e.note} ${e.bugs ?? ''}`),
       sort: [e.rarity, e.kind].flatMap((w) => [w, plural(w)]),
-      // Only the stack's layers have drawers: a True Endless sighting has no name or number to search.
-      layers: e.sightings
-        .filter(({ layer }) => STACK_ORDER.includes(layer))
-        .map(({ layer }) => ({ layer, name: layerAliases(layer).flatMap(words), home: layer === home })),
+      layers: e.sightings.map(({ layer }) => ({ layer, name: layerAliases(layer).flatMap(words), home: layer === home })),
     };
     INDEX.set(e, x);
   }

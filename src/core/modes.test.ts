@@ -10,7 +10,6 @@ import {
   endlessScale,
   layerAt,
   layersFor,
-  maxDepthFor,
   rulesFor,
 } from './modes';
 import { stretchAt } from './pool-draw';
@@ -22,7 +21,6 @@ describe('mode rules', () => {
     for (const m of MODES) {
       expect(rulesFor(m).id).toBe(m);
       expect(layersFor(m)).toBe(rulesFor(m).layers);
-      expect(maxDepthFor(m)).toBe(rulesFor(m).maxDepth);
       expect(layerAt(0, m)).toBe(rulesFor(m).layers[0]);
     }
   });
@@ -31,9 +29,7 @@ describe('mode rules', () => {
     expect(MODES.filter((m) => rulesFor(m).persistsDaily)).toEqual(['daily']);
     expect(rulesFor('daily')).toMatchObject({ hearts: null, promptSource: 'day', roundCounter: 'slots' });
     expect(rulesFor('daily').answerMs(5000)).toBe(ANSWER_MS);
-    for (const m of ['endless', 'true-endless'] as const) {
-      expect(rulesFor(m)).toMatchObject({ hearts: { max: ENDLESS_HEARTS }, promptSource: 'pool', roundCounter: 'hearts' });
-    }
+    expect(rulesFor('endless')).toMatchObject({ hearts: { max: ENDLESS_HEARTS }, promptSource: 'pool', roundCounter: 'hearts' });
   });
 
   it('Daily pushes the locked tier frames at any depth; Endless scales them, easing off smoothly to the rings', () => {
@@ -51,7 +47,6 @@ describe('mode rules', () => {
       expect(f).toBeGreaterThanOrEqual(8);
       prev = f;
     }
-    expect(rulesFor('true-endless').framesFor('race', 10)).toBe(5);
   });
 
   it('the deep pull: below the rings the scale climbs linearly by up to +30, ~x35 at the bottom, with no step', () => {
@@ -91,14 +86,8 @@ describe('mode rules', () => {
     expect(rulesFor('daily').shareTitle(7)).toBe('nullion #7');
     expect(rulesFor('daily').puzzleChip(7)).toBe('#7');
     expect(rulesFor('daily').headline('9 frames', 'Kernel')).toBe('9 frames ▪ Kernel');
-    expect(rulesFor('true-endless').shareTitle(7)).toBe('nullion endless');
+    expect(rulesFor('endless').shareTitle(7)).toBe('nullion endless');
     expect(rulesFor('endless').headline('9 frames', 'Kernel')).toBe('KERNEL PANIC ▪ 9 frames ▪ Kernel');
     expect(rulesFor('endless').puzzleChip(7)).toBe('ENDLESS');
-  });
-
-  it('only true endless has the realm nav, forced scroll and no kernel', () => {
-    expect(MODES.filter((m) => rulesFor(m).realmNav)).toEqual(['true-endless']);
-    expect(MODES.filter((m) => rulesFor(m).forcesScrollMode)).toEqual(['true-endless']);
-    expect(MODES.filter((m) => rulesFor(m).kernelLayerId === null)).toEqual(['true-endless']);
   });
 });

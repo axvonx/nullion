@@ -4,7 +4,7 @@ import './termes.css';
 import './manual.css';
 import { sound } from '../../audio/sound';
 import { enforce } from '../../core/enforce';
-import { STACK_ORDER, type LayerId } from '../../core/layers';
+import { type LayerId } from '../../core/layers';
 import { MANUAL_RARITIES, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
 import { layerName, oldName } from '../../game/manual-book';
 import { inOrder, visible } from '../../game/manual-file';
@@ -98,7 +98,7 @@ export class ManualPage {
   // ---- the leaves
 
   private found(e: ManualEntry): void {
-    const all = e.sightings.filter((s) => STACK_ORDER.includes(s.layer)), seen = all.filter((s) => manualStore.hasLayer(e.id, s.layer));
+    const all = e.sightings, seen = all.filter((s) => manualStore.hasLayer(e.id, s.layer));
     const s = seen.find((x) => x.layer === this.picked.get(e.id)) ?? seen[0] ?? all[0];
     enforce(s, `Field Manual: ${e.id} lives in no layer of the stack`);
     this.el.setAttribute('aria-label', e.name);
@@ -110,7 +110,7 @@ export class ManualPage {
 
   /** A page not found yet: the silhouette from the shallowest layer reached, and the rumour. Where none is reached it is sealed, rumour and all. */
   private blank(e: ManualEntry): void {
-    const s = e.sightings.find((x) => STACK_ORDER.includes(x.layer) && manualStore.hasReached(x.layer)), nothing = text('cabinet.page.blank');
+    const s = e.sightings.find((x) => manualStore.hasReached(x.layer)), nothing = text('cabinet.page.blank');
     this.el.setAttribute('aria-label', nothing);
     if (s) this.picture('is-ghost', plateCanvas(s, ...GHOST, 'silhouette'));
     else this.picture('is-sealed', text('cabinet.page.sealed'));
@@ -153,7 +153,7 @@ export class ManualPage {
     if (this.key) fitIn(this.mount, this.o.live);
   }
 
-  private figures(e: ManualEntry, all: ManualSighting[], shown: ManualSighting): HTMLElement {
+  private figures(e: ManualEntry, all: readonly ManualSighting[], shown: ManualSighting): HTMLElement {
     const row = make('div', 'mn-figs');
     for (const s of all) {
       const seen = manualStore.hasLayer(e.id, s.layer), box = make('span', 'mn-fig-box');

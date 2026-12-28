@@ -489,7 +489,7 @@ when: the Consumables tab is shown
 max: 60
 status: draft
 
-Used in Endless and True Endless.
+Used in Endless.
 
 ## player.consumables.ready
 where: a consumable card's count

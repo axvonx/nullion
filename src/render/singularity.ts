@@ -219,7 +219,7 @@ export class SingularityFinale {
     if (this.savedStyles.length > 0) this.restorePanels(false);
     this.savedStyles = [];
     if (!this.root) return;
-    const selectors = ['canvas.scene', '.bar', '.layer-stack', '.console', '.reveal', '.notice', '.te-nav'];
+    const selectors = ['canvas.scene', '.bar', '.layer-stack', '.console', '.reveal', '.notice'];
     const els: HTMLElement[] = [];
     for (const sel of selectors) {
       const el = this.root.querySelector<HTMLElement>(sel);
@@ -371,7 +371,7 @@ export class SingularityFinale {
     // The HUD cards: the bar's groups fly separately (the bar itself is just their frame), plus any open panel.
     const cardEls = [
       ...this.root.querySelectorAll<HTMLElement>('.bar > *'),
-      ...['.reveal', '.notice', '.te-nav'].map((q) => this.root!.querySelector<HTMLElement>(q)),
+      ...['.reveal', '.notice'].map((q) => this.root!.querySelector<HTMLElement>(q)),
     ].filter((el): el is HTMLElement => !!el && !el.hidden && el.getBoundingClientRect().width > 0);
     const cards: { cx: number; cy: number; w: number; h: number }[] = [];
     this.orbitCards = cardEls.map((el) => {

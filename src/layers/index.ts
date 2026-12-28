@@ -34,8 +34,6 @@ import { cmos } from './cmos';
 import { litho } from './litho';
 import { bandgap } from './bandgap';
 import { landauer } from './landauer';
-import { slabSpa } from './slab-spa';
-import { kthreadKabin } from './kthread-kabin';
 
 /** Every layer's presentation in one object each. Typed over every LayerId: a layer without a module is a compile error. */
 export const LAYER_ART: Record<LayerId, LayerArt> = {
@@ -73,6 +71,4 @@ export const LAYER_ART: Record<LayerId, LayerArt> = {
   litho,
   bandgap,
   landauer,
-  'slab-spa': slabSpa,
-  'kthread-kabin': kthreadKabin,
 };

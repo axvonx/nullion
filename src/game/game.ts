@@ -209,12 +209,10 @@ export class Game {
     let earned = 0;
     for (const r of this.rounds) {
       if (r.locked) {
-        if (h.bitflipRestores && r.locked.entry.tier === 'bitflip') hearts = Math.min(h.max, hearts + 1);
-        if (h.refillFrames > 0) {
-          const before = Math.floor(earned / h.refillFrames);
-          earned += r.locked.pushed;
-          hearts = Math.min(h.max, hearts + Math.floor(earned / h.refillFrames) - before);
-        }
+        if (r.locked.entry.tier === 'bitflip') hearts = Math.min(h.max, hearts + 1);
+        const before = Math.floor(earned / h.refillFrames);
+        earned += r.locked.pushed;
+        hearts = Math.min(h.max, hearts + Math.floor(earned / h.refillFrames) - before);
       } else if (r.miss) {
         hearts -= 1;
         if (hearts <= 0) return 0;

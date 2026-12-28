@@ -151,11 +151,9 @@ async function boot() {
   const drawn = new WeakMap<Dive, number>();
   // The `?endless=` URL param and the inspector's Stack mode name a mode by string: identity, not a rule, so compared here.
   const endlessParam = DEBUG ? new URLSearchParams(location.search).get('endless') : null;
-  let endlessDebugMode: 'off' | 'endless' | 'true-endless' =
-    endlessParam === 'true' ? 'true-endless' : endlessParam === '1' ? 'endless' : 'off';
+  let endlessDebugMode: 'off' | 'endless' = endlessParam === '1' ? 'endless' : 'off';
 
-
-  // The 3D rooms (src/render/world3d/), one world per day and stack. True Endless keeps the drawn world. A machine that could not carry them gets their still
+  // The 3D rooms (src/render/world3d/), one world per day and stack. A machine that could not carry them gets their still
   // pictures for a week or until the game's next version (which may be lighter), then another try. Debug: ?world=3d brings the dive viewer.
   const stillUntil = store.record('world.still', { decode: (json) => ({ game: '', ...sameShape({ until: 0 }).decode(json) }) });
   const worldParam = DEBUG ? new URLSearchParams(location.search).get('world') : null;
@@ -179,7 +177,6 @@ async function boot() {
     world?.dive.dispose();
     world = undefined;
     scene.backdrop = undefined;
-    if (mode === 'true-endless') return;
     const saved = stillUntil.read();
     world = {
       day,
@@ -256,7 +253,7 @@ async function boot() {
     hud.endless = () => ({
       ...shown.endless(),
       enter: () => {
-        teleportTo('endless');
+        teleportTo();
       },
       back: () => {
         endlessDebugMode = 'off';
@@ -278,7 +275,7 @@ async function boot() {
           },
           restart: () => {
             endRun();
-            teleportTo(mode === 'true-endless' ? 'true-endless' : 'endless');
+            teleportTo();
           },
           back: () => {
             endRun();
@@ -297,7 +294,7 @@ async function boot() {
           return shown.finish();
         }
       : undefined);
-    hud.setScrollMode(s.mode === 'scroll' || rules.forcesScrollMode);
+    hud.setScrollMode(s.mode === 'scroll');
     if (notice) hud.notify(notice.text, notice.kind);
     // Field Manual stamps record the day and the prompt being answered; a save it couldn't read is reported once.
     const stampGame = game;
@@ -333,14 +330,12 @@ async function boot() {
   };
 
   /** Into an Endless run, a new one or the saved one: the loading screen draws the room it stands in, if that isn't there yet. */
-  const teleportTo = (mode: 'endless' | 'true-endless') => {
-    endlessDebugMode = mode;
+  const teleportTo = () => {
+    endlessDebugMode = 'endless';
     teleport = true;
     enteredAt = performance.now();
-    if (mode === 'endless') {
-      const { id } = layerAt(savedRunPlan(store)?.depth ?? 0, mode);
-      if (world?.mode !== mode || !world.dive.rooms.has(id)) loading.start(id, 0, 'card');
-    }
+    const { id } = layerAt(savedRunPlan(store)?.depth ?? 0, 'endless');
+    if (world?.mode !== 'endless' || !world.dive.rooms.has(id)) loading.start(id, 0, 'card');
     restart();
   };
 

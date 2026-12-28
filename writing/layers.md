@@ -273,19 +273,3 @@ max: 100
 status: draft
 
 The thermodynamic floor of computation: kT ln 2 per erased bit
-
-## layers.slab-spa.blurb
-where: the line under the layer's name in the right-hand stack tooltip, and shown as the player enters the layer
-when: the player reaches the layer, or hovers or clicks its badge
-max: 100
-status: draft
-
-1994 · Misty cedar bathhouse of kmalloc caches, freelist pools & OOM steam vents
-
-## layers.kthread-kabin.blurb
-where: the line under the layer's name in the right-hand stack tooltip, and shown as the player enters the layer
-when: the player reaches the layer, or hovers or clicks its badge
-max: 100
-status: draft
-
-1978 · Cozy timber cabin where off-duty kworkers chop workqueue logs by a softirq hearth

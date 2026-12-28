@@ -24,7 +24,7 @@ screenshots of the old surfaces and the B × D hybrid prototypes, is in `.lavish
 - **`src/debug/inspector.ts` + `.css`**: the view. Status line, pins, one search, tabs. **Now** shows every change
   from the defaults as chips (✕ reverts one), Revert all, ⧉ Link, then your pins as full rows.
 - **`src/debug/menu.ts`**: mounts it all (and the debug-only player icon and menu). `DebugHooks` is what `main.ts`
-  hands over, including `stackMode()` / `setStackMode()` for Daily / Endless / True Endless.
+  hands over, including `stackMode()` / `setStackMode()` for Daily / Endless.
 
 - **`src/debug/desk.ts` + `desk-core.ts` (`desk-core.test.ts`) + `desk.css`**: the prompt desk (owner, 2026-12-07),
   for probing prompts with no clock. The wide button pinned under the inspector's body (the `data.desk` entry,

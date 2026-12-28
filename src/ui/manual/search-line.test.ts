@@ -31,7 +31,7 @@ const drawer = () => q('.mn-drawer-name').textContent, searching = () => isUp('.
 const page = () => (isUp('.mn-page') ? q('.mn-page').getAttribute('aria-label') : null);
 const chosen = () => hits().findIndex((h) => h.getAttribute('aria-selected') === 'true');
 const reachAll = () => STACK_ORDER.forEach((l) => manualStore.noteReached(l));
-const logAll = (which: (e: ManualEntry) => boolean = () => true) => MANUAL_ENTRIES.filter(which).forEach((e) => e.sightings.forEach((s) => STACK_ORDER.includes(s.layer) && manualStore.log(e.id, s.layer)));
+const logAll = (which: (e: ManualEntry) => boolean = () => true) => MANUAL_ENTRIES.filter(which).forEach((e) => e.sightings.forEach((s) => manualStore.log(e.id, s.layer)));
 const heard = () => new Promise((r) => setTimeout(r, 0));
 
 const made: FieldManual[] = [];

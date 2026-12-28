@@ -13,6 +13,7 @@ player-facing release notes, when they exist, live in `writing/`.
 - Card Catalog: pages no longer have the layer's name, the man tag, the second line of description, Behavior or Lives in; See also calls things by their names. (patch)
 - Card Catalog: the old flat drawings are gone. A page for each critter and prop of the 3D rooms, 620 of them; the pages no room held (such as the old Cipher Sentinel) are taken out, and are kept in a save that had them without being shown or counted. (minor)
 - The old flat world is gone: its critters, props, set pieces, hums and event-day banner, which only True Endless (debug builds) still showed. The daily and Endless look and sound as before; the game's own file is smaller. (minor)
+- True Endless is gone: the debug build's two flat layers past Endless, the Slab Spa and the Kthread Kabin, with their navigator. (minor)
 
 ## 0.48.6-alpha — 2026-12-28
 

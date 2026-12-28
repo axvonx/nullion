@@ -34,7 +34,7 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 - `npm run build:debug`: same, with the debug menu, into `dist-debug/`.
 - `npm run hooks` (once per clone): installs `scripts/hooks/pre-push`, which refuses a push whose `bank/index.md` doesn't match the commit's own bank files (it checks the commit in a throwaway worktree, not your working tree).
 - `npm run review`: the review surface for the `REVIEW-*.md` sheets (`review/`, http://127.0.0.1:4871); it writes ticks and `owner:` lines into the sheets (`docs/review-sheets.md`).
-- Debug deep links: `?depth=N` opens scroll-only mode parked at depth N. `?look.<slot>=<value>` sets a look (saved like the menu does), e.g. `?look.cursor=block`. The daily and Endless are drawn as 3D rooms (`docs/world3d.md`).
+- Debug deep links: `?depth=N` opens scroll-only mode parked at depth N. `?look.<slot>=<value>` sets a look (saved like the menu does), e.g. `?look.cursor=block`. Both stacks are drawn as 3D rooms (`docs/world3d.md`).
 - More debug links: `?perf=1` times 120 scene frames and writes `PERF avg/p95/max` into the title and a box on the page (headless only schedules frames for screenshots, and virtual time freezes `performance.now()`, so measure over the DevTools protocol in real time).
 
 ## Locked design decisions

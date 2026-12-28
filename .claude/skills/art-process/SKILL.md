@@ -12,7 +12,7 @@ Read these before acting, every time (they change):
 3. `docs/art-process/critiques.md`: the owner's recurring critiques; read the draft against it before presenting.
 4. `docs/art-process/brief.md`: when drafting agents do the work.
 5. The medium's own doc named in the README (3D: `docs/void-art-pipeline.md`; sound: `docs/sound-derivation.md`;
-   2D: `docs/art-style.md`).
+   a layer's place and palette: `docs/art-style.md`).
 
 Non-negotiable order: references (opened by the designer) and named takes before any thumbnail; thumbnails before
 builds; builds in passes; checks and an independent review before the owner sees it; a landed record per take.

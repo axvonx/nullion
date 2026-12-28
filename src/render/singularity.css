@@ -28,7 +28,7 @@
 }
 
 /* The HUD sits at z-index 1; lift it over the opaque pull canvas so its fall into the hole is visible. */
-#app.in-singularity :is(.bar, .layer-stack, .console, .reveal, .notice, .te-nav) {
+#app.in-singularity :is(.bar, .layer-stack, .console, .reveal, .notice) {
   z-index: 44;
 }
 
@@ -44,8 +44,7 @@
 #app.in-singularity .bar,
 #app.in-singularity .layer-stack,
 #app.in-singularity .reveal,
-#app.in-singularity .notice,
-#app.in-singularity .te-nav {
+#app.in-singularity .notice {
   pointer-events: none;
 }
 

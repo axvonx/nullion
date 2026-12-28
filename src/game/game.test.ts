@@ -402,7 +402,7 @@ describe('game loop', () => {
     });
 
     it('gives every mode the same watchdog at every depth', () => {
-      for (const mode of ['daily', 'endless', 'true-endless'] as const)
+      for (const mode of ['daily', 'endless'] as const)
         for (const depth of [0, 700, 1500, 2200, 9999]) expect(rulesFor(mode).answerMs(depth)).toBe(ANSWER_MS);
     });
   });

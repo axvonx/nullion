@@ -1,5 +1,5 @@
 import { enforce } from '../core/enforce';
-import { ENDLESS_LAYERS, LAYERS, STACK_ORDER, TRUE_ENDLESS_LAYERS, type LayerId } from '../core/layers';
+import { ENDLESS_LAYERS, LAYERS, type LayerId } from '../core/layers';
 import type { ManualEntry } from './manual';
 
 /**
@@ -38,7 +38,7 @@ const ENDLESS_CHAPTER_NO: Readonly<Partial<Record<LayerId, string>>> = {
   landauer: '17',
 };
 
-const LAYER_NAMES = new Map<LayerId, string>([...ENDLESS_LAYERS, ...TRUE_ENDLESS_LAYERS, ...LAYERS].map((l) => [l.id, l.name]));
+const LAYER_NAMES = new Map<LayerId, string>([...ENDLESS_LAYERS, ...LAYERS].map((l) => [l.id, l.name]));
 
 /** The name a layer's chapter goes by: a Daily layer's Daily one. */
 export function layerName(layer: LayerId): string {
@@ -49,7 +49,7 @@ export function layerName(layer: LayerId): string {
 
 /** Every name players see the layer under: Daily and Endless call some differently (Firmware, UEFI). */
 export function layerAliases(layer: LayerId): string[] {
-  return [...new Set([...ENDLESS_LAYERS, ...TRUE_ENDLESS_LAYERS, ...LAYERS].filter((l) => l.id === layer).map((l) => l.name))];
+  return [...new Set([...ENDLESS_LAYERS, ...LAYERS].filter((l) => l.id === layer).map((l) => l.name))];
 }
 
 /** A layer's chapter number, which older saves keep their place by (ui/manual/place.ts) and nobody sees: "5", or "0b" for one that is only in Endless. */
@@ -62,7 +62,7 @@ export function chapterNo(layer: LayerId): string {
 
 /** The layer the entry is at home in: its shallowest appearance in the Daily, else in Endless. */
 export function homeLayer(e: ManualEntry): LayerId {
-  const home = e.sightings.find((s) => DAILY_SET.has(s.layer)) ?? e.sightings.find((s) => STACK_ORDER.includes(s.layer));
+  const home = e.sightings.find((s) => DAILY_SET.has(s.layer)) ?? e.sightings[0];
   enforce(home, `manual-book: ${e.id} appears in no layer of the stack`);
   return home.layer;
 }

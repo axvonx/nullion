@@ -1,4 +1,4 @@
-import { ALL_LAYER_IDS, type LayerId } from '../core/layers';
+import { STACK_ORDER, type LayerId } from '../core/layers';
 
 /**
  * The Field Manual's file format: writing/manual/<layer of the first sighting>/<entry id>.md, one file per entry. Like
@@ -102,7 +102,7 @@ export class ManualFormatError extends Error {
 }
 
 const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
-const LAYERS = new Set<string>(ALL_LAYER_IDS);
+const LAYERS = new Set<string>(STACK_ORDER);
 const SEP = ' · ';
 const LINK_RE = /^\[([^[\]]+)\]\((\S+)\)$/;
 const ADDRESS_RE = /^<(\S+)>$/;

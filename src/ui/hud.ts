@@ -1,7 +1,7 @@
 import { TIER_BLURBS } from './tier-blurbs';
 import { jiggleClock, jiggleReach, jiggleSlow } from '../render/reaction-fx';
 import { VERSION_LABEL } from '../version';
-import { PROMPTS_PER_DAY, TRUE_ENDLESS_LAYERS, byLayer } from '../core/layers';
+import { PROMPTS_PER_DAY, byLayer } from '../core/layers';
 import { layerAt, layerIndexAt, layersFor, rulesFor } from '../core/modes';
 import { TIER_IDS, TIERS, type TierId } from '../core/tiers';
 import { ANSWER_MS } from '../core/modes';
@@ -25,7 +25,7 @@ import { createModal, type ModalHandle } from './modal';
 import { mountTactileChrome } from './tactile';
 import { TitleLogo } from './title-logo';
 import { titlePlace } from './title-place';
-import { LayerStack, makeLayerIcon } from './layer-stack';
+import { LayerStack } from './layer-stack';
 import { manualIconSvg } from './manual-icon';
 import { Finder, isFinderKey } from './manual/finder';
 import { FieldManual } from './manual/manual';
@@ -154,7 +154,6 @@ const HUD_ELS = [
   'slots',
   'srcBadge',
   'srcBook',
-  'teNav',
   'titleHead',
   'titleHowBtn',
   'titleHowNote',
@@ -250,7 +249,6 @@ export class Hud {
         <span class="bar-mid"><span class="chip slots float" data-el="slots" aria-label="Round scores"></span><span class="chip hearts float" data-el="hearts" hidden></span></span>
       </header>
       <div class="notice" data-el="notice" role="alert" hidden><span data-el="noticeText"></span><button type="button" class="ui-key ui-key--icon notice-close" data-el="noticeClose" aria-label="Dismiss">×</button></div>
-      <nav class="chip te-nav float" data-el="teNav" hidden aria-label="True Endless realms"></nav>
       <section class="title-screen" data-el="titleScreen" aria-label="Nullion" hidden>
         <div class="title-head" data-el="titleHead"></div>
         <div class="title-foot">
@@ -602,7 +600,7 @@ ${REVEAL_HTML}`;
       },
       { passive: false },
     );
-    // Touch-drag scrolling for scroll-only mode (and True Endless) on phones and tablets.
+    // Touch-drag scrolling for scroll-only mode on phones and tablets.
     let touchY = 0;
     let touchActive = false;
     window.addEventListener(
@@ -615,7 +613,7 @@ ${REVEAL_HTML}`;
         const target = ev.target;
         if (
           target instanceof Element &&
-          target.closest('.panel, [data-own-scroll], .mn, .ui-modal-backdrop, .layer-stack, .bar, .te-nav, input, select, button, a')
+          target.closest('.panel, [data-own-scroll], .mn, .ui-modal-backdrop, .layer-stack, .bar, input, select, button, a')
         ) {
           touchActive = false;
           return;
@@ -766,41 +764,8 @@ ${REVEAL_HTML}`;
     this.howModal.setOpen(false);
     this.layerStack.flushTo(g.depth, g.mode);
     this.syncSlots(g);
-    this.syncTrueEndlessNav(g.rules.realmNav);
     this.syncTitle();
   }
-
-  /** Populate the LHS True Endless realm navigator (small icons + on-hover names + click-to-scroll). */
-  private syncTrueEndlessNav(show: boolean) {
-    const nav = this.els.teNav;
-    if (!nav) return;
-    nav.hidden = !show;
-    if (!show) return;
-    if (nav.childElementCount === 0) {
-      for (const l of TRUE_ENDLESS_LAYERS) {
-        const theme = LAYER_ART[l.id].stackTheme;
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'te-nav-btn';
-        btn.dataset.layer = l.id;
-        btn.setAttribute('aria-label', l.name);
-        btn.title = l.name;
-        btn.style.setProperty('--te-accent', theme.accent);
-        const icon = makeLayerIcon(theme);
-        const tip = document.createElement('span');
-        tip.className = 'te-nav-tip';
-        tip.textContent = l.name;
-        btn.append(icon, tip);
-        btn.onclick = () => this.scene?.setTarget(l.from + 2);
-        nav.append(btn);
-      }
-    }
-  }
-
-  /**
-   * Wire the debug-build top-right Endless mode dropdown (off / endless / true-endless). Mode strings are compared
-   * here only as the dropdown's option identity (the `<select>` values and its CSS class), not as game rules.
-   */
 
   /** Render the 7 round score slots (Daily), or the hearts, the answer history and the round counter (Endless). */
   private syncSlots(g: Game) {
@@ -1108,7 +1073,7 @@ ${REVEAL_HTML}`;
   private syncHouse(now: number) {
     const g = this.game;
     const face = g?.rules.house;
-    const on = g !== undefined && face != null && g.phase.kind === 'done' && !this.demo && !this.scrollMode && !this.tutorial.isActive && !this.intro && (!this.finalePlayed || this.card.isShown) && layerIndexAt(g.depth, g.mode) > 0;
+    const on = g !== undefined && face !== undefined && g.phase.kind === 'done' && !this.demo && !this.scrollMode && !this.tutorial.isActive && !this.intro && (!this.finalePlayed || this.card.isShown) && layerIndexAt(g.depth, g.mode) > 0;
     if (on !== this.houseShown) {
       this.houseShown = on;
       this.house.offer(on ? this.houseOf(g, face) : undefined);
@@ -1236,12 +1201,6 @@ ${REVEAL_HTML}`;
       this.layerStack.sync(depthShown, activeMode, { animate: !this.scrollMode, reduced: reducedMotion() });
     } else if (!this.tutorial.isActive && !this.intro && this.game) {
       this.layerStack.follow(Math.min(depthShown, this.game.depth), activeMode, reducedMotion());
-    }
-    if (rulesFor(activeMode).realmNav && !this.els.teNav.hidden) {
-      const curId = layerAt(Math.max(0, depthShown), activeMode).id;
-      for (const btn of this.els.teNav.querySelectorAll<HTMLElement>('.te-nav-btn')) {
-        btn.classList.toggle('active', btn.dataset.layer === curId);
-      }
     }
     this.tutorial.update(wall);
     const tutFrames = this.tutorial.displayedFrames();

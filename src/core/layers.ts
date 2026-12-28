@@ -6,10 +6,8 @@ export const PROMPTS_PER_DAY = 7;
 export const MAX_DEPTH = PROMPTS_PER_DAY * MAX_TIER_FRAMES; // 91
 /** The true physical bottom of Endless Mode (Landauer Limit: kT ln 2). */
 export const ENDLESS_MAX_DEPTH = 2500;
-/** Debug preview depth for the True Endless realms beyond the Landauer Limit. */
-export const TRUE_ENDLESS_MAX_DEPTH = 120;
 
-export type StackMode = 'daily' | 'endless' | 'true-endless';
+export type StackMode = 'daily' | 'endless';
 
 export type DailyLayerId =
   | 'application'
@@ -49,9 +47,7 @@ export type EndlessOnlyLayerId =
   | 'bandgap'
   | 'landauer';
 
-export type TrueEndlessLayerId = 'slab-spa' | 'kthread-kabin';
-
-export type LayerId = DailyLayerId | EndlessOnlyLayerId | TrueEndlessLayerId;
+export type LayerId = DailyLayerId | EndlessOnlyLayerId;
 
 export interface Layer {
   id: LayerId;
@@ -132,12 +128,6 @@ export const ENDLESS_LAYERS: readonly Layer[] = [
   { id: 'landauer', name: 'Landauer limit', from: ENDLESS_MAX_DEPTH, boundary: 'kT ln 2' },
 ];
 
-/** True Endless realms (worldbuilt pocket-universes beyond the Landauer Limit). */
-export const TRUE_ENDLESS_LAYERS: readonly Layer[] = [
-  { id: 'slab-spa', name: '1994 · The Slab Spa', from: 0, boundary: '1994' },
-  { id: 'kthread-kabin', name: '1978 · The Kthread Kabin', from: 60, boundary: '1978' },
-];
-
 /** Daily layers Endless replaces with a run of its own, and the first layer of that run (Kernel: System call entry to
  * Interrupts, design/layers/review-2026-12-03.md A1). */
 export const SPLIT_IN_ENDLESS: Readonly<Partial<Record<LayerId, LayerId>>> = { kernel: 'kernel-entry' };
@@ -149,15 +139,12 @@ export const STACK_ORDER: readonly LayerId[] = ENDLESS_LAYERS.flatMap((l) => [
 ]);
 for (const d of LAYERS) enforce(STACK_ORDER.includes(d.id), `layers: Daily layer ${d.id} is neither in Endless nor split in it`);
 
-/** All unique layer IDs across Daily, Endless, and True Endless modes. */
-export const ALL_LAYER_IDS: readonly LayerId[] = [...STACK_ORDER, ...TRUE_ENDLESS_LAYERS.map((l) => l.id)];
-
 /** A record with one value per layer, built from `fn`: complete by construction (the only cast to one). */
 export function byLayer<T>(fn: (id: LayerId) => T): Record<LayerId, T> {
-  return Object.fromEntries(ALL_LAYER_IDS.map((id) => [id, fn(id)])) as Record<LayerId, T>;
+  return Object.fromEntries(STACK_ORDER.map((id) => [id, fn(id)])) as Record<LayerId, T>;
 }
 
-for (const stack of [DAILY_LAYERS, ENDLESS_LAYERS, TRUE_ENDLESS_LAYERS]) {
+for (const stack of [DAILY_LAYERS, ENDLESS_LAYERS]) {
   for (let i = 1; i < stack.length; i++) {
     enforce(stack[i]!.from > stack[i - 1]!.from, 'layer thresholds must strictly increase');
   }

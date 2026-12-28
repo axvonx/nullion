@@ -104,9 +104,6 @@ describe('opening', () => {
     press('Escape');
     expect(drawer()).toBe('Firmware');
     expect(left()).toEqual({ layer: 'firmware', entry: null });
-    // The Void has no drawer: it opens where it was left.
-    m.open(undefined, 'kthread-kabin');
-    expect(drawer()).toBe('Firmware');
   });
 
   it('is at the page asked for, in the drawer the player is in if it lives there', async () => {

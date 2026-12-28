@@ -26,7 +26,7 @@ import { mountDesk, type DeskView } from './desk';
 import { Registry } from './registry';
 
 /** The stack mode the debug build is playing: identity strings, as `?endless=` names them (see main.ts). */
-export type StackChoice = 'off' | 'endless' | 'true-endless';
+export type StackChoice = 'off' | 'endless';
 
 export interface DebugHooks {
   scene: Scene;
@@ -36,7 +36,7 @@ export interface DebugHooks {
   /** Restart the day and play the first-run intro over it. */
   playIntro(): void;
   stackMode(): StackChoice;
-  /** Switch Daily / Endless / True Endless; restarts. */
+  /** Switch Daily / Endless; restarts. */
   setStackMode(m: StackChoice): void;
   /** Play the Endless finale; `onCardRendered` runs once the end card has finished its entrance. */
   triggerSingularity(opts?: { onCardRendered?: () => void }): Promise<void>;

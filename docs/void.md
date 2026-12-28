@@ -210,7 +210,7 @@ The cast's clips get it from `Rig.rubber` (`docs/void-art-pipeline.md`, step 5);
 Round 4 (7):
 
 - three.js from npm, in its own lazily loaded chunk, fetched only at the door;
-- the debug build first, reached from the True Endless debug entry;
+- the debug build first, reached from the debug entry (True Endless's went on 2026-12-28; `src/debug/void-door.ts` is what there is);
 - the budget before release: under 8 MB, 60 fps on a laptop and 30 on a mid-range phone.
 
 The door's hole canvas exists only while visible and is torn down before the finale (round 5 (4), above).

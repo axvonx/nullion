@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ALL_LAYER_IDS } from '../core/layers';
+import { STACK_ORDER } from '../core/layers';
 import { TIER_IDS } from '../core/tiers';
 import { C_MAJOR, C_PENTATONIC, pitchClass } from './tonal';
 import { SoundEngine, type FmVoiceOpts, type VoiceOpts } from './sound';
@@ -99,7 +99,7 @@ describe('game sound effects are in C major', () => {
 
 describe('arrival flourishes are on C major pentatonic', () => {
   const { notes, play } = recordingEngine();
-  for (const id of ALL_LAYER_IDS) {
+  for (const id of STACK_ORDER) {
     play(`playArrival ${id}`, (s) => s.playArrival(id));
   }
 

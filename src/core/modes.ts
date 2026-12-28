@@ -7,8 +7,6 @@ import {
   ENDLESS_LAYERS,
   ENDLESS_MAX_DEPTH,
   MAX_DEPTH,
-  TRUE_ENDLESS_LAYERS,
-  TRUE_ENDLESS_MAX_DEPTH,
   type Layer,
   type LayerId,
   type StackMode,
@@ -26,10 +24,8 @@ export const ENDLESS_HEARTS = 3;
 export interface HeartRules {
   /** Hearts at the start, and the most a run can hold. */
   readonly max: number;
-  /** Every this many frames earned gives one back (0: never). */
+  /** Every this many frames earned gives one back, as a Bit Flip does. */
   readonly refillFrames: number;
-  /** A Bit Flip gives one back. */
-  readonly bitflipRestores: boolean;
 }
 
 function endlessLayerFrom(id: LayerId): number {
@@ -86,9 +82,6 @@ export const ENDLESS_POOL: PoolRules = {
   ],
 };
 
-/** True Endless (debug-only pocket universes): every domain and entry level alike. */
-const TRUE_ENDLESS_POOL: PoolRules = { homeShare: 0, stretches: [{ from: 0, home: null, maxEntry: 5, targetEntry: 3 }] };
-
 /** How free-scroll (debug scroll mode) moves through a stack. */
 export interface ScrollRules {
   /** Frames past the last layer the target may drift. */
@@ -142,22 +135,16 @@ export interface ModeRules {
   readonly layerPerFrameH: number;
   /** World px per frame inside the last (open-ended) layer. */
   readonly lastLayerPxPerFrame: number;
-  /** The first layer inside the kernel, where the house of a finished run goes below ground (src/ui/house); null: this mode has none. */
-  readonly kernelLayerId: LayerId | null;
-  /** Boundary crossing effect for a boundary label with no entry in the scene's table. */
-  readonly unlistedCrossFx: 'tear' | undefined;
-  /** Layer whose ambience/sound bed plays instead of the current layer's; null: follow the current layer. */
+  /** The first layer inside the kernel, where the house of a finished run goes below ground (src/ui/house). */
+  readonly kernelLayerId: LayerId;
+  /** Layer whose sound the mode starts with instead of the current layer's; null: follow the current layer. */
   readonly soundLayerId: LayerId | null;
-  /** The realm navigator (small icons, click to scroll) is shown. */
-  readonly realmNav: boolean;
-  /** Free-scroll movement is on even outside scroll mode (the stack is a place to roam, not a descent). */
-  readonly forcesScrollMode: boolean;
   readonly scroll: ScrollRules;
   /** Which dynamic-quip lines and rules the mode plays (src/game/quip-engine.ts). */
   readonly quips: 'daily' | 'endless';
   /** What hangs from the round panel once a run is over, to go back up its stack by (src/ui/house): a house with a pane for
-   *  every room ('day'), one with a single pane and the layer's number ('run'), or nothing. */
-  readonly house: 'day' | 'run' | null;
+   *  every room ('day'), or one with a single pane and the layer's number ('run'). */
+  readonly house: 'day' | 'run';
   /** Depth where the cursor reaches the centre of the Landauer Limit's event horizon and the Singularity Finale takes
    *  over from the reveal (the dive camera stops there too); null: the mode has no finale. */
   readonly singularityDepth: number | null;
@@ -203,10 +190,7 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     layerPerFrameH: 8,
     lastLayerPxPerFrame: 24, // = world px per stack frame of depth
     kernelLayerId: 'kernel',
-    unlistedCrossFx: undefined,
     soundLayerId: null,
-    realmNav: false,
-    forcesScrollMode: false,
     scroll: { capExtra: 4, snapGap: 24, wheelDivisor: 26, arrowStep: 2, pageStep: 12 },
     quips: 'daily',
     house: 'day',
@@ -218,7 +202,7 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     maxDepth: ENDLESS_MAX_DEPTH,
     promptSource: 'pool',
     pool: ENDLESS_POOL,
-    hearts: { max: ENDLESS_HEARTS, refillFrames: ENDLESS_HEART_REFILL_FRAMES, bitflipRestores: true },
+    hearts: { max: ENDLESS_HEARTS, refillFrames: ENDLESS_HEART_REFILL_FRAMES },
     framesFor: endlessFrames,
     answerMs: () => ANSWER_MS,
     persistsDaily: false,
@@ -233,45 +217,11 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     layerPerFrameH: 2.2,
     lastLayerPxPerFrame: 6,
     kernelLayerId: 'kernel-entry',
-    unlistedCrossFx: undefined,
     soundLayerId: 'internet',
-    realmNav: false,
-    forcesScrollMode: false,
     scroll: ENDLESS_SCROLL,
     quips: 'endless',
     house: 'run',
     singularityDepth: ENDLESS_SINGULARITY_DEPTH,
-  },
-  'true-endless': {
-    id: 'true-endless',
-    layers: TRUE_ENDLESS_LAYERS,
-    maxDepth: TRUE_ENDLESS_MAX_DEPTH,
-    promptSource: 'pool',
-    pool: TRUE_ENDLESS_POOL,
-    // Debug-only pocket universes: unscaled frames, and hearts as the old strikes (no refills).
-    hearts: { max: ENDLESS_HEARTS, refillFrames: 0, bitflipRestores: false },
-    framesFor: tierFrames,
-    answerMs: () => ANSWER_MS,
-    persistsDaily: false,
-    persistsRun: false, // debug-only pocket universes
-    roundCounter: 'hearts',
-    puzzleChip: () => 'ENDLESS',
-    headline: endlessHeadline,
-    cardLine: endlessCardLine,
-    shareTitle: () => 'nullion endless',
-    shareGlyphs: 'tally',
-    backtraceHeading: () => text('end-card.backtrace.endless'),
-    layerPerFrameH: 3.5,
-    lastLayerPxPerFrame: 6,
-    kernelLayerId: null,
-    unlistedCrossFx: 'tear',
-    soundLayerId: 'slab-spa',
-    realmNav: true,
-    forcesScrollMode: true,
-    scroll: { ...ENDLESS_SCROLL, capExtra: 30, snapGap: 24, wheelDivisor: 18 },
-    quips: 'endless',
-    house: null, // its realms are flat, and scrolled through anyway
-    singularityDepth: null, // its realms sit above the Landauer limit
   },
 };
 
@@ -284,15 +234,9 @@ export function layersFor(mode: StackMode): readonly Layer[] {
   return MODE_RULES[mode].layers;
 }
 
-export function maxDepthFor(mode: StackMode): number {
-  return MODE_RULES[mode].maxDepth;
-}
-
 for (const rules of Object.values(MODE_RULES)) {
   enforce((rules.promptSource === 'pool') === (rules.pool !== null), `mode ${rules.id}: pool rules iff a pooled prompt source`);
-  if (rules.kernelLayerId !== null) {
-    enforce(rules.layers.some((l) => l.id === rules.kernelLayerId), `mode ${rules.id}: no layer '${rules.kernelLayerId}'`);
-  }
+  enforce(rules.layers.some((l) => l.id === rules.kernelLayerId), `mode ${rules.id}: no layer '${rules.kernelLayerId}'`);
   if (rules.soundLayerId !== null) {
     enforce(rules.layers.some((l) => l.id === rules.soundLayerId), `mode ${rules.id}: no layer '${rules.soundLayerId}'`);
   }

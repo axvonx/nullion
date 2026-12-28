@@ -233,8 +233,6 @@ const CROSS_FX: Record<string, CrossFx> = {
   'μop': 'onebit',
   posedge: 'onebit',
   'kT ln 2': 'onebit',
-  '1994': 'tear',
-  '1978': 'tear',
 };
 for (const l of ENDLESS_LAYERS) if (l.boundary) enforce(CROSS_FX[l.boundary], `no crossing effect for boundary '${l.boundary}'`);
 const CROSS_MS: Record<CrossFx, number> = { tear: 380, mirror: 650, freeze: 420, onebit: 520 };
@@ -1312,9 +1310,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
       // Crossing a boundary plays its effect: tearing at syscall, a mirror shimmer at VM exit, a freeze-frame at
       // SMI, the drop into 1-bit at ME. Every boundary label must have an entry in CROSS_FX.
       const crossed = stack[Math.max(layerIdx, this.lastLayer)]!;
-      const fx: CrossFx | undefined = crossed.boundary
-        ? (CROSS_FX[crossed.boundary] ?? rulesFor(this.stackMode).unlistedCrossFx)
-        : undefined;
+      const fx: CrossFx | undefined = crossed.boundary ? CROSS_FX[crossed.boundary] : undefined;
       if (crossed.boundary) enforce(fx, `no crossing effect for boundary '${crossed.boundary}'`);
       if (!reduced && look('tearing') === 'on') {
         if (fx === 'tear' || fx === undefined) {

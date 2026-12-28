@@ -67,8 +67,6 @@ const RUN_CODEC: Codec<PersistedQuipRun> = {
 };
 /** One saved quip run per mode that has one: `quips.run.daily` and `quips.run.endless`. */
 const runRecord = (mode: 'daily' | 'endless') => store.family('quips.run.*', RUN_CODEC).at(mode);
-/** The game's saved quip slot, or null for a mode whose runs are never resumed (True Endless): its quips start over. */
-const runRecordFor = (g: Game) => (g.rules.persistsDaily || g.rules.persistsRun ? runRecord(g.rules.quips) : null);
 
 function completedRoundsCount(g: Game): number {
   let n = 0;
@@ -140,7 +138,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   };
 
   const clearPersistedRun = (g?: Game) => {
-    if (g) runRecordFor(g)?.remove();
+    if (g) runRecord(g.rules.quips).remove();
     else {
       runRecord('daily').remove();
       runRecord('endless').remove();
@@ -148,7 +146,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   };
 
   const savePersistedRun = (g: Game) => {
-    runRecordFor(g)?.write({
+    runRecord(g.rules.quips).write({
       v: 2,
       runKey: g.runId,
       state: serializeRunState(state),
@@ -160,8 +158,8 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   };
 
   const loadPersistedRun = (g: Game): boolean => {
-    const r = runRecordFor(g)?.read(); // an unreadable one is quarantined; the app's notice says so
-    if (r?.kind !== 'ok' || r.value.runKey !== g.runId) return false; // another day's or run's: not this one
+    const r = runRecord(g.rules.quips).read(); // an unreadable one is quarantined; the app's notice says so
+    if (r.kind !== 'ok' || r.value.runKey !== g.runId) return false; // another day's or run's: not this one
     const saved = r.value;
     const completed = completedRoundsCount(g);
     // A restarted run has 0 completed rounds (or fewer than the saved history): start clean.

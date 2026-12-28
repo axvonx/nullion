@@ -137,9 +137,6 @@ describe('search', () => {
     expect(ids('kernel', firmwareOnly)).not.toContain('golem-firmware');
     expect(ids('kernel golem', seen(['golem-firmware'], ['firmware']))).toEqual([]);
   });
-  it('has nothing to say about True Endless layers, which have no drawer', () => {
-    expect(ids('kabin crontower')).toEqual([]);
-  });
   it('matches a sealed layer the thing was found in', () => {
     expect(ids('kernel golem', seen(['golem-firmware'], [], ['kernel']))).toEqual(['golem-firmware']);
   });

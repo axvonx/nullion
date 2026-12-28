@@ -196,7 +196,7 @@ export function quipPanel(quips: DynamicQuipsController, hooks: Pick<DebugHooks,
   const formatReport = (): string => {
     const list = quips.history();
     const g = hooks.game();
-    const mode = g.mode === 'daily' ? 'Daily' : g.mode === 'endless' ? 'Endless' : 'True Endless';
+    const mode = g.mode === 'daily' ? 'Daily' : 'Endless';
     const lines: string[] = [
       `# Nullion Quip Inspector (${mode} · Puzzle #${g.puzzle} · Depth ${g.depth} · ${list.length} round${list.length === 1 ? '' : 's'})`,
     ];

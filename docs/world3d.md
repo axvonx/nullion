@@ -2,7 +2,7 @@
 
 The daily goes down through ten 3D rooms, one per layer, drawn live in game pixels, and Endless through 33 (owner, 2026-12-24: "push the
 3D rework to nullion.io first … the endless versions later on"; 2026-12-25: "great, greenlit, bring them into the game"). How the
-rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debug only, has no rooms.
+rooms are designed and approved: `design/fidelity/LAYERS.md`.
 
 ## The parts (`src/render/world3d/`)
 

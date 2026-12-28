@@ -184,7 +184,7 @@ Lives are **RAM sticks**: `pixelRamSvg`, a 12×8 pixel DIMM, seated when alive a
 The round history pages with `◀ ▶` `.ui-key--quiet` buttons around the shown range.
 
 ### 9.5 Unified Debugger Chrome Tooltips
-`.slot-x`, `.ls-tip`, and `.te-nav-tip` share one recipe:
+`.slot-x` and `.ls-tip` share one recipe:
 - `background: rgba(14, 12, 20, 0.97)`
 - `border: 2px solid #000`
 - `box-shadow: inset 0 0 0 1px <accent>, 0 2px 0 #000, 0 4px 0 var(--stack-slice-2), 0 6px 0 #000`

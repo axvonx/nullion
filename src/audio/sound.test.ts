@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { ALL_LAYER_IDS } from '../core/layers';
+import { STACK_ORDER } from '../core/layers';
 import { TIER_IDS } from '../core/tiers';
 import { LAYER_ART } from '../layers';
 import { SoundEngine, arrivalNotes, encodeWav, normalizeVolume } from './sound';
@@ -113,7 +113,7 @@ function makeMockAudioContext() {
 
 describe('sound engine', () => {
   it('maps all 29 Daily & Endless layers to valid timbres', () => {
-    for (const id of ALL_LAYER_IDS) {
+    for (const id of STACK_ORDER) {
       const tm = LAYER_ART[id].sound.timbre;
       expect(tm.gainScale).toBeGreaterThan(0);
     }
@@ -310,7 +310,7 @@ describe('sound engine', () => {
       engine.playTitleGlitch('mini-ghosts');
       engine.setAmbienceFrozen(true);
       engine.setAmbienceFrozen(false);
-      for (const id of ALL_LAYER_IDS) {
+      for (const id of STACK_ORDER) {
         engine.playLayerCross(id);
       }
 

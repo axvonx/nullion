@@ -19,7 +19,7 @@ const plays = (day: number) => !djDay(day) && dice(day * 7331 + 5) >= SILENT;
 
 /** The day's tune, if it has one: another than on the last day with music, and in Endless the day's other one. */
 export function tuneOf(day: number, mode: StackMode): Tune | undefined {
-  if (mode === 'true-endless' || !plays(day)) return undefined;
+  if (!plays(day)) return undefined;
   let before = 0;
   for (let d = 1; d < day; d++) if (plays(d)) before++;
   return (before + (mode === 'endless' ? 1 : 0)) % 2 ? 'idle' : 'daisy';

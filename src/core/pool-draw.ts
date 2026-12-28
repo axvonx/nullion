@@ -26,8 +26,8 @@ export interface PoolRules {
 
 export interface PoolStretch {
   readonly from: number;
-  /** The topic this stretch is about, or null: every topic alike. */
-  readonly home: Topic | null;
+  /** The topic this stretch is about. */
+  readonly home: Topic;
   /** Highest entry level drawn here. */
   readonly maxEntry: number;
   /** The entry level the draw leans toward. */
@@ -74,7 +74,7 @@ export function drawPooled(
     return eligible.reduce((a, b) => (rank(b) < rank(a) ? b : a));
   }
 
-  const home = stretch.home === null ? [] : fresh.filter((q) => poolFields(q).topic === stretch.home);
+  const home = fresh.filter((q) => poolFields(q).topic === stretch.home);
   const away = fresh.filter((q) => !home.includes(q));
   let candidates: Question[];
   if (home.length > 0 && (away.length === 0 || rand() < rules.homeShare)) candidates = home;

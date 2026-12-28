@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { DAILY_LAYERS, ENDLESS_LAYERS, TRUE_ENDLESS_LAYERS } from '../core/layers';
+import { DAILY_LAYERS, ENDLESS_LAYERS } from '../core/layers';
 import {
   CURATED_PAIRS,
   DIM_QUIPS,
@@ -47,7 +47,6 @@ describe('debug dynamic quip engine', () => {
     const allLayerNames = [
       ...DAILY_LAYERS.map((l) => l.name),
       ...ENDLESS_LAYERS.map((l) => l.name),
-      ...TRUE_ENDLESS_LAYERS.map((l) => l.name),
     ];
     const allTemplates: string[] = [
       ...Object.values(NEUTRAL_QUIPS).flat(),

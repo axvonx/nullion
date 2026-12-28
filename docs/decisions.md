@@ -13,6 +13,8 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
 - **Other players' answers:** each row of the end-of-day backtrace will get a dropdown arrow that reveals what other players answered for that question (requested 2026-11-26). It needs server-side answer counts, so it waits for a backend. The row layout already leaves room for it.
 - **Achievements, progress & True Endless (pinned 2026-11-27; updated 2026-11-28):** reaching the Landauer limit (`2,500` frames) in Endless triggers a milestone ("You have reached the end of endless." → "But, there is a *true endless* beyond" — not real computing, fantasy/procedural layers + critters beyond). Stopping / claiming the milestone awards an achievement (part of a broader achievements/progress system to design); achievement holders unlock a sparkly rainbow fast-dive button at the start of Endless to blast straight down to the Landauer limit and continue into True Endless to collect entities and creatures. **Designated Landauer End Button for True Endless (pinned 2026-11-28):** lore-wise, True Endless is the machine's dreams and fantasies; True Endless will include a designated Landauer end button that summons the Landauer Limit to pull the machine back into reality, consuming everything on screen into the black-hole singularity and triggering the finale end screen.
 - **True Endless: name, fiction and shape (WIP, pinned 2026-12-03; a brainstorm, nothing here is built or final).**
+  The old drawing (a debug-only stack of two flat layers, the Slab Spa and the Kthread Kabin) was taken out on 2026-12-28
+  (owner) with the rest of the 2D world; it is in git at 4eee20071. The notes stay: they are the Nulland Void's.
   Extends the pin above; where they differ, this one is newer.
   - *Decided (owner):* it is **a stroll**: no watchdog, no hearts; you leave only by summoning the Landauer limit.
     "Endless" keeps its name and only "True Endless" is renamed. "The Full Stack" is held as a candidate name for the
@@ -120,7 +122,7 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     not the clock. (4) **The font is Cabin** (SIL OFL 1.1), picked by eye on the landing menu over Alegreya Sans, Fira
     Sans and Source Sans 3. (5) Where
     dreams and the afterlife show is decided when the stroll's lines are written. (6) The 2D world's re-draft with the
-    Void's art process waits until the Void ships. The UI's look (lantern light), the lantern and the motion rule
+    Void's art process waited until the Void ships; it fell away with that world on 2026-12-28. The UI's look (lantern light), the lantern and the motion rule
     (rubber) were settled the same two days on `void-ui.html` and `void-lantern.html` (`docs/void.md`).
   - *Lore threads (owner, 2026-12-03: (a) is the lead story, the rest support it):* (a) Landauer's limit is the price of erasing a bit, erasing means resetting to
     zero, and the price is paid in heat, so every bit ever erased ended up here and the place is warm (the slab spa's

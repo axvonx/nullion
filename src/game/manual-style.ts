@@ -1,4 +1,4 @@
-import { ALL_LAYER_IDS, LAYERS, type LayerId } from '../core/layers';
+import { STACK_ORDER, LAYERS, type LayerId } from '../core/layers';
 import type { ManualEntry, ManualSighting } from './manual';
 
 /**
@@ -133,7 +133,7 @@ function sightingProblems(e: ManualEntry): string[] {
   let lastRank = -1;
   const layers = new Set<string>();
   for (const s of e.sightings) {
-    const rank = ALL_LAYER_IDS.indexOf(s.layer);
+    const rank = STACK_ORDER.indexOf(s.layer);
     if (rank < 0) out.push(`sighting names unknown layer "${s.layer}"`);
     else {
       if (rank < lastRank) out.push(`sightings must run shallowest first; "${s.layer}" comes after a deeper layer`);

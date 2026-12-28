@@ -39,7 +39,6 @@ describe('endless run save', () => {
     const base = { mode: 'endless', unlimited: false, timer: true, scroll: false, outside: false } as const;
     expect(canPersistRun(base)).toBe(true);
     expect(canPersistRun({ ...base, mode: 'daily' })).toBe(false);
-    expect(canPersistRun({ ...base, mode: 'true-endless' })).toBe(false);
     expect(canPersistRun({ ...base, unlimited: true })).toBe(false);
     expect(canPersistRun({ ...base, outside: true })).toBe(false);
   });
