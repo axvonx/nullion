@@ -14,6 +14,7 @@ import { DiveSounds } from './dive-sounds';
 import { LEAD_MS, bufferBlock, NO_REACTION, REACTION_MS, WOMM, FLICKER_FLOOR_MS, LANDING_GRACE_MS, reactionAlive, reactionFrame, roomReaction, type ReactionFrame, type RoomReaction } from './reaction-fx';
 import { drawNullionBanner } from './nullion-banner';
 import { ReactionPaint } from './reaction-paint';
+import { tintPicture } from './tint';
 import { BAYER16, get2d, type Surface } from './surface';
 import { TitleGlitches } from './title-glitches';
 import { CURSOR_FRAC, MARK_RX, MARK_RY, coveredHeight, cursorNudge, cursorSinkRows, markCenter, markExtentX, markExtentY, pixelScale, sceneGrid, type CursorForm } from './cursor-geom';
@@ -144,6 +145,8 @@ export interface Backdrop {
   wake(w: HoleWake | undefined): void;
   /** How its rooms are doing, in a line, for the debug build. */
   readonly health?: string;
+  /** Called with what each picture of its took, for one that says so (debug: the pace meter). */
+  onPicture?: ((way: boolean, spent: { draw: number; chip: number; back: number }) => void) | undefined;
   /** Stand where the cursor is, at once. */
   park(): void;
   /** No long steps now, whatever the world itself thinks of the moment (the intro is playing over it). */
@@ -239,6 +242,8 @@ const CROSS_MS: Record<CrossFx, number> = { tear: 380, mirror: 650, freeze: 420,
 
 
 const VIGNETTE_MS = 260;
+/** Heisenbug's tint comes and goes in this many seconds, as the panels' does (style.css). */
+const TINT_S = 0.26;
 /** Scene px of solid core kept beyond the reveal's content (its text shadows and the hide button's edge). */
 const SPAN_PAD = 4;
 
@@ -1323,7 +1328,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
               this.freezeShot.width = this.W;
               this.freezeShot.height = this.H;
             }
-            get2d(this.freezeShot).drawImage(this.canvas, 0, 0);
+            get2d(this.freezeShot).drawImage(this.tint > 0 ? this.scratch : this.canvas, 0, 0); // it is tinted once more as it is shown
           }
         }
       }
@@ -1444,6 +1449,9 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     }
   }
 
+  /** How far Heisenbug's tint is in, 0..1. */
+  private tint = 0;
+
   /** Everything over the finished picture: banner, manual overlay, scanlines, tearing, crossing effects. */
   private postProcess(f: Frame) {
     const { now, reduced, W, H, ctx, surf, layer } = f;
@@ -1510,6 +1518,14 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
           ctx.putImageData(img, 0, y0);
         }
       }
+    }
+
+    // Heisenbug's tint, over everything the canvas shows (the panels get theirs from the HUD).
+    const by = f.dt / TINT_S;
+    this.tint = this.fx.flip === 'tint' ? (reduced ? 1 : Math.min(1, this.tint + by)) : Math.max(0, this.tint - by);
+    if (this.tint > 0) {
+      this.scratchCtx.drawImage(this.canvas, 0, 0);
+      tintPicture(ctx, W, H, this.tint);
     }
   }
 

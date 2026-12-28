@@ -85,6 +85,22 @@ The pictures are the same: in Runtime, Application, Kernel and Ring −2 no pixe
 **Left:** a daily room is still 520 to 1,750 draw calls a picture (Kernel 1,728 at a phone's size, everything drawn once for its colour and once for who is where, 852 of them shadows), and every picture goes from the chip through the processor and back.
 Another framework or WebAssembly would touch neither: at most a fifth of a picture's own work is sums.
 
+## A filter over the whole screen: Heisenbug's tint (2026-12-28)
+
+Owner, on a Pixel 8 Pro with 0.50.1: better, "but on low battery mode I still get lag, especially on multi layer heisenbug dives". Heisenbug alone kept a CSS filter on the scene from 0.48 s after the answer until the reveal closed.
+A phone's screen has 2.6 million points where the world's picture has 95 thousand, and the graphics chip took the finished world through one more step of the screen's size in every frame. Now `render/tint.ts` does the same sums on the small picture, about 0.6 ms a frame.
+The panels keep the CSS filter: they are small. Same setup as above, every dive 8 frames deep, three rooms standing:
+
+| | Pictures a second on the way down | Page's frames a second, everything slowed twice |
+|---|---|---|
+| Heisenbug before | 19, 22, 26 | 25, 25 |
+| Heisenbug after | 41, 48 | 41, 43 |
+| Race condition | 45, 46 | 44, 51 |
+
+Colours differ from the browser's by 8 of 255 at most, by 1 for half of them. **So: no CSS filter on the scene for longer than a moment.** Bit Flip's inversion is still one (41 pictures a second on its 13 frames, 50 without it).
+
+**On a phone** nobody can profile, the debug build says how the last dive ran: Events, "How the last dive ran" (`src/debug/pace-meter.ts`): the page's frames, the rooms' pictures and what one took, and the reveal after it.
+
 ## The first touch: the sound engine (2026-12-27)
 
 A page's first `AudioContext` makes the page wait for Chrome to start its audio process: 90 to 160 ms on the M4 whether the page is slowed or not, as the page itself has nothing to do. A second one takes 0.5 ms, waking a sleeping one 0.2 ms.

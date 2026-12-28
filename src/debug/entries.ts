@@ -1,6 +1,7 @@
 import { playEarnedDemo } from './achievement-placeholders';
 import { LAYERS, MAX_DEPTH } from '../core/layers';
 import { layerAt } from '../core/modes';
+import { paceMeter } from './pace-meter';
 import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
 import { manualStore } from '../game/manual';
 import { LOOK_SLOTS, looks, type LookSlot } from '../looks';
@@ -245,6 +246,14 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
       keywords: 'tier reaction answer bitflip heisenbug race leak npe womm',
       args: [{ label: 'tier', options: tierOpts }],
       run: ([t]) => demos.tier(t as TierId),
+    },
+    {
+      id: 'events.pace',
+      group: 'Events',
+      label: 'How the last dive ran',
+      kind: 'readout',
+      keywords: 'fps frame rate pictures lag stutter performance phone battery',
+      text: () => paceMeter.text(),
     },
     {
       id: 'events.achievement',

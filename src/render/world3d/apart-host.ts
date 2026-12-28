@@ -20,7 +20,7 @@ const LOOK_MS = 2;
 
 const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 
-type Hosted = Pick<Room, 'ready' | 'warm' | 'failed' | 'lost' | 'pic' | 'picTop' | 'below' | 'way' | 'gone' | 'hole' | 'wake' | 'cost' | 'weighed' | 'seen' | 'want' | 'through' | 'waited' | 'framed' | 'stage' | 'open' | 'close' | 'draw' | 'collect' | 'shownAs' | 'prepareBelow' | 'sounds' | 'enter' | 'ahead' | 'point' | 'cheer' | 'drained'>;
+type Hosted = Pick<Room, 'ready' | 'warm' | 'failed' | 'lost' | 'pic' | 'picTop' | 'below' | 'way' | 'gone' | 'hole' | 'wake' | 'cost' | 'weighed' | 'seen' | 'want' | 'through' | 'waited' | 'framed' | 'stage' | 'open' | 'close' | 'draw' | 'collect' | 'shownAs' | 'spent' | 'prepareBelow' | 'sounds' | 'enter' | 'ahead' | 'point' | 'cheer' | 'drained'>;
 
 /** The worker's side of a room (apart.ts): runs the room, does what it is asked, and sends what it has drawn. */
 export function host(o: {
@@ -73,7 +73,7 @@ export function host(o: {
   const drawn = () => {
     const r = room!;
     const pic = o.lift(r.pic);
-    tell({ is: 'shown', shown: { pic, top: r.picTop, ...r.shownAs, gone: r.gone, hole: r.hole, seen: r.seen } }, [pic]);
+    tell({ is: 'shown', shown: { pic, top: r.picTop, ...r.shownAs, gone: r.gone, hole: r.hole, seen: r.seen, spent: r.spent } }, [pic]);
   };
   const floor = (n: number | undefined) => {
     const b = room!.below;

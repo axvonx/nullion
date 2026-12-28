@@ -5,7 +5,7 @@ import { progress } from '../../loading/progress';
 import type { HoleWake } from '../black-hole';
 import type { Cheer } from '../scene';
 import type { Framing } from './files';
-import { poseKey, STILL, type DayMusic, type Living, type Nudge, type Pace, type Pointed, type RoomHooks, type RoomWant, type Seen, type Way } from './room';
+import { poseKey, STILL, type DayMusic, type Living, type Nudge, type Pace, type Pointed, type RoomHooks, type RoomWant, type Seen, type Spent, type Way } from './room';
 
 /**
  * A room whose code runs in a worker, so that nothing it does can hold the game up: neither its building nor its drawing. The worker
@@ -52,6 +52,7 @@ export interface Shown {
   gone: number;
   hole: { x: number; y: number; r: number } | undefined;
   seen: Seen[];
+  spent: Spent | undefined;
 }
 /** What the room answers. */
 export type Tell =
@@ -192,7 +193,7 @@ export class ApartRoom implements Living {
     const { acts, stage } = this.hooks;
     switch (m.is) {
       case 'shown': {
-        const { pic, top, pose, way, gone, hole, seen } = m.shown;
+        const { pic, top, pose, way, gone, hole, seen, spent } = m.shown;
         keep(this.pic, pic);
         this.picTop = top;
         this.picPose = pose;
@@ -200,6 +201,7 @@ export class ApartRoom implements Living {
         this.hole = hole;
         this.seen = seen;
         if (way) this.gone = gone;
+        if (spent) this.hooks.timed?.(way, spent);
         return;
       }
       case 'looked':

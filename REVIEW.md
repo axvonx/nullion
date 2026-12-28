@@ -18,6 +18,7 @@ All 620 names and texts are settled, over twelve pages. Two small things are lef
 Rooms are built at a gentler pace, and falls draw more pictures (`docs/performance.md`, "What workers don't cure"). Measured on a computer only. Yours to feel:
 
 - **On your own phone:** does it still freeze while you read a question, and are falls smoother? The debug build's top line says how many rooms stand ("rooms 2/4").
+- **Heisenbug on battery saver:** are its dives through several layers as smooth as the others now? In the debug build, Events, "How the last dive ran" puts numbers to it.
 - **Heat:** falls work the phone harder than before. Does it get warm over a full day's round?
 
 ## Answers the game should take (2026-12-28)

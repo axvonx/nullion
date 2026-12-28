@@ -403,6 +403,9 @@ export class Dive implements Backdrop {
     this.clear();
   }
 
+  /** A room's picture is here (debug: the pace meter). */
+  onPicture: RoomHooks['timed'] | undefined;
+
   /** How the rooms are doing, in a line (the debug build's inspector). */
   get health(): string {
     if (this.off) return `stills: ${this.why}`;
@@ -498,7 +501,7 @@ export class Dive implements Backdrop {
     }
     if (!next) return this.sendFor(want);
     const p = this.place(this.stack.findIndex((l) => l.id === next));
-    const hooks: RoomHooks = { ...this.opts, quiet: () => this.quiet(), turn: () => (this.waitedFor ? WAITED_FOR_MS : undefined) };
+    const hooks: RoomHooks = { ...this.opts, quiet: () => this.quiet(), turn: () => (this.waitedFor ? WAITED_FOR_MS : undefined), timed: (way, spent) => this.onPicture?.(way, spent) };
     const apart = this.framesOnly ? undefined : this.opts.apart;
     const room = (p.live = apart ? apart(next, this.opts.day, this.framing, hooks) : new Room(next, this.opts.day, this.framing, hooks));
     room.framed = this.view / this.high;

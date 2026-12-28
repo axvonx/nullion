@@ -63,8 +63,9 @@ body {
  * Under reduced motion the inversion becomes a slow tint instead.
  */
 #app.flip { filter: invert(1); }
-/* The tint stays on the world and the panels; the reveal keeps its own colours. */
-#app.tint :is(.scene, .panel, .chip, .layer-stack, .bar-left) { filter: sepia(0.4) hue-rotate(250deg) saturate(1.3); }
+/* The tint stays on the world and the panels; the reveal keeps its own colours. The world's is drawn into its own small picture (render/tint.ts): as a filter
+   here it went over every point of a phone's screen in every frame. */
+#app.tint :is(.panel, .chip, .layer-stack, .bar-left) { filter: sepia(0.4) hue-rotate(250deg) saturate(1.3); }
 #app.still { transition: filter 500ms ease; }
 #app.freeze :is(.float, .caret, .watchdog-fill, .ls-icon, .ls-pip),
 #app.hang :is(.float, .caret, .watchdog-fill, .ls-icon, .ls-pip) { animation-play-state: paused; }

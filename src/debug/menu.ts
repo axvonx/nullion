@@ -24,6 +24,7 @@ import { scrollFinale } from './scroll-finale';
 import { mountInspector } from './inspector';
 import { mountDesk, type DeskView } from './desk';
 import { Registry } from './registry';
+import { paceMeter } from './pace-meter';
 
 /** The stack mode the debug build is playing: identity strings, as `?endless=` names them (see main.ts). */
 export type StackChoice = 'off' | 'endless';
@@ -71,6 +72,8 @@ export function mountDebugMenu(h: DebugHooks) {
   };
   reg.add(...debugEntries(h, demos, ui)).seal(DEFAULT_PINS);
   const inspector = mountInspector(reg, { status: () => statusLine(h), copy: ui.copy, footer: 'data.desk' });
+
+  paceMeter.watch(h.scene);
 
   // Scrolling to the bottom of Endless in scroll-only mode plays the finale (toggle in Events; scroll-finale.ts).
   scrollFinale.watch({

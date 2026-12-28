@@ -166,12 +166,21 @@ export type Pace = 'hurry' | 'steady' | 'hold';
 /** Whom the pointer is on. */
 export interface Pointed { key: string; nth?: number; logged: boolean }
 
+/** What a picture took, in ms: handing its drawing over, waiting for the graphics chip to be done, and fetching it back. */
+export interface Spent {
+  draw: number;
+  chip: number;
+  back: number;
+}
+
 export interface RoomHooks {
   source: RoomSource;
   /** The page its code runs in, where there is one already (a worker, apart-host.ts); none: a hidden frame of its own. */
   page?: RoomWindow;
   /** `pic` has just been drawn again. */
   drawn?(): void;
+  /** A picture of a room in a worker is here, on a way down or not, and what it took (debug: the pace meter). */
+  timed?(way: boolean, spent: Spent): void;
   /** Another clock for its frame (debug: slow motion). */
   onWindow?(win: Window): void;
   /** Plays what its critters and props do. */
@@ -757,6 +766,9 @@ export class Room {
     else P3FX.stop(this.id);
   }
 
+  /** What the last picture took that was begun and fetched later. */
+  spent: Spent | undefined;
+
   /** Take the picture that was begun: always, or the room's next one would come out of order. */
   private settle(w: number, h: number) {
     const b = this.begun;
@@ -767,6 +779,7 @@ export class Room {
       if (this.chip.length > 9) this.chip.shift();
     }
     const r = b.job.finish();
+    if (b.ms !== undefined) this.spent = { draw: b.ms, chip: t0 - b.since, back: performance.now() - t0 };
     this.begun = undefined;
     if (b.into !== this.pic) return this.take(r, b.w, b.h, b.into);
     if (b.w === w && b.h === h) {
@@ -830,7 +843,7 @@ export class Room {
 }
 
 /** What the world asks of a room, wherever its code runs: `Room` itself, or `ApartRoom` for one in a worker. */
-export type Living = Pick<Room, Exclude<keyof Room, 'collect' | 'shownAs' | 'win' | 'drained'>> & {
+export type Living = Pick<Room, Exclude<keyof Room, 'collect' | 'shownAs' | 'spent' | 'win' | 'drained'>> & {
   /** How a room in a worker is to go about its building from now on; one in a frame asks for itself (`RoomHooks.quiet`). */
   pace?(p: Pace): void;
 };
