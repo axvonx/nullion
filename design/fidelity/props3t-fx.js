@@ -329,11 +329,11 @@ T.lands = { name: 'Critter lands', game: 'today: two specks of dust at its feet 
 } };
 
 // ---- playing one -------------------------------------------------------------------------------------------------------
-FX.play = (layer, trigger, option, pid) => {
+FX.play = (layer, trigger, option, pid, nth = 0) => { // nth: which of a species with several out
   const tr = T[trigger]; if (!tr) throw new Error(`props fx: no trigger ${trigger}`);
   const fx = tr.options[option]; if (!fx) throw new Error(`props fx: ${trigger} has no option ${option}`);
   FX.stop(layer);
-  FX.active[layer] = { trigger, option, fx, pid, t0: now(), c: null };
+  FX.active[layer] = { trigger, option, fx, pid, nth, t0: now(), c: null };
 };
 FX.stop = (layer) => { const a = FX.active[layer]; if (!a) return; if (a.c) end(a.c); delete FX.active[layer]; };
 function end(c) {
@@ -344,7 +344,7 @@ const inv = [];
 P3.after.push((ctx) => {
   const a = FX.active[ctx.layer]; if (!a) return;
   const it = ctx.items[a.pid]; if (!it) throw new Error(`props fx: ${ctx.layer} has no prop ${a.pid}`);
-  const k = it.inst.findIndex((n) => n.pivot.visible);
+  const k = it.inst[a.nth]?.pivot.visible ? a.nth : it.inst.findIndex((n) => n.pivot.visible);
   if (k < 0 || window.SP_FX_OFF) { if (a.c) { a.c.g.visible = false; a.c.flag(false); } return; } // not shown in this frame (or a thumbnail)
   const pivot = it.inst[k].pivot, THREE = ctx.kit.K.THREE;
   if (!a.c || a.c.pivot !== pivot) {

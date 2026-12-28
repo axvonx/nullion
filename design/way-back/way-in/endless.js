@@ -17,7 +17,7 @@ function endlessStrip(ids, tint, stills) {
 
 class EndlessHouse {
   constructor(st, idea) { this.st = st; this.idea = idea; this.k = 0; this.want = 0; this.y = 0; this.v = 0; this.n = 0; this.strip = endlessStrip(st.ids.slice(0, st.N), TINT, st.stills); [this.c, this.g] = cv(240, 420); this.smoke = { x: 11, y: -1 }; }
-  dims(k = ease(this.k)) { const i = IDEAS[this.idea], roof = Math.round(mix(14, 19, k)); return { k, hw: Math.round(mix(15, OPEN.hw, k)), roof, body: Math.round(mix(i.body, OPEN.view, k)), rock: Math.round(mix(i.rock, OPEN.rock, k)) }; }
+  dims(k = ease(this.k)) { const i = IDEAS[this.idea], roof = Math.round(mix(14, 11, k)); return { k, hw: Math.round(mix(15, OPEN.hw, k)), roof, body: Math.round(mix(i.body, OPEN.view, k)), rock: Math.round(mix(i.rock, OPEN.rock, k)) }; }
   get H() { const d = this.dims(); return d.roof + 2 + d.body + d.rock; }
   /** Where the open part shows room i, or which room is under a point (screen pixels from the house's top middle). */
   roomAt(x, y) { const d = this.dims(); if (d.k < 0.9) return undefined; const X = x / 2 + OPEN.hw, Y = y / 2 - d.roof - 2; if (Y < 0 || Y > d.body) return undefined; const i = this.strip.at.findIndex((a) => X >= a.x && X < a.x + OPEN.rw && Y + this.y >= a.y && Y + this.y < a.y + OPEN.rh); return i < 0 ? undefined : i; }
@@ -37,7 +37,7 @@ class EndlessHouse {
     // the front
     r(cx - hw - 1, top - 2, hw * 2 + 2, body + 3, edge); r(cx - hw, top - 1, hw * 2, body + 1, '#8d6340'); for (let y = top + 3; y < foot; y += 4) r(cx - hw, y, hw * 2, 1, '#7a5134'); r(cx - hw, top - 1, 1, body + 1, '#c79a62'); r(cx + hw - 1, top - 1, 1, body + 1, '#5a3a28');
     // roof
-    const ew = hw + 4; for (let y = 0; y < roof; y++) { const f = y / roof, w = Math.round(mix(2, ew, f)), Y = y; r(cx - w - 1, Y, w * 2 + 2, 1, edge); for (let x = -w; x < w; x++) { const row = (y / 3) | 0, off = (row % 2) * 2, px = (x + 120 + off) % 4, u = hash(Math.floor((x + 120 + off) / 4), row); r(cx + x, Y, 1, 1, y % 3 === 2 ? '#4a2a2a' : px === 3 ? '#5e3834' : x < 0 ? (u > 0.6 ? '#b4704e' : '#9a5c44') : u > 0.6 ? '#86503e' : '#744236'); } r(cx - w, Y, 1, 1, '#e0b070'); }
+    const ew = hw + Math.round(mix(4, 2, k)); for (let y = 0; y < roof; y++) { const f = y / roof, w = Math.round(mix(2, ew, f)), Y = y; r(cx - w - 1, Y, w * 2 + 2, 1, edge); for (let x = -w; x < w; x++) { const row = (y / 3) | 0, off = (row % 2) * 2, px = (x + 120 + off) % 4, u = hash(Math.floor((x + 120 + off) / 4), row); r(cx + x, Y, 1, 1, k > 0.5 ? (y % 3 === 2 ? '#5e3834' : x < 0 ? '#8f5742' : '#7d4a3a') : y % 3 === 2 ? '#4a2a2a' : px === 3 ? '#5e3834' : x < 0 ? (u > 0.6 ? '#b4704e' : '#9a5c44') : u > 0.6 ? '#86503e' : '#744236'); } r(cx - w, Y, 1, 1, '#e0b070'); }
     r(cx - ew - 1, roof - 1, ew * 2 + 2, 4, edge); r(cx - ew, roof, ew * 2, 1, '#e0b070'); r(cx - ew, roof + 1, ew * 2, 1, '#9f6f42'); r(cx - 2, roof - 7, 4, 4, '#4a2a2a'); r(cx - 1, roof - 7, 2, 3, '#ffd070');
   }
   paint(hot, hover, blink) {

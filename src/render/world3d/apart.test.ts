@@ -69,9 +69,11 @@ class Pretend {
   ahead() {
     return --this.left > 0;
   }
-  point() {}
-  cheer(key: string, _what: unknown, _rarity: unknown, done?: () => void) {
-    this.log.push(`cheer ${key}`);
+  point(at?: { key: string; nth?: number }) {
+    if (at) this.log.push(`point ${at.key} ${at.nth}`);
+  }
+  cheer(key: string, _what: unknown, _rarity: unknown, done?: () => void, nth?: number) {
+    this.log.push(nth === undefined ? `cheer ${key}` : `cheer ${key} ${nth}`);
     this.cheers.push(done!);
   }
 }
@@ -163,6 +165,16 @@ describe('a room in a worker', () => {
     for (const top of [1, 2, 3, 4, 5]) draw(top);
     await settle();
     expect(far.log).toEqual(['draw 1', 'draw 5']);
+  });
+
+  it('knows one of a flock from the next', async () => {
+    const { room, far, stand, settle } = await pair();
+    await stand();
+    far.log = [];
+    for (const nth of [0, 0, 2]) room.point({ key: 'crit-uarch', nth, logged: true });
+    room.cheer('crit-uarch', 'again', 'common', undefined, 2);
+    await settle();
+    expect(far.log).toEqual(['point crit-uarch 0', 'point crit-uarch 2', 'cheer crit-uarch 2']);
   });
 
   it('tells once that a moment is over', async () => {

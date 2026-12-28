@@ -808,12 +808,12 @@ export class Dive implements Backdrop {
 
   seen(): BackdropHit[] {
     const room = this.facing;
-    return (room?.seen ?? []).map((s) => ({ key: s.key, layer: room!.id, x: s.x + this.origin.x, y: s.y + this.origin.y, w: s.w, h: s.h }));
+    return (room?.seen ?? []).map((s) => ({ key: s.key, nth: s.nth, layer: room!.id, x: s.x + this.origin.x, y: s.y + this.origin.y, w: s.w, h: s.h }));
   }
 
   point(at: BackdropHit | undefined, logged: boolean) {
     this.pointedAtStage = at?.key === STAGE_KEY;
-    for (const [id, room] of this.rooms) room.point(at?.layer === id ? { key: at.key, logged } : undefined);
+    for (const [id, room] of this.rooms) room.point(at?.layer === id ? { key: at.key, nth: at.nth, logged } : undefined);
   }
 
   get cheering(): boolean {
@@ -822,7 +822,7 @@ export class Dive implements Backdrop {
 
   cheer(at: BackdropHit, what: Cheer, rarity: ManualRarity, done?: () => void) {
     const room = this.rooms.get(at.layer);
-    if (room) room.cheer(at.key, what, rarity, done);
+    if (room) room.cheer(at.key, what, rarity, done, at.nth);
     else done?.();
   }
 
@@ -954,7 +954,7 @@ export class Dive implements Backdrop {
     const y = sy - this.origin.y;
     const at = (critter: boolean) => seen.filter((s) => s.critter === critter && x >= s.x - 2 && x <= s.x + s.w + 2 && y >= s.y - 2 && y <= s.y + s.h + 2).at(-1);
     const s = at(true) ?? at(false);
-    return s && { key: s.key, layer: p.id, x: s.x + this.origin.x, y: s.y + this.origin.y, w: s.w, h: s.h };
+    return s && { key: s.key, nth: s.nth, layer: p.id, x: s.x + this.origin.x, y: s.y + this.origin.y, w: s.w, h: s.h };
   }
 
   /** What a reaction can act on: everyone and everything in view that is not most of the picture. None while rooms change. */
