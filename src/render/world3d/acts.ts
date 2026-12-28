@@ -58,6 +58,8 @@ export function director(sounds: Readonly<Record<string, Pick<ActSound, 'parts'>
     to: number;
   }
   let start = 0;
+  /** So many at once just now. */
+  let only = most;
   let booked: Place[] = [];
   let last: string | undefined;
   /** When the last of them fell quiet. */
@@ -71,7 +73,7 @@ export function director(sounds: Readonly<Record<string, Pick<ActSound, 'parts'>
     if (from < start) return false;
     const near = taken.filter((b) => to + gap > b.from && from < b.to);
     // the places taken only grow where one of them begins
-    return [from, ...near.map((b) => Math.max(from, b.from - gap))].every((t) => near.filter((b) => b.from - gap <= t && b.to > t).length < most);
+    return [from, ...near.map((b) => Math.max(from, b.from - gap))].every((t) => near.filter((b) => b.from - gap <= t && b.to > t).length < only);
   };
   const overdue = (from: number) => from - ends > quiet;
   // cut short, one that was just heard still rests once: nobody plays twice running unless they are the only one about
@@ -91,7 +93,8 @@ export function director(sounds: Readonly<Record<string, Pick<ActSound, 'parts'>
       ends = now;
     },
     /** An act begins in `wait` seconds: what to play of it, or nothing, and it goes by silently. */
-    offer({ key, wait, now, secs }: { key: string; wait: number; now: number; secs: number }): Heard | undefined {
+    offer({ key, wait, now, secs, few }: { key: string; wait: number; now: number; secs: number; few?: boolean }): Heard | undefined {
+      only = few ? 1 : most;
       const s = sounds[key];
       if (!s) return undefined;
       const begins = now + wait;
@@ -169,8 +172,11 @@ export class Acts {
 
   constructor(private readonly play: ActPlayer | undefined, private readonly mark: (key: string, kind: ActSound['kind']) => void) {}
 
-  /** `live`: the player stands in this room and nothing else is going on. `next` says who acts next, `pan` where they stand (-1 to 1). */
-  tick(now: number, live: boolean, next: () => readonly Coming[], pan: (key: string) => number) {
+  /**
+   * `live`: the player stands in this room and nothing else is going on. `next` says who acts next, `pan` where they stand (-1 to 1).
+   * `few`: somebody plays the day's tune, so only one other is heard at a time.
+   */
+  tick(now: number, live: boolean, next: () => readonly Coming[], pan: (key: string) => number, few = false) {
     if (live !== this.on) {
       this.on = live;
       this.marks = [];
@@ -183,7 +189,7 @@ export class Acts {
     for (const c of next()) {
       if (c.start - now > AHEAD || this.told.get(c.key) === c.round) continue;
       this.told.set(c.key, c.round);
-      const got = this.heard.offer({ key: c.key, wait: c.start - now + PICTURE_LAG, now, secs: c.secs });
+      const got = this.heard.offer({ key: c.key, wait: c.start - now + PICTURE_LAG, now, secs: c.secs, few });
       if (!got) continue;
       const [from, to] = got.part;
       this.play?.play(got.key, { wait: got.wait, from, len: to - from + 0.1, pan: pan(got.key) });

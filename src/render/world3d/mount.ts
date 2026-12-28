@@ -8,10 +8,14 @@ import address from './apart-worker?worker&url';
 import { crossingInto } from './crossings';
 import { Dive, type DiveOptions } from './dive';
 import { PACKED, type RoomSource } from './files';
+import { musicFor, waiting, type MusicPick } from './music';
 
 /** A long step of building a room waits for a pause in the typing, but not forever. */
 const PAUSE_MS = 700;
 const LONGEST_WAIT_MS = 6000;
+
+/** Who plays the day's tune holds back until this long after the last key. */
+const TYPING_MS = 2000;
 
 /** Whether this browser draws 3D at all, and not by the processor alone. */
 export function canDraw3d(): boolean {
@@ -27,6 +31,11 @@ export interface MountOptions {
   frames?: boolean;
   /** Stills only, whatever the machine can do. */
   stillOnly?: boolean;
+  /** A prompt is up or under way (DiveOptions.playing). */
+  playing?(): boolean;
+  /** Another tune than the day's, and other rests between its phrases, in seconds (debug). */
+  music?: MusicPick;
+  rest?: number;
   /** The machine could not carry the rooms. */
   onSlow?(): void;
 }
@@ -38,6 +47,9 @@ const apart: DiveOptions['apart'] = (id, day, framing, hooks) => roomApart(id, d
 export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountOptions = {}): Dive {
   let typed = -Infinity;
   addEventListener('keydown', () => (typed = Date.now()), { capture: true, passive: true });
+  addEventListener('input', () => (typed = Date.now()), { capture: true, passive: true }); // a phone's keyboard may send no keys
+  const music = musicFor(day, mode, o.music, o.rest);
+  const playing = () => o.playing?.() ?? true;
   const quiet = async () => {
     const since = Date.now();
     while (Date.now() - typed < PAUSE_MS && Date.now() - since < LONGEST_WAIT_MS) await new Promise((r) => setTimeout(r, 100));
@@ -54,7 +66,15 @@ export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountO
     quiet,
     loading: () => loading.underWay,
     acts: { want: (keys) => sound.wantActs(keys), play: (key, at) => sound.playAct(key, at), level: (gain) => sound.levelActs(gain), hush: () => sound.hushActs() },
-    stage: { want: () => sound.wantStage(), cue: (secs) => sound.cueStage(secs), follow: (at) => sound.followStage(at), now: () => sound.stageNow() },
+    stage: {
+      want: (key) => sound.wantStage(key ? music?.tracks[key] : undefined),
+      cue: (secs, key) => sound.cueStage(secs, key ? music?.tracks[key] : undefined),
+      follow: (at, key) => sound.followStage(at, key ? music?.tracks[key] : undefined),
+      now: () => (music && !playing() ? waiting(music.told, performance.now() / 1000) : sound.stageNow()),
+    },
+    music: music?.told,
+    playing,
+    typing: () => Date.now() - typed < TYPING_MS,
     goal: () => scene.goal,
     stillOnly: still,
     touch: window.matchMedia('(pointer: coarse)').matches,

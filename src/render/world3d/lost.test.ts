@@ -114,7 +114,7 @@ describe("a room's sounds", () => {
     const ticks: boolean[] = [];
     const inside = room as unknown as { acts: object; win: object; warm: boolean; ready: boolean; failed: Error | undefined };
     inside.acts = { tick: (_now: number, live: boolean) => ticks.push(live) };
-    inside.win = { performance, SP_PLAYER: { S: { out: [], props: {} }, L: {} } };
+    inside.win = { performance, SP_PLAYER: { S: { out: [], props: {} }, L: {}, musician: () => null } };
     inside.ready = true; // its first picture stands, its ways down are still being made
     room.sounds(true, false);
     expect(ticks).toEqual([]);
@@ -128,6 +128,61 @@ describe("a room's sounds", () => {
     room.sounds(true, false);
     expect(ticks).toEqual([true]);
     expect(calls).toEqual([]);
+  });
+});
+
+describe("a room whose critter plays the day's tune", () => {
+  const STAR = 'barrel-organ-me-minix-user';
+  const turn = (from: number) => ({ from, a: from + 1, b: from + 20, hold: from + 23, to: from + 40, bars: 1, beats: [], melody: [], back: [] });
+  function playing(musician: string | null = STAR) {
+    const now = { song: undefined as number | undefined, wall: 0 };
+    const stage = { want() {}, cue() {}, follow() {}, now: () => now.song };
+    const room = new Room('userspace', 1, 'wide', { source: PACKED, quiet: async () => {}, stage, music: { turns: { [STAR]: [turn(0), turn(40)] }, secs: { [STAR]: 80 } } });
+    const few: boolean[] = [];
+    const marks: string[] = [];
+    let next: { key: string }[] = [];
+    const inside = room as unknown as { acts: object; win: object; warm: boolean; seen: object[]; standing: boolean; song(): number | undefined };
+    inside.acts = { tick: (_n: number, _l: boolean, of: () => { key: string }[], _p: unknown, f: boolean) => (few.push(f), (next = of())) };
+    const S = { out: [{ k: STAR, at: 0 }], props: {} };
+    inside.win = { performance: { now: () => now.wall * 1000 }, SP_SKETCH: { [STAR]: { secs: 10 } }, SP_PLAYER: { S, L: {}, musician: () => musician }, P3FX: { sound: (_: string, key: string) => marks.push(key) } };
+    inside.warm = true;
+    inside.seen = [{ key: STAR, critter: true, x: 0, y: 0, w: 10, h: 10 }];
+    return { room, inside, now, few, marks, next: () => next };
+  }
+
+  it('marks each phrase once as it begins and thins out the others while it plays', () => {
+    const r = playing();
+    expect(r.room.stage).toMatchObject({ key: STAR });
+    for (r.now.song = 0; r.now.song < 80; r.now.song += 0.5) r.room.sounds(true, false);
+    expect(r.marks).toEqual([STAR, STAR]);
+    expect(r.few.filter(Boolean).length).toBeGreaterThan(70);
+    expect(r.few.filter((f) => !f).length).toBeGreaterThan(70);
+  });
+
+  it('silences the old sound of whoever plays, and only then', () => {
+    const plays = playing();
+    plays.room.sounds(true, false);
+    expect(plays.next()).toEqual([]);
+    const other = playing(null);
+    other.room.sounds(true, false);
+    expect(other.next().map((c) => c.key)).toEqual([STAR]);
+  });
+
+  it('shows its marks without a sound too, on the clock its picture goes by', () => {
+    const r = playing();
+    for (r.now.wall = 0; r.now.wall < 80; r.now.wall += 0.5) r.room.sounds(true, false);
+    expect(r.marks).toEqual([STAR, STAR]);
+  });
+
+  it('holds the music where the picture stands while the room is frozen', () => {
+    const r = playing();
+    r.now.song = 5;
+    expect(r.inside.song()).toBe(5);
+    r.inside.standing = true;
+    r.now.song = 9;
+    expect(r.inside.song()).toBe(5);
+    r.inside.standing = false;
+    expect(r.inside.song()).toBe(9);
   });
 });
 

@@ -95,6 +95,12 @@ const FALL = { least: 190, more: 1.9 };
 const GATHER = 0.4;
 /** The change between two rooms goes slower than the fall around it, or it is over before it is seen. */
 const BLEND_PACE = 0.55;
+/**
+ * Seconds a dive takes, at least, to go down a whole room of the usual zone it sees level first, softly from one end to the other (owner, 2026-12-27).
+ * It went at the fall's own speed, 0.2 to 0.35 s, from when that was a slide of 60 rows: the eye drops up to 3.5 m
+ * and tilts up in it since, which looked like a jump.
+ */
+const GO_DOWN = 0.7;
 /** Seconds in which a dive gathers speed, and comes to rest. */
 const SET_OFF = 0.22;
 const SETTLE = 0.3;
@@ -148,6 +154,10 @@ const BLOOM_S = 9;
 const BLOOM_FADE_S = 4;
 /** How far it stays let out under the reveal, for the first seconds after landing. */
 const LANDED_OPEN = 0.6;
+/** A critter's tune begins so many seconds before its room is there, and so comes up from below. */
+const TUNE_AHEAD = 1.2;
+/** So near is a stage that goes on but can't be heard: StageMusic stops at 0.001. */
+const UNHEARD = 0.002;
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k); };
@@ -214,10 +224,12 @@ interface Leg {
   rows: number;
   out: number | undefined;
   way: Crossing | undefined;
+  /** Down a living room from its top, where it is seen level: slow and soft (GO_DOWN). A still picture has no such move, and nobody waits for it. */
+  down: boolean;
 }
 
 /**
- * How long each stretch of a dive takes, in seconds. A way down takes the time it was made for. The rest has a speed that
+ * How long each stretch of a dive takes, in seconds. A way down takes the time it was made for, a living room it goes down from the top at least its share of GO_DOWN. The rest has a speed that
  * grows with how far there is to go, but only as far as the next room: a dive through many rooms passes each at the pace of a
  * dive that ends there (owner, 2026-12-26: "make sure to not speed up the animations artificially, let them play out at regular
  * speed, same for the time spent in the layers").
@@ -230,7 +242,7 @@ function pace(legs: readonly Leg[]): number[] {
     if (l.way) return l.way.seconds * (l.to - l.from) * 2;
     if (l.out !== undefined) return l.rows / speed(own.get(k)!);
     const beside = [own.get(k - 1), own.get(k + 1)].filter((n) => n !== undefined);
-    return l.rows / speed(beside.length ? Math.min(...beside) : l.rows);
+    return Math.max(l.down ? (GO_DOWN * l.rows) / ZONE_USUAL : 0, l.rows / speed(beside.length ? Math.min(...beside) : l.rows));
   });
 }
 
@@ -254,6 +266,10 @@ export interface DiveOptions extends RoomHooks {
   stillOnly: boolean;
   /** A phone or tablet, whose browser closes a page that takes much memory. */
   touch?: boolean;
+  /** A prompt is up or under way: before the first and after the last nobody plays the day's tune. */
+  playing?(): boolean;
+  /** The player is typing, or was a moment ago. */
+  typing?(): boolean;
   /** The loading screen has not let the player in yet. */
   loading?(): boolean;
   /** Makes a room in a worker (apart.ts); without it rooms are frames on the game's own thread. */
@@ -382,6 +398,7 @@ export class Dive implements Backdrop {
 
   /** The whole world gone: the scene draws something else from now on. */
   dispose() {
+    this.opts.stage?.follow(null);
     this.off = true;
     this.clear();
   }
@@ -564,6 +581,7 @@ export class Dive implements Backdrop {
   }
 
   private giveUp(why: string, slow: boolean) {
+    this.heardIn = undefined; // no room is coming back
     if (this.off) return;
     this.off = true;
     this.why = why;
@@ -643,13 +661,13 @@ export class Dive implements Backdrop {
     for (let i = Math.floor(a); i <= Math.floor(end); i++) {
       const top = Math.max(a, i);
       const mid = Math.min(end, i + 0.5);
-      if (mid > top) legs.push({ from: top, to: mid, rows: (mid - top) * 2 * zoneOf(stack[i]!.id), out: undefined, way: undefined });
+      if (mid > top) legs.push({ from: top, to: mid, rows: (mid - top) * 2 * zoneOf(stack[i]!.id), out: undefined, way: undefined, down: top === i && this.place(i).room !== undefined });
       const from = Math.max(a, i + 0.5);
       const upTo = Math.min(end, i + 1);
       if (upTo <= from) continue;
       const way = this.oneOff(i);
       if (way) own.set(i, way);
-      legs.push({ from, to: upTo, rows: way ? 0 : ((upTo - from) * 2 * REACH) / BLEND_PACE, out: i, way });
+      legs.push({ from, to: upTo, rows: way ? 0 : ((upTo - from) * 2 * REACH) / BLEND_PACE, out: i, way, down: false });
     }
     const secs = pace(legs);
     const sum = secs.reduce((n, s) => n + s, 0);
@@ -662,7 +680,8 @@ export class Dive implements Backdrop {
       if (p >= 1 || sum === 0) return end;
       let left = done(clamp01(p) * T) * sum;
       for (const [k, l] of legs.entries()) {
-        if (left <= secs[k]!) return l.from + (l.to - l.from) * (left / secs[k]!);
+        const share = left / secs[k]!;
+        if (share <= 1) return l.from + (l.to - l.from) * (l.down ? smooth(share) : share);
         left -= secs[k]!;
       }
       return end;
@@ -682,7 +701,11 @@ export class Dive implements Backdrop {
     const route: Route = { ms: T * 1000, to, end, crossings, own, at, depth: (p) => (p >= 1 ? to : Math.min(to, this.depthAt(at(p)))) };
     this.route = route;
     const into = crossings.find((c) => this.places.get(c.into)?.room?.stage);
-    if (into) this.opts.stage?.cue(into.ends / 1000); // the drop falls as the room arrives
+    if (into) {
+      const key = this.places.get(into.into)!.room!.stage!.key;
+      if (key) this.opts.stage?.cue(Math.max(0, into.ends / 1000 - TUNE_AHEAD), key);
+      else this.opts.stage?.cue(into.ends / 1000); // the drop falls as the room arrives
+    }
     return route;
   }
 
@@ -720,21 +743,37 @@ export class Dive implements Backdrop {
   private pointedAtStage = false;
   private rested = 0;
   private stageX = 0.8;
+  /** The player's own room, while music comes from it. */
+  private heardIn: { id: LayerId; key: string | undefined } | undefined;
 
   /**
    * The Audio Driver's music, from where its stage is (owner, 2026-12-26: "so it comes and goes directionally in the player's head phones
    * as the layers pass and transitions happen"). It comes up from below while the camera nears its room and goes away overhead. On
    * arrival it is let out for a while, then stands back behind the prompt; pointing at the stage lets it out again.
+   * A critter's tune comes and goes the same way, but is held back only while the player types or an answer is shown (owner, 2026-12-27).
    */
   private hearStage(f: { dt: number; covered?: boolean; frozen: boolean }) {
     const { stage } = this.opts;
     if (!stage) return;
     const i = this.stack.findIndex((l) => this.places.get(l.id)?.room?.stage);
+    const standsIn = this.stack[Math.max(0, Math.floor(this.at))]!.id;
+    if (i < 0 && this.heardIn?.id === standsIn && this.at >= 0) {
+      // its room is being built again (the phone was turned, its graphics were taken away): the music goes on unheard, to be joined where it is
+      stage.follow({ x: this.stageX * 2 - 1, up: 0, near: UNHEARD, open: this.open }, this.heardIn.key);
+      return;
+    }
+    this.heardIn = undefined;
     if (i < 0 || this.at < 0) {
       stage.follow(null);
       return;
     }
     const at = this.places.get(this.stack[i]!.id)!.room!.stage!;
+    const { key } = at;
+    if (key && !(this.opts.playing?.() ?? true)) {
+      stage.follow({ x: this.stageX * 2 - 1, up: 0, near: 0, open: this.open }, key); // it dies away
+      return;
+    }
+    if (this.stack[i]!.id === standsIn) this.heardIn = { id: standsIn, key };
     const d = this.at - i;
     const falling = this.falling;
     // a dive hears it a whole room ahead and behind; a player at rest only in its own room, where it can be seen
@@ -748,10 +787,12 @@ export class Dive implements Backdrop {
     // under the reveal it steps back, but not before the drop it landed on has been heard
     const under = LANDED_OPEN * (1 - smooth((this.rested - 1.5) / 2.5));
     const want = falling ? 1 : f.covered ? under : this.pointedAtStage ? 1 : clamp01(this.bloom / BLOOM_FADE_S);
-    this.open += (want - this.open) * (1 - Math.exp(-f.dt * 5));
+    const held = !falling && (f.covered || (this.opts.typing?.() ?? false));
+    if (key) this.open += ((held ? 0 : 1) - this.open) * (1 - Math.exp(-f.dt * (held ? 5 : 2)));
+    else this.open += (want - this.open) * (1 - Math.exp(-f.dt * 5));
     this.stageX += (at.x - this.stageX) * (1 - Math.exp(-f.dt * 4));
     const up = d < 0 ? -clamp01(-d / 0.5) : d <= 0.5 ? (0.5 - at.y) * 0.4 : clamp01((d - 0.5) / 0.4);
-    stage.follow({ x: this.stageX * 2 - 1, up, near: this.near, open: this.open });
+    stage.follow({ x: this.stageX * 2 - 1, up, near: this.near, open: this.open }, key);
   }
 
   /** Tell the rooms which reaction to act out: a leak where the camera stands, a flip also in the room it is falling to, which is found turned over. */
@@ -799,12 +840,12 @@ export class Dive implements Backdrop {
 
   seen(): BackdropHit[] {
     const room = this.facing;
-    return (room?.seen ?? []).map((s) => ({ key: s.key, layer: room!.id, x: s.x + this.origin.x, y: s.y + this.origin.y, w: s.w, h: s.h }));
+    return (room?.seen ?? []).map((s) => ({ key: s.key, nth: s.nth, layer: room!.id, x: s.x + this.origin.x, y: s.y + this.origin.y, w: s.w, h: s.h }));
   }
 
   point(at: BackdropHit | undefined, logged: boolean) {
     this.pointedAtStage = at?.key === STAGE_KEY;
-    for (const [id, room] of this.rooms) room.point(at?.layer === id ? { key: at.key, logged } : undefined);
+    for (const [id, room] of this.rooms) room.point(at?.layer === id ? { key: at.key, nth: at.nth, logged } : undefined);
   }
 
   get cheering(): boolean {
@@ -813,7 +854,7 @@ export class Dive implements Backdrop {
 
   cheer(at: BackdropHit, what: Cheer, rarity: ManualRarity, done?: () => void) {
     const room = this.rooms.get(at.layer);
-    if (room) room.cheer(at.key, what, rarity, done);
+    if (room) room.cheer(at.key, what, rarity, done, at.nth);
     else done?.();
   }
 
@@ -945,7 +986,7 @@ export class Dive implements Backdrop {
     const y = sy - this.origin.y;
     const at = (critter: boolean) => seen.filter((s) => s.critter === critter && x >= s.x - 2 && x <= s.x + s.w + 2 && y >= s.y - 2 && y <= s.y + s.h + 2).at(-1);
     const s = at(true) ?? at(false);
-    return s && { key: s.key, layer: p.id, x: s.x + this.origin.x, y: s.y + this.origin.y, w: s.w, h: s.h };
+    return s && { key: s.key, nth: s.nth, layer: p.id, x: s.x + this.origin.x, y: s.y + this.origin.y, w: s.w, h: s.h };
   }
 
   /** What a reaction can act on: everyone and everything in view that is not most of the picture. None while rooms change. */

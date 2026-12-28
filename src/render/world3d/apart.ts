@@ -5,7 +5,7 @@ import { progress } from '../../loading/progress';
 import type { HoleWake } from '../black-hole';
 import type { Cheer } from '../scene';
 import type { Framing } from './files';
-import { poseKey, STILL, type Living, type Nudge, type RoomHooks, type RoomWant, type Seen, type Way } from './room';
+import { poseKey, STILL, type DayMusic, type Living, type Nudge, type Pointed, type RoomHooks, type RoomWant, type Seen, type Way } from './room';
 
 /**
  * A room whose code runs in a worker, so that nothing it does can hold the game up: neither its building nor its drawing. The worker
@@ -31,12 +31,12 @@ export interface Look extends Size {
 }
 /** What the game says to the room. */
 export type Ask =
-  | { do: 'open'; id: LayerId; day: number; framing: Framing; framed: number; base: string; heard: boolean; staged: boolean; size: Size }
+  | { do: 'open'; id: LayerId; day: number; framing: Framing; framed: number; base: string; heard: boolean; staged: boolean; music: DayMusic | undefined; size: Size }
   | { do: 'size'; size: Size }
   | { do: 'look'; look: Look }
   | { do: 'sounds'; live: boolean; reduced: boolean }
-  | { do: 'point'; at: { key: string; logged: boolean } | undefined }
-  | { do: 'cheer'; n: number; key: string; what: Cheer; rarity: ManualRarity }
+  | { do: 'point'; at: Pointed | undefined }
+  | { do: 'cheer'; n: number; key: string; nth: number | undefined; what: Cheer; rarity: ManualRarity }
   | { do: 'below'; n?: number; size: Size; top: number; pose: Nudge }
   | { do: 'enter' }
   | { do: 'ahead' }
@@ -57,7 +57,7 @@ export type Tell =
   | { is: 'shown'; shown: Shown }
   | { is: 'looked'; cost: number; weighed: boolean }
   | { is: 'ready' | 'warm' }
-  | { is: 'stage'; at: { x: number; y: number } | undefined }
+  | { is: 'stage'; at: { x: number; y: number; key?: string } | undefined }
   | { is: 'below'; n: number | undefined; pic: ImageBitmap | undefined; top: number }
   | { is: 'cheered'; n: number }
   | { is: 'opened' }
@@ -67,7 +67,7 @@ export type Tell =
   | { is: 'acts'; what: 'play'; key: string; at: { wait: number; from: number; len: number; pan: number } }
   | { is: 'acts'; what: 'level'; gain: number }
   | { is: 'acts'; what: 'hush' }
-  | { is: 'stage-wanted' };
+  | { is: 'stage-wanted'; key: string | undefined };
 
 /** The worker, as far as this needs one. */
 export interface Line {
@@ -114,7 +114,7 @@ export class ApartRoom implements Living {
   through = false;
   waited = false;
   framed = 1;
-  stage: { x: number; y: number } | undefined;
+  stage: { x: number; y: number; key?: string } | undefined;
   private picPose = poseKey(STILL);
   private picWay = false;
   private closed = false;
@@ -125,7 +125,7 @@ export class ApartRoom implements Living {
   /** The worker has not yet begun on the last view it was asked for; the newest one since waits here, and older ones are forgotten. */
   private asked = false;
   private next: Look | undefined;
-  private pointed: { key: string; logged: boolean } | undefined;
+  private pointed: Pointed | undefined;
   private live = false;
   private reduced = false;
   /** What to do when a moment is over, by its number. */
@@ -145,7 +145,7 @@ export class ApartRoom implements Living {
     if (this.closed) return;
     this.size = size();
     const done = new Promise<void>((ok, no) => (this.opened = { ok, no }));
-    this.say({ do: 'open', id: this.id, day: this.day, framing: this.framing, framed: this.framed, base: document.baseURI, heard: this.hooks.acts !== undefined, staged: this.hooks.stage !== undefined, size: this.size });
+    this.say({ do: 'open', id: this.id, day: this.day, framing: this.framing, framed: this.framed, base: document.baseURI, heard: this.hooks.acts !== undefined, staged: this.hooks.stage !== undefined, music: this.hooks.music, size: this.size });
     // the shape of the picture may change while it is built
     const watch = setInterval(() => {
       const { w, h } = size();
@@ -237,7 +237,7 @@ export class ApartRoom implements Living {
       case 'step':
         return progress.step(this.id, m.step as 'build' | 'light', m.share);
       case 'stage-wanted':
-        return stage?.want();
+        return stage?.want(m.key);
       case 'acts':
         if (m.what === 'want') acts?.want(m.keys);
         else if (m.what === 'play') acts?.play(m.key, m.at);
@@ -304,8 +304,8 @@ export class ApartRoom implements Living {
     return false;
   }
 
-  point(at: { key: string; logged: boolean } | undefined) {
-    if (at?.key === this.pointed?.key && at?.logged === this.pointed?.logged) return;
+  point(at: Pointed | undefined) {
+    if (at?.key === this.pointed?.key && at?.nth === this.pointed?.nth && at?.logged === this.pointed?.logged) return;
     this.pointed = at;
     this.say({ do: 'point', at });
   }
@@ -314,10 +314,10 @@ export class ApartRoom implements Living {
     return this.moments.size > 0;
   }
 
-  cheer(key: string, what: Cheer, rarity: ManualRarity, done?: () => void) {
+  cheer(key: string, what: Cheer, rarity: ManualRarity, done?: () => void, nth?: number) {
     if (what === 'hint' && (this.cheering || this.pointed)) return; // as in Room: never over something the player asked for
     this.moments.set(++this.count, done);
-    this.say({ do: 'cheer', n: this.count, key, what, rarity });
+    this.say({ do: 'cheer', n: this.count, key, nth, what, rarity });
   }
 }
 

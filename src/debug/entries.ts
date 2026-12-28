@@ -5,6 +5,7 @@ import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
 import { manualStore } from '../game/manual';
 import { LOOK_SLOTS, looks, type LookSlot } from '../looks';
 import { DEFAULT_SETTINGS, settings, type Settings } from '../settings';
+import { MUSIC_PICKS } from '../render/world3d/music';
 import { FORM_IDS, FORM_NAMES, type FormId } from '../ui/forms';
 import { BANK_LABEL, VERSION_LABEL } from '../version';
 import { GLITCH_LINES, TABLE_CHECK_ANIMS, type Demos } from './demos';
@@ -137,6 +138,26 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
       keywords: 'worker thread lag stutter performance frame iframe',
       options: { workers: 'Workers', frames: 'Frames (the old way)' },
       ...setting('rooms'),
+    } as Entry,
+    {
+      id: 'world.music',
+      group: 'World',
+      label: "Who plays the day's tune",
+      kind: 'select',
+      keywords: 'music musician critter squeezebox barrel organ daisy idle song',
+      options: MUSIC_PICKS,
+      ...setting('music'),
+    } as Entry,
+    {
+      id: 'world.music-rest',
+      group: 'World',
+      label: 'Rest between its phrases (s)',
+      kind: 'range',
+      keywords: 'music tune silence pause',
+      min: 7,
+      max: 60,
+      step: 1,
+      ...setting('musicRest'),
     } as Entry,
     {
       id: 'world.depth',

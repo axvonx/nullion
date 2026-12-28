@@ -16,11 +16,11 @@ const PANEL = PHONE ? { x: 119, y: 52, w: 152, h: 25 } : { x: 556, y: 12, w: 168
 const NAMES3 = { application: 'Application', runtime: 'Runtime', libraries: 'Libraries', userspace: 'OS userspace', kernel: 'Kernel', drivers: 'Drivers', firmware: 'Firmware' };
 
 class Stage {
-  constructor(root, idea = 'plate') {
+  constructor(root, idea = 'window') {
     this.idea = idea;
     this.root = root; this.c = root.querySelector('canvas'); this.c.width = W; this.c.height = H; this.g = this.c.getContext('2d'); this.g.imageSmoothingEnabled = false;
     Object.assign(this, { t: 0, run: 'daily', z: 0, wantz: 0, card: 1, wantcard: 1, sway: 0, swayv: 0, pull: 0, drop: 0, v: 0, page: 0, flash: 0, on: false, dash: 0 });
-    this.A = PHONE ? { rw: 78, rh: 169, shaft: 12, gap: 10, vw: 195, vh: 422 } : { rw: 240, rh: 150, shaft: 36, gap: 14, vw: 640, vh: 400 }; this.S0 = this.A.rw * 2 / W; this.U = 2 / this.S0; this.shaft = this.A.shaft * this.U; this.gap = this.A.gap * this.U; // U: one art pixel of the house, in room pixels
+    this.A = LAYOUT(); this.roof = 'clay'; this.S0 = this.A.rw * 2 / W; this.U = 2 / this.S0; this.shaft = this.A.shaft * this.U; this.gap = this.A.gap * this.U; // U: one art pixel of the house, in room pixels
     const p = (e) => { const b = this.c.getBoundingClientRect(); return { x: (e.clientX - b.x) * W / b.width, y: (e.clientY - b.y) * H / b.height }; };
     this.c.addEventListener('pointerdown', (e) => { this.down = this.last = p(e); this.moved = 0; this.held = this.over(this.down) === 'hang' && !this.E; this.touch = e.pointerType === 'touch'; if (this.E) { this.onE = this.over(this.down) === 'hang'; this.E.drag = this.onE && this.E.want; if (!this.onE) this.E.open(false); } this.v = 0; this.glide = undefined; try { this.c.setPointerCapture(e.pointerId); } catch (x) { if (x.name !== 'NotFoundError') throw x; } });
     this.c.addEventListener('pointermove', (e) => { const q = p(e); this.ptr = q; if (this.E && e.pointerType !== 'touch' && !this.last) this.E.open(this.over(q) === 'hang'); this.c.style.cursor = this.over(q) ? 'pointer' : this.wantz ? 'grab' : 'default'; if (!this.last) return; const dy = q.y - this.last.y; this.moved += Math.abs(q.x - this.last.x) + Math.abs(dy);
@@ -44,8 +44,10 @@ class Stage {
     await Promise.all(ids.map(async (id) => { if (this.stills[id]) return; const im = await pic(`stills/${id}-${FR}.webp`), [c, g] = cv(SW, SH); g.drawImage(im, 0, 0); this.stills[id] = c; }));
     this.run = run; this.ids = ids; this.N = ids.length; this.LAST = this.N - 1; this.at = run === 'daily' ? this.LAST : 21; this.end = this.at;
     if (run === 'daily') this.answers = ANSWERS; else { const R = rnd(11), n = 38; this.answers = Array.from({ length: n }, (_, i) => [ICONS[Math.floor(R() * 7)], Math.min(this.at, Math.round(this.at * Math.pow((i + 1) / n, 0.9)))]); this.N = this.at + 1; this.LAST = this.at; }
-    const mine = this.ids.slice(0, this.N); this.big = buildHouse(mine, TINT, this.A); this.E = run === 'daily' ? undefined : new EndlessHouse(this, this.idea); this.small = this.E ?? littleHouse(mine, TINT, this.stills); this.page = 0; this.z = this.wantz = 0; this.pan = this.mid(this.at); this.v = 0; this.glide = undefined; this.card = this.wantcard = run === 'daily' ? 1 : 0; this.dash = 0; this.dropIn();
+    const mine = this.ids.slice(0, this.N); this.raise(mine); this.E = run === 'daily' ? undefined : new EndlessHouse(this, this.idea); this.small = this.E ?? littleHouse(mine, TINT, this.stills); this.page = 0; this.z = this.wantz = 0; this.pan = this.mid(this.at); this.v = 0; this.glide = undefined; this.card = this.wantcard = run === 'daily' ? 1 : 0; this.dash = 0; this.dropIn();
   }
+  raise(ids) { this.big = buildHouse(ids, TINT, this.A, { roof: this.roof }); this.plume = new Plume(this.big.S); }
+  setRoof(r) { this.roof = r; this.raise(this.ids.slice(0, this.N)); }
   dropIn() { this.drop = 0; this.fall = 0; this.sway = 0; this.swayv = 0; this.hung = 0; this.kick = 0; }
   cell(i) { return { x: i % 2 ? W + this.shaft : 0, y: i * (H / 2 + this.gap) }; }
   mid(i) { return this.cell(i).y + H / 2; }
@@ -74,22 +76,25 @@ class Stage {
     this.card = go(this.card, this.wantcard, 3.2); this.z = go(this.z, this.wantz, 1 / 1.05); if (STILL) { this.drop = 1; this.hung = 9; } else { this.hung += dt; this.fall += ((1 - this.drop) * 210 - this.fall * 13) * dt; this.drop += this.fall * dt; } this.tuck = go(this.tuck ?? 0, PHONE && !this.wantcard && !this.E ? 1 : 0, 3); this.E?.step(dt); this.flash = Math.max(0, this.flash - dt / 1.6); if (!this.held) this.pull *= Math.exp(-dt * 11);
     if (this.hung > 0.16 && !this.kick) { this.kick = 1; this.swayv += 4.5; } this.swayv += (-this.sway * 30 - this.swayv * 1.5) * dt; this.sway = STILL ? 0 : this.sway + this.swayv * dt;
     if (this.glide !== undefined) { const d = this.mid(this.glide) - this.pan; this.pan += d * (STILL ? 1 : Math.min(1, dt * 4.5)); if (Math.abs(d) < 2) this.glide = undefined; }
-    if (!this.last) { this.pan += this.v * dt; this.v *= Math.exp(-dt * 3.2); } this.pan = clamp(this.pan, (this.big.top - this.big.SKY - (PHONE ? 104 : 92) + this.A.vh / 2) * this.U, this.mid(this.LAST) + H * 0.12);
+    if (!this.last) { this.pan += this.v * dt; this.v *= Math.exp(-dt * 3.2); } this.pan = clamp(this.pan, (this.big.top - this.big.SKY - (PHONE ? 104 : 150) + this.A.vh / 2) * this.U, this.mid(this.LAST) + H * 0.42);
     const k = ease(this.z), c = this.cell(this.at); this.scale = Math.exp(mix(0, Math.log(this.S0), k)); const tight = (this.scale - this.S0) / (1 - this.S0);
     this.cx = mix((2 * W + this.shaft) / 2, c.x + W / 2, tight); this.cy = mix(this.pan, c.y + H / 2, tight);
   }
   draw() {
     const g = this.g, s = this.scale, sx = (x) => (x - this.cx) * s + W / 2, sy = (y) => (y - this.cy) * s + H / 2, k = ease(this.z);
     g.fillStyle = '#0c0a11'; g.fillRect(0, 0, W, H); const B = this.big, u = this.U * s, near = this.nearest();
-    if (k > 0.01) { const ox = sx(-B.X0 * this.U), oy = sy(-B.SKY * this.U), a = Math.max(0, Math.floor(-oy / u)), b = Math.min(B.H, Math.ceil((H - oy) / u)); if (b > a) g.drawImage(B.c, 0, a, this.A.vw, b - a, Math.round(ox), Math.round(oy + a * u), Math.round(this.A.vw * u), Math.round((b - a) * u)); if (oy + B.smoke.y * u > -60) this.smoke(ox + B.smoke.x * u, oy + B.smoke.y * u, Math.max(2, Math.round(u)), 9); }
+    if (k > 0.01) { const ox = sx(-B.X0 * this.U), oy = sy(-B.SKY * this.U), a = Math.max(0, Math.floor(-oy / u)), b = Math.min(B.H, Math.ceil((H - oy) / u)); if (b > a) g.drawImage(B.c, 0, a, this.A.vw, b - a, Math.round(ox), Math.round(oy + a * u), Math.round(this.A.vw * u), Math.round((b - a) * u)); if (oy + (B.smoke.y + 2 * B.S) * u > 0) { const p = this.plume, im = p.at(STILL ? 3 : this.t); g.drawImage(im, Math.round(ox + (B.smoke.x - 3.2 * B.S) * u), Math.round(oy + (B.smoke.y - p.h + 1) * u), Math.round(p.w * u), Math.round(p.h * u)); } }
     for (let i = 0; i < this.N; i++) { const c = this.cell(i), X = sx(c.x), Y = sy(c.y); if (Y > H || Y + H * s < 0 || X > W || X + W * s < 0) continue; const hot = this.wantz && !this.wantcard && this.ptr && this.roomAt(this.ptr) === i && this.over(this.ptr)?.in, lit = this.lit === i && this.flash > 0, x = Math.round(X), y = Math.round(Y), w = Math.round(X + W * s) - x, h = Math.round(Y + H * s) - y;
       if (k > 0.5 && (hot || lit)) { const e = Math.round(u * 4), on = hot || Math.sin(this.flash * 22) > 0; if (on) { g.fillStyle = '#ffb000'; g.fillRect(x - e, y - e, w + 2 * e, h + 2 * e); g.fillStyle = '#08070b'; g.fillRect(x - 2, y - 2, w + 4, h + 4); } }
       g.imageSmoothingEnabled = s < 0.9; const id = this.ids[i], alive = i === this.at && this.loops[id] && this.z < 0.4; g.drawImage(this.stills[id], x, y, w, h);
       if (alive) { const L = this.loops[id], n = Math.round(L.height / SH), f = Math.floor(this.t * 5) % Math.max(1, 2 * n - 2), fr = f < n ? f : 2 * n - 2 - f; g.globalAlpha = clamp((0.4 - this.z) * 4); g.drawImage(L, 0, fr * SH, SW, SH, x, y, w, h); g.globalAlpha = 1; } g.imageSmoothingEnabled = false;
       this.dim ??= {}; const want = hot || lit || i === near ? 0 : 0.34; this.dim[i] = mix(this.dim[i] ?? want, want, 0.14); if (k > 0) { g.globalAlpha = this.dim[i] * k; g.fillStyle = '#0a0812'; g.fillRect(x, y, w, h); g.globalAlpha = 1; }
       if (i === this.at && k > 0.5) this.cursor(X + W * s / 2, Y + H * s * 0.5); }
+    if (k > 0.02) { g.globalAlpha = k; g.drawImage(this.vig ??= this.vignette(), 0, 0, W, H); g.globalAlpha = 1; }
     this.hud();
   }
+  /** The rooms' own soft dark corners, over the whole house. */
+  vignette() { const w = W / 2, h = H / 2, [c, g] = cv(w, h), im = g.createImageData(w, h); for (let y = 0, z = 0; y < h; y++) for (let x = 0; x < w; x++, z += 4) { const d = Math.hypot((x / w - 0.5) * 1.25, (y / h - 0.5) * 1.35), a = sm(0.42, 1.02, d) * 0.62; im.data[z] = 10; im.data[z + 1] = 7; im.data[z + 2] = 16; im.data[z + 3] = (Math.floor(a * 14 + (BAYER[(y & 3) * 4 + (x & 3)] + 0.5) / 16) / 14) * 255; } g.putImageData(im, 0, 0); return c; }
   /** Somebody is home: slow puffs, square ones. */
   smoke(x, y, p, n) { const g = this.g; for (let i = 0; i < n; i++) { const f = ((STILL ? 0.3 : this.t * 0.13) + i / n) % 1, r = p * (1 + Math.floor(f * 3)); g.globalAlpha = 0.55 * (1 - f); g.fillStyle = '#b9b2c6'; g.fillRect(Math.round((x + Math.sin(f * 5 + i) * p * 2.4 + f * p * 9) / p) * p, Math.round((y - f * p * 26) / p) * p, r, r); } g.globalAlpha = 1; }
   /** You are here: the game's cursor in its bracket. */

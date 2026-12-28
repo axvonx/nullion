@@ -50,8 +50,9 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
   transition animations for every layer they pass through, not just the last, since those dives are accompanied by rare answers that would
   warrant a longer animation as a 'reward'"), if that room is warm. Until then only the last crossing had its own. **Nothing is hurried**
   ("let them play out at regular speed, same for the time spent in the layers"): a one-off takes the seconds it was made for whatever the
-  dive, and a room or a usual fall on the way takes what it takes in a dive that ends in the next room (`pace` in `dive.ts`). So the daily's longest dive, a Bit Flip
-  from depth 2 to Kernel, falls for 10.4 s through four one-offs, and Endless's longest for 25 s.
+  dive, and a room or a usual fall on the way takes what it takes in a dive that ends in the next room (`pace` in `dive.ts`). A living room it goes down from the top, where it is
+  seen level, takes 0.7 s at least, softly from end to end (`GO_DOWN`; owner, 2026-12-27: at the fall's own speed, 0.2 to 0.35 s, the drop and the tilt looked like a jump). So the daily's longest dive, a Bit Flip
+  from depth 2 to Kernel, falls for 11.8 s through four one-offs, and Endless's longest for about 27 s.
 - **A long dive waits for its rooms** (owner, 2026-12-26: "long dives don't work on mobile, allow them there"). A phone takes seconds to build a room and holds four, and until then
   whatever did not stand when the dive set off was passed by the usual fall: after a quick answer, everything. Now `Dive.plan` goes only as far as the rooms stand; the
   cursor rests at the top of the last one, rooms left behind are let go, the next is built although the reaction goes on (`waiting`), and the dive goes on, each stretch a passage with sounds of its own
@@ -80,7 +81,7 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
   one-at-a-time sound icons are not in use; the sound marks below took their place.
 - **How large a thing is** (`P3.boxOf` in the workshop's `props3t-kit.js`): what the pointer hits and what every mark is sized by. Hidden parts and parts shrunk to
   nothing do not count: drawings put a part away by shrinking it and parking it 90 units off, and the Bounce frog's brackets once covered Drivers in gray that way
-  (2026-12-27). `boxes.test.ts` pins the measurement; after a new critter or prop, `tools/props/slot.sh node dive/boxcheck.mjs <rooms>` looks at everybody on the roster.
+  (2026-12-27). Each of a species with several out has a box of its own (`each`, `nth`), and the marks go round that one. `boxes.test.ts` pins the measurement; after a new critter or prop, `tools/props/slot.sh node dive/boxcheck.mjs <rooms>` looks at everybody on the roster.
 - **Sound marks** (`FX.sound` in `props3t-fx.js`; owner, 2026-12-25: "build the little asterisk-like sound icons into the game as 3D
   elements that exist in the world"): whoever sounds lets a small solid thing out, in the colours of the flat cues: a note, a spark (the
   asterisk), a burst, a puff. It stands in the scene, so what is in front hides it; it sways as it rises for about a second, up to twelve at
@@ -89,6 +90,8 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 - **A visitor with a stage** (`visits` and `own` in the workshop's `props3t/drivers.play.js`): on about one day in sixteen the Audio Driver
   sets up in Drivers, and whoever would walk through or stand on its stage stays home. Its movement follows the place in its track
   (`SP_SONG`). How it is heard: `docs/sound.md`, "Music from the stage". `?dj` makes today its day (debug builds).
+- **A critter with the day's tune** (`musician` in `play.js`, `props3t/music/`): it is always there, never sent home, and moves to its notes.
+  `docs/sound.md`, "Critters that play".
 - **Reactions acted out by the room** (`props3t-react.js`; `Dive.act` says which, `roomReaction` in `reaction-fx.ts` when), in all ten
   daily rooms, with the room's own props. Off-by-one hops each prop into its neighbour's place and the last one past the end
   (`hop`, each kept as large in the picture as it was); Works on my machine starts Bit Flip's flip and sticks halfway (`tip`; the

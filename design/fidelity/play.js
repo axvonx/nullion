@@ -14,7 +14,10 @@ const KEY = 'nullion.layers.1' + (layer === 'application' ? '' : '.' + layer), M
 if (L.spots.length < 6) throw new Error(`${layer}: a day can have six critters, and there are only ${L.spots.length} places (props3t/${layer}.play.js)`);
 let cur = { day: 1, solo: null };
 const deals = [], shown = new Set(); // the days in order, so a grand critter waits its turn
-const deal = (n) => { while (deals.length < n) deals.push(day(POOL, 'few', deals.length + 1, DAILY.length, shown)[layer]); return deals[n - 1]; };
+const dealt = (n) => { while (deals.length < n) deals.push(day(POOL, 'few', deals.length + 1, DAILY.length, shown)); return deals[n - 1]; }, deal = (n) => dealt(n)[layer];
+// who plays the day's tune (props3t/music; docs/sound.md, "Critters that play"): the organ on a day that has it in Userspace anyway, else the squeezebox in Application. Both rooms work it out alike, from the same draw
+const SQUEEZE = 'squeezebox-internet', ORGAN = 'barrel-organ-me-minix-user', STAGE = { application: SQUEEZE, userspace: ORGAN };
+const musician = (n) => { const m = window.SP_MUSIC; if (!m || !STAGE[layer]) return null; const who = m.who ?? (dealt(n).userspace.some((x) => x.c.k === ORGAN) ? ORGAN : SQUEEZE); return who === STAGE[layer] ? who : null; };
 const spotsFor = (n, turn = 0) => { const r = rng(n * 7919 + turn * 1000003), a = [...L.spots]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } const l = a.filter((s) => s.id[0] === 'l'), q = a.filter((s) => s.id[0] === 'r'), o = []; while (l.length || q.length) o.push(...(l.length >= q.length ? [l.shift(), q.shift()] : [q.shift(), l.shift()]).filter(Boolean)); return o; }; // left and right by turns
 const CLASH = new Set(window.SP_CLASH ?? []), clashes = (o) => { let n = 0; for (const e of o) for (const f of o) if (CLASH.has(`${e.k}@${e.spot}|${f.k}@${f.spot}`)) n++; return n; };
 function out(n) {
@@ -22,10 +25,12 @@ function out(n) {
   const common = (turn) => { const more = all.filter((c) => c.r === 'common' && !own[c.k] && !L.pairs[c.k] && !L.walk?.who[c.k] && !L.own?.[c.k] && !list.includes(c.k)); return more[Math.floor(rng(n * 104729 + turn * 7)() * more.length)].k; };
   const V = L.visits, grand = V && (n === window.SP_GUEST_DAY || rng(n * 6151 + 17)() < 1 / V.days); // somebody with a stage: those who walk, and those who would stand on it, stay home
   if (grand) { for (let i = list.length - 1; i >= 0; i--) if (L.walk?.who[list[i]] || L.own?.[list[i]] || own[list[i]]) list.splice(i, 1); while (list.length > 2) list.pop(); list.unshift(V.k); }
+  const star = musician(n); if (star) { const i = list.indexOf(star); if (i >= 0) list.splice(i, 1); list.unshift(star); while (list.length > (L.walk?.who[star] ? 5 : 6)) list.pop(); } // first, so that it also has a place on a phone
   if (list.length < 3) list.push(common(0)); // and a common one in the other's stead when fewer than three would be left
-  const at = (q) => { const taken_ = new Set(list.flatMap((k) => (L.mine?.[k] ?? L.own?.[k])?.takes ?? [])), sp = spotsFor(n, q).filter((s) => !taken_.has(s.id)); let i = 0; return list.map((k) => ({ k, spot: own[k] ? null : L.own?.[k]?.id ?? sp[i++].id })); }; // where one of the game's own walks, nobody stands
+  const at = (q) => { const home = star && L.walk?.who[star] ? 'l1' : null, taken_ = new Set([...list.flatMap((k) => (L.mine?.[k] ?? L.own?.[k])?.takes ?? []), ...(home ? [home, 'l3'] : [])]), sp = spotsFor(n, q).filter((s) => !taken_.has(s.id)); let i = 0; return list.map((k) => ({ k, spot: own[k] ? null : k === star && home ? home : L.own?.[k]?.id ?? sp[i++].id })); // a musician that walks sets off at the left, and nobody stands nearer to the eye there (l3)
+    }; // where one of the game's own walks, nobody stands
   let o, least; for (let swap = 0; swap < 9; swap++) { o = at(0); least = clashes(o); for (let q = 1; least && q < 60; q++) { const p = at(q), c = clashes(p); if (c < least) { o = p; least = c; } } // places are dealt again while two would stand in each other's picture
-    if (!least) break; const bad = o.findLast((e) => o.some((f) => clashes([e, f]))), k = list.indexOf(bad.k); if (list.length > 3) list.splice(k, 1); else list[k] = common(swap + 1); } // no way to stand them: the later one stays home, a common one comes when three would not be left
+    if (!least) break; const bad = o.findLast((e) => e.k !== star && o.some((f) => clashes([e, f]))), k = list.indexOf(bad.k); if (list.length > 3) list.splice(k, 1); else list[k] = common(swap + 1); } // no way to stand them: the later one stays home, a common one comes when three would not be left
   if (least) throw new Error(`day ${n}: no places without an overlap`);
   const clear = new Set(o.flatMap((e) => (L.own?.[e.k] ?? L.mine?.[e.k] ?? L.spots.find((s) => s.id === e.spot))?.clears ?? []));
   const mix = P3.mix(L.vid, layer, n), taken = new Set(list.map((k) => L.pairs[k]?.prop)), pr = {};
@@ -120,7 +125,7 @@ function loopFine(ms) { requestAnimationFrame(loopFine); if (window.SP_FULL_ON |
   try { const r = viewer.getBoundingClientRect(); if (ms - lastFine >= 1000 / s.fps - 1 && r.bottom > 0 && r.top < innerHeight) { lastFine = ms; drawFine(ms / 1000); }
     else if (ms - cardAt > 40) { const l = [...stale], b = l.find((x) => near.has(x)) ?? (ms - scrolled > 300 ? l[0] : null); if (b) { cardAt = ms; stale.delete(b); drawCard(b); } } } // the cards near the screen first, the rest while nobody scrolls, so that scrolling meets drawn cards
   catch (e) { window.SP_ERRORS.push('fine: ' + e.message); throw e; } }
-window.SP_PLAYER = { out, showDay, solo, act, S, L, props, all, deal, cur: () => cur, clock, still: (o, pr) => { S.solo = false; S.next = S.back = null; S.hold = true; S.out = o; S.props = pr; } };
+window.SP_PLAYER = { out, showDay, musician: () => musician(cur.day),  solo, act, S, L, props, all, deal, cur: () => cur, clock, still: (o, pr) => { S.solo = false; S.next = S.back = null; S.hold = true; S.out = o; S.props = pr; } };
 addEventListener('message', (e) => { if (e.source !== window.parent || ALONE) return; const m = e.data; if (m?.nullion !== 'hello' && m?.nullion !== 'say') return; if (m.nullion === 'say') { $('.pl-foot span').textContent = m.text; return; } // the tabs keep the day and the notes
   Object.assign(MARK, m.marks ?? {}); rimShow(); $('.pl-foot textarea').value = MARK['*']?.text ?? ''; if (m.day && m.day !== cur.day) showDay(m.day, false); render(); });
 S.props = {}; showDay(1, false); render(); rimShow(); shell({ ready: true }); window.SP_FINE = { mask: () => T3.lastPropMask(), drawFine, drawCard, fineSize, stale }; requestAnimationFrame(loopFine);

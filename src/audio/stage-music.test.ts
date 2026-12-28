@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { DROP, LOOP, stageMix } from './stage-music';
+import { DROP, LOOP, stageMix, TUNE } from './stage-music';
 
 const at = (o: Partial<Parameters<typeof stageMix>[0]> = {}) => stageMix({ x: 0, up: 0, near: 1, open: 1, ...o });
 
@@ -45,5 +45,22 @@ describe("the Audio Driver's music", () => {
     expect(LOOP.secs / bar).toBeCloseTo(32, 3);
     expect(DROP / bar).toBeCloseTo(16, 3);
     expect(LOOP.from).toBeGreaterThan(0.1);
+  });
+});
+
+describe("a critter's tune", () => {
+  const tune = (o: Partial<Parameters<typeof stageMix>[0]> = {}, phone = false) => stageMix({ x: 0, up: 0, near: 1, open: 1, ...o }, phone, TUNE);
+
+  it('is half as loud and just as clear when held back, and louder on a phone as the other critters are', () => {
+    expect(tune({ open: 0 }).gain).toBeCloseTo(tune().gain / 2, 3);
+    expect(tune({ open: 0 }).hz).toBeCloseTo(tune().hz);
+    expect(tune({}, true).gain).toBeCloseTo(tune().gain * 2.8, 3);
+  });
+
+  it('comes and goes as the stage does, and is as it was recorded in the room', () => {
+    expect(tune({ near: 0 }).gain).toBe(0);
+    expect(tune({ near: 0.3 }).hz).toBeLessThan(tune().hz / 5);
+    expect(tune({ up: -1 }).left.y).toBeLessThan(-0.9);
+    expect(tune().hall).toBe(0);
   });
 });

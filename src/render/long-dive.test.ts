@@ -88,7 +88,9 @@ describe("an accepted rare answer's dive, in the scene", () => {
       const played = landed - start - diveLeadMs(tier);
       const made = ways.reduce((n, c) => n + c.seconds * 1000, 0);
       expect(played).toBeGreaterThan(made);
-      expect(played).toBeLessThan(made + 700 + 330 * (ways.length - 1));
+      // and going down each room from its top, 0.7 s (owner, 2026-12-27)
+      const down = ways.length + (layersFor(mode).some((l) => l.from === from) ? 1 : 0);
+      expect(played).toBeLessThan(made + 700 + 700 * down);
       expect(flipped).toBe(true);
       expect(w.scene.displayDepth).toBe(to);
       expect([...w.asked.keys()]).toEqual(passed.map((l) => l.id));

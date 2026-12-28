@@ -64,3 +64,8 @@ More tunes, more players, new critters, music in other rooms, a player setting f
 
 The owner first gets a link to try both players and tunes. If they are happy we ask about releasing it, since playing it for a few
 real days needs it in the live game. Their notes from those days set loudness, frequency and rests, then the other tunes are planned.
+
+## As built
+
+- Who plays is worked out in the rooms, not in the game's function: only they know who is there that day. The game's function gives the tune.
+- The squeezebox steps half as far as on the pilot page, so that it stays in the picture.
