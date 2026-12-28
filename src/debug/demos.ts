@@ -48,6 +48,7 @@ export const FINISHES = {
   usual: { label: 'usual', tiers: SAMPLE_DAY_TIERS, endless: 1240 },
   shallow: { label: 'shallow', tiers: ['npe', 'off-by-one', 'off-by-one'], endless: 200 },
   perfect: { label: 'all Bit Flips', tiers: ['bitflip'], endless: 2250 },
+  bottom: { label: 'the bottom of Endless', tiers: ['bitflip', 'heisenbug'], endless: Infinity },
 } as const satisfies Record<string, { label: string; tiers: readonly TierId[]; endless: number }>;
 export type FinishHow = keyof typeof FINISHES;
 
@@ -203,11 +204,14 @@ export function makeDemos(h: DebugHooks) {
           const res = g.submit(realAnswer(r.question, tiers[i % tiers.length]!).name, now);
           enforce(res.kind === 'accepted', `debug: ${r.question.id} did not take its own answer`);
         }
+        if (g.rules.singularityDepth !== null && g.depth >= g.rules.singularityDepth) break; // the finale takes it from here
         if (g.rules.promptSource === 'pool' && g.depth >= endless) g.abort();
         else g.advance(now);
       }
-      h.scene.setTarget(g.depth, true);
+      const bottom = over() ? null : g.rules.singularityDepth;
+      h.scene.setTarget(bottom === null ? g.depth : bottom - 108, true);
       h.hud.onPhaseChange();
+      if (bottom !== null) h.scene.diveTo(bottom, 'bitflip', 13); // the finale waits for the last dive to land
     },
 
     /** One tier's full sequence: a dive by its frames, the cursor's reaction and the screen's mirror, then the reveal. */

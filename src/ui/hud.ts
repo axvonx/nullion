@@ -39,8 +39,9 @@ import { enforce } from '../core/enforce';
 import { wordmarkCanvas } from './wordmark';
 import { mountUiScale, toCss } from './ui-scale';
 import { recordMiss } from '../game/misses';
-import { House, type HouseRun } from './house/house';
+import { House, type HouseRun, type RoomView } from './house/house';
 import { InvalidRecord, store, type Codec } from '../storage';
+import { pixelScale } from '../render/cursor-geom';
 import { prepareSingularityScore, SingularityFinale } from '../render/singularity';
 
 /** The answer being typed, kept across a reload of the same round (`k` is the round's draftScope). */
@@ -337,6 +338,13 @@ ${REVEAL_HTML}`;
       notify: (message, kind) => this.notify(message, kind),
       openManual: () => this.openManual(),
       endless: () => this.endless(),
+      ending: (at) => {
+        this.root.classList.toggle('end-up', at !== null);
+        this.root.classList.toggle('end-down', at !== null && at.down > 0);
+        this.root.style.setProperty('--end-down', String(at?.down ?? 1));
+        this.root.style.setProperty('--end-dim', String(at?.dim ?? 0));
+      },
+      atEnd: () => !this.singularity.isAside && !this.house.isOpen,
     });
     this.tutorial = new Tutorial({
       root: mount,
@@ -408,7 +416,8 @@ ${REVEAL_HTML}`;
       },
     });
     this.house = new House(mount, $(mount, '.bar-mid'), this.els.slots, {
-      picture: () => this.canvas,
+      world: this.canvas,
+      view: () => this.roomView(),
       visit: (room) => this.visitRoom(room),
       cardUp: () => this.card.isShown && !this.card.isStowed,
       putCardAway: () => this.card.stow(true, true),
@@ -1076,7 +1085,7 @@ ${REVEAL_HTML}`;
 
   /** The player is back in the rooms of a finished run: the world is there to be in, and its music plays. */
   get wandering(): boolean {
-    return this.house.wandering;
+    return this.house.wandering && this.worldShows;
   }
 
   /** The layer each round left the player in, as rooms from the top. */
@@ -1091,23 +1100,41 @@ ${REVEAL_HTML}`;
   private visitRoom(room: number) {
     const { game: g, scene } = this;
     enforce(g && scene, 'Hud.visitRoom before bind() and setGame()');
-    const { from } = layersFor(g.mode)[room]!;
-    scene.visit(layerIndexAt(g.depth, g.mode) === room ? g.depth : from);
+    const last = layerIndexAt(g.depth, g.mode) === room;
+    if (this.finalePlayed) {
+      this.singularity.aside(!last);
+      if (last) return; // the way back to the bottom of Endless is to its last screen
+    }
+    scene.visit(last ? g.depth : layersFor(g.mode)[room]!.from);
+  }
+
+  /** What the room the player stands in looks like now: the world, or Endless's last screen. */
+  private roomView(): RoomView {
+    if (this.finalePlayed && !this.singularity.isAside) {
+      const image = this.singularity.picture();
+      enforce(image, 'hud: the last screen has no picture');
+      const img = image instanceof HTMLImageElement;
+      return { image, w: img ? image.naturalWidth : image.width, h: img ? image.naturalHeight : image.height, cursor: false };
+    }
+    const image = this.canvas, W = window.innerWidth, H = Math.max(window.innerHeight, document.documentElement.clientHeight || 0);
+    const scale = pixelScale(W, H, window.devicePixelRatio);
+    return { image, w: Math.min(image.width, W / scale), h: Math.min(image.height, H / scale), cursor: true };
   }
 
   /**
-   * A finished run has a house (ModeRules.house), wherever its end card is: not over a demo, a lesson or Endless's last
-   * screen, which stays the last word. A run that never left its first room has nowhere to go back to.
+   * A finished run has a house (ModeRules.house), wherever its end card is: not over a demo or a lesson. A run that never left its first room has nowhere to go back to.
    */
   private syncHouse(now: number) {
     const g = this.game;
     const face = g?.rules.house;
-    const on = g !== undefined && face != null && g.phase.kind === 'done' && !this.demo && !this.scrollMode && !this.tutorial.isActive && !this.intro && !this.finalePlayed && layerIndexAt(g.depth, g.mode) > 0;
+    const on = g !== undefined && face != null && g.phase.kind === 'done' && !this.demo && !this.scrollMode && !this.tutorial.isActive && !this.intro && (!this.finalePlayed || this.card.isShown) && layerIndexAt(g.depth, g.mode) > 0;
     if (on !== this.houseShown) {
       this.houseShown = on;
       this.house.offer(on ? this.houseOf(g, face) : undefined);
     }
     this.house.update(now);
+    // back at the end of Endless: its words, and the card under them
+    if (this.finalePlayed && this.card.isShown && this.card.isStowed && !this.house.isOpen && !this.singularity.isAside) this.card.stow(false, true);
   }
 
   private houseOf(g: Game, face: HouseRun['face']): HouseRun {
@@ -1122,7 +1149,7 @@ ${REVEAL_HTML}`;
       face,
       total: stack.length,
       landed: this.landings(),
-      arrived: this.arrivedDone,
+      arrived: this.arrivedDone || this.finalePlayed, // it comes in with the bar there
     };
   }
 
@@ -1765,7 +1792,7 @@ ${REVEAL_HTML}`;
     }
     const phase = this.game?.phase.kind;
     const midGame = phase === 'reading' || phase === 'answering' || phase === 'between';
-    if (midGame) {
+    if (midGame || this.finalePlayed) { // the lesson plays in the world, which is gone at the end of Endless
       this.howModal.toggle(opener);
       return;
     }

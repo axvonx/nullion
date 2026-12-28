@@ -7,7 +7,7 @@
 .house-key:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
 /* It hangs over the end card, which starts below it. */
 #app.has-house .bar { z-index: 2; }
-html:not(.kb-open) #app.has-house .console.has-result { max-height: max(calc(var(--vvh, calc(100dvh / var(--ui, 1))) - var(--card-top) - 16px), calc(50vh / var(--ui, 1))); }
+html:not(.kb-open) #app.has-house .console.has-result:not(.is-ending) { max-height: max(calc(var(--vvh, calc(100dvh / var(--ui, 1))) - var(--card-top) - 16px), calc(50vh / var(--ui, 1))); }
 .house-big { position: fixed; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; touch-action: none; cursor: grab; }
 .house-big.is-held { cursor: grabbing; }
 .house-big.on-room { cursor: pointer; }

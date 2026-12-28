@@ -126,3 +126,7 @@ push and bump". Built as `src/ui/house/` (`docs/house.md`), with old clay (no ro
 
 What differs from the prototype: the room you are in is the live game instead of a filmed loop; the house fits any screen, not two sizes; the end
 card gets shorter below the little house instead of sliding down; keys and screen readers have a way through it.
+
+Owner, on the recordings: "(1) not yet [...] (2) that's still something I want to settle, I think the scroll down should bring the UI down too, and the
+other information like regular endless ends, so prototype and build that out, (3) remove it, no need, bring in the endless end iteration". So the plank is
+gone, and the last screen of Endless got the bar, the house and the usual card; the house zooms out of "Goodbye, world!", which is its lowest room.

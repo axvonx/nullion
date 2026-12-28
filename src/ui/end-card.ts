@@ -71,7 +71,6 @@ const MANUAL_PHOTOS = 5;
 export const END_CARD_HTML = `
         <div class="result" data-el="result" hidden>
           <section class="end-top" data-el="endTop" tabindex="-1" hidden><h1 class="end-say" data-el="endSay"></h1><button type="button" class="end-more" data-el="endMore" aria-label="Scroll down to your run"><svg viewBox="0 0 10 10" aria-hidden="true"><path fill="#000" d="M0 1h3v1h1v1h2V2h1V1h3v4H9v1H8v1H7v1H6v1H4V8H3V7H2V6H1V5H0z"/><path fill="#ebe6d6" d="M1 2h1v1h1v1h1v1h2V4h1V3h1V2h1v2H8v1H7v1H6v1H4V6H3V5H2V4H1z"/></svg></button></section>
-          <div class="end-dim" data-el="endDim" hidden></div>
           <div class="eod-body" data-el="eodBody">
           <section class="eod-summary" aria-label="Your stack">
             <div class="wordmark" data-el="wordmark"><span class="wm-word" data-wm="nullion">nullion</span> <span class="wm-no" data-el="puzzleNo"></span></div>
@@ -99,6 +98,10 @@ export interface EndCardHost {
   /** A visible message (a stats file that could not be read). */
   notify(message: string, kind: 'info' | 'error'): void;
   openManual(): void;
+  /** Endless's last screen: how far the top bar is in and how dark the picture is (0 to 1), or null when it is gone. */
+  ending(at: { down: number; dim: number } | null): void;
+  /** The last screen is what lies behind the card: not another room of the run, nor its house. */
+  atEnd(): boolean;
   /** Endless from the end card, or null where it isn't offered (see `EndlessHook`). */
   endless(): EndlessHook | null;
 }
@@ -222,7 +225,6 @@ const CARD_ELS = [
   'endTop',
   'endSay',
   'endMore',
-  'endDim',
   'share',
   'wordmark',
 ] as const;
@@ -239,6 +241,8 @@ export class EndCard {
   private cancelFlight: (() => void) | undefined;
   private stowed = false;
   private foldTimer = 0;
+  /** The console, while it is Endless's last screen. */
+  private ending: HTMLElement | undefined;
   private reachedBadges: { layer: ReturnType<typeof layersFor>[number]; el: HTMLElement }[] = [];
 
   constructor(
@@ -311,6 +315,7 @@ export class EndCard {
     };
     this.stowed = on;
     if (on) {
+      this.scrolled();
       if (reducedMotion()) settle();
       else {
         card.classList.add('folding');
@@ -320,8 +325,9 @@ export class EndCard {
     }
     card.classList.remove('folding', 'stowed');
     this.els.eodShow.hidden = true;
+    this.openEnding();
     if (!reducedMotion()) replay(this.els.eodBody, 'back');
-    this.els.eodHide.focus({ preventScroll: true });
+    if (!quiet) (this.ending ? (this.els.endTop.hidden ? this.els.copy : this.els.endTop) : this.els.eodHide).focus({ preventScroll: true });
   }
 
   /** Back to the open card, at once (a new card or game). */
@@ -349,31 +355,46 @@ export class EndCard {
 
   /**
    * The card of a run that reached the bottom is a screen of its own over the finale's last picture (render/ending/): the
-   * words by themselves, and the run further down, over the picture dimmed. Share and the ways on come first there.
+   * words by themselves; scrolled down, the top bar comes in and the run's card with it, over the picture dimmed.
    */
   private setEnding(on: boolean) {
-    const c = this.els.result.closest<HTMLElement>('.console'), { endTop, endDim, endMore, share } = this.els;
+    const c = this.els.result.closest<HTMLElement>('.console'), { endMore, share } = this.els;
     if (!c) return enforce(!on, 'end card: the last screen is the console, and there is none'); // the card on its own, in tests
+    this.ending = on ? c : undefined;
     c.classList.toggle('is-ending', on);
-    c.scrollTop = 0;
-    endTop.hidden = endDim.hidden = !on;
     if (on) this.els.backtraceHeading.before(share);
     else this.els.record.after(share);
     this.els.endSay.textContent = on ? text('end-card.ending.message') : '';
-    const scrolled = () => {
-      const u = clamp01(c.scrollTop / (Math.max(1, c.clientHeight) * 0.75));
-      endDim.style.opacity = String(u * 0.74);
-      endMore.style.opacity = String(1 - clamp01(u * 4));
-      endMore.style.pointerEvents = u > 0.2 ? 'none' : '';
-    };
-    c.onscroll = on ? scrolled : null;
+    c.onscroll = on ? () => this.scrolled() : null;
     endMore.onclick = on
       ? () => {
           this.els.eodBody.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'start' });
           this.els.copy.focus({ preventScroll: true });
         }
       : null;
-    if (on) scrolled();
+    if (on) this.openEnding();
+    else {
+      this.els.endTop.hidden = true;
+      this.host.ending(null);
+    }
+  }
+
+  /** Its first page is the words, where they are behind it; over another room of the run it is the card alone. */
+  private openEnding() {
+    const c = this.ending;
+    if (!c) return;
+    this.els.endTop.hidden = !this.host.atEnd();
+    c.scrollTop = 0;
+    this.scrolled();
+  }
+
+  private scrolled() {
+    const c = this.ending;
+    if (!c) return;
+    const u = this.stowed || this.els.endTop.hidden ? 1 : clamp01(c.scrollTop / (Math.max(1, c.clientHeight) * 0.75));
+    this.els.endMore.style.opacity = String(1 - clamp01(u * 4));
+    this.els.endMore.style.pointerEvents = u > 0.2 ? 'none' : '';
+    this.host.ending({ down: u, dim: this.stowed ? 0 : u * 0.74 });
   }
 
   /** Put the card away (a new game, or a rail demo taking over the console). */

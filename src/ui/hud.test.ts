@@ -1990,8 +1990,60 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       vi.advanceTimersByTime(13500);
       expect(g.phase.kind).toBe('done');
       h.hud.update(now + 13500, g.depth);
-      expect(h.$('[data-el="result"]').classList.contains('is-bottom')).toBe(true);
+      const card = h.$('[data-el="result"]');
+      expect(card.classList.contains('is-bottom')).toBe(true);
       expect(h.$('[data-el="endSay"]').textContent).toBe('Goodbye, world!');
+
+      // Its first page is the words alone; scrolled down, the bar comes in, with the house of the run on it.
+      const down = () => Number(h.mount.style.getPropertyValue('--end-down'));
+      const screen = h.$('.is-ending');
+      expect(down()).toBe(0);
+      expect(h.mount.classList.contains('end-down')).toBe(false);
+      Object.defineProperty(screen, 'clientHeight', { value: 800 });
+      screen.scrollTop = 800;
+      screen.dispatchEvent(new Event('scroll'));
+      expect(down()).toBe(1);
+      expect(h.$('.house-hang').hidden).toBe(false);
+      expect(card.querySelectorAll('.eod-stack li')).toHaveLength(33);
+
+      // Out into the house, and into another room: the world is back.
+      let t = now + 13500;
+      const settle = () => {
+        for (let i = 0; i < 40; i++) h.hud.update((t += 50), g.depth);
+      };
+      settle();
+      const rooms = () => [...h.mount.querySelectorAll<HTMLButtonElement>('.house-rooms button')];
+      h.$<HTMLButtonElement>('.house-key').click();
+      settle();
+      expect(card.matches('.folding, .stowed')).toBe(true);
+      expect(h.hud.worldShows).toBe(false);
+      rooms()[4]!.click();
+      settle();
+      expect(h.scene.visits).toEqual([layersFor('endless')[4]!.from]);
+      expect(h.hud.worldShows).toBe(true);
+      expect(h.hud.wandering).toBe(true);
+
+      // The card brought up there has no page of words, which are not behind it.
+      vi.advanceTimersByTime(400);
+      h.$<HTMLButtonElement>('[data-el="eodShow"]').click();
+      expect(h.$('[data-el="endTop"]').hidden).toBe(true);
+      expect(down()).toBe(1);
+
+      // The lowest room is the last screen again, at its words.
+      h.$<HTMLButtonElement>('.house-key').click();
+      settle();
+      rooms().at(-1)!.click();
+      settle();
+      expect(h.scene.visits).toHaveLength(1);
+      expect(h.hud.worldShows).toBe(false);
+      expect(h.hud.wandering).toBe(false);
+      expect(card.matches('.folding, .stowed')).toBe(false);
+      expect(h.$('[data-el="endTop"]').hidden).toBe(false);
+      expect(down()).toBe(0);
+
+      h.hud.setGame(new Game(SET, 1, { timer: true, unlimited: false, autocorrect: 'confirm' }), '2026-11-28');
+      expect(h.mount.classList.contains('end-up')).toBe(false);
+      expect(h.$('.house-hang').hidden).toBe(true);
     } finally {
       vi.useRealTimers();
     }

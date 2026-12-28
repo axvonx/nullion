@@ -8,9 +8,11 @@ was designed, round by round, with its references: `design/way-back/README.md`.
 ## What it does
 
 - **When:** `Hud.syncHouse`. The game's phase is `done`, `ModeRules.house` is not null, and the run got past its first layer. Not in
-  scroll mode, a demo, How to play or the intro, and not on Endless's last screen, which hides the world for good. A reload of a finished
-  run has it too.
-- **The daily's little house** ('day') has a window for each room, lit where you are, and a plank under it while the end card is up.
+  scroll mode, a demo, How to play or the intro. A reload of a finished run has it too.
+- **At the bottom of Endless** the lowest room is the last screen (`docs/modes.md`), "Goodbye, world!": the house zooms out of it, its
+  picture goes on in its room (`HouseHost.view`), and going back in shows it again, at its words. Any other room is the world
+  (`SingularityFinale.aside`).
+- **The daily's little house** ('day') has a window for each room, lit where you are.
   **Endless's** ('run', "One window") shows the room you are in and `18/33`; pointed at, or tapped once, it grows into a small house whose
   floors scroll, and pressing a room there shows that room in the big one.
 - **The big house** goes down to the deepest layer reached. The room you are in goes on living: it is the scene's own canvas, drawn in
@@ -35,4 +37,4 @@ was designed, round by round, with its references: `design/way-back/README.md`.
 - Words: `writing/house.md`.
 
 To look at it: the debug menu's Events → **Finish this run** really ends the run that is up with real answers (`?finish=usual`, `shallow` or
-`perfect`; with `&endless=1` an Endless run). On a dev server this writes that day's save, like playing it would.
+`perfect`; with `&endless=1` an Endless run, and then also `bottom`, the finale and last screen). On a dev server this writes that day's save, like playing it would.

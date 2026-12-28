@@ -36,9 +36,18 @@ export interface HouseRun {
   readonly arrived: boolean;
 }
 
+export interface RoomView {
+  readonly image: HTMLCanvasElement | HTMLImageElement;
+  readonly w: number;
+  readonly h: number;
+  readonly cursor: boolean;
+}
+
 export interface HouseHost {
-  /** The world's own picture, drawn in the room the player stands in. */
-  readonly picture: () => HTMLCanvasElement;
+  /** The world's canvas: the big house is laid over it. */
+  readonly world: HTMLCanvasElement;
+  /** What the player sees in the room they stand in, now: the part of `image` that fills the screen, and whether their cursor is in it. */
+  view(): RoomView;
   /** Stand in a room, at once. */
   visit(room: number): void;
   cardUp(): boolean;
@@ -116,6 +125,8 @@ export class House {
   private v = 0;
   private glide: number | undefined;
   private lit: number | undefined;
+  /** The room of the last screen, as the player left it. */
+  private left: { room: number; picture: HTMLCanvasElement } | undefined;
   /** A room pressed while the house was still opening. */
   private wanted: number | undefined;
   private flash = 0;
@@ -155,8 +166,7 @@ export class House {
     this.big.setAttribute('aria-hidden', 'true');
     this.rooms.className = 'house-rooms';
     this.rooms.setAttribute('aria-label', text('house.rooms'));
-    const world = host.picture();
-    world.after(this.big);
+    host.world.after(this.big);
     root.append(this.rooms);
     this.hang.hidden = this.big.hidden = this.rooms.hidden = true;
     this.wireKey();
@@ -182,7 +192,7 @@ export class House {
     this.wentOut = this.out = this.kicked = false;
     this.z = this.v = this.drop = this.fall = this.hung = this.sway = this.swing = this.pull = this.tuck = this.since = this.flash = 0;
     this.glide = this.lit = this.wanted = this.focused = this.last = undefined;
-    this.house = undefined;
+    this.house = this.left = undefined;
     this.dim = [];
     this.day = undefined;
     this.window = undefined;
@@ -223,9 +233,10 @@ export class House {
     const run = this.run;
     if (!run) return;
     const h = run.face === 'day' ? littleHeight(run.rooms.length) : SHUT_HEIGHT;
-    const chip = this.slots.getBoundingClientRect();
-    const phone = window.matchMedia('(max-width: 480px)').matches;
-    this.root.style.setProperty('--card-top', `${Math.round(toCss(chip.bottom)) + 6 + h * 2 + (phone ? 28 : 22)}px`);
+    const bar = this.slots.closest<HTMLElement>('.bar')!;
+    const chip = this.slots.getBoundingClientRect().bottom - bar.getBoundingClientRect().top; // the bar may be on its way in (Endless's last screen)
+    const under = run.face === 'day' ? 4 : window.matchMedia('(max-width: 480px)').matches ? 28 : 22;
+    this.root.style.setProperty('--card-top', `${bar.offsetTop + Math.round(toCss(chip)) + 6 + h * 2 + under}px`);
   }
 
   // ---------------------------------------------------------------------------------------------
@@ -274,6 +285,7 @@ export class House {
     this.wanted = undefined;
     sound.uiClick();
     if (room !== this.at) {
+      this.keep();
       this.at = room;
       this.host.visit(room);
     }
@@ -283,6 +295,15 @@ export class House {
     this.glide = undefined;
     if (this.rooms.contains(document.activeElement)) this.key.focus({ preventScroll: true });
     this.label();
+  }
+
+  /** The end of Endless looks like nothing in its room's still, so its picture stays as it was left. */
+  private keep() {
+    const { image, w, h, cursor } = this.host.view();
+    if (cursor || w <= 0 || h <= 0) return;
+    const [c, g] = sheet(480, Math.round((480 * h) / w));
+    g.drawImage(image, 0, 0, w, h, 0, 0, c.width, c.height);
+    this.left = { room: this.at, picture: c };
   }
 
   private label() {
@@ -649,12 +670,12 @@ export class House {
         g.fillRect(x - 2, y - 2, w + 4, h + 4);
       }
       g.imageSmoothingEnabled = u < 0.9 * (W / plan.rw);
-      const picture = this.pictures?.at(i);
+      const picture = (i === this.left?.room ? this.left.picture : undefined) ?? this.pictures?.at(i);
+      let live: RoomView | undefined;
       if (i === this.at) {
         // the room you are in goes on living: it is the world's own picture
-        const live = this.host.picture();
-        const scale = pixelScale(W, H, window.devicePixelRatio);
-        if (live.width > 0 && live.height > 0) g.drawImage(live, 0, 0, Math.min(live.width, W / scale), Math.min(live.height, H / scale), x, y, w, h);
+        live = this.host.view();
+        if (live.w > 0 && live.h > 0) g.drawImage(live.image, 0, 0, live.w, live.h, x, y, w, h);
       } else if (picture) g.drawImage(picture, x, y, w, h);
       else {
         g.fillStyle = run.rooms[i]!.tint;
@@ -667,7 +688,7 @@ export class House {
       g.fillStyle = '#0a0812';
       g.fillRect(x, y, w, h);
       g.globalAlpha = 1;
-      if (i === this.at && k > 0.5) this.drawCursor(x + w / 2, y + (h * cursorRow(W, H, window.devicePixelRatio) * pixelScale(W, H, window.devicePixelRatio)) / H, q);
+      if (live?.cursor && k > 0.5) this.drawCursor(x + w / 2, y + (h * cursorRow(W, H, window.devicePixelRatio) * pixelScale(W, H, window.devicePixelRatio)) / H, q);
     }
     g.globalAlpha = k;
     g.drawImage((this.corners ??= darkCorners(plan.vw, plan.vh)), 0, 0, W, H);
@@ -759,7 +780,7 @@ export class House {
     const tucked = Math.round(ease(this.tuck) * 22);
     const dy = Math.round(-(1 - this.drop) * (house.h + 12) + this.pull * 0.5 - tucked) * 2 + 8;
     const at = (y: number) => Math.round(this.sway * (y + 8) * 0.09) * 2;
-    this.keyAt(92, house.h * 2 + (this.card > 0.5 ? 42 : 10) - tucked * 2);
+    this.keyAt(92, house.h * 2 + 10 - tucked * 2);
     this.plate(112, house.h * 2 + 20 - tucked * 2, ease(this.z) * (1 - this.card));
     this.chains(house.h, 30, dy, at);
     // somebody is home: slow puffs, square ones
@@ -792,36 +813,6 @@ export class House {
         g.fillRect(x, y, w.w * 2, w.h * 2);
       }
     });
-    if (this.card > 0) this.plank(cx + at(house.h - 8), HANG_TOP + dy + (house.h + 3) * 2, hot);
-  }
-
-  /** The sign under it, hung from the house. */
-  private plank(x: number, y: number, hot: boolean) {
-    const g = this.hangG;
-    const s = text('house.sign');
-    g.globalAlpha = clamp(this.card * 2) * clamp(this.hung * 3);
-    for (const q of [-16, 14]) {
-      g.fillStyle = OUTLINE;
-      g.fillRect(x + q - 2, y - 24, 6, 24);
-      g.fillStyle = LINK;
-      for (let j = 0; j < 24; j += 6) g.fillRect(x + q, y - 24 + j, 2, 4);
-    }
-    g.font = '16px Silkscreen';
-    const w = Math.round(g.measureText(s).width / 2) * 2 + 24;
-    const X = x - w / 2;
-    const r = (a: number, b: number, ww: number, h: number, c: string) => {
-      g.fillStyle = c;
-      g.fillRect(X + a, y + b, ww, h);
-    };
-    r(-2, -2, w + 4, 30, OUTLINE);
-    r(0, 0, w, 22, hot ? '#ffd257' : AMBER);
-    r(0, 0, w, 2, hot ? '#fff0b0' : '#ffd257');
-    r(0, 22, w, 4, '#a96f00');
-    for (const q of [4, w - 6]) r(q, 10, 2, 2, '#6e4600');
-    g.textAlign = 'center';
-    g.fillStyle = '#131118';
-    g.fillText(s, x, y + 17);
-    g.globalAlpha = 1;
   }
 
   private drawWindow(w: WindowHouse, hot: boolean) {

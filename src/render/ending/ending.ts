@@ -86,7 +86,7 @@ function program(gl: WebGL2RenderingContext, frag: string): WebGLProgram {
 
 export class Ending {
   private canvas: HTMLCanvasElement | null = null;
-  private picture: HTMLImageElement | null = null;
+  private standing: HTMLImageElement | null = null;
   private screen: Screen | null = null;
   private pics: Pictures;
   private side = texSide();
@@ -145,7 +145,7 @@ export class Ending {
     img.alt = '';
     const wide = window.innerWidth >= window.innerHeight;
     img.src = `${BASE}still-${wide ? 'wide' : 'phone'}.webp`;
-    this.picture = img;
+    this.standing = img;
     this.host?.append(img);
   }
 
@@ -293,6 +293,17 @@ export class Ending {
     gl.drawArrays(gl.TRIANGLES, 0, 3);
   }
 
+  /** Drawn at `now` and handed out: what is on the canvas is only sure to be there until the frame is over. */
+  picture(now: number): HTMLCanvasElement | HTMLImageElement | null {
+    this.dirty = true;
+    this.draw(now);
+    return this.canvas ?? this.standing;
+  }
+
+  show(on: boolean) {
+    for (const el of [this.canvas, this.standing]) if (el) el.style.visibility = on ? '' : 'hidden';
+  }
+
   /** A machine that can't keep up gets fewer pixels, not fewer frames. */
   private pace(now: number) {
     const d = now - this.last;
@@ -321,8 +332,8 @@ export class Ending {
 
   dispose() {
     this.release();
-    this.picture?.remove();
-    this.picture = null;
+    this.standing?.remove();
+    this.standing = null;
     this.host = null;
   }
 }

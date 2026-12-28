@@ -17,8 +17,8 @@ Built into the game at your green light: `docs/house.md`, recordings on `.lavish
 
 - **Is it ready to publish?** Merge, a minor version, and the push. A push also publishes whatever else is on master by then.
 - **On your own phone:** checked at a phone's size on a computer only. Is it smooth, and is the little house easy to hit?
-- **The words on the plank** ("Your whole stack") and the three labels for screen readers are drafts: `writing/house.md`.
-- **Endless's last screen** has no house: reaching the very bottom hides the world for good. Leave it so, or hang the house there too?
+- **Endless's last screen,** as you asked (2026-12-28): scrolling down brings the top bar in, with the house, and the usual Endless card. Right as drawn?
+- **The three labels for screen readers** are drafts: `writing/house.md`.
 - **Quick jump** (`pins/quick-jump.md`) is still to be built; Claude's pick is that it uses this house.
 
 ## Endless's last screen (online since 0.41.0-alpha)

@@ -9,6 +9,7 @@ player-facing release notes, when they exist, live in `writing/`.
 ## Unreleased
 
 - World: when a day or an Endless run is over, a little house hangs from the round panel. Press it to step out into the whole house, every room you came through, and go back into any of them. (minor)
+- World: on Endless's last screen, scrolling down brings the top bar in, with the house, and the card has the title and the layers reached like every Endless card. The lowest room of that house is "Goodbye, world!" itself. (minor)
 
 ## 0.45.0-alpha — 2026-12-28
 
