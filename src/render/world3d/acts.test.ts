@@ -51,6 +51,19 @@ describe('who is heard', () => {
     expect(Math.max(...together)).toBe(3);
   });
 
+  it("one other at a time while somebody plays the day's tune, and as many as before in the rests", () => {
+    const secs: Record<string, number> = { a: 3, b: 3.5, c: 4, d: 5, e: 7 };
+    const d = director(Object.fromEntries(Object.keys(secs).map((k) => [k, { parts: [[0, 2]] as [number, number][] }])), often(0.5, 3), () => 0.5);
+    d.reset(0);
+    const phrase = (t: number) => t % 40 < 20;
+    const played: number[] = [];
+    for (let t = 1; t < 400; t += 0.5) for (const [key, every] of Object.entries(secs)) if (t % every === 0 && d.offer({ key, wait: 0, now: t, secs: every, few: phrase(t) })) played.push(t);
+    const together = (t: number) => played.filter((o) => o <= t && o + 2 > t).length;
+    expect(Math.max(...played.filter(phrase).map(together))).toBe(1);
+    expect(played.filter(phrase).length).toBeGreaterThan(20);
+    expect(Math.max(...played.filter((t) => !phrase(t)).map(together))).toBe(3);
+  });
+
   /** What is heard of acts of a second that come round every `secs`, from `from` to `to`. */
   const listen = (d: ReturnType<typeof director>, secs: Record<string, number>, from: number, to: number) => {
     const got: { key: string; at: number }[] = [];

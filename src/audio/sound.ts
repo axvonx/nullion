@@ -1,6 +1,7 @@
 import { makeBus, playSingularityBloom, playSingularityScore, renderScoreBed, type ScoreBed, type ScoreCues } from './singularity-score';
 import { enforce } from '../core/enforce';
 import { StageMusic, type StageAt } from './stage-music';
+import type { Track } from './tracks';
 import { playIntroBeat, type IntroBeat } from './intro-sounds';
 import type { LayerId } from '../core/layers';
 import { C_MAJOR, C_PENTATONIC, hzOf, nearestInKey, sfxHz, type NoteName } from './tonal';
@@ -431,9 +432,9 @@ export class SoundEngine {
     if (!this.ambienceEnabled) {
       this.stopHum();
       this.hushActs();
-      this.stage.stop();
+      this.staged.stop();
     }
-    if (this.stageWanted) this.wantStage();
+    if (this.enabled && this.ambienceEnabled) for (const s of this.stageWanted) void s.want();
     this.applyMasterGain();
     void this.fetchWays();
     void this.fetchActs();
@@ -1780,21 +1781,42 @@ export class SoundEngine {
 
   /** The Audio Driver's music (docs/sound.md, "Music from the stage"): it follows the ambience switch, like all the world's sounds. */
   private readonly stage = new StageMusic();
-  private stageWanted = false;
-  wantStage() {
-    this.stageWanted = true;
-    if (this.enabled && this.ambienceEnabled) void this.stage.want();
+  private readonly tunes = new Map<string, StageMusic>();
+  private readonly stageWanted = new Set<StageMusic>();
+  /** What `track` plays on: a critter's tune, or without one the Audio Driver's stage. */
+  private stageOf(track: Track | undefined): StageMusic {
+    if (!track) return this.stage;
+    const key = `${track.id} ${track.secs}`; // the same tune with other rests is another recording
+    let s = this.tunes.get(key);
+    if (!s) this.tunes.set(key, (s = new StageMusic(track)));
+    return s;
   }
-  cueStage(secs: number) {
-    this.stage.cue(secs);
+  private staged = this.stage;
+  wantStage(track?: Track) {
+    const s = this.stageOf(track);
+    // one world has one tune: the last world's is let go, as each takes 23 MB
+    for (const [key, old] of track ? this.tunes : []) {
+      if (old === s) continue;
+      old.stop();
+      this.stageWanted.delete(old);
+      this.tunes.delete(key);
+    }
+    this.stageWanted.add(s);
+    if (this.enabled && this.ambienceEnabled) void s.want();
+  }
+  cueStage(secs: number, track?: Track) {
+    this.stageOf(track).cue(secs);
   }
   /** Every frame: where the stage is, or null when it isn't in this world. */
-  followStage(at: StageAt | null) {
+  followStage(at: StageAt | null, track?: Track) {
     const ctx = this.worldCtx();
-    this.stage.follow(ctx, ctx ? this.recordedOut(ctx) : undefined, at, this.ambienceFrozen, window.matchMedia?.('(pointer: coarse)').matches ?? false);
+    const s = at ? this.stageOf(track) : this.staged;
+    if (s !== this.staged) this.staged.stop();
+    this.staged = s;
+    s.follow(ctx, ctx ? this.recordedOut(ctx) : undefined, at, this.ambienceFrozen, window.matchMedia?.('(pointer: coarse)').matches ?? false);
   }
   stageNow(): number | undefined {
-    return this.stage.now();
+    return this.staged.now();
   }
 
   /** Those sounding now fade: something bigger begins, or the player leaves. */

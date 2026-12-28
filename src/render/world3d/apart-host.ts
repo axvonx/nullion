@@ -78,7 +78,7 @@ export function host(o: {
               },
             }
           : {}),
-        ...(ask.staged ? { stage: { want: () => tell({ is: 'stage-wanted' }), cue() {}, follow(_: StageAt | null) {}, now: () => song } } : {}),
+        ...(ask.staged ? { stage: { want: (key?: string) => tell({ is: 'stage-wanted', key }), cue() {}, follow(_: StageAt | null) {}, now: () => song }, music: ask.music } : {}),
       }));
       r.framed = ask.framed;
       const watch = setInterval(news, 50);

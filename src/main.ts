@@ -24,6 +24,7 @@ import { ChunkLoadError } from './data/chunk-load';
 import { savedRunPlan } from './game/endless-save';
 import type { Dive } from './render/world3d/dive';
 import { mountWorld } from './render/world3d/mount';
+import { MUSIC_PICKS, type MusicPick } from './render/world3d/music';
 import { requestPersistentStorage, sameShape, store, type Problem } from './storage';
 import { sound } from './audio/sound';
 import { startFavicon } from './ui/favicon';
@@ -175,16 +176,23 @@ async function boot() {
   // pictures for a week or until the game's next version (which may be lighter), then another try. Debug: ?world=2d keeps the old drawn world, ?world=3d brings the dive viewer.
   const stillUntil = store.record('world.still', { decode: (json) => ({ game: '', ...sameShape({ until: 0 }).decode(json) }) });
   const worldParam = DEBUG ? new URLSearchParams(location.search).get('world') : null;
-  let world: { day: number; mode: StackMode; rooms: string; dive: Dive } | undefined;
+  let world: { day: number; mode: StackMode; rooms: string; music: string; dive: Dive } | undefined;
   // Debug deep link: ?rooms=frames (or workers) sets where the 3D rooms run, and saves it, like the menu does.
   const roomsParam = DEBUG ? new URLSearchParams(location.search).get('rooms') : null;
   if (roomsParam !== null) {
     enforce(roomsParam === 'workers' || roomsParam === 'frames', `?rooms=${roomsParam}: expected workers or frames`);
     settings.set({ rooms: roomsParam });
   }
+  // Debug deep link: ?music=squeeze-daisy (MUSIC_PICKS) sets who plays the day's tune and which, and saves it, like the menu does; ?music=day ends it.
+  const musicParam = DEBUG ? new URLSearchParams(location.search).get('music') : null;
+  if (musicParam !== null) {
+    enforce(musicParam in MUSIC_PICKS, `?music=${musicParam}: expected one of ${Object.keys(MUSIC_PICKS).join(', ')}`);
+    settings.set({ music: musicParam });
+  }
   const showWorld = (mode: StackMode, day: number) => {
-    const { rooms } = settings.get();
-    if ((world?.day === day && world.mode === mode && world.rooms === rooms) || worldParam !== null) return;
+    const { rooms, music: pick, musicRest } = settings.get();
+    const music = `${pick} ${musicRest}`;
+    if ((world?.day === day && world.mode === mode && world.rooms === rooms && world.music === music) || worldParam !== null) return;
     world?.dive.dispose();
     world = undefined;
     scene.backdrop = undefined;
@@ -194,8 +202,12 @@ async function boot() {
       day,
       mode,
       rooms,
+      music,
       dive: mountWorld(scene, mode, day, {
         frames: rooms === 'frames',
+        music: pick as MusicPick,
+        rest: musicRest,
+        playing: () => settings.get().mode === 'scroll' || (DEBUG && new URLSearchParams(location.search).has('depth')) || (game.phase.kind !== 'ready' && game.phase.kind !== 'done'),
         stillOnly: saved.kind === 'ok' && saved.value.until > day && saved.value.game === VERSION,
         onSlow: () => stillUntil.write({ until: day + STILL_DAYS, game: VERSION }),
       }),

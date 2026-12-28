@@ -5,7 +5,7 @@ import { progress } from '../../loading/progress';
 import type { HoleWake } from '../black-hole';
 import type { Cheer } from '../scene';
 import type { Framing } from './files';
-import { poseKey, STILL, type Living, type Nudge, type RoomHooks, type RoomWant, type Seen, type Way } from './room';
+import { poseKey, STILL, type DayMusic, type Living, type Nudge, type RoomHooks, type RoomWant, type Seen, type Way } from './room';
 
 /**
  * A room whose code runs in a worker, so that nothing it does can hold the game up: neither its building nor its drawing. The worker
@@ -31,7 +31,7 @@ export interface Look extends Size {
 }
 /** What the game says to the room. */
 export type Ask =
-  | { do: 'open'; id: LayerId; day: number; framing: Framing; framed: number; base: string; heard: boolean; staged: boolean; size: Size }
+  | { do: 'open'; id: LayerId; day: number; framing: Framing; framed: number; base: string; heard: boolean; staged: boolean; music: DayMusic | undefined; size: Size }
   | { do: 'size'; size: Size }
   | { do: 'look'; look: Look }
   | { do: 'sounds'; live: boolean; reduced: boolean }
@@ -57,7 +57,7 @@ export type Tell =
   | { is: 'shown'; shown: Shown }
   | { is: 'looked'; cost: number; weighed: boolean }
   | { is: 'ready' | 'warm' }
-  | { is: 'stage'; at: { x: number; y: number } | undefined }
+  | { is: 'stage'; at: { x: number; y: number; key?: string } | undefined }
   | { is: 'below'; n: number | undefined; pic: ImageBitmap | undefined; top: number }
   | { is: 'cheered'; n: number }
   | { is: 'opened' }
@@ -67,7 +67,7 @@ export type Tell =
   | { is: 'acts'; what: 'play'; key: string; at: { wait: number; from: number; len: number; pan: number } }
   | { is: 'acts'; what: 'level'; gain: number }
   | { is: 'acts'; what: 'hush' }
-  | { is: 'stage-wanted' };
+  | { is: 'stage-wanted'; key: string | undefined };
 
 /** The worker, as far as this needs one. */
 export interface Line {
@@ -114,7 +114,7 @@ export class ApartRoom implements Living {
   through = false;
   waited = false;
   framed = 1;
-  stage: { x: number; y: number } | undefined;
+  stage: { x: number; y: number; key?: string } | undefined;
   private picPose = poseKey(STILL);
   private picWay = false;
   private closed = false;
@@ -145,7 +145,7 @@ export class ApartRoom implements Living {
     if (this.closed) return;
     this.size = size();
     const done = new Promise<void>((ok, no) => (this.opened = { ok, no }));
-    this.say({ do: 'open', id: this.id, day: this.day, framing: this.framing, framed: this.framed, base: document.baseURI, heard: this.hooks.acts !== undefined, staged: this.hooks.stage !== undefined, size: this.size });
+    this.say({ do: 'open', id: this.id, day: this.day, framing: this.framing, framed: this.framed, base: document.baseURI, heard: this.hooks.acts !== undefined, staged: this.hooks.stage !== undefined, music: this.hooks.music, size: this.size });
     // the shape of the picture may change while it is built
     const watch = setInterval(() => {
       const { w, h } = size();
@@ -237,7 +237,7 @@ export class ApartRoom implements Living {
       case 'step':
         return progress.step(this.id, m.step as 'build' | 'light', m.share);
       case 'stage-wanted':
-        return stage?.want();
+        return stage?.want(m.key);
       case 'acts':
         if (m.what === 'want') acts?.want(m.keys);
         else if (m.what === 'play') acts?.play(m.key, m.at);

@@ -8,6 +8,7 @@ import type { Cheer } from '../scene';
 import { crossingInto } from './crossings';
 import { still, type Framing, type RoomSource } from './files';
 import type { StageAt } from '../../audio/stage-music';
+import { inPhrase, type Turn } from '../../audio/tracks';
 import { PIC_H, PIC_W } from './picture';
 import { progress } from '../../loading/progress';
 
@@ -102,8 +103,12 @@ export interface RoomWindow extends Window {
   /** The kit (three/kit.js). `gather`: a few ms of putting together what stands still, to be drawn as one; whether it is done. */
   SP_T3: { gather(ms: number): boolean };
   SP_FULL: { get(): Record<string, unknown> };
+  /** The day's tune, set before its page's code runs. */
+  SP_MUSIC?: DayMusic | undefined;
   SP_PLAYER: {
     showDay(n: number, move?: boolean): void;
+    /** Who of this room plays the day's tune. */
+    musician(): string | null;
     S: { out: (Out & Actor)[]; props: Record<string, string> };
     L: { pairs: Record<string, unknown>; walk?: { who?: Record<string, { pace?: number }> } };
   };
@@ -143,20 +148,31 @@ export interface RoomHooks {
   onWindow?(win: Window): void;
   /** Plays what its critters and props do. */
   acts?: ActPlayer;
-  /** The music from the Audio Driver's stage. */
+  /** The music from the Audio Driver's stage, or a critter's tune. */
   stage?: StagePlayer;
+  /** The day's tune, if it has one (src/game/music.ts). */
+  music?: DayMusic | undefined;
   /** Resolves at a moment when a long step will not be felt (nobody is typing, nothing plays). */
   quiet(): Promise<void>;
   /** How long a step of building may take now, in ms; none: the page's own few (`STEP` in page.js). */
   turn?(): number | undefined;
 }
 
-/** What the world asks of the sound for the Audio Driver's stage (src/audio/stage-music.ts). */
+/**
+ * What the world asks of the sound for music that comes from one place (src/audio/stage-music.ts): the Audio Driver's stage, or `key`, the
+ * critter that plays the day's tune.
+ */
 export interface StagePlayer {
-  want(): void;
-  cue(secs: number): void;
-  follow(at: StageAt | null): void;
+  want(key?: string): void;
+  cue(secs: number, key?: string): void;
+  follow(at: StageAt | null, key?: string): void;
   now(): number | undefined;
+}
+/** The day's tune as each critter that could play it would, by its key; the room says who does. `who`: always this one (debug). */
+export interface DayMusic {
+  turns: Readonly<Record<string, readonly Turn[]>>;
+  secs: Readonly<Record<string, number>>;
+  who?: string | undefined;
 }
 /** Whose stage it is, by its key in the room. */
 export const STAGE_KEY = 'audio-driver-drivers';
@@ -302,7 +318,10 @@ export class Room {
     win.SP_REST = quiet;
     win.SP_TURN = () => this.hooks.turn?.();
     const { stage } = this.hooks;
-    if (stage) win.SP_SONG = () => stage.now();
+    if (stage) {
+      win.SP_SONG = () => stage.now();
+      win.SP_MUSIC = this.hooks.music;
+    }
     await quiet();
     if (this.closed) return;
     progress.step(this.id, 'build', 0);
@@ -384,20 +403,27 @@ export class Room {
       if (this.failed) throw this.failed;
     } while (!win.SP_T3.gather(this.hooks.turn?.() ?? GATHER_MS));
     this.warm = true;
-    if (this.stage) this.hooks.stage?.want();
+    if (this.stage) this.hooks.stage?.want(this.stage.key);
     if (this.acts) this.hooks.acts?.want([...win.SP_PLAYER.S.out.map((e) => e.k), ...Object.values(win.SP_PLAYER.S.props)]);
   }
 
-  /** The Audio Driver is here today, and stands about here in the picture (shares of its width and height); undefined: not today. */
-  get stage(): { x: number; y: number } | undefined {
-    const e = this.warm ? this.win!.SP_PLAYER.S.out.find((q) => q.k === STAGE_KEY && q.ev !== 'leave') : undefined;
+  /**
+   * Music comes from here today, and from about there in the picture (shares of its width and height): the Audio Driver's stage, or the
+   * critter `key` with the day's tune. Undefined: neither.
+   */
+  get stage(): { x: number; y: number; key?: string } | undefined {
+    const star = this.warm ? this.win!.SP_PLAYER.musician() : null;
+    const key = star ?? STAGE_KEY;
+    const e = this.warm ? this.win!.SP_PLAYER.S.out.find((q) => q.k === key && q.ev !== 'leave') : undefined;
     if (!e) return undefined;
-    const at = this.seen.find((q) => q.key === STAGE_KEY);
-    if (at) this.stood = { x: (at.x + at.w / 2) / this.pic.width, y: (at.y + at.h / 2) / this.pic.height };
-    return this.stood;
+    const at = this.seen.find((q) => q.key === key);
+    if (at) this.stood = { ...(star ? { key: star } : {}), x: (at.x + at.w / 2) / this.pic.width, y: (at.y + at.h / 2) / this.pic.height };
+    return star && !this.stood.key ? { ...this.stood, key: star } : this.stood;
   }
-  /** Where its stage was last seen: a fall may carry it out of the picture before it is out of hearing. */
-  private stood = { x: 0.8, y: 0.6 };
+  /** Where it was last seen: a fall may carry it out of the picture before it is out of hearing. */
+  private stood: { x: number; y: number; key?: string } = { x: 0.8, y: 0.6 };
+  /** The turn of the tune that was last marked as begun. */
+  private begunTurn = -1;
 
   /** What its critters and props do is heard and seen while the player stands in it (`live`). */
   sounds(live: boolean, reduced: boolean) {
@@ -416,7 +442,15 @@ export class Room {
       const at = on(key);
       return at ? Math.max(-0.9, Math.min(0.9, ((at.x + at.w / 2) / this.pic.width - 0.5) * 1.8)) : 0;
     };
-    this.acts.tick(now, live, () => coming(now, S.out, Object.values(S.props), round).filter((c) => on(c.key)), pan);
+    // who plays the day's tune has no other sound, and a mark comes out of it as each phrase begins
+    const star = win.SP_PLAYER.musician();
+    const turns = star ? this.hooks.music!.turns[star]! : [];
+    const song = star ? this.hooks.stage?.now() : undefined;
+    const phrase = song !== undefined && inPhrase(turns, song);
+    const turn = phrase ? turns.findIndex((t) => song < t.b) : -1;
+    if (live && phrase && turn !== this.begunTurn && on(star!)) win.P3FX.sound(this.id, star!, 'critter', reduced);
+    if (live || !phrase) this.begunTurn = turn;
+    this.acts.tick(now, live, () => coming(now, S.out, Object.values(S.props), round).filter((c) => c.key !== star && on(c.key)), pan, phrase);
   }
 
   /**

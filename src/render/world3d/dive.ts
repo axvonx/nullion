@@ -146,6 +146,8 @@ const BLOOM_S = 9;
 const BLOOM_FADE_S = 4;
 /** How far it stays let out under the reveal, for the first seconds after landing. */
 const LANDED_OPEN = 0.6;
+/** A critter's tune begins so many seconds before its room is there, and so comes up from below. */
+const TUNE_AHEAD = 1.2;
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k); };
@@ -248,6 +250,10 @@ export interface DiveOptions extends RoomHooks {
   stillOnly: boolean;
   /** A phone or tablet, whose browser closes a page that takes much memory. */
   touch?: boolean;
+  /** A prompt is up or under way: before the first and after the last nobody plays the day's tune. */
+  playing?(): boolean;
+  /** The player is typing, or was a moment ago. */
+  typing?(): boolean;
   /** The loading screen has not let the player in yet. */
   loading?(): boolean;
   /** Makes a room in a worker (apart.ts); without it rooms are frames on the game's own thread. */
@@ -676,7 +682,11 @@ export class Dive implements Backdrop {
     const route: Route = { ms: T * 1000, to, end, crossings, own, at, depth: (p) => (p >= 1 ? to : Math.min(to, this.depthAt(at(p)))) };
     this.route = route;
     const into = crossings.find((c) => this.places.get(c.into)?.room?.stage);
-    if (into) this.opts.stage?.cue(into.ends / 1000); // the drop falls as the room arrives
+    if (into) {
+      const key = this.places.get(into.into)!.room!.stage!.key;
+      if (key) this.opts.stage?.cue(Math.max(0, into.ends / 1000 - TUNE_AHEAD), key);
+      else this.opts.stage?.cue(into.ends / 1000); // the drop falls as the room arrives
+    }
     return route;
   }
 
@@ -719,6 +729,7 @@ export class Dive implements Backdrop {
    * The Audio Driver's music, from where its stage is (owner, 2026-12-26: "so it comes and goes directionally in the player's head phones
    * as the layers pass and transitions happen"). It comes up from below while the camera nears its room and goes away overhead. On
    * arrival it is let out for a while, then stands back behind the prompt; pointing at the stage lets it out again.
+   * A critter's tune comes and goes the same way, but is held back only while the player types or an answer is shown (owner, 2026-12-27).
    */
   private hearStage(f: { dt: number; covered?: boolean; frozen: boolean }) {
     const { stage } = this.opts;
@@ -729,6 +740,11 @@ export class Dive implements Backdrop {
       return;
     }
     const at = this.places.get(this.stack[i]!.id)!.room!.stage!;
+    const { key } = at;
+    if (key && !(this.opts.playing?.() ?? true)) {
+      stage.follow(null);
+      return;
+    }
     const d = this.at - i;
     const falling = this.falling;
     // a dive hears it a whole room ahead and behind; a player at rest only in its own room, where it can be seen
@@ -742,10 +758,12 @@ export class Dive implements Backdrop {
     // under the reveal it steps back, but not before the drop it landed on has been heard
     const under = LANDED_OPEN * (1 - smooth((this.rested - 1.5) / 2.5));
     const want = falling ? 1 : f.covered ? under : this.pointedAtStage ? 1 : clamp01(this.bloom / BLOOM_FADE_S);
-    this.open += (want - this.open) * (1 - Math.exp(-f.dt * 5));
+    const held = !falling && (f.covered || (this.opts.typing?.() ?? false));
+    if (key) this.open += ((held ? 0 : 1) - this.open) * (1 - Math.exp(-f.dt * (held ? 5 : 2)));
+    else this.open += (want - this.open) * (1 - Math.exp(-f.dt * 5));
     this.stageX += (at.x - this.stageX) * (1 - Math.exp(-f.dt * 4));
     const up = d < 0 ? -clamp01(-d / 0.5) : d <= 0.5 ? (0.5 - at.y) * 0.4 : clamp01((d - 0.5) / 0.4);
-    stage.follow({ x: this.stageX * 2 - 1, up, near: this.near, open: this.open });
+    stage.follow({ x: this.stageX * 2 - 1, up, near: this.near, open: this.open }, key);
   }
 
   /** Tell the rooms which reaction to act out: a leak where the camera stands, a flip also in the room it is falling to, which is found turned over. */

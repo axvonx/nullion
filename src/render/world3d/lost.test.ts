@@ -114,7 +114,7 @@ describe("a room's sounds", () => {
     const ticks: boolean[] = [];
     const inside = room as unknown as { acts: object; win: object; warm: boolean; ready: boolean; failed: Error | undefined };
     inside.acts = { tick: (_now: number, live: boolean) => ticks.push(live) };
-    inside.win = { performance, SP_PLAYER: { S: { out: [], props: {} }, L: {} } };
+    inside.win = { performance, SP_PLAYER: { S: { out: [], props: {} }, L: {}, musician: () => null } };
     inside.ready = true; // its first picture stands, its ways down are still being made
     room.sounds(true, false);
     expect(ticks).toEqual([]);
@@ -128,6 +128,31 @@ describe("a room's sounds", () => {
     room.sounds(true, false);
     expect(ticks).toEqual([true]);
     expect(calls).toEqual([]);
+  });
+});
+
+describe("a room whose critter plays the day's tune", () => {
+  it('marks each phrase once as it begins, silences its old sound, and thins out the others while it plays', () => {
+    const turn = (from: number) => ({ from, a: from + 1, b: from + 20, hold: from + 23, to: from + 40, bars: 1, beats: [], melody: [], back: [] });
+    let song: number | undefined;
+    const stage = { want() {}, cue() {}, follow() {}, now: () => song };
+    const room = new Room('kernel', 1, 'wide', { source: PACKED, quiet: async () => {}, stage, music: { turns: { star: [turn(0), turn(40)] }, secs: { star: 80 } } });
+    const few: boolean[] = [];
+    const marks: string[] = [];
+    const inside = room as unknown as { acts: object; win: object; warm: boolean; seen: object[] };
+    inside.acts = { tick: (_n: number, _l: boolean, next: () => { key: string }[], _p: unknown, f: boolean) => (few.push(f), expect(next()).toEqual([])) };
+    const S = { out: [{ k: 'star', at: 0 }], props: {} };
+    inside.win = { performance, SP_PLAYER: { S, L: {}, musician: () => 'star' }, P3FX: { sound: (_: string, key: string) => marks.push(key) } };
+    inside.warm = true;
+    inside.seen = [{ key: 'star', critter: true, x: 0, y: 0, w: 10, h: 10 }];
+    expect(room.stage).toMatchObject({ key: 'star' });
+    for (song = 0; song < 80; song += 0.5) room.sounds(true, false);
+    expect(marks).toEqual(['star', 'star']);
+    expect(few.filter(Boolean).length).toBeGreaterThan(70);
+    expect(few.filter((f) => !f).length).toBeGreaterThan(70);
+    song = undefined; // no sound yet, or none at all
+    room.sounds(true, false);
+    expect([marks.length, few.at(-1)]).toEqual([2, false]);
   });
 });
 
