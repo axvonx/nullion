@@ -1,7 +1,6 @@
 import { enforce } from '../core/enforce';
 import type { LayerId } from '../core/layers';
-import { ROOM_CAST } from './manual-registry';
-import { MANUAL_ENTRIES, type ManualEntry, type ManualRarity, type ManualSighting } from './manual';
+import { MANUAL_ENTRIES, type ManualRarity } from './manual';
 
 /**
  * Field Manual rarity, wired into the world (docs/field-manual.md).
@@ -53,7 +52,7 @@ export function spawnsOn(seed: number, entryId: string, layer: LayerId, rarity: 
 /** The days presenceRate measures over: four years of puzzles, fixed so the shown number never drifts. */
 export const RATE_WINDOW = 1461;
 
-/** The share of days (seeds 1..RATE_WINDOW) on which this appearance is in the world: the % the manual shows. */
+/** The share of days (seeds 1..RATE_WINDOW) on which this appearance is in the world. */
 export function presenceRate(entryId: string, layer: LayerId, rarity: ManualRarity): number {
   if (periodOf(rarity) === 1) return 1;
   let on = 0;
@@ -105,25 +104,9 @@ export function gateFor(seed: number): PlacementGate {
 }
 
 /**
- * The % the manual shows for one appearance, as a share of days (0..1), or undefined when none is honest yet.
- * - A placed prop: its measured presence (common props and anchors: every day).
- * - A critter: core species are always present, so their entries must be common (alternate species get gated
- *   when they get entries; until then a critter entry that isn't common is a data bug).
- * - A question-reactive anomaly: it appears when the day's questions match, which no day-share describes.
- * - Anything in a layer with a 3D room: the rooms deal out their own cast and props, by shares nobody has measured, and
- *   the 2D gate's share says nothing about them.
+ * How much of what the 3D rooms' daily deal brings out is of each rarity, in %: what a page shows after the word. Measured by dealing
+ * RATE_WINDOW days with the rooms' own rule (design/fidelity/ideas/lib/roll.js); rarity.test.ts deals them again. Props are not dealt.
  */
-export function shownRate(entry: ManualEntry, s: ManualSighting): number | undefined {
-  if (ROOM_CAST.has(s.layer)) return undefined;
-  if (s.entityId) return presenceRate(entry.id, s.layer, entry.rarity);
-  if (s.critterLayer) {
-    enforce(entry.rarity === 'common', `rarity: critter entry ${entry.id} is ${entry.rarity}, but core species are in the world every day`);
-    return 1;
-  }
-  return undefined;
-}
+export const RARITY_SHARE: Readonly<Record<ManualRarity, number>> = { common: 58, uncommon: 24, rare: 9, epic: 6, legendary: 2, mythic: 0.6, error: 0.4 };
 
-/** "54%" for a shown rate, or undefined. */
-export function formatRate(rate: number | undefined): string | undefined {
-  return rate === undefined ? undefined : `${Math.round(rate * 100)}%`;
-}
+export const rarityShare = (rarity: ManualRarity): string => `${RARITY_SHARE[rarity]}%`;

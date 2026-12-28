@@ -8,9 +8,9 @@ import { STACK_ORDER, type LayerId } from '../../core/layers';
 import { catalog, homes, HOWS, WHICHES, type How, type Section, type Seeing, type Slot, type Which } from '../../game/catalog-file';
 import { Drum } from '../../game/drum';
 import { castKeyOf, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
-import { chapterNo, layerName, manTag, ratePer } from '../../game/manual-book';
+import { layerName, manTag } from '../../game/manual-book';
 import { inOrder, unread, visible } from '../../game/manual-file';
-import { formatRate, shownRate } from '../../game/rarity';
+import { rarityShare } from '../../game/rarity';
 import { LAYER_ART } from '../../layers';
 import { reducedMotion } from '../../looks';
 import type { Figure, Front, Tab } from '../../render/catalog/front';
@@ -301,7 +301,7 @@ export class Catalog {
   private settings(): void {
     const { how, which } = this, hows = [text('cabinet.filing.layer'), text('cabinet.filing.name'), text('cabinet.filing.rarity'), text('cabinet.filing.date')];
     const whiches = [text('cabinet.which.all'), text('cabinet.which.found'), text('cabinet.which.new', { count: unread(manualStore).length })], ends = ENDS[how]();
-    const names: Name[] = this.sections.map((s) => ({ no: s.no, name: s.name, rarity: s.rarity, fresh: s.slots.some((x) => x.fresh) }));
+    const names: Name[] = this.sections.map((s) => ({ name: s.name, rarity: s.rarity, fresh: s.slots.some((x) => x.fresh) }));
     this.wall.set({ hows, how: HOWS.indexOf(how), searching: this.query !== '', whiches, which: WHICHES.indexOf(which), ends, turned: this.turned[how], fileBy: text('cabinet.wall.file-by'), blank: how === 'layer' && which === 'all' && !this.query, invite: this.invitation() }, names);
     this.keys.dial.setAttribute('aria-label', `${text('cabinet.filing.label')}: ${hows[HOWS.indexOf(how)]}`);
     this.keys.latch.setAttribute('aria-label', `${text('cabinet.wall.latch')}: ${whiches[WHICHES.indexOf(which)]}`);
@@ -578,7 +578,7 @@ export class Catalog {
   }
 
   private written(e: ManualEntry, layer: LayerId, wet: ReadonlySet<LayerId>): Page {
-    const s = sightingIn(e, layer), tabs = tabsOf(e), left = tabs.filter((t) => !t.met).length, first = manualStore.firstSeen(e.id, layer), rate = formatRate(shownRate(e, s)), sections: Page['sections'] = [];
+    const s = sightingIn(e, layer), tabs = tabsOf(e), left = tabs.filter((t) => !t.met).length, first = manualStore.firstSeen(e.id, layer), sections: Page['sections'] = [];
     sections.push({ title: text('cabinet.page.note'), body: e.note });
     if (e.bugs) sections.push({ title: text('cabinet.page.bugs'), body: e.bugs });
     if (s.critterLayer) sections.push({ title: text('cabinet.page.behavior'), body: LAYER_ART[s.critterLayer].critters.motions.join(', ') });
@@ -586,8 +586,8 @@ export class Catalog {
     const links = linksOf(e);
     if (links.length) sections.push({ title: text('cabinet.page.see-also'), body: '', links });
     return {
-      key: e.id, name: e.name, tag: manTag(e), no: chapterNo(layer), place: layerName(layer), rarity: e.rarity,
-      rate: s.topicId ? text('cabinet.page.rate-questions') : !rate ? '' : ratePer(e) === 'runs' ? text('cabinet.page.rate-runs', { rate }) : text('cabinet.page.rate-days', { rate }),
+      key: e.id, name: e.name, tag: manTag(e), place: layerName(layer), rarity: e.rarity,
+      rate: rarityShare(e.rarity),
       lead: [e.blurb, ...(s.detailNote ? [s.detailNote] : [])], sections,
       stamp: first ? { date: first.at === null ? text('cabinet.page.logged').toUpperCase() : stampDate(first.at), during: first.prompt ? text('cabinet.page.found-during', { prompt: first.prompt.toLowerCase() }) : '', wet: wet.has(layer) } : null,
       tabs, layer, room: roomOf(layer), figure: figured(s),
@@ -621,7 +621,7 @@ export class Catalog {
     page.replaceChildren(
       go('back', text('cabinet.page.shut'), () => this.pushBack()), go('prev', text('cabinet.card.previous'), () => this.leaf(-1)), go('next', text('cabinet.card.next'), () => this.leaf(1)),
       ...(p.tabs.length > 1 ? p.tabs.map(tab) : []),
-      make('h3', '', p.name), make('p', '', [`${p.no} ${p.place}`.trim(), p.tag, p.rarity, p.rate].filter(Boolean).join(', ')), ...p.lead.map((l) => make('p', '', l)),
+      make('h3', '', p.name), make('p', '', [p.place, p.tag, p.rarity, p.rate].filter(Boolean).join(', ')), ...p.lead.map((l) => make('p', '', l)),
       ...p.sections.flatMap((s) => [...(s.title ? [make('h4', '', s.title)] : []), ...(s.body ? [make('p', '', s.body)] : []), ...(s.links ?? []).map((l) => spot(button('ct-spot', () => this.follow(l.id), l.label), `link:${l.id}`, full ? wall.linkAt(l.id) : null))]),
       ...(p.stamp ? [make('p', '', [p.stamp.date, p.stamp.during].filter(Boolean).join(', '))] : []),
     );
@@ -918,7 +918,7 @@ function sightingIn(e: ManualEntry, layer: LayerId): ManualSighting {
   return s;
 }
 
-const tabsOf = (e: ManualEntry): Tab[] => homes(e).map((layer) => ({ layer, no: chapterNo(layer), name: layerName(layer), met: manualStore.hasLayer(e.id, layer) }));
+const tabsOf = (e: ManualEntry): Tab[] => homes(e).map((layer) => ({ layer, name: layerName(layer), met: manualStore.hasLayer(e.id, layer) }));
 /** The kernel is entered by its first room in Endless, and that is the one there is a picture of. */
 const roomOf = (layer: LayerId): string => (layer === 'kernel' ? 'kernel-entry' : layer);
 
@@ -931,14 +931,14 @@ function noteOf(s: Section, which: Which): string {
 }
 function titled(s: Section, which: Which): Front {
   const note = noteOf(s, which);
-  return { kind: 'title', id: `${s.kind}:${s.id}|${note}`, no: s.no, name: s.name, note, rarity: s.rarity, sealed: s.sealed };
+  return { kind: 'title', id: `${s.kind}:${s.id}|${note}`, name: s.name, note, rarity: s.rarity, sealed: s.sealed };
 }
 
 const guide = (): Openable => ({ kind: 'guide', id: GUIDE, key: GUIDE, name: text('cabinet.intro.tag'), note: text('cabinet.guide.hand') });
 function guidePage(key: string): Page {
   const layer = STACK_ORDER[0]!;
   return {
-    key, name: text('cabinet.intro.name'), tag: text('cabinet.intro.tag'), no: '', place: text('cabinet.guide.tag'), rarity: null, rate: '', lead: [text('cabinet.intro.description')],
+    key, name: text('cabinet.intro.name'), tag: text('cabinet.intro.tag'), place: text('cabinet.guide.tag'), rarity: null, rate: '', lead: [text('cabinet.intro.description')],
     sections: [{ title: '', body: text('cabinet.intro.logging') }, { title: '', body: text('cabinet.intro.rarity') }], stamp: null, tabs: [], layer, room: roomOf(layer),
     figure: { id: GUIDE, model: null, still: drawnIcon },
   };

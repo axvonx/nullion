@@ -1,6 +1,6 @@
 import { STACK_ORDER, type LayerId } from '../core/layers';
 import { MANUAL_ENTRIES, type ManualEntry } from './manual';
-import { chapterNo, homeLayer, layerAliases } from './manual-book';
+import { homeLayer, layerAliases } from './manual-book';
 import { inOrder, visible, type Seen } from './manual-file';
 
 /**
@@ -24,7 +24,7 @@ interface Indexed {
   rumour: string[];
   /** Rarity and kind, one and many. */
   sort: string[];
-  layers: { layer: LayerId; name: string[]; no: string; home: boolean }[];
+  layers: { layer: LayerId; name: string[]; home: boolean }[];
 }
 
 const plural = (w: string) => (w.endsWith('y') ? `${w.slice(0, -1)}ies` : `${w}s`);
@@ -44,7 +44,7 @@ function indexed(e: ManualEntry): Indexed {
       // Only the stack's layers have drawers: a True Endless sighting has no name or number to search.
       layers: e.sightings
         .filter(({ layer }) => STACK_ORDER.includes(layer))
-        .map(({ layer }) => ({ layer, name: layerAliases(layer).flatMap(words), no: chapterNo(layer), home: layer === home })),
+        .map(({ layer }) => ({ layer, name: layerAliases(layer).flatMap(words), home: layer === home })),
     };
     INDEX.set(e, x);
   }
@@ -70,7 +70,7 @@ const knownLayers = (e: ManualEntry, s: Seen) => indexed(e).layers.filter((l) =>
 
 /** The layer to show something in that was searched for: one the query names, else one it was found in, its home first. None that the player cannot know of. */
 export function layerFor(e: ManualEntry, q: string, s: Seen): LayerId | undefined {
-  const terms = words(q), named = (l: Indexed['layers'][number]) => terms.some((t) => l.no === t || l.name.some((w) => w.startsWith(t)));
+  const terms = words(q), named = (l: Indexed['layers'][number]) => terms.some((t) => l.name.some((w) => w.startsWith(t)));
   const rank = (l: Indexed['layers'][number]) => (named(l) ? 4 : 0) + (s.hasLayer(e.id, l.layer) ? 2 : 0) + (l.home ? 1 : 0);
   return knownLayers(e, s).sort((a, b) => rank(b) - rank(a))[0]?.layer;
 }
@@ -86,7 +86,6 @@ function score(e: ManualEntry, term: string, s: Seen, typos: boolean): number {
   };
   const layers = knownLayers(e, s);
   for (const l of layers) {
-    if (l.no === term) up(70);
     if (starts(l.name)) up(l.home ? 34 : 24);
   }
   if (found) {

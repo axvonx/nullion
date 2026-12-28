@@ -8,6 +8,9 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Card Catalog: layers have no numbers any more, on tabs, the wheel, labels, pages or in search; a page shows its rarity's share as a percentage after the word. (patch)
+- Card Catalog: the wheel of layers sits in a housing, with a scalloped ring for the finger, and no longer shows its hidden parts while it turns; its cards turn with their names. (patch)
+
 ## 0.47.0-alpha — 2026-12-28
 
 - Field Manual: it is a 3D card catalog now. Every creature has a drawer in each layer it lives in, which you pull out and which unfolds into its page; a dial files the wall by layer, name, rarity or date, a switch turns it round, a latch leaves what is found or new, and a drum runs through it. Without WebGL the flat cabinet stays. (minor)

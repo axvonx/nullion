@@ -1,7 +1,7 @@
 import { STACK_ORDER, type LayerId } from '../core/layers';
 import { text } from '../text';
 import { MANUAL_ENTRIES, MANUAL_RARITIES, type ManualEntry, type ManualRarity } from './manual';
-import { chapterNo, layerName } from './manual-book';
+import { layerName } from './manual-book';
 import { inOrder, letter, visible, type Seen } from './manual-file';
 import { layerFor, search } from './manual-search';
 
@@ -39,7 +39,6 @@ export interface Section {
   id: string;
   kind: How | 'unfound' | 'results' | 'nothing';
   /** The layer's chapter number; empty for another kind. */
-  no: string;
   name: string;
   rarity: ManualRarity | null;
   sealed: boolean;
@@ -64,7 +63,7 @@ function age(at: number | null, now: number): (typeof AGES)[number] {
   return now - at < 7 * DAY ? 'week' : now - at < 30 * DAY ? 'month' : 'earlier';
 }
 
-const section = (kind: Section['kind'], id: string, name: string, slots: Slot[], more: Partial<Section> = {}): Section => ({ id, kind, no: '', name, rarity: null, sealed: false, slots, ...more });
+const section = (kind: Section['kind'], id: string, name: string, slots: Slot[], more: Partial<Section> = {}): Section => ({ id, kind, name, rarity: null, sealed: false, slots, ...more });
 
 function filed(how: How, s: Seeing, shown: readonly ManualEntry[], now: number): Section[] {
   const usual = inOrder(s);
@@ -73,7 +72,7 @@ function filed(how: How, s: Seeing, shown: readonly ManualEntry[], now: number):
       const sealed = !s.hasReached(l), here = sealed ? [] : shown.filter((e) => e.sightings.some((x) => x.layer === l)).map((e) => slot(e, l, s));
       // what was found here comes first; what is known from elsewhere is told from what is not, for the player knows which it is
       here.sort((a, b) => Number(b.met) - Number(a.met) || usual(a.entry, b.entry));
-      return section('layer', l, layerName(l), here, { no: chapterNo(l), sealed });
+      return section('layer', l, layerName(l), here, { sealed });
     });
   const all = [...shown].sort(usual), found = all.filter((e) => s.isFound(e.id)), rest = all.filter((e) => !s.isFound(e.id)), of = (list: ManualEntry[]) => list.map((e) => slot(e, null, s));
   let out: Section[];

@@ -88,7 +88,7 @@ export class Bar {
     const s = this.setting;
     if (!s) return;
     const now = s.sections[this.at]?.section;
-    this.keys.place.set.textContent = now ? [now.no, now.name].filter(Boolean).join('  ') : '';
+    this.keys.place.set.textContent = now?.name ?? '';
     this.keys.sort.set.textContent = s.hows[s.how]!;
     this.keys.show.set.textContent = s.whiches[s.which]!;
   }
@@ -106,7 +106,7 @@ export class Bar {
     };
     if (this.up === 'place')
       s.sections.forEach(({ section, note }, i) => {
-        const b = go(i === this.at, () => this.host.goTo(i), make('i', '', section.no), make('b', '', section.name), make('small', '', note));
+        const b = go(i === this.at, () => this.host.goTo(i), make('b', '', section.name), make('small', '', note));
         b.classList.toggle('is-fresh', section.slots.some((x) => x.fresh));
         b.classList.toggle('is-sealed', section.sealed);
       });

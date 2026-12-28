@@ -14,7 +14,7 @@ current approved `writing/manual/**/*.md` entries (names, blurbs, notes) are sca
   It's the same for every player, like the world. On an off day the prop is **absent from the world**, not just
   unclickable.
 - **The shown % is measured, never typed.** `presenceRate` (`src/game/rarity.ts`) measures each appearance's share
-  of `RATE_WINDOW` (1,461) seeded days, and the manual shows that number. `src/render/v4/rarity-world.test.ts` checks
+  of `RATE_WINDOW` (1,461) seeded days. `src/render/v4/rarity-world.test.ts` checks
   that placement follows the gates.
 - **Gated props are non-anchors**, or the placement rules get an explicit "may be absent" case.
 - **Critters.** A layer's core species is always present (common). The alternate species
@@ -79,10 +79,10 @@ It replaced the ring binder, and since the card catalog it is the fallback. Desi
 
 ## Structure
 
-- **Drawers are layers**, in stack order, Daily and Endless in one cabinet. A man tag's number is its home layer's (`LOCK-NESS(5)`): Daily's are 1 … 10;
-  Endless's are lettered beside their Daily neighbour (`0a`, `5b`) and `11`–`17` below Ring −3 (`src/game/manual-book.ts`).
-- **An entry's home** is its shallowest Daily layer, else its shallowest layer. It sets the number, and whether the rate reads "of days" or "of runs".
-- **`intro(7)`**, how to read this manual, is the first card of the first drawer.
+- **Drawers are layers**, in stack order, Daily and Endless in one cabinet. Nothing is numbered, neither layers nor
+  man tags (owner, 2026-12-28); `chapterNo` (`src/game/manual-book.ts`) stays only to read the place an older save was left at.
+- **An entry's home** is its shallowest Daily layer, else its shallowest layer.
+- **`intro`**, how to read this manual, is the first card of the first drawer.
 
 ## An entry page
 
@@ -200,8 +200,8 @@ It replaced the ring binder, and since the card catalog it is the fallback. Desi
   to a page that ships.
 - **Their pages** come from `scripts/manual-from-cast.mjs` (`status: preliminary`), which never touches a page that
   exists. A character in several rooms has one page, filed under the first, with a sighting for each room.
-- **Rarity.** Seven steps: common, uncommon, rare, epic, legendary, mythic, error. The rooms deal their own cast, and
-  nobody has measured the shares, so a page of a layer with a room shows the word and no rate. The gates at the top of this
+- **Rarity.** Seven steps: common, uncommon, rare, epic, legendary, mythic, error. The rooms deal their own critters
+  (`design/fidelity/ideas/lib/roll.js`); a page shows the rarity's share of them after the word (`RARITY_SHARE`, dealt again by `rarity.test.ts`). The gates at the top of this
   document still place the 2D world, and refuse epic, legendary and error.
 - **Plates** are stills in `public/cast/`, one for every key in `cast.json`, fetched when a page first shows one;
   `src/render/models/cast-plates.json` has their sizes. They lie on slate, because they are drawn with a dark outline. An
@@ -273,7 +273,7 @@ cabinet holds Daily and Endless now, and the black drawer keeps the third's plac
 ## Build order
 
 1. **Rarity gates in placement, plus the measuring test. Done 2026-11-26.**
-   - `src/game/rarity.ts`: `spawnsOn`, `gateFor`, `presenceRate`, `shownRate`.
+   - `src/game/rarity.ts`: `spawnsOn`, `gateFor`, `presenceRate`.
    - `PlaceGeom.gate` in `v4/place.ts`, wired up in `v4/world.ts`.
    - Tests: `src/game/rarity.test.ts` and `src/render/v4/rarity-world.test.ts`. The second checks phone, laptop and
      desktop viewports: an off-day prop is never placed, bleed included, and an on-day prop is placed on at least

@@ -87,9 +87,9 @@ describe('search', () => {
     expect(tied.length).toBeGreaterThan(5);
     expect(tied).toEqual(missing.filter((id) => tied.includes(id)));
   });
-  it('finds by layer name and number', () => {
+  it('finds by layer name, and not by a number nobody sees', () => {
     expect(ids('firmware golem')).toEqual(['golem-firmware']);
-    expect(ids('5d golem')).toEqual(['golem-firmware']);
+    expect(ids('5d golem')).toEqual([]);
   });
   it('wants every word matched', () => {
     expect(ids('golem teapot')).toEqual([]);
@@ -120,7 +120,7 @@ describe('search', () => {
     expect(ids('mythic forehead', none)).toEqual([]);
     expect(ids('critter forehead', none)).toEqual([]);
     expect(ids('kernel forehead', none)).toEqual(['golem-firmware']);
-    expect(ids('7 forehead', none)).toEqual(['golem-firmware']);
+    expect(ids('7 forehead', none)).toEqual([]);
   });
   it('gives nothing away from a sealed layer', () => {
     expect(search('forehead', seen([], ['application']))).toEqual([]);
