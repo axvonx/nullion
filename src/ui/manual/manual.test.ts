@@ -113,7 +113,7 @@ describe('opening', () => {
     reachAll();
     manualStore.log('crit-sentinel', 'ring-1');
     const m = await opened('crit-sentinel', 'ring-1');
-    expect(q('.mn-page').getAttribute('aria-label')).toBe('Sentinel Drone');
+    expect(q('.mn-page').getAttribute('aria-label')).toBe('Metrodrone');
     q('.mn-back').click();
     expect(drawer()).toBe(layerName('ring-1'));
     m.open('crit-sentinel', 'kernel');
@@ -241,7 +241,7 @@ describe('closing', () => {
     expect([isUp('.mn-page'), isUp('.mn-card')]).toEqual([true, false]); // one plate: the card has put it down
     press('Escape');
     expect([isUp('.mn-page'), isUp('.mn-card'), m.isOpen]).toEqual([false, true, true]);
-    expect(q('.mn-card-name').textContent).toBe('Sentinel Drone');
+    expect(q('.mn-card-name').textContent).toBe('Metrodrone');
     press('Escape');
     expect([isUp('.mn-card'), m.isOpen]).toEqual([false, true]);
     press('Escape');
@@ -339,7 +339,7 @@ describe('filing', () => {
     expect(wheel().getAttribute('aria-valuenow')).toBe('33');
     file(1);
     expect(q('.mn-wheel-cell.is-blank')).toBeNull();
-    expect(drawn()).toEqual(['S', 'Not found']);
+    expect(drawn()).toEqual(['M', 'Not found']);
     file(2);
     expect(drawer()).toBe('Common');
     expect(q('.mn-wheel-cell.is-blank')).toBeNull();
@@ -353,11 +353,11 @@ describe('filing', () => {
     await opened(undefined, 'ring-1');
     cards()[0]!.click();
     const name = () => (isUp('.mn-card') ? q('.mn-card-name').textContent : null);
-    for (const [how, where] of [[1, 'S'], [2, 'Common'], [0, layerName('ring-1')]] as const) {
+    for (const [how, where] of [[1, 'M'], [2, 'Common'], [0, layerName('ring-1')]] as const) {
       file(how);
       expect(drawer()).toBe(where);
-      expect(name()).toBe('Sentinel Drone');
-      expect(q('.mn-it.is-lifted').textContent).toContain('Sentinel Drone');
+      expect(name()).toBe('Metrodrone');
+      expect(q('.mn-it.is-lifted').textContent).toContain('Metrodrone');
     }
   });
 

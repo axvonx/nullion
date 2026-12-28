@@ -1,11 +1,14 @@
-# I/O Elevator
+# Elevator Pitch
 
 id: kr-elevator · tag: IO-ELEVATOR · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-A goods lift that serves floors in the order it passes them, not the order they called.
+also: I/O Elevator · term: elevator
 
-> Disk schedulers that sweep the head one way and then back are called elevator algorithms, and they cut down on seeking.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+A goods lift serves floors in the order it passes them, not the order they called.
+
+> A disk’s head can sweep one way and then back, serving requests as it passes, which is called the elevator algorithm.
+[Elevator algorithm, Wikipedia](https://en.wikipedia.org/wiki/Elevator_algorithm)
 
 ## Sightings
 - kernel-block · cast:kr-elevator

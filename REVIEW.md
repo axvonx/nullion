@@ -8,7 +8,7 @@ queue current").
 
 ## Try the new critter names (branch `critter-names`, 2026-12-28)
 
-The 170 new names settled so far and their texts are in the real drawers, on a branch; nothing is published. In `~/nullion-wt-names`: `npm run dev`, then 🐞 → World → "Card Catalog: unlock all", then open the
+The 220 new names settled so far and their texts are in the real drawers, on a branch; nothing is published. In `~/nullion-wt-names`: `npm run dev`, then 🐞 → World → "Card Catalog: unlock all", then open the
 catalog. Good ones to open: Advert-eyes, NATasha, Leshy, Hahakigami; or type an old name, such as "billboard with eyes".
 
 - **Publish it?** Asked again before anything goes online, as you wanted.

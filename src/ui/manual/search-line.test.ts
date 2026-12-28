@@ -115,7 +115,7 @@ describe('what it shows', () => {
   it('names the layer that was asked for, for a thing that lives in several', async () => {
     for (const l of ['firmware', 'ring-1'] as const) manualStore.log('crit-sentinel', l);
     await opened();
-    const at = () => hits().find((h) => h.textContent!.includes('Sentinel Drone'))!.querySelector('.mn-hit-layer')!.textContent;
+    const at = () => hits().find((h) => h.textContent!.includes('Metrodrone'))!.querySelector('.mn-hit-layer')!.textContent;
     type('sentinel');
     expect(at()).toBe('Firmware');
     type('sentinel hypervisor');
@@ -242,7 +242,7 @@ describe('going back', () => {
     expect([line().value, searching()]).toEqual(['', false]);
     type('golem');
     m.open('crit-sentinel');
-    expect([line().value, searching(), page()]).toEqual(['', false, 'Sentinel Drone']);
+    expect([line().value, searching(), page()]).toEqual(['', false, 'Metrodrone']);
   });
 
   it('leaves right and left to the cursor in the line while a card is lifted', async () => {

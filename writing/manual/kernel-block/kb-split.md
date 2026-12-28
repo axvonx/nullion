@@ -1,14 +1,20 @@
-# Split Guillotine
+# Choppy Disk
 
 id: kb-split · tag: BIO-SPLIT · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Chops an oversized crate in two and sends both halves down the queue.
+also: Split Guillotine · term: request splitting
 
-> The block layer splits a request that exceeds the device's limits, such as its largest transfer size.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+A tall blade cuts an oversized crate in two and sends both halves down the queue.
+
+> Linux splits a request in two when it is larger than the device will take.
+[The bio layer, LWN](https://lwn.net/Articles/736534/)
 
 ## Sightings
 - kernel-block · cast:kb-split
+
+## Bugs
+Two halves arrive, not always in that order.
 
 ## Rumour
 brings the blade down on anything too big

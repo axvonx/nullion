@@ -1,0 +1,752 @@
+[
+ {
+  "id": "all-ones-bus-fabric",
+  "file": "writing/manual/drivers/all-ones-bus-fabric.md",
+  "name": "eFFigy",
+  "term": "all ones",
+  "also": "empty answer",
+  "blurb": "An empty frame stands where a card should be and gives the same reply to every question.",
+  "note": "Ask a PCI slot with nothing in it for data and every bit comes back as one, which reads as FFFFFFFF.",
+  "link": {
+   "label": "PCI configuration space, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/PCI_configuration_space"
+  },
+  "takes": null,
+  "bugs": "Has been thanked for its answers."
+ },
+ {
+  "id": "audio-driver-drivers",
+  "file": "writing/manual/drivers/audio-driver-drivers.md",
+  "name": "Audio Driver",
+  "term": "",
+  "also": null,
+  "blurb": "Plays to an empty room, eyes half shut, and only worries about the strip of light along its stage.",
+  "note": "Sound is fed to the card through a small buffer, and if that runs dry the music stutters: a buffer underrun.",
+  "link": {
+   "label": "Buffer underrun, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Buffer_underrun"
+  },
+  "takes": null,
+  "bugs": "Repeats the last few milliseconds when startled."
+ },
+ {
+  "id": "backstep-tower-drivers",
+  "file": "writing/manual/drivers/backstep-tower-drivers.md",
+  "name": "Backstacker",
+  "term": "unwinding",
+  "also": "backstep",
+  "blurb": "Takes its tower of blocks down from the top when one of them slips.",
+  "note": "When a step of setting up a device fails, the driver undoes the earlier steps in reverse order.",
+  "link": {
+   "label": "Managed resources, Linux kernel",
+   "url": "https://docs.kernel.org/driver-api/driver-model/devres.html"
+  },
+  "takes": null,
+  "bugs": "Has rehearsed the way down far more often than the way up."
+ },
+ {
+  "id": "broken-pixels-drivers",
+  "file": "writing/manual/drivers/broken-pixels-drivers.md",
+  "name": "Llamosaic",
+  "term": "tiled texture",
+  "also": "blocky llama",
+  "blurb": "Keeps the block of its picture that holds the head somewhere other than on its neck.",
+  "note": "Graphics chips often store a picture as small tiles, so one wrong address can misplace a whole square of it.",
+  "link": {
+   "label": "Texture tiling, by Fabian Giesen",
+   "url": "https://fgiesen.wordpress.com/2011/01/17/texture-tiling-and-swizzling/"
+  },
+  "takes": null,
+  "bugs": "Looks both ways without moving."
+ },
+ {
+  "id": "centipede-bus-fabric",
+  "file": "writing/manual/drivers/centipede-bus-fabric.md",
+  "name": "Semipede",
+  "term": "link width",
+  "also": "Lane centipede",
+  "blurb": "Leaves its back end behind, walks on at x8 and picks the rest up again later.",
+  "note": "The two ends of a PCI Express link agree on how many lanes to use, and settle for fewer when they must.",
+  "link": {
+   "label": "PCI Express, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/PCI_Express"
+  },
+  "takes": null,
+  "bugs": "Reports for duty as eight and hopes nobody ordered sixteen."
+ },
+ {
+  "id": "crit-beetle",
+  "file": "writing/manual/drivers/crit-beetle.md",
+  "name": "Bustle",
+  "term": "bus",
+  "also": "Bus-Beetle",
+  "blurb": "Scuttles at ludicrous speed along cyan and magenta motherboard traces.",
+  "note": "A bus is the set of shared paths that carries data between the parts of a computer.",
+  "link": {
+   "label": "Bus (computing), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bus_(computing)"
+  },
+  "takes": null,
+  "bugs": "Two more always turn up at once."
+ },
+ {
+  "id": "eels-bus-fabric",
+  "file": "writing/manual/drivers/eels-bus-fabric.md",
+  "name": "Paralleels",
+  "term": "differential pair",
+  "also": "Lane eels",
+  "blurb": "Two swimmers move as mirror images, and when a bolt knocks both alike the gap between them stays the same.",
+  "note": "A signal sent as the difference between two wires survives noise that hits both of them equally.",
+  "link": {
+   "label": "Differential signalling, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Differential_signalling"
+  },
+  "takes": null,
+  "bugs": "Have never met."
+ },
+ {
+  "id": "fever-haze-uarch",
+  "file": "writing/manual/drivers/fever-haze-uarch.md",
+  "name": "Flameslower",
+  "term": "throttling",
+  "also": "Fever",
+  "blurb": "Settles on a machine as a small fire, and the wheel underneath drops to a crawl.",
+  "note": "A processor that gets too hot lowers its own speed until it cools.",
+  "link": {
+   "label": "Thermal design power, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thermal_design_power"
+  },
+  "takes": null,
+  "bugs": "Regards doing less as a form of treatment."
+ },
+ {
+  "id": "frog-drivers",
+  "file": "writing/manual/drivers/frog-drivers.md",
+  "name": "Ribbounce",
+  "term": "switch bounce",
+  "also": "Bounce frog",
+  "blurb": "Lands on a button and springs up and down on it until it settles, after which a lamp shows a single press.",
+  "note": "The contacts of a switch bounce when it is pressed, so something has to decide that it was only one press.",
+  "link": {
+   "label": "Switch, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Switch#Contact_bounce"
+  },
+  "takes": null,
+  "bugs": "Counts every landing as a separate success."
+ },
+ {
+  "id": "gecko",
+  "file": "writing/manual/drivers/gecko.md",
+  "name": "Geckonnect",
+  "term": "hot swapping",
+  "also": "Hot-plug gecko",
+  "blurb": "Drops its tail, carries on without it and clicks it back in later.",
+  "note": "Hot swapping means adding or replacing a part while the computer goes on running.",
+  "link": {
+   "label": "Hot swapping, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hot_swapping"
+  },
+  "takes": null,
+  "bugs": "Would like to be asked before it is ejected."
+ },
+ {
+  "id": "half-flashed-dodo-firmware",
+  "file": "writing/manual/drivers/half-flashed-dodo-firmware.md",
+  "name": "Half-Dodone",
+  "term": "A/B update",
+  "also": "half-updated dodo",
+  "blurb": "New from the waist up and old below, it hops about with two ends that disagree on where it is.",
+  "note": "Some phones install an update into a spare copy of the system, so that a failed one leaves the old copy working.",
+  "link": {
+   "label": "A/B updates, Android",
+   "url": "https://source.android.com/docs/core/ota/ab"
+  },
+  "takes": null,
+  "bugs": "The top reports that the upgrade went well."
+ },
+ {
+  "id": "lp0-on-fire-drivers",
+  "file": "writing/manual/drivers/lp0-on-fire-drivers.md",
+  "name": "Inkferno",
+  "term": "lp0 on fire",
+  "also": "burning printer",
+  "blurb": "Panics and turns red over its own alarm, then reads the number and wipes its brow.",
+  "note": "Unix and Linux can report “lp0 on fire” for a printer fault that they cannot explain in any other way.",
+  "link": {
+   "label": "lp0 on fire, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lp0_on_fire"
+  },
+  "takes": null,
+  "bugs": "No flames have been found, which has not improved the message."
+ },
+ {
+  "id": "posted-swift-bus-fabric",
+  "file": "writing/manual/drivers/posted-swift-bus-fabric.md",
+  "name": "Swift Regards",
+  "term": "posted write",
+  "also": "unwaiting swift",
+  "blurb": "Drops a letter in the box and is gone before anyone can answer.",
+  "note": "A write to a PCI device is posted: the processor carries on before it has arrived.",
+  "link": {
+   "label": "PCI drivers, Linux kernel",
+   "url": "https://docs.kernel.org/PCI/pci.html"
+  },
+  "takes": null,
+  "bugs": "Has no idea whether any of its letters were read."
+ },
+ {
+  "id": "relay-moth-drivers",
+  "file": "writing/manual/drivers/relay-moth-drivers.md",
+  "name": "Behemoth",
+  "term": "the first bug",
+  "also": "logbook moth",
+  "blurb": "Flutters into a relay, takes a knock and ends up taped to the page.",
+  "note": "In 1947 a moth was found in a relay of the Harvard Mark II and taped into the log.",
+  "link": {
+   "label": "Software bug, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Software_bug"
+  },
+  "takes": null,
+  "bugs": "The word was already in use, and the insect only supplied the evidence."
+ },
+ {
+  "id": "replay-reel-bus-fabric",
+  "file": "writing/manual/drivers/replay-reel-bus-fabric.md",
+  "name": "Keepsake",
+  "term": "replay buffer",
+  "also": "keep-a-copy reel",
+  "blurb": "Sends a parcel down the line and holds a spare on its head until word comes back.",
+  "note": "Each end of a PCI Express link keeps what it has sent until the other end says that it arrived.",
+  "link": {
+   "label": "PCI Express, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/PCI_Express"
+  },
+  "takes": null,
+  "bugs": "Has never once needed it, which proves nothing."
+ },
+ {
+  "id": "sagging-card-bus-fabric",
+  "file": "writing/manual/drivers/sagging-card-bus-fabric.md",
+  "name": "Sagamemnon",
+  "term": "GPU sag",
+  "also": "sagging card",
+  "blurb": "Droops under its own three fans and rests its weight on a little yellow post.",
+  "note": "Some graphics cards have grown so heavy that they sag, and many makers now include a support.",
+  "link": {
+   "label": "Graphics card, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Graphics_card#GPU_sag"
+  },
+  "takes": null,
+  "bugs": "Gains a fan with every generation and no extra screws."
+ },
+ {
+  "id": "shim-bot-drivers",
+  "file": "writing/manual/drivers/shim-bot-drivers.md",
+  "name": "Shimmy",
+  "term": "shim",
+  "also": "wobbly washing machine",
+  "blurb": "A washing machine stands on one short leg and shakes until a wedge is slid underneath.",
+  "note": "A shim is a small piece of code slipped between two others to make them fit.",
+  "link": {
+   "label": "Shim, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shim_(computing)"
+  },
+  "takes": null,
+  "bugs": "The leg has been reported, acknowledged and marked as will not fix."
+ },
+ {
+  "id": "stuck-bell-drivers",
+  "file": "writing/manual/drivers/stuck-bell-drivers.md",
+  "name": "Ding-Don’t",
+  "term": "nobody cared",
+  "also": "stuck bell",
+  "blurb": "Rings and rings with nobody answering, until a cup comes down over it.",
+  "note": "Linux switches off an interrupt that keeps firing and that no driver claims, and logs that nobody cared.",
+  "link": {
+   "label": "Boot interrupts, Linux kernel",
+   "url": "https://docs.kernel.org/PCI/boot-interrupts.html"
+  },
+  "takes": null,
+  "bugs": "Still believes it is calling about something important."
+ },
+ {
+  "id": "unknown-device-drivers",
+  "file": "writing/manual/drivers/unknown-device-drivers.md",
+  "name": "Driverless",
+  "term": "unknown device",
+  "also": "unknown device",
+  "blurb": "Sits under a yellow warning sign, plainly present and of no use to anyone until its disc arrives.",
+  "note": "Without its driver, a computer can see that a device is there and still have no idea how to use it.",
+  "link": {
+   "label": "Device Manager, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Device_Manager"
+  },
+  "takes": null,
+  "bugs": "Knows exactly what it is and has no way to say."
+ },
+ {
+  "id": "barnacle-firmware",
+  "file": "writing/manual/firmware/barnacle-firmware.md",
+  "name": "Persistick",
+  "term": "firmware rootkit",
+  "also": "Flash tick",
+  "blurb": "Clings to the start-up chip and outlasts every scrubbing, however worn the brush becomes.",
+  "note": "A rootkit in the firmware outlives a fresh install, and may go only when the hardware is replaced.",
+  "link": {
+   "label": "Rootkit, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rootkit"
+  },
+  "takes": null,
+  "bugs": "Considers a fresh install a pleasant change of neighbours."
+ },
+ {
+  "id": "beep-wren-firmware",
+  "file": "writing/manual/firmware/beep-wren-firmware.md",
+  "name": "Wrenning Order",
+  "term": "POST beep",
+  "also": "Speaker wren",
+  "blurb": "Checks one wing, then the other, and chirps once to say both are there.",
+  "note": "Many PCs give one short beep at start-up to say that all is well, and other patterns for faults.",
+  "link": {
+   "label": "Power-on self-test, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Power-on_self-test"
+  },
+  "takes": null,
+  "bugs": "Two chirps means something, but the manual is lost."
+ },
+ {
+  "id": "boot",
+  "file": "writing/manual/firmware/boot.md",
+  "name": "Bootstrapper",
+  "term": "booting",
+  "also": null,
+  "blurb": "Hauls itself off the floor by its own laces.",
+  "note": "Booting is short for bootstrapping, after the old joke of lifting oneself by the straps of one’s boots.",
+  "link": {
+   "label": "Booting, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Booting"
+  },
+  "takes": null,
+  "bugs": "Cannot explain who tied the first knot."
+ },
+ {
+  "id": "coin-snail-firmware",
+  "file": "writing/manual/firmware/coin-snail-firmware.md",
+  "name": "Eschargot",
+  "term": "CMOS battery",
+  "also": "Coin-cell snail",
+  "blurb": "Carries a battery for a shell, and its hand keeps going round after the screen goes dark.",
+  "note": "A small battery on the motherboard keeps the clock running while the computer is off.",
+  "link": {
+   "label": "Real-time clock, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Real-time_clock"
+  },
+  "takes": null,
+  "bugs": "Will one day stop and wake up certain that it is years ago."
+ },
+ {
+  "id": "crit-sentinel",
+  "file": "writing/manual/firmware/crit-sentinel.md",
+  "name": "Metrodrone",
+  "term": "self-test",
+  "also": "Sentinel Drone",
+  "blurb": "Sweeps from side to side in strict time and never lands, never jumps, never blinks out of rhythm.",
+  "note": "Before anything else loads, a PC tests itself: the processor, the memory and the parts it needs to start.",
+  "link": {
+   "label": "Power-on self-test, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Power-on_self-test"
+  },
+  "takes": null,
+  "bugs": "Has not been told that the machine has started."
+ },
+ {
+  "id": "f2-key-firmware",
+  "file": "writing/manual/firmware/f2-key-firmware.md",
+  "name": "F2-Late",
+  "term": "setup key",
+  "also": "F2 key",
+  "blurb": "Waits between its neighbours for a finger to come down during its brief moment.",
+  "note": "Many PCs open their setup screen if a key such as F2 or Delete is pressed at the right moment of start-up.",
+  "link": {
+   "label": "BIOS, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/BIOS"
+  },
+  "takes": null,
+  "bugs": "The window closes about when the screen finishes waking up."
+ },
+ {
+  "id": "sun-beetle-firmware",
+  "file": "writing/manual/firmware/sun-beetle-firmware.md",
+  "name": "EPROMenade",
+  "term": "EPROM",
+  "also": "Glass-back beetle",
+  "blurb": "Loses the digits under its window to a dose of sun and waits for someone to write them back.",
+  "note": "An EPROM chip has a small window, and strong ultraviolet light through it erases everything inside.",
+  "link": {
+   "label": "EPROM, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/EPROM"
+  },
+  "takes": null,
+  "bugs": "Regards a sticker over the window as essential medical equipment."
+ },
+ {
+  "id": "tortoise-firmware",
+  "file": "writing/manual/firmware/tortoise-firmware.md",
+  "name": "Mortartoise",
+  "term": "bricked",
+  "also": "Brick tortoise",
+  "blurb": "Walks until its update bar stops, then pulls everything in and becomes a brick.",
+  "note": "A device that no longer starts, often after an update went wrong, is said to be bricked.",
+  "link": {
+   "label": "Brick (electronics), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Brick_(electronics)"
+  },
+  "takes": null,
+  "bugs": "Makes an excellent doorstop, and has been told so."
+ },
+ {
+  "id": "watch-pup-firmware",
+  "file": "writing/manual/firmware/watch-pup-firmware.md",
+  "name": "Watchpup",
+  "term": "petting",
+  "also": "Ring-lamp puppy",
+  "blurb": "Counts down around the lamp on its chest, and a hand on the head starts the count again.",
+  "note": "Restarting a watchdog timer before it runs out is called kicking it, or petting it by the kinder engineers.",
+  "link": {
+   "label": "Watchdog timer, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Watchdog_timer"
+  },
+  "takes": null,
+  "bugs": "Cannot tell a healthy program from a broken one that is still kind to dogs."
+ },
+ {
+  "id": "cafe-babe-bytecode",
+  "file": "writing/manual/bytecode/cafe-babe-bytecode.md",
+  "name": "Cafe Babe",
+  "term": "",
+  "also": null,
+  "blurb": "An infant in a coffee cup, shown first so that everyone knows what follows.",
+  "note": "Every Java class file begins with the four bytes CA FE BA BE, chosen by James Gosling.",
+  "link": {
+   "label": "Java class file, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Java_class_file"
+  },
+  "takes": null,
+  "bugs": "Does not take milk."
+ },
+ {
+  "id": "comment-mangle-bytecode",
+  "file": "writing/manual/bytecode/comment-mangle-bytecode.md",
+  "name": "No Comment",
+  "term": "comments",
+  "also": "Comment wringer",
+  "blurb": "Feeds code through its rollers, keeping the coloured bars and dropping the grey notes out of the side.",
+  "note": "Comments are written for people, and a compiler passes over them as if they were not there.",
+  "link": {
+   "label": "Comment, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Comment_(computer_programming)"
+  },
+  "takes": null,
+  "bugs": "Has removed the only explanation and kept the code."
+ },
+ {
+  "id": "crit-opcodebyte",
+  "file": "writing/manual/bytecode/crit-opcodebyte.md",
+  "name": "Blockstep",
+  "term": "operands",
+  "also": "Opcode Byte",
+  "blurb": "A navy cube crosses the boards a square at a time, and leaves the hopping to others.",
+  "note": "In Java bytecode the opcode comes first, and it decides how many bytes of operands come after it.",
+  "link": {
+   "label": "Structure of the JVM, Oracle",
+   "url": "https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-2.html"
+  },
+  "takes": null,
+  "bugs": "Will not be hurried onto the next square."
+ },
+ {
+  "id": "eight-teeth-bytecode",
+  "file": "writing/manual/bytecode/eight-teeth-bytecode.md",
+  "name": "Overbyte",
+  "term": "opcode",
+  "also": "Eight-toothed byte",
+  "blurb": "Chews through a strip of instructions one at a time with a bit on every tooth.",
+  "note": "A Java opcode is exactly one byte, which leaves room for at most 256 different instructions.",
+  "link": {
+   "label": "Java bytecode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Java_bytecode"
+  },
+  "takes": null,
+  "bugs": "Has never had a filling, only a one or a nought."
+ },
+ {
+  "id": "hat-toad-bytecode",
+  "file": "writing/manual/bytecode/hat-toad-bytecode.md",
+  "name": "Hatstack",
+  "term": "stack machine",
+  "also": "Hat-stack toad",
+  "blurb": "A toad keeps its working values piled on its head and only ever takes off the top one.",
+  "note": "The Java Virtual Machine and WebAssembly are stack machines, which take their values from the top of a pile.",
+  "link": {
+   "label": "Stack machine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stack_machine"
+  },
+  "takes": null,
+  "bugs": "Cannot remember what the bottom one was for."
+ },
+ {
+  "id": "hound-bytecode",
+  "file": "writing/manual/bytecode/hound-bytecode.md",
+  "name": "Verifido",
+  "term": "verifier",
+  "also": "Proof hound",
+  "blurb": "Sniffs every block before it goes through, and throws out any that smell wrong.",
+  "note": "The Java Virtual Machine checks each class before running it, and rejects one that breaks the rules.",
+  "link": {
+   "label": "The class file format, Oracle",
+   "url": "https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html"
+  },
+  "takes": null,
+  "bugs": "Will not say what the smell was."
+ },
+ {
+  "id": "newt-bytecode",
+  "file": "writing/manual/bytecode/newt-bytecode.md",
+  "name": "Newtral",
+  "term": "portability",
+  "also": "Courier newt",
+  "blurb": "Takes one card to a square machine and a round one, and both show the same star.",
+  "note": "Java was sold on the promise that a program written once would run anywhere.",
+  "link": {
+   "label": "Write once, run anywhere, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Write_once,_run_anywhere"
+  },
+  "takes": null,
+  "bugs": "Has not tried the triangular machine."
+ },
+ {
+  "id": "sum-nutcracker-bytecode",
+  "file": "writing/manual/bytecode/sum-nutcracker-bytecode.md",
+  "name": "Numcracker",
+  "term": "constant folding",
+  "also": "early adder",
+  "blurb": "A pair of tongs crushes a small sum into its answer before anything has started running.",
+  "note": "Constant folding lets a compiler put 5 where the program says 2 + 3.",
+  "link": {
+   "label": "Constant folding, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Constant_folding"
+  },
+  "takes": null,
+  "bugs": "Leaves bits of the plus sign everywhere."
+ },
+ {
+  "id": "tile-hopper-bytecode",
+  "file": "writing/manual/bytecode/tile-hopper-bytecode.md",
+  "name": "Hopcode",
+  "term": "interpreter",
+  "also": "tile hopper",
+  "blurb": "A chick moves along a row of tiles and does exactly what each lit one says.",
+  "note": "An interpreter carries out a program one instruction at a time, instead of translating it all beforehand.",
+  "link": {
+   "label": "Interpreter, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Interpreter_(computing)"
+  },
+  "takes": null,
+  "bugs": "Has been round the same loop for hours and is having a lovely time."
+ },
+ {
+  "id": "trusting-trust-bytecode",
+  "file": "writing/manual/bytecode/trusting-trust-bytecode.md",
+  "name": "Matryoshh",
+  "term": "trusting trust",
+  "also": "self-trusting doll",
+  "blurb": "A nesting doll builds a clean copy of herself and finds the little red door back inside it.",
+  "note": "In 1984 Ken Thompson described a compiler that hides a back door in every new copy of itself.",
+  "link": {
+   "label": "Reflections on Trusting Trust, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reflections_on_Trusting_Trust"
+  },
+  "takes": null,
+  "bugs": "Passes every review of her source."
+ },
+ {
+  "id": "kv-dentry-drawer",
+  "file": "writing/manual/kernel-vfs/kv-dentry-drawer.md",
+  "name": "Quick Drawers",
+  "term": "dentry cache",
+  "also": "Dentry Drawers",
+  "blurb": "An oak cabinet remembers where recently asked names lead, sparing the next asker a walk to the disk.",
+  "note": "Linux keeps the names that it has looked up in memory, so that the next search for them is quick.",
+  "link": {
+   "label": "Virtual filesystem, Linux kernel",
+   "url": "https://docs.kernel.org/filesystems/vfs.html"
+  },
+  "takes": null,
+  "bugs": "One of them sticks."
+ },
+ {
+  "id": "kv-fileops",
+  "file": "writing/manual/kernel-vfs/kv-fileops.md",
+  "name": "Smooth Operator",
+  "term": "file operations",
+  "also": "File Operations Switchboard",
+  "blurb": "Four rotary switches sit under four lamps, and turn the same way whatever is wired behind them.",
+  "note": "In Linux each kind of file brings its own table of functions for opening, reading, writing and more.",
+  "link": {
+   "label": "Virtual filesystem, Linux kernel",
+   "url": "https://docs.kernel.org/filesystems/vfs.html"
+  },
+  "takes": null,
+  "bugs": "Has never asked who is on the other end."
+ },
+ {
+  "id": "kv-inode-rack",
+  "file": "writing/manual/kernel-vfs/kv-inode-rack.md",
+  "name": "Inodentity",
+  "term": "inode",
+  "also": "Inode Tag Rack",
+  "blurb": "Numbered luggage tags hang on a rail, each listing an owner, a size and the whereabouts of the pieces.",
+  "note": "An inode holds everything about a file except its name, which is kept in a directory.",
+  "link": {
+   "label": "Inode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Inode"
+  },
+  "takes": null,
+  "bugs": "Knows everyone by number and nobody by name."
+ },
+ {
+  "id": "kv-pathwalk",
+  "file": "writing/manual/kernel-vfs/kv-pathwalk.md",
+  "name": "Lampwalk",
+  "term": "path lookup",
+  "also": "Pathwalk Stepping Stones",
+  "blurb": "Four stone steps light up one after another, never skipping ahead.",
+  "note": "Linux follows a path one name at a time, starting from the slash or from the current directory.",
+  "link": {
+   "label": "Path lookup, Linux kernel",
+   "url": "https://docs.kernel.org/filesystems/path-lookup.html"
+  },
+  "takes": null,
+  "bugs": "Two dots, and it all goes back a step."
+ },
+ {
+  "id": "kv-superblock",
+  "file": "writing/manual/kernel-vfs/kv-superblock.md",
+  "name": "Superblock",
+  "term": "",
+  "also": "Superblock Plinth",
+  "blurb": "A stone base with a brass plaque and a large slash standing on it.",
+  "note": "This part of a file system describes all the rest, and ext4 keeps spare copies of it further along the disk.",
+  "link": {
+   "label": "ext4 superblock, Linux kernel",
+   "url": "https://docs.kernel.org/filesystems/ext4/super.html"
+  },
+  "takes": null,
+  "bugs": "Everything rests on it, a fact it has engraved in brass."
+ },
+ {
+  "id": "kb-bio",
+  "file": "writing/manual/kernel-block/kb-bio.md",
+  "name": "Short Bio",
+  "term": "bio",
+  "also": "Bio Crate",
+  "blurb": "A crate of memory pages has an arrow on the side to say which way they are going.",
+  "note": "In Linux a bio describes one transfer to or from a disk: which memory, which sector and which way.",
+  "link": {
+   "label": "The bio layer, LWN",
+   "url": "https://lwn.net/Articles/736534/"
+  },
+  "takes": null,
+  "bugs": "Lists no hobbies."
+ },
+ {
+  "id": "kb-platters",
+  "file": "writing/manual/kernel-block/kb-platters.md",
+  "name": "Silver Platters",
+  "term": "seek time",
+  "also": "Stack of platters",
+  "blurb": "Four discs spin on a drum while an arm swings in and out over them.",
+  "note": "A hard disk must move its head to the right track and wait for the right part to come round.",
+  "link": {
+   "label": "Hard disk performance, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hard_disk_drive_performance_characteristics"
+  },
+  "takes": null,
+  "bugs": "The arm is never where it is wanted next."
+ },
+ {
+  "id": "kb-plug",
+  "file": "writing/manual/kernel-block/kb-plug.md",
+  "name": "Unplugged",
+  "term": "plugging",
+  "also": "Plug Drain",
+  "blurb": "Holds crates back in a vat until the bung is pulled and they all leave together.",
+  "note": "Linux can hold back disk requests for a moment, so that neighbours are merged before they go.",
+  "link": {
+   "label": "Block device plugging, LWN",
+   "url": "https://lwn.net/Articles/438256/"
+  },
+  "takes": null,
+  "bugs": "There is always one crate that floats."
+ },
+ {
+  "id": "kb-split",
+  "file": "writing/manual/kernel-block/kb-split.md",
+  "name": "Choppy Disk",
+  "term": "request splitting",
+  "also": "Split Guillotine",
+  "blurb": "A tall blade cuts an oversized crate in two and sends both halves down the queue.",
+  "note": "Linux splits a request in two when it is larger than the device will take.",
+  "link": {
+   "label": "The bio layer, LWN",
+   "url": "https://lwn.net/Articles/736534/"
+  },
+  "takes": null,
+  "bugs": "Two halves arrive, not always in that order."
+ },
+ {
+  "id": "kb-tagboard",
+  "file": "writing/manual/kernel-block/kb-tagboard.md",
+  "name": "Playing Hooky",
+  "term": "request tags",
+  "also": "Tag Board",
+  "blurb": "Numbered labels leave the board with each errand to the disk and return when it is done.",
+  "note": "Each request sent to a disk carries a tag, so that the answers can come back in any order.",
+  "link": {
+   "label": "Multi-queue block layer, Linux kernel",
+   "url": "https://docs.kernel.org/block/blk-mq.html"
+  },
+  "takes": null,
+  "bugs": "Number seven swears it was only ever going to be a moment."
+ },
+ {
+  "id": "kb-wbt",
+  "file": "writing/manual/kernel-block/kb-wbt.md",
+  "name": "Valvet Touch",
+  "term": "write throttling",
+  "also": "Writeback Valve",
+  "blurb": "A big wheel on a pipe eases itself shut whenever the gauge shows the disk falling behind.",
+  "note": "Linux can hold back writes in the background when they make reading from the disk too slow.",
+  "link": {
+   "label": "Block settings, Linux kernel",
+   "url": "https://docs.kernel.org/admin-guide/abi-stable.html"
+  },
+  "takes": null,
+  "bugs": "Overreacts to one bad reading."
+ },
+ {
+  "id": "kr-elevator",
+  "file": "writing/manual/kernel-block/kr-elevator.md",
+  "name": "Elevator Pitch",
+  "term": "elevator",
+  "also": "I/O Elevator",
+  "blurb": "A goods lift serves floors in the order it passes them, not the order they called.",
+  "note": "A disk’s head can sweep one way and then back, serving requests as it passes, which is called the elevator algorithm.",
+  "link": {
+   "label": "Elevator algorithm, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Elevator_algorithm"
+  },
+  "takes": null,
+  "bugs": "Whoever just missed it going up has time to reflect."
+ }
+]

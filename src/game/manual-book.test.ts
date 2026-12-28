@@ -9,9 +9,9 @@ const DAILY = LAYERS.map((l) => l.id);
 const entry = (id: string) => MANUAL_ENTRIES.find((e) => e.id === id)!;
 
 it('says an old name as running text, whatever capitals it was filed with', () => {
-  const said = { 'billboard with eyes': 'the billboard with eyes', 'Drawer Ghost': 'the drawer ghost', 'Priority-Inheritance tortoise': 'the priority-inheritance tortoise', 'ELOOP signpost': 'the ELOOP signpost', '500-mile letter': 'the 500-mile letter', 'NaN Moth': 'the NaN moth', 'Error 418': 'error 418' };
+  const said = { 'billboard with eyes': 'the billboard with eyes', 'Drawer Ghost': 'the drawer ghost', 'Priority-Inheritance tortoise': 'the priority-inheritance tortoise', 'ELOOP signpost': 'the ELOOP signpost', '500-mile letter': 'the 500-mile letter', 'NaN Moth': 'the NaN moth', 'Error 418': 'error 418', 'I/O Elevator': 'the I/O elevator' };
   for (const [also, want] of Object.entries(said)) expect(oldName(also)).toBe(want);
-  for (const e of MANUAL_ENTRIES) if (e.also) expect(oldName(e.also), e.id).toMatch(/^(the )?([\p{Ll}\p{N}’' -]|\p{Lu}{2,})+$/u);
+  for (const e of MANUAL_ENTRIES) if (e.also) expect(oldName(e.also), e.id).toMatch(/^(the )?([\p{Ll}\p{N}’' -]|\p{Lu}{2,}|\p{Lu}\p{N}|I\/O)+$/u);
 });
 
 describe('Field Manual chapters', () => {

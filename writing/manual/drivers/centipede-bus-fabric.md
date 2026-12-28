@@ -1,11 +1,14 @@
-# Lane centipede
+# Semipede
 
 id: centipede-bus-fabric · tag: LINK-WIDTH · kind: critter · rarity: rare · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Leaves its back half behind, walks on at half the width and picks the rest up again later.
+also: Lane centipede · term: link width
 
-> A PCI Express link with faulty lanes may train at a narrower width, such as x8 instead of x16, and keep working.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Leaves its back end behind, walks on at x8 and picks the rest up again later.
+
+> The two ends of a PCI Express link agree on how many lanes to use, and settle for fewer when they must.
+[PCI Express, Wikipedia](https://en.wikipedia.org/wiki/PCI_Express)
 
 ## Sightings
 - drivers · cast:centipede-bus-fabric

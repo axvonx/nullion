@@ -76,10 +76,10 @@ export function homeLayer(e: ManualEntry): LayerId {
 }
 
 /**
- * A name it had before, as running text: "Drawer Ghost" is "the drawer ghost". A word with a capital past its first letter (ELOOP, NaN) or a
+ * A name it had before, as running text: "Drawer Ghost" is "the drawer ghost". A word with a capital past its first letter (ELOOP, NaN, I/O) or a
  * digit stays as written, and what ends in a number has no article (error 418).
  */
 export function oldName(also: string): string {
-  const said = also.replace(/[\p{L}\p{N}]+/gu, (w) => (/\p{N}|^.+\p{Lu}/u.test(w) ? w : w.toLowerCase()));
+  const said = also.replace(/[\p{L}\p{N}/]+/gu, (w) => (/\p{N}|^.+\p{Lu}/u.test(w) ? w : w.toLowerCase()));
   return /\p{N}$/u.test(said) ? said : `the ${said}`;
 }

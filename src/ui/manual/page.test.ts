@@ -89,7 +89,7 @@ describe('a found page', () => {
     const { p, qa } = page();
     log('crit-sentinel', 'firmware');
     p.show(entry('crit-sentinel'));
-    expect(qa('.mn-sec').map((h) => h.textContent)).toEqual(['Description', 'In real life']);
+    expect(qa('.mn-sec').map((h) => h.textContent)).toEqual(['Description', 'In real life', 'Bugs']);
   });
 
   it('has its old name under the new one, its term in the corner, and links out to the real thing and to what it takes after', () => {
@@ -112,7 +112,7 @@ describe('a found page', () => {
       const t = page();
       log('crit-sentinel', 'firmware');
       t.p.show(e);
-      return { ...t, links: t.qa('.mn-link'), goes: () => (t.go.mockClear(), t.qa('.mn-link').forEach((a) => a.click()), t.go.mock.calls.map((c) => c[0] as string)) };
+      return { ...t, links: t.qa('.mn-link:not(.mn-out)'), goes: () => (t.go.mockClear(), t.qa('.mn-link:not(.mn-out)').forEach((a) => a.click()), t.go.mock.calls.map((c) => c[0] as string)) };
     };
 
     it('names what is found, first and in the order written', () => {
@@ -167,8 +167,8 @@ describe('its figures', () => {
     expect(keys()).toEqual([castKeyOf(entry('crit-sentinel').sightings[0]!)]);
     figures()[1]!.focus();
     figures()[1]!.click();
-    expect(plate.show).toHaveBeenLastCalledWith('r1-sentinel', 'Sentinel Drone');
-    expect(q('.mn-caption')!.textContent).toBe(`Sentinel Drone as observed in ${layerName('ring-1')}.`);
+    expect(plate.show).toHaveBeenLastCalledWith('r1-sentinel', 'Metrodrone');
+    expect(q('.mn-caption')!.textContent).toBe(`Metrodrone as observed in ${layerName('ring-1')}.`);
     expect(figures().map((f) => f.getAttribute('aria-pressed'))).toEqual(['false', 'true']);
     expect(document.activeElement).toBe(figures()[1]);
     // It is remembered.

@@ -1,11 +1,14 @@
-# The backstep
+# Backstacker
 
 id: backstep-tower-drivers · tag: BACKSTEP · kind: critter · rarity: uncommon · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Takes its stack of blocks down from the top when one of them slips.
+also: backstep · term: unwinding
 
-> When a step of device setup fails, a driver releases what it already claimed, in reverse order.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Takes its tower of blocks down from the top when one of them slips.
+
+> When a step of setting up a device fails, the driver undoes the earlier steps in reverse order.
+[Managed resources, Linux kernel](https://docs.kernel.org/driver-api/driver-model/devres.html)
 
 ## Sightings
 - drivers · cast:backstep-tower-drivers

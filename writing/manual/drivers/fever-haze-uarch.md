@@ -1,11 +1,14 @@
-# Fever
+# Flameslower
 
 id: fever-haze-uarch · tag: FEVER · kind: critter · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Settles on a machine as a flame, and the wheel underneath slows to a crawl.
+also: Fever · term: throttling
 
-> A processor that gets too hot lowers its own speed until it cools, which is called thermal throttling.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Settles on a machine as a small fire, and the wheel underneath drops to a crawl.
+
+> A processor that gets too hot lowers its own speed until it cools.
+[Thermal design power, Wikipedia](https://en.wikipedia.org/wiki/Thermal_design_power)
 
 ## Sightings
 - drivers · cast:fever-haze-uarch

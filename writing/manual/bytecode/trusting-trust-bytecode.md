@@ -1,11 +1,14 @@
-# The self-trusting doll
+# Matryoshh
 
 id: trusting-trust-bytecode · tag: TRUSTING-TRUST · kind: critter · rarity: legendary · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-A nesting doll that builds a clean copy of herself and finds the little red door back inside it.
+also: self-trusting doll · term: trusting trust
 
-> Ken Thompson's Reflections on Trusting Trust, printed in 1984, describes a compiler backdoor that leaves no trace in any source code.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+A nesting doll builds a clean copy of herself and finds the little red door back inside it.
+
+> In 1984 Ken Thompson described a compiler that hides a back door in every new copy of itself.
+[Reflections on Trusting Trust, Wikipedia](https://en.wikipedia.org/wiki/Reflections_on_Trusting_Trust)
 
 ## Sightings
 - bytecode · cast:trusting-trust-bytecode

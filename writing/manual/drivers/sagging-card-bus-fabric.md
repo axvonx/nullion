@@ -1,11 +1,14 @@
-# The sagging card
+# Sagamemnon
 
 id: sagging-card-bus-fabric · tag: SAGGING-CARD · kind: critter · rarity: common · status: preliminary
+
+also: sagging card · term: GPU sag
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
 Droops under its own three fans and rests its weight on a little yellow post.
 
-> Large graphics cards can sag in their slots, which is why owners and vendors add support brackets.
+> Some graphics cards have grown so heavy that they sag, and many makers now include a support.
+[Graphics card, Wikipedia](https://en.wikipedia.org/wiki/Graphics_card#GPU_sag)
 
 ## Sightings
 - drivers · cast:sagging-card-bus-fabric

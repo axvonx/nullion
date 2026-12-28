@@ -1,11 +1,12 @@
-# The Audio Driver
+# Audio Driver
 
 id: audio-driver-drivers · tag: AUDIODRV · kind: critter · rarity: epic · status: preliminary
 
 <!-- preliminary: Claude wrote these words (2026-12-26); rewrite them, then set status: approved -->
-Plays to an empty room, eyes half shut, and only worries about the strip of light along its stage: when that runs dry, so does the music.
+Plays to an empty room, eyes half shut, and only worries about the strip of light along its stage.
 
-> An audio driver keeps a small buffer of sound filled for the sound card, and when it is late the card runs out and the sound stutters: a buffer underrun.
+> Sound is fed to the card through a small buffer, and if that runs dry the music stutters: a buffer underrun.
+[Buffer underrun, Wikipedia](https://en.wikipedia.org/wiki/Buffer_underrun)
 
 ## Sightings
 - drivers · cast:audio-driver-drivers
