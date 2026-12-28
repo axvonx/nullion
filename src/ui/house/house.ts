@@ -171,6 +171,10 @@ export class House {
     host.world.after(this.big);
     root.append(this.rooms);
     this.hang.hidden = this.big.hidden = this.rooms.hidden = true;
+    // the panel fills up, turns its pages and gets company: the house goes with it
+    const moved = new ResizeObserver(() => this.makeRoomForIt());
+    moved.observe(slots);
+    moved.observe(slots.parentElement!);
     this.wireKey();
     this.wireBig();
     this.wireKeys();
@@ -230,13 +234,19 @@ export class House {
     this.makeRoomForIt();
   }
 
-  /** The end card starts below the hanging house. */
+  /** The house hangs under the round panel, as near the middle of the screen as the panel reaches, and the end card starts below it. */
   private makeRoomForIt() {
     const run = this.run;
     if (!run) return;
     const h = run.face === 'day' ? littleHeight(run.rooms.length) : SHUT_HEIGHT;
     const bar = this.slots.closest<HTMLElement>('.bar')!;
-    const chip = this.slots.getBoundingClientRect().bottom - bar.getBoundingClientRect().top; // the bar may be on its way in (Endless's last screen)
+    const b = bar.getBoundingClientRect(); // it may be on its way in (Endless's last screen)
+    const panel = this.slots.getBoundingClientRect();
+    const chip = panel.bottom - b.top;
+    const reach = Math.max(0, panel.width / 2 - 44 * (b.width / Math.max(1, toCss(b.width)))); // half the eaves stay under it
+    const middle = panel.left + panel.width / 2;
+    this.hang.style.left = `${Math.round(toCss(Math.min(middle + reach, Math.max(middle - reach, window.innerWidth / 2)) - b.left))}px`;
+    this.hang.style.top = `${Math.round(toCss(chip))}px`;
     const under = run.face === 'day' ? 4 : window.matchMedia('(max-width: 480px)').matches ? 28 : 22;
     this.root.style.setProperty('--card-top', `${bar.offsetTop + Math.round(toCss(chip)) + 6 + h * 2 + under}px`);
   }

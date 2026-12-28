@@ -1,4 +1,6 @@
 import { clamp } from '../core/math';
+import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
+
 /**
  * Layout of the tier reveal, as pure maths (CSS pixels, no DOM), so it can be unit-tested
  * for overlaps at any viewport. The HUD applies exactly these numbers.
@@ -120,6 +122,71 @@ export function revealLayout(vw: number, vh: number, mark: Box, t: RevealText, r
   }
   const body = { top: bodyTop, bottom: bodyTop + bodyHeight() };
   return { name, mark, body, console: consoleBox, namePx, answerPx, linePx };
+}
+
+/** The line's rows: how far apart they like to be, and the closest at which their names can still be read. */
+const LINE_GAP = 26;
+const LINE_GAP_MIN = 18;
+/** The closest two beads may come where there is no room for names (a phone on its side). */
+const BEAD_GAP_MIN = 9;
+/** Below the last bead the rope hangs loose: this much of it (less, down to LINE_TAIL_MIN, before names go), and then the tier's name after a gap. */
+export const LINE_TAIL = 44;
+export const LINE_TAIL_MIN = 20;
+const LINE_NAME_GAP = 10;
+/** The shortest rope worth hanging. */
+const ROPE_MIN = 30;
+/** Rarer tiers keep within this of each other, however much room there is below. */
+const REST_GAP = 28;
+
+export interface LineRow {
+  tier: TierId;
+  y: number;
+}
+
+export interface LineLayout {
+  /** The rope, from the round scores to its loose end above the tier's name. Undefined: no room for one. */
+  rope: Box | undefined;
+  /** From here down the rope is loose: nothing is tied to it. */
+  looseFrom: number;
+  /** The rarities the answer beat, commonest first, each a bead on the rope. */
+  beaten: LineRow[];
+  /** Whether those beads have room for their names. */
+  named: boolean;
+  /** The rarer ones left, under the details; empty where they don't fit. */
+  rarer: LineRow[];
+}
+
+/**
+ * The line that hangs from the day's scores through the rarities an answer beat, down to its own name (CSS px). A
+ * bead sits as deep as its tier's frames are of the answer's, but never closer to the next than its name needs.
+ * `top` is where the rope starts, `nameTop` the top of the tier's name, `bodyBottom` the end of the details and
+ * `floor` the console's top. `rowsTop` is where the first name may stand, when something lies beside the rope's top.
+ */
+export function lineLayout(tier: TierId, top: number, nameTop: number, bodyBottom: number, floor: number, rowsTop = top): LineLayout {
+  const at = TIER_IDS.indexOf(tier);
+  const end = nameTop - LINE_NAME_GAP;
+  const first = rowsTop + 14;
+  const lastBead = end - clamp(end - first - (at - 1) * LINE_GAP_MIN, LINE_TAIL_MIN, LINE_TAIL);
+  const room = lastBead - first;
+
+  const below = TIER_IDS.slice(at + 1);
+  const restTop = bodyBottom + 10;
+  const restGap = below.length ? Math.min(REST_GAP, (floor - 12 - restTop) / below.length) : 0;
+  const rarer = restGap >= LINE_GAP_MIN ? below.map((t, k) => ({ tier: t, y: Math.round(restTop + restGap * (k + 1)) })) : [];
+
+  if (end - top < ROPE_MIN) return { rope: undefined, looseFrom: top, beaten: [], named: false, rarer };
+  const rope = { top, bottom: end };
+  if (at === 0) return { rope, looseFrom: top, beaten: [], named: false, rarer };
+
+  const gapFor = (g: number) => (at > 1 ? Math.min(g, room / (at - 1)) : g);
+  const gap = gapFor(LINE_GAP);
+  if (room < 0 || gap < BEAD_GAP_MIN) return { rope, looseFrom: top, beaten: [], named: false, rarer };
+  const perFrame = (end - top) / TIERS[tier].frames;
+  const ys: number[] = [];
+  for (let i = 0; i < at; i++) ys.push(Math.max(top + TIERS[TIER_IDS[i]!].frames * perFrame, i === 0 ? first : ys[i - 1]! + gap));
+  for (let i = at - 1, max = lastBead; i >= 0; i--, max -= gap) ys[i] = Math.min(ys[i]!, max);
+  const beaten = ys.map((y, i) => ({ tier: TIER_IDS[i]!, y: Math.round(y) }));
+  return { rope, looseFrom: beaten.at(-1)!.y, beaten, named: gap >= LINE_GAP_MIN, rarer };
 }
 
 export const overlaps = (a: Box, b: Box) => a.top < b.bottom && b.top < a.bottom;

@@ -21,6 +21,12 @@ Built into the game at your green light: `docs/house.md`, recordings on `.lavish
 - **The three labels for screen readers** are drafts: `writing/house.md`.
 - **Quick jump** (`pins/quick-jump.md`) is still to be built; Claude's pick is that it uses this house.
 
+## The new dive screen (online since 0.46.0-alpha)
+
+Your third round of `.lavish/dive-ui/index.html`, in the game itself: keys on one plate, the live stack with its pictures, and the rope. Yours to decide:
+
+- **On your own phone:** checked at phone sizes on a computer only.
+
 ## Endless's last screen (online since 0.41.0-alpha)
 
 The tilted disc with "Goodbye, world!", as you picked it. Yours to decide:

@@ -10,7 +10,7 @@ import { SEARCH_ENGINES, SEARCH_ENGINE_IDS, engineOf } from '../search';
 import { pixelIcon } from './pixel-icon';
 
 /**
- * Player settings (docs/ui-style.md §5–§6): a stacked `⚙` icon key in the top-right header that opens a unified
+ * Player settings (docs/ui-style.md §5–§6): a stacked `⚙` icon key on the header's plate of keys that opens a unified
  * Windowed Modal containing status-displaying popped-frame switches, a 4-bar hardware volume meter, and the
  * device's Missed Guesses utility row.
  */
@@ -273,11 +273,11 @@ function buildSearchRow(): HTMLElement {
   return row;
 }
 
-/** Mount the top-right Settings `⚙` icon key and its unified Windowed Modal; `open` opens it from elsewhere (the menu). */
+/** Mount the Settings `⚙` icon key and its unified Windowed Modal; `open` opens it from elsewhere (the menu). */
 export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement): { open(): void } {
   const btn = document.createElement('button');
   btn.type = 'button';
-  btn.className = 'ui-key ui-key--icon prefs-btn float';
+  btn.className = 'ui-key ui-key--icon prefs-btn';
   btn.setAttribute('aria-label', 'Settings');
   btn.setAttribute('aria-haspopup', 'dialog');
   btn.setAttribute('aria-expanded', 'false');

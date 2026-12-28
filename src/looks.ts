@@ -60,8 +60,8 @@ export const LOOK_SLOTS = {
   },
   rarity: {
     label: 'Reveal rarity indicator',
-    options: { stack: 'Tier gauge under the RHS stack', pips: '7 pips under the name (old)', gauge: 'Depth gauge on the left (draft)' },
-    default: 'stack',
+    options: { line: 'Line hung from the scores', pips: '7 pips under the name (old)', gauge: 'Depth gauge on the left (draft)' },
+    default: 'line',
   },
   answerSheet: {
     label: 'End card answer sheet',

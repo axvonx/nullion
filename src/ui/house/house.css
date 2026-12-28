@@ -1,5 +1,5 @@
 /* The house (docs/house.md): the little one hangs from the round panel, behind it; the big one is a sheet over the world, under all else. */
-.house-hang { position: absolute; top: 100%; left: 50%; width: 250px; margin: 2px 0 0 -125px; z-index: -1; pointer-events: none; }
+.house-hang { position: absolute; width: 250px; margin: 2px 0 0 -125px; z-index: -1; pointer-events: none; }
 .house-hang[hidden], .house-big[hidden], .house-rooms[hidden] { display: none; }
 .house-hang canvas { display: block; width: 100%; image-rendering: pixelated; }
 .house-key { position: absolute; left: 50%; padding: 0; border: 0; background: transparent; cursor: pointer; pointer-events: auto; touch-action: none; }

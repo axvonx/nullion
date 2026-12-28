@@ -12,6 +12,8 @@ was designed, round by round, with its references: `design/way-back/README.md`.
 - **At the bottom of Endless** the lowest room is the last screen (`docs/modes.md`), "Goodbye, world!": the house zooms out of it, its
   picture goes on in its room (`HouseHost.view`), and going back in shows it again, at its words. Any other room is the world
   (`SingularityFinale.aside`).
+- **Where it hangs:** under the round panel, as near the middle of the screen as the panel reaches, and it goes along when the panel
+  grows or moves (`makeRoomForIt`; on phones Endless's panel is a row of its own).
 - **The daily's little house** ('day') has a window for each room, lit where you are.
   **Endless's** ('run', "One window") shows the room you are in and `18/33`; pointed at, or tapped once, it grows into a small house whose
   floors scroll, and pressing a room there shows that room in the big one.
