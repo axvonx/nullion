@@ -112,7 +112,7 @@ id: ide · domain: languages-tools · status: approved
 - Codeanywhere (auto)
 - DataSpell | JetBrains DataSpell (auto)
 - DevEco Studio | DevEco (auto)
-- Eclipse Che | Che (auto)
+- Eclipse Che (auto)
 - Eclipse Theia | Theia (auto)
 - Firebase Studio | Project IDX (auto)
 - FlashDevelop (auto)

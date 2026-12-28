@@ -67,16 +67,13 @@ id: compiler · domain: languages-tools · status: approved
 - GnuCOBOL | OpenCOBOL | cobc (auto)
 - Jython | JPython (auto)
 - SBCL | Steel Bank Common Lisp (auto)
-  note: A native-code Common Lisp forked from CMUCL; Steel and Bank nod to Carnegie and Mellon.
 - CHICKEN | CHICKEN Scheme | Chicken (Scheme implementation) (auto)
-  note: A Scheme compiler that emits C and collects garbage by never returning, Cheney on the MTA.
 - FASM | Flat Assembler (auto)
-  note: Tomasz Grysztar's self-hosting x86 assembler, written in its own assembly language.
 - IL2CPP | Unity IL2CPP (auto)
 - Oxygene | RemObjects Oxygene (auto)
 - QuickBASIC | Microsoft QuickBASIC | Microsoft BASIC Professional Development System | Microsoft BASIC PDS | Quick BASIC programming language (auto)
 - CLISP | GNU CLISP (auto)
-- Poly/ML | Poly (auto)
+- Poly/ML (auto)
 - Small-C | Small-C programming language (auto)
 - THINK C | Symantec THINK C | LightSpeed C (auto)
 - CodeWarrior | Metrowerks CodeWarrior (auto)
@@ -151,7 +148,6 @@ id: compiler · domain: languages-tools · status: approved
 - Jikes | IBM Jikes (auto)
 - CompCert (auto)
 - GHC | Glasgow Haskell Compiler | The Glorious Glasgow Haskell Compilation System | Glorious Glasgow Haskell Compilation System | GHC Haskell | Glasgow Haskel Compiler | Glorious Haskell Compiler | GHC (WebAssembly backend) | GHC WASM (auto)
-  note: The de facto Haskell compiler, written mostly in Haskell itself.
 - PeachPie | PeachPie Compiler (auto)
 - LDC | LLVM D compiler (auto)
 - MTASC | Motion-Twin ActionScript Compiler (auto)

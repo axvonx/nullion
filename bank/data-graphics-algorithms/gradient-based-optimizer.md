@@ -85,7 +85,6 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Sharpness-Aware Minimization | SAM (auto)
 - SM3 | optax.sm3 (auto)
 - Lion | Evolved Sign Momentum (auto)
-  note: Google's EvoLved Sign Momentum optimizer — everyone's favorite recent drop-in after AdamW.
 - Signum | optax.signum (auto)
 - Lookahead (auto)
 - Apollo | Adaptive parameter-wise diagonal quasi-Newton (auto)

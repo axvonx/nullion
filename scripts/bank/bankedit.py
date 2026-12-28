@@ -421,6 +421,8 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
         notes = [x for x in e.notes if not NOTE.match(x)] if demoted else e.notes
         if e.name in noted and s2 == s and len(e2.notes) == len(e.notes) + 1 and NOTE.match(e2.notes[0]):
             notes = [e2.notes[0], *e.notes]  # the one note it was asked to gain, directly under it
+        if s not in OWNER and s2 not in OWNER and not any(NOTE.match(x) for x in e2.notes):
+            notes = [x for x in e.notes if not NOTE.match(x)]  # a stray note may go: no player ever saw it (2026-12-28)
         if e.name in quipped:  # its note is the owner's new quip; its other comment lines stay
             notes = [x for x in e2.notes if NOTE.match(x)] + [x for x in e.notes if not NOTE.match(x)]
         if demoted and e2.notes != notes and e2.notes == e.notes:
@@ -436,11 +438,9 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
         for s in OWNER:
             if [recased.get(e.name, e.name) for e in b.sections.get(s, [])] != [e.name for e in a.sections.get(s, [])]:
                 raise BankEditError(f"{path.name}: the owner's {s} picks changed (an owner-asked edit passes owner=True)")
-    # Only a pick shows its note in the game, so a note outside the picks is dead text: none may be added. Notes
-    # already outside the picks before this rule (2026-12-07) stay until the owner rules on them (REVIEW.md).
-    # Matched by the note's own text, so a rename or a re-tier carries an old one along.
-    had = {x for s, e in b.tiered() if s not in OWNER for x in e.notes if NOTE.match(x)}
-    stray = sorted(e.name for s, e in a.tiered() if s not in OWNER and any(NOTE.match(x) and x not in had for x in e.notes))
+    # Only a pick shows its note in the game, so a note outside the picks is dead text: none may exist (the last 72 were
+    # dropped 2026-12-28, on the owner's yes; src/data/bank-format.ts throws on one too).
+    stray = sorted(e.name for s, e in a.tiered() if s not in OWNER and any(NOTE.match(x) for x in e.notes))
     if stray:
         raise BankEditError(f"{path.name}: a note outside Bit Flip and Works on my machine is never shown: {stray}")
     for s in OWNER:

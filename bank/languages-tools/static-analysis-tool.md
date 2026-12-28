@@ -621,7 +621,7 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - LDRA Testbed (auto)
 - lockfile-lint (auto)
 - markdownlint (auto)
-- Retire.js | Retire (auto)
+- Retire.js (auto)
 - Code Dx (auto)
 - PHP Mess Detector (auto)
 - Resource Standard Metrics | RSM (auto)

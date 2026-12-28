@@ -67,7 +67,6 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - Schönhage-Strassen transform | Schonhage-Strassen FFT (auto)
 - cyclotomic fast Fourier transform | cyclotomic FFT (auto)
 - irrational base discrete weighted transform | IBDWT (auto)
-  note: Crandall and Fagin's 1994 IBDWT does multiplication modulo a Mersenne number without zero-padding, and it is the FFT at the heart of GIMPS's Prime95, which has found every record Mersenne prime since 1996.
 - Bruun's algorithm | Bruun FFT (auto)
 - Hexagonal fast Fourier transform | Hexagonal FFT (auto)
 - AAFFT (auto)

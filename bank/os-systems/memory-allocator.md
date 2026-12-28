@@ -25,7 +25,6 @@ id: memory-allocator · domain: os-systems · status: approved
 - SLUB allocator | SLUB (auto)
 - bitmap allocator (auto)
 - jemalloc (auto)
-  note: Jason Evans's arena allocator (Firefox, FreeBSD, Redis) — everyone's go-to beyond malloc.
 - Buddy system | Binary buddy system | binary buddy (auto)
 - good-fit (auto)
 - mozjemalloc (auto)
@@ -70,7 +69,6 @@ id: memory-allocator · domain: os-systems · status: approved
 - pymalloc | obmalloc (auto)
 - DieHarder (auto)
 - Scudo | Scudo Hardened Allocator (auto)
-  note: Google's hardened user-mode allocator built to mitigate heap exploitation in Android and Fuchsia.
 - Memory Pool System | MPS (auto)
 - Kingsley allocator (auto)
 - UMA (auto)

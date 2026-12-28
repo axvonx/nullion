@@ -3,9 +3,11 @@
 
   python3 -I scripts/bank/chips.py draft [--sheet <path>] [--only <id,id>] [--jobs N]
       Sonnet drafts chips for every approved category from its prompt, subtitle and Accepts line, in batches, and
-      writes the review sheet (default REVIEW-chips.md at the repo root; sheets are tracked, docs/review-sheets.md).
+      writes the review sheet (default REVIEW-chips.md at the repo root; docs/review-sheets.md). The first round's sheet is
+      design/chips/review-2026-12-14.md; --only drafts categories that have none yet.
   python3 -I scripts/bank/chips.py ship [--sheet <path>] [--dry-run]
-      The ticked items -> bank/chips.json (rewritten from the sheet each run, so unticking removes a category's chips).
+      The ticked items -> bank/chips.json, which is the source of truth (2026-12-28): a ticked item adds or replaces its
+      category's chips and every other category keeps its own. To remove chips, edit bank/chips.json.
 
 Sheet item:
   - [x] **<n>. <prompt>** · `<id>` · <when it is next played>
@@ -303,6 +305,11 @@ def ship_items(items: list[dict], banks: dict) -> tuple[dict, list[str]]:
     return out, skipped
 
 
+def merged(live: dict, shipped: dict) -> dict:
+    """The live chips with the sheet's ticked ones added or replaced: a sheet covers some categories, never all."""
+    return dict(sorted({**live, **shipped}.items()))
+
+
 def ship(args) -> None:
     sheet = pathlib.Path(args.sheet)
     items = parse_sheet(sheet.read_text())
@@ -313,7 +320,8 @@ def ship(args) -> None:
     for s in skipped:
         print(f"  not shipped: {s}")
     if not args.dry_run:
-        (ROOT / "bank" / "chips.json").write_text(json.dumps(dict(sorted(out.items())), indent=1, ensure_ascii=False) + "\n")
+        path = ROOT / "bank" / "chips.json"
+        path.write_text(json.dumps(merged(json.loads(path.read_text()), out), indent=1, ensure_ascii=False) + "\n")
         print("wrote bank/chips.json")
 
 

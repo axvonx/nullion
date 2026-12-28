@@ -22,7 +22,6 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - FLAC | Free Lossless Audio Codec (auto)
 - dictionary coder (auto)
 - LZW | Lempel-Ziv-Welch | x-compress | Ziv-Lempel-Welch | Lempel-Ziv-Welch data compression | LZW compression (auto)
-  note: The GIF/TIFF dictionary coder everyone remembers from the Unisys patent drama.
 
 ## Memory leak
 - byte-pair encoding | BPE | digram coding | Byte pair compression (auto)
@@ -124,7 +123,6 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - Levenshtein coding | Levenshtein | Levenstein coding (auto)
 - Re-Pair | Grammar Re-Pair | recursive pairing (auto)
 - Tunstall coding (auto)
-  note: Variable-to-fixed-length prefix-free coding — the dual of Huffman coding.
 - MPEG-4 SLS | SLS | Scalable Lossless Coding (SLS) | Scalable Lossless Coding (auto)
 - BriefLZ | brieflz 1.3.0 (auto)
 - Crush | crush 1.0 (auto)

@@ -73,7 +73,6 @@ id: http-status-code · domain: os-systems · status: approved
 - 508 Loop Detected | 508 | Loop Detected (auto)
 - 510 Not Extended | 510 | Not Extended (auto)
 - 226 IM Used | 226 | IM Used (auto)
-  note: RFC 3229 delta-encoding response indicating the server applied instance manipulations.
 - 306 | 15.4.7 306 (auto)
 - 104 Upload Resumption Supported (auto)
 

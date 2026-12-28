@@ -25,7 +25,6 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - IFC | Industry Foundation Classes (auto)
 - X3D | Extensible 3D | Extensible 3D Graphics | X3DB (auto)
 - VRML | Virtual Reality Modeling Language | WRL | VRML97 | Virtual Reality Markup Language | Virtual Reality Modelling Language (auto)
-  note: The 1990s web-VR text format everyone reaches for when trying to sound retro.
 - Inventor Assembly (IAM) | IAM (auto)
 - Inventor Presentation (IPN) | IPN (auto)
 - VUE (auto)

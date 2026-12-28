@@ -1,5 +1,7 @@
 # Short forms that are dictionary words: keep or drop (2026-12-14)
 
+**Applied 2026-12-28:** items 1 to 9 dropped, the other 44 kept.
+
 The short-forms pass (2026-12-09) added 53 one-word aliases that are also English dictionary words, all to `(auto)` lines. The Sonnet guard passed each one. A dictionary word as an alias means a player who types the plain word scores that answer: "Tutor" scores the Tomy Tutor.
 
 From now on the pass drops a Title Case dictionary word that ends a product name (owner, 2026-12-14). That rule would have caught 21 of these. Claude's own read differs: most of those are the name people really use (Impala, Geode, Seam), and only the 9 below read as the plain word. Claude's reads are guessed from memory, not checked against sources.

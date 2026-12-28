@@ -13,7 +13,6 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 - B | Bit Manipulation | Bitmanip | B extension (auto)
 - G | General-Purpose | IMAFD (auto)
 - V extension | V | Vector | RVV | Vector Extension (auto)
-  note: The Vector extension — the headline RISC-V letter almost everyone names first.
 - I (auto)
 - N (auto)
 

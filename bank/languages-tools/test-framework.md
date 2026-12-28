@@ -260,7 +260,7 @@ id: test-framework · domain: languages-tools · status: approved
 - TSQLUnit (auto)
 - TUT (auto)
 - TickSpec (auto)
-- Twisted Trial | Trial (auto)
+- Twisted Trial (auto)
 - Unit.js (auto)
 - VBLiteUnit (auto)
 - VI Tester (auto)

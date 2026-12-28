@@ -62,8 +62,8 @@ subtitle: A named protocol for agreeing on a value, including blockchain ones li
 What each part does:
 
 - **`subtitle:`** the one player-facing line lives on the card, so the card and subtitle are always written and
-  checked together. The game reads `bank/subtitles.json`, shipped from `REVIEW-subtitles.md`
-  (`ship-subtitles.py`), and shows it only when the category has no chips (`bank/chips.json`), so a card's line is a
+  checked together. The game reads `bank/subtitles.json`, the source of truth since 2026-12-28
+  (`ship-subtitles.py` adds a sheet's ticked ones), and shows it only when the category has no chips (`bank/chips.json`), so a card's line is a
   second copy until it takes over. The bank file's `>` line is checked against the card's clauses, so it can't drift (it has for
   proof-system).
 - **Clauses** replace the prose paragraph + In + Out. Each is **N** (necessary: every member meets it) or **S**
@@ -84,7 +84,7 @@ Not proposed: OWL, ShEx or any logic encoding. The judges are LLMs reading text 
 ## The align stage (`scripts/bank/align.py`)
 
 Built 2026-12-08 for Phase 0: `python3 -I scripts/bank/align.py <id>... | --all [--also probes.json]`, writing
-`design/align/<date>/` (one JSON per category, `README.md` ranked). It takes the subtitle from `REVIEW-subtitles.md`. Phase 0 read the probes from prompt-only readers, playtest misses, and the obvious names inbox-triage rejected; `align.py` itself only classifies: it edits nothing in
+`design/align/<date>/` (one JSON per category, `README.md` ranked). It takes the subtitle from `bank/subtitles.json` (or a draft sheet, `--subtitles`). Phase 0 read the probes from prompt-only readers, playtest misses, and the obvious names inbox-triage rejected; `align.py` itself only classifies: it edits nothing in
 `bank/` and writes no Rulings. The routes in step 4 are applied by the scripts named in the status above. Measured on the six spike categories: 31 calls, 83k input and 41k output tokens, 44 s.
 
 Run per category, before approval and after any card or subtitle change.
@@ -144,7 +144,7 @@ would pass the gate from the start.
 
 Scratchpad: `/private/tmp/claude-501/s/380635049907/scratchpad/align/` (`readers.py`, `judges.py`, `judged.json`).
 The categories were consensus-protocol, cryptographic-hardness-assumption, debugger, lossless-compression-algorithm,
-software-metric and web-attack. The subtitles came from the `REVIEW-subtitles.md` drafts.
+software-metric and web-attack. The subtitles came from the subtitle drafts (`design/subtitles/review-2026-12-07.md`).
 
 Readers: Haiku and Gemini (agy, `gemini-4-hydrogen-low`). They produced 241 names; the matcher turned away 101.
 

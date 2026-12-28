@@ -45,7 +45,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - decision tree (auto)
 - record | Passive data structure | compound data type | compound data (auto)
 - bloom filter (auto)
-  note: The probabilistic set everyone reaches for to sound clever — which is why everyone says it.
 - bit field | Flag word (auto)
 - circular linked list | circular list (auto)
 - Complete binary tree (auto)
@@ -138,7 +137,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - d-ary heap | k-ary heap
 - hash array mapped trie | hamt
 - XArray
-  note: The Linux kernel's resizable-array replacement for the radix tree.
 - quotient filter
 - zipper | Zipper (data structure)
 - finger tree
@@ -206,7 +204,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - RRB vector | relaxed radix balanced tree | rrb tree
 - van Emde Boas tree | veb tree
 - maple tree
-  note: Linux 6.1's RCU-safe B-tree for VMAs.
 - IDR
 - kfifo
 - hlist | hash list

@@ -82,9 +82,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - TA | DNSSEC Trust Authorities (auto)
 - NBSTAT (auto)
 - HINFO | host info | host information (auto)
-  note: Names a host's CPU and OS; nearly unused until RFC 8482 recycled it for minimal ANY answers.
 - NAPTR | naming authority pointer | NAPTR record | Name Authority Pointer (auto)
-  note: Rewrites names with regular expressions; ENUM uses it to turn phone numbers into SIP addresses.
 - MF | Mail Forwarder (auto)
 - MINFO | mailbox information (auto)
 - MB (auto)
@@ -104,7 +102,6 @@ id: dns-record-type · domain: os-systems · status: approved
 - DLV | DNSSEC lookaside validation (auto)
 - EID | Endpoint Identifier (auto)
 - X25 (auto)
-  note: RFC 1183's record mapping a name to an X.25 packet-switched network address.
 - DELEG (auto)
 - CLA (auto)
 

@@ -27,7 +27,6 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - JSON-LD | JSON for Linked Data | JavaScript Object Notation for Linked Data (auto)
 - delimiter-separated values | DSV | Delimited text file | Delimited file (auto)
 - Protocol Buffers | protobuf | protocol buffer | Google Protocol Buffers | Protobuffers | Protocol Buffers text format | Protobuf Text Format (auto)
-  note: Google's schema-compiled binary format, the pick that says you've shipped gRPC.
 - HDF5 | Hierarchical Data Format 5 (auto)
 - MIME | Multipurpose Internet Mail Extensions (auto)
 - JSON Web Token | RFC 7519 | JWT (auto)
@@ -100,7 +99,6 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - Simple Binary Encoding | SBE | application/sbe (auto)
 - JSONC | JSON with Comments (auto)
 - Ion | Amazon Ion (auto)
-  note: Amazon's typed superset of JSON, with interchangeable text and binary forms.
 - Bencode | BitTorrent bencode (auto)
 - MARC | application/marc | Machine-Readable Cataloging (auto)
 - N-Quads | application/n-quads (auto)

@@ -180,7 +180,7 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - CryptoGraf (auto)
 - Direct End to End Secure Chat Protocol (auto)
 - Exclu (auto)
-- Facebook Slingshot | Slingshot (auto)
+- Facebook Slingshot (auto)
 - Gizmo5 | Gizmo Project | SIPphone (auto)
 - Grove.io (auto)
 - Jimm (auto)

@@ -142,7 +142,6 @@ id: lock · domain: os-systems · status: approved
 - multiple granularity locking | MGL (auto)
 - room synchronization | room sync (auto)
 - fissile lock (auto)
-  note: Dice & Kogan, 2020: a TAS fast path that fissions into an MCS-like slow path.
 - Robust Mutex | Setting the Mutex's Robust Attribute (auto)
 - Suzuki–Kasami algorithm (auto)
 - AHMCS lock (auto)

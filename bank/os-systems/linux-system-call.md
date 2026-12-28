@@ -515,7 +515,6 @@ id: linux-system-call · domain: os-systems · status: approved
 - syslog | klogctl (auto)
 - breakpoint (auto)
 - subpage_prot (auto)
-  note: PowerPC-specific syscall that sets per-4KiB page permissions inside a 64KiB base page.
 - set_tls (auto)
 - bfin_spinlock (auto)
 - dma_memcpy (auto)

@@ -75,7 +75,6 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Indirector (auto)
 - Spectre-BHI (auto)
 - L1 Terminal Fault | L1TF | Foreshadow | Foreshadow-NG (OS) | Foreshadow-OS | Foreshadow-NG (VMM) | Foreshadow-VMM | L1 Terminal Fault (CVE-2018-3620) | CVE-2018-3620 | L1 Terminal Fault VMM (CVE-2018-3646) | CVE-2018-3646 | Foreshadow-NG (auto)
-  note: Foreshadow — the first speculative-execution leak people name after Spectre and Meltdown.
 - Transient Scheduler Attacks | TSA (auto)
 - Meltdown-GP (auto)
 - TikTag (auto)
@@ -84,7 +83,6 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - PACMAN (auto)
 - Special Register Buffer Data Sampling | SRBDS | CrossTalk (auto)
 - Collide+Power (auto)
-  note: Leaks secrets across cores by measuring power-draw differences when cache lines collide.
 - SpectreRSB (CVE-2018-15572) | CVE-2018-15572 (auto)
 - LazyFP (CVE-2018-3665) | CVE-2018-3665 (auto)
 - Bounds Check Bypass Store (CVE-2018-3693) | CVE-2018-3693 (auto)

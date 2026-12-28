@@ -5,7 +5,6 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 ## Off-by-one
 - CRC32 | crc32c | crc | crc32_hw | Cyclic redundancy check | cyclical redundancy check | Cyclic redundancy code | Cyclical redundancy checking | CRC check (auto)
 - MurmurHash | MurmurHash1 | MurmurHash2 | MurmurHash3 | PMurHash | Murmur | Murmur3 | Murmur2 | MurmurHash2_160 | PMurHash32 | MurmurHash64A | MurmurHash64B (auto)
-  note: Austin Appleby's fast hash — the first non-crypto name almost every engineer thinks of.
 
 ## Works on my machine
 - hashtag

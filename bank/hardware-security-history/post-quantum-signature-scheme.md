@@ -9,7 +9,6 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 ## Null pointer exception
 - Lamport signature | Lamport OTS | Lamport one-time signature | Lamport signature scheme (auto)
 - Falcon | FN-DSA | Falcon (signature scheme) | FALCON-512 | Fast-Fourier Lattice-based Compact Signatures over NTRU (auto)
-  note: Fast-Fourier Lattice-based Compact Signatures — the NTRU pick everyone reaches for after Dilithium.
 - Lamport (auto)
 
 ## Memory leak

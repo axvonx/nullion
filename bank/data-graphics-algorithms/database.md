@@ -57,7 +57,6 @@ id: database · domain: data-graphics-algorithms · status: approved
 - OrientDB (auto)
 - Valkey (auto)
 - DuckDB (auto)
-  note: An in-process analytical SQL database, often called SQLite for analytics.
 - Supabase (auto)
 - Amazon RDS | Relational Database Service | RDS | AWS RDS (auto)
 - Dgraph (auto)
@@ -142,7 +141,6 @@ id: database · domain: data-graphics-algorithms · status: approved
 - BaseX (auto)
 - Extensible Storage Engine | ESE (auto)
 - CockroachDB | Cockroach (auto)
-  note: A distributed SQL database modelled on Google Spanner, named for being hard to kill.
 - Polyhedra (auto)
 - EDB Postgres Advanced Server | EnterpriseDB (auto)
 - Visual FoxPro | VFP (auto)
@@ -284,7 +282,6 @@ id: database · domain: data-graphics-algorithms · status: approved
 - TerminusDB (auto)
 - Xeround (auto)
 - Firebird | Firebird (database server) | FirebirdSQL (auto)
-  note: The open-source relational database forked from Borland's InterBase in 2000.
 - RisingWave (auto)
 - Cloudflare D1 | D1 (auto)
 - ArcadeDB (auto)
@@ -459,7 +456,6 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Progress OpenEdge (auto)
 - SESAM | SESAM (database) (auto)
 - Ocient (auto)
-  note: A hyperscale SQL data warehouse from the Chicago startup founded by Cleversafe's creator.
 - DM/BASIS Plus (auto)
 - Actian FastObjects (auto)
 - ActorDB (auto)

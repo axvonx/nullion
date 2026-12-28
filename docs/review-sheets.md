@@ -31,6 +31,9 @@ progress; change it when a round shows something works better.
   the next round), so a later round doesn't propose them again.
 - **Don't keep sheets in `/tmp`.** A reboot wipes it, and the owner's notes with it. Earlier sheets were
   symlinks into `/tmp/nullion-review/`; new ones are real files.
+- **Keep `REVIEW.md` short (2026-12-28).** It had grown to 35 KB because applied work stayed on it as "veto any line".
+  One or two lines per open item: the decision, the recommendation, a pointer. What was applied, and how, goes to the
+  design doc or the commit, never to the queue. A sheet leaves the root once nothing on it waits on the owner.
 - **Keep the queue current (owner, 2026-12-02).** `REVIEW.md` is updated as part of the work, never as a separate
   chore the owner has to ask for. In the same commit as any task that creates, resolves or changes an owner decision:
   add the new sheet or item (ranked into place, with what to do), drop or archive what is decided or built (finished
@@ -38,6 +41,14 @@ progress; change it when a round shows something works better.
   versions). At the end of a session, re-read `REVIEW.md` for anything the session made stale. Things to check:
   a sheet whose items are all built; counts that moved (approved categories, duplicates, links); commands or tools
   that were replaced; items blocked on the owner that the work raised (scope questions, failed gates).
+
+## Where finished sheets are
+
+Settled 2026-12-28: `design/categories/round-4-2026-12-05.md` (its sections B and C are 64 proposals never built, and its
+"Rejected before" list feeds the next round), `design/subtitles/review-2026-12-07.md`, `design/chips/review-2026-12-14.md` and
+`clash-review-2026-12-14.md`, `design/vet/2026-12-05/review.md` (the prompt vet), `design/vet/stray-notes-review-2026-12-07.md`,
+`design/aliases/short-forms-review-2026-12-14.md`. Live chips and subtitles are `bank/chips.json` and `bank/subtitles.json`;
+a ship script only adds a sheet's ticked items to them.
 
 ## The review surface
 

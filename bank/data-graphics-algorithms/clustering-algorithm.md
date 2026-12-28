@@ -22,7 +22,6 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - fuzzy c-means | FCM | Fuzzy k-means (auto)
 - OPTICS | Ordering Points To Identify the Clustering Structure | OPTICS algorithm | OPTICS with Heap | OPTICS with List (auto)
 - mean shift | Mean-shift clustering (auto)
-  note: The go-to non-parametric mode-seeker everyone names right after k-means and DBSCAN.
 - D-Stream (auto)
 
 ## Race condition

@@ -149,7 +149,6 @@ id: network-protocol · domain: os-systems · status: approved
 - SASL | Simple Authentication and Security Layer (auto)
 - LACP | LACP Link Aggregation Control Protocol | Link Aggregation Control Protocol (auto)
 - SCTP | Stream Control Transmission Protocol (auto)
-  note: A message-oriented transport with multi-streaming and multi-homing, born for telephone signalling.
 - RFCOMM | Radio Frequency Communication (auto)
 - VXLAN | VXLAN Virtual eXtensible LAN | Virtual eXtensible LAN | Virtual Extensible Local Area Network (auto)
 - DOCSIS | Data Over Cable Service Interface Specification | Data Over Cable System Interface Specification (auto)
@@ -721,7 +720,6 @@ id: network-protocol · domain: os-systems · status: approved
 - NDP | NDP Neighbor Discovery Protocol (auto)
 - NetBEUI | NetBIOS Extended User Interface (auto)
 - Chaosnet | Chaos | MIT Chaos-net (auto)
-  note: MIT's network for Lisp machines; DNS still carries its CH class.
 - SPX (auto)
 - SLIP | Serial Line IP (auto)
 - X.25 LAPB (auto)
@@ -760,7 +758,6 @@ id: network-protocol · domain: os-systems · status: approved
 - DICT | Dictionary Server Protocol (auto)
 - SDLC | Synchronous Data Link Control (auto)
 - EtherIP (auto)
-  note: RFC 3378's tunnel of whole Ethernet frames inside IP packets, as IP protocol 97.
 - RIPng | RIP next generation (auto)
 - I.430 (auto)
 - X.21 (auto)

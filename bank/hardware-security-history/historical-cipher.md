@@ -22,9 +22,7 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Rotor machine | Rotor cypher machine | Rotor cipher machine (auto)
 - Polyalphabetic cipher | Polyalphabetic substitution | Polyalphabetic substitution cipher | Polyalphabetic cypher | Multialphabetic cipher (auto)
 - Atbash | Atbash cipher | Atbash code | Atbaš | Atbash cypher | Athbash | Atbaš cipher | Atbach Cipher | Atbah (auto)
-  note: The Hebrew substitution that maps the alphabet onto itself reversed, found in the Book of Jeremiah.
 - Rail fence cipher | railfence | zigzag cipher | Redefence cipher (auto)
-  note: A transposition that writes the message in a zigzag across rows, then reads it off row by row.
 - Enigma I (auto)
 - Cipher Disk | Cipher Disk/Wheel (auto)
 
@@ -95,7 +93,6 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Myszkowski transposition cipher | Myszkowski (auto)
 - Slidex (auto)
 - ADFGVX | ADFGVX cipher (auto)
-  note: The German WWI field cipher of a Polybius square plus transposition, broken by Painvin in 1918.
 - Trithemius cipher | Trithemius (auto)
 - Route cipher | Route (auto)
 - Keyword cipher (auto)
@@ -104,7 +101,6 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Null cipher | Null | concealment cipher | Null cypher (auto)
 - Autokey cipher | autokey | autoclave cipher | Autoclave cypher | Autokey cypher (auto)
 - M-209 | Hagelin M-209 | Hagelin cipher machine | CSP-1500 | M-138 (auto)
-  note: Hagelin's pin-and-lug cipher machine, a lunchbox-sized field unit of the US Army in WWII and Korea.
 - Abwehr Enigma | Enigma G | Enigma Abwehr (auto)
 - BC-38 | Hagelin BC-38 (auto)
 - C-37 | Hagelin C-37 (auto)
