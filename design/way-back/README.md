@@ -62,3 +62,16 @@ this and i'll greenlight once all is good". Round 3 (`.lavish/way-back/index.htm
 
 For the build: drawing the house took 0.14 to 0.46 s for a day and 0.35 to 1.0 s for 22 Endless layers, on a busy Mac. Draw it in pieces or in a
 worker, before it is needed. Not tried on a real phone.
+
+## Round 4: Endless's own little house (waits for the owner's pick)
+
+Owner, 2026-12-27: "that little house on endless runs should have a variation where it expands to a slightly larger scrollable house on-hover
+and holds some summary when not hovered over (not with a compressed version of the colors, you pick something else, maybe a fraction of
+current layer over total layers, not sure)"; "make a few ideas for that endless house and i'll choose". The daily's is unchanged.
+
+- **Four faces at rest** (`way-in/endless.js`): House number (enamel plate, "of 33"), Mine cage (a lit cage in the shaft; Claude's pick), One
+  window (the room you are in, "22/33"), Lift dial (half ring and a hand, "22/33"). All speak of the layer you are on, of all 33.
+- **Open** (Claude's reading of "slightly larger"): the same house grown to about twice as wide, about five rooms showing; wheel, drag or the two arrows
+  scroll it. A room opens the big house and glides there; the roof opens it where you are. On a phone the first tap opens it.
+- A blind read (an AI agent, before the last fixes) read the number plate at once but not what it counted, and missed that the open house scrolls: hence
+  the arrows and the roll as it opens. It has not seen the fixed version.

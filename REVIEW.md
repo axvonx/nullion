@@ -17,7 +17,8 @@ queue current").
 
 You picked the cutaway, entered by a little house that hangs from the top panel. Both houses are now drawn: `.lavish/way-back/index.html`, notes in `design/way-back/README.md`. Yours to decide:
 
-- **The green light** to plan the build for the game.
+- **Endless's little house:** which of four faces hangs there at rest (house number, mine cage, one window, lift dial), and what pressing a room in its open, scrollable form does. Claude's picks: mine cage; open the big house and glide to that room.
+- **The green light for the rest** to plan the build for the game.
 - **Four details, set to Claude's picks on the page:** the panel's answers as shortcuts, no mark for missed critters, the house ending at your deepest layer, and Endless's quick jump using the same house.
 - **The words on the plank** ("Your whole stack" is a placeholder).
 
