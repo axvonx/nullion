@@ -2,7 +2,7 @@
 // Every object is a distance shape (positive inside). The rasteriser turns distance into a bevel height, so every
 // pixel gets a normal; materials give albedo, texture and specular; a light pass adds the key light, point lights,
 // haze and shafts; the result snaps to the layer's palette with ordered dither. Spike code, this page only.
-const { pal, kit, V4_LIBRARIES } = window.NULLION;
+const { pal } = window.NULLION;
 const ASSETS = window.SP_ASSETS;
 const W = 300, H = 170, S = 3;
 const TAU = Math.PI * 2;

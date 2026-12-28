@@ -77,12 +77,8 @@ What holds from milestone 1 whenever the bank grows:
 
 - **Other players' answers:** a dropdown per backtrace row, which needs a backend for answer counts. Pinned in `docs/decisions.md`.
 - **Custom recorded sound:** un-ignore `sounds/` when real assets arrive.
-- **The Field Manual's Endless volume (owner, 2026-12-03).** Volume II shipped 2026-12-14 (`docs/field-manual.md`,
-  "Volumes"), ahead of this list's order: its pages are the current approved ones. Still to come: the species sprite
-  pass and the written pages, after the per-family prop pools, which decide which props get pages.
 
 ## GUI loose ends (small, carried over from the Antigravity session)
 
-- **Done:** alternate critters now have their own motion sets (`critters.alt` in each layer's module, `src/layers/`). For example, butterflies only fly, padlocks hop between props and rest, and drones hover.
 - **Decided:** the world is the same for everyone on a given day, so the per-visit scatter is reverted. The share text shows tier glyphs only, with no frame scores.
 - **Decided 2026-11-27:** Heisenbug keeps its held tint (no one-way inversion; that stays Bit Flip's). The settings-popover overlap is moot: the entrance card was retired.

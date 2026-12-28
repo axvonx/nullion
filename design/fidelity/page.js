@@ -216,24 +216,6 @@ function visControls(el, get, onChange) {
 function kitTarget(F, ids, ramps, shadows) { if (typeof T3 !== 'undefined') T3.target(F, ids, ramps, shadows); }
 function makeCanvas(w, h, scale) { const c = document.createElement('canvas'); c.width = w; c.height = h; c.style.width = w * scale + 'px'; c.style.height = h * scale + 'px'; return c; }
 
-function propsLayer(sc, keepOut) {
-  // the layer's real props, scattered like a band would (deterministic), drawn on top; never inside the version's
-  // keepOut rectangles (its moving parts, over their whole travel)
-  kit.setPaint(sc.mode === 'full' ? 'full' : sc.mode, undefined);
-  const defs = V4_LIBRARIES[sc.layer].near.filter((d) => !d.text);
-  const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d');
-  const placed = [];
-  for (let k = 0, tries = 0; placed.length < 11 && tries < 200; tries++, k++) {
-    const def = defs[Math.floor(hash2(k, 77) * defs.length)], b = kit.baked(def, 0, 0);
-    const x = Math.round(hash2(k, 13) * (W - b.width)), y = Math.round(10 + hash2(k, 29) * (H - b.height - 14));
-    if (Math.abs(x + b.width / 2 - W / 2) < 22) continue; // cursor lane
-    if (placed.some(([px, py, pw, ph]) => x < px + pw + 4 && px < x + b.width + 4 && y < py + ph + 4 && py < y + b.height + 4)) continue;
-    if (keepOut.some((k) => x < k.x + k.w && k.x < x + b.width && y < k.y + k.h && k.y < y + b.height)) continue;
-    placed.push([x, y, b.width, b.height]); g.drawImage(b, x, y);
-  }
-  return c;
-}
-
 // An offscreen renderer for one version: draw(stage, P, t) -> the scene's `extra` (with .notes for annotations).
 function makeRenderer(id) {
   const sc = SCENES[id];
@@ -245,24 +227,12 @@ function makeRenderer(id) {
   const fx = document.createElement('canvas'); fx.width = W * 2; fx.height = H * 2;
   const gf = fx.getContext('2d', { willReadFrequently: true });
   const img = g.createImageData(W, H);
-  const props = new Map(); // keyed by shot: the keep-out moves with the composition
   const tune = () => { PAGE.cur = layer; T3.setDepth(DEPTH()); T3.setS2Style('rich'); T3.setRichDim(visFor(layer).dim); }; // how the kit draws the props page
-  const gradeCache = new Map(); // shot -> { mask, palette } for the grade
+  let grade = null; // the palette for the grade
   return {
     id, sc, RC, main, fx, F, names: rampNames(RC),
-    /** The grade's prop mask and palette for a shot drawn at `stageKey` (draw it first). */
-    gradeInfo(stageKey, P) {
-      const k = stageKey === 'props' ? P : null;
-      if (!gradeCache.has(k)) {
-        let mask = null;
-        if (k) {
-          const d = props.get(P).getContext('2d').getImageData(0, 0, W, H).data; mask = new Uint8Array(W * H);
-          for (let i = 0; i < W * H; i++) mask[i] = d[i * 4 + 3] > 0 ? 1 : 0;
-        }
-        gradeCache.set(k, { mask, palette: gradePalette(RC, main, mask) });
-      }
-      return gradeCache.get(k);
-    },
+    /** The palette of the last drawn shot, for the grade (draw it first). */
+    gradeInfo() { return grade ??= { mask: null, palette: gradePalette(RC, main, null) }; },
     /** The props page's scene at a finer size (T3's scale or SP_PHONE, set by the caller), without the game-size frame: nothing drawn in the engine is seen under it.
      * later: do not wait for the graphics chip. Returns { ready(), finish() -> T3.lastHi() }, its `lo` and `md` set when the scene painted on its frame afterwards. */
     /** Build what this picture needs, for `ms`: whether it is done (T3.compile); nothing is drawn. */
@@ -283,13 +253,6 @@ function makeRenderer(id) {
       RID = RC.ids; F.clear();
       const ex = sc.render(F, fl, P, t); lightPass(F, fl, ex.L); sc.post?.call(sc, F, fl, P, t, ex);
       snap(F, img, RC, fl, ex.L); kitTarget(F, RC.ids, sc.rampsGame ?? sc.ramps); try { sc.postSnap?.call(sc, img, fl, P, t, ex, sc); } finally { kitTarget(null); } g.putImageData(img, 0, 0);
-      if (stageKey === 'props') {
-        if (!props.has(P)) {
-          for (const k of ex.keepOut ?? []) if (!(k.w > 0 && k.h > 0)) throw new Error(`${id}: keepOut needs {x, y, w, h}, got ${JSON.stringify(k)}`);
-          props.set(P, propsLayer(sc, ex.keepOut ?? []));
-        }
-        g.drawImage(props.get(P), 0, 0);
-      }
       gf.clearRect(0, 0, W * 2, H * 2); sc.fx?.call(sc, gf, fl, P, t, ex);
       return ex;
     },
@@ -408,7 +371,7 @@ function layerSection(host, layer, ids) {
           const d = r.main.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, W, H).data, set = new Set();
           for (let i = 0; i < W * H; i++) set.add((d[i * 4] << 16) | (d[i * 4 + 1] << 8) | d[i * 4 + 2]);
           palette = [...set].map((v) => [(v >> 16) & 255, (v >> 8) & 255, v & 255]);
-        } else if (G) { const gi = r.gradeInfo(stg, r.sc.thumbs[st.shot]); mask = gi.mask; palette = gi.palette; }
+        } else if (G) { const gi = r.gradeInfo(); mask = gi.mask; palette = gi.palette; }
         src = r.main; fxc = r.fx; ownMat = { ramp: r.F.ramp, names: r.names };
       }
     } finally { if (finer) T3.setScale(1); }

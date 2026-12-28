@@ -326,8 +326,7 @@ export class SoundEngine {
 
   /**
    * Silence everything while the page is in the background (tab hidden or window unfocused), so a tab left open
-   * never makes a mystery noise: the AudioContext is suspended, which stops every sound at once (ambience, drones,
-   * reactions), and nothing new plays (ensureCtx returns null) until the page is back. Fixed behaviour, no setting.
+   * never makes a mystery noise: the AudioContext is suspended, which stops every sound at once, and nothing new plays (ensureCtx returns null) until the page is back. Fixed behaviour, no setting.
    */
   setBackground(background: boolean) {
     if (background === this.backgrounded) return;

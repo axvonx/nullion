@@ -68,6 +68,7 @@ shared.start = put('start', 'js', await small('start.js', start.replace(kit[1], 
 for (const f of SHARED) shared[f] = put(f.replace('.js', ''), 'js', await small(f, read(f)));
 const base = pages.get(ROOMS[0])[0].text;
 for (const id of ROOMS) if (pages.get(id)[0].text !== base) fail(`${id}: its library bundle differs from the others'`);
+if (base.includes('V4_LIBRARIES') || read('page.js').includes('propsLayer')) fail('the workshop still has the old 2D props: copy base.html, engine.js and page.js from design/fidelity and rebuild the rooms');
 const lib = put('lib', 'js', await small('lib.js', base));
 
 /** A room's scenes stand in its page's first piece, each file marked with its name: those that build a three.js world, in steps. */

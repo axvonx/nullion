@@ -27,7 +27,7 @@ top of it in play, and the middle (x 128–172) is the cursor's lane.
 
 Each pixel gets a material ramp, a tone, a normal and a depth. `lightPass` lights it, `snap` picks a step on the
 material's ramp with ordered dither, then snaps to the layer palette. Available in scope: `W H S TAU hash2 vnoise fbm
-clamp01 shape setNormal addGlow rectD discD gearD gearR BAYER Fluid pal kit V4_LIBRARIES`.
+clamp01 shape setNormal addGlow rectD discD gearD gearR BAYER Fluid pal`.
 
 - `shape(F, flags, box, dist, mat, { bevel = 2, depth = 0.5, relief = 1 })`: rasterise a distance shape
   (`dist(x, y) > 0` inside) inside `box = [x0, y0, x1, y1]`. The bevel turns distance into a height, so edges get
