@@ -268,6 +268,24 @@ const VIGNETTE_MS = 260;
 /** Scene px of solid core kept beyond the reveal's content (its text shadows and the hide button's edge). */
 const SPAN_PAD = 4;
 
+/** A soft patch of the reveal's dither: `strength` of the pixels are black inside the box, none `feather` px away from it. */
+export interface Shade {
+  left: number;
+  right: number;
+  top: number;
+  bottom: number;
+  feather: number;
+  strength: number;
+}
+
+/** How dark a shade is at a point: 0 none, 1 all black. */
+function shadeAt(s: Shade, x: number, y: number): number {
+  const dx = Math.max(0, s.left - x, x - s.right) / s.feather;
+  const dy = Math.max(0, s.top - y, y - s.bottom) / s.feather;
+  const t = Math.min(1, Math.hypot(dx, dy));
+  return s.strength * (1 - t * t * (3 - 2 * t));
+}
+
 
 
 /**
@@ -416,6 +434,7 @@ export class Scene {
   private vignette = { on: false, at: -Infinity };
   private vignetteCfg = {
     span: null as { top: number; bottom: number } | null,
+    shades: [] as Shade[],
     maxBlock: 8,
     cxFrac: 0.5,
     cyFrac: null as number | null,
@@ -833,12 +852,15 @@ export class Scene {
       blobHalfH?: number;
       /** Content the dark core must cover, top and bottom in screen px (the tier reveal's text and buttons). */
       span?: { top: number; bottom: number };
+      /** More of the same dither behind things that lie beyond the core (the hanging line's names), in screen px. */
+      shades?: readonly Shade[];
     },
   ) {
     if (on) {
       const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
       const next = {
         span: opts?.span ? { top: Math.floor(opts.span.top / scale) - SPAN_PAD, bottom: Math.ceil(opts.span.bottom / scale) + SPAN_PAD } : null,
+        shades: (opts?.shades ?? []).map((s) => ({ ...s, left: (s.left - this.canvas.getBoundingClientRect().left) / scale, right: (s.right - this.canvas.getBoundingClientRect().left) / scale, top: s.top / scale, bottom: s.bottom / scale, feather: s.feather / scale })),
         maxBlock: opts?.maxBlock ?? 8,
         cxFrac: 0.5,
         cyFrac: opts?.cyFrac ?? null,
@@ -1112,6 +1134,7 @@ export class Scene {
       const qyPos = qy > 0 ? qy : 0;
       const qyPos2 = qyPos * qyPos;
       const bRow = (y & 3) * 4;
+      const shades = cfg.shades.filter((s) => y > s.top - s.feather && y < s.bottom + s.feather);
       for (let x = 0; x < W; x++) {
         const sx = Math.min(W - 1, x - (x % bs) + halfBs);
         const si = (syOff + sx) << 2;
@@ -1136,8 +1159,11 @@ export class Scene {
         }
         // The black region (core and the darker half of the feather) shows the still frame; the world flickers on
         // only outside it.
-        const from = smooth < 0.5 ? still : live;
-        if (BAYER16[bRow + (x & 3)]! < (1 - smooth * dimScale) * alpha16) {
+        let shade = 0;
+        for (const s of shades) shade = 1 - (1 - shade) * (1 - shadeAt(s, x, y));
+        const from = smooth < 0.5 || shade > 0.5 ? still : live;
+        const step = BAYER16[bRow + (x & 3)]!;
+if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
           d[i] = 0;
           d[i + 1] = 0;
           d[i + 2] = 0;

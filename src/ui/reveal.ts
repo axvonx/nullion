@@ -13,8 +13,8 @@ import { text } from '../text';
 import type { Scene } from '../render/scene';
 import { $, framesLabel, renderGlitchLine, replay, setText, sqSep } from './dom';
 import type { LayerStack } from './layer-stack';
-import { lineLayout, revealLayout } from './reveal-layout';
-import { RevealLine, type LinePlace } from './reveal-line';
+import { lineLayout, revealLayout, type LineLayout } from './reveal-layout';
+import { RevealLine } from './reveal-line';
 import { tierIconSmall } from './tier-icons';
 import { playTierName } from './tier-name-fx';
 import { toCss, uiZoom } from './ui-scale';
@@ -341,7 +341,7 @@ export class Reveal {
     const span = this.contentSpan();
     this.el.style.setProperty('--content-top', `${Math.round(toCss(span.top))}px`);
     this.el.style.setProperty('--content-h', `${Math.round(toCss(span.bottom - span.top))}px`);
-    scene?.setVignette(true, { span });
+    scene?.setVignette(true, this.dark());
   }
 
   /**
@@ -366,19 +366,30 @@ export class Reveal {
 
   /** Hang the line between the day's scores, the name, the details and the console, wherever those are now. */
   private relayLine() {
-    if (this.lineOf) this.hang.relay(this.linePlace(this.lineOf.tier));
+    if (!this.lineOf) return;
+    this.hang.relay(this.linePlace(this.lineOf.tier));
+    if (!this.stowed) this.host.scene()?.setVignette(true, this.dark());
   }
 
-  private linePlace(tier: TierId): LinePlace {
+  private linePlace(tier: TierId): LineLayout {
     const at = (sel: string) => $(this.root, sel).getBoundingClientRect();
-    const { top, bottom } = this.contentSpan();
+    const { top } = this.contentSpan();
     const from = Math.max(0, toCss(at('.bar-mid').bottom) + 6);
     // Endless's history lies under the hearts on a phone: the rope passes it, the names start below.
     const rowsTop = Math.max(from, toCss(at('[data-el="slots"]').bottom) + 6);
-    const stack = this.host.layerStack.leftEdge();
+    return lineLayout(tier, from, toCss(top), rowsTop);
+  }
+
+  /** What the scene darkens for the reveal: the core behind its words, and the dither behind the line's names (screen px). */
+  private dark() {
     const own = this.el.getBoundingClientRect();
-    const right = stack === undefined ? Infinity : toCss(stack - (own.left + own.width / 2));
-    return { ...lineLayout(tier, from, toCss(top), toCss(bottom), toCss(at('.console').top), rowsTop), rowsTop, right };
+    const mid = own.left + own.width / 2;
+    const z = uiZoom();
+    const shades = this.hang.shades().map((s) => ({ left: mid + s.left * z, right: mid + s.right * z, top: s.top * z, bottom: s.bottom * z, feather: s.feather * z, strength: s.strength }));
+    // The frame count stands on nothing: over a bright room it needs the dither too.
+    const n = this.host.layerStack.depthRect();
+    if (n.width > 0) shades.push({ left: n.left + 6 * z, right: n.right - 6 * z, top: n.top + 6 * z, bottom: n.bottom - 6 * z, feather: 36 * z, strength: 0.86 });
+    return { span: this.contentSpan(), shades };
   }
 
   /** The dive that just landed passed these layers for the first time: their Field Manual drawers unseal. */
@@ -487,7 +498,7 @@ export class Reveal {
     }
     this.root.classList.toggle('reveal-stowed', stow);
     this.showBtn.hidden = !stow;
-    this.host.scene()?.setVignette(!stow, stow ? undefined : { span: this.contentSpan() });
+    this.host.scene()?.setVignette(!stow, stow ? undefined : this.dark());
     // Focus Unwind further in both states so pressing Enter always advances instead of immediately re-hiding.
     this.nextBtn.focus({ preventScroll: true });
   }

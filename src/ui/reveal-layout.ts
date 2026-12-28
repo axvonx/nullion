@@ -135,8 +135,6 @@ export const LINE_TAIL_MIN = 20;
 const LINE_NAME_GAP = 10;
 /** The shortest rope worth hanging. */
 const ROPE_MIN = 30;
-/** Rarer tiers keep within this of each other, however much room there is below. */
-const REST_GAP = 28;
 
 export interface LineRow {
   tier: TierId;
@@ -152,41 +150,33 @@ export interface LineLayout {
   beaten: LineRow[];
   /** Whether those beads have room for their names. */
   named: boolean;
-  /** The rarer ones left, under the details; empty where they don't fit. */
-  rarer: LineRow[];
 }
 
 /**
  * The line that hangs from the day's scores through the rarities an answer beat, down to its own name (CSS px). A
  * bead sits as deep as its tier's frames are of the answer's, but never closer to the next than its name needs.
- * `top` is where the rope starts, `nameTop` the top of the tier's name, `bodyBottom` the end of the details and
- * `floor` the console's top. `rowsTop` is where the first name may stand, when something lies beside the rope's top.
+ * `top` is where the rope starts, `nameTop` the top of the tier's name. `rowsTop` is where the first name may stand, when something lies beside the rope's top.
  */
-export function lineLayout(tier: TierId, top: number, nameTop: number, bodyBottom: number, floor: number, rowsTop = top): LineLayout {
+export function lineLayout(tier: TierId, top: number, nameTop: number, rowsTop = top): LineLayout {
   const at = TIER_IDS.indexOf(tier);
   const end = nameTop - LINE_NAME_GAP;
   const first = rowsTop + 14;
   const lastBead = end - clamp(end - first - (at - 1) * LINE_GAP_MIN, LINE_TAIL_MIN, LINE_TAIL);
   const room = lastBead - first;
 
-  const below = TIER_IDS.slice(at + 1);
-  const restTop = bodyBottom + 10;
-  const restGap = below.length ? Math.min(REST_GAP, (floor - 12 - restTop) / below.length) : 0;
-  const rarer = restGap >= LINE_GAP_MIN ? below.map((t, k) => ({ tier: t, y: Math.round(restTop + restGap * (k + 1)) })) : [];
-
-  if (end - top < ROPE_MIN) return { rope: undefined, looseFrom: top, beaten: [], named: false, rarer };
+  if (end - top < ROPE_MIN) return { rope: undefined, looseFrom: top, beaten: [], named: false };
   const rope = { top, bottom: end };
-  if (at === 0) return { rope, looseFrom: top, beaten: [], named: false, rarer };
+  if (at === 0) return { rope, looseFrom: top, beaten: [], named: false };
 
   const gapFor = (g: number) => (at > 1 ? Math.min(g, room / (at - 1)) : g);
   const gap = gapFor(LINE_GAP);
-  if (room < 0 || gap < BEAD_GAP_MIN) return { rope, looseFrom: top, beaten: [], named: false, rarer };
+  if (room < 0 || gap < BEAD_GAP_MIN) return { rope, looseFrom: top, beaten: [], named: false };
   const perFrame = (end - top) / TIERS[tier].frames;
   const ys: number[] = [];
   for (let i = 0; i < at; i++) ys.push(Math.max(top + TIERS[TIER_IDS[i]!].frames * perFrame, i === 0 ? first : ys[i - 1]! + gap));
   for (let i = at - 1, max = lastBead; i >= 0; i--, max -= gap) ys[i] = Math.min(ys[i]!, max);
   const beaten = ys.map((y, i) => ({ tier: TIER_IDS[i]!, y: Math.round(y) }));
-  return { rope, looseFrom: beaten.at(-1)!.y, beaten, named: gap >= LINE_GAP_MIN, rarer };
+  return { rope, looseFrom: beaten.at(-1)!.y, beaten, named: gap >= LINE_GAP_MIN };
 }
 
 export const overlaps = (a: Box, b: Box) => a.top < b.bottom && b.top < a.bottom;

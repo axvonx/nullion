@@ -44,7 +44,7 @@ function setup(game?: Game) {
   const reveal = new Reveal(root, {
     scene: () => scene as unknown as Scene,
     game: () => game,
-    layerStack: { tipNewest() {}, leftEdge: () => undefined } as unknown as LayerStack,
+    layerStack: { tipNewest() {}, depthRect: () => new DOMRect() } as unknown as LayerStack,
     isDemo: () => false,
     isScrollMode: () => false,
     clock: () => now,
@@ -213,19 +213,16 @@ describe('the hanging line', () => {
     flow(t.q('[data-el="rvName"]'), 260, 40);
     flow(t.q('[data-el="rvHide"]').parentElement!, 360, 80);
   };
-  const rows = (t: ReturnType<typeof setup>, rarer: boolean) =>
-    [...t.root.querySelectorAll<HTMLElement>('.rh-row')]
-      .filter((r) => r.classList.contains('is-rarer') === rarer)
-      .map((r) => ({ tier: r.dataset.tier as TierId, frames: r.querySelector('.rh-frames')?.textContent, y: parseFloat(r.style.top) }));
+  const rows = (t: ReturnType<typeof setup>) =>
+    [...t.root.querySelectorAll<HTMLElement>('.rh-row')].map((r) => ({ tier: r.dataset.tier as TierId, frames: r.querySelector('.rh-frames')?.textContent, y: parseFloat(r.style.top) }));
 
-  it('names what the answer beat above it and what is rarer below, each with its frames', () => {
+  it('names what the answer beat, each with its frames, and nothing rarer', () => {
     const t = setup();
     place(t, { bar: 40, console: 700 });
     t.reveal.showTier('race', 'x', 5);
     const want = (ids: readonly TierId[]) => ids.map((tier) => ({ tier, frames: `+${TIERS[tier].frames}` }));
     const at = TIER_IDS.indexOf('race');
-    expect(rows(t, false).map(({ tier, frames }) => ({ tier, frames }))).toEqual(want(TIER_IDS.slice(0, at)));
-    expect(rows(t, true).map(({ tier, frames }) => ({ tier, frames }))).toEqual(want(TIER_IDS.slice(at + 1)));
+    expect(rows(t).map(({ tier, frames }) => ({ tier, frames }))).toEqual(want(TIER_IDS.slice(0, at)));
     expect(t.root.querySelectorAll('.rh-rope')).toHaveLength(1);
   });
 
@@ -235,17 +232,15 @@ describe('the hanging line', () => {
     const t = setup(game);
     place(t, { bar: 40, console: 700 });
     t.reveal.showTier('npe', 'x', 7);
-    expect(rows(t, false).map((r) => r.frames)).toEqual(['+110', '+110']);
-    expect(rows(t, true).at(-1)!.frames).toBe('+230');
+    expect(rows(t).map((r) => r.frames)).toEqual(['+110', '+110']);
   });
 
   it("starts its names under Endless's history, while the rope still hangs from the hearts", () => {
     const t = setup();
     place(t, { bar: 40, slots: 90, console: 700 });
     t.reveal.showTier('leak', 'x', 3);
-    expect(Math.min(...rows(t, false).map((r) => r.y))).toBeGreaterThan(90);
+    expect(Math.min(...rows(t).map((r) => r.y))).toBeGreaterThan(90);
     expect(t.q('.rh-rope').style.top).toBe('46px');
-    expect(parseFloat(t.q('.rh-bed:not(.is-rarer)').style.top)).toBeGreaterThanOrEqual(90);
   });
 
   it('is laid again when the window changes, also after being folded away', () => {

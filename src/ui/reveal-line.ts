@@ -2,13 +2,13 @@ import { enforce } from '../core/enforce';
 import { clamp01 } from '../core/math';
 import { TIERS, TIER_INK, type TierId } from '../core/tiers';
 import { LINE_TAIL, type LineLayout, type LineRow } from './reveal-layout';
+import type { Shade } from '../render/scene';
 import { tierIconSmall } from './tier-icons';
 import './reveal-line.css';
 
 /**
  * The hanging line (look `rarity: line`, the default): on a reveal a rope drops from the day's scores through the
- * rarities the answer beat, a bead for each, and ends loose above the answer's own. The rarer ones are listed under
- * the details, grey, on a dashed line. Where everything goes is `lineLayout`'s (reveal-layout.ts); this draws it.
+ * rarities the answer beat, a bead for each, and ends loose above the answer's own. Where everything goes is `lineLayout`'s (reveal-layout.ts); this draws it.
  */
 
 /** CSS px per drawn pixel, as in the badges and the pixel type. */
@@ -82,12 +82,22 @@ function drawRope(ctx: CanvasRenderingContext2D, ink: Rgb, len: number, loose: n
   }
 }
 
-/** Where the line goes: its layout, where its names may start, and the room right of the rope (CSS px). */
-export type LinePlace = LineLayout & { rowsTop: number; right: number };
+/** PROTOTYPE: three strengths to choose from (?shade=). */
+function shadesFor(lay: LineLayout, rows: readonly HTMLElement[]): Shade[] {
+  const kind = new URLSearchParams(location.search).get('shade') ?? 'halo';
+  const w = (r: HTMLElement, sel: string) => r.querySelector<HTMLElement>(sel)?.offsetWidth ?? 0;
+  const L = (r: HTMLElement) => -(w(r, '.rh-name') + 14);
+  const R = (r: HTMLElement) => w(r, '.rh-frames') + 14;
+  const { rope, beaten } = lay;
+  if (!rope || kind === 'none') return [];
+  if (kind === 'column') return [{ left: Math.min(...rows.map(L)), right: Math.max(...rows.map(R)), top: beaten[0]!.y - 6, bottom: rope.bottom, feather: 90, strength: 0.9 }];
+  return rows.map((r, i) => ({ left: L(r) + 10, right: R(r) - 6, top: beaten[i]!.y - 5, bottom: beaten[i]!.y + 5, feather: 44, strength: 0.86 }));
+}
 
 export class RevealLine {
   readonly el: HTMLElement;
   private raf = 0;
+  private shadeList: Shade[] = [];
   /** What hangs now, and since when, so it can be laid again without dropping again. */
   private hung: { tier: TierId; framesOf: (t: TierId) => number; still: boolean; t0: number } | undefined;
 
@@ -100,18 +110,18 @@ export class RevealLine {
   }
 
   /** Hang the line for `tier`. `framesOf` gives what each tier would have pushed here. `still`: it is just there. */
-  show(tier: TierId, lay: LinePlace, framesOf: (t: TierId) => number, still: boolean) {
+  show(tier: TierId, lay: LineLayout, framesOf: (t: TierId) => number, still: boolean) {
     this.hung = { tier, framesOf, still, t0: performance.now() };
     this.draw(lay);
   }
 
   /** The screen has changed under it: the same line in its new place, as far into its drop as it was. */
-  relay(lay: LinePlace) {
+  relay(lay: LineLayout) {
     enforce(this.hung, 'reveal line: nothing hangs to lay again');
     this.draw(lay);
   }
 
-  private draw(lay: LinePlace) {
+  private draw(lay: LineLayout) {
     const { tier, framesOf, still, t0 } = this.hung!;
     this.wipe();
     const ago = performance.now() - t0;
@@ -123,21 +133,9 @@ export class RevealLine {
       this.rope(tier, rope.top, span, rope.bottom - lay.looseFrom, still, t0); // first: the beads lie over it
       if (lay.beaten.length) {
         // Its length runs out as the square of the time, so a bead is passed at the root of how far down it is.
-        const rows = lay.beaten.map((r) => this.row(r, framesOf(r.tier), DROP_MS * Math.sqrt(Math.max(0, r.y - rope.top) / span) - ago, false, lay.named));
-        if (lay.named) this.bed(lay.rowsTop, lay.beaten.at(-1)!.y + 14, rows, lay.right);
+        const rows = lay.beaten.map((r) => this.row(r, framesOf(r.tier), DROP_MS * Math.sqrt(Math.max(0, r.y - rope.top) / span) - ago, lay.named));
+        if (lay.named) this.shadeList = shadesFor(lay, rows);
       }
-    }
-    if (lay.rarer.length) {
-      const first = lay.rarer[0]!.y;
-      const last = lay.rarer.at(-1)!.y;
-      const rows = lay.rarer.map((r, k) => this.row(r, framesOf(r.tier), DROP_MS + 80 + k * 45 - ago, true, true));
-      this.bed(first - 18, last + 12, rows, Infinity, true);
-      const dash = document.createElement('i');
-      dash.className = 'rh-dash is-rarer';
-      dash.style.setProperty('--d', `${Math.round(DROP_MS + 80 - ago)}ms`);
-      dash.style.top = `${first - 16}px`;
-      dash.style.height = `${last - first + 16}px`;
-      this.el.append(dash);
     }
   }
 
@@ -150,6 +148,7 @@ export class RevealLine {
   private wipe() {
     cancelAnimationFrame(this.raf);
     this.raf = 0;
+    this.shadeList = [];
     this.el.replaceChildren();
   }
 
@@ -187,9 +186,9 @@ export class RevealLine {
   }
 
   /** A rarity on the line: its name and picture left of it, what it pushes right of it, and its bead. */
-  private row(r: LineRow, frames: number, delay: number, rarer: boolean, named: boolean): HTMLElement {
+  private row(r: LineRow, frames: number, delay: number, named: boolean): HTMLElement {
     const row = document.createElement('div');
-    row.className = rarer ? 'rh-row is-rarer' : 'rh-row';
+    row.className = 'rh-row';
     row.dataset.tier = r.tier;
     row.style.top = `${r.y}px`;
     row.style.setProperty('--d', `${Math.round(delay)}ms`);
@@ -220,18 +219,8 @@ export class RevealLine {
     return row;
   }
 
-  /** The dark behind some rows, as wide as the widest, so they read over any room; `right` is the room it has there. */
-  private bed(top: number, bottom: number, rows: readonly HTMLElement[], right: number, rarer = false) {
-    const widest = (sel: string) => Math.max(...rows.map((r) => r.querySelector<HTMLElement>(sel)?.offsetWidth ?? 0));
-    const bed = document.createElement('i');
-    bed.className = rarer ? 'rh-bed is-rarer' : 'rh-bed';
-    bed.style.top = `${top}px`;
-    bed.style.height = `${bottom - top}px`;
-    bed.style.setProperty('--l', `${widest('.rh-name') + 22}px`);
-    const r = Math.min(widest('.rh-frames') + 22, right);
-    bed.style.setProperty('--r', `${r}px`);
-    bed.style.setProperty('--fringe', `${Math.min(12, right - r)}px`);
-    this.el.prepend(bed);
+  /** The dither the scene lays behind the line, in CSS px, `left` and `right` from the screen's middle. */
+  shades(): Shade[] {
+    return this.shadeList;
   }
 }
-

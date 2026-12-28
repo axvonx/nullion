@@ -64,13 +64,13 @@ describe('reveal layout', () => {
 });
 
 describe('the line hung through the reveal', () => {
-  // Where the scores, the name, the details and the console are on a computer, a phone, and a phone on its side.
-  const SCREENS = { computer: [58, 330, 500, 700], laptop: [56, 200, 370, 600], phone: [46, 280, 450, 700], side: [58, 110, 220, 300] } as const;
+  // Where the scores and the name are on a computer, a phone, and a phone on its side.
+  const SCREENS = { computer: [58, 330], laptop: [56, 200], phone: [46, 280], side: [58, 110] } as const;
 
   it('ties the rarities beaten to the rope in order, never closer than their names need, and leaves its end loose', () => {
-    for (const [screen, [top, nameTop, bodyBottom, floor]] of Object.entries(SCREENS))
+    for (const [screen, [top, nameTop]] of Object.entries(SCREENS))
       TIER_IDS.forEach((id, at) => {
-        const L = lineLayout(id, top, nameTop, bodyBottom, floor);
+        const L = lineLayout(id, top, nameTop);
         const where = `${screen} / ${id}`;
         expect(L.rope, where).toBeDefined();
         expect(L.rope!.bottom, where).toBeLessThan(nameTop);
@@ -86,17 +86,7 @@ describe('the line hung through the reveal', () => {
       });
   });
 
-  it('lists the rarer ones between the details and the console, or not at all', () => {
-    for (const [screen, [top, nameTop, bodyBottom, floor]] of Object.entries(SCREENS))
-      TIER_IDS.forEach((id, at) => {
-        const { rarer } = lineLayout(id, top, nameTop, bodyBottom, floor);
-        if (screen !== 'side') expect(rarer.map((r) => r.tier), `${screen} / ${id}`).toEqual(TIER_IDS.slice(at + 1));
-        for (const r of rarer) expect(r.y > bodyBottom && r.y < floor, `${screen} / ${id} / ${r.tier}`).toBe(true);
-      });
-    expect(lineLayout('off-by-one', ...SCREENS.side).rarer).toEqual([]);
-  });
-
   it('hangs no rope where the name leaves no room for one', () => {
-    expect(lineLayout('leak', 60, 80, 200, 300).rope).toBeUndefined();
+    expect(lineLayout('leak', 60, 80).rope).toBeUndefined();
   });
 });
