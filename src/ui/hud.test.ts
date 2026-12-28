@@ -65,7 +65,6 @@ class FakeScene {
   fx = { jiggle: 0, freeze: false, hang: false, flip: 'none' as const };
   vignette: boolean[] = [];
   holds: boolean[] = [];
-  unstickCalls: (boolean | undefined)[] = [];
   dives: { to: number; tier: TierId; frames: number }[] = [];
   introDives = 0;
   rejectNudges = 0;
@@ -90,21 +89,17 @@ class FakeScene {
   arrive() {
     this.arrivals++;
   }
-  setHold(on: boolean, unstickZLayers?: boolean) {
+  setHold(on: boolean) {
     this.holds.push(on);
-    if (!on) this.unstickCalls.push(unstickZLayers);
   }
   markCss() {
     return { top: 250, bottom: 320, left: 490, right: 534 };
   }
-  landauerCenterCss() {
-    return { x: 512, y: 384 };
-  }
-  /** The orbit finale (the shipped default): where the hole sits, and the warps it hands the world. */
+  /** The finale: where the hole sits, and the warps it hands the world. */
   landauerHoleCss() {
     return { x: 512, y: 384, r: 80, by: this.holeBy };
   }
-  holeBy: 'flat' | 'room' | 'still' = 'flat';
+  holeBy: 'room' | 'still' = 'room';
   wakes: (HoleWake | undefined)[] = [];
   wakeHole(w: HoleWake | undefined) {
     this.wakes.push(w);
@@ -116,10 +111,6 @@ class FakeScene {
   cursorWarped: boolean[] = [];
   setCursorWarp(warp: unknown) {
     this.cursorWarped.push(warp !== null);
-  }
-  worldWarped: boolean[] = [];
-  setWorldWarp(warp: unknown) {
-    this.worldWarped.push(warp !== null);
   }
   diveTo(to: number, tier: TierId, frames: number, _react?: boolean, onLand?: () => void) {
     this.dives.push({ to, tier, frames });
@@ -383,9 +374,6 @@ describe('HUD flow', () => {
     expect(h.game.phase.kind).toBe('done');
     expect(h.$('[data-el="result"]').hidden).toBe(false);
     expect(h.revealUp()).toBe(false);
-    // Unwinding earlier rounds unsticks z-layers; the last round leaves them parked behind the end card.
-    expect(h.scene.unstickCalls.slice(0, 6).every((v) => v === true)).toBe(true);
-    expect(h.scene.unstickCalls.at(-1)).toBe(false);
   });
 
   it('reaching the end plays the end card in; a game that is already over when set (a reload) just renders it', () => {
@@ -1911,7 +1899,7 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
     expect(h.round()).toBe(1);
   });
 
-  it.each(['flat', 'room', 'still'] as const)('plays the Landauer Singularity finale over a hole drawn as %s, then its last screen with the run under it, and cleans up on setGame', (by) => {
+  it.each(['room', 'still'] as const)('plays the Landauer Singularity finale over a hole drawn as %s, then its last screen with the run under it, and cleans up on setGame', (by) => {
     vi.useFakeTimers();
     try {
       const h = setup();
@@ -1931,7 +1919,7 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       h.hud.playSingularity([{ kind: 'answer', prompt: 'Duplicate', tier: 'race', name: 'mutex', pushed: 5 }], 2562, 7);
       expect(h.mount.querySelectorAll('.sg-bg')).toHaveLength(1);
 
-      // Advance past the orbit look (the shipped default): centring (1600ms) + pull (9100ms) + Act 2 (1050ms) +
+      // Advance past the finale: centring (1600ms) + pull (9100ms) + Act 2 (1050ms) +
       // Act 3 card reveal (880ms).
       vi.advanceTimersByTime(13500);
       expect(h.$('[data-el="result"]').hidden).toBe(false);

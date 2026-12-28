@@ -8,7 +8,7 @@ export const lerp = (a: number, b: number, t: number): number => a + (b - a) * t
 /** Hermite smoothstep of t in [0, 1]. */
 export const smoothstep = (t: number): number => t * t * (3 - 2 * t);
 export const easeOutCubic = (p: number): number => 1 - (1 - p) ** 3;
-export const easeInOutCubic = (t: number): number => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+
 /** Overshoots a little past 1 before settling (the tier dives' bounce). */
 export function easeOutBack(p: number): number {
   const c1 = 1.25;

@@ -58,7 +58,7 @@ describe('writing catalog', () => {
 
   it('every key is used by code', () => {
     const used = usedKeys();
-    // Layer strings are read by id: layers.<id>.blurb / layers.<id>.exit in src/layers/<file>.ts, always via a literal.
+    // Layer strings are read by id: layers.<id>.blurb in src/layers/<file>.ts, always via a literal.
     const unused = [...catalog.keys()].filter((k) => !used.has(k));
     expect(unused).toEqual([]);
   });

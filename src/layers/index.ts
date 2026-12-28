@@ -1,4 +1,3 @@
-import { enforce } from '../core/enforce';
 import type { LayerId } from '../core/layers';
 import type { LayerArt } from './types';
 import { internet } from './internet';
@@ -77,7 +76,3 @@ export const LAYER_ART: Record<LayerId, LayerArt> = {
   'slab-spa': slabSpa,
   'kthread-kabin': kthreadKabin,
 };
-
-for (const [id, art] of Object.entries(LAYER_ART)) {
-  enforce(!art.setpiece.event === !art.sound.setpiece, `layer ${id}: setpiece.event and sound.setpiece come together`);
-}

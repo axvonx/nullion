@@ -1,10 +1,9 @@
 import { makeBus, playSingularityBloom, playSingularityScore, renderScoreBed, type ScoreBed, type ScoreCues } from './singularity-score';
-import { enforce } from '../core/enforce';
 import { StageMusic, type StageAt } from './stage-music';
 import type { Track } from './tracks';
 import { playIntroBeat, type IntroBeat } from './intro-sounds';
 import type { LayerId } from '../core/layers';
-import { C_MAJOR, C_PENTATONIC, hzOf, nearestInKey, sfxHz, type NoteName } from './tonal';
+import { C_PENTATONIC, nearestInKey, sfxHz } from './tonal';
 import { LAYER_ART } from '../layers';
 import type { TierId } from '../core/tiers';
 import { ACT_SOUNDS } from './acts';
@@ -41,7 +40,6 @@ const CHORD_DEGREES = [0, 2, 4, 7, 9] as const;
  * - Procedural stereo ConvolverNode reverb whose wet mix adapts to the current layer
  * - 2-operator FM synthesis (glassy, metallic, bell-like textures) + WaveShaperNode bitcrushing
  * - Custom NES/C64 pulse-width periodic waves (25%, 12.5%), detuned unison, sub-bass thuds, LFSR noise
- * - A hum from one humming thing on screen (no layer bed; silent in Ring −2 and during the WOMM freeze)
  * - StereoPannerNode + synchronized volume swells for Race condition, Memory leak, and Heisenbug
  * - Quiet title-screen glitch micro-foley
  * - OfflineAudioContext WAV export helper
@@ -154,40 +152,6 @@ export interface SoundKit {
 /** One layer sound recipe: `t` is the audio clock now, `pan` the call's stereo position. */
 export type SoundRecipe = (k: SoundKit, t: number, pan: number) => void;
 
-/** One of a layer's bed voices (what its humming things play), pitched off the layer's `root` (docs/sound.md). */
-export interface Drone {
-  /** Semitones above the layer's root; root plus interval must be a note of the layer's key. */
-  interval: number;
-  /** Fine detune in cents, for a deliberate beating pair (Ring −1's twin). */
-  cents?: number;
-  wave: OscillatorType;
-  filterHz: number;
-  gain: number;
-}
-
-/**
- * How a hum sounds (docs/sound.md, "Background noise"): there is no layer bed; a layer's bed voices come out of one
- * humming thing on screen (`EntityDef.hum`, the Kernel's furnace first), panned to it, at `level` times the layer's
- * `ambienceLevel` and the thing's own pulse, fading and dulling (lowpass from `openHz` down to `openHz * dullAt`) as it
- * nears the screen's edge. Each voice has a twin `twinCents` sharp at `twinGain` for a slow chorus.
- */
-export const HUM = {
-  level: 1.6,
-  openHz: 6000,
-  dullAt: 0.15,
-  twinCents: 6,
-  twinGain: 0.45,
-} as const;
-
-/** Where the humming thing is: its layer, stereo position, its own visible pulse (0..1) and how far it is from the
- * screen's centre (0 centred, 1 at the edge). */
-export interface HumAt {
-  layer: LayerId;
-  pan: number;
-  level: number;
-  distance: number;
-}
-
 /** Semitones each note of the arrival flourish falls from the layer's own pitch: down C major pentatonic. */
 const ARRIVAL_FALL = [0, 2, 4, 7, 9, 12];
 
@@ -221,19 +185,11 @@ export function arrivalNotes(layer: LayerId): ArrivalNote[] {
 /** Everything the sound engine knows about a layer; the engine holds no per-layer tables of its own. */
 export interface SoundProfile {
   timbre: Timbre;
-  /** The layer's home note: Daily and Endless fall down C minor, True Endless sits in C major (src/audio/tonal.ts). */
-  root: NoteName;
-  /** Level of the layer's hum, when something on it hums (`setHum`). */
-  ambienceLevel: number;
-  /** The layer's bed voices: what a humming thing on this layer plays (`EntityDef.hum`); none: silent. */
-  drones: readonly Drone[];
-  /** The short blip when a critter despawns. */
-  critterExit: { freq: number; crush: boolean };
-  /** A critter's call; none: this layer's critters are silent. */
+  /** A critter's call, tuned to C major pentatonic (`flourishKit`); it and the two below are the layer's own notes in its arrival flourish. */
   critterCall?: SoundRecipe;
-  /** Event-driven micro-foley; none: this layer has none. */
+  /** A small thing happening in the layer. */
   artifact?: SoundRecipe;
-  /** The sound of one of the setpiece's visible events (`setpiece.event`); none: the setpiece is silent. */
+  /** The layer's landmark at work. */
   setpiece?: SoundRecipe;
   /** The boundary-crossing sound; none: the engine's default layered blip. */
   cross?: (k: SoundKit, t: number) => void;
@@ -319,17 +275,6 @@ export function encodeWav(buf: AudioBuffer): Blob {
   return new Blob([ab], { type: 'audio/wav' });
 }
 
-interface HumBed {
-  layer: LayerId;
-  /** Follows the thing: its pulse and distance (`setHum`). */
-  level: GainNode;
-  /** Ducking under sound effects and freezing. */
-  duck: GainNode;
-  lp: BiquadFilterNode;
-  pan: StereoPannerNode | null;
-  stop: () => void;
-}
-
 /**
  * A gain node that starts at the envelopes' floor (0.0001). A gain holds 1 until its first automation event, and a
  * source started between two samples can put one sample out before that event: a full-level click, measured on about
@@ -350,7 +295,6 @@ export class SoundEngine {
   private pulse12: PeriodicWave | null = null;
   private crushCurve: Float32Array<ArrayBuffer> | null = null;
   private reactionNodes: ActiveNode[] = [];
-  private hum: HumBed | null = null;
   /** The finale's bus, for world sounds to ring out on (`ringOut`); built per context on first use. */
   private worldBus: { dry: AudioNode; wetSend: GainNode; echoSend: GainNode } | null = null;
   /** Voices route through `worldBus` while true (`ringOut`). */
@@ -358,9 +302,6 @@ export class SoundEngine {
   private currentLayer: LayerId = 'application';
   private ambienceFrozen = false;
   private ambienceEnabled = true;
-  private duckUntil = 0;
-  private duckTimer = 0;
-  private lastEventAt = 0;
   private unlocked = false;
   /** The tab is hidden or the window unfocused: everything is silent (not configurable, owner 2026-11-28). */
   private backgrounded = false;
@@ -432,7 +373,6 @@ export class SoundEngine {
     this.ambienceEnabled = mode === 'full';
     if (!this.enabled) this.stopReactions();
     if (!this.ambienceEnabled) {
-      this.stopHum();
       this.hushActs();
       this.staged.stop();
     }
@@ -446,115 +386,11 @@ export class SoundEngine {
     this.setMode(on ? (this.mode === 'off' ? 'full' : this.mode) : 'off');
   }
 
-  /** Duck the hum by ~7 dB while a sound effect, reaction or crossing plays. */
-  private duckAmbience(durSec: number) {
-    if (!this.hum || !this.ctx || this.ambienceFrozen) return;
-    const now = this.ctx.currentTime;
-    const end = now + durSec;
-    if (end > this.duckUntil) this.duckUntil = end;
-    this.hum.duck.gain.cancelScheduledValues(now);
-    this.hum.duck.gain.setTargetAtTime(0.45, now, 0.025);
-    clearTimeout(this.duckTimer);
-    if (typeof window !== 'undefined' && typeof window.setTimeout === 'function') {
-      const ms = Math.max(80, Math.round((this.duckUntil - now) * 1000));
-      this.duckTimer = window.setTimeout(() => {
-        if (!this.hum || !this.ctx || this.ambienceFrozen) return;
-        this.hum.duck.gain.setTargetAtTime(1, this.ctx.currentTime, 0.22);
-      }, ms);
-    }
-  }
-
-  /**
-   * Event-driven micro-foley for a visible on-screen event (rate-limited so it stays sparse). Returns whether the
-   * event is due: true even when sound is off, so the sound cues (src/render/sound-cues.ts) keep the same pace muted.
-   */
-  playAmbientEvent(layer: LayerId): boolean {
-    if (!LAYER_ART[layer].sound.artifact || !this.worldEventDue(layer)) return false;
-    const ctx = this.worldCtx();
-    if (ctx) this.ringOut(() => this.playAmbienceArtifact(ctx, layer));
-    return true;
-  }
-
-  /** The layer's setpiece event sound (`sound.setpiece`), under the same rate limit; returns whether it was due. */
-  playSetpieceEvent(layer: LayerId): boolean {
-    const recipe = LAYER_ART[layer].sound.setpiece;
-    enforce(recipe, `sound: layer ${layer} has a setpiece event but no sound.setpiece`);
-    if (!this.worldEventDue(layer)) return false;
-    const ctx = this.worldCtx();
-    if (ctx) this.ringOut(() => recipe(this.kit(ctx), ctx.currentTime, (Math.random() - 0.5) * 0.8));
-    return true;
-  }
-
-  /**
-   * Whether a rate-limited world sound is due now (one every 1.8 s at most). Counted whether or not sound is on, so
-   * muting changes what you hear, never what the world shows.
-   */
-  private worldEventDue(layer: LayerId): boolean {
-    if (this.ambienceFrozen || isSilent(layer)) return false;
-    const nowMs = performance.now();
-    if (nowMs - this.lastEventAt < 1800) return false;
-    this.lastEventAt = nowMs;
-    return true;
-  }
-
   /** The audio context when world sounds are audible now, else null. */
   private worldCtx(): BaseAudioContext | null {
     if (!this.ambienceEnabled || !this.enabled) return null;
     if (!this.ctx || !('state' in this.ctx) || (this.ctx as AudioContext).state !== 'running') return null;
     return this.ctx;
-  }
-
-  /**
-   * Subtle exit micro-sound when a critter reaches the end of its lifespan (e.g. "GC'd!", "paged out!"). Returns
-   * whether the exit makes a sound on this layer, heard or not (the sound cue follows it).
-   */
-  playCritterExit(layer: LayerId, pan: number): boolean {
-    if (this.ambienceFrozen || isSilent(layer)) return false;
-    const ctx = this.worldCtx();
-    if (!ctx) return true;
-    const t = ctx.currentTime;
-    const p = Math.max(-0.85, Math.min(0.85, pan));
-    const tm = timbreFor(layer);
-    const exit = LAYER_ART[layer].sound.critterExit;
-    // Short descending dissolve blip
-    this.ringOut(() => this.voice(ctx, {
-      freq: exit.freq,
-      toFreq: 160,
-      at: t,
-      dur: 0.12,
-      wave: tm.wave,
-      filterHz: tm.filterHz * 0.6,
-      gain: 0.16 * tm.gainScale,
-      pan: p,
-      crush: exit.crush,
-    }));
-    return true;
-  }
-
-  /**
-   * A critter's call (the layer's `sound.critterCall`), stereo-panned to the critter's x position on screen and tuned
-   * to C major pentatonic (`pentatonicKit`). Returns whether the call makes a sound on this layer, heard or not.
-   */
-  playCritter(layer: LayerId, pan: number): boolean {
-    const call = LAYER_ART[layer].sound.critterCall;
-    if (!call || this.ambienceFrozen || isSilent(layer)) return false;
-    const ctx = this.worldCtx();
-    if (!ctx) return true;
-    this.ringOut(() => call(this.pentatonicKit(ctx), ctx.currentTime, Math.max(-0.85, Math.min(0.85, pan))));
-    return true;
-  }
-
-  /**
-   * The kit with every pitch it is given moved to the nearest note of C major pentatonic (C D E G A), glide ends too:
-   * critter calls keep their own random spread but always land in the game's key (owner, 2026-12-06, SFX lab E5).
-   */
-  private pentatonicKit(ctx: BaseAudioContext): SoundKit {
-    const snap = (hz: number | undefined) => (hz === undefined ? undefined : nearestInKey(hz, C_PENTATONIC));
-    return {
-      ...this.kit(ctx),
-      voice: (o) => this.voice(ctx, { ...o, freq: snap(o.freq)!, toFreq: snap(o.toFreq) }),
-      fmVoice: (o) => this.fmVoice(ctx, { ...o, carrierHz: snap(o.carrierHz)!, toCarrierHz: snap(o.toCarrierHz) }),
-    };
   }
 
   /** The engine's voices bound to `ctx`, for a layer's sound recipes. */
@@ -598,112 +434,9 @@ export class SoundEngine {
     this.updateReverbForLayer(layer);
   }
 
-  /** Silence the hum during frozen states (WOMM freeze / Ring −2). */
+  /** Silence the world's sounds during frozen states (WOMM freeze / Ring −2). */
   setAmbienceFrozen(frozen: boolean) {
-    if (frozen === this.ambienceFrozen) return;
     this.ambienceFrozen = frozen;
-    if (this.hum && this.ctx) {
-      const now = this.ctx.currentTime;
-      this.hum.duck.gain.cancelScheduledValues(now);
-      this.hum.duck.gain.setTargetAtTime(frozen ? 0.0001 : 1, now, 0.04);
-    }
-  }
-
-  /**
-   * The hum of the humming thing nearest the screen's centre, or null when nothing on screen hums (docs/sound.md,
-   * "Background noise"). Called every frame by the scene: the hum follows the thing's pulse and position.
-   */
-  setHum(at: HumAt | null) {
-    if (!at || !this.ambienceEnabled || !this.enabled || isSilent(at.layer) || !LAYER_ART[at.layer].sound.drones.length) {
-      this.stopHum();
-      return;
-    }
-    const ctx = this.ctx;
-    // Never on an OfflineAudioContext (WAV export), and not before the page has been touched.
-    if (!ctx || !this.master || !('state' in ctx) || (ctx as AudioContext).state !== 'running') return;
-    if (this.hum?.layer !== at.layer) {
-      this.stopHum();
-      this.hum = this.buildHum(ctx, this.master, at.layer);
-    }
-    const h = this.hum;
-    const now = ctx.currentTime;
-    const d = Math.max(0, Math.min(1, at.distance));
-    const level = LAYER_ART[at.layer].sound.ambienceLevel * HUM.level * Math.max(0, Math.min(1, at.level)) * (1 - d) ** 2;
-    h.level.gain.setTargetAtTime(Math.max(0.0001, level), now, 0.05);
-    h.lp.frequency.setTargetAtTime(HUM.openHz * Math.pow(HUM.dullAt, d), now, 0.15);
-    h.pan?.pan.setTargetAtTime(Math.max(-0.85, Math.min(0.85, at.pan)), now, 0.1);
-  }
-
-  /** The layer's bed voices, each note moved to the nearest note of C major (the game's key), with a chorus twin. */
-  private buildHum(ctx: BaseAudioContext, out: AudioNode, layer: LayerId): HumBed {
-    const now = ctx.currentTime;
-    const duck = ctx.createGain();
-    duck.gain.setValueAtTime(this.ambienceFrozen ? 0.0001 : 1, now);
-    duck.connect(out);
-    const level = ctx.createGain();
-    level.gain.setValueAtTime(0.0001, now);
-    level.connect(duck);
-    let into: AudioNode = level;
-    let pan: StereoPannerNode | null = null;
-    if (typeof ctx.createStereoPanner === 'function') {
-      pan = ctx.createStereoPanner();
-      pan.connect(level);
-      into = pan;
-    }
-    const lp = ctx.createBiquadFilter();
-    lp.type = 'lowpass';
-    lp.frequency.setValueAtTime(HUM.openHz, now);
-    lp.connect(into);
-    const oscs: OscillatorNode[] = [];
-    const { root, drones } = LAYER_ART[layer].sound;
-    for (const d of drones) {
-      const f = ctx.createBiquadFilter();
-      f.type = 'lowpass';
-      f.frequency.setValueAtTime(d.filterHz, now);
-      const g = ctx.createGain();
-      g.gain.setValueAtTime(d.gain, now);
-      f.connect(g);
-      g.connect(lp);
-      const hz = nearestInKey(hzOf(root, d.interval), C_MAJOR);
-      for (const [cents, gain] of [[d.cents ?? 0, 1], [(d.cents ?? 0) + HUM.twinCents, HUM.twinGain]] as const) {
-        const o = ctx.createOscillator();
-        o.type = d.wave;
-        o.frequency.setValueAtTime(hz, now);
-        o.detune.setValueAtTime(cents, now);
-        const og = ctx.createGain();
-        og.gain.setValueAtTime(gain, now);
-        o.connect(og);
-        og.connect(f);
-        o.start(now);
-        oscs.push(o);
-      }
-    }
-    return {
-      layer,
-      level,
-      duck,
-      lp,
-      pan,
-      stop: () => {
-        const t = ctx.currentTime;
-        level.gain.cancelScheduledValues(t);
-        level.gain.setTargetAtTime(0.0001, t, 0.12);
-        for (const o of oscs) o.stop(t + 0.6);
-      },
-    };
-  }
-
-  private stopHum() {
-    if (!this.hum) return;
-    this.hum.stop();
-    this.hum = null;
-  }
-
-  /** Subtle, unmistakably in-game chiptune micro-artifacts triggered by visible on-screen events. */
-  private playAmbienceArtifact(ctx: BaseAudioContext, layer: LayerId) {
-    const t = ctx.currentTime;
-    const pan = (Math.random() - 0.5) * 1.1;
-    LAYER_ART[layer].sound.artifact?.(this.kit(ctx), t, pan);
   }
 
   private updateReverbForLayer(layer: LayerId) {
@@ -1419,7 +1152,6 @@ export class SoundEngine {
     this.stopReactions();
     const ctx = this.ensureCtx();
     if (!ctx) return;
-    this.duckAmbience(tier === 'womm' ? 3.8 : tier === 'bitflip' ? 2.4 : 1.0);
     const tm = timbreFor(layer);
     const t = ctx.currentTime;
 
@@ -1665,7 +1397,6 @@ export class SoundEngine {
     if (!notes.length) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
-    this.duckAmbience(3);
     const t0 = ctx.currentTime + 0.05;
     const s = LAYER_ART[layer].sound;
     notes.forEach((n, i) => {
@@ -1946,7 +1677,6 @@ export class SoundEngine {
     fade.connect(this.recordedOut(ctx));
     const lead = mid - WAY_SOUNDS[id]!.mid;
     src.start(ctx.currentTime + Math.max(0, lead), Math.max(0, -lead));
-    this.duckAmbience(lead + buffer.duration);
     this.reactionNodes.push({
       stop: () => {
         const t = ctx.currentTime;
@@ -1961,7 +1691,6 @@ export class SoundEngine {
     this.setLayer(layer);
     const ctx = this.ensureCtx();
     if (!ctx) return;
-    this.duckAmbience(0.45);
     const t = ctx.currentTime;
     const cross = LAYER_ART[layer].sound.cross;
     if (cross) cross(this.kit(ctx), t);
@@ -1978,7 +1707,6 @@ export class SoundEngine {
     this.stopReactions();
     const ctx = this.ensureCtx();
     if (!ctx) return;
-    this.duckAmbience(durSec + 5.0);
     const t = ctx.currentTime;
     const stageAEnd = durSec * 0.34;
     const endAt = t + durSec;
@@ -2157,7 +1885,6 @@ export class SoundEngine {
     if (!ctx || !this.master) return;
     const rendered = this.prepareSingularityScore(bed);
     if (!rendered) return;
-    this.duckAmbience(bed.wakeSec + bed.pull + 5.0);
     const wake = ctx.currentTime + 0.02;
     this.reactionNodes.push(playSingularityScore(ctx, this.master, rendered, cues, wake, wake + bed.wakeSec));
   }

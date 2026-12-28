@@ -1,7 +1,7 @@
 import { reducedMotion } from '../looks';
 import { drawMiniNullion, type TitleGlitchEvent } from '../ui/title-logo';
 import { FONT, hash } from './art-common';
-import type { Collectibles } from './collectibles';
+import type { ReactionBoxes } from './reaction-boxes';
 import { quantizeRow, type PaletteMode } from './palettes';
 import type { Surface } from './surface';
 
@@ -155,7 +155,7 @@ export class TitleGlitches {
    * Title-screen background reflections: draws mini "nullion" ghost clones, pixel drips, hex tags,
    * localized palette drops, horizontal tears, NPE voids, localized bit-flip patches, and prop shudders.
    */
-  draw(s: Surface, props: Collectibles, now: number, dt: number, reduced: boolean) {
+  draw(s: Surface, props: ReactionBoxes, now: number, dt: number, reduced: boolean) {
     if (reduced) {
       this.clear();
       return;

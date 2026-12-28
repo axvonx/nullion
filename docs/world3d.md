@@ -2,7 +2,7 @@
 
 The daily goes down through ten 3D rooms, one per layer, drawn live in game pixels, and Endless through 33 (owner, 2026-12-24: "push the
 3D rework to nullion.io first … the endless versions later on"; 2026-12-25: "great, greenlit, bring them into the game"). How the
-rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debug only, still uses the drawn 2D world (`docs/world.md`).
+rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debug only, has no rooms.
 
 ## The parts (`src/render/world3d/`)
 
@@ -15,12 +15,12 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 | `crossings.ts` | The one-off ways down, by the room they lead into. |
 | `cast.json` | What each thing in a room is, for the Field Manual. After it changes: new stills and new models (`docs/field-manual.md`, "The 3D rooms' cast" and "Creatures you can turn"). |
 
-`scene.ts` draws the game over it (cursor, trail, reactions); `collectibles` still serves the 2D world, `Dive.hit` the rooms.
+`scene.ts` draws the game over it (cursor, trail, reactions); `Dive.hit` says what a click is on.
 
 ## How it behaves
 
 - **Living rooms and stills.** Every room has a still picture of its whole height. It shows until the room itself stands, and
-  whenever a fall passes a room that isn't built. The 2D world never shows in the daily.
+  whenever a fall passes a room that isn't built.
 - **Which rooms stand:** the one you're in and those ahead: every room the rarest answer could pass from here (`reach`), at least 3 on wide
   screens and 2 on phones. At most 5 stand on wide screens and 4 on phones, on a computer 6 where an answer of Endless goes that far (`MOST_AHEAD`): a room draws with up to two graphics contexts, and a
   browser takes the oldest away past 16 of them, past 8 on Android. A closed room gives its own back at once. Built one at a time, and a long step waits until nobody types, no reaction or fall plays and the reveal has had 1.5 s to open (`quiet`, `LANDED_MS`; the finer steps inside the page ask it too,
@@ -136,7 +136,7 @@ reads may not change after the call (it is painted later). While a room that sta
 ## Endless
 
 - The same `Dive` with the Endless stack (`mode`): 33 rooms, ten of them the daily's, each come down into by its own way
-  (`crossingInto`; a daily room is entered by the daily's way). Only True Endless is still the drawn 2D world.
+  (`crossingInto`; a daily room is entered by the daily's way).
 - Its layers are 55 frames and more, and an answer pushes dozens, so the lens eases over a share of the layer (`EASE_SHARE`)
   instead of seven frames. `landauer` hardly slides: its hole must stay in the picture, because the end of a run plays there.
 - Ways play at the length they were picked at (3.3 to 5.4 s). They were halved for a day; the owner, 2026-12-25: "I much prefer

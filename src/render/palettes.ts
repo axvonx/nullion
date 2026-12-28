@@ -273,25 +273,9 @@ function fastRamp(spec: RampPalette): RampFast {
 }
 
 /**
- * Build a palette's lookup tables now (1–2 ms; otherwise the first frame that shows the palette pays for them).
- * Returns whether there was anything to build, so a caller can spread the work one palette per frame.
- */
-export function prewarmPalette(mode: PaletteMode): boolean {
-  if (mode === 'full' || mode === 'rgb6' || mode === 'rgb4') return false;
-  if (mode === 'cga16' || mode === 'cga4' || mode === 'wafer') {
-    if (indexedFast.has(INDEXED_PALS[mode])) return false;
-    fastIndexed(INDEXED_PALS[mode]);
-    return true;
-  }
-  if (rampFast.has(RAMP_MAP[mode])) return false;
-  fastRamp(RAMP_MAP[mode]);
-  return true;
-}
-
-/**
  * Quantize one row of RGBA pixels in place (alpha is kept).
  * `dither` adds an ordered-dither offset before snapping, which keeps gradients readable at 2–5 colors.
- * This runs on every pixel of every frame below the first layers, so it is all table lookups on whole-pixel words;
+ * This runs on whole frames (the reveal's buffer, the drop into 1-bit), so it is all table lookups on whole-pixel words;
  * src/render/palettes.test.ts pins it to the straightforward per-channel version in src/test-support.
  */
 export function quantizeRow(px: Uint8ClampedArray, rowStart: number, width: number, y: number, mode: PaletteMode, dither: boolean) {
@@ -336,7 +320,6 @@ const snapCache = new Map<string, string>();
 
 /**
  * Snap a solid colour onto a palette's levels (no dither), so art drawn with it stays clean after quantize.
- * Lets one layer borrow another layer's props near a boundary without the borrowed colours turning to dither noise.
  */
 export function snapColor(hex: string, mode: PaletteMode): string {
   if (mode === 'full') return hex;
@@ -365,9 +348,4 @@ export function snapColor(hex: string, mode: PaletteMode): string {
   const out = `#${((outR << 16) | (outG << 8) | outB).toString(16).padStart(6, '0')}`;
   snapCache.set(key, out);
   return out;
-}
-
-/** Darkest ink colour for a layer palette (docs/art-style.md rule 3: 1 px silhouette outline). */
-export function darkestInk(mode: PaletteMode): string {
-  return mode === 'full' ? '#2a3358' : snapColor('#000000', mode);
 }

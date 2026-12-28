@@ -21,7 +21,6 @@ in two rounds of two dives (0.42.2-alpha).
   Two solids that share a plane need `userData.alone`, or which one shows changes (Ring −1's disc and walkway).
 - **Flat critters no longer make the page wait.** They were drawn by a second WebGL context and copied at once to a software canvas, which waits for the chip each time.
   They are now taken one picture later, and their shaders compile beside the page.
-- **The old 2D world** no longer works out its next layer under the 3D one.
 - **Shader logs** are asked for in the workshop only: asking makes the page wait.
 
 ## The cure: every room in a worker of its own (2026-12-27)

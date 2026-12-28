@@ -19,32 +19,17 @@ export const LOOK_SLOTS = {
     default: 'evolving',
   },
   palette: {
-    label: 'Color depth',
-    options: { 'per-layer': 'Drops as you descend', full: 'Always full color' },
+    label: 'Cursor colors',
+    options: { 'per-layer': 'Of the layer', full: 'Always full color' },
     default: 'per-layer',
-  },
-  dither: {
-    label: 'Low-color dithering',
-    options: { bayer: 'Ordered (Bayer)', none: 'Hard threshold' },
-    default: 'bayer',
-  },
-  rain: {
-    label: 'Rain (kernel and below)',
-    options: { hex: 'Hexdump', matrix: 'Matrix glyphs', off: 'Off' },
-    default: 'off',
   },
   scanlines: {
     label: 'Scanlines',
-    options: { auto: 'Kernel and below', always: 'Everywhere', off: 'Off' },
-    default: 'auto',
+    options: { always: 'Everywhere', off: 'Off' },
+    default: 'off',
   },
   tearing: {
     label: 'Layer-crossing effects (tear, mirror, freeze, 1-bit)',
-    options: { on: 'On', off: 'Off' },
-    default: 'on',
-  },
-  ghosting: {
-    label: 'Ghosting in Ring −1',
     options: { on: 'On', off: 'Off' },
     default: 'on',
   },
@@ -52,11 +37,6 @@ export const LOOK_SLOTS = {
     label: 'Ring −2 freezes time',
     options: { on: 'On', off: 'Off' },
     default: 'on',
-  },
-  singularity: {
-    label: 'Singularity pull (Endless finale)',
-    options: { orbit: 'Orbit: stack unwinds into orbit', lens: 'Lens: zoom out, then swallow', sheet: 'Rubber sheet (original)' },
-    default: 'orbit',
   },
   rarity: {
     label: 'Reveal rarity indicator',
@@ -82,7 +62,7 @@ type LookState = { [S in LookSlot]: LookValue<S> };
 const defaults = Object.fromEntries(Object.entries(LOOK_SLOTS).map(([k, v]) => [k, v.default])) as LookState;
 
 /**
- * Bumped when look defaults change meaningfully (v3 art, rain off; v4 art; the v1–v3 art, card manual, mosaic reveal and entrance card looks retired), so saved choices from older builds don't
+ * Bumped when look defaults change meaningfully (4: the card manual, mosaic reveal and entrance card looks retired), so saved choices from older builds don't
  * mask the new defaults. Old choices are dropped: they are debug preferences, not player data.
  *
  * Debug builds share localStorage with production (keys.ts), so the key carries the debug prefix, and the production
@@ -115,7 +95,7 @@ export function look<S extends LookSlot>(slot: S): LookValue<S> {
 
 const mq = typeof matchMedia === 'function' ? matchMedia('(prefers-reduced-motion: reduce)') : undefined;
 
-/** Flashes, tearing, rain, flicker, cursor sway and floating panels are off (static) when this is true. */
+/** Flashes, tearing, flicker, cursor sway and floating panels are off (static) when this is true. */
 export function reducedMotion(): boolean {
   const m = look('motion');
   if (m === 'reduced') return true;

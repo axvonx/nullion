@@ -222,13 +222,6 @@ export function makeDemos(h: DebugHooks) {
       h.scene.diveTo(h.scene.displayDepth + f, id, f, true, () => h.hud.demoReveal(id, name, f));
     },
 
-    /** v4's world is seeded once (by the day); reroll it to see other arrangements. Returns the new seed. */
-    reroll(): number {
-      const seed = Math.floor(Math.random() * 1_000_000);
-      h.scene.setWorldSeed(seed);
-      return seed;
-    },
-
     /** Show the console in one layer's form (and move the scene there), or 'auto' to follow the layer again. */
     setForm(form: FormId | 'auto') {
       if (form === 'auto') {

@@ -220,7 +220,6 @@ export class Hud {
   private intro: Intro | undefined;
   private introHoldsTitle = false;
   private titleTimer = 0;
-  private topicKey = '';
   private readonly reveal: Reveal;
   private readonly card: EndCard;
   private readonly tableCheck: TableCheck;
@@ -760,7 +759,7 @@ ${REVEAL_HTML}`;
     sound.stopReactions();
     this.reveal.reset(g);
     this.scene?.setVignette(false);
-    this.scene?.setHold(false, true);
+    this.scene?.setHold(false);
     this.promptKey = '';
     this.card.reset(g, statsSource);
     this.els.feedback.textContent = '';
@@ -1210,7 +1209,7 @@ ${REVEAL_HTML}`;
   /** The game's phase changed: the console settles into its new content. */
   /** A run just ended from the menu: drop its open reveal (the end card follows on the next update). */
   runAborted() {
-    this.reveal.close(false);
+    this.reveal.close();
   }
 
   onPhaseChange() {
@@ -1230,7 +1229,6 @@ ${REVEAL_HTML}`;
     this.updateMotion(now, depthShown);
     this.mirrorReaction(now);
     this.reveal.update(now);
-    this.layerStack.setRightReserve(this.scene?.uiReserveRightCss ?? 0);
     this.layerStack.setVisible(!this.titleOpen && look('layerStack') === 'on');
     // In play the stack follows the dive, but no further than the answer goes: a landing overshoots a little.
     // The tutorial adds its own layer when it comes to explain them, and the intro's fall is only a taste: its stack stays as it is.
@@ -1261,21 +1259,10 @@ ${REVEAL_HTML}`;
 
     const g = this.game;
     this.syncPromptInfo(g);
-    if (!g || this.demo || this.scrollMode) {
-      if (this.topicKey !== '') {
-        this.topicKey = '';
-        this.scene?.setQuestionTopic?.(undefined, 0);
-      }
-      return;
-    }
+    if (!g || this.demo || this.scrollMode) return;
 
     const p = g.phase;
     const r = g.current();
-    const wantTopic = r && (p.kind === 'reading' || p.kind === 'answering' || p.kind === 'between') ? `${g.puzzle}|${p.round}|${r.question.id}` : '';
-    if (wantTopic !== this.topicKey) {
-      this.topicKey = wantTopic;
-      this.scene?.setQuestionTopic?.(wantTopic ? r!.question.id : undefined, wantTopic ? g.puzzle * 31 + (p.kind === 'reading' || p.kind === 'answering' || p.kind === 'between' ? p.round : 0) : 0);
-    }
     let left: number;
     this.els.console.classList.toggle('resting', p.kind === 'between');
     this.els.console.classList.toggle('reading', p.kind === 'reading');
@@ -1646,7 +1633,7 @@ ${REVEAL_HTML}`;
     if (!this.scene) throw new Error('Hud.playSingularity before bind()');
     if (this.singularityTriggered || this.singularity.isActive) return;
     this.singularityTriggered = true;
-    this.reveal.close(false);
+    this.reveal.close();
     // Whatever is still landing lands now: the finale unwinds the run's whole stack.
     this.layerStack.flushTo(depth, 'endless');
     this.layerStack.foldPicture();
@@ -1655,7 +1642,6 @@ ${REVEAL_HTML}`;
       root: this.root,
       words: text('end-card.ending.message'),
       cursorWarp: (warp) => this.scene!.setCursorWarp(warp),
-      worldWarp: (warp) => this.scene!.setWorldWarp(warp),
       hole: () => this.scene!.landauerHoleCss(),
       wake: (w) => this.scene!.wakeHole(w),
       viewShift: (px) => this.scene!.setViewShift(px),
@@ -1663,7 +1649,6 @@ ${REVEAL_HTML}`;
         blocks: this.layerStack.blockEls(),
         counter: this.layerStack.depthEl,
       },
-      origin: () => this.scene!.landauerCenterCss(),
       onShowCard: () => {
         // The run ends here and not sooner: a reload during the finale plays it again. (The debug finale's run may stop short of the bottom.)
         const g = this.game;

@@ -18,21 +18,10 @@ are in `docs/sound-derivation.md`.
     purpose. Bit Flip and WOMM keep their smooth climb (every step higher than the last, so the steps between its
     ends are not notes), from C4 to G5; Bit Flip's chord lands on C, WOMM freezes on G.
   - A voice that is deliberately not a note says why: `unkeyed: 'drum'` (a thud's drop) or `'climb'`.
-- **The layers' beds and the finale's score are in C minor, and going deeper means falling in pitch.** Each layer
-  has a home note, `sound.root` in its module.
-  - Daily is a descending C minor arpeggio: Application C4 · Runtime G3 · Libraries Eb3 · OS userspace C3 ·
-    Kernel G2 · Drivers Eb2 · Firmware C2 · Ring −1 G1 · Ring −2 (silent) · Ring −3 C1.
-  - Endless runs down the C minor scale through its extra layers and holds a C1 pedal from Ring −3 to the Landauer
-    limit. That C1 is the note the finale resolves to.
-  - The deep layers differ by their upper "colour" voice, not their root.
-  - The Endless kernel has six layers and only four scale notes between C3 and Eb2, so they pair up (owner,
-    2026-12-06): System call entry Bb2 · Virtual file system Ab2 · Memory management G2 and Block layer G2 (the two
-    "data" layers; colour D, then Bb) · Scheduler F2 and Interrupts F2 (the two "time" layers; colour C, then Ab).
-    Microcode holds the C1 pedal with an Ab colour (a minor sixth, between the ME and Microarchitecture).
-- **True Endless (the machine's dreams) is in C major,** the key of the finale's pop-out bloom: Slab Spa C4,
-  Kthread Kabin G3.
-- Notes and scales live in `src/audio/tonal.ts`. A bed voice is `interval` semitones above its layer's root.
-- **New sounds:** a new game sound effect takes its notes from `N`/`N4`; a layer's bed voice from its root and key.
+- **The finale's score is in C minor** until it opens out in C major at the end. (The layers' own beds, and the descent in C minor they
+  made, went with the 2D world: no layer has a bed.)
+- Notes and scales live in `src/audio/tonal.ts`.
+- **New sounds:** a new game sound effect takes its notes from `N`/`N4`.
   Unpitched sounds (clicks, noise bursts) are exempt.
 
 ## What makes a sound: three kinds of trigger
@@ -41,25 +30,18 @@ are in `docs/sound-derivation.md`.
    makes a sound, short and dry. It is feedback, so it never waits and never swells.
 2. **The game answers** (a tier reveal, a dive, landing, crossing a layer boundary, the end of the day): these are
    the music moments. Their weight scales with the tier, from a tick for Off-by-one up to an event for Bit Flip.
-3. **The world is alive** (critter calls and exits, ambient micro-foley, setpiece events): these come only from
-   something visible on screen, are rate-limited (`playAmbientEvent`, 1.8 s), and never come from a timer.
-   - Micro-foley needs its layer's ambient animation to call `pulse(x, y)` at a visible moment: the IRQ pulses
-     crossing mid-screen (`irqPulse`), or a dust mote glinting every few seconds (`glint`, for layers whose dust
-     barely moves). `src/layers/shared/ambient-kit.test.ts` fails if a layer has a foley recipe nothing triggers.
-   - A setpiece with discrete events (a capsule arriving, a wagon coupling, a car passing) gives `setpiece.event(t)`,
-     a count of them on the clock its drawing uses, and `sound.setpiece`; when the count ticks on the player's layer
-     the scene plays it through the same rate limit (`playSetpieceEvent`). The two come together (`src/layers/index.ts`
-     enforces it). First used by the Endless kernel split (owner, 2026-12-06).
+3. **The world is alive** (what critters and props do, a stage's or a critter's music): these come only from something
+   visible in the room, and take turns ("What critters and props do" below).
 - Anything else needs a reason written here. A sound with no visible cause reads as a bug, the same as a flicker.
 
 ## World sounds ring out; arriving has a flourish
 
 - **World sounds ring out** on the finale's bus (`ringOut` in `src/audio/sound.ts`; `makeBus` in
-  `singularity-score.ts`): lo-fi, a 0.26 s console echo and a 2.6 s reverb, so a critter's call or a machine's
-  click hangs in the room for a moment (owner, 2026-12-06, SFX lab V1). The sends follow the layer's own reverb, so a
+  `singularity-score.ts`): lo-fi, a 0.26 s console echo and a 2.6 s reverb, so the notes of an arrival
+  hang in the room for a moment (owner, 2026-12-06, SFX lab V1). The sends follow the layer's own reverb, so a
   dry layer (Ring −3) stays dry. Game sound effects stay dry.
-- **Critter calls are on C major pentatonic** (C D E G A): each call keeps its random spread, moved to the nearest
-  note (`pentatonicKit`; SFX lab E5).
+- **A layer's own sounds are on C major pentatonic** (C D E G A) there: each keeps its random spread, moved to the nearest
+  note (`flourishKit`; SFX lab E5).
 - **Arriving in a new layer** plays its arrival flourish (`playArrival`; SFX lab R2): six of the layer's own sounds
   in turn (critter call, foley, setpiece, crossing), each falling further down the pentatonic and wider in stereo,
   on the bus, about 2–4 s with the tail. It is seen too: one cue per note fanning out from the cursor
@@ -97,21 +79,16 @@ the player's first key or tap, so an untouched intro plays without sound.
 
 ## Seeing sound: cues
 
-Every world sound shows where it came from (owner, 2026-12-06, SFX lab round 7; `src/render/sound-cues.ts`): a small
-pixel glyph pops out of the thing that made it and floats up for about a second.
+The notes of an arrival flourish are seen as well as heard (owner, 2026-12-06, SFX lab round 7; `src/render/sound-cues.ts`): a small
+pixel glyph for each pops out beside the cursor and floats up for about a second.
 
-- **By kind:** a note for a critter's call, a puff for a critter leaving, a spark for micro-foley, a burst for a
-  setpiece event. Each has a dark 1 px outline so it reads on light layers too.
-- **Reduced motion:** a still blink of corner brackets around the source instead.
+- **By kind:** a note for a critter's call, a spark for micro-foley, a burst for the layer's landmark or its crossing. Each has a dark
+  1 px outline so it reads on light rooms too.
+- **Reduced motion:** a still blink of corner brackets instead.
 - **World sounds only.** The player's sounds and the game's answers already have their own big visuals.
-- **Always shown, sound on or off:** they are part of the world's animation, and captions for players who can't
-  hear. The engine decides whether a world sound is due (`playCritter`, `playAmbientEvent`, `playSetpieceEvent`
-  return it) whether or not it is audible, so muting changes what you hear, never what you see.
-- **Where:** a critter reports its screen position with its call; an ambient pulse passes its own position to
-  `pulse(x, y)`; a setpiece with events says where they happen each frame (`SetpieceEnv.eventAt`, required with
-  `setpiece.event`; the scene fails loudly without it). An event whose spot is off screen makes no sound.
+- **Always shown, sound on or off:** they are captions for players who can't hear.
 
-In the 3D rooms the marks are solid things in the room itself (`docs/world3d.md`, "Sound marks").
+What critters and props do is marked by solid things in the room itself (`docs/world3d.md`, "Sound marks").
 
 ## What critters and props do: finished recordings
 
@@ -203,18 +180,7 @@ the squeezebox walker in Application or the barrel organ in Userspace.
 
 - **No layer has a bed** (owner, 2026-12-06, SFX lab: "I don't want to make constant drones everywhere, even when it
   doesn't sound like anything"). Between events a layer is quiet; its world sounds come from what you see.
-- **Things on screen can hum.** An entity with `hum` (`EntityDef.hum` in `src/render/v4/kit.ts`) plays its layer's
-  bed voices (`sound.drones`, moved to the nearest note of C major) while it is on screen. First and so far only: the
-  Kernel's furnace, breathing with its fire (`furnaceGlow`).
-  - One hum at a time: the humming thing nearest the screen's centre (`nearestHum`). It pans to the thing, and fades
-    and dulls as the thing nears the screen's edge (`HUM` in `src/audio/sound.ts`).
-  - Its level is the layer's `ambienceLevel` times the thing's own visible pulse, so it never sits on a steady tone
-    unless the thing is still (reduced motion).
-  - Each voice has a twin 6 cents sharp, for a slow chorus. Keep at least one voice at or above about G2
-    (`AUDIBLE_HZ`): laptop and phone speakers play nothing lower.
-- **It ducks** under sound effects (`duckAmbience`), and it stops in frozen states, in SFX-only mode and while the
-  page is in the background.
-- **A new hum needs a reason** the same as any sound: something on screen that visibly pulses or works.
+- Things on screen could hum in the 2D world (the Kernel's furnace); that went with it. What works in a room is heard as an act.
 
 ## Checked in code
 
@@ -222,22 +188,17 @@ the squeezebox walker in Application or the barrel organ in Userspace.
   from the next rooms at rest, back behind the prompt, whole bars in the loop.
 - `src/audio/sound-key.test.ts` plays every game sound effect into a recorder and fails if a note starts off C major
   (beyond a chorus detune of 10 cents, the Race copy aside).
-- `src/audio/tonal.test.ts` checks four things:
-  - every root and bed voice is a note of its stack's key;
-  - roots never rise going down any stack;
-  - the C endpoints: Application C4, Ring −3 C1, Landauer C1;
-  - every layer except a frozen one has bed voices (what its humming things play), and they are audible.
+- `src/audio/tonal.test.ts` checks the scale degrees and the snap to the nearest note.
 - `src/ui/tier-name-fx.test.ts` checks which beats each tier's run plays and when, and that reduced motion and a
   cancelled name are silent.
-- `src/audio/sound.test.ts` checks that no bed plays by itself, and that a hum plays its layer's voices (voice and
-  twin) while something hums and stops when it leaves.
+- `src/audio/sound.test.ts` checks that an arrival is six of the layer's own sounds, none on a frozen layer, and that the next answer cuts it.
 
 ## Engine reference
 
 ## Sound & favicon
 
-- **Procedural Web Audio (`src/audio/sound.ts`; each layer's timbre, drones and sound recipes are its `sound` profile in `src/layers/<layer-id>.ts`):** on by default (`prefs.sound = 'full'`, `prefs.volume = 3` / 75%), configured in the Settings modal (`src/ui/prefs-menu.ts`: Sound `MUTE / SFX / FULL`, 4-bar Volume `25–100%`, Typo correction `ASK / AUTO`, Motion `CALM / SYS / FULL`). Uses custom 25%/12.5% pulse waves, 2-op FM synthesis, `WaveShaperNode` bitcrushing, procedural stereo `ConvolverNode` reverb (wet mix adapts per layer, bone-dry in Ring −2/−3), `StereoPannerNode` + synchronized volume swells (Race condition, Memory leak, Heisenbug), a hum from one humming thing on screen (no layer has a bed: "Background noise" above) that ducks under active SFX, event-driven micro-foley, tactile UI key/switch clicks (`uiClick`, `uiSwitch`), quiet title-screen glitch micro-foley, synced dive/morph/tier/boundary SFX, plus an `exportWav()` helper. (Recorded `/sounds/<id>.wav` overrides existed but nothing ever loaded one: removed 2026-12-05; bring them back with a caller.)
-- **Endless finale score (orbit look; `src/audio/singularity-score.ts`, owner-approved "Amber" mix, 2026-11-30):** designed in the sound lab (`.lavish/singularity-sound.html`, a local, gitignored review page with the finale video and per-cue tracks). The hole wakes on a chorused pad and sub swell whose tail stretches into a warm string ensemble; a cascade of descending C minor runs (entries C7, G7, C6, G6 …, each cycling faster with the pops) in glass bells with the ensemble growing under them, blurring into a choir that slides down into the gulp; pops faintly tuned along the C/G cyclic descent, swallows sinking along it, a fast run down the key for the cursor's fall; then a grand C major bloom at the pop-out (the one stark turn). Cue times come from the orbit timeline itself (`orbitScoreBed` for the fixed part, `OrbitPull.scoreCues` for the per-run joins, pops and swallows). The bed (wake, cascade, choir, Landauer hit, cursor run, gulp swell) is too dense to synthesize live (the cascade peaks at ~270 notes/s and the real-time audio thread stalls, so the sound cut out mid-finale): it is rendered offline once at 22.05 kHz (the bus already cuts above 12.5 kHz; several times faster than 48 kHz), in the background when an Endless run starts (`prepareSingularityScore`; the debug demo starts it as it dives, never waiting on it), building its nodes in chunks at offline suspend points, and played back as a buffer, joining late at the right offset if it isn't ready. Only the per-run cues are synthesized live, by a lookahead scheduler (0.7 s ahead). Verify with the audio clock (`ctx.currentTime` keeping pace with wall time), not frame times. The lens and sheet looks keep the older procedural pull/blackout/explode sounds.
+- **Procedural Web Audio (`src/audio/sound.ts`; each layer's timbre and sound recipes are its `sound` profile in `src/layers/<layer-id>.ts`):** on by default (`prefs.sound = 'full'`, `prefs.volume = 3` / 75%), configured in the Settings modal (`src/ui/prefs-menu.ts`: Sound `MUTE / SFX / FULL`, 4-bar Volume `25–100%`, Typo correction `ASK / AUTO`, Motion `CALM / SYS / FULL`). Uses custom 25%/12.5% pulse waves, 2-op FM synthesis, `WaveShaperNode` bitcrushing, procedural stereo `ConvolverNode` reverb (wet mix adapts per layer, bone-dry in Ring −2/−3), `StereoPannerNode` + synchronized volume swells (Race condition, Memory leak, Heisenbug), tactile UI key/switch clicks (`uiClick`, `uiSwitch`), quiet title-screen glitch micro-foley, synced dive/morph/tier/boundary SFX, plus an `exportWav()` helper. (Recorded `/sounds/<id>.wav` overrides existed but nothing ever loaded one: removed 2026-12-05; bring them back with a caller.)
+- **Endless finale score (`src/audio/singularity-score.ts`, owner-approved "Amber" mix, 2026-11-30):** designed in the sound lab (`.lavish/singularity-sound.html`, a local, gitignored review page with the finale video and per-cue tracks). The hole wakes on a chorused pad and sub swell whose tail stretches into a warm string ensemble; a cascade of descending C minor runs (entries C7, G7, C6, G6 …, each cycling faster with the pops) in glass bells with the ensemble growing under them, blurring into a choir that slides down into the gulp; pops faintly tuned along the C/G cyclic descent, swallows sinking along it, a fast run down the key for the cursor's fall; then a grand C major bloom at the pop-out (the one stark turn). Cue times come from the orbit timeline itself (`orbitScoreBed` for the fixed part, `OrbitPull.scoreCues` for the per-run joins, pops and swallows). The bed (wake, cascade, choir, Landauer hit, cursor run, gulp swell) is too dense to synthesize live (the cascade peaks at ~270 notes/s and the real-time audio thread stalls, so the sound cut out mid-finale): it is rendered offline once at 22.05 kHz (the bus already cuts above 12.5 kHz; several times faster than 48 kHz), in the background when an Endless run starts (`prepareSingularityScore`; the debug demo starts it as it dives, never waiting on it), building its nodes in chunks at offline suspend points, and played back as a buffer, joining late at the right offset if it isn't ready. Only the per-run cues are synthesized live, by a lookahead scheduler (0.7 s ahead). Verify with the audio clock (`ctx.currentTime` keeping pace with wall time), not frame times. Under reduced motion the finale keeps the older procedural pull/blackout/explode sounds.
 - **Built asleep while the game loads** (`SoundEngine.prepare`, called in `main.ts`; why: `docs/performance.md`): the first touch wakes it (`unlock`). Until then nothing plays, as `ensureCtx` returns null: sounds would pile up on the stopped clock and burst out together.
 - **Background silence (owner, 2026-11-28; fixed, not a setting):** while the tab is hidden or the window unfocused, the AudioContext is suspended and nothing plays (`SoundEngine.setBackground`, wired in `main.ts` to `visibilitychange`, `blur` and `focus`); everything resumes when the page is back.
 - **`sounds/` directory:** kept locally and gitignored (`/sounds/` in `.gitignore`) for now while SFX are generated procedurally in JS; if custom recorded audio assets are added later, remove `/sounds/` from `.gitignore` to track them.

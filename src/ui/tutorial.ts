@@ -397,7 +397,7 @@ export class Tutorial {
     scene?.setTarget(0, reducedMotion());
     this.host.layerStack.flushTo(0, 'daily');
     this.host.card.hide();
-    this.host.reveal.close(true);
+    this.host.reveal.close();
     this.host.setWatchdog(1, ANSWER_MS, false);
 
     // Load the real programming-language bank (cached after first run).
@@ -541,7 +541,7 @@ export class Tutorial {
     this.host.root.classList.remove('in-tutorial', 'tut-step-intro', 'tut-step-endcard', 'tut-has-dock');
 
     this.host.reveal.setNextLabel(`${text('console.next')} ▾`);
-    this.host.reveal.close(true);
+    this.host.reveal.close();
     this.host.scene()?.setVignette(false);
     this.host.card.hide();
     this.host.input.classList.remove('corrected');
@@ -739,7 +739,7 @@ export class Tutorial {
     if (!this.answer) return;
     this.step = 'bugs';
     this.clearTierTimers();
-    this.host.reveal.close(false);
+    this.host.reveal.close();
     this.setDim('medium');
 
     // Build the compact 7-tier bug ladder: the box appears first, then tiers pop in sequentially and the player's tier highlights in sync.

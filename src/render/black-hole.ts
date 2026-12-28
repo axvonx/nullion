@@ -1,15 +1,9 @@
 /**
- * The Landauer Limit's black hole, shared by the world and the Endless finale so they are one object.
- *
- * The Landauer setpiece (`layers/landauer.ts`) draws it idle: the shadow, a dim event horizon and a faint grey disk
- * turning slowly. When the player reaches the limit, the finale (`singularity-orbit.ts`) activates it: the world stops
- * drawing the idle disk and the finale draws the same particles at the same place, heating up and spinning faster,
- * over a horizon that brightens. Sizes are scene px; the centre is the setpiece's `bot + 46`.
+ * The Landauer limit's black hole: the shape of its disk, and what the Endless finale (`singularity-orbit.ts`) and the
+ * room it is in (`world3d/`) tell each other about it. The door to the Void (`void-hole.ts`) is the same disk again.
  */
 
 export const HOLE = {
-  /** Shadow radius. */
-  R: 40,
   /** The disk runs from diskIn·R to diskOut·R, tilted: its vertical extent is `tilt` of its horizontal. */
   diskIn: 1.35,
   diskOut: 3.7,
@@ -47,7 +41,7 @@ export function diskPoint(p: DiskParticle, R: number, phase: number): { r: numbe
   return { r, a: p.a - phase * Math.pow((R * HOLE.diskIn) / r, 1.5) };
 }
 
-/** Where the finale puts a world object this frame: its centre (scene px), turn, scale and opacity. */
+/** Where the finale puts the cursor this frame: its centre (scene px), turn, scale and opacity. */
 export interface OrbitPose {
   x: number;
   y: number;
@@ -64,11 +58,8 @@ export interface HoleSpot {
   x: number;
   y: number;
   r: number;
-  /**
-   * Who draws it. `flat`: the 2D world, and the finale takes its disk over. `room`: a 3D room, which wakes its own disk
-   * (`HoleWake`). `still`: a room's still picture, which can't wake.
-   */
-  by: 'flat' | 'room' | 'still';
+  /** Who draws it: a 3D `room`, which wakes its own disk (`HoleWake`), or a room's `still` picture, which can't wake. */
+  by: 'room' | 'still';
 }
 
 /** What the finale asks of a 3D room's hole. */
@@ -79,27 +70,4 @@ export interface HoleWake {
   heat: number;
   /** How far the room's things are on their way into it, 0 to 1. */
   fall: number;
-}
-
-let drawnAt: { x: number; y: number } | null = null;
-
-/** The Landauer setpiece notes where it drew the hole this frame (scene px), so the finale lines up with it exactly. */
-export function noteHoleDrawn(x: number, y: number) {
-  drawnAt = { x, y };
-}
-
-/** Where the world last drew the hole (scene px), or null if it never has. */
-export function holeDrawnAt(): { x: number; y: number } | null {
-  return drawnAt;
-}
-
-let active = false;
-
-/** While the finale owns the hole, the world draws only its shadow and horizon (the finale draws the disk). */
-export function setHoleActive(on: boolean) {
-  active = on;
-}
-
-export function holeActive(): boolean {
-  return active;
 }

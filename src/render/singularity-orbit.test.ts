@@ -54,19 +54,13 @@ describe("whose hole it is", () => {
     const asked: HoleWake[] = [];
     const pull = new OrbitPull({
       root: document.body, vw: 1280, vh: 800, scene: { left: 0, top: 0, width: 1280, height: 800, sw: 427, sh: 267 },
-      hole: () => ({ x: 640, y: 400, r: 236, by }), wake: (w) => asked.push(w), diskPhase0: 0, stack: null, cards: [], toCss: (v) => v,
+      hole: () => ({ x: 640, y: 400, r: 236, by }), wake: (w) => asked.push(w), stack: null, cards: [], toCss: (v) => v,
     });
     for (let p = 0; p <= 0.4; p += 0.05) pull.render(ctx as never, p, 1); // before the stack's names: nothing else is drawn pixel by pixel
     pull.dispose();
     vi.restoreAllMocks();
     return { own, asked };
   };
-
-  it('draws the disk itself over the flat world', () => {
-    const { own, asked } = play('flat');
-    expect(own).toBeGreaterThan(1000);
-    expect(asked).toEqual([]);
-  });
 
   it('leaves a 3D room its own hole, so there are never two, and wakes it: hotter, faster, everybody in', () => {
     const { own, asked } = play('room');
@@ -83,7 +77,6 @@ describe("whose hole it is", () => {
   it("only lights the horizon of a still picture's hole, which can't wake", () => {
     const { own, asked } = play('still');
     expect(own).toBeGreaterThan(0);
-    expect(own).toBeLessThan(play('flat').own / 2);
     expect(asked).toEqual([]);
   });
 });

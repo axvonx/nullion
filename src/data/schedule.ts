@@ -74,7 +74,7 @@ const WHEN_RULES = [
 
 /** bank/themes.md: `| when | event | theme | prompts |`. `when` is one of WHEN_RULES; day rules pin their prompts
  * onto the day, month and range rules boost them (MONTH_BOOST). `event` is a stable kebab-case key for the visual side
- * (sky banners, event entities, screen effects: eventsOn). Prompts may be `—` while a theme's categories are unbuilt. */
+ * (docs/events.md: nothing reads it yet). Prompts may be `—` while a theme's categories are unbuilt. */
 export function parseThemes(text: string): Themes {
   const out = new Map<string, { event: string; theme: string; ids: string[] }>();
   for (const [n, line] of text.split('\n').entries()) {
@@ -131,17 +131,6 @@ function inPeriod(when: string, d: Date): boolean {
   if (!r) return false;
   const [from, to, x] = [r[1]!, r[2]!, md(d)];
   return from <= to ? x >= from && x <= to : x >= from || x <= to;
-}
-
-/** The events on a local date (day observances and the months or ranges covering it), for the visual side: sky
- * banners at Application, event entities further down, screen effects. */
-export function eventsOn(themes: Themes, d: Date): { event: string; theme: string; kind: 'day' | 'period' }[] {
-  const out: { event: string; theme: string; kind: 'day' | 'period' }[] = [];
-  for (const [when, { event, theme }] of themes) {
-    if (inPeriod(when, d)) out.push({ event, theme, kind: 'period' });
-    else if (onDay(when, d)) out.push({ event, theme, kind: 'day' });
-  }
-  return out;
 }
 
 /** The categories a date pins and boosts under bank/themes.md. */

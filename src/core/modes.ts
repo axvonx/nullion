@@ -142,7 +142,7 @@ export interface ModeRules {
   readonly layerPerFrameH: number;
   /** World px per frame inside the last (open-ended) layer. */
   readonly lastLayerPxPerFrame: number;
-  /** The layer where kernel rain and auto scanlines start; null: this mode has neither. */
+  /** The first layer inside the kernel, where the house of a finished run goes below ground (src/ui/house); null: this mode has none. */
   readonly kernelLayerId: LayerId | null;
   /** Boundary crossing effect for a boundary label with no entry in the scene's table. */
   readonly unlistedCrossFx: 'tear' | undefined;
@@ -263,7 +263,6 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     backtraceHeading: () => text('end-card.backtrace.endless'),
     layerPerFrameH: 3.5,
     lastLayerPxPerFrame: 6,
-    // Cozy pocket universes: no kernel rain or auto scanlines.
     kernelLayerId: null,
     unlistedCrossFx: 'tear',
     soundLayerId: 'slab-spa',

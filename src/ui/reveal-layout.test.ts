@@ -19,8 +19,8 @@ const VIEWPORTS = [
 
 describe('reveal layout', () => {
   for (const [vw, vh] of VIEWPORTS)
-    for (const [railed, dpr] of [[false, 1], [true, 1], [false, 2]] as const)
-      it(`never overlaps at ${vw}×${vh}${railed ? ' with the debug rail' : ''}${dpr > 1 ? ` at ${dpr}x` : ''}`, () => {
+    for (const dpr of [1, 2])
+      it(`never overlaps at ${vw}×${vh}${dpr > 1 ? ` at ${dpr}x` : ''}`, () => {
         const bad: string[] = [];
         const scale = pixelScale(vw, vh, dpr);
         const rows = Math.ceil(vh / scale);
@@ -33,7 +33,7 @@ describe('reveal layout', () => {
               { name: 'Time’s up', answer: '', line: 'No answer, so no frames this round.', lowKey: true },
             ];
             for (const t of reveals) {
-              const L = revealLayout(vw, vh, mark, t, railed);
+              const L = revealLayout(vw, vh, mark, t);
               const where = `${layer.id} / ${t.name} (sink=${sink})`;
               const boxes = { name: L.name, mark: L.mark, body: L.body, console: L.console };
               const keys = Object.keys(boxes) as (keyof typeof boxes)[];

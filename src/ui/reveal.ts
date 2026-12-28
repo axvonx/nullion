@@ -247,9 +247,9 @@ export class Reveal {
   }
 
   /** Close any open reveal immediately without advancing the game (used by the interactive tutorial). */
-  close(unstickZLayers = true) {
+  close() {
     this.onUnwind = undefined;
-    this.hide(unstickZLayers);
+    this.hide();
   }
 
   /** A new game: close any reveal, forget the shown round and any demo, and count the layers down to its depth as reached. */
@@ -280,7 +280,7 @@ export class Reveal {
     sound.stopReactions();
     sound.unwind(layerAt(this.host.scene()?.displayDepth ?? 0, g?.mode).id);
     if (!isLastRound) this.host.scene()?.arrive();
-    this.hide(!isLastRound);
+    this.hide();
     if (this.onUnwind) this.onUnwind(now);
     else g?.advance(now);
   }
@@ -298,7 +298,6 @@ export class Reveal {
         toCss(window.innerHeight),
         scene.markCss(),
         { name: this.name.textContent ?? '', answer: this.answer.textContent ?? '', line: this.line.textContent ?? '', lowKey: kind === 'timeout' },
-        scene.uiReserveRightCss > 0,
       );
       const st = el.style;
       // The cursor's bracket is cut out of the reveal, so the name's effects (Memory leak's drops, Null pointer's
@@ -503,7 +502,7 @@ export class Reveal {
     this.nextBtn.focus({ preventScroll: true });
   }
 
-  private hide(unstickZLayers = true) {
+  private hide() {
     if (!this.open) return;
     this.open = false;
     clearTimeout(this.fadeTimer);
@@ -516,7 +515,7 @@ export class Reveal {
     this.showBtn.hidden = true;
     const scene = this.host.scene();
     scene?.setVignette(false);
-    scene?.setHold(false, unstickZLayers);
+    scene?.setHold(false);
     const el = this.el;
     el.classList.add('out');
     this.fadeTimer = window.setTimeout(() => {

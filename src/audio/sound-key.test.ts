@@ -7,7 +7,7 @@ import { SoundEngine, type FmVoiceOpts, type VoiceOpts } from './sound';
 /**
  * The game's sound effects are in C major (docs/sound.md, "Tonal map"; owner 2026-12-06): every note a player or
  * answer sound plays starts on a note of C major. Glides may end between notes; a thud's drop and the Bit Flip / WOMM
- * climb are marked `unkeyed` and exempt. The layers' own world sounds (critters, foley, setpieces, crossings) and the
+ * climb are marked `unkeyed` and exempt. The layers' own sounds (their arrival flourishes and crossings) and the
  * finale are not game SFX and are not checked here.
  */
 
@@ -97,10 +97,9 @@ describe('game sound effects are in C major', () => {
   });
 });
 
-describe('critter calls and arrival flourishes are on C major pentatonic', () => {
+describe('arrival flourishes are on C major pentatonic', () => {
   const { notes, play } = recordingEngine();
   for (const id of ALL_LAYER_IDS) {
-    play(`playCritter ${id}`, (s) => s.playCritter(id, 0.2));
     play(`playArrival ${id}`, (s) => s.playArrival(id));
   }
 

@@ -4,7 +4,7 @@ import { formatLocalDate, puzzleNumber, EPOCH } from '../core/day';
 import { parseIndex } from './bank-format';
 import {
   CLUSTER_GAP, CURATION, FIRST_CLASS, HARD_MIN, MAX_HARD, MAX_PER_DOMAIN, MIN_DAYS_AHEAD, OPENER_MAX, SCHEDULE_DAYS_AHEAD, extendSchedule, scheduleDaysAhead,
-  formatSchedule, liveCuration, parseClusters, parseEntry, parseReserved, parseSchedule, parseThemes, rotation, themesOn, eventsOn,
+  formatSchedule, liveCuration, parseClusters, parseEntry, parseReserved, parseSchedule, parseThemes, rotation, themesOn,
 } from './schedule';
 
 const indexPath = new URL('../../bank/index.md', import.meta.url);
@@ -239,7 +239,6 @@ describe('daily schedule', () => {
       expect(on(2026, 7, 31).pins).toEqual(['d']); // last Friday of July 2026
       expect(on(2026, 7, 24).pins).toEqual([]);
       expect(on(2027, 1, 2).boosts).toEqual(['f']); // a range wrapping the year
-      expect(eventsOn(t, new Date(2026, 10, 30)).map((e) => e.event)).toEqual(['cyber-monday', 'once']);
     });
 
     it('boosted categories come up noticeably more often', () => {

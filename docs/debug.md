@@ -45,7 +45,7 @@ screenshots of the old surfaces and the B × D hybrid prototypes, is in `.lavish
   in the inspector's pin row and on the Now tab; on desktop, closed, also as chips above the 🐞. Phones keep only
   the 🐞 when closed (chips would cover the console). Stored in `nullion.debug.registry`; first-run pins are
   `DEFAULT_PINS` in `entries.ts`.
-- **Link** copies `?endless`, `?seed`, `?look.*` and (scroll mode) `?depth` for the current state; settings that a
+- **Link** copies `?endless`, `?look.*` and (scroll mode) `?depth` for the current state; settings that a
   link can't carry yet are named in the notice. Clipboard writes fail on plain-http LAN addresses (a phone on the dev
   server): a prompt shows the text instead.
 - **The first-run intro:** Run → First-run intro, or `?intro=1`; any other query keeps it from playing (`docs/intro.md`).
@@ -65,7 +65,7 @@ saved from the Now diff and loadable as links. They need small game entry points
 
 ## The 3D world's viewer (`?world=3d`)
 
-The daily's 3D world (`docs/world3d.md`) with a panel that plays each way down slowly. `?world=2d` shows the old drawn world.
+The daily's 3D world (`docs/world3d.md`) with a panel that plays each way down slowly.
 
 - Options: `&day3d=N` (which day's critters), `&load=N` (rooms down to depth N stand before it says it is loaded),
   `&dive=fall` (the usual fall everywhere), `&noviewer` (no panel). `&from=workshop` takes the rooms from the built pages in

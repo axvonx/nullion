@@ -1,7 +1,7 @@
 import { enforce } from '../core/enforce';
 import type { TierId } from '../core/tiers';
 import { FONT, hash } from './art-common';
-import type { Collectibles } from './collectibles';
+import type { ReactionBoxes } from './reaction-boxes';
 import { CASCADE, PAGE_FAULT, WOMM, jiggleClock, jiggleProps, jiggleReach, jiggleSlow } from './reaction-fx';
 import { BAYER16, get2d, type Surface } from './surface';
 
@@ -92,7 +92,7 @@ export class ReactionPaint {
   }
 
   /** Paint this frame's reaction over the world, under the vignette and the cursor. */
-  draw(s: Surface, props: Collectibles, f: ReactionPaintFrame) {
+  draw(s: Surface, props: ReactionBoxes, f: ReactionPaintFrame) {
     const { ctx, W, H } = s;
     const { now, act, reduced } = f;
     // Null pointer: dereferencing an unmapped page. Page-aligned voids open near the cursor, then fault back in.

@@ -31,23 +31,8 @@ import { startFavicon } from './ui/favicon';
 import { rowsOf } from './ui/end-card';
 import { Hud } from './ui/hud';
 import { READ_MS } from './game/game';
-import themesText from '../bank/themes.md?raw';
-import { eventsOn, parseThemes } from './data/schedule';
-import { setActiveEvents } from './render/v4/events';
 import { loading } from './loading/screen';
 import { progress } from './loading/progress';
-
-// Event days (docs/events.md): today's day observances from bank/themes.md put their props and banner in the world.
-// `?event=cyber-monday` previews one (comma-separated for several; `?event=` for none) in every build: it changes no
-// saved state, only what the world looks like.
-{
-  const param = new URLSearchParams(location.search).get('event');
-  setActiveEvents(
-    param !== null
-      ? param.split(',').filter(Boolean)
-      : eventsOn(parseThemes(themesText), new Date()).filter((e) => e.kind === 'day').map((e) => e.event),
-  );
-}
 
 /**
  * Dev server and `npm run build:debug` include the 🐞 menu; `npm run build` strips it. Kept as a local constant
@@ -158,10 +143,6 @@ async function boot() {
   // The game in play and its saves (src/game/session.ts): one per (re)start, set by startDay().
   let session!: Session;
   let game!: Game;
-  // Debug deep link: ?seed=N pins v4's world seed (otherwise it is the day's puzzle number).
-  const seedParam = DEBUG ? new URLSearchParams(location.search).get('seed') : null;
-  const seedOverride = seedParam === null ? undefined : Number(seedParam);
-  if (seedOverride !== undefined) enforce(Number.isInteger(seedOverride), `?seed must be an integer, got ${seedParam}`);
   const flushSave = () => session.flush();
   // Entering Endless from the end card teleports into the run (no title screen); set until that game is up.
   let teleport = false;
@@ -175,7 +156,7 @@ async function boot() {
 
 
   // The 3D rooms (src/render/world3d/), one world per day and stack. True Endless keeps the drawn world. A machine that could not carry them gets their still
-  // pictures for a week or until the game's next version (which may be lighter), then another try. Debug: ?world=2d keeps the old drawn world, ?world=3d brings the dive viewer.
+  // pictures for a week or until the game's next version (which may be lighter), then another try. Debug: ?world=3d brings the dive viewer.
   const stillUntil = store.record('world.still', { decode: (json) => ({ game: '', ...sameShape({ until: 0 }).decode(json) }) });
   const worldParam = DEBUG ? new URLSearchParams(location.search).get('world') : null;
   let world: { day: number; mode: StackMode; rooms: string; music: string; dive: Dive } | undefined;
@@ -194,7 +175,7 @@ async function boot() {
   const showWorld = (mode: StackMode, day: number) => {
     const { rooms, music: pick, musicRest } = settings.get();
     const music = `${pick} ${musicRest}`;
-    if ((world?.day === day && world.mode === mode && world.rooms === rooms && world.music === music) || worldParam !== null) return;
+    if ((world?.day === day && world.mode === mode && world.rooms === rooms && world.music === music) || worldParam === '3d') return;
     world?.dive.dispose();
     world = undefined;
     scene.backdrop = undefined;
@@ -308,10 +289,6 @@ async function boot() {
       : null;
     scene.setStackMode(mode);
     showWorld(mode, daySeed);
-    // Everyone sees the same world on a given day: landmarks and scatter are both seeded by the puzzle (or ?seed=N).
-    // An Endless run builds its own world from its run seed (a resumed run gets the same one back).
-    const worldSeed = seedOverride ?? (rules.promptSource === 'pool' ? game.seed : daySeed);
-    scene.setWorldSeed(worldSeed, seedOverride ?? worldSeed * 997);
     if (teleport) hud.expectIntro();
     // Only a real daily game counts toward stats: the same rule as the save (Endless and every debug mode never do).
     hud.setGame(game, formatLocalDate(date), shown.persisting
@@ -405,7 +382,7 @@ async function boot() {
     hud.setScrollMode(true);
     scene.setTarget(d, true);
   }
-  // Debug deep link: ?look.<slot>=<value> sets a look (and saves it, like the menu does), e.g. ?look.rain=hex.
+  // Debug deep link: ?look.<slot>=<value> sets a look (and saves it, like the menu does), e.g. ?look.cursor=block.
   if (DEBUG) {
     for (const [k, v] of new URLSearchParams(location.search)) {
       if (!k.startsWith('look.')) continue;
@@ -465,19 +442,17 @@ async function boot() {
     if (game.tick(wall)) hud.onPhaseChange();
     flushSave();
     fetchAhead(wall);
-    // Behind the intro's black nothing of the world shows, so it neither draws nor hums.
+    // Behind the intro's black nothing of the world shows, so it is not drawn.
     if (scene.backdrop) scene.backdrop.held = !hud.worldMayBuild;
     // behind the loading screen the old world stands still, and the new one is drawn twice (it takes its size from that), then only built
     if (world && (teleport ? now - enteredAt > WHITE_MS : loading.covers && (drawn.get(world.dive) ?? 0) >= 2)) {
-      sound.setHum(null);
       if (!teleport) world.dive.unseen();
     } else if (hud.manualHidesWorld && !scene.diving) {
-      scene.backdrop?.unseen(true); // its hum and music go on; a dive is let finish, for the round waits for it
+      scene.backdrop?.unseen(true); // its music goes on; a dive is let finish, for the round waits for it
     } else if (hud.worldShows) {
       scene.tick(now);
       if (world) drawn.set(world.dive, (drawn.get(world.dive) ?? 0) + 1);
     } else {
-      sound.setHum(null);
       scene.backdrop?.unseen();
     }
     // It makes the page wait: behind the loading screen, and only once the first room is on its way in its worker, which this must not hold up.

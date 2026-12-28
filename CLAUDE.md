@@ -28,14 +28,14 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 ## Commands
 
 - `npm run dev`: dev server with the 🐞 debug inspector (`src/debug/`, see `docs/debug.md`): ` opens it, / searches every control; tabs Now (changes from defaults, pins) · Run · World · Looks · Events (the demos) · Quips · Data. Every control is declared once in `entries.ts`.
-- `npm test`: vitest. Covers core rules, matching, data integrity, obvious-answer checks, the game loop, Field Manual registry/store (`src/game/manual.test.ts`), v4 placement (`V4_SWEEP=1` for a 200-seed sweep), reaction timelines (`src/render/reaction-fx.test.ts`), reveal layout overlaps (`src/ui/reveal-layout.test.ts`), RHS layer stack (`src/ui/layer-stack.test.ts`), the HUD flow in happy-dom (`src/ui/hud.test.ts`), and the content pipeline's regression tests (`scripts/bank/tests`, stdlib unittest, run by `src/pipeline-scripts.test.ts`: a pipeline fix gets a test there).
+- `npm test`: vitest. Covers core rules, matching, data integrity, obvious-answer checks, the game loop, Field Manual registry/store (`src/game/manual.test.ts`), reaction timelines (`src/render/reaction-fx.test.ts`), reveal layout overlaps (`src/ui/reveal-layout.test.ts`), RHS layer stack (`src/ui/layer-stack.test.ts`), the HUD flow in happy-dom (`src/ui/hud.test.ts`), and the content pipeline's regression tests (`scripts/bank/tests`, stdlib unittest, run by `src/pipeline-scripts.test.ts`: a pipeline fix gets a test there).
 - `npm run typecheck`
 - `npm run build`: production build into `dist/`. The debug menu is stripped out.
 - `npm run build:debug`: same, with the debug menu, into `dist-debug/`.
 - `npm run hooks` (once per clone): installs `scripts/hooks/pre-push`, which refuses a push whose `bank/index.md` doesn't match the commit's own bank files (it checks the commit in a throwaway worktree, not your working tree).
 - `npm run review`: the review surface for the `REVIEW-*.md` sheets (`review/`, http://127.0.0.1:4871); it writes ticks and `owner:` lines into the sheets (`docs/review-sheets.md`).
-- Debug deep links: `?depth=N` opens scroll-only mode parked at depth N. `?look.<slot>=<value>` sets a look (saved like the menu does), e.g. `?look.rain=hex`. The daily and Endless are drawn as 3D rooms (`docs/world3d.md`), True Endless as the seeded 2D v4 world (`docs/world.md`).
-- More debug links: `?seed=N` pins v4's world seed; `?perf=1` times 120 scene frames and writes `PERF avg/p95/max` into the title and a box on the page (headless only schedules frames for screenshots, and virtual time freezes `performance.now()`, so measure over the DevTools protocol in real time).
+- Debug deep links: `?depth=N` opens scroll-only mode parked at depth N. `?look.<slot>=<value>` sets a look (saved like the menu does), e.g. `?look.cursor=block`. The daily and Endless are drawn as 3D rooms (`docs/world3d.md`).
+- More debug links: `?perf=1` times 120 scene frames and writes `PERF avg/p95/max` into the title and a box on the page (headless only schedules frames for screenshots, and virtual time freezes `performance.now()`, so measure over the DevTools protocol in real time).
 
 ## Locked design decisions
 
@@ -78,7 +78,7 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 ## Where things live (read the doc before working in that area)
 
 - `docs/world3d.md`: the 3D rooms, the daily's and Endless's: living rooms and stills, the fall, packing (`scripts/world3d/`).
-- `docs/world.md`: layers (`src/layers/`, one `LayerArt` module each, adding a layer), the v4 world (entities, placement, seeding, critters), render and HUD parts.
+- `docs/world.md`: layers (`src/layers/`, one `LayerArt` module each, adding a layer), render and HUD parts.
 - `docs/debug.md`: the debug inspector: registry, entries, pins, the Now diff, adding a control or demo, shortcuts, phone layout.
 - `docs/gameplay-ui.md`: looks (`LOOK_SLOTS`), reduced motion, the end card, in-play animation (title, dives, tier reactions, reveal, RHS stack), Field Manual UI and files, console forms, art and UI style pointers. Style guides: `docs/art-style.md`, `docs/ui-style.md`; Field Manual: `docs/field-manual.md` (+ `field-manual-style.md`).
 - `docs/answer-bank.md`: the bank format, matching, outside answers, what counts as an answer, the rules every bank edit obeys, and the map of the bank docs: `docs/bank-harvest.md` (building and re-sourcing with `scripts/bank/pipeline.py`, sources, recall, misses, Inbox, proposing, vetting), `docs/bank-names.md` (aliases, short forms, casing, search queries), `docs/bank-scoring.md` (tier evidence, recency).
@@ -89,7 +89,7 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 - `docs/performance.md`: what makes the game stutter, how to measure it (`scripts/perf/`), rooms in workers.
 - `docs/devices.md`: phones (visual viewport, keyboard) and big screens (pixel and UI scale).
 - `docs/writing.md`: the game's words in `writing/<surface>.md` and how code reads them.
-- `docs/events.md`: event days (Cyber Monday pilot built, the rest spec): sky banners, event entities and screen effects keyed by `bank/themes.md`'s `event` column via `eventsOn` in `src/data/schedule.ts`.
+- `docs/events.md`: event days, a spec with nothing built (the Cyber Monday pilot was 2D): `bank/themes.md`'s `event` column names them.
 - `docs/house.md`: the house of a finished run, the way back up its stack (`src/ui/house/`).
 - `docs/loading.md`: the loading screen (`src/entry.ts`, `src/loading/`), and baking its drawings again when a room changes.
 - `docs/intro.md`: the first-run intro (`src/ui/intro/`): who sees it, its shots, what it asks of the world.

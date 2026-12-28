@@ -1,17 +1,12 @@
 import { easeOutBack, easeOutCubic } from '../core/math';
 import { ENDLESS_LAYERS, type Layer, type LayerId, type StackMode } from '../core/layers';
-import { MODE_RULES, layerAt, layersFor, layerIndexAt, maxDepthFor, rulesFor } from '../core/modes';
+import { MODE_RULES, layerAt, layersFor, layerIndexAt, rulesFor } from '../core/modes';
 import { TIER_INK, type TierId } from '../core/tiers';
 import { look, reducedMotion } from '../looks';
 import { enforce } from '../core/enforce';
-import { FONT, SEAM_H, hash, type Art, type Band } from './art-common';
-import { LAYER_ART_V4, ensureWorldV4, prewarmNextBand, setActiveTopicV4, setEntityWarp } from './art-v4';
-import { type Box, Collectibles, type ManualTarget } from './collectibles';
-import { CritterSystem } from './critters';
+import { FONT, hash } from './art-common';
+import { type Box, ReactionBoxes } from './reaction-boxes';
 import { MANUAL_RARITIES, entryForCast, manualEntryById, manualStore, type ManualRarity } from '../game/manual';
-import { tagsForQuestion } from './v4/topics';
-import { FAR_F } from './v4/place';
-import type { WorldSpecV4 } from './v4/world';
 import { quantizeRow, snapColor } from './palettes';
 import { LAYER_ART } from '../layers';
 import { SPRITES, drawSprite, type Sprite } from './sprites';
@@ -22,24 +17,16 @@ import { ReactionPaint } from './reaction-paint';
 import { BAYER16, get2d, type Surface } from './surface';
 import { TitleGlitches } from './title-glitches';
 import { CURSOR_FRAC, MARK_RX, MARK_RY, coveredHeight, cursorNudge, cursorSinkRows, markCenter, markExtentX, markExtentY, pixelScale, sceneGrid, type CursorForm } from './cursor-geom';
-import { HOLE, holeDrawnAt, type HoleSpot, type HoleWake, type OrbitWarp } from './black-hole';
+import { type HoleSpot, type HoleWake, type OrbitWarp } from './black-hole';
 import type { TitleGlitchEvent } from '../ui/title-logo';
-import { arrivalNotes, sound, type HumAt } from '../audio/sound';
-import { toCss, uiZoom } from '../ui/ui-scale';
-import { SubPixelCamera } from './sub-pixel-camera';
+import { arrivalNotes, sound } from '../audio/sound';
+import { toCss } from '../ui/ui-scale';
 import { text } from '../text';
-import { activeEvents } from './v4/events';
-import { SoundCues, type CueKind } from './sound-cues';
-import { setpieceEventSpot } from './v4/setpieces';
-import { takeHums } from './v4/kit';
-import { nearestHum } from './hum';
+import { SoundCues } from './sound-cues';
 
 export { pixelScale } from './cursor-geom';
 
 const TOP_PAD = 40;
-/** The cursor sits in clear air this far down the screen, above the floating console. */
-
-
 /**
  * Visual height decoupled from frame span: each layer gets a base height plus a little per frame, so a 3-frame
  * layer still reads as a place and a 105-frame Endless layer doesn't drag on.
@@ -61,14 +48,6 @@ function buildLayerY(mode: StackMode): number[] {
 const LAYER_Y_BY_MODE = Object.fromEntries(
   (Object.keys(MODE_RULES) as StackMode[]).map((m) => [m, buildLayerY(m)]),
 ) as Record<StackMode, number[]>;
-/** Index of the layer where kernel rain and auto scanlines start; Infinity for a mode without them. */
-const KERNEL_INDEX_BY_MODE = Object.fromEntries(
-  (Object.keys(MODE_RULES) as StackMode[]).map((m) => {
-    const id = MODE_RULES[m].kernelLayerId;
-    return [m, id === null ? Infinity : layersFor(m).findIndex((l) => l.id === id)];
-  }),
-) as Record<StackMode, number>;
-
 /** World y of a depth in frames: piecewise linear through the layer thresholds. Dives, camera and deep links all use it. */
 export function worldY(depth: number, mode: StackMode = 'daily'): number {
   const stack = layersFor(mode);
@@ -80,18 +59,13 @@ export function worldY(depth: number, mode: StackMode = 'daily'): number {
   return ys[i]! + ((depth - l.from) / span) * (ys[i + 1]! - ys[i]!);
 }
 
-function bandTop(i: number, mode: StackMode = 'daily'): number {
-  return i === 0 ? -1000 : LAYER_Y_BY_MODE[mode][i]! - 12;
-}
-function bandBottom(i: number, mode: StackMode = 'daily'): number {
-  const stack = layersFor(mode);
-  return i === stack.length - 1 ? worldY(maxDepthFor(mode), mode) + 2000 : bandTop(i + 1, mode);
-}
-function layerIndexAtWorldY(y: number, mode: StackMode = 'daily'): number {
-  const stack = layersFor(mode);
-  let idx = 0;
-  for (let i = 0; i < stack.length; i++) if (y >= bandTop(i, mode)) idx = i;
-  return idx;
+/** The ground where there is no room to show: before the world is mounted, and for the frame in which it changes stacks. */
+const GROUND = '#07070b';
+
+/** A thing in view with a page in the Field Manual: where it is on screen, which entry and which layer it logs. */
+interface ManualTarget extends Box {
+  entryId: string;
+  layer: LayerId;
 }
 
 export const FORM_STYLE: Record<CursorForm, { fill: string; outline: string; alpha: number; blink: boolean }> = {
@@ -138,7 +112,7 @@ export interface Passage {
   depth(p: number): number;
 }
 
-/** Draws the whole world in place of the 2D layers: the daily's 3D rooms (src/render/world3d/). */
+/** Draws the whole world: the 3D rooms of the daily and Endless (src/render/world3d/). */
 export interface Backdrop {
   /** It is playing an entrance of its own. */
   readonly entering: boolean;
@@ -176,7 +150,7 @@ export interface Backdrop {
   held: boolean;
   /** A frame in which it is covered and not drawn: it may still get its rooms ready. */
   unseen(heard?: boolean): void;
-  /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. `busy`: a reaction or a dive is playing, so a long step would show. `waiting`: a dive stands still until the next room is there. `shift`: the view slid down by so many pixels (setViewShift). */
+  /** Paint the world for this frame over the whole canvas. False: it is another stack's world, so there is nothing to show yet. `busy`: a reaction or a dive is playing, so a long step would show. `waiting`: a dive stands still until the next room is there. `shift`: the view slid down by so many pixels (setViewShift). */
   draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; waiting?: boolean; covered?: boolean; shift?: number }): boolean;
 }
 
@@ -288,8 +262,6 @@ function shadeAt(s: Shade, x: number, y: number): number {
   return s.strength * (1 - t * t * (3 - 2 * t));
 }
 
-
-
 /**
  * The screen mirrors the cursor's tier reaction. The scene does the canvas side (black-out, leaked copies,
  * racing props, the frozen clock); the HUD reads this each frame and does the rest (grey, invert, racing panels).
@@ -320,8 +292,6 @@ interface Frame {
   ctx: CanvasRenderingContext2D;
   surf: Surface;
   stack: readonly Layer[];
-  /** Index of the layer where kernel rain and auto scanlines start (Infinity: none). */
-  kernelIdx: number;
   layerIdx: number;
   layer: Layer;
   /** The dive in progress, if any. */
@@ -330,10 +300,6 @@ interface Frame {
   worldFrozen: boolean;
   /** The tier whose reaction is acting. */
   act: TierId | undefined;
-  /** World y at the screen top. */
-  camY: number;
-  band: (i: number) => Band;
-  art: typeof LAYER_ART_V4;
 }
 
 /** Seen props: their hover pill's quiet gray. */
@@ -363,15 +329,8 @@ export class Scene {
    *  sighting (its toast and snapshot) but never writes game state itself. */
   collect: ((entryId: string, layer: LayerId) => { isNewEntry: boolean; isNewLayer: boolean }) | undefined;
   private ctx: CanvasRenderingContext2D;
-  private prev: HTMLCanvasElement;
-  private prevCtx: CanvasRenderingContext2D;
-  private prevValid = false;
   private scratch: HTMLCanvasElement;
   private scratchCtx: CanvasRenderingContext2D;
-  /** Upper layer redrawn here (W × SEAM_H), then dither-masked, so layers bleed into each other instead of meeting at a ruler line. */
-  private seam: HTMLCanvasElement;
-  private seamCtx: CanvasRenderingContext2D;
-  private seamMask: HTMLCanvasElement;
   /** Cached 1×2 scanline patterns (normal & subtle 1-bit) so scanlines draw in 1 fillRect instead of H/2 calls. */
   private scanlinePat: CanvasPattern | null = null;
   private scanlineOneBitPat: CanvasPattern | null = null;
@@ -393,9 +352,9 @@ export class Scene {
   private depth = 0;
   /** The camera's depth: follows the cursor with a slight lag, so a dive visibly leads. */
   private cam = 0;
-  /** Set only by a debug build. */
+  /** The world behind everything (src/render/world3d/mount.ts); undefined until it is mounted. */
   backdrop: Backdrop | undefined;
-  /** The backdrop drew this frame's world, so the 2D world's own finish (palette, scanlines, ambience) stays off it. */
+  /** The backdrop drew this frame's world (else the plain ground stands in for it). */
   private backdropOn = false;
   /** What the room should be acting out now. */
   private roomReaction: RoomReaction | undefined;
@@ -451,13 +410,6 @@ export class Scene {
   private cursorWarp: OrbitWarp | null = null;
   /** Scene px the view is slid down by (the Endless finale centring the hole); 0 otherwise. */
   private viewShift = 0;
-  /** Smooth scrolling: the world draws at a whole-pixel camera, the canvas slides by the fraction (sub-pixel-camera.ts). */
-  private subCam = new SubPixelCamera();
-  private subPx = 0;
-  /** The canvas's current slide, in screen px (whole device pixels), as last written to its style. */
-  private shownSlide = 0;
-  /** Screen px per scene px. */
-  private pxScale = 1;
   /**
    * The frame as the reveal opened. The black region (the core and the darker half of its feather) samples this,
    * not the live frame, so nothing moving behind the reveal (a held jiggle, critters, ambience) flickers through it.
@@ -475,9 +427,6 @@ export class Scene {
   private revealCacheValid = false;
   private revealQuantizedThisFrame = false;
   private lastDrawAt = -Infinity;
-  private rain: { y: number; speed: number }[] = [];
-  /** Living System Biosphere critters (unique per layer, animated on artTime, spatial SFX). */
-  private critters = new CritterSystem();
   /** Where each world sound came from (docs/sound.md, "Seeing sound"). */
   private soundCues = new SoundCues();
   /** The new layer the last dive landed in, until its arrival plays (`arrive`). */
@@ -496,16 +445,10 @@ export class Scene {
     this.soundCues.addArrival(arrivalNotes(id), this.W / 2, this.cursorAtY, performance.now());
   }
 
-  /** A sound cue at screen x, y when the world sound there was due (`due`: the engine says, heard or not). */
-  private cue(x: number, y: number, kind: CueKind, due: boolean) {
-    if (due) this.soundCues.add(x, y, kind, performance.now());
-  }
-  /** What the last frame drew that can be clicked or reacted to; props and critters report into it. */
-  private readonly collectibles = new Collectibles();
+  /** Where the things in view stand, for the reactions that act on them. */
+  private readonly boxes = new ReactionBoxes();
   /** Cursor morph flash when crossing into a layer with a different cursor form. */
   private lastForm: CursorForm | undefined;
-  /** The setpiece event count last frame, on which layer (`setpieceEvents`). */
-  private lastSetpieceEvent: { layer: LayerId; n: number } | null = null;
   private morphStart = -Infinity;
   /** Brief vertical landing thud after a big dive (>= 5 frames). */
   private landThudStart = -Infinity;
@@ -514,26 +457,10 @@ export class Scene {
   private rejectStart = -Infinity;
   /** Watchdog low-time state: tightens the cursor brackets and shifts them to fault-red. */
   private lowTime = false;
-  /**
-   * Works-on-my-machine rigid scroll: binds far and near z-layers together while the hung screen is forced
-   * downward, then eases the far plane back to its natural parallax position when released (unless end-of-day).
-   */
+  /** Works on my machine's forced scroll is rigid: the camera sticks to the cursor until the reaction is let go. */
   private wommBound = false;
-  private wommAnchorCamY = 0;
-  private farShift = 0;
-  private farReleasing = false;
 
-  /**
-   * v4's world seed: the puzzle number by default (main.ts), so everyone sees the same world on a given day.
-   * Placement runs once per seed and viewport width, never per frame.
-   */
   private stackMode: StackMode = 'daily';
-  private worldSeed = 1;
-  private scatterSeed = 1;
-  /** CSS pixels at the right edge covered by debug UI (the demo rail); v4 drops entities under it. 0 in production. */
-  uiReserveRightCss = 0;
-  private cachedWorldSpec: WorldSpecV4 | undefined;
-  private cachedWorldSpecKey = '';
   /** Pointer position in scene pixels for Field Manual hover & click discovery. */
   private hoverScene: { x: number; y: number } | undefined;
   /** The player's real mouse, in scene px (mouse pointers only; touch never nudges), for the cursor's lean. */
@@ -555,17 +482,12 @@ export class Scene {
 
   constructor(private canvas: HTMLCanvasElement) {
     this.ctx = get2d(canvas);
-    this.prev = document.createElement('canvas');
-    this.prevCtx = get2d(this.prev);
     this.scratch = document.createElement('canvas');
     this.scratchCtx = get2d(this.scratch);
-    this.seam = document.createElement('canvas');
-    this.seamCtx = get2d(this.seam);
-    this.seamMask = document.createElement('canvas');
     this.freezeShot = document.createElement('canvas');
     this.revealCache = document.createElement('canvas');
     this.revealCacheCtx = get2d(this.revealCache);
-    // Its own compositor layer: the sub-pixel slide changes every frame of a scroll.
+    // Its own compositor layer: it is painted anew every frame.
     this.canvas.style.willChange = 'transform';
     this.resize();
     window.addEventListener('resize', () => this.resize());
@@ -648,10 +570,9 @@ export class Scene {
     });
   }
 
-  /** What the player would log by clicking here: the 2D world's props and critters, or the 3D rooms'. */
+  /** What the player would log by clicking here. */
   private specimenAt(x: number, y: number): ManualTarget | undefined {
-    if (!this.backdropOn) return this.collectibles.hit(x, y, this.vignette.on);
-    const hit = this.vignette.on ? undefined : this.backdrop?.hit(x, y);
+    const hit = this.vignette.on || !this.backdropOn ? undefined : this.backdrop?.hit(x, y);
     const found = hit && entryForCast(hit.key, hit.layer);
     return hit && found ? { x: hit.x, y: hit.y, w: hit.w, h: hit.h, entryId: found.id, layer: hit.layer } : undefined;
   }
@@ -712,7 +633,6 @@ export class Scene {
       return;
     }
     const { scale, W: nextW, H: nextH } = sceneGrid(vw, vh, window.devicePixelRatio);
-    this.pxScale = scale;
     // Never wipe the canvas buffers when the integer scene dimensions didn't actually change (common on mobile
     // keyboard/URL-bar resize events, which otherwise flash the canvas solid black until the next rAF).
     if (nextW === this.W && nextH === this.H) return;
@@ -723,14 +643,7 @@ export class Scene {
       c.width = this.W;
       c.height = this.H;
     }
-    // Seam buffer only ever holds SEAM_H rows; prev & freezeShot are sized lazily when their effects actually run.
-    this.seam.width = this.W;
-    this.seam.height = SEAM_H;
-    this.prevValid = false;
-    if (this.prev.width > 0 || this.prev.height > 0) {
-      this.prev.width = 0;
-      this.prev.height = 0;
-    }
+    // freezeShot is sized when its effect runs.
     if (this.freezeShot.width > 0 || this.freezeShot.height > 0) {
       this.freezeShot.width = 0;
       this.freezeShot.height = 0;
@@ -747,9 +660,6 @@ export class Scene {
     this.canvas.style.width = `${toCss(this.W * scale)}px`;
     this.canvas.style.height = `${toCss(this.H * scale)}px`;
     this.paint.resize(this.W, this.H);
-    this.seamMask = ditherFadeMask(this.W);
-    const cols = Math.ceil(this.W / 14.5);
-    this.rain = Array.from({ length: cols }, (_, i) => ({ y: hash(i) * this.H, speed: 20 + hash(i + 40) * 40 }));
     // Repaint synchronously right after buffer reallocation so mobile browsers never composite a cleared black canvas.
     if (this.started) this.frame(performance.now());
   }
@@ -764,72 +674,6 @@ export class Scene {
 
   get mode(): StackMode {
     return this.stackMode;
-  }
-
-  /**
-   * Reseed v4's world. `seed` anchors the major set pieces (iconic landmarks for the day);
-   * optional `scatterSeed` varies minor props & far-plane scatter freshly per run.
-   */
-  setWorldSeed(seed: number, scatterSeed: number = seed) {
-    enforce(Number.isInteger(seed), `world seed must be an integer, got ${seed}`);
-    enforce(Number.isInteger(scatterSeed), `scatter seed must be an integer, got ${scatterSeed}`);
-    this.worldSeed = seed;
-    this.scatterSeed = scatterSeed;
-  }
-
-  get seed() {
-    return this.worldSeed;
-  }
-
-  /** Notify v4 of the active question so a subset of near-plane props flip in place to match its topic tags. */
-  setQuestionTopic(questionId: string | undefined, roundSeed: number) {
-    setActiveTopicV4(questionId ? tagsForQuestion(questionId) : undefined, roundSeed);
-  }
-
-  /**
-   * Everything v4 placement depends on, in scene pixels. It depends on the width only (never the height), so a
-   * mobile URL bar showing or hiding doesn't reshuffle the world.
-   * - The cursor lane is the column the cursor descends through.
-   * - Panel lanes are the x-spans of the console card and the two header chips (see style.css): the world scrolls
-   *   under them, so only small props may sit there and anchors stay out.
-   * - The tier reveal is DOM text over the middle of the screen; rather than carve a hole
-   *   for them, v4 lowers its density uniformly on narrow screens, where that text spans most of the width.
-   */
-  private worldSpec(): WorldSpecV4 {
-    const W = this.W;
-    const vw = window.innerWidth;
-    const vh = window.innerHeight;
-    const key = `${this.stackMode}|${this.worldSeed}|${this.scatterSeed}|${W}|${vw}|${vh}|${this.uiReserveRightCss}|${activeEvents().join(',')}`;
-    if (this.cachedWorldSpec && key === this.cachedWorldSpecKey) return this.cachedWorldSpec;
-    const scale = pixelScale(vw, vh, window.devicePixelRatio);
-    const cx = Math.round(W / 2);
-    // The console card is 520 CSS px wide at most, zoomed with the page on big screens.
-    const consoleHalf = Math.ceil(Math.min(520 * uiZoom(), vw - 32) / 2 / scale) + 3;
-    const stack = layersFor(this.stackMode);
-    const last = stack.length - 1;
-    const spec: WorldSpecV4 = {
-      mode: this.stackMode,
-      seed: this.worldSeed,
-      scatterSeed: this.scatterSeed,
-      events: activeEvents(),
-      W,
-      bands: stack.map((_, i) => ({
-        // The first band reaches far above anything the camera shows, and the last far below: clamp both to view.
-        top: i === 0 ? TOP_PAD - 180 : bandTop(i, this.stackMode),
-        bottom: i === last ? worldY(maxDepthFor(this.stackMode), this.stackMode) + 320 : bandBottom(i, this.stackMode),
-        keepOut: [],
-      })),
-      cursorLane: [cx - 16, cx + 16],
-      panelLanes: [
-        [cx - consoleHalf, cx + consoleHalf],
-        [0, Math.ceil(80 / scale)],
-        [W - Math.ceil(150 / scale), W],
-      ],
-      hideLane: this.uiReserveRightCss > 0 ? [W - Math.ceil(this.uiReserveRightCss / scale), W] : undefined,
-    };
-    this.cachedWorldSpec = spec;
-    this.cachedWorldSpecKey = key;
-    return spec;
   }
 
   /**
@@ -915,27 +759,17 @@ export class Scene {
     this.viewShift = px;
   }
 
-  /** Where the world drew the Landauer hole last frame, in CSS px of the (zoomed) page. Throws if it never has. */
+  /** Where the Landauer hole of the room in view is, in CSS px of the (zoomed) page. Throws if it never has. */
   landauerHoleCss(): HoleSpot {
-    const drawn = holeDrawnAt();
-    const at: HoleSpot | undefined = this.backdropOn ? this.backdrop!.hole() : drawn ? { ...drawn, r: HOLE.R, by: 'flat' } : undefined;
-    if (!at) throw new Error('scene: the Landauer hole has not been drawn yet');
+    const at = this.backdropOn ? this.backdrop!.hole() : undefined;
+    if (!at) throw new Error('scene: there is no Landauer hole in view');
     const rect = this.canvas.getBoundingClientRect();
     return { x: toCss(rect.left + (at.x / this.W) * rect.width), y: toCss(rect.top + (at.y / this.H) * rect.height), r: toCss((at.r / this.W) * rect.width), by: at.by };
   }
 
-  /** The finale wakes the hole of a 3D room, which draws it itself (undefined: gives it back). */
+  /** The finale wakes the hole of the room, which draws it itself (undefined: gives it back). */
   wakeHole(w: HoleWake | undefined) {
     this.backdrop?.wake(w);
-  }
-
-  /**
-   * Hand everything living on screen (every band's entities and critters) to the Endless finale, like the cursor:
-   * the world still draws each one, posed where `warp` says. Null gives them back.
-   */
-  setWorldWarp(warp: OrbitWarp | null) {
-    setEntityWarp(warp);
-    this.critters.setWarp(warp);
   }
 
   /** Temporarily hide the scrolling virtual cursor (e.g. while Dottybase takes center stage). */
@@ -954,17 +788,13 @@ export class Scene {
    * jiggle continues gently, Bit Flip holds its inversion). Releasing lets it end: leaked copies fade out.
    * Nothing strobes: inversions are entered once and held.
    */
-  setHold(on: boolean, unstickZLayers = true) {
+  setHold(on: boolean) {
     if (on === this.held) return;
     this.held = on;
     if (on) return;
     const now = performance.now();
     this.paint.release(now);
-    if (this.wommBound) {
-      this.wommBound = false;
-      // On "Unwind further" (when not the last round), ease the bound z-layers to where they should have scrolled.
-      this.farReleasing = unstickZLayers;
-    }
+    this.wommBound = false;
     const r = this.reaction;
     if (r && now - r.start > REACTION_MS[r.tier]) this.reaction = undefined;
     this.reactionLandedAt = -Infinity;
@@ -1012,35 +842,9 @@ export class Scene {
   }
 
   /**
-   * Exact screen-space center of the Landauer Limit Event Horizon setpiece in CSS pixels of the (zoomed) page.
-   * Derived directly from the Landauer band & setpiece geometry (`setpieces.ts`: `bot = min(b.bottom, b.top + 340)`,
-   * `landauer.ts`: `base + 56 = bot + 46`), completely independent of the cursor's current sway, lead, or nudge.
-   */
-  landauerCenterCss(): { x: number; y: number } {
-    if (this.backdropOn) return this.landauerHoleCss();
-    const camY = Math.round(worldY(this.cam, 'endless') - this.cursorY);
-    const lastIdx = ENDLESS_LAYERS.length - 1;
-    const bTop = bandTop(lastIdx, 'endless') - camY;
-    const bBottom = bandBottom(lastIdx, 'endless') - camY;
-    const bot = Math.min(bBottom, bTop + 340);
-    const sceneX = Math.round(this.W / 2);
-    const sceneY = Math.round(bot) + 46;
-    const rect = this.canvas.getBoundingClientRect();
-    if (rect.width > 0 && rect.height > 0 && this.W > 0 && this.H > 0) {
-      return {
-        x: toCss(rect.left + (sceneX / this.W) * rect.width),
-        y: toCss(rect.top + (sceneY / this.H) * rect.height),
-      };
-    }
-    const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-    return { x: toCss(sceneX * scale), y: toCss(sceneY * scale) };
-  }
-
-  /**
    * The reveal's backdrop as the frame buffer degrading on purpose: the picture behind the cursor drops to coarser
-   * and coarser blocks (1 → 2 → 4 → 8 over VIGNETTE_MS, and back on release), is quantised to the layer's own palette
-   * (the final colour-depth pass does this for the layers that have one; full-colour rows get a coarse 3-level
-   * palette), and is dimmed by ordered dither (black pixels at a density that deepens toward the middle) instead of
+   * and coarser blocks (1 → 2 → 4 → 8 over VIGNETTE_MS, and back on release), is quantised to a coarse
+   * palette, and is dimmed by ordered dither (black pixels at a density that deepens toward the middle) instead of
    * flat bands. The cursor, tier name and answer are drawn after and stay crisp. Reduced motion jumps to the end state.
    */
   /** How far the reveal's vignette is in: 0 off, 1 fully up (it eases over VIGNETTE_MS both ways). */
@@ -1050,7 +854,7 @@ export class Scene {
     return v.on ? k : 1 - k;
   }
 
-  private drawRevealBuffer(now: number, reduced: boolean, camY: number, stack: readonly Layer[]) {
+  private drawRevealBuffer(now: number, reduced: boolean) {
     this.revealQuantizedThisFrame = false;
     const a = this.vignetteLevel(now, reduced);
     if (a <= 0) return;
@@ -1109,17 +913,8 @@ export class Scene {
     const outerDim = cfg.blob ? 0.05 : 0.12;
     const dimScale = 1 - outerDim;
     const alpha16 = (cfg.blob ? cfg.blobAlpha * a : a) * 16;
-    const quantised = look('palette') === 'per-layer' && !this.backdropOn;
-    const dither = look('dither') === 'bayer';
     const halfBs = bs >> 1;
-    let li = layerIndexAtWorldY(camY, this.stackMode);
-    let nextTop = li + 1 < stack.length ? bandTop(li + 1, this.stackMode) : Infinity;
     for (let y = 0; y < H; y++) {
-      const wy = camY + y;
-      while (wy >= nextTop && li + 1 < stack.length) {
-        li++;
-        nextTop = li + 1 < stack.length ? bandTop(li + 1, this.stackMode) : Infinity;
-      }
       const sy = Math.min(H - 1, y - (y % bs) + halfBs);
       const syOff = sy * W;
       const yOff = y * W;
@@ -1169,10 +964,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
           d[i + 2] = from[si + 2]!;
         }
       }
-      // Fuse per-layer palette quantization directly into this pass so postProcess doesn't do a second readback.
-      const pal = LAYER_ART[stack[li]!.id].palette;
-      if (!quantised || pal === 'full') quantizeRow(d, yOff << 2, W, y, 'rgb4', true);
-      else quantizeRow(d, yOff << 2, W, y, pal, dither);
+      quantizeRow(d, yOff << 2, W, y, 'rgb4', true);
     }
     ctx.putImageData(img, 0, 0);
     this.revealQuantizedThisFrame = true;
@@ -1387,16 +1179,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     d.least = d.dur;
     // one layer on is an everyday answer: that dive never keeps anyone
     d.patient = layerIndexAt(d.to, this.stackMode) - layerIndexAt(this.depth, this.stackMode) > 1;
-    if (d.react === 'womm') {
-      // Lock all z-layers together at the moment WOMM's forced scroll starts.
-      this.wommBound = true;
-      this.farReleasing = false;
-      this.wommAnchorCamY = Math.round(worldY(this.cam, this.stackMode) - this.cursorY);
-      this.farShift = 0;
-    } else if (this.wommBound) {
-      this.wommBound = false;
-      this.farReleasing = true;
-    }
+    this.wommBound = d.react === 'womm';
     this.setOff(d);
   }
 
@@ -1466,49 +1249,24 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     const dt = Math.min(0.1, this.lastNow ? (now - this.lastNow) / 1000 : 0) * this.timeScale;
     this.lastNow = now;
     const reduced = reducedMotion();
-    this.critters.ensureSeed(this.scatterSeed);
 
     const dv = this.moveCursor(now, dt, reduced);
     const stack = layersFor(this.stackMode);
-    const kernelIdx = KERNEL_INDEX_BY_MODE[this.stackMode];
     const layerIdx = layerIndexAt(this.depth, this.stackMode);
     const layer = stack[layerIdx]!;
-    const art = LAYER_ART_V4;
-    const f0 = { now, dt, reduced, W, H, stack, kernelIdx, layerIdx, layer, dv, art };
+    const f0 = { now, dt, reduced, W, H, stack, layerIdx, layer, dv };
     this.enterLayer(f0);
     const { act, worldFrozen } = this.stepReaction(now, dt, reduced, layer);
-    const camY = this.placeCamera(dt, reduced);
+    // Where the cursor sits relative to its resting row: below it while the camera catches up.
+    this.cursorLead = Math.max(-50, Math.min(70, Math.round(worldY(this.depth, this.stackMode) - worldY(this.cam, this.stackMode))));
     const ctx = this.ctx;
     resetCtx(ctx);
     const surf: Surface = { canvas: this.canvas, ctx, scratch: this.scratch, scratchCtx: this.scratchCtx, W, H };
-    const band = (i: number): Band => ({
-      collectibles: this.collectibles,
-      top: bandTop(i, this.stackMode) - camY,
-      bottom: bandBottom(i, this.stackMode) - camY,
-      worldTop: bandTop(i, this.stackMode),
-      camY,
-      w: W,
-      h: H,
-      t: this.artTime,
-      reduced,
-      farShift: this.farShift,
-    });
-    const f: Frame = { ...f0, ctx, surf, worldFrozen, act, camY, band };
+    const f: Frame = { ...f0, ctx, surf, worldFrozen, act };
     this.drawWorld(f);
     this.drawEffects(f);
     this.drawCursorPass(f);
     this.postProcess(f);
-    this.slideCanvas();
-    if (!this.backdropOn && !this.diving && !this.vignette.on) prewarmNextBand(layerIdx, 2);
-  }
-
-  /** Slide the canvas up by the camera's sub-pixel fraction, in whole device pixels; 0 (no transform) at rest. */
-  private slideCanvas() {
-    const dpr = window.devicePixelRatio || 1;
-    const slide = Math.round(this.subPx * this.pxScale * dpr) / dpr;
-    if (slide === this.shownSlide) return;
-    this.shownSlide = slide;
-    this.canvas.style.transform = slide ? `translate3d(0, ${-toCss(slide)}px, 0)` : '';
   }
 
   /** Move the cursor: a dive (eased, with a small overshoot), or a glide toward the target; the camera follows. */
@@ -1579,7 +1337,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     }
   }
 
-  /** The screen's half of the tier reaction: its timeline, the world clock's freeze and the collectibles reset. */
+  /** The screen's half of the tier reaction: its timeline, and the world clock's freeze. */
   private stepReaction(now: number, dt: number, reduced: boolean, layer: Layer): { act: TierId | undefined; worldFrozen: boolean } {
     const frozen = LAYER_ART[layer.id].frozenTime === true && look('freeze') === 'on';
     // The screen's half of the tier reaction.
@@ -1597,121 +1355,37 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     this.fx.flip = rf.flip;
     this.paint.advance(act, rel);
     this.roomReaction = reduced ? undefined : roomReaction(act, rel);
-    // Works on my machine and Ring −2 freeze the entire world clock (props, rain, cursor blink/brackets/sway, bubbles, ambience).
+    // Works on my machine and Ring −2 freeze the entire world clock (props, cursor blink/brackets/sway, bubbles, ambience).
     const worldFrozen = frozen || this.fx.freeze || this.fx.hang;
     sound.setAmbienceFrozen(worldFrozen);
     if (!worldFrozen) this.artTime += dt;
-    this.collectibles.beginFrame();
     return { act, worldFrozen };
   }
 
-  /** Place the camera: the world y at the screen top, with WOMM's rigid z-layer binding and its release. */
-  private placeCamera(dt: number, reduced: boolean): number {
-    const camWorldY = worldY(this.cam, this.stackMode);
-    const top = this.cursorY + this.viewShift;
-    const { camY, subPx } = this.subCam.place(this.cam, this.target, camWorldY - top, worldY(this.target, this.stackMode) - top);
-    this.subPx = subPx;
-    // Rigid z-layer binding during WOMM's forced scroll; eases smoothly back to natural parallax once released.
-    if (this.wommBound) {
-      this.farShift = -(camY - this.wommAnchorCamY) * (1 - FAR_F);
-    } else if (this.farReleasing) {
-      if (reduced) {
-        this.farShift = 0;
-        this.farReleasing = false;
-      } else {
-        this.farShift *= Math.exp(-dt * 6.5);
-        if (Math.abs(this.farShift) < 0.2) {
-          this.farShift = 0;
-          this.farReleasing = false;
-        }
-      }
-    }
-    // Where the cursor sits relative to its resting row: below it while the camera catches up.
-    this.cursorLead = Math.max(-50, Math.min(70, Math.round(worldY(this.depth, this.stackMode) - camY - top)));
-    return camY;
-  }
-
-  /** Layer bands with their critters, the boundaries between them, and the rain. */
+  /** The world, or the plain ground where there is none yet. */
   private drawWorld(f: Frame) {
-    const { dt, reduced, W, H, ctx, stack, kernelIdx, layerIdx, worldFrozen, camY, band, art } = f;
+    const { dt, reduced, W, H, ctx } = f;
     this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, react: this.roomReaction, busy: this.diving || (this.reaction !== undefined && !this.vignette.on), waiting: this.dive?.waits !== undefined, covered: this.vignette.on, shift: this.viewShift, dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
     this.cursorSink = this.backdropOn ? cursorSinkRows(Math.max(0, H - 1), this.backdrop!.sink?.() ?? 0) : 0;
-    if (this.backdropOn) {
-      this.subPx = 0; // the backdrop moves its own picture: the canvas itself stays put
-      for (const reaction of this.backdrop!.things()) this.collectibles.addProp({ reaction });
-      sound.setHum(null);
-      return;
-    }
-    // 1. Layer bands (+ living biosphere critters).
-    ensureWorldV4(this.worldSpec());
-    takeHums(); // drop any left over from drawing outside this pass
-    let hum: HumAt | null = null;
-    for (let i = 0; i < stack.length; i++) {
-      const b = band(i);
-      if (b.bottom < 0 || b.top > H) continue;
-      ctx.save();
-      ctx.beginPath();
-      ctx.rect(0, Math.max(0, b.top), W, Math.min(H, b.bottom) - Math.max(0, b.top));
-      ctx.clip();
-      const propsSince = this.collectibles.mark();
-      art[stack[i]!.id](ctx, b);
-      hum = nearestHum(hum, takeHums(), stack[i]!.id, b, W, H);
-      this.critters.drawBand(
-        ctx,
-        stack[i]!.id,
-        b,
-        i === layerIdx && !worldFrozen,
-        (ev) => {
-          if (ev.kind === 'exit') this.cue(ev.x, ev.y, 'exit', sound.playCritterExit(ev.layer, ev.pan));
-          else this.cue(ev.x, ev.y, 'critter', sound.playCritter(ev.layer, ev.pan));
-        },
-        propsSince,
-      );
-      ctx.restore();
-    }
-    sound.setHum(hum);
-
-    // 2. Boundaries: the upper layer frays down into the lower one, and hard boundaries get a structure.
-    for (let i = 1; i < stack.length; i++) {
-      const y = Math.round(bandTop(i, this.stackMode) - camY);
-      if (y < -SEAM_H || y > H + 10) continue;
-      const l = stack[i]!;
-      this.drawSeam(art[stack[i - 1]!.id], band(i - 1), y);
-      LAYER_ART[l.id].seam?.(ctx, y, band(i));
-    }
-
-    // 3. Rain (kernel and below).
-    const rainMode = look('rain');
-    if (rainMode !== 'off' && !reduced && layerIdx >= kernelIdx) {
-      ctx.font = FONT;
-      ctx.fillStyle = 'rgba(85,255,85,0.4)';
-      this.rain.forEach((r, i) => {
-        if (!worldFrozen) r.y = (r.y + r.speed * dt) % (H + 40);
-        for (let k = 0; k < 4; k++) {
-          const v = Math.floor(hash(i * 97 + k + Math.floor(r.y / 9)) * 256);
-          const s = rainMode === 'hex' ? v.toString(16).padStart(2, '0') : '01<>/\\|=+*#%&'[v % 13]!;
-          ctx.fillText(s, 4 + i * 14.5, r.y - k * 9 - 20);
-        }
-      });
-    }
+    this.boxes.set(this.backdropOn ? this.backdrop!.things() : []);
+    if (this.backdropOn) return;
+    ctx.fillStyle = GROUND;
+    ctx.fillRect(0, 0, W, H);
   }
 
-  /** Ambient particles, speedlines, the tier reaction in the world, and the title glitches. */
+  /** Sound cues, speedlines, the tier reaction in the world, and the title glitches. */
   private drawEffects(f: Frame) {
     const { now, dt, reduced, surf, layer, dv, worldFrozen, act } = f;
-    // 3a. Subtle per-layer ambient particles (on artTime, so frozen states hold them still; off under reduced motion).
-    if (!this.backdropOn) this.drawAmbience(layer.id, reduced);
     this.soundCues.draw(this.ctx, reduced, performance.now());
-    if (!this.backdropOn) this.setpieceEvents(layer.id, reduced || worldFrozen);
 
-    // 3b. Speedlines on big dives (>= 5 frames: Race, Heisenbug, Bit Flip).
+    // Speedlines on big dives (>= 5 frames: Race, Heisenbug, Bit Flip).
     if (dv && dv.moving && dv.to - dv.from >= 5 && !reduced && !worldFrozen) {
       this.drawSpeedlines(now, dv, layer.id);
     }
 
-    // 3c. The screen mirrors the tier reaction in the world (the HUD adds grey, invert and racing panels from this.fx).
+    // The screen mirrors the tier reaction in the world (the HUD adds grey, invert and racing panels from this.fx).
     // It sits under the vignette and the cursor: the mascot's own reaction always plays in front.
-    this.paint.draw(surf, this.collectibles, {
+    this.paint.draw(surf, this.boxes, {
       now,
       act,
       reduced,
@@ -1723,14 +1397,14 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
       real: this.backdropOn && this.backdrop!.acts(this.roomReaction),
     });
 
-    // 3c. Title-screen background reflections: mini "nullion" ghosts, localized palette drops, tears, voids, drips.
-    this.titleGlitches.draw(surf, this.collectibles, now, dt, reduced);
+    // Title-screen background reflections: mini "nullion" ghosts, localized palette drops, tears, voids, drips.
+    this.titleGlitches.draw(surf, this.boxes, now, dt, reduced);
   }
 
   /** The cursor: sway, the reveal buffer, bubbles, the cursor itself and its frame pops. */
   private drawCursorPass(f: Frame) {
-    const { now, dt, reduced, stack, layer, dv, worldFrozen, camY } = f;
-    // 4. Cursor: it sways only once a dive is actually moving (never during the lead or while frozen).
+    const { now, dt, reduced, layer, dv, worldFrozen } = f;
+    // It sways only once a dive is actually moving (never during the lead or while frozen).
     const leading = dv !== undefined && now < dv.start;
     const speed = leading ? 0 : Math.abs(this.target - this.depth);
     const want = reduced || worldFrozen ? 0 : Math.min(1, speed / 2);
@@ -1750,7 +1424,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
       this.nudge = { x: this.nudge.x + (lean.x - this.nudge.x) * e, y: this.nudge.y + (lean.y - this.nudge.y) * e };
     }
     // The reveal's vignette dims the middle beneath the cursor pass, so the cursor and its reaction play in front of it.
-    this.drawRevealBuffer(now, reduced, camY, stack);
+    this.drawRevealBuffer(now, reduced);
     if (!this.cursorHidden && this.cursorWarp) {
       // The finale has it: the cursor alone, posed where the finale says (no bubbles or pops).
       const cx = this.W / 2;
@@ -1774,72 +1448,18 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     }
   }
 
-  /** Everything over the finished picture: colour depth, banner, manual overlay, ghosting, scanlines, tearing, crossing effects. */
+  /** Everything over the finished picture: banner, manual overlay, scanlines, tearing, crossing effects. */
   private postProcess(f: Frame) {
-    const { now, reduced, W, H, ctx, surf, stack, kernelIdx, layerIdx, layer, camY } = f;
-    // 5. Color depth: quantize each row by the layer it shows, so the next layer's palette visibly approaches.
-    // Skipped when drawRevealBuffer already fused palette quantization into its single pass this frame.
-    if (look('palette') === 'per-layer' && !this.revealQuantizedThisFrame && !this.backdropOn) {
-      const firstLi = layerIndexAtWorldY(camY, this.stackMode);
-      const lastLi = layerIndexAtWorldY(camY + H - 1, this.stackMode);
-      let needsQuant = false;
-      for (let li = firstLi; li <= lastLi; li++) {
-        if (LAYER_ART[stack[li]!.id].palette !== 'full') {
-          needsQuant = true;
-          break;
-        }
-      }
-      if (needsQuant) {
-        const img = ctx.getImageData(0, 0, W, H);
-        const dither = look('dither') === 'bayer';
-        let li = firstLi;
-        let nextTop = li + 1 < stack.length ? bandTop(li + 1, this.stackMode) : Infinity;
-        for (let y = 0; y < H; y++) {
-          const wy = camY + y;
-          while (wy >= nextTop && li + 1 < stack.length) {
-            li++;
-            nextTop = li + 1 < stack.length ? bandTop(li + 1, this.stackMode) : Infinity;
-          }
-          const pal = LAYER_ART[stack[li]!.id].palette;
-          if (pal !== 'full') quantizeRow(img.data, y * W * 4, W, y, pal, dither);
-        }
-        ctx.putImageData(img, 0, 0);
-      }
-    }
-
-    // 5b. "ONE IN A / NULLION" dramatic buildup (Bit Flip climax & Works on my machine fake-out).
+    const { now, reduced, W, H, ctx, surf, layer } = f;
+    // "ONE IN A / NULLION" dramatic buildup (Bit Flip climax & Works on my machine fake-out).
     if (this.rf.banner) drawNullionBanner(surf, now, this.rf.banner, reduced);
 
-    // 5c. Field Manual hover reticle, rarity pill, subtle "click me!" breadcrumb, and catch toasts.
+    // Field Manual marks, pills and catch toasts.
     this.drawManualOverlay(now, reduced);
 
-    // 6. Ghosting: two VMs sharing one screen. The echo is of the clean previous frame, so it doesn't feed back
-    // into itself and smear into noise. Only allocate & blit `prev` while in ring-1 with ghosting on.
-    const ghost = layer.id === 'ring-1' && look('ghosting') === 'on' && !reduced && !this.backdropOn;
-    if (ghost) {
-      if (this.prev.width !== W || this.prev.height !== H) {
-        this.prev.width = W;
-        this.prev.height = H;
-        this.prevValid = false;
-      }
-      if (this.prevValid) {
-        this.scratchCtx.drawImage(this.prev, 0, 0);
-        this.prevCtx.drawImage(this.canvas, 0, 0);
-        ctx.globalAlpha = 0.28;
-        ctx.drawImage(this.scratch, 3, 1);
-        ctx.globalAlpha = 1;
-      } else {
-        this.prevCtx.drawImage(this.canvas, 0, 0);
-        this.prevValid = true;
-      }
-    } else if (this.prevValid) {
-      this.prevValid = false;
-    }
-
-    // 7. Scanlines (softened/skipped in 1-bit Ring −3 so crisp white verticals don't zebra-stripe).
-    const sl = look('scanlines');
+    // Scanlines (softened in 1-bit Ring −3 so crisp white verticals don't zebra-stripe).
     const isOneBit = LAYER_ART[layer.id].palette === 'onebit';
-    if (sl === 'always' || (sl === 'auto' && layerIdx >= kernelIdx && !isOneBit && !this.backdropOn)) {
+    if (look('scanlines') === 'always') {
       const pat = this.getScanlinePattern(isOneBit);
       if (pat) {
         ctx.fillStyle = pat;
@@ -1850,7 +1470,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
       }
     }
 
-    // 8. Tearing on layer crossings.
+    // Tearing on layer crossings.
     if (now < this.tearUntil) {
       this.scratchCtx.drawImage(this.canvas, 0, 0);
       const slices = 3 + Math.floor(this.tearStrength * 4);
@@ -1862,7 +1482,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
       }
     }
 
-    // 9. Boundary crossing effects (never under reduced motion; set only when motion is full).
+    // Boundary crossing effects (never under reduced motion; set only when motion is full).
     // a room's own way down is its entrance: no second effect over it
     if (this.backdropOn && this.backdrop?.entering) this.cross = undefined;
     const cr = this.cross;
@@ -1897,51 +1517,6 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     }
   }
 
-
-  /**
-   * Subtle layer-specific ambient particles on `artTime` (each layer's own `LAYER_ART[id].ambient`: sky motes, rising
-   * GC sparks, IRQ pulses, phosphor dust, frozen dust, 1-bit flecks). Off under reduced motion.
-   */
-  private drawAmbience(layerId: LayerId, reduced: boolean) {
-    if (reduced) return;
-    const ctx = this.ctx;
-    const { W, H } = this;
-    const t = this.artTime;
-    const perLayer = look('palette') === 'per-layer';
-    const pal = LAYER_ART[layerId].palette;
-    const col = (hex: string) => (perLayer ? snapColor(hex, pal) : hex);
-    const count = 12;
-    const ambient = LAYER_ART[layerId].ambient;
-    const pulse = (x: number, y: number) => this.cue(x, y, 'foley', sound.playAmbientEvent(layerId));
-
-    ctx.save();
-    for (let i = 0; i < count; i++) {
-      const s1 = hash(i * 43 + 11);
-      const s2 = hash(i * 67 + 23);
-      const s3 = hash(i * 97 + 37);
-      ambient?.({ ctx, W, H, t, col, i, s1, s2, s3, pulse });
-    }
-    ctx.restore();
-  }
-
-  /** Play the player's layer's setpiece sound when its event counter ticks (`setpiece.event`); a new layer starts fresh. */
-  private setpieceEvents(layerId: LayerId, still: boolean) {
-    const event = LAYER_ART[layerId].setpiece.event;
-    if (!event || still) {
-      this.lastSetpieceEvent = null;
-      return;
-    }
-    const n = event(this.artTime);
-    const last = this.lastSetpieceEvent;
-    this.lastSetpieceEvent = { layer: layerId, n };
-    if (last && last.layer === layerId && n !== last.n) {
-      const spot = setpieceEventSpot(layerId);
-      enforce(spot, `scene: layer ${layerId}'s setpiece has events but never reported where (SetpieceEnv.eventAt)`);
-      // a world sound needs a visible cause: an event off screen is silent
-      const onScreen = spot.x >= 0 && spot.x < this.W && spot.y >= 0 && spot.y < this.H;
-      if (onScreen) this.cue(spot.x, spot.y, 'setpiece', sound.playSetpieceEvent(layerId));
-    }
-  }
 
   /** Vertical 1px pixel speed-streaks rushing upward along the outer margins during big dives (>= 5 frames). */
   private drawSpeedlines(now: number, dv: Dive, layerId: LayerId) {
@@ -2000,26 +1575,6 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     }
     if (!this.scanlinePat) this.scanlinePat = makeScanlinePattern(this.ctx, 'rgba(0,0,0,0.3)');
     return this.scanlinePat;
-  }
-
-  /** Redraw the upper band's art over the first SEAM_H rows of the lower band, through a ragged dither fade. */
-  private drawSeam(art: Art, upper: Band, y: number) {
-    const sc = this.seamCtx;
-    const top = Math.max(0, y);
-    const h = Math.min(this.H, y + SEAM_H) - top;
-    if (h <= 0) return;
-    sc.clearRect(0, 0, this.W, h);
-    sc.save();
-    resetCtx(sc);
-    sc.translate(0, -top);
-    sc.beginPath();
-    sc.rect(0, top, this.W, h);
-    sc.clip();
-    art(sc, { ...upper, from: top });
-    sc.globalCompositeOperation = 'destination-in';
-    sc.drawImage(this.seamMask, 0, y);
-    sc.restore();
-    this.ctx.drawImage(this.seam, 0, 0, this.W, h, 0, top, this.W, h);
   }
 
   private drawCursor(now: number, layerId: LayerId, reduced: boolean) {
@@ -2268,8 +1823,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
 
   /**
    * Field Manual in-world overlay (drawn post-quantization so rarity pills and hints stay crisp even in 1-bit Ring −3):
-   * - Hover reticle + rarity/percentage/logged status pill.
-   * - Occasional gentle "click me!" (or "?") tag above one visible uncollected prop so players discover the manual.
+   * - What the pointer is on: the room's own marks (`roomMarks`), or under reduced motion a still reticle and pill.
    * - Short floating catch toasts after clicking a character.
    */
   private drawManualOverlay(now: number, reduced: boolean) {
@@ -2341,30 +1895,6 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
           if (!this.manualToasts.some((t) => t.key === key)) drawPill(bx + bw / 2, pillY, entry.name, SEEN_GRAY_EDGE, SEEN_GRAY_TEXT);
         } else drawFlashPill(bx + bw / 2, pillY, found ? entry.name : '???', flash);
       }
-    } else if (!this.vignette.on && this.collectibles.targets().length > 0 && !this.rf.banner) {
-      // Gentle occasional "click me!" breadcrumb above one visible uncollected prop (less frequent once player knows).
-      const slot = Math.floor(now / 7000);
-      const frac = (now % 7000) / 7000;
-      const foundTotal = manualStore.foundCount();
-      const showChance = foundTotal < 3 ? 0.55 : 0.22;
-      if (frac > 0.15 && frac < 0.72 && hash(slot * 53 + 11) < showChance) {
-        const uncollected = this.collectibles.targets().filter(
-          (t) =>
-            !manualStore.hasLayer(t.entryId, t.layer) &&
-            t.y > 28 &&
-            t.y + t.h < H - 46 &&
-            t.x > 16 &&
-            t.x + t.w < W - 16,
-        );
-        if (uncollected.length > 0) {
-          const pick = uncollected[Math.floor(hash(slot * 97 + 7) * uncollected.length)]!;
-          const entry = manualEntryById(pick.entryId);
-          if (entry) {
-            const bob = reduced ? 0 : Math.round(Math.sin(now / 260) * 1.5);
-            drawFlashPill(pick.x + pick.w / 2, pick.y - 14 + bob, '???', unseenColors(pick.layer, now));
-          }
-        }
-      }
     }
 
     // Snapshots of first sightings: a white flash inside closing shutter brackets, then the photo (white frame, dark
@@ -2434,25 +1964,6 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
 /** Bit value at art time t: re-rolled every 150 ms, so it holds for a varying 150–600 ms between flips. */
 function bitAt(t: number): 0 | 1 {
   return hash(Math.floor(t / 0.15) * 7 + 3) > 0.5 ? 1 : 0;
-}
-
-/** Fade mask for seams: opaque at the top, ragged and ordered-dithered to nothing by SEAM_H. */
-function ditherFadeMask(w: number): HTMLCanvasElement {
-  const c = document.createElement('canvas');
-  c.width = w;
-  c.height = SEAM_H;
-  const m = get2d(c);
-  m.fillStyle = '#fff';
-  const bayer = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
-  for (let x = 0; x < w; x++) {
-    // Ragged edge: columns in 3px groups reach different depths, like a torn or eroded seam.
-    const reach = SEAM_H * (0.45 + 0.55 * hash(Math.floor(x / 3) * 13 + 5));
-    for (let y = 0; y < SEAM_H; y++) {
-      const v = 1 - y / reach;
-      if (v * 16 > bayer[(y & 3) * 4 + (x & 3)]!) m.fillRect(x, y, 1, 1);
-    }
-  }
-  return c;
 }
 
 function makeScanlinePattern(ctx: CanvasRenderingContext2D, color: string): CanvasPattern | null {

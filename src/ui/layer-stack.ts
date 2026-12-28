@@ -1,7 +1,7 @@
 import { type Layer, type LayerId, type StackMode } from '../core/layers';
 import { layerIndexAt, layersFor } from '../core/modes';
 import { LAYER_ART } from '../layers';
-import { GLYPH_H, GLYPH_W, SPACE_W, WATERMARK_GLYPHS, lineWidth } from '../render/v4/watermark';
+import { GLYPH_H, GLYPH_W, SPACE_W, LETTERS, lineWidth } from '../render/pixel-letters';
 import { toCss } from './ui-scale';
 
 /** Each room's little picture (cut out of its still by scripts/world3d/thumbs.py). True Endless's flat layers have none. */
@@ -64,7 +64,7 @@ function bitmapPathData(text: string): string {
       x += SPACE_W;
       continue;
     }
-    const rows = WATERMARK_GLYPHS[ch];
+    const rows = LETTERS[ch];
     if (rows) {
       for (let r = 0; r < GLYPH_H; r++) {
         const row = rows[r]!;
@@ -673,10 +673,6 @@ export class LayerStack {
   }
 
   /** Keep clear of the right-hand debug rail when present. */
-  setRightReserve(px: number) {
-    this.el.style.setProperty('--ls-reserve', `${px}px`);
-  }
-
   private bumpAbove(incoming: HTMLLIElement) {
     const prev = incoming.previousElementSibling as HTMLElement | null;
     if (!prev) return;

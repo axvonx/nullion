@@ -123,34 +123,6 @@ describe('sound engine', () => {
     expect(LAYER_ART.landauer.sound.timbre.wave).toBe('sine');
   });
 
-  it('plays no bed by itself; a humming thing on screen plays its layer\'s voices (voice and twin) until it leaves', () => {
-    const { MockAudioContext, counts } = makeMockAudioContext();
-    const prevWin = globalThis.window;
-    (globalThis as unknown as { window: { AudioContext: unknown } }).window = { AudioContext: MockAudioContext };
-    try {
-      const engine = new SoundEngine();
-      engine.unlock();
-      engine.setLayer('kernel');
-      expect(counts().oscCount).toBe(0);
-      const at = { layer: 'kernel' as const, pan: -0.4, level: 0.8, distance: 0.2 };
-      engine.setHum(at);
-      const voices = 2 * LAYER_ART.kernel.sound.drones.length;
-      expect(counts().oscCount).toBe(voices);
-      engine.setHum({ ...at, level: 0.3, distance: 0.5 }); // the same thing moving: no new voices
-      expect(counts().oscCount).toBe(voices);
-      const stoppedBefore = counts().stopped;
-      engine.setHum(null);
-      expect(counts().stopped - stoppedBefore).toBe(voices);
-      engine.setHum({ ...at, layer: 'ring-2' }); // frozen and silent
-      expect(counts().oscCount).toBe(voices);
-      engine.setMode('sfx'); // SFX only: no hum
-      engine.setHum(at);
-      expect(counts().oscCount).toBe(voices);
-    } finally {
-      (globalThis as unknown as { window: unknown }).window = prevWin;
-    }
-  });
-
   it('arrival flourish: six of the layer\'s own sounds within 2 s, none on a frozen layer, cut by the next answer', () => {
     const notes = arrivalNotes('application');
     expect(notes).toHaveLength(6);
@@ -336,13 +308,10 @@ describe('sound engine', () => {
       engine.playTitleGlitch('mirror-flip');
       engine.playTitleGlitch('bitflip');
       engine.playTitleGlitch('mini-ghosts');
-      engine.playAmbientEvent('kernel');
       engine.setAmbienceFrozen(true);
       engine.setAmbienceFrozen(false);
       for (const id of ALL_LAYER_IDS) {
         engine.playLayerCross(id);
-        engine.playCritter(id, -0.4);
-        engine.playCritterExit(id, 0.3);
       }
 
       const afterPlay = counts();

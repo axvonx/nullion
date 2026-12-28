@@ -19,9 +19,8 @@ beforeAll(() => {
 
 class FakeScene {
   displayDepth = 0;
-  uiReserveRightCss = 0;
   vignette: boolean[] = [];
-  holds: { on: boolean; unstick?: boolean | undefined }[] = [];
+  holds: boolean[] = [];
   markCss() {
     return { top: 250, bottom: 320, left: 490, right: 534 };
   }
@@ -30,8 +29,8 @@ class FakeScene {
     this.vignette.push(on);
     this.shades = opts?.shades ?? [];
   }
-  setHold(on: boolean, unstick?: boolean) {
-    this.holds.push({ on, unstick });
+  setHold(on: boolean) {
+    this.holds.push(on);
   }
   arrivals = 0;
   arrive() {
@@ -88,7 +87,7 @@ describe('Reveal', () => {
     expect(t.q('.rv-pips').hidden).toBe(true);
     expect(t.root.classList.contains('unwinding')).toBe(true);
     expect(t.scene.vignette.at(-1)).toBe(true);
-    expect(t.scene.holds.at(-1)?.on).toBe(true);
+    expect(t.scene.holds.at(-1)).toBe(true);
   });
 
   it("cuts the cursor's bracket out of the reveal, so the name's effects pass behind the cursor", () => {
@@ -180,7 +179,7 @@ describe('Reveal', () => {
     expect(then).toHaveBeenCalledTimes(1);
     expect(t.reveal.isOpen).toBe(false);
     expect(t.root.classList.contains('unwinding')).toBe(false);
-    expect(t.scene.holds.at(-1)).toEqual({ on: false, unstick: true });
+    expect(t.scene.holds.at(-1)).toBe(false);
     expect(t.q('.reveal').classList.contains('out')).toBe(true);
     vi.advanceTimersByTime(200);
     expect(t.q('.reveal').hidden).toBe(true);

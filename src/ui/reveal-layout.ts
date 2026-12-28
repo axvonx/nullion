@@ -31,9 +31,8 @@ export const MARK_GAP = 8;
 export const BAND_GAP = 6;
 /** The header chips' bottom edge. */
 export const CHIPS_BOTTOM = 44;
-/** Side margins of the text columns (style.css), and the debug rail's extra right margin on narrow screens. */
+/** Side margins of the text columns (style.css). */
 export const SIDE = 16;
-export const RAIL_RESERVE = 48;
 
 /** Height the console card can take while a reveal is up (prompt line replaced by the button), by viewport width. */
 export function consoleBetweenHeight(vw: number): number {
@@ -83,16 +82,16 @@ export interface RevealLayout {
   linePx: number;
 }
 
-export function columnWidth(vw: number, railed: boolean): number {
-  return Math.min(640, vw - SIDE * 2 - (railed && vw <= 900 ? RAIL_RESERVE : 0));
+export function columnWidth(vw: number): number {
+  return Math.min(640, vw - SIDE * 2);
 }
 
 /**
  * The reveal around a cursor mark (from cursor-geom, in CSS px). The name stays below the header chips (layer names
  * live in the world); the details stay above the console card.
  */
-export function revealLayout(vw: number, vh: number, mark: Box, t: RevealText, railed = false): RevealLayout {
-  const w = columnWidth(vw, railed);
+export function revealLayout(vw: number, vh: number, mark: Box, t: RevealText): RevealLayout {
+  const w = columnWidth(vw);
   const consoleBox = { top: vh - 16 - consoleBetweenHeight(vw), bottom: vh - 16 };
 
   // The name grows upward from just above the mark; step it down until it clears the header chips.

@@ -96,7 +96,7 @@ describe('mode rules', () => {
     expect(rulesFor('endless').puzzleChip(7)).toBe('ENDLESS');
   });
 
-  it('only true endless has the realm nav, forced scroll and no kernel rain', () => {
+  it('only true endless has the realm nav, forced scroll and no kernel', () => {
     expect(MODES.filter((m) => rulesFor(m).realmNav)).toEqual(['true-endless']);
     expect(MODES.filter((m) => rulesFor(m).forcesScrollMode)).toEqual(['true-endless']);
     expect(MODES.filter((m) => rulesFor(m).kernelLayerId === null)).toEqual(['true-endless']);

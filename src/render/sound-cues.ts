@@ -1,30 +1,28 @@
 import { enforce } from '../core/enforce';
 
 /**
- * Sound cues (docs/sound.md, "Seeing sound"; owner 2026-12-06, SFX lab round 7): every world sound shows where it came
- * from. A small pixel glyph pops out of the thing that made it and floats up for about a second: a note for a critter's
- * call, a puff for a critter leaving, a spark for micro-foley, a burst for a setpiece event. Every glyph has a dark 1 px
- * outline so it reads on light layers (Application's sky) as well as dark ones. Under reduced motion the cue is a
- * still blink of corner brackets around the source instead.
+ * Sound cues (docs/sound.md, "Seeing sound"): the flourish that greets you in a new layer is seen as well as heard. A
+ * small pixel glyph pops out beside the cursor for each of its notes and floats up for about a second: a note for a
+ * critter's call, a spark for micro-foley, a burst for the layer's landmark. Every glyph has a dark 1 px outline so it
+ * reads on light rooms as well as dark ones. Under reduced motion the cue is a still blink of corner brackets instead.
  *
- * Cues show whether or not sound is on: they are part of the world's animation, and captions for players who can't
- * hear. Screen-space and short-lived, so a cue doesn't follow a scroll that happens during its second.
+ * Cues show whether or not sound is on: they are captions for players who can't hear. Screen-space and short-lived, so a
+ * cue doesn't follow a scroll that happens during its second.
  */
 
-export type CueKind = 'critter' | 'exit' | 'foley' | 'setpiece';
+export type CueKind = 'critter' | 'foley' | 'setpiece';
 
-const COL: Record<CueKind, string> = { critter: '#9ce0ff', exit: '#b8b2c8', foley: '#ffb000', setpiece: '#7ee0a1' };
+const COL: Record<CueKind, string> = { critter: '#9ce0ff', foley: '#ffb000', setpiece: '#7ee0a1' };
 const OUTLINE = '#000000';
 
 const GLYPH: Record<CueKind, readonly string[]> = {
   critter: ['...XX..', '...X.X.', '...X..X', '...X...', '...X...', '.XXX...', 'XXXX...', 'XXXX...', '.XX....'],
-  exit: ['.XX.', 'X..X', 'X..X', '.XX.'],
   foley: ['...X...', '...X...', '.X.X.X.', '..XXX..', 'XXXXXXX', '..XXX..', '.X.X.X.', '...X...', '...X...'],
   setpiece: ['X..X..X', '.X.X.X.', '..XXX..', 'XXX.XXX', '..XXX..', '.X.X.X.', 'X..X..X'],
 };
 
-/** How long a cue lives, ms: an exit is a quick puff. */
-const LIFE: Record<CueKind, number> = { critter: 1100, exit: 700, foley: 1100, setpiece: 1100 };
+/** How long a cue lives, ms. */
+const LIFE = 1100;
 /** At most this many cues on screen; the oldest goes first. */
 const MAX_CUES = 12;
 
@@ -40,7 +38,7 @@ export class SoundCues {
   private cues: Cue[] = [];
 
   /** A cue at screen position x, y (canvas pixels), born at `now` (ms, the clock `draw` gets; later: it waits). */
-  add(x: number, y: number, kind: CueKind, now: number) {
+  private add(x: number, y: number, kind: CueKind, now: number) {
     enforce(Number.isFinite(x) && Number.isFinite(y), `sound cue: bad position ${x},${y}`);
     this.cues.push({ x, y, kind, born: now, vx: (Math.random() - 0.5) * 18 });
     if (this.cues.length > MAX_CUES) this.cues.shift();
@@ -59,10 +57,10 @@ export class SoundCues {
 
   /** Draw the live cues and drop the finished ones. `reduced`: reduced motion, a still blink instead of a glyph. */
   draw(ctx: CanvasRenderingContext2D, reduced: boolean, now: number) {
-    this.cues = this.cues.filter((c) => now - c.born < LIFE[c.kind]);
+    this.cues = this.cues.filter((c) => now - c.born < LIFE);
     for (const c of this.cues) {
       if (now < c.born) continue;
-      const k = (now - c.born) / LIFE[c.kind];
+      const k = (now - c.born) / LIFE;
       if (reduced) {
         if (Math.floor(k * 4) % 2 === 0) brackets(ctx, Math.round(c.x), Math.round(c.y), COL[c.kind]);
         continue;

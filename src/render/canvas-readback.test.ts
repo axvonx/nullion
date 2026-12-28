@@ -2,8 +2,8 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
 /**
- * The scene canvas is CPU-backed (`get2d` in surface.ts sets `willReadFrequently`) because it is read back every frame
- * below the first layers. A canvas created with a bare `getContext('2d')` can be GPU-backed, and drawing one into the
+ * The scene canvas is CPU-backed (`get2d` in surface.ts sets `willReadFrequently`) because it is read back (the
+ * reveal's buffer, a snapshot, the drop into 1-bit). A canvas created with a bare `getContext('2d')` can be GPU-backed, and drawing one into the
  * scene makes the frame's `getImageData` fetch its pixels from the browser's GPU process and wait in that process's
  * queue: normally about a millisecond, but hundreds when the GPU process is busy (the rare 300 ms frame, 2026-12-03).
  * So every 2D canvas in the scene's render code asks for `willReadFrequently`.
@@ -16,7 +16,7 @@ const EXEMPT: Record<string, string> = {
   'void-hole.ts': 'the door to the Void draws on its own overlay canvases (ui/void-door.ts), never into the scene',
 };
 
-const DIRS = ['src/render', 'src/layers'];
+const DIRS = ['src/render'];
 const BARE = /getContext\(\s*['"]2d['"]\s*\)/;
 
 describe('canvases drawn into the scene are CPU-backed', () => {

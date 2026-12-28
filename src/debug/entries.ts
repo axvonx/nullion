@@ -60,18 +60,17 @@ export function statusLine(h: DebugHooks): string {
   const where = 'round' in p ? `R${p.round + 1} ${p.kind}` : p.kind;
   const depth = Math.round(h.scene.displayDepth * 2) / 2;
   const hearts = g.rules.hearts ? ` · ${g.hearts}♥` : '';
-  return `${STACK_CHOICES[h.stackMode()]} · ${where} · ${depth}f · ${layerAt(depth, g.mode).name}${hearts} · seed ${h.scene.seed}${h.scene.backdrop?.health ? ` · ${h.scene.backdrop.health}` : ''}`;
+  return `${STACK_CHOICES[h.stackMode()]} · ${where} · ${depth}f · ${layerAt(depth, g.mode).name}${hearts}${h.scene.backdrop?.health ? ` · ${h.scene.backdrop.health}` : ''}`;
 }
 
 /**
- * The current state as a link, using the deep links main.ts already understands (`?endless`, `?seed`, `?look.*`,
+ * The current state as a link, using the deep links main.ts already understands (`?endless`, `?look.*`,
  * `?depth`). Settings other than the stack mode don't travel yet: `untravelled` names them so the copy can say so.
  */
 export function stateLink(h: DebugHooks): { url: string; untravelled: string[] } {
   const q = new URLSearchParams();
   const stack = h.stackMode();
   if (stack !== 'off') q.set('endless', stack === 'true-endless' ? 'true' : '1');
-  q.set('seed', String(h.scene.seed));
   const lk = looks.get();
   for (const slot of Object.keys(LOOK_SLOTS) as LookSlot[]) if (lk[slot] !== LOOK_SLOTS[slot].default) q.set(`look.${slot}`, String(lk[slot]));
   const s = settings.get();
@@ -179,17 +178,6 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
       keywords: LAYERS.map((l) => l.name).join(' '),
       args: [{ label: 'layer', options: Object.fromEntries(LAYERS.map((l) => [l.id, l.name])) }],
       run: ([id]) => h.scene.setTarget(LAYERS.find((l) => l.id === id)!.from + 0.5),
-    },
-    {
-      id: 'world.reroll',
-      group: 'World',
-      label: 'Reroll world seed',
-      kind: 'action',
-      keywords: 'random dice v4 placement',
-      run: () => {
-        const seed = demos.reroll();
-        h.hud.notify(`World seed ${seed}: reload with ?seed=${seed} to keep it`, 'info');
-      },
     },
     {
       id: 'world.form',

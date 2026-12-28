@@ -1,28 +1,24 @@
 /**
  * Singularity pull, "orbit" look: everything on screen goes into orbit around the Landauer Limit's black hole.
  *
- * The hole is the world's own (`black-hole.ts`, drawn idle by the Landauer setpiece). When the player reaches it, it
- * activates: the horizon brightens and the disk the world was drawing dim and slow heats up and spins faster (the
- * finale takes over drawing the same particles). Then, in order, each lifting off and spiralling onto its own orbit:
+ * The hole is the room's own (`black-hole.ts`). When the player reaches it, it wakes: a 3D room is told how hot its disk
+ * has become and how fast it turns, and lets its things fall in; over a still picture only the horizon brightens. Then,
+ * in order, each lifting off and spiralling onto its own orbit:
  *   1. the player's cursor (the scene still draws it, at the pose given here);
- *   2. every entity and critter still on screen, the Landauer band's and any left from the band above (the world
- *      still draws them, animation and all);
- *   3. the HUD cards (the bar's groups, any open panel: the real elements, moved with transforms);
- *   4. the RHS stack, popped off the bottom: Landauer falls straight in, every other block (a clone flies; the stack's
+ *   2. the HUD cards (the bar's groups, any open panel: the real elements, moved with transforms);
+ *   3. the RHS stack, popped off the bottom: Landauer falls straight in, every other block (a clone flies; the stack's
  *      own strata rule unsquashes one older layer per pop) becomes a ring of its name in the stack's bitmap font.
- * Orbits turn at ω ∝ r^-1.5 on the disk's tilted plane and decay inside-out (entities, cards, then the stack; the
- * stack's frame counter hides for the finale). The cursor, innermost, holds on longest and falls in last; then the hole
- * swallows the screen (Acts 2–4 take it from there).
+ * Orbits turn at ω ∝ r^-1.5 on the disk's tilted plane and decay inside-out (cards, then the stack; the stack's frame
+ * counter hides for the finale). The cursor, innermost, holds on longest and falls in last; then the hole swallows the
+ * screen (Acts 2–4 take it from there).
  */
 import { clamp01, lerp } from '../core/math';
 import { ENDLESS_LAYERS, type LayerId } from '../core/layers';
 import { LAYER_ART } from '../layers';
-import { look } from '../looks';
 import type { LayerTheme } from '../ui/layer-stack';
 import type { ScoreBed, ScoreCues } from '../audio/singularity-score';
-import { DISK, HOLE, diskPoint, type HoleSpot, type HoleWake, type OrbitPose } from './black-hole';
-import { snapColor } from './palettes';
-import { GLYPH_H, GLYPH_W, SPACE_W, WATERMARK_GLYPHS, lineWidth } from './v4/watermark';
+import { HOLE, type HoleSpot, type HoleWake, type OrbitPose } from './black-hole';
+import { GLYPH_H, GLYPH_W, SPACE_W, LETTERS, lineWidth } from './pixel-letters';
 
 /**
  * Act 1 for this look: the hole wakes (ORBIT_WAKE_MS: the horizon brightens and throbs, the disk warms; it only starts
@@ -39,7 +35,7 @@ const SPIN_FROM = 0.62;
 export const ORBIT_PHASES = {
   /** The cursor leaves for its orbit. */
   cursorJoin: 0.015,
-  /** The band's entities follow, one every entityStagger (the stagger stops growing after 10). */
+  /** The room's things follow; the score has a note every entityStagger (the stagger stops growing after 10). */
   entitiesJoin: 0.035,
   entityStagger: 0.006,
   /** The HUD cards follow, one every cardStagger. */
@@ -67,10 +63,10 @@ const THINGS_FALL = 0.36;
 const JOIN_DUR = 0.08;
 /** The RHS stack's rule: the deepest this-many blocks are full, the older ones squashed strata. */
 const EXPANDED = 10;
-/** Orbits from the hole out: the cursor's, the entities', the cards', then one per stack layer but Landauer. */
+/** Orbits from the hole out: the cursor's, a clear stretch where the room's own things circle, the cards', then one per stack layer but Landauer. */
 const ENTITY_RINGS = 3;
 const CARD_RINGS = 2;
-/** Rings that decay before the stack's (entities and cards); the cursor's never decays, it falls at the end. */
+/** Rings that decay before the stack's (the clear stretch and the cards); the cursor's never decays, it falls at the end. */
 export const INNER_RINGS = ENTITY_RINGS + CARD_RINGS;
 
 const smooth = (a: number, b: number, x: number) => {
@@ -137,12 +133,10 @@ export interface OrbitSetup {
   vw: number;
   vh: number;
   scene: { left: number; top: number; width: number; height: number; sw: number; sh: number };
-  /** Where the world drew the hole this frame, in CSS px (read every frame: the finale and the world stay one hole). */
+  /** Where the room's hole is this frame, in CSS px (read every frame: the finale and the room stay one hole). */
   hole: () => HoleSpot;
   /** Wake a 3D room's own hole: the room draws its disk, not the finale. */
   wake: (w: HoleWake) => void;
-  /** The idle disk's phase when the finale starts (world art time × idle spin), so the disk carries on unbroken. */
-  diskPhase0: number;
   /** Null when the stack is off or hidden: the rings then fade in where they form. */
   stack: OrbitStack | null;
   /** The HUD cards: their CSS-px centre and size at the start. */
@@ -164,7 +158,7 @@ interface Ring {
   popped: boolean;
 }
 
-/** A world object (cursor or entity) in orbit: its ring, where it started (scene px), and when it left. */
+/** Something in orbit (the cursor, a card): its ring, where it started (CSS px), and when it left. */
 interface Body {
   ring: number;
   x0: number;
@@ -201,8 +195,9 @@ export function orbitScoreBed(): ScoreBed {
 
 export class OrbitPull {
   private rings: Ring[];
-  private diskCanvas: HTMLCanvasElement;
-  private dctx: CanvasRenderingContext2D;
+  /** The horizon of a still picture's hole, at the scene's own pixels. */
+  private coreCanvas: HTMLCanvasElement;
+  private cctx: CanvasRenderingContext2D;
   private sprites = new Map<string, HTMLCanvasElement>();
   /** CSS px per scene px. */
   private px: number;
@@ -214,7 +209,6 @@ export class OrbitPull {
   /** The latest Act 1 progress, for the world's draw (which asks for poses between our frames). */
   private p = 0;
   private bodies = new Map<object, Body>();
-  private idleInk: (hex: string) => string;
   /** The hole this frame (CSS px). */
   private hole: HoleSpot;
 
@@ -245,15 +239,12 @@ export class OrbitPull {
       s.stack.counter.style.visibility = 'hidden';
     }
 
-    this.diskCanvas = document.createElement('canvas');
-    this.diskCanvas.width = s.scene.sw;
-    this.diskCanvas.height = s.scene.sh;
-    const dctx = this.diskCanvas.getContext('2d');
-    if (!dctx) throw new Error('singularity orbit: no 2D context');
-    this.dctx = dctx;
-    // The idle disk's colours as the world drew them (snapped to the Landauer palette), so activation starts unbroken.
-    const pal = LAYER_ART.landauer.palette;
-    this.idleInk = look('palette') === 'per-layer' ? (hex) => snapColor(hex, pal) : (hex) => hex;
+    this.coreCanvas = document.createElement('canvas');
+    this.coreCanvas.width = s.scene.sw;
+    this.coreCanvas.height = s.scene.sh;
+    const cctx = this.coreCanvas.getContext('2d');
+    if (!cctx) throw new Error('singularity orbit: no 2D context');
+    this.cctx = cctx;
 
     // Orbits fill the screen out from just past the shadow (the outer ones may run off the sides, not the top/bottom).
     this.px = s.scene.width / s.scene.sw;
@@ -328,16 +319,6 @@ export class OrbitPull {
     const c = clockOf(this.p);
     const q = this.bodyPose(b, c.u, c.t, 1);
     return this.toScene(q);
-  };
-
-  /** Entities and critters on screen, in orbit: called by the world's draw for each visible one (scene px). */
-  readonly entityWarp = (key: object, x: number, y: number, w: number, h: number): OrbitPose | null => {
-    const k = this.bodies.has(key) ? -1 : [...this.bodies.values()].filter((b) => b.ring >= 1 && b.ring <= ENTITY_RINGS).length;
-    const b = this.body(key, 1 + (Math.max(0, k) % ENTITY_RINGS), x, y, Math.max(w, h), entityJoinAt(Math.max(0, k)));
-    // Shrink big ones to about a ring's width; small trinkets keep their size.
-    const fit = Math.min(1, (this.gap * 2.2) / this.px / Math.max(1, b.size));
-    const c = clockOf(this.p);
-    return this.toScene(this.bodyPose(b, c.u, c.t, fit));
   };
 
   /** Card k's pose (CSS transform relative to its start, opacity, redshift 0..1). */
@@ -435,7 +416,7 @@ export class OrbitPull {
         }
       });
     } else {
-      const rows = WATERMARK_GLYPHS[ch];
+      const rows = LETTERS[ch];
       if (!rows) throw new Error(`singularity orbit: no bitmap glyph for ${JSON.stringify(ch)}`);
       c.width = GLYPH_W;
       c.height = GLYPH_H;
@@ -493,7 +474,7 @@ export class OrbitPull {
     const { ms, u, t } = clockOf(p);
     const W = ORBIT_WAKE_MS;
     const { vw, vh, scene } = this.s;
-    // Follow where the world drew the hole this frame (it draws first), so the two are one object.
+    // Follow the room's hole (it draws first), so the two are one object.
     this.hole = this.s.hole();
     const { hole } = this;
     const n = this.rings.length;
@@ -501,41 +482,27 @@ export class OrbitPull {
 
     for (let i = n - 1; i >= 0; i--) if (!this.rings[i]!.popped && u >= popAt(i, n)) this.pop(i);
 
-    // The live scene dims a little as the hole wakes, then goes dark as the orbits fall in.
+    // The scene goes darker as the orbits fall in, only enough for the names to read: its hole is part of it, and stays hot.
     ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
     ctx.imageSmoothingEnabled = false;
-    // A 3D room's hole is part of that scene, and stays hot: there the dark only takes the edge off, for the names to read.
-    const [asleep, dark] = hole.by === 'flat' ? [0.3, 0.7] : [0, 0.4];
-    ctx.fillStyle = `rgba(0,0,0,${(asleep * smooth(0, W, ms) + dark * smooth(0.45, 0.85, u)).toFixed(3)})`;
+    ctx.fillStyle = `rgba(0,0,0,${(0.4 * smooth(0.45, 0.85, u)).toFixed(3)})`;
     ctx.fillRect(0, 0, vw, vh);
 
-    // The wake: the horizon brightens slowly with an uneasy throb that settles as it finishes; the disk warms behind it.
+    // The wake: the horizon brightens slowly with an uneasy throb that settles as it finishes; a room's disk warms behind it.
     const throb = 0.62 + 0.38 * Math.pow(Math.sin((ms / 1000) * Math.PI * 0.75), 2);
     const horizon = smooth(0, W * 0.9, ms) * lerp(throb, 1, smooth(W * 0.75, W, ms));
     const lit = smooth(W * 0.25, W * 1.05, ms);
     const R = this.holeR();
-    const Rs = R / px;
-    // The disk carries on at its idle spin through most of the wake, then spins up from near its end.
-    const phase = this.s.diskPhase0 + (ms / 1000) * HOLE.idleSpin + spinUp(ms);
-    const hs = { x: (hole.x - scene.left) / px, y: (hole.y - scene.top) / px };
-
-    const blit = (part: 'back' | 'core' | 'front') => {
-      if (px === 0) return; // the scene has no size on the page (hidden): there is no hole to draw over
-      const d = this.dctx;
-      if (hole.by !== 'flat' && !(hole.by === 'still' && part === 'core')) return; // a room's hole has its own disk
-      d.clearRect(0, 0, scene.sw, scene.sh);
-      if (part === 'core') this.drawCore(hs.x, hs.y, Rs, horizon, hole.by === 'still' ? '#fff0c8' : '#9ce0ff');
-      else this.drawDisk(hs.x, hs.y, Rs, phase, lit, part);
-      ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
-      ctx.drawImage(this.diskCanvas, scene.left, scene.top, scene.width, scene.height);
-    };
-
     if (hole.by === 'room') this.s.wake({ spin: spinUp(ms), heat: Math.max(lit, horizon * 0.5), fall: clamp01((u - ORBIT_PHASES.entitiesJoin) / THINGS_FALL) });
-    blit('back');
     this.drawRings(ctx, 'back', u, t, R, bgScale);
-    blit('core');
+    // (A scene with no size on the page is hidden: there is no hole to draw over.)
+    if (hole.by === 'still' && px !== 0) {
+      this.cctx.clearRect(0, 0, scene.sw, scene.sh);
+      this.drawCore((hole.x - scene.left) / px, (hole.y - scene.top) / px, R / px, horizon);
+      ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
+      ctx.drawImage(this.coreCanvas, scene.left, scene.top, scene.width, scene.height);
+    }
     this.drawRings(ctx, 'front', u, t, R, bgScale);
-    blit('front');
     ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
     this.moveFlyers(u, t, R);
 
@@ -549,45 +516,20 @@ export class OrbitPull {
   }
 
   /**
-   * The horizon brightening. The shadow itself is the world's (under this canvas), so the live cursor and entities stay
-   * visible over it; what passes behind the hole is clipped out instead (see `behindShadow`).
+   * The horizon brightening, over a still picture's hole (a 3D room lights its own). The shadow itself is the picture's
+   * (under this canvas), so the cursor stays visible over it; what passes behind the hole is clipped out instead (see
+   * `behindShadow`).
    */
-  private drawCore(hx: number, hy: number, R: number, lit: number, ink: string) {
-    const d = this.dctx;
+  private drawCore(hx: number, hy: number, R: number, lit: number) {
+    const d = this.cctx;
     if (lit <= 0) return;
     d.globalAlpha = lit;
-    d.fillStyle = ink;
+    d.fillStyle = '#fff0c8';
     const ring = R + 1;
     const steps = Math.ceil(ring * 6.5);
     for (let k = 0; k < steps; k++) {
       const a = (k * Math.PI * 2) / steps;
       d.fillRect(Math.round(hx + Math.cos(a) * ring), Math.round(hy + Math.sin(a) * ring), 1, 1);
-    }
-    d.globalAlpha = 1;
-  }
-
-  /** The world's disk particles, from their idle greys heating to white-hot inside, orange, then violet at the edge. */
-  private drawDisk(hx: number, hy: number, R: number, phase: number, lit: number, half: 'back' | 'front') {
-    const d = this.dctx;
-    for (const p of DISK) {
-      const { r, a } = diskPoint(p, R, phase);
-      if (Math.sin(a) > 0 !== (half === 'front')) continue;
-      if (half === 'back' && behindShadow(r * Math.cos(a), r * Math.sin(a) * K, R)) continue;
-      const idle = this.idleInk(p.f < 0.35 && Math.cos(a) < 0 ? '#555555' : p.f < 0.6 ? '#333333' : '#222222');
-      const heat = 1 - p.f;
-      const hot = heat > 0.7 ? '#fff1c8' : heat > 0.4 ? '#ffb060' : heat > 0.2 ? '#ff7a4c' : '#a05ad0';
-      const dop = 0.55 + 0.45 * -Math.cos(a); // the side turning toward us is brighter
-      d.globalAlpha = lerp(1, dop * (0.4 + 0.6 * heat), lit);
-      d.fillStyle = lit > 0 ? mixAny(idle, hot, lit) : idle;
-      const x = Math.round(hx + r * Math.cos(a));
-      const y = Math.round(hy + r * Math.sin(a) * K);
-      d.fillRect(x, y, 1, 1);
-      if (lit > 0.3) {
-        // The streak behind each particle fades in (a hard switch doubled the disk in one frame).
-        d.globalAlpha *= smooth(0.3, 0.6, lit);
-        const at = a - 0.05;
-        d.fillRect(Math.round(hx + r * Math.cos(at)), Math.round(hy + r * Math.sin(at) * K), 1, 1);
-      }
     }
     d.globalAlpha = 1;
   }
@@ -687,8 +629,8 @@ export class OrbitPull {
       el.classList.remove('is-plucked');
     }
     if (this.s.stack) this.s.stack.counter.style.visibility = this.counterVisibility;
-    this.diskCanvas.width = 0;
-    this.diskCanvas.height = 0;
+    this.coreCanvas.width = 0;
+    this.coreCanvas.height = 0;
   }
 }
 
@@ -707,13 +649,4 @@ function mix(a: string, b: string, t: number): string {
   const A = p(a);
   const B = p(b);
   return `rgb(${A.map((v, i) => Math.round(lerp(v, B[i]!, t))).join(',')})`;
-}
-
-/** `mix` for a first colour that may come back from the palette snap as #rrggbb or rgb(). */
-function mixAny(a: string, b: string, t: number): string {
-  if (a.startsWith('#')) return mix(a, b, t);
-  const m = /^rgba?\((\d+),\s*(\d+),\s*(\d+)/.exec(a);
-  if (!m) throw new Error(`singularity orbit: unreadable colour ${a}`);
-  const hex = `#${[m[1], m[2], m[3]].map((v) => Number(v).toString(16).padStart(2, '0')).join('')}`;
-  return mix(hex, b, t);
 }

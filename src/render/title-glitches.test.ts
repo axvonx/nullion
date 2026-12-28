@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 import { describe, expect, it } from 'vitest';
 import type { TitleGlitchKind } from '../ui/title-logo';
-import type { Collectibles } from './collectibles';
+import type { ReactionBoxes } from './reaction-boxes';
 import type { Surface } from './surface';
 import { TitleGlitches, type KeepOut } from './title-glitches';
 
@@ -39,7 +39,7 @@ describe('TitleGlitches', () => {
         g.trigger({ kind, dur: 1, seed }, 320, 270, 100, [card, mark]);
         // Step the drift across the artifacts' lives (dt in s; `now` far enough on that the 1 ms burst is over).
         const t0 = performance.now() + 10;
-        for (let f = 0; f < 40; f++) g.draw(surface, {} as Collectibles, t0 + f * 50, 0.05, false);
+        for (let f = 0; f < 40; f++) g.draw(surface, {} as ReactionBoxes, t0 + f * 50, 0.05, false);
         expect(marks.filter(inside), `${kind} seed ${seed}`).toEqual([]);
         painted += marks.length;
       }
