@@ -1,13 +1,26 @@
 import type { StageAt } from '../../audio/stage-music';
 import type { Ask, Tell } from './apart';
-import type { Room, RoomHooks } from './room';
+import type { Pace, Room, RoomHooks } from './room';
 
-/** A step of building may be this long while there is no picture yet that it could hold up, in ms. */
-const UNSEEN_STEP_MS = 300;
+/** A step of building may be this long while the player waits for the room and there is no picture yet that it could hold up, in ms. */
+const HURRIED_STEP_MS = 300;
+/**
+ * And this long beside the game, in ms, with so many steps' work queued on the graphics chip at most. Measured with software graphics on a page at the title
+ * (2026-12-28): 1.9 s lost to halts when nothing waits for the chip, 0.9 with four steps of 20 ms, 0.5 with two of 30, 0.4 with one of 12, which has the
+ * fourth room stand 9 s later than building without any care does; two of 30 have it 3 s later.
+ */
+const STEADY_STEP_MS = 30;
+const STEPS_QUEUED = 2;
+/** How much later than without any care a room may stand for it, in ms: a chip that never catches up with the room in view must not keep the next from standing at all. */
+const CARE_MS = 6000;
+/** How often a held room looks whether it may go on, in ms. */
+const HELD_LOOK_MS = 30;
 /** How often a picture under way is looked after, in ms. */
 const LOOK_MS = 2;
 
-type Hosted = Pick<Room, 'ready' | 'warm' | 'failed' | 'lost' | 'pic' | 'picTop' | 'below' | 'way' | 'gone' | 'hole' | 'wake' | 'cost' | 'weighed' | 'seen' | 'want' | 'through' | 'waited' | 'framed' | 'stage' | 'open' | 'close' | 'draw' | 'collect' | 'shownAs' | 'prepareBelow' | 'sounds' | 'enter' | 'ahead' | 'point' | 'cheer'>;
+const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+
+type Hosted = Pick<Room, 'ready' | 'warm' | 'failed' | 'lost' | 'pic' | 'picTop' | 'below' | 'way' | 'gone' | 'hole' | 'wake' | 'cost' | 'weighed' | 'seen' | 'want' | 'through' | 'waited' | 'framed' | 'stage' | 'open' | 'close' | 'draw' | 'collect' | 'shownAs' | 'prepareBelow' | 'sounds' | 'enter' | 'ahead' | 'point' | 'cheer' | 'drained'>;
 
 /** The worker's side of a room (apart.ts): runs the room, does what it is asked, and sends what it has drawn. */
 export function host(o: {
@@ -24,6 +37,12 @@ export function host(o: {
   let song: number | undefined;
   let chasing = false;
   let making = false;
+  let pace: Pace = 'steady';
+  /** The last steps, each resolving when its work is off the graphics chip. */
+  const queued: Promise<unknown>[] = [];
+  let care = CARE_MS;
+  /** Floors a fall wants now: they are made at once whatever the pace. */
+  let wanted = 0;
   let stage: string | undefined;
   let said = { ready: false, failed: false };
 
@@ -37,6 +56,19 @@ export function host(o: {
     const now = JSON.stringify(at);
     if (now !== stage) tell({ is: 'stage', at });
     stage = now;
+  };
+  /**
+   * Between two steps of building. The worker holds up nobody's thread, but every room and the page itself draw through one graphics process, and what is
+   * queued there keeps the page's own frames waiting: half a second at a time, with the page idle (docs/performance.md, 2026-12-28).
+   */
+  const rest = async () => {
+    while (pace === 'hold' && room && !wanted) await wait(HELD_LOOK_MS);
+    if (pace === 'hurry' || wanted || !room || care <= 0) return;
+    queued.push(room.drained());
+    if (queued.length <= STEPS_QUEUED) return;
+    const since = performance.now();
+    await queued.shift();
+    care -= performance.now() - since;
   };
   const drawn = () => {
     const r = room!;
@@ -63,10 +95,10 @@ export function host(o: {
 
   return (ask) => {
     if (ask.do === 'open') {
-      size = ask.size;
+      ({ size, pace } = ask);
       const r = (room = o.make(ask, {
-        quiet: async () => {}, // nobody feels what is done here
-        turn: () => (room?.ready ? undefined : UNSEEN_STEP_MS),
+        quiet: rest,
+        turn: () => (pace === 'hurry' && !room?.ready ? HURRIED_STEP_MS : STEADY_STEP_MS),
         drawn,
         ...(ask.heard
           ? {
@@ -90,6 +122,10 @@ export function host(o: {
         })
         .catch((e: unknown) => tell({ is: 'failed', why: e instanceof Error ? e.message : String(e), lost: r.lost }))
         .finally(() => clearInterval(watch));
+      return;
+    }
+    if (ask.do === 'pace') {
+      pace = ask.pace;
       return;
     }
     if (ask.do === 'close') {
@@ -126,7 +162,12 @@ export function host(o: {
         return r.enter();
       case 'below': {
         const { n, top, pose: at } = ask;
-        void r.prepareBelow(ask.size.w, ask.size.h, top, at).then(() => room && floor(n));
+        const now = n === undefined ? 1 : 0;
+        wanted += now;
+        void r.prepareBelow(ask.size.w, ask.size.h, top, at).then(() => {
+          wanted -= now;
+          if (room) floor(n);
+        });
         chase();
         return;
       }

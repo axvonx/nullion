@@ -41,7 +41,14 @@ function list(): unknown[] {
     },
   });
 }
-const canvas = () => Object.assign(new OffscreenCanvas(300, 150), { style: {}, dataset: {}, setAttribute() {}, remove() {}, classList: { add() {}, remove() {}, toggle() {} } });
+/**
+ * A canvas of the room's. Drawn on by the processor: the rooms paint their textures and signs a few times and read them back, and reading one that is kept
+ * on the graphics chip waits for everything queued there (865 ms for a sign of 47 x 19, 2026-12-28). `getContext` is looked up late, as room.ts wraps it.
+ */
+const canvas = () => Object.assign(new OffscreenCanvas(300, 150), {
+  getContext(this: OffscreenCanvas, kind: OffscreenRenderingContextId, o?: object) {
+    return OffscreenCanvas.prototype.getContext.call(this, kind, kind === '2d' ? { ...o, willReadFrequently: true } : o);
+  }, style: {}, dataset: {}, setAttribute() {}, remove() {}, classList: { add() {}, remove() {}, toggle() {} } });
 
 type Loose = Record<string, unknown>;
 const page = nothing() as Loose;

@@ -35,6 +35,8 @@ class Pretend {
   under: { top: number; pose: string; way: boolean } | undefined;
   there = false;
   left = 3;
+  /** Steps whose work the graphics chip has not done yet. */
+  onChip: (() => void)[] = [];
   cheers: (() => void)[] = [];
   end!: { ok(): void; no(e: Error): void };
   constructor(readonly hooks: Omit<RoomHooks, 'source' | 'page'>) {}
@@ -61,6 +63,9 @@ class Pretend {
   }
   async prepareBelow(_w: number, _h: number, top: number) {
     this.below = { pic: document.createElement('canvas'), top };
+  }
+  drained() {
+    return new Promise<number>((r) => this.onChip.push(() => r(1)));
   }
   sounds(live: boolean) {
     this.log.push(`sounds ${live}`);
@@ -228,6 +233,81 @@ describe('a room in a worker', () => {
     expect(room.ahead()).toBe(false);
     await settle();
     expect(far.left).toBe(0);
+  });
+
+  describe('while it is built', () => {
+    /** A step's rest, and whether it is over. */
+    const resting = (far: Pretend) => {
+      const s = { over: false };
+      void far.hooks.quiet().then(() => (s.over = true));
+      return s;
+    };
+
+    it('has the work of two steps on the graphics chip at most, so that the page can draw in between', async () => {
+      const { far, settle } = await pair();
+      const steps = [];
+      for (let i = 0; i < 3; i++) {
+        steps.push(resting(far));
+        await settle();
+      }
+      expect(steps.map((s) => s.over)).toEqual([true, true, false]);
+      far.onChip[0]!();
+      await settle();
+      expect(steps[2]!.over).toBe(true);
+      expect(far.hooks.turn!()).toBeLessThanOrEqual(30);
+    });
+
+    it('waits for nothing while the player waits for it', async () => {
+      const { room, far, settle } = await pair();
+      room.pace('hurry');
+      await settle();
+      for (let i = 0; i < 9; i++) await far.hooks.quiet();
+      expect([far.onChip.length, far.hooks.turn!()]).toEqual([0, 300]);
+    });
+
+    it('stands still while it is held, but makes a floor that a fall asks for', async () => {
+      const { room, far, settle } = await pair();
+      room.pace('hold');
+      await settle();
+      const step = resting(far);
+      await vi.advanceTimersByTimeAsync(5000);
+      expect(step.over).toBe(false);
+      far.prepareBelow = async (_w, _h, top) => {
+        await far.hooks.quiet();
+        far.below = { pic: document.createElement('canvas'), top };
+      };
+      far.ready = true;
+      await settle();
+      room.drawBelow(SIZE.w, SIZE.h, 4, STILL);
+      await settle();
+      expect(room.belowFrom(SIZE.w, SIZE.h)).toBe(4);
+      const next = resting(far);
+      await settle();
+      expect(next.over).toBe(false);
+      room.pace('steady');
+      await settle();
+      expect(next.over).toBe(true);
+    });
+
+    it('is not kept from standing by a chip that never catches up', async () => {
+      const { far } = await pair();
+      far.drained = () => new Promise<number>((r) => setTimeout(() => r(1000), 1000));
+      const from = performance.now();
+      let done = false;
+      void (async () => {
+        for (let i = 0; i < 200; i++) await far.hooks.quiet();
+        done = true;
+      })();
+      while (!done) await vi.advanceTimersByTimeAsync(100);
+      expect(performance.now() - from).toBeLessThan(8000);
+    });
+
+    it('is told its pace once, and begins with the one it had before it was opened', async () => {
+      const { room, asks, settle } = await pair();
+      for (const p of ['steady', 'hurry', 'hurry', 'hold', 'hold'] as const) room.pace(p);
+      await settle();
+      expect(asks.flatMap((a) => (a.do === 'pace' || a.do === 'open' ? [a.pace] : []))).toEqual(['steady', 'hurry', 'hold']);
+    });
   });
 
   it('says why it could not be built', async () => {

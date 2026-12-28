@@ -55,6 +55,36 @@ an idle worker leaves its garbage lying. Over a long game workers hold less, as 
 
 **Not known:** how a phone with little memory takes that; Safari itself. A floor asked for in the middle of a fall comes a moment late, and the still picture's is shown until then.
 
+## What workers don't cure: one graphics process (2026-12-28)
+
+Owner: "there still seem to be lag spikes and frame rate drops on mobile". Measured in headless Chromium 158 on Linux with software graphics, 412 x 915 at 2.625; for the times the rooms' draw calls
+were counted and left out. **Never on a phone**: which thread waits for which carries over, the milliseconds don't.
+
+**Halts.** Every room and the page draw through one graphics process, one task after another. In three played rounds 56 of 59 halts over 34 ms fell while its thread was busy and the page's own was idle in
+nearly all; the longest was 0.65 s. With one room allowed to stand, so that nothing was built, the time lost fell from 2.1 to 2.4 s to 0.2 to 0.5. So a room in a worker goes about its building at a pace the game sets (`Pace`, `Dive.pace`):
+
+- `hurry`, while the player waits for it (loading screen, a dive that stands still): steps of up to 300 ms, as before.
+- `steady`, beside the game: steps of 30 ms, with two steps' work queued on the chip at most (`Room.drained`, a fence). For a chip that never catches up this stops after 6 s of waiting a room (`CARE_MS`).
+- `hold`, under a fall, a reaction or the intro's film, unless this dive still has to come through a room that is not finished. A floor that a fall asks for is made all the same.
+
+And canvases in a worker are the processor's (`apart-page.ts`): reading back one that lay on the chip waited for everything queued there, 865 ms for a sign of 47 x 19.
+
+**Falls.** `pictureRate` lets a picture take 72 % of the time, a rule for rooms on the game's thread. In a worker nobody waits for that thread; a fall now goes by the chip alone (`apartRate`).
+
+| | before (0.50.0) | after |
+|---|---|---|
+| Time lost to halts while four rooms are built at the title | 2.4, 2.4 and 2.6 s | 0.5 and 0.6 s |
+| Longest halt | 417 to 550 ms | 183 and 200 ms |
+| Fourth room stands after | 17 s | 23 s |
+| Pictures a second on the way down into Runtime, all threads slowed 3 times | 6.2 and 6.6 | 9.5 and 15.9 |
+| The same, slowed twice | 13.5 | 21.0 |
+| A Bit Flip as the first answer, given after 1 s: the reveal | 24.5 s | 19.7 s, the same three ways played |
+
+The pictures are the same: in Runtime, Application, Kernel and Ring −2 no pixel differs clearly from before. With graphics so slow that a room takes 14 s to stand, it takes about 2 s longer.
+
+**Left:** a daily room is still 520 to 1,750 draw calls a picture (Kernel 1,728 at a phone's size, everything drawn once for its colour and once for who is where, 852 of them shadows), and every picture goes from the chip through the processor and back.
+Another framework or WebAssembly would touch neither: at most a fifth of a picture's own work is sums.
+
 ## The first touch: the sound engine (2026-12-27)
 
 A page's first `AudioContext` makes the page wait for Chrome to start its audio process: 90 to 160 ms on the M4 whether the page is slowed or not, as the page itself has nothing to do. A second one takes 0.5 ms, waking a sleeping one 0.2 ms.

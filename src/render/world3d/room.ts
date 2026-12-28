@@ -157,6 +157,12 @@ export function standing(boxes: Boxes, critters: RoomWindow['SP_PLAYER']['S']['o
   return out;
 }
 
+/**
+ * How a room in a worker is built. `hurry`: the player waits for it, so nothing else counts. `steady`: beside the game, never more than a few steps on the
+ * graphics chip at once. `hold`: not now, a fall or a reaction is on the screen.
+ */
+export type Pace = 'hurry' | 'steady' | 'hold';
+
 /** Whom the pointer is on. */
 export interface Pointed { key: string; nth?: number; logged: boolean }
 
@@ -214,6 +220,21 @@ export function pictureRate(took: readonly number[], moving: boolean, waited = f
   return Math.max(LEAST_FPS, Math.min(FPS, can));
 }
 
+/** Pictures a second of a fall drawn in a worker: every frame of a usual screen, or every second to sixth. */
+const APART_FPS = [60, 30, 20, 15, 12, 10];
+/** The share of the graphics chip's time such a fall may take: the page needs the same chip for everything else on the screen. */
+const CHIP_SHARE = 0.8;
+/**
+ * The same for a room in a worker. Nothing waits for its thread, so how long its own work takes (`took`) holds nobody up: a rule made for rooms on the
+ * game's thread, `pictureRate`, showed a fall at 7 pictures a second on a page slowed three times that could draw 15 (2026-12-28). What it shares is
+ * the graphics chip: `chip`, the ms the last pictures were on it. It begins no picture before the last one is there anyway.
+ */
+export function apartRate(chip: readonly number[]): number {
+  if (chip.length < ENOUGH_TO_JUDGE) return APART_FPS[0]!;
+  const can = (CHIP_SHARE * 1000) / Math.max(1, middle(chip));
+  return APART_FPS.find((r) => r <= can) ?? LEAST_FPS;
+}
+
 /** How long a step of gathering what stands still may take. */
 const GATHER_MS = 4;
 /** How long a room works on its sums before the page has its turn again. */
@@ -227,6 +248,10 @@ export function heldIn(framing: Framing, moving: boolean, way: boolean, finale: 
   const held = framing === 'phone' && moving && !finale;
   return { flat: held, shadowEvery: held && !way ? Infinity : SHADOW_EVERY };
 }
+
+/** Longer than this no one step of building waits for the graphics chip, and how often it looks, in ms. */
+const DRAINED_MS = 1000;
+const DRAIN_LOOK_MS = 2;
 
 const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 
@@ -278,7 +303,7 @@ export class Room {
   private readonly el: HTMLIFrameElement;
   private drawnAt = -Infinity;
   /** The picture being made, and where it goes; `ms`: what beginning it took, if it says how fast the machine is. */
-  private begun: { job: Begun; top: number; pose: string; way: boolean; ms?: number; w: number; h: number; hole: Room['hole']; into: HTMLCanvasElement } | undefined;
+  private begun: { job: Begun; top: number; pose: string; way: boolean; ms?: number; w: number; h: number; hole: Room['hole']; into: HTMLCanvasElement; since: number } | undefined;
   private closed = false;
   /** Resolves when it is closed: its frame is gone then, and whatever is waited for in there never comes. */
   private over!: () => void;
@@ -507,7 +532,7 @@ export class Room {
     } finally {
       this.way = undefined;
     }
-    const b = (this.begun = { job: mine, top, pose: poseKey(n), way: way !== undefined, w, h, hole: this.win!.SP_HOLE, into });
+    const b = (this.begun = { job: mine, top, pose: poseKey(n), way: way !== undefined, w, h, hole: this.win!.SP_HOLE, into, since: performance.now() });
     // whoever wants the next picture may have finished it already (settle)
     while (this.begun === b && !this.closed && !this.failed) {
       if (mine.ready()) {
@@ -553,10 +578,27 @@ export class Room {
   }
 
   private readonly took: number[] = [];
+  /** How long the last ones were on the graphics chip, until they were seen to be there. */
+  private readonly chip: number[] = [];
   /** The same for the room alone, without its way down. */
   private readonly atHome: number[] = [];
   /** What its page draws with: one for the room, and one more where a critter is drawn as a flat picture. */
   private readonly graphics: WebGL2RenderingContext[] = [];
+
+  /** Resolves once the graphics chip has done all this room has asked of it so far, with how long that took, in ms. */
+  async drained(): Promise<number> {
+    const since = performance.now();
+    const left = this.graphics.flatMap((g) => {
+      const fence = g.isContextLost() ? null : g.fenceSync(g.SYNC_GPU_COMMANDS_COMPLETE, 0);
+      if (fence) g.flush();
+      return fence ? [{ g, fence }] : [];
+    });
+    for (const { g, fence } of left) {
+      while (!this.closed && !g.isContextLost() && g.getSyncParameter(fence, g.SYNC_STATUS) !== g.SIGNALED && performance.now() - since < DRAINED_MS) await wait(DRAIN_LOOK_MS);
+      g.deleteSync(fence);
+    }
+    return performance.now() - since;
+  }
 
   /** Someone arrives: whoever wakes up today is asleep again, and does it in sight. */
   enter() {
@@ -661,7 +703,7 @@ export class Room {
     }
     const way = !!this.way;
     const job = this.posed(h, n, top, () => layer.begin(this.kind, this.stoodAt, w, h, this.opts()));
-    this.begun = { job, top, pose, way, ms: clock() - t0, w, h, hole: this.win!.SP_HOLE, into: this.pic };
+    this.begun = { job, top, pose, way, ms: clock() - t0, w, h, hole: this.win!.SP_HOLE, into: this.pic, since: clock() };
   }
 
   /** What the picture is of: the camera's pose (`poseKey`), and whether on a way down. */
@@ -720,6 +762,10 @@ export class Room {
     const b = this.begun;
     if (!b) return;
     const t0 = performance.now();
+    if (b.ms !== undefined) {
+      this.chip.push(t0 - b.since);
+      if (this.chip.length > 9) this.chip.shift();
+    }
     const r = b.job.finish();
     this.begun = undefined;
     if (b.into !== this.pic) return this.take(r, b.w, b.h, b.into);
@@ -750,6 +796,7 @@ export class Room {
   }
 
   private rate(moving: boolean): number {
+    if (moving && this.hooks.page) return apartRate(this.chip);
     return pictureRate(this.took, moving, this.waited);
   }
 
@@ -783,7 +830,10 @@ export class Room {
 }
 
 /** What the world asks of a room, wherever its code runs: `Room` itself, or `ApartRoom` for one in a worker. */
-export type Living = Pick<Room, Exclude<keyof Room, 'collect' | 'shownAs' | 'win'>>;
+export type Living = Pick<Room, Exclude<keyof Room, 'collect' | 'shownAs' | 'win' | 'drained'>> & {
+  /** How a room in a worker is to go about its building from now on; one in a frame asks for itself (`RoomHooks.quiet`). */
+  pace?(p: Pace): void;
+};
 
 /** A room's whole height as one still picture: under the living one, and in its place until it is there. */
 export class StillRoom {

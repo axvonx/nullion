@@ -5,7 +5,7 @@ import { progress } from '../../loading/progress';
 import type { HoleWake } from '../black-hole';
 import type { Cheer } from '../scene';
 import type { Framing } from './files';
-import { poseKey, STILL, type DayMusic, type Living, type Nudge, type Pointed, type RoomHooks, type RoomWant, type Seen, type Way } from './room';
+import { poseKey, STILL, type DayMusic, type Living, type Nudge, type Pace, type Pointed, type RoomHooks, type RoomWant, type Seen, type Way } from './room';
 
 /**
  * A room whose code runs in a worker, so that nothing it does can hold the game up: neither its building nor its drawing. The worker
@@ -31,7 +31,8 @@ export interface Look extends Size {
 }
 /** What the game says to the room. */
 export type Ask =
-  | { do: 'open'; id: LayerId; day: number; framing: Framing; framed: number; base: string; heard: boolean; staged: boolean; music: DayMusic | undefined; size: Size }
+  | { do: 'open'; id: LayerId; day: number; framing: Framing; framed: number; base: string; heard: boolean; staged: boolean; music: DayMusic | undefined; size: Size; pace: Pace }
+  | { do: 'pace'; pace: Pace }
   | { do: 'size'; size: Size }
   | { do: 'look'; look: Look }
   | { do: 'sounds'; live: boolean; reduced: boolean }
@@ -124,6 +125,8 @@ export class ApartRoom implements Living {
   private opened: { ok(): void; no(e: Error): void } | undefined;
   /** The worker has not yet begun on the last view it was asked for; the newest one since waits here, and older ones are forgotten. */
   private asked = false;
+  private paced: Pace = 'steady';
+  private begun = false;
   private next: Look | undefined;
   private pointed: Pointed | undefined;
   private live = false;
@@ -145,7 +148,8 @@ export class ApartRoom implements Living {
     if (this.closed) return;
     this.size = size();
     const done = new Promise<void>((ok, no) => (this.opened = { ok, no }));
-    this.say({ do: 'open', id: this.id, day: this.day, framing: this.framing, framed: this.framed, base: document.baseURI, heard: this.hooks.acts !== undefined, staged: this.hooks.stage !== undefined, music: this.hooks.music, size: this.size });
+    this.begun = true;
+    this.say({ do: 'open', id: this.id, day: this.day, framing: this.framing, framed: this.framed, base: document.baseURI, heard: this.hooks.acts !== undefined, staged: this.hooks.stage !== undefined, music: this.hooks.music, size: this.size, pace: this.paced });
     // the shape of the picture may change while it is built
     const watch = setInterval(() => {
       const { w, h } = size();
@@ -244,6 +248,12 @@ export class ApartRoom implements Living {
         else if (m.what === 'level') acts?.level(m.gain);
         else acts?.hush();
     }
+  }
+
+  pace(p: Pace) {
+    if (p === this.paced) return;
+    this.paced = p;
+    if (this.begun) this.say({ do: 'pace', pace: p }); // else it opens with it
   }
 
   private look(look: Look) {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { heldIn, pictureRate, standing, workOff } from './room';
+import { apartRate, heldIn, pictureRate, standing, workOff } from './room';
 
 describe('how often a room is drawn while the camera falls', () => {
   it('does not slow down for the long first picture of the room below', () => {
@@ -23,6 +23,17 @@ describe('how often a room is drawn while the camera falls', () => {
     expect(pictureRate([40, 40, 40], false, true)).toBe(6);
     expect(pictureRate([5, 5, 5], false, true)).toBe(24);
     expect(pictureRate([20, 20, 20], true, true)).toBe(30); // a fall is a fall
+  });
+});
+
+describe('how often a room in a worker is drawn while the camera falls', () => {
+  it('goes by the graphics chip alone: nobody waits for its own thread', () => {
+    expect(apartRate([])).toBe(60);
+    expect(apartRate([200, 200])).toBe(60); // two are not enough to judge by
+    expect(apartRate([8, 8, 8])).toBe(60);
+    expect(apartRate([20, 20, 20])).toBe(30);
+    expect(apartRate([50, 50, 50])).toBe(15);
+    expect(apartRate([400, 400, 400])).toBe(8);
   });
 });
 

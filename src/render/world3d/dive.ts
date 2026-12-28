@@ -12,7 +12,7 @@ import type { Framing } from './files';
 import type { Drawing } from '../../loading/drawing';
 export { pictureFor, type Picture } from './picture';
 import { cornerOf, leanOf, PIC_H, pictureFor, type Picture } from './picture';
-import { Room, STAGE_KEY, STILL, StillRoom, type Living, type Nudge, type RoomHooks, type RoomWant } from './room';
+import { Room, STAGE_KEY, STILL, StillRoom, type Living, type Nudge, type Pace, type RoomHooks, type RoomWant } from './room';
 
 /**
  * A stack's world in 3D: one room per layer, and the camera going down through them (owner, 2026-12-24; Endless too, 2026-12-25).
@@ -471,6 +471,7 @@ export class Dive implements Backdrop {
     if (!heard) this.opts.stage?.follow(null);
     this.moving = false; // as last drawn, it may have been in the middle of a fall
     this.tend();
+    this.setPace();
   }
 
   /** Build the next room that is missing, one at a time, and let go of what is over the limit. */
@@ -528,6 +529,22 @@ export class Dive implements Backdrop {
   /** The player can do nothing but wait for a room: a dive stands still for the next, or the game is not let go yet. */
   private get waitedFor(): boolean {
     return this.waiting || this.opts.loading?.() === true;
+  }
+
+  /** How rooms in workers go about their building now. */
+  private get pace(): Pace {
+    if (this.waitedFor) return 'hurry';
+    if (this.settled) return 'steady';
+    if (this.held || this.at < 0) return 'hold';
+    // a fall or a reaction is on the screen: only what this dive still has to come through goes on meanwhile
+    const to = Math.floor(this.spot(this.opts.goal()));
+    return this.stack.slice(Math.floor(this.at), to + 1).some((l) => !this.places.get(l.id)?.live?.warm) ? 'steady' : 'hold';
+  }
+
+  private setPace() {
+    if (!this.opts.apart) return;
+    const p = this.pace;
+    for (const { live } of this.places.values()) live?.pace?.(p);
   }
 
   /** A moment when a long step is not seen: nobody types and nothing plays. */
@@ -734,6 +751,7 @@ export class Dive implements Backdrop {
     this.hearStage(f);
     this.prepare(f.W, f.H);
     this.tend();
+    this.setPace();
     return true;
   }
 

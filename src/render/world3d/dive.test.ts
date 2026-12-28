@@ -320,6 +320,40 @@ describe('the camera', () => {
     }
   });
 
+  it('has rooms in workers built beside the game, in a hurry when the player waits, and not under a fall that needs none of them', () => {
+    let goal = 0;
+    let loading = true;
+    const paces = new Map<string, string>();
+    const rooms = new Map<string, { warm: boolean }>();
+    const apart = (id: string) => {
+      const r = { id, apart: true, failed: undefined, lost: false, ready: false, warm: false, used: 0, seen: [], want: {}, open: () => new Promise<void>(() => {}), close() {}, sounds() {}, point() {}, draw() {}, enter() {}, belowFrom: () => undefined, drawBelow() {}, pace: (p: string) => void paces.set(id, p) };
+      rooms.set(id, r);
+      return r as never;
+    };
+    const d = new Dive({ mode: 'daily', day: 1, goal: () => goal, source: { ...PACKED, fetch: async () => {} }, quiet: async () => {}, stillOnly: false, apart, loading: () => loading, onGiveUp: () => {} });
+    const first = DAILY[0]!.id;
+    const clock = vi.spyOn(performance, 'now').mockReturnValue(performance.now() + 5000);
+    const at = (depth: number, o: { busy?: boolean; waiting?: boolean } = {}) => (d.draw(ctx(), { W: 24, H: 15, depth, dt: 1 / 30, frozen: false, reduced: false, mode: 'daily', ...o }), paces.get(first));
+    try {
+      at(0);
+      expect(at(0)).toBe('hurry'); // behind the loading screen
+      loading = false;
+      expect(at(0)).toBe('steady');
+      expect(at(0, { busy: true })).toBe('steady'); // a reaction, but the room it plays in is not finished
+      rooms.get(first)!.warm = true;
+      expect(at(0, { busy: true })).toBe('hold');
+      goal = DAILY[1]!.from; // the dive goes on to a room that does not stand yet
+      expect(at(0, { busy: true })).toBe('steady');
+      expect(at(0, { busy: true, waiting: true })).toBe('hurry'); // it stands and waits for that room
+      goal = 0;
+      d.park();
+      d.held = true; // the intro's film
+      expect(at(0)).toBe('hold');
+    } finally {
+      clock.mockRestore();
+    }
+  });
+
   it('starts building a room only while nothing plays, not even the one a fall ends in', async () => {
     let goal = 0;
     const asked: string[] = [];
