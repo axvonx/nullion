@@ -5,7 +5,7 @@ name, also called, description, In real life with its link, Takes after, Bugs, S
 Every number below is a constant in `src/game/manual-style.ts`, and `styleProblems()` enforces the mechanical rules.
 Change a limit in the code and here together.
 
-Status (2026-12-28): all 335 pages of what stands in the 3D rooms follow the naming rules of §3 (`design/critter-names/batch-*.json`, written in by its `apply.py`); the others keep their words until their turn.
+Status (2026-12-28): 335 of the 620 pages of what stands in the 3D rooms follow the naming rules of §3 (`design/critter-names/batch-*.json`, written in by its `apply.py`); the others keep their words until their turn.
 
 ## 1. Voice
 
