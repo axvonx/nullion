@@ -121,17 +121,39 @@ export interface RoomWindow extends Window {
   P3FX: {
     active: Record<string, unknown>;
     rarity: string;
-    play(layer: string, trigger: string, option: string, key: string): void;
+    play(layer: string, trigger: string, option: string, key: string, nth?: number): void;
     stop(layer: string): void;
     /** A sound mark comes out of `key`: a small solid thing in the room; still under reduced motion. */
     sound(layer: string, key: string, kind: string, still?: boolean): void;
     hushed(layer: string): void;
   };
-  P3: { sets: Record<string, { items: Record<string, unknown> }>; boxes: Record<string, Record<string, { box: [number, number, number, number]; behind: boolean; critter: boolean }>> };
+  P3: { sets: Record<string, { items: Record<string, unknown> }>; boxes: Record<string, Record<string, { box: [number, number, number, number]; behind: boolean; critter: boolean; each: { nth: number; box: [number, number, number, number]; behind: boolean }[] }>> };
 }
 
 /** Somebody or something to click, in pixels of the room's picture. */
-export interface Seen { key: string; critter: boolean; x: number; y: number; w: number; h: number }
+/** `nth`: which one it is, of a species with several out. */
+export interface Seen { key: string; nth?: number; critter: boolean; x: number; y: number; w: number; h: number }
+
+type Boxes = RoomWindow['P3']['boxes'][string];
+/** Who stands where in a picture, `k` of its pixels to one of the room's and `top` down: each of a species with several out by itself. */
+export function standing(boxes: Boxes, critters: RoomWindow['SP_PLAYER']['S']['out'], k: number, top: number): Seen[] {
+  const out: Seen[] = [];
+  for (const [key, b] of Object.entries(boxes)) {
+    for (const { nth, box, behind } of b.each) {
+      if (behind) continue;
+      const [x0, y0, x1, y1] = box;
+      out.push({ key, nth, critter: b.critter, x: x0 * k, y: y0 * k - top, w: (x1 - x0) * k, h: (y1 - y0) * k });
+    }
+  }
+  for (const e of critters) {
+    if ((boxes[e.k]?.each.length ?? 0) > 1) continue; // its place is one round all of them, with the empty space between
+    if (e.px && e.ev !== 'leave') out.push({ key: e.k, critter: true, x: (e.px.x - e.px.w / 2) * k, y: (e.px.y - e.px.h) * k - top, w: e.px.w * k, h: e.px.h * k });
+  }
+  return out;
+}
+
+/** Whom the pointer is on. */
+export interface Pointed { key: string; nth?: number; logged: boolean }
 
 export interface RoomHooks {
   source: RoomSource;
@@ -232,8 +254,8 @@ export class Room {
   through = false;
   private stoodAt = 0;
   /** What the pointer is on, the moment being played, and the mark now on for the pointer. */
-  private pointed: { key: string; logged: boolean } | undefined;
-  private moment: { key: string; left: (readonly [string, string])[]; done: (() => void) | undefined } | undefined;
+  private pointed: Pointed | undefined;
+  private moment: { key: string; nth: number | undefined; left: (readonly [string, string])[]; done: (() => void) | undefined } | undefined;
   private marked = '';
   /** Its page, once open. */
   win: RoomWindow | undefined;
@@ -605,7 +627,7 @@ export class Room {
     return this.begun !== undefined;
   }
 
-  point(at: { key: string; logged: boolean } | undefined) {
+  point(at: Pointed | undefined) {
     this.pointed = at;
   }
 
@@ -613,12 +635,12 @@ export class Room {
     return this.moment !== undefined;
   }
 
-  cheer(key: string, what: Cheer, rarity: ManualRarity, done?: () => void) {
+  cheer(key: string, what: Cheer, rarity: ManualRarity, done?: () => void, nth?: number) {
     if (what === 'hint' && (this.moment || this.pointed)) return; // never over something the player asked for
     this.moment?.done?.();
     this.win!.P3FX.stop(this.id);
     this.win!.P3FX.rarity = rarity;
-    this.moment = { key, left: [...CHEERS[what]], done };
+    this.moment = { key, nth, left: [...CHEERS[what]], done };
   }
 
   /** Put the right mark on for the next picture: the moment's next part once the last is over, else the pointer's. */
@@ -630,17 +652,17 @@ export class Room {
       this.marked = '';
       if (P3FX.active[this.id]) return;
       const next = there(m.key) ? m.left.shift() : undefined;
-      if (next) return P3FX.play(this.id, next[0], next[1], m.key);
+      if (next) return P3FX.play(this.id, next[0], next[1], m.key, m.nth);
       this.moment = undefined;
       m.done?.();
     }
     const p = this.pointed && there(this.pointed.key) ? this.pointed : undefined;
-    const mark = p ? `${p.key}|${p.logged}` : '';
+    const mark = p ? `${p.key}|${p.nth}|${p.logged}` : '';
     if (mark === this.marked) return;
     this.marked = mark;
     if (p) {
       const [trigger, option] = POINTED[p.logged ? 'logged' : 'new'];
-      P3FX.play(this.id, trigger, option, p.key);
+      P3FX.play(this.id, trigger, option, p.key, p.nth);
     }
     else P3FX.stop(this.id);
   }
@@ -686,15 +708,7 @@ export class Room {
   /** Who stands where in the picture just drawn. */
   private look(w: number, h: number, top: number) {
     const k = this.framing === 'phone' ? 1 : w / PIC_W;
-    const out: Seen[] = [];
-    for (const [key, b] of Object.entries(this.win!.P3.boxes[this.id] ?? {})) {
-      if (b.behind) continue;
-      const [x0, y0, x1, y1] = b.box;
-      out.push({ key, critter: b.critter, x: x0 * k, y: y0 * k - top, w: (x1 - x0) * k, h: (y1 - y0) * k });
-    }
-    for (const e of this.win!.SP_PLAYER.S.out) {
-      if (e.px && e.ev !== 'leave') out.push({ key: e.k, critter: true, x: (e.px.x - e.px.w / 2) * k, y: (e.px.y - e.px.h) * k - top, w: e.px.w * k, h: e.px.h * k });
-    }
+    const out = standing(this.win!.P3.boxes[this.id] ?? {}, this.win!.SP_PLAYER.S.out, k, top);
     this.seen = out.filter((s) => s.y < h && s.x < w && s.x + s.w > 0 && s.y + s.h > 0);
     this.hooks.drawn?.();
   }

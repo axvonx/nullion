@@ -106,6 +106,8 @@ export const FORM_STYLE: Record<CursorForm, { fill: string; outline: string; alp
 /** Somebody or something of a backdrop's, in scene pixels: `key` names it in its room (src/render/world3d/cast.json). */
 export interface BackdropHit {
   key: string;
+  /** Which one it is, of a species with several out. */
+  nth?: number;
   layer: LayerId;
   x: number;
   y: number;

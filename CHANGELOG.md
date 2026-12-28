@@ -9,6 +9,7 @@ player-facing release notes, when they exist, live in `writing/`.
 ## Unreleased
 
 - World: the marks round the Bounce frog no longer cover the room in gray, and pointing beside it no longer counts as pointing at it: a part a critter has put away is left out of its size. (patch)
+- World: in Endless, critters that come in threes (Band gap, Microarchitecture, Microcode) are pointed at one by one: the empty space between them no longer counts, and the marks go round the one you point at. (patch)
 
 ## 0.43.0-alpha — 2026-12-27
 

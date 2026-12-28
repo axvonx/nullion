@@ -121,7 +121,7 @@ export function host(o: {
       case 'point':
         return r.point(ask.at);
       case 'cheer':
-        return r.cheer(ask.key, ask.what, ask.rarity, () => tell({ is: 'cheered', n: ask.n }));
+        return r.cheer(ask.key, ask.what, ask.rarity, () => tell({ is: 'cheered', n: ask.n }), ask.nth);
       case 'enter':
         return r.enter();
       case 'below': {

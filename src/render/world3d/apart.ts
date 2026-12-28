@@ -5,7 +5,7 @@ import { progress } from '../../loading/progress';
 import type { HoleWake } from '../black-hole';
 import type { Cheer } from '../scene';
 import type { Framing } from './files';
-import { poseKey, STILL, type Living, type Nudge, type RoomHooks, type RoomWant, type Seen, type Way } from './room';
+import { poseKey, STILL, type Living, type Nudge, type Pointed, type RoomHooks, type RoomWant, type Seen, type Way } from './room';
 
 /**
  * A room whose code runs in a worker, so that nothing it does can hold the game up: neither its building nor its drawing. The worker
@@ -35,8 +35,8 @@ export type Ask =
   | { do: 'size'; size: Size }
   | { do: 'look'; look: Look }
   | { do: 'sounds'; live: boolean; reduced: boolean }
-  | { do: 'point'; at: { key: string; logged: boolean } | undefined }
-  | { do: 'cheer'; n: number; key: string; what: Cheer; rarity: ManualRarity }
+  | { do: 'point'; at: Pointed | undefined }
+  | { do: 'cheer'; n: number; key: string; nth: number | undefined; what: Cheer; rarity: ManualRarity }
   | { do: 'below'; n?: number; size: Size; top: number; pose: Nudge }
   | { do: 'enter' }
   | { do: 'ahead' }
@@ -125,7 +125,7 @@ export class ApartRoom implements Living {
   /** The worker has not yet begun on the last view it was asked for; the newest one since waits here, and older ones are forgotten. */
   private asked = false;
   private next: Look | undefined;
-  private pointed: { key: string; logged: boolean } | undefined;
+  private pointed: Pointed | undefined;
   private live = false;
   private reduced = false;
   /** What to do when a moment is over, by its number. */
@@ -304,8 +304,8 @@ export class ApartRoom implements Living {
     return false;
   }
 
-  point(at: { key: string; logged: boolean } | undefined) {
-    if (at?.key === this.pointed?.key && at?.logged === this.pointed?.logged) return;
+  point(at: Pointed | undefined) {
+    if (at?.key === this.pointed?.key && at?.nth === this.pointed?.nth && at?.logged === this.pointed?.logged) return;
     this.pointed = at;
     this.say({ do: 'point', at });
   }
@@ -314,10 +314,10 @@ export class ApartRoom implements Living {
     return this.moments.size > 0;
   }
 
-  cheer(key: string, what: Cheer, rarity: ManualRarity, done?: () => void) {
+  cheer(key: string, what: Cheer, rarity: ManualRarity, done?: () => void, nth?: number) {
     if (what === 'hint' && (this.cheering || this.pointed)) return; // as in Room: never over something the player asked for
     this.moments.set(++this.count, done);
-    this.say({ do: 'cheer', n: this.count, key, what, rarity });
+    this.say({ do: 'cheer', n: this.count, key, nth, what, rarity });
   }
 }
 

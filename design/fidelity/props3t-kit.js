@@ -72,6 +72,8 @@ const boxOf = (THREE, o) => { const b = new THREE.Box3(), q = new THREE.Box3(); 
     for (const c of m.children) add(c, all); };
   add(o, false); if (b.isEmpty()) add(o, true); return b; };
 P3.boxOf = boxOf;
+/** The box round all of a species that is out: `each` has one of its own (what the pointer hits). */
+const about = (each) => ({ box: [0, 1, 2, 3].map((k) => Math[k < 2 ? 'min' : 'max'](...each.map((e) => e.box[k]))), behind: each.some((e) => e.behind) });
 const fits = (d, s) => (!s.only || s.only.includes(d.id)) && (!s.max || d.size.every((v, k) => v <= s.max[k] + 1e-6));
 /** The day's mix for a version: seat id -> prop id. Seats in order; each takes the day's next unused prop of its mount. */
 P3.mix = (vid, layer, day) => {
@@ -204,14 +206,14 @@ P3.furnish = (vid, scene, camera, t, kit) => {
   camera.updateMatrixWorld(); (P3.cams ??= {})[vid] = { camera, K: kit.K };
   for (const [pid, it] of Object.entries(B.items)) {
     const ss = show[pid] ?? [];
-    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity, behind = false;
+    const each = [];
     it.inst.forEach((n, k) => {
       const s = ss[k]; n.pivot.visible = !!s; if (!s) return;
       const p = s.mount === 'roam' ? s.path(t) : s;
       n.pivot.position.copy(kit.K.V(...p.at)); const aside = s.mount === 'roam' ? null : P3.aside(layer, s.id, p.at, camera, THREE); if (aside) { n.pivot.position.x += aside[0]; n.pivot.position.z += aside[1]; } n.pivot.scale.setScalar(s.scale ?? 1); n.pivot.rotation.set(0, (p.yaw ?? 0) * DEG, 0);
       if (!still) n.tick?.(t);
       n.pivot.updateMatrixWorld(true);
-      const b = boxOf(THREE, n.pivot.children[0]);
+      const b = boxOf(THREE, n.pivot.children[0]); let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity, behind = false;
       for (let c = 0; c < 8; c++) {
         const v = (corner[c] ??= new THREE.Vector3()).set(c & 1 ? b.max.x : b.min.x, c & 2 ? b.max.y : b.min.y, c & 4 ? b.max.z : b.min.z);
         if (v.clone().applyMatrix4(camera.matrixWorldInverse).z > -camera.near) behind = true;
@@ -219,19 +221,21 @@ P3.furnish = (vid, scene, camera, t, kit) => {
         const sx = ((v.x + 1) / 2) * view.w, sy = ((1 - v.y) / 2) * view.h;
         x0 = Math.min(x0, sx); y0 = Math.min(y0, sy); x1 = Math.max(x1, sx); y1 = Math.max(y1, sy);
       }
+      each.push({ nth: k, box: [x0, y0, x1, y1], behind });
     });
-    if (ss.length) boxes[pid] = { box: [x0, y0, x1, y1], seat: ss.map((s) => s.id).join(' '), behind, critter: it.d.mount === 'roam' };
+    if (ss.length) boxes[pid] = { ...about(each), each, seat: ss.map((s) => s.id).join(' '), critter: it.d.mount === 'roam' };
   }
   for (const f of P3.after) f({ vid, layer, items: B.items, scene, camera, t, kit, shown: show });
 };
 /** The boxes again, after something moved the props from their seats (props3t-react.js); what is not to be seen has none. */
 P3.rebox = ({ layer, items, camera, kit }) => {
   const { THREE } = kit.K, view = P3.view(), boxes = P3.boxes[layer], v = new THREE.Vector3();
-  for (const [pid, was] of Object.entries(boxes)) { const out = [Infinity, Infinity, -Infinity, -Infinity]; let behind = false;
-    for (const n of items[pid].inst) { if (!n.pivot.visible) continue; const b = boxOf(THREE, n.pivot.children[0]); if (b.isEmpty()) continue;
+  for (const [pid, was] of Object.entries(boxes)) { const each = [];
+    for (const [nth, n] of items[pid].inst.entries()) { if (!n.pivot.visible) continue; const b = boxOf(THREE, n.pivot.children[0]); if (b.isEmpty()) continue; const out = [Infinity, Infinity, -Infinity, -Infinity]; let behind = false;
       for (let c = 0; c < 8; c++) { v.set(c & 1 ? b.max.x : b.min.x, c & 2 ? b.max.y : b.min.y, c & 4 ? b.max.z : b.min.z).applyMatrix4(camera.matrixWorldInverse); if (v.z > -camera.near) behind = true; v.applyMatrix4(camera.projectionMatrix);
-        const x = ((v.x + 1) / 2) * view.w, y = ((1 - v.y) / 2) * view.h; out[0] = Math.min(out[0], x); out[1] = Math.min(out[1], y); out[2] = Math.max(out[2], x); out[3] = Math.max(out[3], y); } }
-    if (out[0] === Infinity) delete boxes[pid]; else boxes[pid] = { ...was, box: out, behind }; }
+        const x = ((v.x + 1) / 2) * view.w, y = ((1 - v.y) / 2) * view.h; out[0] = Math.min(out[0], x); out[1] = Math.min(out[1], y); out[2] = Math.max(out[2], x); out[3] = Math.max(out[3], y); }
+      each.push({ nth, box: out, behind }); }
+    if (!each.length) delete boxes[pid]; else boxes[pid] = { ...was, ...about(each), each }; }
 };
 
 // ---- the inspector (owner, 2026-12-22: "render a spinning 3D model of the prop so i can see it alone in a nicely lit

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { heldIn, pictureRate, workOff } from './room';
+import { heldIn, pictureRate, standing, workOff } from './room';
 
 describe('how often a room is drawn while the camera falls', () => {
   it('does not slow down for the long first picture of the room below', () => {
@@ -69,5 +69,21 @@ describe('what stands still while the camera falls', () => {
   it('is not the shadows of a one-off way down, nor anything in the finale', () => {
     expect(heldIn('phone', true, true, false)).toEqual({ ...often, flat: true });
     expect(heldIn('phone', true, false, true)).toEqual(often);
+  });
+});
+
+describe('who stands where', () => {
+  const one = (nth: number, x: number) => ({ nth, box: [x, 10, x + 20, 30] as [number, number, number, number], behind: false });
+  const px = { x: 150, y: 30, w: 280, h: 20 };
+  const at = (list: ReturnType<typeof standing>, x: number) => list.filter((s) => x >= s.x && x <= s.x + s.w).map((s) => s.nth);
+
+  it('gives each of a flock a place of its own, and the space between them to nobody', () => {
+    const flock = standing({ 'crit-uarch': { box: [10, 10, 290, 30], behind: false, critter: true, each: [one(0, 10), one(1, 140), one(2, 270)] } }, [{ k: 'crit-uarch', at: 0, px }], 1, 0);
+    expect([20, 80, 150, 210, 280].map((x) => at(flock, x))).toEqual([[0], [], [1], [], [2]]);
+  });
+
+  it('keeps the steady place of one that is alone, beside the one it fills just now', () => {
+    const alone = standing({ gecko: { box: [140, 10, 160, 30], behind: false, critter: true, each: [one(0, 140)] } }, [{ k: 'gecko', at: 0, px }], 2, 5);
+    expect(alone.map((s) => [s.x, s.y, s.w, s.h])).toEqual([[280, 15, 40, 40], [20, 15, 560, 40]]);
   });
 });
