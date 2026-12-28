@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.48.5-alpha — 2026-12-28
+
 - Card Catalog: a drawer that will not open shakes far more gently, and comes out less far; the flat cabinet's empty places too. (patch)
 
 ## 0.48.4-alpha — 2026-12-28
