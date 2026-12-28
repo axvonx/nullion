@@ -1,17 +1,20 @@
-# The laptop that bites
+# Snaptop
 
 id: biting-laptop-me-minix-user · tag: ANTI-THEFT · kind: critter · rarity: rare · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Snaps shut on the gloved hand that carried it off and stays that way.
+also: laptop that bites · term: anti-theft
 
-> Intel Anti-Theft let a lost laptop be locked by a command or a missed check-in, and the lock held in the chipset even if the disk was replaced.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Bites down on the gloved hand that carried it off and stays that way.
+
+> Intel’s chipsets once had an anti-theft feature that could lock a stolen laptop, until it was dropped in 2015.
+[Intel Management Engine, Wikipedia](https://en.wikipedia.org/wiki/Intel_Management_Engine)
 
 ## Sightings
 - me-minix-user · cast:biting-laptop-me-minix-user
 
 ## Bugs
-Service discontinued in 2015; the grudge was not.
+The feature was discontinued; the grudge was not.
 
 ## Rumour
 keep gloved fingers clear of the keyboard

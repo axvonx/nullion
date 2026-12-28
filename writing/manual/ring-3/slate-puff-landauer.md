@@ -1,11 +1,14 @@
-# Slate wiper
+# Blobliterator
 
 id: slate-puff-landauer · tag: SLATE-WIPER · kind: critter · rarity: common · status: preliminary
+
+also: Slate wiper · term: Landauer limit
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
 Wipes the 1 off its board and fans away the heat that comes off.
 
-> Landauer's principle says that erasing a bit releases at least a tiny minimum of heat, however good the machine.
+> Erasing a bit always gives off at least a tiny amount of heat, however good the machine.
+[Landauer’s principle, Wikipedia](https://en.wikipedia.org/wiki/Landauer%27s_principle)
 
 ## Sightings
 - ring-3 · cast:slate-puff-landauer

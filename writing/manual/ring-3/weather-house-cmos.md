@@ -1,15 +1,25 @@
-# Weather-house pair
+# In-and-Outhouse
 
 id: weather-house-cmos · tag: CMOS-HOUSE · kind: critter · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Sends one figure out of its door as the other goes in.
+also: Weather-house pair · term: CMOS
 
-> CMOS pairs a transistor that connects the output to power with one that connects it to ground, so little current flows at rest.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Sends one figure through its door as the other goes back.
+
+> CMOS chips pair two opposite kinds of transistor, so that when one is on the other is off.
+[CMOS, Wikipedia](https://en.wikipedia.org/wiki/CMOS)
 
 ## Sightings
 - ring-3 · cast:weather-house-cmos
 - cmos · cast:weather-house-cmos
+
+## Takes after
+The weather house, an Alpine toy whose man and woman take turns to come out.
+<https://en.wikipedia.org/wiki/Weather_house>
+
+## Bugs
+The two of them have never met.
 
 ## Rumour
 when one steps out, the other stays home

@@ -1,0 +1,869 @@
+[
+ {
+  "id": "biting-laptop-me-minix-user",
+  "file": "writing/manual/me-minix-user/biting-laptop-me-minix-user.md",
+  "name": "Snaptop",
+  "term": "anti-theft",
+  "also": "laptop that bites",
+  "blurb": "Bites down on the gloved hand that carried it off and stays that way.",
+  "note": "Intel’s chipsets once had an anti-theft feature that could lock a stolen laptop, until it was dropped in 2015.",
+  "link": {
+   "label": "Intel Management Engine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_Management_Engine"
+  },
+  "takes": null,
+  "bugs": "The feature was discontinued; the grudge was not."
+ },
+ {
+  "id": "self-button-me-minix-user",
+  "file": "writing/manual/me-minix-user/self-button-me-minix-user.md",
+  "name": "Self-Starter",
+  "term": "remote power",
+  "also": "remote power button",
+  "blurb": "Presses its own power button when a faraway remote says so.",
+  "note": "Intel’s remote management can switch a computer on, off or round again over the network.",
+  "link": {
+   "label": "Intel AMT, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_Active_Management_Technology"
+  },
+  "takes": null,
+  "bugs": "Lists motivation as a strength."
+ },
+ {
+  "id": "bat-bus-fabric",
+  "file": "writing/manual/ring-3/bat-bus-fabric.md",
+  "name": "Eavesbat",
+  "term": "bus snooping",
+  "also": "Pipe bat",
+  "blurb": "Hangs from the pipe between two chips, listening, and bins its note when the news changes.",
+  "note": "With bus snooping, a cache that hears another one write to shared data can throw its own stale copy away.",
+  "link": {
+   "label": "Bus snooping, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bus_snooping"
+  },
+  "takes": null,
+  "bugs": "Repeats nothing, but corrects everything."
+ },
+ {
+  "id": "bg-bloch-bandgap",
+  "file": "writing/manual/ring-3/bg-bloch-bandgap.md",
+  "name": "Bead Runner",
+  "term": "scattering",
+  "also": "Ghost ring",
+  "blurb": "A ring glides through a row of them without touching one, until it meets the crooked one.",
+  "note": "Electrons in a crystal are scattered by its flaws and by its trembling atoms, which holds the current back.",
+  "link": {
+   "label": "Electron mobility, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electron_mobility"
+  },
+  "takes": null,
+  "bugs": "Speaks of the crooked one as if it were personal."
+ },
+ {
+  "id": "bg-tunnel-wall",
+  "file": "writing/manual/ring-3/bg-tunnel-wall.md",
+  "name": "Wallthrough",
+  "term": "gate tunnelling",
+  "also": "Phantom Wall",
+  "blurb": "A thick stone block with a glowing bead stuck halfway in its side.",
+  "note": "Electrons can tunnel through a thin enough insulator, which limits how small the parts of a chip can be made.",
+  "link": {
+   "label": "Quantum tunnelling, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Quantum_tunnelling"
+  },
+  "takes": null,
+  "bugs": "Has been declared solid by everyone but the bead."
+ },
+ {
+  "id": "bg-wide-bandgap",
+  "file": "writing/manual/ring-3/bg-wide-bandgap.md",
+  "name": "Stoolid",
+  "term": "wide band gap",
+  "also": "Wide-gap stool",
+  "blurb": "Stays composed over a flame that sends marbles up the low step next door.",
+  "note": "Wide band gap materials can keep working at much higher temperatures than ordinary silicon.",
+  "link": {
+   "label": "Wide-bandgap semiconductor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wide-bandgap_semiconductor"
+  },
+  "takes": null,
+  "bugs": "Is insufferable about the step next door."
+ },
+ {
+  "id": "blobfish-microcode",
+  "file": "writing/manual/ring-3/blobfish-microcode.md",
+  "name": "Microcod",
+  "term": "microcode ROM",
+  "also": "Set in stone",
+  "blurb": "Holds the firm shape of a fish that goes soft higher up the stack.",
+  "note": "A processor’s first microcode is fixed in read-only memory inside the chip.",
+  "link": {
+   "label": "Intel microcode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_microcode"
+  },
+  "takes": null,
+  "bugs": "Takes no changes, only plasters."
+ },
+ {
+  "id": "bunny-suit-litho",
+  "file": "writing/manual/ring-3/bunny-suit-litho.md",
+  "name": "Bunny Suit",
+  "term": "",
+  "also": null,
+  "blurb": "Sneezes, and keeps the whole mess inside its own hood.",
+  "note": "Workers in chip factories wear overalls with this nickname, to keep the dirt that people shed away from the wafers.",
+  "link": {
+   "label": "Cleanroom suit, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cleanroom_suit"
+  },
+  "takes": null,
+  "bugs": "Protects the wafer from the bunny, not the other way round."
+ },
+ {
+  "id": "cat-rtl",
+  "file": "writing/manual/ring-3/cat-rtl.md",
+  "name": "Metastabby",
+  "term": "metastability",
+  "also": "Fence cat",
+  "blurb": "Wobbles on a post between 0 and 1 for longer than is polite, then drops to one side.",
+  "note": "A flip-flop whose input changes at the wrong moment can hover between 0 and 1 before it settles.",
+  "link": {
+   "label": "Metastability, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Metastability_(electronics)"
+  },
+  "takes": null,
+  "bugs": "Offers no opinion on which side until it has landed."
+ },
+ {
+  "id": "cm-darkblock-cmos",
+  "file": "writing/manual/ring-3/cm-darkblock-cmos.md",
+  "name": "Silicondo",
+  "term": "dark silicon",
+  "also": "Mostly-dark tower",
+  "blurb": "Keeps three windows lit, and overheats at the fourth until one goes out.",
+  "note": "Dark silicon is the part of a chip that has to stay unpowered, because running all of it would make too much heat.",
+  "link": {
+   "label": "Dark silicon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dark_silicon"
+  },
+  "takes": null,
+  "bugs": "The brochure shows every window lit."
+ },
+ {
+  "id": "cm-leak-cmos",
+  "file": "writing/manual/ring-3/cm-leak-cmos.md",
+  "name": "Fauxcet",
+  "term": "leakage current",
+  "also": "Not-quite-off tap",
+  "blurb": "A tap sits corked and whole while its beads get out anyway.",
+  "note": "A transistor that is switched off still lets a small current through.",
+  "link": {
+   "label": "Leakage, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Leakage_(electronics)"
+  },
+  "takes": null,
+  "bugs": "Has been fixed by several plumbers."
+ },
+ {
+  "id": "coelacanth-microcode",
+  "file": "writing/manual/ring-3/coelacanth-microcode.md",
+  "name": "Coelacan",
+  "term": "undocumented",
+  "also": "Undocumented coelacanth",
+  "blurb": "Swims up from the dark, a fish the catalogue had written off.",
+  "note": "Processors obey some instructions their manuals never mention, and a search tool has turned up many of them.",
+  "link": {
+   "label": "sandsifter, GitHub",
+   "url": "https://github.com/xoreaxeaxeax/sandsifter"
+  },
+  "takes": {
+   "text": "The coelacanth, thought to have died out 66 million years ago until one was caught alive.",
+   "url": "https://en.wikipedia.org/wiki/Coelacanth"
+  },
+  "bugs": "Was declared extinct by people who had not looked down here."
+ },
+ {
+  "id": "coil-bandgap",
+  "file": "writing/manual/ring-3/coil-bandgap.md",
+  "name": "Telephonon",
+  "term": "phonon",
+  "also": "Phonon spring",
+  "blurb": "A spring hands a squeeze along its coils from one end to the other and stays where it is.",
+  "note": "Sound crosses a crystal as vibrations of its atoms, and physicists count those in packets called phonons.",
+  "link": {
+   "label": "Phonon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Phonon"
+  },
+  "takes": null,
+  "bugs": "The message is always the same: boing."
+ },
+ {
+  "id": "evolved-circuit-rtl",
+  "file": "writing/manual/ring-3/evolved-circuit-rtl.md",
+  "name": "Donut Remove",
+  "term": "evolved circuit",
+  "also": "Loose-hearted Ring",
+  "blurb": "Runs a light round itself and goes out when the unconnected cell in its middle is tidied away.",
+  "note": "In a circuit evolved in the 1990s, five cells were wired to nothing, yet it stopped working if any one was switched off.",
+  "link": {
+   "label": "On the Origin of Circuits, Damn Interesting",
+   "url": "https://www.damninteresting.com/on-the-origin-of-circuits/"
+  },
+  "takes": null,
+  "bugs": "Passes every review except the one by hand."
+ },
+ {
+  "id": "fin-swimmer-cmos",
+  "file": "writing/manual/ring-3/fin-swimmer-cmos.md",
+  "name": "FinFET",
+  "term": "",
+  "also": "Quarry Floor Fins",
+  "blurb": "Cuts across the quarry floor and lights up on passing under the stone arch.",
+  "note": "In this kind of transistor the silicon stands up as a thin blade, so that the gate can wrap around it.",
+  "link": {
+   "label": "FinFET, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fin_field-effect_transistor"
+  },
+  "takes": null,
+  "bugs": "Finds water a little easy."
+ },
+ {
+  "id": "fine-work-cabinet-microcode",
+  "file": "writing/manual/ring-3/fine-work-cabinet-microcode.md",
+  "name": "Scrutiny",
+  "term": "subnormal numbers",
+  "also": "Fine-work cabinet",
+  "blurb": "Stops dead over a very small number and gets out a magnifying glass.",
+  "note": "Some processors handle the very smallest numbers, called subnormals, much more slowly than all the others.",
+  "link": {
+   "label": "Subnormal number, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Subnormal_number"
+  },
+  "takes": null,
+  "bugs": "Rounds nothing, ever, and it shows."
+ },
+ {
+  "id": "finish-first-door-microcode",
+  "file": "writing/manual/ring-3/finish-first-door-microcode.md",
+  "name": "Picket Line",
+  "term": "lfence",
+  "also": "Finish-first fence",
+  "blurb": "Holds the second cart at the barrier until the first has finished.",
+  "note": "The x86 instruction lfence lets nothing after it begin until everything before it has completed.",
+  "link": {
+   "label": "LFENCE, x86 instruction reference",
+   "url": "https://www.felixcloutier.com/x86/lfence"
+  },
+  "takes": null,
+  "bugs": "There are no demands, only an order."
+ },
+ {
+  "id": "firefly-litho",
+  "file": "writing/manual/ring-3/firefly-litho.md",
+  "name": "Safelightning",
+  "term": "safelight",
+  "also": "Safelight firefly",
+  "blurb": "Shines yellow over a coated plate without harm, while its blue cousin spoils it.",
+  "note": "Rooms for printing chips are lit yellow, because blue and ultraviolet light would spoil the coating on the wafers.",
+  "link": {
+   "label": "Photolithography, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Photolithography"
+  },
+  "takes": null,
+  "bugs": "The cousin is not invited to work."
+ },
+ {
+  "id": "glitch-spike-rtl",
+  "file": "writing/manual/ring-3/glitch-spike-rtl.md",
+  "name": "Spike",
+  "term": "glitch",
+  "also": "Glitch",
+  "blurb": "Leaps up beside a well-behaved square pulse and is gone before it can be questioned.",
+  "note": "In a digital circuit a glitch is a very short false pulse, often from signals arriving at slightly different times.",
+  "link": {
+   "label": "Glitch, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Glitch"
+  },
+  "takes": null,
+  "bugs": "Was never here, and there is a drawing of it."
+ },
+ {
+  "id": "half-hour-computer-ring-3",
+  "file": "writing/manual/ring-3/half-hour-computer-ring-3.md",
+  "name": "Computemporary",
+  "term": "ME watchdog",
+  "also": "Half-hour computer",
+  "blurb": "Carries on cheerfully without its small blue chip until the sand runs out.",
+  "note": "Many Intel computers shut themselves off after 30 minutes if their management engine has no valid firmware.",
+  "link": {
+   "label": "me_cleaner, GitHub",
+   "url": "https://github.com/corna/me_cleaner"
+  },
+  "takes": null,
+  "bugs": "Never gets to the end of a long film."
+ },
+ {
+  "id": "hamster-cmos",
+  "file": "writing/manual/ring-3/hamster-cmos.md",
+  "name": "Hamstore",
+  "term": "floating gate",
+  "also": "Floating-gate hamster",
+  "blurb": "Stows glowing beads in its cheeks and sleeps without letting one go.",
+  "note": "Flash memory keeps its data as charge on a gate insulated from everything else, so it lasts with the power off.",
+  "link": {
+   "label": "Floating-gate transistor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Floating-gate_MOSFET"
+  },
+  "takes": null,
+  "bugs": "Cheeks wear out a little with every refill."
+ },
+ {
+  "id": "hole-queue-cmos",
+  "file": "writing/manual/ring-3/hole-queue-cmos.md",
+  "name": "Shufflebugs",
+  "term": "hole",
+  "also": "Gapped Bug Row",
+  "blurb": "A queue moves along one place at a time, sending the empty space the other way.",
+  "note": "A missing electron, called a hole, moves through silicon as if it were a positive charge of its own.",
+  "link": {
+   "label": "Electron hole, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electron_hole"
+  },
+  "takes": null,
+  "bugs": "The space is the only one getting anywhere."
+ },
+ {
+  "id": "hollow-bubble-uarch",
+  "file": "writing/manual/ring-3/hollow-bubble-uarch.md",
+  "name": "Bubble Nap",
+  "term": "pipeline bubble",
+  "also": "Bubble",
+  "blurb": "Rides the line as an empty slot, and each station idles while it passes.",
+  "note": "When one stage of a processor must wait, an empty slot called a bubble travels down the stages after it.",
+  "link": {
+   "label": "Pipeline stall, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pipeline_stall"
+  },
+  "takes": null,
+  "bugs": "Arrives on time and brings nothing."
+ },
+ {
+  "id": "hound-ring-3",
+  "file": "writing/manual/ring-3/hound-ring-3.md",
+  "name": "Passwoof",
+  "term": "CVE-2017-5689",
+  "also": "Silent Bob's guard dog",
+  "blurb": "Barks at every wrong answer and rolls over for a blank one.",
+  "note": "A flaw made public in 2017 let anyone into Intel’s remote management by sending an empty reply to the password check.",
+  "link": {
+   "label": "How it was found, Tenable",
+   "url": "https://www.tenable.com/blog/rediscovering-the-intel-amt-vulnerability"
+  },
+  "takes": null,
+  "bugs": "Checks every character it is given."
+ },
+ {
+  "id": "hover-gate-cmos",
+  "file": "writing/manual/ring-3/hover-gate-cmos.md",
+  "name": "Hovercharge",
+  "term": "field effect",
+  "also": "Ledge Hummingbird",
+  "blurb": "A hummingbird hangs low over a ledge and the current flows; it leaves and the current stops.",
+  "note": "In a MOSFET, a gate kept apart by an insulator switches the current on and off without touching it.",
+  "link": {
+   "label": "Field-effect transistor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Field-effect_transistor"
+  },
+  "takes": null,
+  "bugs": "Has never set foot in the place it runs."
+ },
+ {
+  "id": "iron-snail-cmos",
+  "file": "writing/manual/ring-3/iron-snail-cmos.md",
+  "name": "Snailvanised",
+  "term": "ESD protection",
+  "also": "Iron snail",
+  "blurb": "Takes a spark on its shell, leads it down the iron plates and carries on unharmed.",
+  "note": "A static shock can ruin a chip, so the circuits at its pins are designed to survive one.",
+  "link": {
+   "label": "Electrostatic discharge, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electrostatic_discharge"
+  },
+  "takes": {
+   "text": "The scaly-foot snail of deep-sea vents, the only living animal known to build with iron sulphide.",
+   "url": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod"
+  },
+  "bugs": "Is still waiting to be thanked by the chip."
+ },
+ {
+  "id": "jellyfish-landauer",
+  "file": "writing/manual/ring-3/jellyfish-landauer.md",
+  "name": "Jellyfidget",
+  "term": "thermal noise",
+  "also": "Noise jelly",
+  "blurb": "Drifts near the fire and shakes harder the closer it gets.",
+  "note": "Heat keeps the charges in every wire jittering, which adds a faint noise that grows with the temperature.",
+  "link": {
+   "label": "Thermal noise, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Johnson%E2%80%93Nyquist_noise"
+  },
+  "takes": null,
+  "bugs": "Has never been cold enough to stop."
+ },
+ {
+  "id": "la-hide-landauer",
+  "file": "writing/manual/ring-3/la-hide-landauer.md",
+  "name": "Black Holo",
+  "term": "holographic bound",
+  "also": "Tiled black hole",
+  "blurb": "Swallows a 1 and grows one more tile of skin.",
+  "note": "Theory says the most information a region of space can hold grows with its surface and not with its volume.",
+  "link": {
+   "label": "Holographic principle, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Holographic_principle"
+  },
+  "takes": null,
+  "bugs": "Accepts writes; reads are still under discussion."
+ },
+ {
+  "id": "la-tweezer-landauer",
+  "file": "writing/manual/ring-3/la-tweezer-landauer.md",
+  "name": "Oh Well",
+  "term": "erasing a bit",
+  "also": "Two-dip marble",
+  "blurb": "A marble begins in either of two hollows, always finishes in the one marked 0, and warms on the way.",
+  "note": "In 2012 physicists measured for the first time the tiny heat given off when a single bit is erased.",
+  "link": {
+   "label": "Landauer’s principle, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Landauer%27s_principle"
+  },
+  "takes": null,
+  "bugs": "Nobody has asked what it was before."
+ },
+ {
+  "id": "li-droplet-litho",
+  "file": "writing/manual/ring-3/li-droplet-litho.md",
+  "name": "Tinpact",
+  "term": "EUV light",
+  "also": "Flattened drop",
+  "blurb": "A drop falls, is slapped flat and bursts into violet light.",
+  "note": "The light for the finest chips comes from drops of molten tin, each hit by a laser once to flatten it and once to light it.",
+  "link": {
+   "label": "EUV lithography, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography"
+  },
+  "takes": null,
+  "bugs": "Is having a very short day."
+ },
+ {
+  "id": "mushroom-litho",
+  "file": "writing/manual/ring-3/mushroom-litho.md",
+  "name": "Stampignon",
+  "term": "stepper",
+  "also": "Step-and-repeat mushroom",
+  "blurb": "Hops from plate to plate and leaves the same glowing print on each.",
+  "note": "A wafer stepper prints one small part of a wafer, moves along and prints the same pattern again.",
+  "link": {
+   "label": "Stepper, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stepper"
+  },
+  "takes": null,
+  "bugs": "Signs every one of them as an original."
+ },
+ {
+  "id": "ostrich-cmos",
+  "file": "writing/manual/ring-3/ostrich-cmos.md",
+  "name": "NOTstrich",
+  "term": "NOT gate",
+  "also": "Contrary ostrich",
+  "blurb": "Lowers its head when the lamp comes on and raises it when the lamp goes off.",
+  "note": "A NOT gate gives out the opposite of whatever it is given.",
+  "link": {
+   "label": "Inverter, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Inverter_(logic_gate)"
+  },
+  "takes": null,
+  "bugs": "Disagrees that it does this."
+ },
+ {
+  "id": "other-window-ring-3",
+  "file": "writing/manual/ring-3/other-window-ring-3.md",
+  "name": "Peeping RAM",
+  "term": "ME memory access",
+  "also": "window onto memory",
+  "blurb": "Drifts up to a row of chips, takes a copy of what is on the screen and shuts.",
+  "note": "Intel’s Management Engine is said to reach all of a computer’s memory without the main processor knowing.",
+  "link": {
+   "label": "Intel Management Engine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_Management_Engine"
+  },
+  "takes": null,
+  "bugs": "Does not knock."
+ },
+ {
+  "id": "own-line-gull-ring-3",
+  "file": "writing/manual/ring-3/own-line-gull-ring-3.md",
+  "name": "Signull",
+  "term": "out-of-band",
+  "also": "Aerial Seagull",
+  "blurb": "Takes a letter in through its aerial and sends one back without waking up.",
+  "note": "Out-of-band management reaches a computer by its own route, even when the machine is off or has no working system.",
+  "link": {
+   "label": "Out-of-band management, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Out-of-band_management"
+  },
+  "takes": null,
+  "bugs": "Answers in its sleep, and mostly makes sense."
+ },
+ {
+  "id": "pelican-uarch",
+  "file": "writing/manual/ring-3/pelican-uarch.md",
+  "name": "Pelicache",
+  "term": "cache line",
+  "also": "Cache-line pelican",
+  "blurb": "Goes after one fish and comes up with the whole row.",
+  "note": "A processor fetches memory in blocks called cache lines, often 64 bytes, even when it needs a single one.",
+  "link": {
+   "label": "CPU cache, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/CPU_cache"
+  },
+  "takes": null,
+  "bugs": "The rest are for later, and there is always a later."
+ },
+ {
+  "id": "retrace-crab-landauer",
+  "file": "writing/manual/ring-3/retrace-crab-landauer.md",
+  "name": "Crabtrack",
+  "term": "reversible",
+  "also": "Retracing crab",
+  "blurb": "Walks back into each of its own footprints, leaving nothing behind.",
+  "note": "A computer that never threw information away could in theory use far less energy than any ordinary one.",
+  "link": {
+   "label": "Reversible computing, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reversible_computing"
+  },
+  "takes": null,
+  "bugs": "Has been everywhere and can prove none of it."
+ },
+ {
+  "id": "rising-periscope-ring-3",
+  "file": "writing/manual/ring-3/rising-periscope-ring-3.md",
+  "name": "Perisnoop",
+  "term": "ring −3 rootkit",
+  "also": "Periscope",
+  "blurb": "Rises from the floor, has a look round, notices company and sinks.",
+  "note": "Researchers once showed a rootkit that hid in the management engine of an Intel chipset, below even the hypervisor.",
+  "link": {
+   "label": "Intel Management Engine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_Management_Engine"
+  },
+  "takes": null,
+  "bugs": "Denies having been up."
+ },
+ {
+  "id": "salamander-litho",
+  "file": "writing/manual/ring-3/salamander-litho.md",
+  "name": "Salamender",
+  "term": "annealing",
+  "also": "Annealing salamander",
+  "blurb": "Strolls hot across a row of crooked blocks and leaves them straight.",
+  "note": "Firing atoms into silicon knocks its crystal about, and heating the wafer afterwards repairs it.",
+  "link": {
+   "label": "Ion implantation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ion_implantation"
+  },
+  "takes": null,
+  "bugs": "Sees crooked rows everywhere and cannot relax."
+ },
+ {
+  "id": "seed-spider-litho",
+  "file": "writing/manual/ring-3/seed-spider-litho.md",
+  "name": "Ingotcha",
+  "term": "Czochralski method",
+  "also": "Crystal puller",
+  "blurb": "Dips on its thread into a glowing pool and draws a crystal up out of it.",
+  "note": "Silicon for chips is grown by touching a seed crystal to molten silicon and slowly pulling it up.",
+  "link": {
+   "label": "Czochralski method, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Czochralski_method"
+  },
+  "takes": null,
+  "bugs": "Has let go once, and it is still in the pool."
+ },
+ {
+  "id": "slate-puff-landauer",
+  "file": "writing/manual/ring-3/slate-puff-landauer.md",
+  "name": "Blobliterator",
+  "term": "Landauer limit",
+  "also": "Slate wiper",
+  "blurb": "Wipes the 1 off its board and fans away the heat that comes off.",
+  "note": "Erasing a bit always gives off at least a tiny amount of heat, however good the machine.",
+  "link": {
+   "label": "Landauer’s principle, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Landauer%27s_principle"
+  },
+  "takes": null,
+  "bugs": "Has tried wiping very gently."
+ },
+ {
+  "id": "snail-microcode",
+  "file": "writing/manual/ring-3/snail-microcode.md",
+  "name": "Snail Mend",
+  "term": "microcode fix",
+  "also": "Patched snail",
+  "blurb": "Carries a bent peg on its wheel, held by a plaster that falls off every night.",
+  "note": "In 2018 Intel sent out microcode updates to help processors already in use against the Spectre attacks.",
+  "link": {
+   "label": "Spectre, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spectre_(security_vulnerability)"
+  },
+  "takes": null,
+  "bugs": "The peg underneath is still bent."
+ },
+ {
+  "id": "spare-bead-bandgap",
+  "file": "writing/manual/ring-3/spare-bead-bandgap.md",
+  "name": "Fifth Wheel",
+  "term": "donor atom",
+  "also": "Spare bead",
+  "blurb": "Holds four in four hands and keeps losing the last one.",
+  "note": "Phosphorus has one outer electron more than silicon does, and the spare one is free to carry current.",
+  "link": {
+   "label": "Extrinsic semiconductor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Extrinsic_semiconductor"
+  },
+  "takes": null,
+  "bugs": "The spare is the only one doing any work."
+ },
+ {
+  "id": "stage-fish-uarch",
+  "file": "writing/manual/ring-3/stage-fish-uarch.md",
+  "name": "Pipefish",
+  "term": "branch prediction",
+  "also": "Single-file Shoal",
+  "blurb": "They swim in line toward one of two holes, and are turned out and replaced when the guess was wrong.",
+  "note": "When a processor guesses a branch wrong, it throws away the work begun on the wrong path and starts on the right one.",
+  "link": {
+   "label": "Branch predictor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Branch_predictor"
+  },
+  "takes": null,
+  "bugs": "Blames the one in front."
+ },
+ {
+  "id": "standby-bot-ring-3",
+  "file": "writing/manual/ring-3/standby-bot-ring-3.md",
+  "name": "Botsitter",
+  "term": "management engine",
+  "also": "White box bot",
+  "blurb": "Potters about beside a sleeping computer, wide awake.",
+  "note": "Almost every Intel chipset since 2008 has held a small second computer with a system of its own.",
+  "link": {
+   "label": "Intel Management Engine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_Management_Engine"
+  },
+  "takes": null,
+  "bugs": "Has been through the fridge."
+ },
+ {
+  "id": "three-bead-tumbler-microcode",
+  "file": "writing/manual/ring-3/three-bead-tumbler-microcode.md",
+  "name": "Micro-Hops",
+  "term": "micro-ops",
+  "also": "Stacking Wind-up Toy",
+  "blurb": "A wind-up toy comes apart into three hoppers and stacks itself back into one.",
+  "note": "Many processors break a complicated instruction into several smaller operations and carry those out.",
+  "link": {
+   "label": "Micro-operation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Micro-operation"
+  },
+  "takes": null,
+  "bugs": "Each of the three claims to be the original."
+ },
+ {
+  "id": "three-chicks-uarch",
+  "file": "writing/manual/ring-3/three-chicks-uarch.md",
+  "name": "Eggsecution",
+  "term": "out-of-order",
+  "also": "Three out of order",
+  "blurb": "They finish in whatever order suits each of them, then leave in the proper one.",
+  "note": "A processor may run instructions as soon as their data is ready, then apply the results in the order of the program.",
+  "link": {
+   "label": "Out-of-order execution, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Out-of-order_execution"
+  },
+  "takes": null,
+  "bugs": "Number three was done first and has mentioned it."
+ },
+ {
+  "id": "three-dial-porter-microcode",
+  "file": "writing/manual/ring-3/three-dial-porter-microcode.md",
+  "name": "REPorter",
+  "term": "rep movsb",
+  "also": "Place-keeping Copier",
+  "blurb": "Hauls a long copy block by block, and after an interruption carries on where it stopped.",
+  "note": "An x86 rep instruction can be interrupted in the middle of a long copy, because its progress is kept in registers.",
+  "link": {
+   "label": "REP, x86 instruction reference",
+   "url": "https://www.felixcloutier.com/x86/rep:repe:repz:repne:repnz"
+  },
+  "takes": null,
+  "bugs": "Counts under its breath, downward."
+ },
+ {
+  "id": "three-no-wheel-rtl",
+  "file": "writing/manual/ring-3/three-no-wheel-rtl.md",
+  "name": "Merry-Go-NOT",
+  "term": "ring oscillator",
+  "also": "Never-settles",
+  "blurb": "Turns three faces round a loop, each insisting on differing from its neighbour, so one pair always clashes.",
+  "note": "An odd number of NOT gates joined in a ring can never agree, so the signal goes round for ever.",
+  "link": {
+   "label": "Ring oscillator, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ring_oscillator"
+  },
+  "takes": null,
+  "bugs": "Was asked to settle down, and took a vote."
+ },
+ {
+  "id": "tick-striders-rtl",
+  "file": "writing/manual/ring-3/tick-striders-rtl.md",
+  "name": "Croak Cycle",
+  "term": "clock cycle",
+  "also": "Metronome Frogs",
+  "blurb": "Three hop together on the tick and sit still between ticks, except for the one that is late.",
+  "note": "In a synchronous circuit signals have to settle before the next tick of the clock, which limits how fast it can run.",
+  "link": {
+   "label": "Synchronous circuit, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Synchronous_circuit"
+  },
+  "takes": null,
+  "bugs": "The late one sets the pace for everybody."
+ },
+ {
+  "id": "tortoise-cmos",
+  "file": "writing/manual/ring-3/tortoise-cmos.md",
+  "name": "Snaplatch",
+  "term": "latch-up",
+  "also": "Latch-up snapper",
+  "blurb": "Bites itself into a loop with its two heads, glows, and lets go only when the lights go out.",
+  "note": "Latch-up is a short circuit that a chip can fall into by accident, and it takes switching the power off to end it.",
+  "link": {
+   "label": "Latch-up, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Latch-up"
+  },
+  "takes": null,
+  "bugs": "Neither head will admit to starting it."
+ },
+ {
+  "id": "tortoise-uarch",
+  "file": "writing/manual/ring-3/tortoise-uarch.md",
+  "name": "Twortle",
+  "term": "SMT",
+  "also": "Two-headed turtle",
+  "blurb": "Shares one body between a pair of heads, so one can eat while the other dozes.",
+  "note": "Simultaneous multithreading lets one core run several threads at once, to make better use of its parts.",
+  "link": {
+   "label": "SMT, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Simultaneous_multithreading"
+  },
+  "takes": null,
+  "bugs": "Has never agreed on a direction."
+ },
+ {
+  "id": "unbuilder-uarch",
+  "file": "writing/manual/ring-3/unbuilder-uarch.md",
+  "name": "Unruly",
+  "term": "speculation",
+  "also": "Unbuilder",
+  "blurb": "Stretches confidently one way, folds it all back up and sets off the other way.",
+  "note": "A processor may do work before knowing whether it is needed, and undo most of the changes if it was not.",
+  "link": {
+   "label": "Speculative execution, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Speculative_execution"
+  },
+  "takes": null,
+  "bugs": "Some of what it folds away leaves marks."
+ },
+ {
+  "id": "unknown-stain-rtl",
+  "file": "writing/manual/ring-3/unknown-stain-rtl.md",
+  "name": "X Marks the Blot",
+  "term": "unknown value",
+  "also": "Unknown",
+  "blurb": "Smudges one card, and the smudge spreads down the row.",
+  "note": "Verilog, a language for designing chips, has a value besides 0 and 1 for a signal whose state is unknown.",
+  "link": {
+   "label": "Verilog, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Verilog"
+  },
+  "takes": null,
+  "bugs": "Cannot say what it was before, which is the point."
+ },
+ {
+  "id": "wafer-roller-litho",
+  "file": "writing/manual/ring-3/wafer-roller-litho.md",
+  "name": "Flat Tyre",
+  "term": "wafer flat",
+  "also": "Flat-footed wafer",
+  "blurb": "Rolls along until its straight edge comes round and stops it with a clunk.",
+  "note": "A flat edge or a small notch on a silicon wafer shows which way its crystal lies.",
+  "link": {
+   "label": "Wafer, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wafer_(electronics)"
+  },
+  "takes": null,
+  "bugs": "Arrives everywhere in instalments."
+ },
+ {
+  "id": "wall-ghost-bandgap",
+  "file": "writing/manual/ring-3/wall-ghost-bandgap.md",
+  "name": "Phantunnel",
+  "term": "flash erase",
+  "also": "Wall slipper",
+  "blurb": "Walks into a wall twice and on the third try is on the other side, as surprised as anyone.",
+  "note": "Flash memory is erased by pulling electrons off a gate through the insulator around it, by quantum tunnelling.",
+  "link": {
+   "label": "Flash memory, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Flash_memory"
+  },
+  "takes": null,
+  "bugs": "Has not been able to do it on purpose."
+ },
+ {
+  "id": "weather-house-cmos",
+  "file": "writing/manual/ring-3/weather-house-cmos.md",
+  "name": "In-and-Outhouse",
+  "term": "CMOS",
+  "also": "Weather-house pair",
+  "blurb": "Sends one figure through its door as the other goes back.",
+  "note": "CMOS chips pair two opposite kinds of transistor, so that when one is on the other is off.",
+  "link": {
+   "label": "CMOS, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/CMOS"
+  },
+  "takes": {
+   "text": "The weather house, an Alpine toy whose man and woman take turns to come out.",
+   "url": "https://en.wikipedia.org/wiki/Weather_house"
+  },
+  "bugs": "The two of them have never met."
+ },
+ {
+  "id": "wisp-bandgap",
+  "file": "writing/manual/ring-3/wisp-bandgap.md",
+  "name": "Will-o’-the-Wisp",
+  "term": "tunnelling odds",
+  "also": "will-o'-the-wisp",
+  "blurb": "Beckons, pours itself into a stone wall, laughs from the far side and pinches itself out.",
+  "note": "The chance that an electron tunnels through a barrier falls off exponentially as the barrier gets thicker.",
+  "link": {
+   "label": "Quantum tunnelling, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Quantum_tunnelling"
+  },
+  "takes": {
+   "text": "The will-o’-the-wisp of folklore, a light over the marsh that leads travellers astray.",
+   "url": "https://en.wikipedia.org/wiki/Will-o%27-the-wisp"
+  },
+  "bugs": "Cannot be found where it was last seen."
+ }
+]

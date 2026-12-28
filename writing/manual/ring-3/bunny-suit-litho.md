@@ -1,11 +1,12 @@
-# Bunny suit
+# Bunny Suit
 
 id: bunny-suit-litho · tag: BUNNY-SUIT · kind: critter · rarity: common · status: preliminary
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
 Sneezes, and keeps the whole mess inside its own hood.
 
-> Chip factory workers wear hooded coveralls called bunny suits, because a single flake of skin can ruin a chip.
+> Workers in chip factories wear overalls with this nickname, to keep the dirt that people shed away from the wafers.
+[Cleanroom suit, Wikipedia](https://en.wikipedia.org/wiki/Cleanroom_suit)
 
 ## Sightings
 - ring-3 · cast:bunny-suit-litho

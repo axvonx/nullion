@@ -1,11 +1,14 @@
-# Patched snail
+# Snail Mend
 
 id: snail-microcode · tag: UCODE-SNAIL · kind: critter · rarity: uncommon · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Carries a bent peg on its wheel, mended with a plaster that falls off every night.
+also: Patched snail · term: microcode fix
 
-> A processor microcode update is held only until power-off, so firmware or the operating system loads it again at each boot.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Carries a bent peg on its wheel, held by a plaster that falls off every night.
+
+> In 2018 Intel sent out microcode updates to help processors already in use against the Spectre attacks.
+[Spectre, Wikipedia](https://en.wikipedia.org/wiki/Spectre_(security_vulnerability))
 
 ## Sightings
 - ring-3 · cast:snail-microcode
