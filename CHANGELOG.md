@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.48.4-alpha — 2026-12-28
+
 - Loading screen: the room that draws itself lies exactly where the finished room then stands, on every screen. On phones and upright tablets it was stretched to the screen, and in wide windows the rooms that lean to their name (Userspace, Drivers, Firmware) sat to one side; turning or resizing the page while it loads keeps it in place too. (patch)
 
 ## 0.48.3-alpha — 2026-12-28
