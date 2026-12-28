@@ -1,4 +1,4 @@
-import { BackSide, BoxGeometry, type BufferGeometry, CylinderGeometry, ExtrudeGeometry, Group, type Material, type Mesh, MeshStandardMaterial, PlaneGeometry, Shape, ShapeGeometry } from 'three';
+import { BackSide, BoxGeometry, type BufferGeometry, CylinderGeometry, ExtrudeGeometry, Group, type Material, type Mesh, MeshStandardMaterial, type Object3D, PlaneGeometry, Shape, ShapeGeometry } from 'three';
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
 import type { ManualRarity } from '../../game/manual';
@@ -356,6 +356,8 @@ export class Drawer {
   /** What moves when it is pulled. */
   readonly slide = new Group();
   readonly bits = new Group();
+  /** What its shadow falls on beside it, where it is given that. */
+  shade: Object3D | null = null;
   readonly shapes: Shapes;
   readonly front: Mesh;
   card: Card | null = null;
@@ -385,9 +387,10 @@ export class Drawer {
     this.fronts.dress(this, f, i);
   }
 
-  /** Pulled out so far; `jx`, `jz`: pushed about, as an Error's is. */
-  pose(out: number, jx = 0, jz = 0): void {
-    this.slide.rotation.z = this.skew[0] * 0.022 + jx * 0.06;
+  /** Pulled out so far; `jx`, `jz`: pushed about, as an Error's is. `turn`: wrenched round in its frame. */
+  pose(out: number, jx = 0, jz = 0, turn = 0): void {
+    this.slide.rotation.y = turn;
+    this.slide.rotation.z = this.skew[0] * 0.022 + jx * 0.06 - turn * 0.3;
     this.slide.position.set(this.skew[1] * 0.07 + jx, 0, out + this.skew[2] * 0.3 + jz);
   }
 }

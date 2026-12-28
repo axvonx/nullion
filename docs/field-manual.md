@@ -31,7 +31,8 @@ are in `.lavish/field-guide-drawers` (not in git). The flat cabinet below is wha
   a press, a key and the drum do, and has an unseen button or line of text for all that is only drawn. `manual.ts` picks the catalog or the cabinet (`Shelf`).
 - **A drawer in every layer** a creature lives in, with a tab for each of those layers and this drawer's own lit. In any layer but its first it is a
   visitor: the same drawer in red wood. Filed any other way it has one drawer.
-- **Not found:** a keyhole. Tried, it gives a slip with the rumour, never a name. **Not reached:** one sealed drawer a layer, which says how to get there.
+- **Not found:** a keyhole. **Not reached:** one sealed drawer a layer. Either, when tried, gives a little, catches, shakes three times and slams shut, and says nothing (owner, 2026-12-28;
+  it gave a slip of paper with a hint before): `src/game/stuck.ts` has the motion and its timing, `src/ui/manual/stuck-sound.ts` its sounds.
 - **The page** is the drawer unfolded: the creature alive in its layer's room (`public/catalog/rooms/`), its words on the sheets beside or below it, and tabs in the drawer's
   back for its other layers. While one is open the wall is not filed again; it is once that is shut.
 - **Rarity** is an enamel key with its letter in the rarity's colour. An Error's is a glitching mess, and so is its card.
@@ -58,7 +59,7 @@ It replaced the ring binder, and since the card catalog it is the fallback. Desi
     `src/ui/manual/shell.css`, which holds the shared colours.
 - **Type.** Body TeX Gyre Termes (GUST Font License), stamps and card keys Courier Prime, pencil Caveat; smooth text, pixel pictures at whole-number scale.
 - **Drawers** (`src/game/manual-file.ts`, `src/ui/manual/drawer.ts`). The plates at the head file everything by Layer, A to Z or Rarity; it always opens
-  by Layer. In a drawer: found things first, by name or rarest first, then a "?" for each unfound one. Letters down the side run along it; where
+  by Layer. In a drawer: found things first, by name or rarest first, then a "?" for each unfound one, which shakes and stays shut when tried. Letters down the side run along it; where
   the drawer is too low for all, every other one is a dot, and the finger still reaches it. A thing of
   several layers has a card in each of their drawers, and all open its one page.
 - **The wheel** (`src/game/drum.ts`, `src/ui/manual/wheel.ts`) chooses the drawer: beside it on a computer, under it on a phone.

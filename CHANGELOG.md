@@ -8,6 +8,9 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Card Catalog: a drawer that will not open no longer hands out a slip of paper. It gives a little, catches, shakes and slams shut, with the sounds of it; the flat cabinet's empty places do the same. (patch)
+- Card Catalog: a drawer that stands out at the edge of the wall no longer shows the side of its hole over the drawer beside it, nor hides the tabs of the one below. (patch)
+
 ## 0.47.0-alpha — 2026-12-28
 
 - Field Manual: it is a 3D card catalog now. Every creature has a drawer in each layer it lives in, which you pull out and which unfolds into its page; a dial files the wall by layer, name, rarity or date, a switch turns it round, a latch leaves what is found or new, and a drum runs through it. Without WebGL the flat cabinet stays. (minor)
