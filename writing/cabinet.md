@@ -48,7 +48,7 @@ Sealed
 
 ## cabinet.page.also
 where: a page in the Card Catalog, under the name
-when: viewing the page of something logged that was called something else before
+when: viewing the page of something logged that was called something else before; {name} is such as "the drawer ghost"
 vars: {name}
 status: draft
 

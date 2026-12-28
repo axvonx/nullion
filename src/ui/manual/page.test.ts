@@ -6,7 +6,6 @@ import { castKeyOf, MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEnt
 import { isListed, layerName } from '../../game/manual-book';
 import { inOrder } from '../../game/manual-file';
 import { DEFAULT_PREFS, prefs } from '../../prefs';
-import { text } from '../../text';
 import type { LivePlate } from './live';
 import { ManualPage } from './page';
 
@@ -92,7 +91,7 @@ describe('a found page', () => {
     log(e.id);
     p.show(e);
     expect(qa('.mn-sec').map((h) => h.textContent)).toEqual(['Description', 'In real life', 'Takes after']);
-    expect(q('.mn-also')!.textContent).toBe(text('cabinet.page.also', { name: e.also! }));
+    expect(q('.mn-also')!.textContent).toBe('also called the billboard with eyes');
     expect(q('.mn-head')!.textContent).toContain(e.term);
     const links = qa('.mn-out') as HTMLAnchorElement[];
     expect(links.map((a) => a.href)).toEqual([e.link!.url, e.takes!.url]);

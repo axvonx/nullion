@@ -2,7 +2,7 @@
 
 id: kv-eloop · tag: ELOOP · kind: prop · rarity: common · status: preliminary
 
-also: Eloop Signpost · term: ELOOP
+also: ELOOP signpost · term: ELOOP
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
 An arrow climbs from the board, bends round and comes back to point at its own post.

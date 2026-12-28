@@ -8,7 +8,7 @@ import { STACK_ORDER, type LayerId } from '../../core/layers';
 import { catalog, homes, HOWS, WHICHES, type How, type Section, type Seeing, type Slot, type Which } from '../../game/catalog-file';
 import { Drum } from '../../game/drum';
 import { castKeyOf, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
-import { layerName } from '../../game/manual-book';
+import { layerName, oldName } from '../../game/manual-book';
 import { inOrder, unread, visible } from '../../game/manual-file';
 import { rarityShare } from '../../game/rarity';
 import { reducedMotion } from '../../looks';
@@ -590,7 +590,7 @@ export class Catalog {
     const links = linksOf(e);
     if (links.length) sections.push({ title: text('cabinet.page.see-also'), body: '', links });
     return {
-      key: e.id, name: e.name, also: e.also === undefined ? '' : text('cabinet.page.also', { name: e.also }), corner: e.term ?? '', rarity: e.rarity,
+      key: e.id, name: e.name, also: e.also === undefined ? '' : text('cabinet.page.also', { name: oldName(e.also) }), corner: e.term ?? '', rarity: e.rarity,
       rate: rarityShare(e.rarity),
       lead: [e.blurb], sections,
       stamp: first ? { date: first.at === null ? text('cabinet.page.logged').toUpperCase() : stampDate(first.at), during: first.prompt ? text('cabinet.page.found-during', { prompt: first.prompt.toLowerCase() }) : '', wet: wet.has(layer) } : null,

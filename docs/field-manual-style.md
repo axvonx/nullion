@@ -62,7 +62,8 @@ Then, for every name:
 
 What goes with a name:
 
-- **`also`** is what it was called before, without "The". The page says "also called …" under the name, and search finds it. Leave it out
+- **`also`** is what it was called before, without "The". The page says it as running text, "also called the drawer ghost", whatever
+  its capitals here (`oldName`: a word like ELOOP or NaN, or one with a digit, stays as written), and search finds it. Leave it out
   where the name is as good as unchanged.
 - **`term`** is the real term of computing, for the page's corner: "NAT", "OOM killer". Leave it out where the name is the term, or there is none.
 - **`id`** is a lowercase hyphenated slug, at most 40 characters, unique. Saves are keyed by it: a new name never changes it.

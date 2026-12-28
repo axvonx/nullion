@@ -237,7 +237,7 @@ describe('the page', () => {
 
   it('has the old name, the term in the corner, and the sections in order', async () => {
     const e = await show('possum-internet');
-    expect(wall().page).toMatchObject({ name: 'NATasha', also: text('cabinet.page.also', { name: e.also! }), corner: 'NAT', lead: [e.blurb] });
+    expect(wall().page).toMatchObject({ name: 'NATasha', also: 'also called the masquerade opossum', corner: 'NAT', lead: [e.blurb] });
     made[0]!.close();
     await show('ant-libraries');
     expect(titles().slice(0, 3)).toEqual([text('cabinet.page.note'), text('cabinet.page.takes'), text('cabinet.page.bugs')]);

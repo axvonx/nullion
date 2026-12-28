@@ -325,7 +325,7 @@
   "file": "writing/manual/kernel-vfs/kv-eloop.md",
   "name": "Roundabout",
   "term": "ELOOP",
-  "also": "Eloop Signpost",
+  "also": "ELOOP signpost",
   "blurb": "An arrow climbs from the board, bends round and comes back to point at its own post.",
   "note": "Linux gives up after following 40 symbolic links in one path lookup and returns the error ELOOP.",
   "link": {

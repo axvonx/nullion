@@ -6,7 +6,7 @@ import { sound } from '../../audio/sound';
 import { enforce } from '../../core/enforce';
 import { STACK_ORDER, type LayerId } from '../../core/layers';
 import { castKeyOf, MANUAL_RARITIES, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
-import { layerName } from '../../game/manual-book';
+import { layerName, oldName } from '../../game/manual-book';
 import { inOrder, visible } from '../../game/manual-file';
 import { rarityShare } from '../../game/rarity';
 import { reducedMotion } from '../../looks';
@@ -213,7 +213,7 @@ export class ManualPage {
 
   private sections(e: ManualEntry, s: ManualSighting): Node[] {
     const { link, takes } = e, out: Node[] = [make('h3', 'mn-name', e.name)];
-    if (e.also !== undefined) out.push(make('p', 'mn-also', text('cabinet.page.also', { name: e.also })));
+    if (e.also !== undefined) out.push(make('p', 'mn-also', text('cabinet.page.also', { name: oldName(e.also) })));
     out.push(...section(text('cabinet.page.description'), e.blurb));
     out.push(...section(text('cabinet.page.note'), e.note, ...(link ? [make('br'), leading(link.label, link.url)] : [])));
     if (takes) out.push(...section(text('cabinet.page.takes'), takes.url === undefined ? takes.text : leading(takes.text, takes.url)));

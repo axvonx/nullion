@@ -1,12 +1,18 @@
 import { describe, expect, it } from 'vitest';
 import { LAYERS, STACK_ORDER } from '../core/layers';
 import { MANUAL_ENTRIES, entryForCast, isInRooms } from './manual';
-import { chapterNo, homeLayer, isListed } from './manual-book';
+import { chapterNo, homeLayer, isListed, oldName } from './manual-book';
 import { drawers } from './manual-file';
 import { ROOM_CAST } from './manual-registry';
 
 const DAILY = LAYERS.map((l) => l.id);
 const entry = (id: string) => MANUAL_ENTRIES.find((e) => e.id === id)!;
+
+it('says an old name as running text, whatever capitals it was filed with', () => {
+  const said = { 'billboard with eyes': 'the billboard with eyes', 'Drawer Ghost': 'the drawer ghost', 'Priority-Inheritance tortoise': 'the priority-inheritance tortoise', 'ELOOP signpost': 'the ELOOP signpost', '500-mile letter': 'the 500-mile letter', 'NaN Moth': 'the NaN moth', 'Error 418': 'error 418' };
+  for (const [also, want] of Object.entries(said)) expect(oldName(also)).toBe(want);
+  for (const e of MANUAL_ENTRIES) if (e.also) expect(oldName(e.also), e.id).toMatch(/^(the )?([\p{Ll}\p{N}’' -]|\p{Lu}{2,})+$/u);
+});
 
 describe('Field Manual chapters', () => {
   it('number the Daily layers 1 to 10 in descent order, and every layer of the stack differently', () => {
