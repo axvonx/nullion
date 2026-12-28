@@ -12,8 +12,7 @@ Last updated 2026-12-21. This file is the single place for what's next. Locked d
   is debug-only and is becoming the Nulland Void (`docs/void.md`).
 - **Guesses outside the bank:** live judging is designed, not built (`docs/research/live-answer-judging.md`). The Wikipedia
   check stays debug-only (`src/game/outside-check.ts`).
-- **Field Manual: built, mostly unwritten.** 38 approved pages and 347 drafts (debug only); entities still to name are in
-  the naming desk.
+- **Field Manual (the Card Catalog): built.** 620 pages, one for each critter and prop of the 3D rooms; 23 approved, the rest in an agent's words.
 - **Achievements:** the look is built in the debug build; the real list waits on `REVIEW-achievements.md`.
 
 What holds from milestone 1 whenever the bank grows:

@@ -286,15 +286,7 @@ rejected). These rulings, open since 2026-12-09, decide what the judges stay uns
   skim for anything wrong is worth it (the Bit Flip review rewrites the ones you change).
 - Keep copying Settings → Missed guesses into `design/misses/<date>.md` as you play; `scripts/bank/misses.py` triages it.
 
-## 1. Naming desk: 221 new entities
-
-`npm run naming` → http://127.0.0.1:4870, status filter **"new in the art pass"**. Each has Gemini's
-proposed name as a write-in. **Name Daily-layer entities only for now (decided 2026-12-03):** the prop pools
-(`docs/decisions.md`, "Props for Endless layers") remove the borrowed copies. Of the desk's 632 entries without an
-owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear in a Daily layer (counted from
-`design/naming/inventory.json` and `decisions.json`; a wider set than the 221 the filter shows). Named entities get draft Field Manual pages from `python3 -I scripts/manual-from-desk.py`.
-
-## 2. Smaller decisions
+## 1. Smaller decisions
 
 - **Three aliases for confirmed lines (2026-12-17 Inbox drain):** a judge said each Inbox line is another name of a
   confirmed answer, and scripts never edit a confirmed line, so they wait for you in
@@ -316,10 +308,7 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
   invented names off the model, but sends 8 to 12% of real answers to the nightly batch instead of the live judge
   (`design/junk-probe/2026-12-05.md`).
 
-- **Setpieces (2026-12-02):** all four rework batches landed 2026-12-02 (`docs/art-style.md`, "Setpieces"); look at them in
-  the browser. S5 is agreed and True Endless is exempt.
-
-## 3. Writing (whenever you want to start)
+## 2. Writing (whenever you want to start)
 
 - `writing/VOICE.md`: yours to write: what the game sounds like.
 - `writing/*.md`: 376 strings (2026-12-21), all `status: draft`. Rewrite any and mark it `status: owner`;
@@ -338,7 +327,7 @@ ipsum) until you write the real one; decisions are in `USER-PROFILE-PLAN.md`. **
 its first 6 need you (new saved data or a definition). Five pins still wait on the real list:
 revives, past runs as tape cartridges, "The Full Stack", the fast-dive button, and machine unlocks.
 
-## 4. Feel checks in the browser (can't be judged from screenshots)
+## 3. Feel checks in the browser (can't be judged from screenshots)
 
 - Loading screen (2026-12-25): open the game on your phone in a private tab after finishing the intro once, wait it out, then
   again with Skip loading; then enter Endless, close the tab mid-run, and resume it. It has only been seen in a slowed desktop browser. `docs/loading.md`.
@@ -363,13 +352,6 @@ revives, past runs as tape cartridges, "The Full Stack", the fast-dive button, a
 - Prop pills: flashing "???", the snapshot, gray seen names, "Already seen".
 - UI-STYLE pass (`docs/ui-style.md` §11 lists the checks): the header book and its snapshot catch, Settings switches and volume bars,
   How to play modal, key clicks and the rare glitch, the Endless pager and pixel hearts; at 1280×800, 2560×1440 and phones.
-
-- Field Manual volumes (2026-12-14): open the book. First time it shows the shelf (I Daily, II Endless, III blank);
-  the green Shelf bookmark zooms back out. In play it opens at the chapter of the layer you're at. Check the spines
-  and shelf, Volume II's contents (Daily chapters read "see Vol. I"), the I · II · III mark under HABITAT, and the
-  three-row habitat strip on Volume II pages. Calls I made that you may veto: Volume II starts with title + contents
-  (no intro), the index is per volume, the shelf note says "pick a volume.", and III lights grey (not a link) where an
-  entry is seen in True Endless.
 
 ## Reference: what links out on hover (end card and title)
 

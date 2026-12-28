@@ -4,11 +4,7 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
 
 ## Art style & UI style (pinned 2026-11-27)
 
-`docs/art-style.md` is the style guide for every v4 entity, critter and setpiece, and any sprite drawn or redrawn must
-follow it. The palette snap keeps each layer's colours coherent; everything else drifted across sessions. The guide
-covers: physical objects not symbols; whole, rare text; one dark 1 px outline; light from the top left; a front-on
-view; grounded props; size classes; detail density; critter eyes and silhouettes; Endless layers' own props. Review
-consistency on contact sheets: `python3 -I scripts/art-sheet.py <layer>…`.
+`docs/art-style.md` has the world's rules: a palette for each layer, and what a layer's place is and isn't.
 
 `docs/ui-style.md` is the sibling design system for all HUD, modal, Settings, End Card, and future meta-UI surfaces.
 It formalizes the Two-World Material Contract (World A: dark obsidian Debugger Chrome with Family C stacked-memory-frame
