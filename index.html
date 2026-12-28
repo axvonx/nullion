@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-  <head>
+  <head><script>/* This test build only: its host sends pictures from another address, which a canvas may read only when they are asked for like this. */(()=>{const d=Object.getOwnPropertyDescriptor(HTMLImageElement.prototype,'src');Object.defineProperty(HTMLImageElement.prototype,'src',{...d,set(v){if(!/^(data|blob):/.test(v)&&this.crossOrigin===null)this.crossOrigin='anonymous';d.set.call(this,v)}})})()</script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="A daily computing trivia game: the rarer your answer, the further you unwind" />
