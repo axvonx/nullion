@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.50.0-alpha — 2026-12-28
+
 - Card Catalog: the other 285 critters and props have new, shorter names and new words too, so all 620 in the 3D rooms do. (minor)
 
 ## 0.49.0-alpha — 2026-12-28
