@@ -28,11 +28,12 @@ function spread(n: number, mid: number, k: number, c: number, size: number): See
     if (at < 0 || at >= size) return { at: -1, lo, hi, first: 0, last: -1 };
     const first = Math.max(0, Math.ceil(lo - 0.5));
     const last = Math.min(size - 1, Math.ceil(hi - 0.5) - 1);
-    return last < first ? { at, lo, hi, first: at, last: at } : { at, lo, hi, first, last };
+    const line = last < first ? { first: at, last: at } : { first, last };
+    return k < 1 ? { at, lo, hi, ...line } : { at, lo: at, hi: at + 1, ...line }; // enlarged, each pixel stays one colour: no blur
   });
 }
 
-/** A picture as the canvas shows it: of all that falls into a pixel its share, or thin things, letters above all, would lose whole rows. */
+/** A picture as the canvas shows it: made smaller, of all that falls into a pixel its share, or thin things, letters above all, would lose whole rows. */
 function laid({ data, width: w, height: h }: ImageData, across: readonly Seen[], down: readonly Seen[]): Uint8ClampedArray {
   const W = across.length;
   const out = new Uint8ClampedArray(W * down.length * 4);
