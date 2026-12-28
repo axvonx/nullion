@@ -59,6 +59,8 @@ describe('game sound effects are in C major', () => {
   play('unwind', (s) => s.unwind('kernel'));
   play('endOfDay', (s) => s.endOfDay());
   play('playMorph', (s) => s.playMorph('kernel'));
+  for (const rarity of ['common', 'uncommon', 'rare', 'epic', 'legendary', 'mythic', 'error'] as const) play(`playRarity ${rarity}`, (s) => s.playRarity(rarity));
+  for (let i = 0; i < 20; i++) play('playDrawerError', (s) => s.playDrawerError(i % 2 === 0));
   play('stackCrunch', (s) => s.stackCrunch('kernel'));
   play('playLayerCross (default blip)', (s) => s.playLayerCross('application'));
   for (const kind of ['mirror-flip', 'bitflip', 'mini-ghosts', 'hex-corrupt', 'cursor-blink'] as const) {

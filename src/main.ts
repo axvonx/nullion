@@ -470,6 +470,8 @@ async function boot() {
     if (world && (teleport ? now - enteredAt > WHITE_MS : loading.covers && (drawn.get(world.dive) ?? 0) >= 2)) {
       sound.setHum(null);
       if (!teleport) world.dive.unseen();
+    } else if (hud.manualHidesWorld && !scene.diving) {
+      scene.backdrop?.unseen(); // its hum goes on; a dive is let finish, for the round waits for it
     } else if (hud.worldShows) {
       scene.tick(now);
       if (world) drawn.set(world.dive, (drawn.get(world.dive) ?? 0) + 1);

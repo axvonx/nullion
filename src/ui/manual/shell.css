@@ -43,6 +43,8 @@
 .mn-finder.is-opening > .mn-slip { animation: mn-open 160ms ease-out; }
 
 /* Said only when there is something to wait for. */
+/* As large as the card catalog from the start, so that it does not jump when that comes. */
+.mn-box.is-catalog { width: 100%; height: 100%; max-height: none; background: #120b06; box-shadow: none; }
 .mn-wait { position: absolute; inset: 0; margin: auto; height: fit-content; padding: 0 32px; text-align: center; font-style: italic; color: #f7ecd2; }
 .mn-wait:not(.is-missing) { animation: mn-late 200ms 400ms both; }
 .mn.is-still .mn-wait:not(.is-missing) { animation-duration: 1ms; }

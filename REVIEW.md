@@ -36,7 +36,15 @@ You tried it on your phone and had it published (2026-12-25). Left for you, none
 
 - **Its words** are drafts: `writing/cabinet.md`, and `notices.manual.dropped-many` in `writing/notices.md`.
 - **Some pages name deeper layers** in their description, which the sealed drawers otherwise keep secret (Lock Ness mentions SMRAM). Fine, or reword?
-- **The 3D cabinet for computers,** the design's second step, is not started.
+
+## The card catalog (branch `card-catalog`, not online)
+
+The 3D wall of drawers you approved in the prototype, now in the game. Yours to decide:
+
+- **The phone's controls:** one row at the bottom is built; a tray and the full panel are the alternatives.
+- **The button's icon:** a drawer in colour is built; a whole cabinet and a two-colour one are the alternatives.
+- **Its new words** are drafts, in `writing/cabinet.md` (`cabinet.wall`, `order`, `which`, `date`, `label`, `slip`, `page`, `guide`).
+- **On your own phone:** tried at a phone's size on a computer only.
 
 ## The Void and the art process (2026-12-26)
 

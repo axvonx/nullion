@@ -1,5 +1,6 @@
 import '@fontsource/caveat/400.css';
 import '@fontsource/courier-prime/700.css';
+import './termes.css';
 import './manual.css';
 import { sound } from '../../audio/sound';
 import { enforce } from '../../core/enforce';
@@ -16,6 +17,7 @@ import { sqSep } from '../dom';
 import { button, make } from './dom';
 import { fitIn, type LivePlate } from './live';
 import { plateCanvas } from './plate';
+import { stampDate } from './stamp';
 
 /** A layer in at most four letters: what its cell of the habitat strip has room for. */
 const LAYER_CODE: Readonly<Partial<Record<LayerId, string>>> = {
@@ -54,7 +56,6 @@ const LAYER_CODE: Readonly<Partial<Record<LayerId, string>>> = {
   bandgap: 'GAP',
   landauer: 'KT',
 };
-const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
 
 /** The most a 2D drawing, a silhouette and a figure's picture take, in CSS px. */
 const DRAWING = [260, 170] as const, GHOST = [260, 190] as const, FIGURE = [58, 44] as const;
@@ -338,12 +339,6 @@ export class ManualPage {
     }
     return foot;
   }
-}
-
-/** A rubber date stamp: "26 NOV 2026". */
-function stampDate(at: number): string {
-  const d = new Date(at);
-  return `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
 }
 
 /** 0 to 1, always the same for a string. */

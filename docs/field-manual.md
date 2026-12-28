@@ -22,10 +22,30 @@ current approved `writing/manual/**/*.md` entries (names, blurbs, notes) are sca
 - **Reach is separate from rarity.** The page shows the habitat; it doesn't fold the odds of reaching a layer into
   the %.
 
-## The cabinet: drawers of cards, and paper pages (2026-12-25)
+## The card catalog: a wall of drawers in 3D (2026-12-28)
 
-It replaced the ring binder. Design and the owner's decisions: `docs/superpowers/specs/2026-12-25-field-guide-cabinet-design.md`; plan and pictures:
-`design/field-manual/`. The 3D cabinet for computers is that spec's second step and is not built.
+What players see, on computers and phones. Design: `docs/superpowers/specs/2026-12-28-card-catalog-design.md`; four rounds of prototype with the owner
+are in `.lavish/field-guide-drawers` (not in git). The flat cabinet below is what a browser without WebGL gets, or one that loses it.
+
+- **Three parts.** `src/game/catalog-file.ts` says which drawers stand where (no DOM). `src/render/catalog/` draws them. `src/ui/manual/catalog.ts` is what
+  a press, a key and the drum do, and has an unseen button or line of text for all that is only drawn. `manual.ts` picks the catalog or the cabinet (`Shelf`).
+- **A drawer in every layer** a creature lives in, with a tab for each of those layers and this drawer's own lit. In any layer but its first it is a
+  visitor: the same drawer in red wood. Filed any other way it has one drawer.
+- **Not found:** a keyhole. Tried, it gives a slip with the rumour, never a name. **Not reached:** one sealed drawer a layer, which says how to get there.
+- **The page** is the drawer unfolded: the creature alive in its layer's room (`public/catalog/rooms/`), its words on the sheets beside or below it, and tabs in the drawer's
+  back for its other layers. While one is open the wall is not filed again; it is once that is shut.
+- **Rarity** is an enamel key with its letter in the rarity's colour. An Error's is a glitching mess, and so is its card.
+- **Wear** (`wear.ts`): wood, paper and paint are worn by a seed from the drawer's own name, so no two hidden drawers have the same scratch in the same place.
+- **Handwriting** (`pen.ts`) is the game's own letters copied by hand, with every letter drawn a little differently.
+- **Kept as pictures** (`bake.ts`): a drawer that stands still is drawn once with its lamps and shadows, and a frame lays those pictures side by side. Only what moves is
+  drawn live, and nothing is drawn when nothing moves. Anything new on the wall has to go through `Baker.shot`, or a phone pays for it every frame.
+- **On a phone** the controls stand in one row at the bottom, each with a place to touch larger than it looks.
+- **Sounds:** `docs/sound.md`, "The card catalog".
+
+## The flat cabinet: drawers of cards, and paper pages (2026-12-25)
+
+It replaced the ring binder, and since the card catalog it is the fallback. Design and the owner's decisions: `docs/superpowers/specs/2026-12-25-field-guide-cabinet-design.md`; plan and pictures:
+`design/field-manual/`.
 
 - **The object.** An oak card cabinet with brass fittings. A drawer holds cream cards; a page is bond paper, two leaves side by side on a computer
   and one column on a phone. It lies over the dimmed game, and the game's clock goes on.

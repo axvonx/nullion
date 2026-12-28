@@ -151,7 +151,7 @@ body {
 .bar-right { display: inline-flex; gap: 6px; align-items: flex-start; flex-wrap: nowrap; justify-content: flex-end; pointer-events: none; }
 .bar-right > * { pointer-events: auto; }
 
-/* Standalone Top-Left Pixel Field Manual Book (docs/ui-style.md §7.2) */
+/* The Field Manual's button at the top left: a drawer of its catalog (docs/ui-style.md §7.2) */
 .hud-book {
   position: relative;
   display: inline-grid;
@@ -1170,7 +1170,6 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
   .bar .chip { padding: 2px 6px 3px; }
   .bar .ui-key--icon { width: 30px; height: 28px; }
   .hud-book { width: 34px; height: 32px; }
-  .hud-book-svg { width: 28px; height: 28px; }
   .slots { font-size: 15px; gap: 4px; }
   .slot.heart .ram-svg { width: 21px; height: 14px; }
   /* Phones: left book + right depth/?/gear fit cleanly on Row 1; slots sit centered on Row 2. */

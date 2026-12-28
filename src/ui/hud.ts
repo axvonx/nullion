@@ -26,7 +26,7 @@ import { mountTactileChrome } from './tactile';
 import { TitleLogo } from './title-logo';
 import { titlePlace } from './title-place';
 import { LayerStack, makeLayerIcon } from './layer-stack';
-import { hudBookSvg } from './manual-icon';
+import { manualIconSvg } from './manual-icon';
 import { Finder, isFinderKey } from './manual/finder';
 import { FieldManual } from './manual/manual';
 import { manualStore } from '../game/manual';
@@ -373,7 +373,7 @@ ${REVEAL_HTML}`;
     window.addEventListener('keydown', (ev) => {
       if (this.root.isConnected && isFinderKey(ev) && this.find()) ev.preventDefault(); // else it is the browser's
     });
-    this.els.hudBook.prepend(hudBookSvg(32));
+    this.els.hudBook.prepend(manualIconSvg(32));
     this.els.hudBook.addEventListener('click', () => this.openManual());
     const syncManualBadges = () => {
       const unread = manualStore.unreadCount();
@@ -1051,6 +1051,11 @@ ${REVEAL_HTML}`;
   /** Whether the world can be seen: the intro covers it for most of its length, and Endless's last screen for good, and then the scene need not draw. */
   get worldShows(): boolean {
     return (this.intro?.worldShows ?? true) && !this.singularity.hidesWorld;
+  }
+
+  /** Whether the Field Manual's card catalog stands over all of the window. */
+  get manualHidesWorld(): boolean {
+    return this.manual.hidesAll;
   }
 
   /** Whether the world may take steps long enough to be seen: not while the intro's film runs. */

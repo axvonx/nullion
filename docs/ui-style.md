@@ -15,7 +15,7 @@ Nullion's UI already has a strong, original identity—quiet dark debugger chrom
 
 2. **World B · Diegetic Physical Objects (only two intentional exceptions).**
    - **Live Prompt Console (`data-form`):** Morphs through 8 computing idioms (`gui`, `repl`, `shell`, `serial`, `bios`, `hyper`, `smm`, `raw`) strictly while answering prompts.
-   - **Field Manual (`src/ui/manual/`):** An oak and brass cabinet of cards, bond paper pages (`#f1f0ec`), troff serif (`TeX Gyre Termes`), blue pencil (`Caveat`), rubber date stamps (`Courier Prime`).
+   - **Field Manual (`src/ui/manual/`):** A 3D oak and brass card catalog (`src/render/catalog/`), or a flat cabinet of cards without WebGL; bond paper pages (`#f1f0ec`), troff serif (`TeX Gyre Termes`), blue pencil (`Caveat`), rubber date stamps (`Courier Prime`).
    - **Rule:** Nothing else breaks Debugger Chrome. Keep the Field Manual's styles strictly scoped inside `.mn`, its warm wood and brass on the cabinet and off the pages (owner, 2026-12-25; before that no yellows or ambers outside the plates), and keep `data-form` styles strictly scoped to active prompt play (never leaking into `.result`).
 
 ---
@@ -133,10 +133,10 @@ Phone:    the same, with the slots on a second row and the stack slimmed to an i
 - **Title Screen cleanup:** Because the Standalone Book is always visible top-left, `.title-foot` has no Field Manual button. Title Screen stays focused on: Tagline → `UNWIND THE STACK ▾` → `How to play` → quiet build tag. The End Card keeps a Field Manual block (the HUD's book and badge, the VT323 logged count, specimen photos; `.fm-end`, owner 2026-12-14: no bar) so players discover what they logged after finishing.
 - **`?` Help Key:** Placed next to `⚙` on the top-right using `.ui-key--icon`, opens the How-to-Play modal mid-round, so players can check tiers without losing their spot; at any other time it starts the interactive tutorial.
 
-### 7.2 Standalone Pixel Book Icon (`src/ui/manual-icon.ts`)
+### 7.2 The Field Manual's drawer (`src/ui/manual-icon.ts`)
 
-Distinct from square `.ui-key--icon` buttons: a small slate-and-bond book with an amber unread badge
-(`.hud-book-badge`) and a crimson bookmark ribbon. It lifts on hover and bounces (`.is-catching`) when a photo lands.
+Distinct from square `.ui-key--icon` buttons: a drawer of the card catalog, pulled out, 16×16 pixels shown two to a pixel, with an amber unread badge
+(`.hud-book-badge`; the classes keep the name of the book it was until 2026-12-28). It lifts on hover and bounces (`.is-catching`) when a photo lands.
 
 ### 7.3 Smart-Context Prop-Snap Behavior
 

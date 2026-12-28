@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Field Manual: it is a 3D card catalog now. Every creature has a drawer in each layer it lives in, which you pull out and which unfolds into its page; a dial files the wall by layer, name, rarity or date, a switch turns it round, a latch leaves what is found or new, and a drum runs through it. Without WebGL the flat cabinet stays. (minor)
+- Field Manual: its button is a drawer of cards instead of a book. (patch)
 - World: on a dive the camera takes about 0.7 s to go down each room it comes into, softly, instead of 0.2 to 0.35 s, which looked like a jump. A dive through four rooms takes about 1.5 s longer; where there are only still pictures nothing changes. (patch)
 - World: in Endless, critters that come in threes (Band gap, Microarchitecture, Microcode) are pointed at one by one: the empty space between them no longer counts, and the marks go round the one you point at. (patch)
 

@@ -445,3 +445,291 @@ when: it is lifted
 status: draft
 
 The word on a card says how often a thing turns up: common, uncommon, rare, epic, legendary, mythic. Error is for what should not be there at all. Everyone’s stack holds the same things on a given day.
+
+## cabinet.wall.label
+where: the wall of drawers in the Field Manual, read out by a screen reader
+when: it gets the keyboard focus
+status: draft
+
+The drawers
+
+## cabinet.wall.nothing
+where: the wall of drawers in the Field Manual, the only label on it
+when: nothing is to be shown: no search result, or nothing new
+max: 20
+status: draft
+
+Nothing here
+
+## cabinet.wall.invite
+where: written on the line over the wall of drawers in the Field Manual
+when: nothing is typed there
+max: 24
+status: draft
+
+look for something
+
+## cabinet.wall.file-by
+where: written on the dial beside the wall of drawers in the Field Manual
+when: the dial is in sight
+max: 12
+status: draft
+
+file by
+
+## cabinet.wall.latch
+where: the latch beside the wall of drawers in the Field Manual, read out by a screen reader
+when: it gets the keyboard focus
+status: draft
+
+Show
+
+## cabinet.wall.order
+where: the switch beside the wall of drawers in the Field Manual, read out by a screen reader
+when: it gets the keyboard focus
+status: draft
+
+Order
+
+## cabinet.filing.date
+where: the dial beside the wall of drawers in the Field Manual: the newest finds first
+when: the dial is in sight
+max: 8
+status: draft
+
+Date
+
+## cabinet.which.all
+where: the latch beside the wall of drawers in the Field Manual: every drawer
+when: the latch is in sight
+max: 8
+status: draft
+
+All
+
+## cabinet.which.found
+where: the latch beside the wall of drawers in the Field Manual: only what was found
+when: the latch is in sight
+max: 8
+status: draft
+
+Found
+
+## cabinet.which.new
+where: the latch beside the wall of drawers in the Field Manual: only what was logged since its page was last looked at
+when: the latch is in sight
+max: 11
+vars: {count}
+status: draft
+
+New {count}
+
+## cabinet.order.top
+where: the switch beside the wall of drawers in the Field Manual, on two lines
+when: filed by layer
+max: 14
+status: draft
+
+Top first
+
+## cabinet.order.deep
+where: the switch beside the wall of drawers in the Field Manual, on two lines
+when: filed by layer, the other way round
+max: 14
+status: draft
+
+Deep first
+
+## cabinet.order.a
+where: the switch beside the wall of drawers in the Field Manual, on two lines
+when: filed A to Z
+max: 14
+status: draft
+
+A first
+
+## cabinet.order.z
+where: the switch beside the wall of drawers in the Field Manual, on two lines
+when: filed A to Z, the other way round
+max: 14
+status: draft
+
+Z first
+
+## cabinet.order.common
+where: the switch beside the wall of drawers in the Field Manual, on two lines
+when: filed by rarity
+max: 14
+status: draft
+
+Common first
+
+## cabinet.order.rare
+where: the switch beside the wall of drawers in the Field Manual, on two lines
+when: filed by rarity, the other way round
+max: 14
+status: draft
+
+Rare first
+
+## cabinet.order.newest
+where: the switch beside the wall of drawers in the Field Manual, on two lines
+when: filed by date
+max: 14
+status: draft
+
+Newest first
+
+## cabinet.order.oldest
+where: the switch beside the wall of drawers in the Field Manual, on two lines
+when: filed by date, the other way round
+max: 14
+status: draft
+
+Oldest first
+
+## cabinet.date.today
+where: the label before a group of drawers in the Field Manual, filed by date
+when: something was first logged today
+max: 14
+status: draft
+
+Today
+
+## cabinet.date.week
+where: the label before a group of drawers in the Field Manual, filed by date
+when: something was first logged in the last seven days
+max: 14
+status: draft
+
+This week
+
+## cabinet.date.month
+where: the label before a group of drawers in the Field Manual, filed by date
+when: something was first logged in the last thirty days
+max: 14
+status: draft
+
+This month
+
+## cabinet.date.earlier
+where: the label before a group of drawers in the Field Manual, filed by date
+when: something was first logged before that, or before the manual noted dates
+max: 14
+status: draft
+
+Earlier
+
+## cabinet.label.found
+where: written on the label of a layer in the Field Manual
+when: the layer was reached
+max: 24
+vars: {found}, {count}
+status: draft
+
+found {found} of {count}
+
+## cabinet.label.sealed
+where: written on the label of a layer in the Field Manual
+when: the layer has not been reached yet
+max: 22
+status: draft
+
+sealed
+
+## cabinet.label.one
+where: written on the label before a group of drawers in the Field Manual
+when: there is one drawer
+max: 22
+status: draft
+
+one drawer
+
+## cabinet.label.count
+where: written on the label before a group of drawers in the Field Manual
+when: there are several drawers
+max: 22
+vars: {count}
+status: draft
+
+{count} drawers
+
+## cabinet.label.unfound
+where: written on the label before the drawers of what was not found, in the Field Manual
+when: the manual is not filed by layer
+max: 22
+status: draft
+
+still out there
+
+## cabinet.label.none
+where: written on the label that says nothing is here, in the Field Manual
+when: nothing is to be shown
+max: 22
+status: draft
+
+not a thing
+
+## cabinet.slip.elsewhere
+where: a slip of paper that comes out of a locked drawer in the Field Manual
+when: what lives there was found, but in another layer
+max: 80
+status: draft
+
+you know this one, but not from here
+
+## cabinet.slip.nothing
+where: a slip of paper that comes out of a locked drawer in the Field Manual
+when: what lives there was not found, and there is no rumour of it
+max: 80
+status: draft
+
+nobody has seen this one
+
+## cabinet.page.shut
+where: the brass plate under an open drawer in the Field Manual
+when: a drawer is open
+max: 16
+status: draft
+
+Push it back
+
+## cabinet.page.note
+where: the page in an open drawer of the Field Manual, section heading
+when: the page of something logged
+max: 24
+status: draft
+
+In real life
+
+## cabinet.page.layers
+where: the page in an open drawer of the Field Manual, section heading
+when: it lives in several layers, and was not met in all of them
+max: 24
+status: draft
+
+Lives in
+
+## cabinet.page.to-meet
+where: the page in an open drawer of the Field Manual, under Lives in
+when: it lives in several layers, and was not met in all of them
+vars: {count}, {left}
+status: draft
+
+{count} layers, {left} still to meet it in
+
+## cabinet.guide.tag
+where: the first drawer of the wall in the Field Manual, beside the name of its page
+when: it is open
+max: 20
+status: draft
+
+start here
+
+## cabinet.guide.hand
+where: written on the card of the first drawer in the Field Manual
+when: the manual is filed by layer
+max: 20
+status: draft
+
+read me

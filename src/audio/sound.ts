@@ -8,6 +8,8 @@ import { C_MAJOR, C_PENTATONIC, hzOf, nearestInKey, sfxHz, type NoteName } from 
 import { LAYER_ART } from '../layers';
 import type { TierId } from '../core/tiers';
 import { ACT_SOUNDS } from './acts';
+import type { ManualRarity } from '../game/manual';
+import { DRAWER_SOUNDS, drawerUrl, RARITY_TUNE, type DrawerPlay, type DrawerSound } from './drawers';
 import { WAY_SOUNDS } from './ways';
 import { CASCADE, TEASE_AT, WOMM } from '../render/reaction-fx';
 import type { TitleGlitchKind } from '../ui/title-logo';
@@ -1713,6 +1715,90 @@ export class SoundEngine {
       }
     }
     this.waysFetching = false;
+  }
+
+  // -------------------------------------------------------------------------------------------
+  // The card catalog (drawers.ts). It belongs to the player's hand, not the world: it follows the sound effects switch.
+
+  private readonly drawers = new Map<DrawerSound, AudioBuffer>();
+  private drawersAsked = false;
+  private drawersOut: AudioNode | null = null;
+  private readonly drawersLast = new Map<DrawerSound, number>();
+
+  /** The catalog is opening: fetch its recordings. */
+  async wantDrawers() {
+    if (this.drawersAsked || !this.enabled || typeof OfflineAudioContext === 'undefined') return;
+    this.drawersAsked = true;
+    const reader = new OfflineAudioContext(2, 1, 44100);
+    await Promise.all(
+      (Object.keys(DRAWER_SOUNDS) as DrawerSound[]).map(async (name) => {
+        try {
+          const got = await fetch(drawerUrl(name));
+          if (!got.ok) throw new Error(`${got.status}`);
+          this.drawers.set(name, await reader.decodeAudioData(await got.arrayBuffer()));
+        } catch (e) {
+          this.drawersAsked = false; // offline: silent now, and asked for again when it is next opened
+          console.warn(`sound: no recording of the drawers' '${name}': ${String(e)}`);
+        }
+      }),
+    );
+  }
+
+  /** Everything of theirs ends in one soft limiter, so that a wall landing all at once is no louder than one drawer. */
+  private drawersBus(ctx: BaseAudioContext): AudioNode {
+    if (!this.drawersOut) {
+      const level = ctx.createGain(), limit = ctx.createDynamicsCompressor();
+      level.gain.value = window.matchMedia?.('(pointer: coarse)').matches ? PHONE_ACTS : 1;
+      limit.threshold.value = -16;
+      limit.ratio.value = 8;
+      limit.attack.value = 0.002;
+      limit.release.value = 0.12;
+      level.connect(limit).connect(this.recordedOut(ctx));
+      this.drawersOut = level;
+    }
+    return this.drawersOut;
+  }
+
+  playDrawer(name: DrawerSound, { gain = 1, rate = 1, pan = 0, wait = 0, from = 0, dur, gap = 0.018, steps }: DrawerPlay = {}) {
+    const ctx = this.ensureCtx(), buffer = this.drawers.get(name);
+    if (!ctx || !buffer || ctx.currentTime - (this.drawersLast.get(name) ?? -1) < gap) return;
+    this.drawersLast.set(name, ctx.currentTime);
+    const src = ctx.createBufferSource(), level = ctx.createGain(), side = ctx.createStereoPanner(), about = (by: number) => 1 + (Math.random() * 2 - 1) * by;
+    src.buffer = buffer;
+    src.playbackRate.value = rate * about(0.05);
+    level.gain.value = DRAWER_SOUNDS[name] * gain * about(0.12);
+    side.pan.value = Math.max(-0.7, Math.min(0.7, pan));
+    if (steps) {
+      const crush = ctx.createWaveShaper(), curve = new Float32Array(1025);
+      for (let i = 0; i < curve.length; i++) curve[i] = Math.round((i / 512 - 1) * steps) / steps;
+      crush.curve = curve;
+      src.connect(crush).connect(level);
+    } else src.connect(level);
+    level.connect(side).connect(this.drawersBus(ctx));
+    src.start(ctx.currentTime + wait, from, dur);
+  }
+
+  /** A drawer has opened on something of this rarity. */
+  playRarity(rarity: ManualRarity) {
+    const ctx = this.ensureCtx(), tune = RARITY_TUNE[rarity];
+    if (!ctx) return;
+    tune.forEach((d, i) => {
+      const at = ctx.currentTime + i * 0.085, dur = i === tune.length - 1 ? 1.3 : 0.7;
+      this.voice(ctx, { freq: sfxHz(d), at, dur, wave: 'sine', gain: 0.075 * (1 - i * 0.07), attack: 0.003 });
+      this.voice(ctx, { freq: sfxHz(d, 1), at, dur: dur * 0.25, wave: 'sine', gain: 0.016, attack: 0.003 });
+    });
+  }
+
+  /** An Error's drawer: the same slide, stuck and crushed, with notes that landed in the wrong place. `small`: it only flinches. */
+  playDrawerError(small = false) {
+    const ctx = this.ensureCtx();
+    if (!ctx) return;
+    if (!small)
+      for (let i = 0; i < 6; i++) this.playDrawer(i % 3 === 2 ? 'wood' : 'open', { wait: i * 0.055, from: i % 3 === 2 ? 0 : 0.26, dur: 0.05, steps: 5, gain: 0.8, rate: [1, 1, 1.5, 0.75, 1, 2][i]!, pan: i % 2 ? 0.4 : -0.4, gap: 0 });
+    [7, 1, 9, 4].slice(0, small ? 2 : 4).forEach((d, i) => {
+      const hz = sfxHz(d + (small ? Math.floor(Math.random() * 5) : 0));
+      this.voice(ctx, { freq: hz, at: ctx.currentTime + i * 0.047, dur: 0.05, wave: 'square', gain: small ? 0.011 : 0.027, attack: 0.003, pan: i % 2 ? 0.5 : -0.5 });
+    });
   }
 
   /** Fetch the recordings of what these critters and props do; those without one stay silent. */

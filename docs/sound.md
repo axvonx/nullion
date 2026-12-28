@@ -130,6 +130,12 @@ In the rooms named in `HEARD` (`src/render/world3d/acts.ts`; every room but Ring
 - **Phones** (a coarse pointer) get them `PHONE_ACTS` louder (`docs/sound-direction.md`, "Louder on phones").
 - **Fetched** for the day's cast of a room, once it stands.
 
+## The card catalog: finished recordings
+
+The Field Manual's drawers, latch, dial, drum and paper (`src/audio/drawers.ts`, files in `public/catalog/sound/`, credits in `public/sound-credits.txt`, all CC0).
+`sound.wantDrawers()` fetches them when the catalog is first opened; `playDrawer(name)` plays one. An opened drawer adds its rarity's few notes (`playRarity`), and an Error's
+a glitch (`playDrawerError`). They follow the sound-effects switch, and are louder on a phone. The owner found them right by ear in the prototype (2026-12-28).
+
 ## The ways down: finished recordings
 
 Every way down between rooms, the daily's nine and Endless's 24 (`src/render/world3d/crossings.ts`), is a finished recording

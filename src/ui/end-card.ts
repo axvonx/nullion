@@ -11,7 +11,7 @@ import { TIER_IDS, TIERS, type TierId } from '../core/tiers';
 import type { Game, Round } from '../game/game';
 import { manualStore } from '../game/manual';
 import { specimenPhoto } from './manual/plate';
-import { hudBookSvg } from './manual-icon';
+import { manualIconSvg } from './manual-icon';
 import { buildShareText, deliverShare, glyphLine, siteUrl } from '../game/share';
 import type { StatsOutcome } from '../game/stats';
 import { SHEET_COLUMN, answerSheet, openingTier, questionQuery, searchSheet, tierAnswers, tierCounts, type SheetGroup } from './answer-sheet';
@@ -251,7 +251,7 @@ export class EndCard {
     for (const w of el.querySelectorAll<HTMLElement>('[data-wm]')) w.replaceChildren(wordmarkCanvas(w.dataset.wm!, w.classList.contains('build-wm') ? 1 : 3));
     // The Field Manual: the HUD's own book (and its unread badge), the logged count beside it, and still photos of
     // the most recently logged specimens under it.
-    this.els.manualEndBook.prepend(hudBookSvg(32));
+    this.els.manualEndBook.prepend(manualIconSvg(32));
     this.els.manualEndBtn.addEventListener('click', () => host.openManual());
     const syncManualBadges = () => {
       const unread = manualStore.unreadCount();

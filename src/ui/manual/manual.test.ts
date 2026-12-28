@@ -159,7 +159,10 @@ describe('opening', () => {
 describe('loading', () => {
   const FAILED = new TypeError('Failed to fetch dynamically imported module: http://localhost/assets/cabinet.js');
   type Parts = Awaited<ReturnType<NonNullable<ConstructorParameters<typeof FieldManual>[1]>>>;
-  const real = async (): Promise<Parts> => ({ Cabinet: (await import('./cabinet')).Cabinet, LivePlate });
+  const real = async (): Promise<Parts> => {
+    const { Cabinet } = await import('./cabinet');
+    return { deep: false, shelf: () => new Cabinet(new LivePlate()) };
+  };
   /** A manual whose files come, or do not, when the test says so. */
   const waiting = () => {
     const asked: { ok(p: Parts): void; no(e: unknown): void }[] = [];
