@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.48.3-alpha — 2026-12-28
+
 - Dive screen: the names on the rope lie on the result's own dither instead of black boxes, the rarer tiers are no longer listed below, and under Bit Flip the rope inverts with the screen. The count under the stack says "stack frames" again, small and grey, without its tab. On a phone a new layer no longer explains itself after Unwind further; tap its badge for that. (patch)
 
 ## 0.48.2-alpha — 2026-12-28
