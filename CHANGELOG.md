@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.48.1-alpha — 2026-12-28
+
 - Card Catalog: a drawer that will not open no longer hands out a slip of paper. It gives a little, catches, shakes and slams shut, with the sounds of it; the flat cabinet's empty places do the same. (patch)
 - Card Catalog: a drawer that stands out at the edge of the wall no longer shows the side of its hole over the drawer beside it, nor hides the tabs of the one below. (patch)
 
