@@ -2025,6 +2025,7 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
 
       // The card brought up there has no page of words, which are not behind it.
       vi.advanceTimersByTime(400);
+      expect(h.$('[data-el="endTop"]').hidden).toBe(true); // nothing of it lies over the world
       h.$<HTMLButtonElement>('[data-el="eodShow"]').click();
       expect(h.$('[data-el="endTop"]').hidden).toBe(true);
       expect(down()).toBe(1);

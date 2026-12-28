@@ -310,6 +310,7 @@ export class EndCard {
     const settle = () => {
       card.classList.remove('folding');
       card.classList.add('stowed');
+      this.els.endTop.hidden = true; // as tall as the screen, it would lie over the house and the room
       this.els.eodShow.hidden = false;
       if (!quiet) this.els.eodShow.focus({ preventScroll: true });
     };

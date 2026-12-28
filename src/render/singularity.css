@@ -99,8 +99,7 @@
 
 .end-top {
   position: relative;
-  height: calc(100dvh / var(--ui, 1));
-  scroll-snap-align: start;
+  height: calc(100dvh / var(--ui, 1)); /* nothing snaps back to it: a short scroll would be undone */
   outline: none;
 }
 
