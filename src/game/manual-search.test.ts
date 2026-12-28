@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { STACK_ORDER, type LayerId } from '../core/layers';
 import { MANUAL_ENTRIES } from './manual';
+import { homeLayer } from './manual-book';
 import { drawers, type Seen } from './manual-file';
 import { layerFor, search } from './manual-search';
 
@@ -61,29 +62,25 @@ describe('search', () => {
     expect(ids('Hypervisor', seen([], ['application']))).toEqual([]);
     expect(drawers('layer', all).find((d) => d.id === 'firmware')!.name).toBe('Firmware');
   });
-  it('forgives one typo in a tag, a layer name, a rarity, a kind or a rumour', () => {
+  it('forgives one typo in a tag, a layer name, a rarity or a kind', () => {
     expect(ids('notifz')).toContain('bell-bird-application');
     expect(ids('firmwar golem')).toEqual(['golem-firmware']);
     expect(ids('firmwqre golem')).toEqual(['golem-firmware']);
     expect(ids('hypervisr', none).sort()).toEqual(ids('hypervisor', none).sort());
     expect(ids('legendery')).toContain('teapot-418-browser');
     expect(ids('critler golem')).toEqual(['golem-firmware']);
-    expect(ids('forehed', none)).toEqual(['golem-firmware']);
   });
   it('lets no typo reach a sealed layer or an unfound name', () => {
     expect(ids('golen', none)).toEqual([]);
     expect(ids('legendery', none)).toEqual([]);
-    expect(ids('forehed', seen([], ['application']))).toEqual([]);
     expect(ids('hypervisr', seen([], ['application']))).toEqual([]);
     expect(ids('hypervisr', seen(['golem-firmware'], ['application']))).toEqual([]);
   });
   it('lists unfound things in the order their drawer does, alone or as ties', () => {
     const missing = ids('missing', none);
     expect(missing).toEqual(drawers('name', none).at(-1)!.entries.map((e) => e.id));
-    const hits = ids('forehead', none);
-    expect(hits).toEqual(missing.filter((id) => hits.includes(id)));
-    // Equal scores: every unfound thing whose rumour alone matches "the".
-    const tied = ids('the', none);
+    // Equal scores: every unfound thing that has its home in Firmware comes before those that only visit it.
+    const tied = ids('firmware', none).filter((id) => homeLayer(MANUAL_ENTRIES.find((e) => e.id === id)!) === 'firmware');
     expect(tied.length).toBeGreaterThan(5);
     expect(tied).toEqual(missing.filter((id) => tied.includes(id)));
   });
@@ -111,23 +108,18 @@ describe('search', () => {
     expect(missing).not.toContain('golem-firmware');
     expect(missing.length).toBeGreaterThan(500);
   });
-  it('matches an unfound thing by its rumour and layers only', () => {
-    expect(search('golem', none)).toEqual([]);
-    expect(ids('forehead', none)).toEqual(['golem-firmware']);
-    expect(ids('boot forehead', none)).toEqual([]); // tag
-    expect(ids('clay forehead', none)).toEqual([]); // blurb
-    expect(ids('signature forehead', none)).toEqual([]); // note
-    expect(ids('mythic forehead', none)).toEqual([]);
-    expect(ids('critter forehead', none)).toEqual([]);
-    expect(ids('kernel forehead', none)).toEqual(['golem-firmware']);
-    expect(ids('7 forehead', none)).toEqual([]);
+  it('matches an unfound thing by its layers only', () => {
+    expect(ids('kernel', none)).toContain('golem-firmware');
+    // Its name, tag, blurb, note, rarity, kind, and its rumour ("forehead": owner, 2026-12-28).
+    for (const word of ['golem', 'boot', 'clay', 'signature', 'mythic', 'critter', 'forehead', 'forehed']) {
+      expect(ids(word, none), word).not.toContain('golem-firmware');
+      expect(ids(`kernel ${word}`, none), word).not.toContain('golem-firmware');
+    }
   });
   it('gives nothing away from a sealed layer', () => {
-    expect(search('forehead', seen([], ['application']))).toEqual([]);
     const firmwareOnly = seen([], ['firmware']);
-    expect(ids('firmware forehead', firmwareOnly)).toEqual(['golem-firmware']);
-    expect(ids('kernel forehead', firmwareOnly)).toEqual([]);
-    expect(ids('5d forehead', firmwareOnly)).toEqual([]);
+    expect(ids('firmware', firmwareOnly)).toContain('golem-firmware');
+    expect(ids('kernel', firmwareOnly)).not.toContain('golem-firmware');
     expect(ids('kernel golem', seen(['golem-firmware'], ['firmware']))).toEqual([]);
   });
   it('has nothing to say about True Endless layers, which have no drawer', () => {

@@ -89,7 +89,6 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
 .mn-hit-pic > canvas { background: #121116; }
 .mn-hit-words { min-width: 0; display: grid; font-size: 18px; line-height: 1.12; overflow-wrap: break-word; }
 .mn-hit.is-unfound .mn-hit-name { font-style: italic; }
-.mn-hit .mn-pencil { font-size: 21px; line-height: 1.05; }
 .mn-hit-layer { max-width: 116px; font-size: 14px; line-height: 1.1; text-align: right; }
 
 /* The letters: one slider, with the letter under the finger large beside it. */

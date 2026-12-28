@@ -5,8 +5,8 @@ import { inOrder, visible, type Seen } from './manual-file';
 
 /**
  * The one search of the Field Manual (docs/superpowers/specs/2026-12-25-field-guide-cabinet-design.md, "Finding").
- * Every word of the query must match. A thing not found answers only to its rumour and its reached layers, so a
- * search never gives a name away. No DOM.
+ * Every word of the query must match. A thing not found answers only to its reached layers, so a search never gives
+ * a name away (nor its rumour: owner, 2026-12-28). No DOM.
  */
 
 const words = (s: string): string[] =>
@@ -21,7 +21,6 @@ interface Indexed {
   name: string[];
   tag: string[];
   text: string[];
-  rumour: string[];
   /** Rarity and kind, one and many. */
   sort: string[];
   layers: { layer: LayerId; name: string[]; home: boolean }[];
@@ -39,7 +38,6 @@ function indexed(e: ManualEntry): Indexed {
       name: words(e.name),
       tag: words(e.manTag.replace(/\(.*\)$/, '') || e.id),
       text: words(`${e.blurb} ${e.note} ${e.bugs ?? ''}`),
-      rumour: words(e.rumour ?? ''),
       sort: [e.rarity, e.kind].flatMap((w) => [w, plural(w)]),
       // Only the stack's layers have drawers: a True Endless sighting has no name or number to search.
       layers: e.sightings
@@ -95,9 +93,9 @@ function score(e: ManualEntry, term: string, s: Seen, typos: boolean): number {
     if (term.length > 2 && starts(x.sort)) up(45);
     if (term.length > 2 && x.name.some((w) => w.includes(term))) up(25);
     if (term.length > 2 && starts(x.text)) up(10);
-  } else if (starts(x.rumour)) up(12);
+  }
   if (!best && typos && term.length > 3) {
-    const forgiving = [...(found ? [...x.name, ...x.tag, ...x.sort] : x.rumour), ...layers.flatMap((l) => l.name)];
+    const forgiving = [...(found ? [...x.name, ...x.tag, ...x.sort] : []), ...layers.flatMap((l) => l.name)];
     if (forgiving.some((w) => near(w, term))) up(18);
   }
   return best;

@@ -66,7 +66,7 @@ It replaced the ring binder, and since the card catalog it is the fallback. Desi
 - **A lifted card** shows the creature alive, its rarity and a line of its page. Drag the creature to turn it; swipe the rest of the card, or a
   picture that is not alive, or press left and right, for the next one.
 - **Sealed.** The drawer of a layer you haven't reached is sealed and says what depth opens it. What lives only in sealed layers is left out of search,
-  A to Z and Rarity, rumours included. Opened during a dive, the layers the cursor has come to are
+  A to Z and Rarity. Opened during a dive, the layers the cursor has come to are
   unsealed (`Hud.openManual`); those still ahead wait for the reveal. Under the last drawer is a black one that does not open: the Void's.
 - **New.** A red dot marks a drawer, a card and a page whose stamp is wet, and "New" beside the search line lists them.
 - **Finding** (`src/game/manual-search.ts`): the line at the head, and the finder over the game (/ or Ctrl/⌘ + K). `docs/gameplay-ui.md`, "Finding a page".

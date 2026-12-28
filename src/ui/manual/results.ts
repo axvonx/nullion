@@ -1,4 +1,3 @@
-import '@fontsource/caveat/400.css';
 import './manual.css';
 import type { LayerId } from '../../core/layers';
 import { castKeyOf, manualStore, type ManualEntry } from '../../game/manual';
@@ -25,7 +24,7 @@ let made = 0;
 /**
  * What a search of the Field Manual found, under the line it was typed into: the same list for the manual's own line and for the finder.
  * The line keeps the focus and the arrows go along the list, so it is a combobox; the list can have the focus itself, where the line would raise
- * a phone's keyboard. Of a thing not found, a result says its rumour and a layer that was reached, and nothing else, not even in its attributes.
+ * a phone's keyboard. Of a thing not found, a result says only that, and a layer that was reached, not even in its attributes.
  */
 export class Results {
   readonly el = make('div', 'mn-results');
@@ -99,7 +98,6 @@ export class Results {
     const pic = make('span', 'mn-hit-pic', figure ? stillPicture(figure, ...PICTURE) : '?');
     pic.setAttribute('aria-hidden', 'true');
     const words = make('span', 'mn-hit-words', make('span', 'mn-hit-name', figure ? e.name : text('cabinet.page.not-found')));
-    if (!figure && e.rumour) words.append(make('span', 'mn-pencil', e.rumour));
     const row = make('div', figure ? 'mn-hit' : 'mn-hit is-unfound', pic, words);
     if (layer) row.append(make('span', 'mn-hit-layer', layerName(layer)));
     row.setAttribute('role', 'option');
