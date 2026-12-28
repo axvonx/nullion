@@ -25,6 +25,8 @@ const LEAVE_MS = 320;
 export interface Behind {
   /** The first room stands, or none will: a machine that gets still pictures. */
   stands(): boolean;
+  /** This machine only gets the still pictures. */
+  stills?(): boolean;
   /** The screen goes: `drawing` is there when the player skipped, to be shown unfinished. */
   leave(drawing: Drawing | undefined, shown: boolean): void;
 }
@@ -282,7 +284,7 @@ export class LoadingScreen {
     if (p.framing !== this.drawing!.framing) this.drawing = new Drawing(this.room as LayerId, p.framing); // the page was turned: it soon is as far as the other was
     const d = this.drawing!;
     const corner = cornerOf(p, p.W, p.H, leanOf(this.room as LayerId));
-    let anew = d.fit(p, p.W, p.H, corner);
+    let anew = d.fit(p, p.W, p.H, corner, this.behind?.stills?.());
     if (!this.el) {
       if (this.behind && (this.behind.stands() || d.broken || !this.worth())) return this.go(undefined);
       if (d.broken || now - this.began < JUDGE_MS || !d.there || !this.lettered) return;

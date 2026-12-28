@@ -142,6 +142,7 @@ async function boot() {
     loading.stands = () => dive.awayFrom(id) || dive.stills || dive.rooms.has(id);
     loading.ready({
       stands: loading.stands,
+      stills: () => dive.stills,
       leave: (drawing, shown) => {
         dive.sketched(id, drawing);
         then(shown);

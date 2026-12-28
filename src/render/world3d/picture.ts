@@ -53,7 +53,11 @@ export const DRAWN = {
   phone: { w: 384, h: 490, cx: 192, cy: 182 },
 } as const satisfies Record<Framing, { w: number; h: number; cx: number; cy: number }>;
 
-/** Pixels of the picture to one of its drawing's: what the room's own camera does (three/kit.js, and `shot` in phone.js). */
-export function drawnScale({ framing, w, view }: Picture): number {
-  return framing === 'phone' ? Math.min(w / SHOT.w, view / SHOT.h) : w / DRAWN.wide.w;
+/**
+ * Pixels of the picture to one of its drawing's: what the room's own camera does (three/kit.js, and `shot` in phone.js). `still`: what a
+ * machine that only gets the still pictures sees; an upright one always fills the width (`StillRoom.paint`), round the same middle.
+ */
+export function drawnScale({ framing, w, view }: Picture, still = false): number {
+  if (framing === 'wide') return w / DRAWN.wide.w;
+  return still ? w / SHOT.w : Math.min(w / SHOT.w, view / SHOT.h);
 }

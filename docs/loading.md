@@ -34,7 +34,7 @@ name comes down letter by letter, the last one when everything is there. Code: `
   wider or longer screen sees more round the same middle, so the upright drawings (384 x 490) reach past any screen from 1.1 to 2.5
   times as high as wide, and only what the screen shows is used (`DRAWN`, `drawnScale` in `src/render/world3d/picture.ts`). The scene's grid
   (`sceneGrid`), the picture (`pictureFor`), its corner and the lean of some rooms (`cornerOf`, `leanOf`) are the same code for both, and
-  a picture that was held while the page got lower stays held in the world behind (`heldAt`). Turned, the page gets the other drawing.
+  a machine that only gets still pictures gets the drawing laid on those once that is known, and a picture that was held while the page got lower stays held in the world behind (`heldAt`). Turned, the page gets the other drawing.
 - What still differs at the end: the day's critters and props, and what moves.
 - **The drawings** (`public/loading/`, every room of Endless, wide and upright, 6.4 MB; a load fetches one room's) are baked from
   the rooms: `npm run build:debug && node scripts/loading/bake.mjs [room…]`, a few seconds a room. A test fails when a room has

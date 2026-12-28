@@ -89,6 +89,18 @@ describe('a drawing lies on the finished room', () => {
     expect(drawnScale({ framing: 'phone', w: 195, h: 500, view: 156 })).toBe(0.5);
   });
 
+  it('and on the still picture where a machine only gets those', () => {
+    // StillRoom.paint: as wide as the screen, the approved view's middle in the middle of the view
+    for (const [w, h, dpr] of [SCREENS['a phone with its browser around the page']!, SCREENS['an upright tablet']!]) {
+      const { W, H, pic } = at([w, h, dpr]);
+      const d = one('phone', DRAWN.phone.cx - 60, DRAWN.phone.cy - 40);
+      expect(d.fit(pic, W, H, { x: 0, y: 0 }, true)).toBe(true);
+      const t = (d as unknown as Things).things.find((q) => q.id === 7)!;
+      expect(Math.abs(t.left + t.wide / 2 - (pic.w / 2 - (60 * pic.w) / 195))).toBeLessThan(1.5);
+      expect(Math.abs(t.top + t.high / 2 - (pic.view / 2 - (40 * pic.w) / 195))).toBeLessThan(1.5);
+    }
+  });
+
   it('from pictures as large as they are said to be', () => {
     for (const id of Object.keys(from)) for (const shape of ['wide', 'phone'] as const) {
       const b = readFileSync(`public/loading/${id}-${shape}-map.webp`); // lossless: 14 bits each, less one, after the signature

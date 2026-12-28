@@ -123,19 +123,19 @@ export class Drawing {
 
   /**
    * Make it for a canvas `W` x `H` on which the room's picture `pic` has its corner at (`x`, `y`): each of its pixels is one of the
-   * canvas's, and shows what the room's own camera has there (`DRAWN`, `drawnScale`). What was drawn stays drawn. Whether anything
+   * canvas's, and shows what the room's own camera has there (`DRAWN`, `drawnScale`), or the `still` picture in its place. What was drawn stays drawn. Whether anything
    * changed; not while its lines have not come, nor for a picture of the other shape, which has drawings of its own.
    */
-  fit(pic: Picture, W: number, H: number, { x, y }: { x: number; y: number }): boolean {
+  fit(pic: Picture, W: number, H: number, { x, y }: { x: number; y: number }, still = false): boolean {
     if (!this.map || pic.framing !== this.framing || W <= 0) return false; // (a page not yet laid out has no width)
-    const now = [pic.w, pic.h, pic.view, W, H, x, y].join();
+    const now = [pic.w, pic.h, pic.view, W, H, x, y, still].join();
     if (now === this.fitted) return false;
     this.fitted = now;
     this.x = x;
     this.y = y;
     const { width: w, data } = this.map;
     const { cx, cy } = DRAWN[this.framing];
-    const k = drawnScale(pic);
+    const k = drawnScale(pic, still);
     const across = (this.across = spread(W, x + pic.w / 2, k, cx, w));
     const down = (this.down = spread(H, y + pic.view / 2, k, cy, this.map.height));
     for (const [k, p] of this.pics.entries()) if (p) this.looks[k] = laid(p, across, down);

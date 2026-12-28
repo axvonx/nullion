@@ -872,7 +872,7 @@ export class Dive implements Backdrop {
     }
     // under reduced motion the camera cuts to where the cursor is going
     const arriving = [...this.places.values()].find((p) => p.sketch);
-    arriving?.sketch!.fit(pic, f.W, f.H, cornerOf(pic, f.W, f.H, leanOf(arriving.id)));
+    arriving?.sketch!.fit(pic, f.W, f.H, cornerOf(pic, f.W, f.H, leanOf(arriving.id)), this.stills);
     if (arriving?.sketch!.finished || arriving?.sketch!.broken) this.sketched(arriving!.id, undefined); // the living room from here on
     const spot = this.spot(f.reduced ? this.opts.goal() : f.depth);
     const want = riding ? route.end : this.atTop ? Math.floor(spot) : spot;
