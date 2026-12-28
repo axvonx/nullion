@@ -2119,6 +2119,17 @@ describe('the house of a finished run', () => {
     expect(h.hud.wandering).toBe(false);
   });
 
+  it('a room pressed while it is still opening is gone into as soon as it is open', () => {
+    const h = finished();
+    h.key.click();
+    h.step(50);
+    h.rooms()[1]!.click();
+    expect(h.scene.visits).toEqual([]);
+    h.settle();
+    expect(h.scene.visits).toEqual([layersFor('daily')[1]!.from]);
+    expect(h.$('.house-big').hidden).toBe(true);
+  });
+
   it('leaves the keys to the card that is brought back over it', () => {
     const h = finished();
     h.key.click();

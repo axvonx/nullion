@@ -116,6 +116,8 @@ export class House {
   private v = 0;
   private glide: number | undefined;
   private lit: number | undefined;
+  /** A room pressed while the house was still opening. */
+  private wanted: number | undefined;
   private flash = 0;
   private focused: number | undefined;
   private dim: number[] = [];
@@ -179,7 +181,7 @@ export class House {
     this.run = run;
     this.wentOut = this.out = this.kicked = false;
     this.z = this.v = this.drop = this.fall = this.hung = this.sway = this.swing = this.pull = this.tuck = this.since = this.flash = 0;
-    this.glide = this.lit = this.focused = this.last = undefined;
+    this.glide = this.lit = this.wanted = this.focused = this.last = undefined;
     this.house = undefined;
     this.dim = [];
     this.day = undefined;
@@ -264,7 +266,12 @@ export class House {
 
   private enter(room: number) {
     if (!this.run || !this.out) return;
-    if (room !== this.at && this.z < 0.9) return; // still on the way out of the room it is in, which the picture is held by
+    if (room !== this.at && this.z < 0.9) {
+      this.wanted = this.lit = room; // still on the way out of the room it is in, which the picture is held by: in as soon as it is out
+      this.flash = 1;
+      return;
+    }
+    this.wanted = undefined;
     sound.uiClick();
     if (room !== this.at) {
       this.at = room;
@@ -555,6 +562,7 @@ export class House {
     this.since += dt;
     this.card = go(this.card, this.host.cardUp() ? 1 : 0, 3.2);
     if (this.house || !this.out) this.z = go(this.z, this.out ? 1 : 0, 1 / ZOOM); // pressed before it is painted: it opens once it is
+    if (this.wanted !== undefined && this.z >= 0.9) this.enter(this.wanted);
     this.tuck = go(this.tuck, this.plan?.upright && !this.host.cardUp() && !this.window ? 1 : 0, 3);
     this.flash = Math.max(0, this.flash - dt / 1.6);
     // the little house: it drops in on its chains, and swings
