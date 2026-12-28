@@ -76,16 +76,21 @@ current layer over total layers, not sure)"; "make a few ideas for that endless 
 - A blind read (an AI agent, before the last fixes) read the number plate at once but not what it counted, and missed that the open house scrolls: hence
   the arrows and the roll as it opens. It has not seen the fixed version.
 
-## Rounds 5 and 6: the big house becomes a cottage (2026-12-28)
+## Rounds 5 to 7: the big house is the little one, seen close (2026-12-28)
 
-Owner: "the little house is also quite big now, graphically speaking. try to slim it down with the textures, keep it honest to the "little
-house" so it looks charming rather than imposing and daunting, and texture things too". Round 5 shrank the hanging house: a misreading. Then,
-with a picture of the big house: "i was not referring to that little house in the small icon, that one was perfectly fine, although the expanded
-roof did look a little busy. revert to that and just make the on-hover expanded roof smaller, but this house was the one that looked way too
-expansive and large, make this one smaller/cosier, and revert that one".
+Rounds 5 (hanging house shrunk) and 6 (big house shrunk to a cottage in a garden) misread the owner and are undone. What the owner wants:
 
-- **Hanging house and the four Endless faces:** exactly as in round 4. Only the roof of the open one changed: lower, in two quiet tones.
-- **Big house:** rooms two thirds as wide and tall on a desktop (160x100 art pixels, were 240x150), a little smaller on a phone (70x152, were
-  84x182). Thin frames and posts, one course of field stones, a low mossy roof with two square windows, ivy, flecks in the materials.
-- **Around it:** sky, a tree, bushes, flowers, a fence and a letter box, so it reads as a cottage on a hill. A phone has no room for these.
+- The hanging house "was perfectly fine"; "just make the on-hover expanded roof smaller".
+- "go back to the same screen-filling size with the big house. my critique was that the roof had a lot of tiles and the chimney had a lot of
+  bricks for being a tiny, cosy house. its roof also didn't nearly have enough of an overhang to match the small version and had an extra window,
+  somehow. and somehow gained a tab for "APPLICATION" (remove that too). the size of the house on the screen was fine, and making it more zoomed
+  in helps with readability a lot, so fill the screen back up, but make it visually more similar to the smaller version and cosier in that sense"
+
+As drawn in round 7:
+
+- **Roof:** the little roof's own tiles, colours and proportions, about 16 times the size on a desktop: five rows, one window, a plain chimney
+  with three bricks showing. Wide eaves to the edge of the screen (a phone has little room beside the house, so its overhang is short).
+- **Walls:** a few wide boards in the little house's tan. Below ground, plain rock in its three tones. No layer-by-layer materials, stones,
+  ivy, moss or garden. The attic stays.
+- **No name tabs.** The rooms' own signs name them; only the last Endless room (the black hole) has none.
 - Scripts are built into the page: an old copy open in a tab had loaded newer files and broken.

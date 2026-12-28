@@ -20,7 +20,7 @@ class Stage {
     this.idea = idea;
     this.root = root; this.c = root.querySelector('canvas'); this.c.width = W; this.c.height = H; this.g = this.c.getContext('2d'); this.g.imageSmoothingEnabled = false;
     Object.assign(this, { t: 0, run: 'daily', z: 0, wantz: 0, card: 1, wantcard: 1, sway: 0, swayv: 0, pull: 0, drop: 0, v: 0, page: 0, flash: 0, on: false, dash: 0 });
-    this.A = PHONE ? { rw: 70, rh: 152, shaft: 12, gap: 7, vw: 195, vh: 422 } : { rw: 160, rh: 100, shaft: 26, gap: 8, vw: 640, vh: 400 }; this.S0 = this.A.rw * 2 / W; this.U = 2 / this.S0; this.shaft = this.A.shaft * this.U; this.gap = this.A.gap * this.U; // U: one art pixel of the house, in room pixels
+    this.A = PHONE ? { rw: 78, rh: 169, shaft: 12, gap: 10, vw: 195, vh: 422 } : { rw: 240, rh: 150, shaft: 36, gap: 14, vw: 640, vh: 400 }; this.S0 = this.A.rw * 2 / W; this.U = 2 / this.S0; this.shaft = this.A.shaft * this.U; this.gap = this.A.gap * this.U; // U: one art pixel of the house, in room pixels
     const p = (e) => { const b = this.c.getBoundingClientRect(); return { x: (e.clientX - b.x) * W / b.width, y: (e.clientY - b.y) * H / b.height }; };
     this.c.addEventListener('pointerdown', (e) => { this.down = this.last = p(e); this.moved = 0; this.held = this.over(this.down) === 'hang' && !this.E; this.touch = e.pointerType === 'touch'; if (this.E) { this.onE = this.over(this.down) === 'hang'; this.E.drag = this.onE && this.E.want; if (!this.onE) this.E.open(false); } this.v = 0; this.glide = undefined; try { this.c.setPointerCapture(e.pointerId); } catch (x) { if (x.name !== 'NotFoundError') throw x; } });
     this.c.addEventListener('pointermove', (e) => { const q = p(e); this.ptr = q; if (this.E && e.pointerType !== 'touch' && !this.last) this.E.open(this.over(q) === 'hang'); this.c.style.cursor = this.over(q) ? 'pointer' : this.wantz ? 'grab' : 'default'; if (!this.last) return; const dy = q.y - this.last.y; this.moved += Math.abs(q.x - this.last.x) + Math.abs(dy);
@@ -87,12 +87,9 @@ class Stage {
       g.imageSmoothingEnabled = s < 0.9; const id = this.ids[i], alive = i === this.at && this.loops[id] && this.z < 0.4; g.drawImage(this.stills[id], x, y, w, h);
       if (alive) { const L = this.loops[id], n = Math.round(L.height / SH), f = Math.floor(this.t * 5) % Math.max(1, 2 * n - 2), fr = f < n ? f : 2 * n - 2 - f; g.globalAlpha = clamp((0.4 - this.z) * 4); g.drawImage(L, 0, fr * SH, SW, SH, x, y, w, h); g.globalAlpha = 1; } g.imageSmoothingEnabled = false;
       this.dim ??= {}; const want = hot || lit || i === near ? 0 : 0.34; this.dim[i] = mix(this.dim[i] ?? want, want, 0.14); if (k > 0) { g.globalAlpha = this.dim[i] * k; g.fillStyle = '#0a0812'; g.fillRect(x, y, w, h); g.globalAlpha = 1; }
-      if (k > 0.6 && (hot || i === near)) this.plate(this.run === 'daily' ? NAMES3[id] : LAYERS.find((l) => l[0] === id)[1], X + W * s / 2, Y - u * 3, (k - 0.6) / 0.4, true);
       if (i === this.at && k > 0.5) this.cursor(X + W * s / 2, Y + H * s * 0.5); }
     this.hud();
   }
-  /** A room's name on its lintel. */
-  plate(name, x, y, a, on) { const g = this.g; g.font = '16px Silkscreen'; const max = this.A.rw * 2 + 8; let px = 16; while (g.measureText(name).width > max - 12 && px > 8) g.font = `${(px -= 8)}px Silkscreen`; const w = Math.round(g.measureText(name).width) + 14, X = Math.round(x - w / 2), Y = Math.round(y - 11); g.globalAlpha = a; g.fillStyle = '#08070b'; g.fillRect(X - 2, Y - 2, w + 4, 24); g.fillStyle = on ? '#d8a868' : '#6b4a32'; g.fillRect(X, Y, w, 20); g.fillStyle = on ? '#ffe2a0' : '#8f6a48'; g.fillRect(X, Y, w, 2); g.fillStyle = on ? '#8a5c34' : '#432c20'; g.fillRect(X, Y + 18, w, 2); this.text(name, Math.round(x), Y + 15, on ? '#241510' : '#e6d3b0', 'center', px); g.globalAlpha = 1; }
   /** Somebody is home: slow puffs, square ones. */
   smoke(x, y, p, n) { const g = this.g; for (let i = 0; i < n; i++) { const f = ((STILL ? 0.3 : this.t * 0.13) + i / n) % 1, r = p * (1 + Math.floor(f * 3)); g.globalAlpha = 0.55 * (1 - f); g.fillStyle = '#b9b2c6'; g.fillRect(Math.round((x + Math.sin(f * 5 + i) * p * 2.4 + f * p * 9) / p) * p, Math.round((y - f * p * 26) / p) * p, r, r); } g.globalAlpha = 1; }
   /** You are here: the game's cursor in its bracket. */
