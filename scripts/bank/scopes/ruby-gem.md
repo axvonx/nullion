@@ -22,6 +22,7 @@ A package published as a gem on RubyGems.org that has a notable download count, 
 - App-style gems published on RubyGems, such as metasploit-framework, but only if they are within the cap.
 - A gem by its gem name, or by the short project name people use when it maps to one gem (metasploit, rspec).
 - Sub-gems of a larger project (rspec-core, rspec-rails, aws-sdk-s3) when each is itself a published gem within the cap.
+- Known gems below the download cap, when people name them: discordrb, gosu. (owner, 2026-12-27)
 
 ## Out
 - RubyGems or the gem tool itself, and Ruby the language.
@@ -37,4 +38,4 @@ A package published as a gem on RubyGems.org that has a notable download count, 
 - npe: nokogiri, puma, sidekiq, rack, activerecord
 - leak: capybara, factory_bot, thor, pg, jekyll
 - race: fluentd, actionpack, webmock, cancancan, metasploit
-- heisenbug: hpricot, camping, shoes, strong_password, rdoc
+- heisenbug: hpricot, camping, rdoc

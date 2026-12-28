@@ -508,6 +508,13 @@
    "when": "2026-12-24"
   }
  ],
+ "Jenkins": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "Kbin": [
   {
    "source": "github:emilebosch/awesome-fediverse README.md",
@@ -929,6 +936,13 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "Proxmox": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "Qinglong": [

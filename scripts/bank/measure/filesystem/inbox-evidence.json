@@ -247,6 +247,13 @@
    "when": "2026-12-06"
   }
  ],
+ "HDFS": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "HFS0": [
   {
    "source": "url:https://switchbrew.org/wiki/NCA",

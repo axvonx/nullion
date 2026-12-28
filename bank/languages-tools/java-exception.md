@@ -1,6 +1,7 @@
 # Name a Java exception or error
 id: java-exception · domain: languages-tools · status: approved
 > Any Throwable subclass in the public Java SE / JDK API (NullPointerException, OutOfMemoryError, ConcurrentModificationException), by simple name, but not exceptions from third-party libraries, Spring or Android.
+lead: java lang, java io, java net, java util, java util concurrent, java sql, java nio file, java text, java time
 
 ## Off-by-one
 - ArrayIndexOutOfBoundsException | AIOOBE | array index out of bounds | index out of bounds array (auto)

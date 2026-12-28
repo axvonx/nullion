@@ -17,12 +17,11 @@ A public type from the .NET base class library (BCL), the System.* namespaces th
 - Well-known BCL structs, including ref structs (Span, DateTime, Guid, TimeSpan). Span is named in the Accepts line, so structs count.
 - Generic types by their bare name (List, Dictionary) or with type arguments (List<T>).
 - Attribute classes in the BCL (Attribute, ObsoleteAttribute).
+- Types from Microsoft's own app frameworks: DbContext (Entity Framework), Form (WinForms), Controller and WebApplication (ASP.NET Core). (owner, 2026-12-27)
 
 ## Out
+- Window (WPF) and other everyday words that happen to be a framework type.
 - Exception types (Exception, ArgumentException, NullReferenceException): the Accepts line excludes them. This is not widened here.
-- DbContext: Entity Framework Core is not part of the BCL (known scope-out, no partial credit).
-- Form: WinForms is an app framework (known scope-out, no partial credit).
-- ASP.NET Core, WPF and other app-framework types (Controller, Window, WebApplication).
 - Third-party libraries (Newtonsoft.Json's JsonConvert, Serilog's Log).
 - Interfaces (IEnumerable, IDisposable) and enums (DayOfWeek, FileMode): the Accepts line does not name them.
 - Namespaces, assemblies and languages (System, System.Linq, C#).

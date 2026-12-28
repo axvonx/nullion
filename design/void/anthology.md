@@ -17,6 +17,11 @@ First-iteration ideas (2026-12-26), all open to change. The settled spec is `doc
 - Influences: S.P.L.I.T., TIS-100, early-internet to 2000s interactive fiction (its storytelling and structure, not a text
   game), A Dark Room.
 - No first build yet: "I still want to iterate and refine/think on things".
+- Still sketching (2026-12-28): "not yet, I still want to stay in sketching/planning". Asked for: "bite/"byte" sized puzzle games
+  with small self-contained, maybe partially procedurally generated levels", since Shadows of Doubt is "far too sprawling and
+  complex for our 10-20 minute episodes".
+- The old games they remember were "mainly word based", downloaded and opened in a player app. The app with the castle icon is
+  [Fabularium](https://github.com/tccowper/fabularium) (icon compared by eye), so: text adventures you type into.
 
 **The Frozen Machine** (one chapter idea): noir investigations. You are a detective inside the machine; everything has stopped
 and only you remain. Backtraces and debugging, simulated and with hints, lead to a secret freezer and some kind of boss.
@@ -69,6 +74,60 @@ From its source and its [authors' commentary draft](https://s3.us-east-2.amazona
 - Each reveal overturns what you thought the world was; the last is about who you are.
 - An early version could stall when the fire died, so a character now tends it: a helper as the safety net.
 - Its cooldowns, grinding and random losses fill hours, and would not suit short episodes.
+
+## Bite-sized mysteries
+
+Researched 2026-12-28 by two agents who read pages and played nothing. Times are what the linked pages report.
+
+**Handmade**
+
+| Work | One unit | Worth taking |
+|---|---|---|
+| [Julia Evans' debugging mysteries](https://jvns.ca/blog/2021/04/16/notes-on-debugging-puzzles/) | about 5 min | A mystery inside a computer. Findings collect in a "What you know" list; an epilogue says how likely the bug is in real life |
+| [SQL Murder Mystery](https://github.com/NUKnightLab/sql-mysteries) | not published | You lost the crime report. Two witnesses' half-clues make one name; typing it brings "But wait, there's more..." About 150 words of story |
+| [The Command Line Murders](https://github.com/veltman/clmystery) | [20 min](https://sadservers.com/scenario/command-line-murders) | Three real clues in a pile of noise; hints follow the order of the solution |
+| [Golden Idol](https://www.gamedeveloper.com/design/case-of-the-golden-idol) | roughly 20-40 min (inferred) | One or two screens a case. The designers list what the player must realise, in order (a "thought path") |
+| [Cube Escape: The Lake](https://www.hardcoregaming101.net/cube-escape-the-lake/) | 10-15 min | A code from one episode opens another ending elsewhere. Also a warning: a critic found it thin and abrupt |
+| [MicroMacro](https://icv2.com/articles/reviews/view/47052/review-micromacro-crime-city-board-game) | 15-45 min | Sixteen cases share one big map |
+| [The Operator](https://mssv.net/2024/11/12/the-operator) | 3.5 h in all | You call your supervisor for hints; wrong answers cost nothing |
+
+**Generated**
+
+| Work | What is generated | Worth taking |
+|---|---|---|
+| [Murdle](https://www.hey.gg/blog/murdle) | Who had what, and true clues; checked for one solution | The last clue never repeats what another gave away |
+| [murder-mystery-game](https://github.com/KRISH123no/murder-mystery-game) | Truth first, then statements, then the fewest clues needed | A solver that reasons like a player |
+| [Shadows of Doubt](https://www.pcgamer.com/games/sim/shadows-of-doubt-review/) | City, people, murders | Evidence as the trace of something that really happened. It repeats itself, and some side jobs couldn't be solved |
+| [Noir Syndrome](https://theartsdesk.com/gaming/noir-syndrome) | The killer and where clues lie | The warning: clues scattered "with no real logic" |
+| [Space Dust](https://www.kmjn.org/publications/Puzzle_CIG12.pdf) | One puzzle, built backwards from its goal | A variable puzzle in a fixed story slot |
+
+Common thread: generated evidence can hold up; generated motives, prose and places are where critics saw the seams.
+
+### Claude's ideas from this, to argue with
+
+- **An episode's shape:** something is missing; two short trails, open in any order; they meet in one name you type; one twist
+  using the same skill; a side note gives the mechanism's real name.
+- **A first budget (guess, from two or three games):** 1-2 places, 4-6 clues, 3 puzzles and a final name, 400-800 words. Walking in
+  3D is not counted, so expect less.
+- **Handmade story, dealt evidence:** at most one puzzle per episode varies (who waits on whom, log times, a door code), from a
+  small set made and solved beforehand, picked by hand. The mechanism, scene, characters and reveal stay fixed.
+- **Teach once, then test:** the first case teaches the mechanism; an optional second one has a new culprit.
+- **One place, many cases:** a chapter's set piece is reused by its episodes, changed each time, instead of an island each.
+- **"What you know" is the catch-up note**, and the same list decides what opens next. A character gives the hints.
+
+### Case sketches for the Frozen Machine
+
+The Quiet One, Nobody Came for the Body and The Wrong Man have a source found by search; the other three are from memory. Check
+each in full before use.
+
+- **The Circle:** everyone is waiting for somebody. Follow who holds what until it loops. *Deadlock.*
+- **Nobody Came for the Body:** a process finished long ago but is still on the books. Name the one who never collected it.
+  *Zombie process* ([pidfd_open](https://man7.org/linux/man-pages/man2/pidfd_open.2.html)).
+- **Two Clocks:** the log says the reply came before the question. Order events by who heard from whom. *Clock skew; happened-before.*
+- **The Wrong Man:** the order to kill named a number, and the number had a new owner. *PID reuse* (same page).
+- **The Biggest Appetite:** the system killed the largest one in the room, but who had been eating the memory? *Out-of-memory killer.*
+- **The Quiet One:** the most important task waits on the least important, which never gets a turn. *Priority inversion, as on
+  [Mars Pathfinder](https://www.cs.cornell.edu/courses/cs614/1999sp/papers/pathfinder2.html) in 1997.*
 
 ## Open
 

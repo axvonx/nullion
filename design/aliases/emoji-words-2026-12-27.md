@@ -1,5 +1,7 @@
 # Everyday words for emoji: which emoji each one counts as (2026-12-27)
 
+**Settled 2026-12-27: all 186 words added, after the emoji were rescored on Unicode's usage ranking** (`docs/bank-scoring.md`). Of the 47 that would have paid 5 or 8 frames, 5 still pay 8: doctor, boat, truck, mailbox, scooter. Frames below are from before the rescoring.
+
 186 words players would type for "Name an emoji" that the game rejects today. Each would count as its most common emoji, at that emoji's own tier (your rule, 2026-12-27). Claude picked the emoji from general knowledge, not from usage data.
 
 **Order:** the words that would pay the most frames first, since a wrong one there costs most; then by subject.
@@ -8,7 +10,7 @@
 
 ## Needs you: easy words that would pay 5 or 8 frames
 
-- [ ] **1. 47 plain words on emoji the bank calls rare** · `emoji` · 5 to 8 frames each
+- [x] **1. 47 plain words on emoji the bank calls rare** · `emoji` · 5 to 8 frames each
   - needs you: recommend waiting: "flower" or "tree" paying as much as a Heisenbug is the tier being wrong, not the word. Rescore the emoji first, then add these
   - why: the bank rates cow, cake and book as Heisenbugs (8 frames) and dog as a Null pointer (2)
   - words: sick → 🤢; rich, money face → 🤑; lips → 👄; salute → 🫡; doctor → 🧑‍⚕; dancer, dancing, dancing lady → 💃; walking → 🚶; swimmer, swimming → 🏊; surfer, surfing → 🏄; flower → 🌸; tree → 🌳; leaf → 🍃; earth, globe, world → 🌍; planet → 🪐; bunny → 🐰; cherry → 🍒; tea → 🍵; cake → 🍰; weed → 🌿; orange → 🍊; tv, tele → 📺; gun, water gun → 🔫; knife → 🔪; book → 📖; boat → ⛵; piano → 🎹; bow → 🎀; tombstone, grave → 🪦; shirt → 👕; truck → 🚚; mailbox → 📫; scooter → 🛴; hourglass → ⌛; confetti → 🎊; flag → 🏁; canadian flag, canada → 🇨🇦

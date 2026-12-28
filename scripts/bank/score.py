@@ -82,6 +82,11 @@ NOT_PHRASES = HERE / "not-this-phrase.json"
 # Evidence this strong lifts an answer Jev puts below the head into Null pointer exception (clicks or stars alone;
 # Stack Exchange only with some clicks or stars too): what a typical Null pointer exception answer has. Never into
 # Off-by-one, which stays Jev's call.
+# A category with a measured count of real use (measure/<id>/usage.json; emoji: emoji-usage.py) is judged on that alone:
+# an emoji's name is an ordinary word, so its article, tags and packages are the thing's, not the emoji's ("mobile
+# phone": 221,841 questions). The number is Unicode's group, each half as used as the one before; the last group that
+# counts for a level. Group 11 on is below the median, so no evidence.
+USAGE = {"lift": 5, "strong": 8, "some": 10}
 LIFT = {"clicks": 30000, "se": 1000, "stars": 20000}
 # Recency: one tier and no more (owner, 2026-12-03: nothing that existed two years earlier rose two tiers on a
 # general audience without a news event), tail only. A measurement older than RECENCY_MAX_DAYS is refused: a rise
@@ -339,8 +344,39 @@ class Evidence:
                 "stars": stars, "repo": repo, "people": said if counts else 0, "phrase": phrase, "said": said}
 
 
+def usage_file(cid: str) -> pathlib.Path:
+    return REPO / "scripts" / "bank" / "measure" / cid / "usage.json"
+
+
+class Usage:
+    """Evidence for categories with a usage.json, which needs none of the corpora; any other goes to Evidence."""
+    def __init__(self, ids: list[str]) -> None:
+        self.groups = {cid: json.loads(usage_file(cid).read_text())["groups"] for cid in ids if usage_file(cid).exists()}
+        rest = [cid for cid in ids if cid not in self.groups]
+        self.other = Evidence(rest) if rest else None
+
+    def of(self, cid: str, prompt: str, a: dict) -> dict:
+        if cid in self.groups:
+            return {"clicks": 0, "group": usage_group(self.groups[cid], [a["name"], *a["aliases"]])}
+        assert self.other is not None, cid
+        return self.other.of(cid, prompt, a)
+
+
+def usage_group(groups: dict[str, int], names: list[str]) -> int | None:
+    """The best group any of an answer's glyphs is in. Unicode counts a person's variants as one, listed as the woman."""
+    found = [groups[g] for n in names for k in [re.sub("[\ufe0e\ufe0f]", "", n)]
+             for g in (k, k.replace("\U0001f9d1\u200d", "\U0001f469\u200d")) if g in groups]
+    if not found and any(re.fullmatch("[\U0001f1e6-\U0001f1ff]{2}", n) for n in names):
+        return max(groups.values())  # the list's last row only samples the least used flags: one not on it is there too
+    return min(found) if found else None
+
+
 def evidence_level(e: dict) -> str:
     """The level of an answer's evidence. Hacker News people raise it to some or strong, never to a lift."""
+    if "group" in e:
+        if e["group"] is None:  # newer than the count: nothing known either way, so the middle of the tail, not its end
+            return "some"
+        return next((lv for lv, last in USAGE.items() if e["group"] <= last), "none")
     level = level_without_mentions(e)
     if level in ("none", "some") and e["people"] >= MENTIONS["strong"]:
         return "strong"
@@ -409,7 +445,7 @@ def rises(cid: str, strict: bool, today: datetime.date | None = None) -> dict[st
     return {name: v["signals"] for name, v in d["rises"].items()}
 
 
-def score(cid: str, ev: Evidence | None, recency: bool = False) -> list[dict]:
+def score(cid: str, ev: Usage | None, recency: bool = False) -> list[dict]:
     b = pipeline.parse_bank(pipeline.bank_path(cid))
     answers = [{**a, "bank": HEADING_TIER[h]} for h, lst in b["tiers"].items() if h in HEADING_TIER for a in lst]
     if not answers:
@@ -463,6 +499,8 @@ def report(cid: str, prompt: str, rows: list[dict]) -> str:
     same = sum(r["tier"] == r["bank"] for r in rows)
     lines += ["", f"Same tier as today: {same}/{n} ({same / n:.0%}).", ""]
     fmt = lambda r: (f"{r['name']} {r['fam']:.1f}{'*' if r['routed'] else ''}"  # noqa: E731
+                     f" [usage group {r['ev']['group']}]" if "group" in r["ev"] else
+                     f"{r['name']} {r['fam']:.1f}{'*' if r['routed'] else ''}"
                      f" [{r['ev']['clicks']}c {r['ev']['se']}q {r['ev']['families']}f {r['ev']['stars']}s {r['ev']['people']}p]"
                      f"{'^' if r['level'] == 'lift' and r['fam'] < HEAD['npe'] else ''}")
     for t in TIERS:
@@ -510,7 +548,7 @@ def main() -> int:
     ids = categories() if a.all else a.ids
     if not ids:
         ap.error("give category ids or --all")
-    ev = None if a.calibrate else Evidence(ids)
+    ev = None if a.calibrate else Usage(ids)
     summary = ["# Scoring summary", "", f"Head: familiarity >= {HEAD}; tail by evidence: strong {STRONG}, some {SOME}.", "",
                "| category | answers | routed | off-by-one | npe | leak | race | heisenbug | same as today | moved (auto) | confirmed disagree |",
                "|---|---|---|---|---|---|---|---|---|---|---|"]

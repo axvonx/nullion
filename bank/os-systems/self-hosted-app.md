@@ -139,6 +139,8 @@ id: self-hosted-app · domain: os-systems · status: approved
 - vBulletin (auto)
 - cgit (auto)
 - Beszel (auto)
+- Proxmox | Proxmox VE (auto)
+- Jenkins (auto)
 
 ## Memory leak
 - Magento Open Source | Magento (auto)

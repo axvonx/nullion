@@ -1,6 +1,6 @@
 # Name a famous book about computer science or programming
 id: cs-book · domain: languages-tools · status: approved
-> A well-known published computer science or programming book (The C Programming Language, SICP, The Art of Computer Programming, Design Patterns, The Mythical Man-Month), by title or nickname like K&R, but not novels, papers or online-only tutorials.
+> A well-known published computer science or programming book (The C Programming Language, SICP, The Art of Computer Programming, Design Patterns, The Mythical Man-Month), or a famous true story of computing (The Soul of a New Machine), by title or nickname like K&R, but not novels, papers or online-only tutorials.
 
 ## Off-by-one
 - The Art of Computer Programming | TAOCP | Art of Computer Programming | Knuth's Art of Computer Programming (auto)
@@ -114,6 +114,9 @@ id: cs-book · domain: languages-tools · status: approved
 - Agile Software Development, Principles, Patterns, and Practices (auto)
 - Software Architecture in Practice (auto)
 - Building Microservices (auto)
+- The Soul of a New Machine (auto)
+- Hackers: Heroes of the Computer Revolution | Hackers (auto)
+- The Cuckoo's Egg | Cuckoo's Egg (auto)
 
 ## Memory leak
 - Practical Common Lisp | PCL (auto)

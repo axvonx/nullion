@@ -48,7 +48,8 @@ describe('the emoji category keeps what its scope promises', () => {
   });
 
   it('a shortcode claims nothing for its bare word (:bow: is a person bowing, "bow" is not)', () => {
-    expect([is(':bow:'), is('bow'), is(':moon:'), is('moon')]).toEqual(['person bowing', null, 'waxing gibbous moon', null]);
+    // The plain word is the common emoji, whatever the shortcode of that name points at.
+    expect([is(':bow:'), is('bow'), is(':moon:'), is('moon')]).toEqual(['person bowing', 'ribbon', 'waxing gibbous moon', 'crescent moon']);
     expect(is(':not_an_emoji:')).toBeNull();
   });
 });

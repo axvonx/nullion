@@ -292,5 +292,80 @@
  },
  "Retention": {
   "score": 0.0
+ },
+ "ArrayIndexOutOfBoundsException": {
+  "score": 5.0
+ },
+ "IndexOutOfBoundsException": {
+  "score": 3.0
+ },
+ "ArithmeticException": {
+  "score": 3.0
+ },
+ "IllegalArgumentException": {
+  "score": 4.0
+ },
+ "RuntimeException": {
+  "score": 4.0
+ },
+ "NullPointerException": {
+  "score": 6.0
+ },
+ "OutOfMemoryError": {
+  "score": 3.0
+ },
+ "StackOverflowError": {
+  "score": 3.0
+ },
+ "FileNotFoundException": {
+  "score": 4.0
+ },
+ "ClassCastException": {
+  "score": 3.0
+ },
+ "ClassNotFoundException": {
+  "score": 3.0
+ },
+ "Error": {
+  "score": 3.0
+ },
+ "IllegalStateException": {
+  "score": 3.0
+ },
+ "NumberFormatException": {
+  "score": 4.0
+ },
+ "NoSuchElementException": {
+  "score": 2.0
+ },
+ "StringIndexOutOfBoundsException": {
+  "score": 2.0
+ },
+ "IllegalAccessException": {
+  "score": 1.0
+ },
+ "NoSuchMethodException": {
+  "score": 1.0
+ },
+ "InterruptedException": {
+  "score": 4.0
+ },
+ "NoSuchMethodError": {
+  "score": 1.0
+ },
+ "ConcurrentModificationException": {
+  "score": 3.0
+ },
+ "TimeoutException": {
+  "score": 2.0
+ },
+ "NoClassDefFoundError": {
+  "score": 1.0
+ },
+ "ParseException": {
+  "score": 2.0
+ },
+ "BufferOverflowException": {
+  "score": 1.0
  }
 }

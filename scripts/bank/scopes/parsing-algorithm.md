@@ -29,7 +29,7 @@ A named method for turning a token stream or string into a parse tree or AST, as
 - off-by-one: recursive descent, LL(1), LR(1), CYK
 - npe: LALR(1), shunting-yard, Pratt parsing, PEG, Earley
 - leak: operator-precedence parsing, packrat parsing, SLR(1), left-corner parsing
-- race: GLR (Tomita's), chart parsing, Marpa, Kasami's algorithm
+- race: GLR, chart parsing, Marpa, Kasami's algorithm
 - heisenbug: Valiant's algorithm, LR-regular parsing
 
 ## Rulings

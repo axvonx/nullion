@@ -11,6 +11,11 @@ player-facing release notes, when they exist, live in `writing/`.
 - Field Manual: it is a 3D card catalog now. Every creature has a drawer in each layer it lives in, which you pull out and which unfolds into its page; a dial files the wall by layer, name, rarity or date, a switch turns it round, a latch leaves what is found or new, and a drum runs through it. Without WebGL the flat cabinet stays. (minor)
 - Field Manual: on a phone the card catalog has three plain buttons, Go to, Sort and Show, in place of the dial, latch, switch and drum. (patch)
 - Field Manual: it is called the Card Catalog now, and its button is a catalog drawer instead of a book. (patch)
+
+## 0.45.0-alpha — 2026-12-28
+
+- Answers: a kernel option typed with CONFIG_ in front, or a Java class with its package (java.lang.String), counts as that answer. (minor)
+- Answers: a guess under 7 letters is no longer corrected into a Race condition or deeper; the game says "Check your spelling" instead, so random short typing can't land on a rare answer. (minor)
 - World: on a dive the camera takes about 0.7 s to go down each room it comes into, softly, instead of 0.2 to 0.35 s, which looked like a jump. A dive through four rooms takes about 1.5 s longer; where there are only still pictures nothing changes. (patch)
 - World: in Endless, critters that come in threes (Band gap, Microarchitecture, Microcode) are pointed at one by one: the empty space between them no longer counts, and the marks go round the one you point at. (patch)
 

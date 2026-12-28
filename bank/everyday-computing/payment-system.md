@@ -22,7 +22,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - Braintree | braintree blue | braintree orange | Braintree (company) | Braintree Payments (auto)
 - Paytm | Pay Through Mobile (auto)
 - Wise | Wise (company) | TransferWise (auto)
-- ACH | Automated clearing house | ACH Network (auto)
+- ACH | Automated clearing house | ACH Network | NACHA (auto)
 - Google Pay | Google Wallet | Google Pay Send | Tez | Google Pay (payment method) | Google Pay (mobile app) | GPay | Android Pay (auto)
 - MoneyGram | MoneyGram International (auto)
 - Shop Pay | Shop | Shopify Pay (auto)

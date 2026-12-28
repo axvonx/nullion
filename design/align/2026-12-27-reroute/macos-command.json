@@ -1,0 +1,18 @@
+{
+ "id": "macos-command",
+ "prompt": "Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux)",
+ "subtitle": null,
+ "rows": [
+  {
+   "guess": "dtrace",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "It ships with macOS and isn't standard on Linux, so it passes the prompt's parenthetical, but the scope excludes it for its Solaris origin and use on other systems.",
+   "cost": 0,
+   "sibling": "unix-command",
+   "shared": 71
+  }
+ ]
+}

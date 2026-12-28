@@ -45,3 +45,7 @@ what you would do next; anything you could not do. Say how you know each claim (
 - Readability at a glance is judged at the size seen and smaller: shrink the forms pass and the in-game pass to 300 px
   and 75 px wide; if the place can't be named there, the composition is wrong, not the texture (the one-bit die,
   2026-12-20; [one-bit research](../research/one-bit-pixel-art.md)).
+- A room must read (owner, 2026-12-21: "a subagent reading its meaning can broadly tell what's going on from game
+  screenshots"): before a set piece reaches the owner, a fresh agent gets only the in-game screenshot plus the
+  layer's name and one-line meaning and says what place it sees and what is happening; if it can't tell, the scene
+  is not done.

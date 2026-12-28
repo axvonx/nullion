@@ -42,7 +42,8 @@ export type SubmitResult =
   /** Confirm mode: the guess is a typo of `entry`. Nothing is locked; the player re-submits the corrected name. */
   | { kind: 'suggestion'; entry: CategoryEntry; guess: string; corrected: boolean }
   | { kind: 'duplicate'; entry: CategoryEntry }
-  | { kind: 'rejected'; guess: string }
+  /** `spelling`: one slip away from a rare answer, but too short to correct (core/match.ts SHORT_GUESS). */
+  | { kind: 'rejected'; guess: string; spelling?: true }
   | { kind: 'ignored' };
 
 /** A played answer as saved: its name and the tier it scored, so a bank edit never changes a score on reload. */
@@ -351,7 +352,7 @@ export class Game {
     const res = this.set.check(r.question.id, trimmed);
     if (res.kind === 'rejected') {
       r.rejected.push(trimmed);
-      return { kind: 'rejected', guess: trimmed };
+      return { kind: 'rejected', guess: trimmed, ...(res.spelling ? { spelling: true as const } : {}) };
     }
     if (hasAnswer(r, res.entry)) return { kind: 'duplicate', entry: res.entry };
     // Anything but the canonical name as written (case-insensitive; aliases, other spellings, leading spaces, or typos)

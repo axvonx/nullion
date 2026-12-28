@@ -33,4 +33,4 @@ A named algorithm or family that generates coherent pseudo-random noise from a s
 - npe: OpenSimplex2, Gabor noise, wavelet noise, curl noise, domain warping
 - leak: ridged multifractal, turbulence, Gradient noise, flow noise, Gaussian random field
 - race: Voronoi noise, Perlin-Worley noise, Ashima simplex noise, Lévy noise, Fourier-synthesis noise
-- heisenbug: Jenkins hash noise, Perlin permutation-table noise, spectral noise synthesis, Inigo Quilez gradient noise, blue-noise-seeded value noise
+- heisenbug: Jenkins hash noise, Perlin permutation-table noise, spectral noise synthesis, Inigo Quilez gradient noise

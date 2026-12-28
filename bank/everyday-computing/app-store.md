@@ -1,6 +1,6 @@
 # Name an app store or game store
 id: app-store · domain: everyday-computing · status: approved
-> A named digital storefront for apps or games (App Store, Google Play, Steam, GOG, itch.io, F-Droid, Cydia, Ovi Store), current or closed, but not language package managers or Linux distribution repositories.
+> A named digital storefront for apps or games (App Store, Google Play, Steam, GOG, itch.io, F-Droid, Cydia, Ovi Store), browser extension stores included, current or closed, but not language package managers or Linux distribution repositories.
 
 ## Off-by-one
 - Steam | Steam Store | Steam (service) | Valve Steam | Steam Deck store | Steam Deck Steam store (auto)
@@ -31,6 +31,8 @@ id: app-store · domain: everyday-computing · status: approved
 - Humble Store | Humble Bundle Store | Humble Bundle | Humble Games Store (auto)
 - Ubuntu Software Center | Ubuntu Software | Ubuntu Software Centre (auto)
 - Xbox Live Arcade | XBLA (auto)
+- Chrome Web Store | Chrome Store (auto)
+- VS Code Marketplace | Visual Studio Marketplace (auto)
 
 ## Memory leak
 - Windows Phone Store | Windows Phone Marketplace (auto)

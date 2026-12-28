@@ -1,0 +1,18 @@
+{
+ "id": "calculator",
+ "prompt": "Name a calculator model (a physical one, not an app)",
+ "subtitle": null,
+ "rows": [
+  {
+   "guess": "abacus",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "Commonly seen as an early calculator, but explicitly excluded.",
+   "cost": 0,
+   "sibling": "analog-computer",
+   "shared": 54
+  }
+ ]
+}

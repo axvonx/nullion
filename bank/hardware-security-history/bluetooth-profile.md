@@ -17,7 +17,7 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 - SPP | Serial Port | Serial Port Profile | SPP Profile (auto)
 - GAP | Generic Access Profile | Generic Access (auto)
 - DUN | Dial-up Networking | Dial-up Networking Profile (auto)
-- Generic Attribute Profile (auto)
+- Generic Attribute Profile | GATT (auto)
 
 ## Memory leak
 - FAX | Fax Profile (auto)

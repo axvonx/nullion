@@ -50,13 +50,14 @@ A language built for one problem domain rather than general-purpose programming:
 - IDQL (align 2026-12-14: Identity query language, a query DSL.)
 - Instruction List (align 2026-12-14: Named IEC 61131-3 PLC language; Structured Text and FBD already listed.)
 - Grap (align 2026-12-14: Graph-drawing language like pic, Gnuplot.)
+- YAML: a markup and configuration language, as the ✓ "markup and query" chip promises. (owner, 2026-12-28)
 
 ## Out
 - General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing). Not a fit: languages built to write arbitrary programs in any domain, or generic category phrases rather than a specific language. A language limited to one narrow domain (queries, config, PLC logic, schemas) does fit, e.g. ladder logic, SPARQL-Generate, GNU Awk.
 - Libraries, frameworks and APIs that are merely written in a host language (pandas, Django ORM, SQLAlchemy, the Boost.Spirit library itself).
 - Individual programs, scripts or files: a particular Makefile, a Dockerfile, a playbook.yml, a .tf file, a single regex pattern.
 - Dialects, versions and instances of one notation: PL/SQL, T-SQL, SQL:2016, HTML5, Verilog-2001 each count as the parent name only. (Judges should treat dialect names as aliases of the parent.)
-- File formats and serialization schemas that carry data rather than instructions: JSON, YAML, TOML, XML, CSV, protobuf IDL.
+- File formats and serialization schemas that carry data rather than instructions: JSON, TOML, XML, CSV, protobuf IDL.
 - Config keys, directives and command-line flags within a notation.
 
 ## Examples

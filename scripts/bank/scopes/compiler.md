@@ -37,6 +37,6 @@ A named program that translates source code written in a programming language in
 ## Examples
 - off-by-one: gcc, javac, clang, rustc, tsc
 - npe: valac, Cython, Haxe, Nuitka, emcc
-- leak: Bigloo, Gambit, kotlinc, Roslyn's csc, ocamlopt
+- leak: Bigloo, Gambit, kotlinc, ocamlopt
 - race: lcc, pcc, Plan 9's 8c, Zortech C++
-- heisenbug: tcc, Turbo Pascal, Erlang's erlc, Go's gc
+- heisenbug: tcc, Turbo Pascal

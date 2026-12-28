@@ -10,7 +10,7 @@ id: floating-point-format · domain: hardware-security-history · status: approv
   note: IEEE 754 doesn't cover ice cream.
 
 ## Null pointer exception
-- binary32 | Single-precision floating-point format | single | single precision | IEEE 754 single | IEEE single | fp32 | IEEE 754 binary32 | float32 | f32 | 32-bit floating point number | 32-bit float | Single precision float | 32-bit floating-point format | 32-bit binary floating-point format | Single data type | Single float | IEEE 754 binary32 (single precision) | 32-bit floating point (auto)
+- binary32 | Single-precision floating-point format | single | single precision | IEEE 754 single | IEEE single | fp32 | IEEE 754 binary32 | float32 | f32 | 32-bit floating point number | 32-bit float | Single precision float | 32-bit floating-point format | 32-bit binary floating-point format | Single data type | Single float | IEEE 754 binary32 (single precision) | 32-bit floating point | float (auto)
 - binary16 | Half-precision floating-point format | half | half precision | IEEE half | IEEE 754 half | fp16 | IEEE 754 binary16 | float16 | IEEE 754-2008 binary16 | IEEE 754-2008 half precision | Half-float | 16-bit floating-point format | 16-bit binary floating-point format (auto)
 - MXFP4 (auto)
 - NVFP4 | NVIDIA FP4 (auto)

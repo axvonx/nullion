@@ -1,0 +1,18 @@
+{
+ "id": "architectural-pattern",
+ "prompt": "Name an architectural pattern",
+ "subtitle": "System-level styles, not class-level patterns like Singleton",
+ "rows": [
+  {
+   "guess": "singleton",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "A sensible reading (GoF patterns) includes it, but the scope excludes class-level design patterns.",
+   "cost": 0,
+   "sibling": "design-pattern",
+   "shared": 71
+  }
+ ]
+}

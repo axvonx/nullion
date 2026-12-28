@@ -29,7 +29,7 @@ A distributed hash table (DHT) is a decentralized key-value lookup structure in 
 
 ## Examples
 - off-by-one: Chord, Kademlia, Pastry, CAN, Dynamo
-- npe: Tapestry, Viceroy, Skip Graphs, Cassandra's token ring, rendezvous hashing
+- npe: Tapestry, Viceroy, Skip Graphs, Cassandra token ring, rendezvous hashing
 - leak: Mainline DHT, IPFS Kademlia DHT, OpenDHT, Riak, Maglev hashing
 - race: Koorde, SkipNet, Coral, Voldemort, jump consistent hashing
-- heisenbug: Freenet's key routing, Hyperswarm, Vivaldi-coordinate overlays, Pastry's locality variant, Ethereum discv5
+- heisenbug: Freenet key routing, Hyperswarm, Vivaldi-coordinate overlays, Pastry's locality variant, Ethereum discv5

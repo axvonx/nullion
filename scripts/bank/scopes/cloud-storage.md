@@ -14,10 +14,9 @@ A product or software whose job is to keep a user's files in the cloud or in syn
 - Self-hosted software with a product name, even when it has no hosted service (Syncthing, Seafile).
 - Google Photos and Samsung Cloud: they store the user's files in an account and sync them across devices.
 - A service by its product name (Google Drive, not "Google").
+- Object storage for developers (Amazon S3, Google Cloud Storage, Azure Blob Storage) and cloud backup (Backblaze, Carbonite, iDrive, CrashPlan). (owner, 2026-12-27)
 
 ## Out
-- Object storage for developers (S3, AWS S3, Google Cloud Storage, Azure Blob, Backblaze B2): infrastructure accessed by API, not a file sync service.
-- Backblaze (the guess players type): sold as backup and object storage, and the Accepts line does not name backup services. Carbonite, iDrive and CrashPlan are Out for the same reason. Widening to backup is the owner's call.
 - Steam Cloud: it syncs game saves for one store, not user files.
 - One-click file lockers (Megaupload, RapidShare). The Accepts line excludes them by name. MediaFire counts only if judged as account storage with sync clients, not as a sharing host.
 - Peer-to-peer file-sharing networks (BitTorrent, eDonkey).

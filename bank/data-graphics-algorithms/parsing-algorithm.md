@@ -12,7 +12,7 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Null pointer exception
 - LR parser | LR parsing (auto)
-- PEG parsing | PEG parser | Parsing expression grammar (auto)
+- PEG parsing | PEG parser | Parsing expression grammar | PEG (auto)
 - CYK algorithm | cyk | Cocke-Younger-Kasami | CYK parser | CKY | CKY parser | CYK parsing | CKY parsing | Cocke-Kasami-Younger algorithm | Cocke-Kasami-Younger | Viterbi parsing (auto)
 - simple LR parser | SLR(1) | SLR parser | Simple LR | SLR | SLR parsing | SLR(1) parsing | SLR(k) | Simple LR (SLR) | LR Simple (auto)
 - LALR parser | LALR(1) | LALR(1) parser | LALR parsing | LALR | LookAhead LR | LALR(1) parsing | look-ahead, left-to-right, rightmost derivation parser | Lookahead LR parser | DeRemer–Pennello algorithm | LALR (look-ahead LR) | Look-ahead (auto)
@@ -102,6 +102,3 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - parsing with derivatives | Derivative parsing | Brzozowski derivative parsing
   note: Matt Might and David Darais extended Brzozowski's 1964 regular-expression derivatives to context-free grammars and first posted the work in 2010 under the provocative title "Yacc is dead"; it became the 2011 ICFP functional pearl "Parsing with Derivatives".
-
-## Inbox
-- PEG (parsing expression grammar) | PEG (suggested: leak)

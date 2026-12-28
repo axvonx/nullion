@@ -1,6 +1,6 @@
 # Name a filesystem
 id: filesystem · domain: os-systems · status: approved
-> Any named on-disk or in-memory file system implementation, local or flash-based, used or historic, as listed in Linux or BSD kernel sources or Wikipedia's comparison list.
+> Any named on-disk or in-memory file system implementation, local, flash-based, network or distributed, used or historic, as listed in Linux or BSD kernel sources or Wikipedia's comparison list.
 
 ## Off-by-one
 - NTFS | New Technology File System | NTFS-3G | NT File System (auto)
@@ -32,6 +32,7 @@ id: filesystem · domain: os-systems · status: approved
 - ext | first extended file system (auto)
 - DFS (auto)
 - Extended file system (auto)
+- HDFS | Hadoop Distributed File System | Hadoop file system (auto)
 
 ## Memory leak
 - SquashFS (auto)

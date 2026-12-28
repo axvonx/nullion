@@ -14,12 +14,13 @@ A Throwable subclass (checked exception, unchecked exception or error) declared 
 - Any public Throwable subclass in the Java SE API or JDK modules, by simple name.
 - Deprecated or rarely seen JDK classes (ThreadDeath, the Java SE "Exception" and "Error" classes themselves).
 - Throwable, Exception, Error and RuntimeException themselves, as the base classes of the hierarchy.
+- A fully qualified name (java.lang.NullPointerException) is that exception. (owner, 2026-12-27)
 
 ## Out
 - Exceptions from third-party libraries (Guava, Apache Commons, Hibernate), Spring or Android.
 - Custom, application-defined exceptions (MyAppException, UserNotFoundException).
 - Non-Throwable types and methods around exceptions (StackTraceElement, printStackTrace, try-with-resources, Thread.UncaughtExceptionHandler).
-- Fully qualified names, error messages and HTTP or OS error codes (java.lang.NullPointerException as a string of text, "Connection refused", ENOENT).
+- Error messages and HTTP or OS error codes ("Connection refused", ENOENT).
 - Non-public or internal JDK classes (sun.* or jdk.internal.* exceptions).
 - Exceptions from other languages, such as C#'s NullReferenceException or Python's KeyError.
 - Static analysis tools, linters and logging frameworks that report or handle exceptions.

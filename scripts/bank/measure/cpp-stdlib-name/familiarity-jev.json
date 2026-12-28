@@ -1510,5 +1510,13 @@
  "inplace_vector": {
   "score": 0.76,
   "confidence": 0.64
+ },
+ "std::launder": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "hardware_destructive_interference_size": {
+  "score": 0.39,
+  "confidence": 0.82
  }
 }

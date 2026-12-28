@@ -33,4 +33,4 @@ A tool or named technique that measures where a program spends time, memory, or 
 - npe: massif, heaptrack, DTrace, Instruments, Tracy
 - leak: memcheck, jemalloc, Java Flight Recorder, SystemTap, KCachegrind
 - race: ftrace, Score-P, Intel VTune, Sysprof, bpftrace
-- heisenbug: likwid, Intel PCM, Electric Fence, AIX's tprof, DHAT
+- heisenbug: likwid, Intel PCM, Electric Fence, DHAT

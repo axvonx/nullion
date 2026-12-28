@@ -89,6 +89,13 @@
    "when": "2026-12-24"
   }
  ],
+ "Chrome Web Store": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "Connect IQ Store": [
   {
    "source": "model memory",
@@ -689,6 +696,13 @@
    "under": "named by claude-opus-5-5-r1; also called VIDAA App Store",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "VS Code Marketplace": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "Viveport": [

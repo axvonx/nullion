@@ -3,7 +3,7 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 > a named elliptic curve used in cryptography, defined in a standard or paper.
 
 ## Off-by-one
-- Curve25519 | x25519 | 0x00,0x1C-1D | 25519 | Cv25519 | Wei25519 (auto)
+- Curve25519 | x25519 | 0x00,0x1C-1D | 25519 | Cv25519 | Wei25519 | ed25519 (auto)
 - P-256 | secp256r1 | prime256v1 | NIST P256 (auto)
 
 ## Works on my machine

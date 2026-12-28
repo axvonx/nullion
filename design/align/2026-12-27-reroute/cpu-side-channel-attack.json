@@ -1,0 +1,18 @@
+{
+ "id": "cpu-side-channel-attack",
+ "prompt": "Name a CPU side-channel attack",
+ "subtitle": "A specific named attack, not a general technique or a fix",
+ "rows": [
+  {
+   "guess": "cache attack",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "A sensible reading accepts it, since cache attacks are a core side-channel family. But it is a generic category, not a named attack, and the scope excludes generic phrases. The bank accepts 'timing attack' and 'power analysis', so the player will feel cheated.",
+   "cost": 0,
+   "sibling": "cryptographic-attack",
+   "shared": 22
+  }
+ ]
+}

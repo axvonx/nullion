@@ -1,6 +1,6 @@
 # Scope: Name a microprocessor
 id: microprocessor · by: claude (draft: the owner may veto any line)
-subtitle: A specific CPU chip, not a brand (Pentium, Athlon), architecture, or microcontroller
+subtitle: A chip or design, not a brand like Ryzen or Core i7
 
 A single-chip central processing unit, from the 1970s to today, named as the chip, its family, or the named design behind it, as experts name processors in docs, datasheets and papers. Covers historical 8-bit chips, 16-, 32- and 64-bit designs, single-chip versions of older machines, commercial and open-source cores, and research designs. Bare instruction-set names, microcontrollers, DSPs, GPUs and part numbers are not processors in their own right.
 
@@ -83,6 +83,7 @@ A single-chip central processing unit, from the 1970s to today, named as the chi
 - BlackParrot (align 2026-12-14: Open-source core named in its own docs and papers)
 - Intel Timna (align 2026-12-14: Named Intel processor design, like Pineview)
 - Rabbit 2000 (align 2026-12-14: Named chip sold as a microprocessor, Z80-derived)
+- Snapdragon 8 Gen 3: a phone chip with full application-class cores, like Exynos 2100 and Dimensity 9000; "Snapdragon" alone is a brand and stays out. (owner, 2026-12-28)
 
 ## Out
 - Bare instruction-set names: x86, ARM, MIPS, RISC-V, SPARC, PowerPC. They name an architecture, not a chip.

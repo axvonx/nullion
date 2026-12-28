@@ -5,6 +5,8 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 ## Off-by-one
 - Paxos | Paxos algorithm | The Part-Time Parliament | Basic Paxos | Paxos distributed consensus algorithm (auto)
 - Raft | Raft consensus | Raft algorithm | KRaft (auto)
+- proof of work | PoW (auto)
+- proof of stake | PoS (auto)
 
 ## Works on my machine
 

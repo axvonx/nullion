@@ -11,7 +11,7 @@ import { TIERS, TIER_IDS, isTierId, type TierId } from '../core/tiers';
  *   > Accepts: any locking or mutual-exclusion primitive or protocol.     (optional, one or more lines)
  *   strip: method, solver              (optional) nouns a player may leave off this category's answers, on top of
  *                                      the prompt's own noun and the matcher's generic list (src/core/match.ts)
- *   lead: windows nt, windows          (optional, after strip:) words a player may leave off the front of this
+ *   lead: windows nt, windows          (optional, after strip:) words a player may leave off, or add to, the front of this
  *                                      category's answers ("Vista", "3.5"); see CategoryIndex in src/core/match.ts
  *
  *   ## Off-by-one                      one section per tier, in the canonical order, each at most once

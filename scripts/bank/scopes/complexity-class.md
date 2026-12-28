@@ -32,7 +32,7 @@ A named class of decision problems defined by a resource bound (time, space, ran
 - npe: NL, IP, AM, QMA, P/poly
 - leak: NC, MA, ZPP, AC0, PP
 - race: BQP, PromiseBQP, MIP*, QIP, A_0PP
-- heisenbug: BQP/qpoly, CLIQUE-CLASS, UP, RP^NP, PH
+- heisenbug: BQP/qpoly, UP, RP^NP, PH
 
 ## Rulings
 - 2026-12-09 · Function Polynomial time is in · by: align (two Sonnet calls agreed) · owner may veto

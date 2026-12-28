@@ -43,7 +43,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - GitHub outage (2018) (auto)
 - Salesforce outage (2016) (auto)
 - Steam outage (auto)
-- Southwest meltdown 2022 | Southwest outage 2022 (auto)
+- Southwest meltdown 2022 | Southwest outage 2022 | Southwest meltdown (auto)
 - Amazon Prime Day outage 2018 (auto)
 - TSB outage 2018 | TSB IT meltdown (auto)
 - Akamai outage 2021 | Akamai 2021 outage (auto)

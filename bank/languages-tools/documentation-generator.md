@@ -31,6 +31,7 @@ id: documentation-generator · domain: languages-tools · status: approved
 - apiDoc (auto)
 - perldoc (auto)
 - documentation.js (auto)
+- GitBook (auto)
 
 ## Memory leak
 - Sandcastle | Sandcastle software | Sandcastle Help File Builder | SHFB (auto)
