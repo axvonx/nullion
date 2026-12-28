@@ -109,9 +109,9 @@ export class RevealLine {
       const first = lay.rarer[0]!.y;
       const last = lay.rarer.at(-1)!.y;
       const rows = lay.rarer.map((r, k) => this.row(r, framesOf(r.tier), DROP_MS + 80 + k * 45, true, true));
-      this.bed(first - 18, last + 12, rows);
+      this.bed(first - 18, last + 12, rows, true);
       const dash = document.createElement('i');
-      dash.className = 'rh-dash';
+      dash.className = 'rh-dash is-rarer';
       dash.style.top = `${first - 16}px`;
       dash.style.height = `${last - first + 16}px`;
       this.el.append(dash);
@@ -139,7 +139,7 @@ export class RevealLine {
     enforce(ctx, 'reveal line: no 2D context for the rope');
     const ink = rgb(TIER_INK[tier]);
     // However long the rope is, only its last stretch swings: the rest is held straight by its own weight.
-    const loose = Math.min(rows, Math.max(LINE_TAIL, Math.min(loosePx, LINE_TAIL * 2.5)) / PX);
+    const loose = Math.min(rows, Math.min(loosePx, LINE_TAIL * 2.5) / PX);
     if (still) {
       drawRope(ctx, ink, rows, loose, 0, 0);
       return;
@@ -194,10 +194,10 @@ export class RevealLine {
   }
 
   /** The dark behind some rows, as wide as the widest, so they read over any room. */
-  private bed(top: number, bottom: number, rows: readonly HTMLElement[]) {
+  private bed(top: number, bottom: number, rows: readonly HTMLElement[], rarer = false) {
     const widest = (sel: string) => Math.max(...rows.map((r) => r.querySelector<HTMLElement>(sel)?.offsetWidth ?? 0));
     const bed = document.createElement('i');
-    bed.className = 'rh-bed';
+    bed.className = rarer ? 'rh-bed is-rarer' : 'rh-bed';
     bed.style.top = `${top}px`;
     bed.style.height = `${bottom - top}px`;
     bed.style.setProperty('--l', `${widest('.rh-name') + 22}px`);

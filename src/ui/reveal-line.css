@@ -29,6 +29,8 @@
 .is-rarer .tier-icon { filter: grayscale(1) brightness(0.8); }
 .is-rarer .rh-frames { color: #6d667c; }
 .is-rarer .rh-bead { left: -4px; width: 8px; background: #0c0a11; box-shadow: inset 0 0 0 2px #5b536c; }
+/* The tutorial's message lies there, and its next step lists every tier. */
+#app.in-tutorial .rv-hang .is-rarer { display: none; }
 @keyframes rh-in { from { opacity: 0; } }
 @keyframes rh-bead { from { filter: brightness(2.4); } }
 .is-still :is(.rh-row, .rh-bead, .rh-dash) { animation: none; }

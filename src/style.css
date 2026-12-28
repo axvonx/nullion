@@ -1176,12 +1176,13 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
   .console { max-height: calc(var(--vvh, calc(100dvh / var(--ui, 1))) * 0.5); }
   /* Phones: keys, scores and stack share the top row. */
   .bar { top: 8px; left: 4px; right: 4px; }
-  .bar .chip { padding: 0 4px; }
-  .bar-left { --kw: 32px; --kh: 32px; }
+  .bar .chip { padding: 0 2px; }
+  .bar-left { --kw: 30px; --kh: 32px; }
   .hud-book-svg { width: 26px; height: 26px; }
   .slots, .hearts { min-height: 32px; }
-  .slots { font-size: 15px; gap: 1px; }
-  .hearts { gap: 3px; }
+  .slots { font-size: 15px; gap: 0; }
+  .slot.pending { min-width: 12px; }
+  .hearts { gap: 3px; padding: 0 4px; }
   .slot.heart .ram-svg { width: 21px; height: 14px; }
 }
 /* Endless on a phone: the hearts stay on that row and the history goes under them, clear of the stack on the right. */
@@ -1191,10 +1192,12 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
   .bar-mid:has(.hearts:not([hidden])) .slots { position: absolute; left: 0; top: 46px; }
   .history-pager { gap: 1px; }
 }
-/* The narrowest: the keys and the scores fill the top row by themselves, and the stack starts under them. */
+/* Between the keys and the stack there is just room for seven icons, a little left of the middle. */
+@media (min-width: 386px) and (max-width: 402px) {
+  .bar-mid { left: calc(50% - 5px); }
+}
 @media (max-width: 385px) {
   .bar-left { --kw: 28px; }
-  .layer-stack { --ls-top: 48px; }
 }
 @media (max-width: 355px) {
   .bar-mid:not(:has(.hearts:not([hidden]))) { position: static; transform: none; margin-left: 4px; }
@@ -2377,6 +2380,21 @@ html.kb-open .still .console.low { animation: none; }
 }
 @media (max-width: 760px) and (min-width: 386px) {
   .layer-stack { --ls-top: 8px; }
+}
+/* The narrowest: the keys and the scores fill the top row by themselves, and the stack starts under them. */
+@media (max-width: 385px) {
+  .layer-stack { --ls-top: 48px; }
+}
+@media (max-width: 340px) {
+  #app.unwinding .ls-block.is-current .ls-pic { height: 0; margin-top: 0; }
+}
+/* On a phone the stack shares its height with the reveal's name and answer, and Endless's is long: only the newest
+   four keep their names then, a dozen more are stripes, and what is above those is left out. */
+@media (max-width: 760px) {
+  :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5) { height: 3px; margin-top: 0; overflow: hidden; opacity: 0.65; }
+  :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5) :is(.ls-inner, .ls-pic) { display: none; }
+  :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5)::after { display: none; }
+  .layer-stack .ls-block:nth-last-child(n + 17) { display: none; }
 }
 
 /* Short landscape viewports (e.g. phone landscape 844×390): scale title logo & tighten CTA so nothing clips. */

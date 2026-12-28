@@ -530,6 +530,7 @@ export class LayerStack {
     if (mode !== this.mode) {
       this.clearTimers();
       this.mode = mode;
+      this.el.dataset.mode = mode;
       this.currentIdx = -1;
       this.list.replaceChildren();
     }

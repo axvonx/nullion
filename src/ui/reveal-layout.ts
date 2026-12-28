@@ -126,12 +126,15 @@ export function revealLayout(vw: number, vh: number, mark: Box, t: RevealText, r
 
 /** The line's rows: how far apart they like to be, and the closest at which their names can still be read. */
 const LINE_GAP = 26;
-const LINE_GAP_MIN = 19;
+const LINE_GAP_MIN = 18;
 /** The closest two beads may come where there is no room for names (a phone on its side). */
 const BEAD_GAP_MIN = 9;
-/** Below the last bead the rope hangs loose: this much of it, and then the tier's name after a gap. */
+/** Below the last bead the rope hangs loose: this much of it (less, down to LINE_TAIL_MIN, before names go), and then the tier's name after a gap. */
 export const LINE_TAIL = 44;
+export const LINE_TAIL_MIN = 20;
 const LINE_NAME_GAP = 10;
+/** The shortest rope worth hanging. */
+const ROPE_MIN = 30;
 /** Rarer tiers keep within this of each other, however much room there is below. */
 const REST_GAP = 28;
 
@@ -162,8 +165,8 @@ export interface LineLayout {
 export function lineLayout(tier: TierId, top: number, nameTop: number, bodyBottom: number, floor: number): LineLayout {
   const at = TIER_IDS.indexOf(tier);
   const end = nameTop - LINE_NAME_GAP;
-  const lastBead = end - LINE_TAIL;
   const first = top + 14;
+  const lastBead = end - clamp(end - first - (at - 1) * LINE_GAP_MIN, LINE_TAIL_MIN, LINE_TAIL);
   const room = lastBead - first;
 
   const below = TIER_IDS.slice(at + 1);
@@ -171,7 +174,7 @@ export function lineLayout(tier: TierId, top: number, nameTop: number, bodyBotto
   const restGap = below.length ? Math.min(REST_GAP, (floor - 12 - restTop) / below.length) : 0;
   const rarer = restGap >= LINE_GAP_MIN ? below.map((t, k) => ({ tier: t, y: Math.round(restTop + restGap * (k + 1)) })) : [];
 
-  if (end - top < LINE_TAIL) return { rope: undefined, looseFrom: top, beaten: [], named: false, rarer };
+  if (end - top < ROPE_MIN) return { rope: undefined, looseFrom: top, beaten: [], named: false, rarer };
   const rope = { top, bottom: end };
   if (at === 0) return { rope, looseFrom: top, beaten: [], named: false, rarer };
 

@@ -21,6 +21,13 @@ You picked the cutaway, entered by a little house that hangs from the top panel.
 - **Four details, set to Claude's picks on the page:** the panel's answers as shortcuts, no mark for missed critters, the house ending at your deepest layer, and Endless's quick jump using the same house.
 - **The words on the plank** ("Your whole stack" is a placeholder).
 
+## The new dive screen (built 2026-12-28)
+
+Your third round of `.lavish/dive-ui/index.html`, in the game itself: keys on one plate, the live stack with its pictures, and the rope. Yours to decide:
+
+- **The rope** in one colour with a loose, frayed end. Is it right?
+- **On your own phone:** checked at phone sizes on a computer only.
+
 ## Endless's last screen (online since 0.41.0-alpha)
 
 The tilted disc with "Goodbye, world!", as you picked it. Yours to decide:

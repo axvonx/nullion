@@ -3,7 +3,7 @@ import { LAYERS } from '../core/layers';
 import { TIERS, TIER_IDS } from '../core/tiers';
 import { LAYER_ART } from '../layers';
 import { cursorRow, cursorSinkRows, markExtentY, pixelScale } from '../render/cursor-geom';
-import { CHIPS_BOTTOM, LINE_TAIL, NAME_LINE, ONE_LINE_FLOOR, lineLayout, overlaps, revealLayout } from './reveal-layout';
+import { CHIPS_BOTTOM, LINE_TAIL_MIN, NAME_LINE, ONE_LINE_FLOOR, lineLayout, overlaps, revealLayout } from './reveal-layout';
 
 // Mirror the HUD's copy without importing it (it builds DOM): the longest lines it can show.
 const LONG_ANSWER = 'Mellor-Crummey Scott lock · +13 stack frames';
@@ -65,7 +65,7 @@ describe('reveal layout', () => {
 
 describe('the line hung through the reveal', () => {
   // Where the scores, the name, the details and the console are on a computer, a phone, and a phone on its side.
-  const SCREENS = { computer: [58, 330, 500, 700], phone: [46, 280, 450, 700], side: [58, 110, 220, 300] } as const;
+  const SCREENS = { computer: [58, 330, 500, 700], laptop: [56, 200, 370, 600], phone: [46, 280, 450, 700], side: [58, 110, 220, 300] } as const;
 
   it('ties the rarities beaten to the rope in order, never closer than their names need, and leaves its end loose', () => {
     for (const [screen, [top, nameTop, bodyBottom, floor]] of Object.entries(SCREENS))
@@ -80,8 +80,8 @@ describe('the line hung through the reveal', () => {
         }
         L.beaten.forEach((r, i) => {
           expect(r.y, where).toBeGreaterThan(top);
-          expect(r.y, where).toBeLessThanOrEqual(L.rope!.bottom - LINE_TAIL + 1);
-          if (i) expect(r.y - L.beaten[i - 1]!.y, where).toBeGreaterThanOrEqual(L.named ? 18 : 8);
+          expect(r.y, where).toBeLessThanOrEqual(L.rope!.bottom - LINE_TAIL_MIN + 1);
+          if (i) expect(r.y - L.beaten[i - 1]!.y, where).toBeGreaterThanOrEqual(L.named ? 17 : 8);
         });
       });
   });
