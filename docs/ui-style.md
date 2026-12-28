@@ -133,9 +133,9 @@ Phone:    the same, with the slots on a second row and the stack slimmed to an i
 - **Title Screen cleanup:** Because the Standalone Book is always visible top-left, `.title-foot` has no Field Manual button. Title Screen stays focused on: Tagline → `UNWIND THE STACK ▾` → `How to play` → quiet build tag. The End Card keeps a Field Manual block (the HUD's book and badge, the VT323 logged count, specimen photos; `.fm-end`, owner 2026-12-14: no bar) so players discover what they logged after finishing.
 - **`?` Help Key:** Placed next to `⚙` on the top-right using `.ui-key--icon`, opens the How-to-Play modal mid-round, so players can check tiers without losing their spot; at any other time it starts the interactive tutorial.
 
-### 7.2 The Field Manual's drawer (`src/ui/manual-icon.ts`)
+### 7.2 The Card Catalog's button (`src/ui/manual-icon.ts`)
 
-Distinct from square `.ui-key--icon` buttons: a drawer of the card catalog, pulled out, 16×16 pixels shown two to a pixel, with an amber unread badge
+Distinct from square `.ui-key--icon` buttons: a drawer of the catalog from the front, a little way out, 16×16 pixels shown two to a pixel, with an amber unread badge
 (`.hud-book-badge`; the classes keep the name of the book it was until 2026-12-28). It lifts on hover and bounces (`.is-catching`) when a photo lands.
 
 ### 7.3 Smart-Context Prop-Snap Behavior

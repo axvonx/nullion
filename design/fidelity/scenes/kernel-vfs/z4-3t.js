@@ -47,7 +47,7 @@ const BANDS = ['brass', 'marble', 'canvas', 'paper', 'glass', 'void', 'brick', '
 BANDS.forEach((b) => { b.s2To = b.name === 'flame' ? '#806020' : '#0a0a0c'; });
 // props page only in effect: the critters' own band (the Syscall Clerk's cyan, brass and grey; the courier's magenta, pale and red),
 // used by nothing in the set piece
-const CRIT_RAMPS = (() => { const p = SP_PAL['cga16-muted']; return [p.cyan.slice(), p.warm.slice(2), p.grey.slice(2, 6), [p.grey[0], p.grey[1]], p.magenta.slice(), [p.warm[4], p.warm[5], p.grey[6]], p.red.slice(1)]; })();
+const CRIT_RAMPS = (() => { const p = SP_PAL['cga16-muted']; return [p.cyan.slice(), p.warm.slice(2), p.grey.slice(2, 6), [p.grey[0], p.grey[1]], p.magenta.slice(), [p.warm[4], p.warm[5], p.grey[6]], p.red.slice(1), p.green.slice()]; })(); // green: the courier's coat here
 R.critter = CRIT_RAMPS.flat(); CRIT_RAMPS.forEach((r, i) => { R['critter' + i] = r; }); BANDS.push({ name: 'critter', ramp: 'steel', parts: CRIT_RAMPS.map((r, i) => 'critter' + i), s2To: '#0a0a0c' });
 let PAL = null;
 function palFor() {

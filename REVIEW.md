@@ -39,7 +39,7 @@ You tried it on your phone and had it published (2026-12-25). Left for you, none
 
 The 3D wall of drawers you approved in the prototype, now in the game. Yours to decide:
 
-- **The button's icon:** four drawers seen from the front are on the Lavish page; the one with a cup pull is built.
+- **The button's icon:** four drawers seen from the front are on the Lavish page; the one barely open is built.
 - **The courier's coats:** green in Virtual file system and blue in Block layer; say so if either is wrong for the room.
 - **Its new words** are drafts, in `writing/cabinet.md` (`cabinet.wall`, `order`, `which`, `date`, `label`, `slip`, `page`, `guide`, `bar`).
 - **On your own phone:** tried at a phone's size on a computer only.

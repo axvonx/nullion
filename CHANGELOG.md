@@ -11,6 +11,7 @@ player-facing release notes, when they exist, live in `writing/`.
 - Field Manual: it is a 3D card catalog now. Every creature has a drawer in each layer it lives in, which you pull out and which unfolds into its page; a dial files the wall by layer, name, rarity or date, a switch turns it round, a latch leaves what is found or new, and a drum runs through it. Without WebGL the flat cabinet stays. (minor)
 - Field Manual: on a phone the card catalog has three plain buttons, Go to, Sort and Show, in place of the dial, latch, switch and drum. (patch)
 - Field Manual: it is called the Card Catalog now, and its button is a catalog drawer instead of a book. (patch)
+- World: the hooded courier's coat is the colour of its layer: magenta in System call entry, green in Virtual file system, blue in Block layer. (patch)
 
 ## 0.45.0-alpha — 2026-12-28
 
