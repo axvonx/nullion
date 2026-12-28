@@ -29,7 +29,14 @@ name comes down letter by letter, the last one when everything is there. Code: `
   itself. Into Endless it starts from the pace of the last room's files.
 - **It never keeps a player.** Without its pictures it lets go as soon as the game runs; on a machine that only gets still
   pictures, or whose rooms fail, `Dive.stills` counts as standing; a fatal error takes it off the page.
-- **The drawings** (`public/loading/`, every room of Endless, wide and upright, 5 MB; a load fetches one room's) are baked from
+- **It lies on the finished room, pixel for pixel, on every screen** (owner, 2026-12-28: the two did not agree). `Drawing.fit` makes it for the
+  canvas it is shown on: each scene pixel gets what the room's own camera has there. The camera never stretches its upright shot: a
+  wider or longer screen sees more round the same middle, so the upright drawings (384 x 490) reach past any screen from 1.1 to 2.5
+  times as high as wide, and only what the screen shows is used (`DRAWN`, `drawnScale` in `src/render/world3d/picture.ts`). The scene's grid
+  (`sceneGrid`), the picture (`pictureFor`), its corner and the lean of some rooms (`cornerOf`, `leanOf`) are the same code for both, and
+  a picture that was held while the page got lower stays held in the world behind (`heldAt`). Turned, the page gets the other drawing.
+- What still differs at the end: the day's critters and props, and what moves.
+- **The drawings** (`public/loading/`, every room of Endless, wide and upright, 6.4 MB; a load fetches one room's) are baked from
   the rooms: `npm run build:debug && node scripts/loading/bake.mjs [room…]`, a few seconds a room. A test fails when a room has
   got new stills since, or has no drawing.
 - Rounds, films and the recorder: `.lavish/loading-screen/` (local; `takes.md` is the record).

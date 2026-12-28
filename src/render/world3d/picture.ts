@@ -1,3 +1,4 @@
+import type { LayerId } from '../../core/layers';
 import type { Framing } from './files';
 
 /** Drawn pixels of the approved pictures (three/kit.js). */
@@ -29,4 +30,30 @@ export function pictureFor(W: number, H: number, held: number): Picture {
   const w = Math.max(PIC_W, W, Math.ceil((H * PIC_W) / PIC_H));
   const h = Math.round((PIC_H * w) / PIC_W);
   return { framing: 'wide', w, h, view: h };
+}
+
+/** A window narrower than the picture cuts its sides; these rooms have their name near one, and lean to it: -1 keeps all of the left, 1 all of the right. */
+const LEAN: Partial<Record<LayerId, number>> = { userspace: -0.85, drivers: -0.9, firmware: -0.9 };
+export const leanOf = (id: LayerId) => LEAN[id] ?? 0;
+
+/** Where a picture's top left corner goes on a canvas `W` x `H`, for a room (or a change of rooms) that leans by `lean`. */
+export function cornerOf({ framing, w, h }: Picture, W: number, H: number, lean: number): { x: number; y: number } {
+  return { x: Math.round(((W - w) / 2) * (1 + lean)), y: framing === 'phone' ? 0 : Math.round((H - h) / 2) };
+}
+
+/** The upright shot as it was framed (REF in the workshop's phone.js). */
+const SHOT = { w: 195, h: 312 };
+/**
+ * The loading screen's drawings as they are baked (scripts/loading/bake.mjs), and the point of them that stays in the middle of the
+ * view on every screen. The upright one is larger than any screen shows of it: the room's camera never stretches its shot, a wider or
+ * longer screen sees more round the same middle. It reaches from pages 1.1 times as high as wide to 2.5 times.
+ */
+export const DRAWN = {
+  wide: { w: 480, h: 272, cx: 240, cy: 136 },
+  phone: { w: 384, h: 490, cx: 192, cy: 182 },
+} as const satisfies Record<Framing, { w: number; h: number; cx: number; cy: number }>;
+
+/** Pixels of the picture to one of its drawing's: what the room's own camera does (three/kit.js, and `shot` in phone.js). */
+export function drawnScale({ framing, w, view }: Picture): number {
+  return framing === 'phone' ? Math.min(w / SHOT.w, view / SHOT.h) : w / DRAWN.wide.w;
 }

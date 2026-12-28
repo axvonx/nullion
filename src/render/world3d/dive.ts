@@ -11,7 +11,7 @@ import { crossingInto, type Crossing } from './crossings';
 import type { Framing } from './files';
 import type { Drawing } from '../../loading/drawing';
 export { pictureFor, type Picture } from './picture';
-import { PIC_H, pictureFor, type Picture } from './picture';
+import { cornerOf, leanOf, PIC_H, pictureFor, type Picture } from './picture';
 import { Room, STAGE_KEY, STILL, StillRoom, type Living, type Nudge, type RoomHooks, type RoomWant } from './room';
 
 /**
@@ -85,8 +85,6 @@ const EASE_FRAMES = 7;
 const EASE_SHARE = 0.4;
 /** Rows both rooms slide while one gives way to the next: the old one to its bare floor, the new one down from its ceiling. */
 const REACH = 124;
-/** A window narrower than the picture cuts its sides; these rooms have their name near one, and lean to it: -1 keeps all of the left, 1 all of the right. */
-const LEAN: Partial<Record<LayerId, number>> = { userspace: -0.85, drivers: -0.9, firmware: -0.9 };
 /** Rows of the picture under the bottom view that are kept ready, and how much of them the view already shows. */
 const LAP = 40;
 /** The fall's top speed: picture rows a second, and how much the distance still to go adds. */
@@ -212,7 +210,7 @@ class Place {
       if (r.below) put(r.below.pic, r.below.top);
       put(r.pic, r.picTop);
     }
-    this.sketch?.paint(g, x, y - top, w, h);
+    this.sketch?.paint(g, x, y - top);
   }
 }
 
@@ -272,6 +270,8 @@ export interface DiveOptions extends RoomHooks {
   typing?(): boolean;
   /** The loading screen has not let the player in yet. */
   loading?(): boolean;
+  /** How high the loading screen's upright picture stands at this width, 0 for none: the room behind it stands as high, or it would jump. */
+  shown?(W: number): number;
   /** Makes a room in a worker (apart.ts); without it rooms are frames on the game's own thread. */
   apart?(id: LayerId, day: number, framing: Framing, hooks: RoomHooks): Living;
   /** The rooms were given up on this machine, and why. */
@@ -714,7 +714,7 @@ export class Dive implements Backdrop {
     if (f.mode !== this.opts.mode) return false;
     this.frameAt = performance.now();
     this.worked = 0;
-    const pic = pictureFor(f.W, f.H, this.framing === 'phone' && this.wide === f.W ? this.high : 0);
+    const pic = pictureFor(f.W, f.H, Math.max(this.framing === 'phone' && this.wide === f.W ? this.high : 0, this.opts.shown?.(f.W) ?? 0));
     if (pic.framing !== this.framing) {
       this.clear();
       this.framing = pic.framing;
@@ -872,6 +872,7 @@ export class Dive implements Backdrop {
     }
     // under reduced motion the camera cuts to where the cursor is going
     const arriving = [...this.places.values()].find((p) => p.sketch);
+    arriving?.sketch!.fit(pic, f.W, f.H, cornerOf(pic, f.W, f.H, leanOf(arriving.id)));
     if (arriving?.sketch!.finished || arriving?.sketch!.broken) this.sketched(arriving!.id, undefined); // the living room from here on
     const spot = this.spot(f.reduced ? this.opts.goal() : f.depth);
     const want = riding ? route.end : this.atTop ? Math.floor(spot) : spot;
@@ -910,9 +911,8 @@ export class Dive implements Backdrop {
     this.view = view;
     const px = (this.px = view / PIC_H);
     for (const room of this.rooms.values()) room.framed = view / h;
-    const lean = (k: number) => LEAN[stack[k]?.id ?? stack[i]!.id] ?? 0;
-    const x = Math.round(((f.W - w) / 2) * (1 + lean(i) + (lean(i + 1) - lean(i)) * smooth(local * 2 - 1)));
-    const y = pic.framing === 'phone' ? 0 : Math.round((f.H - h) / 2);
+    const lean = (k: number) => leanOf(stack[k]?.id ?? stack[i]!.id);
+    const { x, y } = cornerOf(pic, f.W, f.H, lean(i) + (lean(i + 1) - lean(i)) * smooth(local * 2 - 1));
     this.origin = { x, y };
     const now = performance.now();
     const old = this.place(i);

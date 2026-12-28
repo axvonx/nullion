@@ -1,9 +1,12 @@
 // @vitest-environment happy-dom
-import { existsSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import rooms from '../render/world3d/rooms.json';
 import { layersFor } from '../core/modes';
 import { layoutWord } from '../ui/wordmark';
+import { sceneGrid } from '../render/cursor-geom';
+import type { Framing } from '../render/world3d/files';
+import { cornerOf, DRAWN, drawnScale, leanOf, pictureFor } from '../render/world3d/picture';
 import from from './drawn-from.json';
 import { Drawing } from './drawing';
 import { Letters } from './letters';
@@ -30,6 +33,85 @@ describe('the drawings', () => {
 
 it('there is a drawing of every room a saved run of Endless can stand in', () => {
   expect(layersFor('endless').map((l) => l.id).filter((id) => !(id in from))).toEqual([]);
+});
+
+describe('a drawing lies on the finished room', () => {
+  const SCREENS: Record<string, [w: number, h: number, dpr: number]> = {
+    'a phone': [412, 915, 2.625],
+    'a phone with its browser around the page': [390, 664, 3],
+    'a small phone': [360, 560, 3],
+    'a long phone': [384, 940, 2.8],
+    'an upright tablet': [820, 1106, 2],
+    'a tablet hardly higher than wide': [900, 1000, 2],
+    'a tablet on its side': [1180, 820, 2],
+    'a laptop': [1440, 900, 2],
+    'a wide monitor': [3440, 1440, 1],
+  };
+  const at = ([w, h, dpr]: [number, number, number], held = 0) => {
+    const { W, H } = sceneGrid(w, h, dpr);
+    return { W, H, pic: pictureFor(W, H, held) };
+  };
+  /** A drawing with one thing in it, 5 x 5 with (`X`, `Y`) in its middle, as `map` pictures hold it. */
+  const one = (framing: Framing, X: number, Y: number) => {
+    const { w, h } = DRAWN[framing];
+    const data = new Uint8ClampedArray(w * h * 4);
+    for (let y = -2; y <= 2; y++) for (let x = -2; x <= 2; x++) data[((Math.floor(Y) + y) * w + Math.floor(X) + x) * 4] = 7;
+    vi.spyOn(Image.prototype, 'decode' as never).mockReturnValue(new Promise(() => undefined) as never);
+    const d = new Drawing('application', framing);
+    Object.assign(d as object, { map: { width: w, height: h, data }, there: true });
+    return d;
+  };
+  type Things = { things: { id: number; px: number[]; left: number; top: number; wide: number; high: number }[]; across: { at: number }[]; down: { at: number }[] };
+
+  it.each(Object.entries(SCREENS))('on %s, whole and where the room\'s camera has it', (_, screen) => {
+    const { W, H, pic } = at(screen);
+    const { cx, cy } = DRAWN[pic.framing];
+    for (const id of ['application', 'userspace'] as const) for (const [dx, dy] of [[0, 0], [-60, -40], [50, 70]] as const) {
+      const corner = cornerOf(pic, W, H, leanOf(id));
+      const d = one(pic.framing, cx + dx, cy + dy);
+      expect(d.fit(pic, W, H, corner)).toBe(true);
+      const { things, across, down } = d as unknown as Things;
+      expect([across, down].flatMap((l) => l.filter((s) => s.at < 0)), 'nothing of the screen is left out').toEqual([]);
+      // the camera: the middle of the shot in the middle of the view, everything else at one scale both ways
+      const k = pic.framing === 'phone' ? Math.min(pic.w / 195, pic.view / 312) : pic.w / 480;
+      const t = things.find((q) => q.id === 7)!;
+      expect(Math.abs(t.left + t.wide / 2 - (corner.x + pic.w / 2 + dx * k))).toBeLessThan(1.5);
+      expect(Math.abs(t.top + t.high / 2 - (corner.y + pic.view / 2 + dy * k))).toBeLessThan(1.5);
+      expect(Math.abs(t.wide - t.high), 'not stretched').toBeLessThanOrEqual(1);
+      expect(d.fit(pic, W, H, corner), 'made once for a screen').toBe(false);
+    }
+  });
+
+  it('by the numbers the upright shot is framed with (phone.js)', () => {
+    const shot = readFileSync(`public/world/${readdirSync('public/world').find((f) => /^phone\..*\.js$/.test(f))}`, 'utf8');
+    expect(shot).toContain('REF={w:195,h:312}');
+    expect(shot).toContain('k=Math.min(w/REF.w,hf/REF.h)');
+    expect(drawnScale({ framing: 'phone', w: 195, h: 500, view: 156 })).toBe(0.5);
+  });
+
+  it('from pictures as large as they are said to be', () => {
+    for (const id of Object.keys(from)) for (const shape of ['wide', 'phone'] as const) {
+      const b = readFileSync(`public/loading/${id}-${shape}-map.webp`); // lossless: 14 bits each, less one, after the signature
+      expect(b.subarray(12, 16).toString(), id).toBe('VP8L');
+      const bits = b.readUInt32LE(21);
+      expect({ w: (bits & 0x3fff) + 1, h: ((bits >> 14) & 0x3fff) + 1 }, `${id}-${shape}`).toEqual({ w: DRAWN[shape].w, h: DRAWN[shape].h });
+    }
+  });
+
+  it('and keeps what is drawn when the page changes its size', () => {
+    const { W, H, pic } = at(SCREENS['a phone']!);
+    const d = one('phone', 192, 182);
+    d.fit(pic, W, H, cornerOf(pic, W, H, 0));
+    const done = () => (d as unknown as { things: { id: number; done: number[] }[] }).things.find((t) => t.id === 7)!.done[0];
+    for (let i = 0; i < 100; i++) d.advance([1, 0, 0, 0], 100, false);
+    expect(done()).toBe(1);
+    const less = at([412, 700, 2.625], pic.h);
+    expect(less.pic).toEqual(pic); // the page got lower: the picture stays, its bottom is cut
+    expect(d.fit(less.pic, less.W, less.H, cornerOf(less.pic, less.W, less.H, 0))).toBe(true);
+    expect(done()).toBe(1);
+    const side = at([915, 412, 2.625]);
+    expect(d.fit(side.pic, side.W, side.H, cornerOf(side.pic, side.W, side.H, 0)), 'the other shape has drawings of its own').toBe(false);
+  });
 });
 
 describe('the time left', () => {
@@ -101,7 +183,7 @@ describe('the screen', () => {
     const s = new LoadingScreen();
     s.start('application', 1, 'title');
     Object.assign((s as unknown as { drawing: Drawing }).drawing, pictures);
-    (s as unknown as { drawing: Drawing }).drawing.canvas.width = 480;
+    (s as unknown as { drawing: Drawing }).drawing.there = true;
     (s as unknown as { lettered: boolean }).lettered = true;
     vi.spyOn(progress, 'left').mockReturnValue(left);
     vi.spyOn(progress, 'tick').mockReturnValue(left);
@@ -111,7 +193,7 @@ describe('the screen', () => {
   beforeEach(() => {
     frames = [];
     now = 1000;
-    pictures = { advance: () => true, paint: () => undefined, finished: false, broken: false };
+    pictures = { advance: () => true, paint: () => undefined, fit: () => false, finished: false, broken: false };
     document.querySelectorAll('.loading, .ld-late').forEach((e) => e.remove());
     vi.stubGlobal('requestAnimationFrame', (f: FrameRequestCallback) => frames.push(f));
     vi.stubGlobal('cancelAnimationFrame', () => void (frames.length = 0));
@@ -182,6 +264,30 @@ describe('the screen', () => {
     Object.assign((s as unknown as { drawing: Drawing }).drawing, { finished: true });
     step(3000);
     expect(leave).toHaveBeenCalledWith(undefined, true);
+  });
+
+  it('takes the other drawing when the page is turned, and says how high the upright one stands', () => {
+    const page = (w: number, h: number) => {
+      vi.stubGlobal('innerWidth', w);
+      vi.stubGlobal('innerHeight', h);
+    };
+    page(412, 780);
+    const s = open(5000);
+    const drawing = () => (s as unknown as { drawing: Drawing }).drawing;
+    step(500);
+    expect(drawing().framing).toBe('phone');
+    const { W, H } = sceneGrid(412, 780, devicePixelRatio);
+    const high = pictureFor(W, H, 0).h;
+    expect(s.heldAt(W)).toBe(high);
+    page(412, 600); // lower at the same width: held
+    step(50);
+    expect(s.heldAt(W)).toBe(high);
+    expect(s.heldAt(W + 1)).toBe(0);
+    page(780, 412);
+    step(50);
+    expect(drawing().framing).toBe('wide');
+    expect(s.heldAt(sceneGrid(780, 412, devicePixelRatio).W)).toBe(0);
+    s.drop();
   });
 
   it('never keeps the player when its pictures do not come', () => {

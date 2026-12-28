@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Loading screen: the room that draws itself lies exactly where the finished room then stands, on every screen. On phones and upright tablets it was stretched to the screen, and in wide windows the rooms that lean to their name (Userspace, Drivers, Firmware) sat to one side; turning or resizing the page while it loads keeps it in place too. (patch)
+
 ## 0.48.1-alpha — 2026-12-28
 
 - Card Catalog: a drawer that will not open no longer hands out a slip of paper. It gives a little, catches, shakes and slams shut, with the sounds of it; the flat cabinet's empty places do the same. (patch)

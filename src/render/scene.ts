@@ -21,7 +21,7 @@ import { drawNullionBanner } from './nullion-banner';
 import { ReactionPaint } from './reaction-paint';
 import { BAYER16, get2d, type Surface } from './surface';
 import { TitleGlitches } from './title-glitches';
-import { CURSOR_FRAC, MARK_RX, MARK_RY, cursorNudge, cursorSinkRows, markCenter, markExtentX, markExtentY, pixelScale, type CursorForm } from './cursor-geom';
+import { CURSOR_FRAC, MARK_RX, MARK_RY, coveredHeight, cursorNudge, cursorSinkRows, markCenter, markExtentX, markExtentY, pixelScale, sceneGrid, type CursorForm } from './cursor-geom';
 import { HOLE, holeDrawnAt, type HoleSpot, type HoleWake, type OrbitWarp } from './black-hole';
 import type { TitleGlitchEvent } from '../ui/title-logo';
 import { arrivalNotes, sound, type HumAt } from '../audio/sound';
@@ -685,27 +685,21 @@ export class Scene {
   /** Full-bleed: internal resolution is the viewport at an integer pixel scale, so pixels stay square and crisp. */
   private resize() {
     const vw = window.innerWidth;
-    // Use the full layout viewport height so opening/animating a mobile virtual keyboard doesn't shrink the canvas
-    // and expose black background underneath when the keyboard dismisses.
-    const vh = Math.max(window.innerHeight, document.documentElement.clientHeight || 0);
+    const vh = coveredHeight();
     // A hidden or not-yet-laid-out frame has no area: an expected state. Draw nothing until a resize gives it some.
     if (vw <= 0 || vh <= 0) {
       this.W = 0;
       this.H = 0;
       return;
     }
-    const scale = pixelScale(vw, vh, window.devicePixelRatio);
-    const nextW = Math.ceil(vw / scale);
-    // One spare row below the viewport: the sub-pixel slide moves the canvas up by under a scene pixel.
-    const rows = Math.ceil(vh / scale);
-    const nextH = rows + 1;
+    const { scale, W: nextW, H: nextH } = sceneGrid(vw, vh, window.devicePixelRatio);
     this.pxScale = scale;
     // Never wipe the canvas buffers when the integer scene dimensions didn't actually change (common on mobile
     // keyboard/URL-bar resize events, which otherwise flash the canvas solid black until the next rAF).
     if (nextW === this.W && nextH === this.H) return;
     this.W = nextW;
     this.H = nextH;
-    this.cursorY = Math.round(rows * CURSOR_FRAC);
+    this.cursorY = Math.round((nextH - 1) * CURSOR_FRAC);
     for (const c of [this.canvas, this.scratch]) {
       c.width = this.W;
       c.height = this.H;

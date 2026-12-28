@@ -12,16 +12,23 @@ import { build } from 'vite';
 
 const ROOT = path.resolve(import.meta.dirname, '../..'), DIST = path.join(ROOT, 'dist-debug'), PORT = 9741, CDP = 9742;
 /** Every room of Endless, where a saved run may stand (Application, the day's first, is one of them), and the page that stands in it. */
-const [layers] = await build({ configFile: false, publicDir: false, logLevel: 'warn', build: { write: false, lib: { entry: path.join(ROOT, 'src/core/layers.ts'), formats: ['es'] } } });
-const { ENDLESS_LAYERS } = await import(`data:text/javascript;base64,${Buffer.from(layers.output[0].code).toString('base64')}`);
+const load = async (file) => {
+  const [made] = await build({ configFile: false, publicDir: false, logLevel: 'warn', build: { write: false, lib: { entry: path.join(ROOT, file), formats: ['es'] } } });
+  return import(`data:text/javascript;base64,${Buffer.from(made.output[0].code).toString('base64')}`);
+};
+const { ENDLESS_LAYERS } = await load('src/core/layers.ts');
+/** How large the drawings are, and where in them the middle of the view lies. */
+const { DRAWN } = await load('src/render/world3d/picture.ts');
 const only = process.argv.slice(2);
 const ROOMS = Object.fromEntries(ENDLESS_LAYERS.filter((l) => !only.length || only.includes(l.id)).map((l) => [l.id, `&endless=1&depth=${l.from}`]));
 for (const id of only) if (!ROOMS[id]) throw new Error(`no room ${id} in Endless`);
 // where the kit draws a scene: the bake looks at the same scene there, with other materials
 const HOOK = [/(r\.setRenderTarget\(S\.rtColor\);r\.setClearColor\(0,1\);paint\(scene,camera\)\})/, '$1globalThis.__BAKE&&globalThis.__BAKE({scene,camera,r,meshes,sw,sh});'];
+// the upright camera at the size it was framed at, however much more of the room the drawing takes in round it
+const LENS = ['const k=Math.min(w/REF.w,hf/REF.h)', 'const k=globalThis.__BAKE?1:Math.min(w/REF.w,hf/REF.h)'];
 const TYPES = { html: 'text/html', js: 'text/javascript', css: 'text/css', webp: 'image/webp', png: 'image/png', woff2: 'font/woff2', json: 'application/json', svg: 'image/svg+xml' };
 if (!fs.existsSync(path.join(DIST, 'index.html'))) throw new Error('no debug build: npm run build:debug first');
-let hooked = 0;
+let hooked = 0, lens = 0;
 const server = http.createServer((q, r) => {
   let p = decodeURIComponent(new URL(q.url, 'http://x').pathname);
   if (p.endsWith('/')) p += 'index.html';
@@ -32,6 +39,11 @@ const server = http.createServer((q, r) => {
     const s = b.toString();
     if (HOOK[0].test(s)) hooked++;
     b = Buffer.from(s.replace(...HOOK));
+  }
+  if (/^\/world\/phone\./.test(p)) {
+    const s = b.toString();
+    if (s.includes(LENS[0])) lens++;
+    b = Buffer.from(s.replace(...LENS));
   }
   r.writeHead(200, { 'content-type': TYPES[path.extname(f).slice(1)] ?? 'application/octet-stream' }).end(b);
 }).listen(PORT, '127.0.0.1');
@@ -61,8 +73,8 @@ try {
     await wait(2500);
     const r = await ev(`(async()=>{const W=[...document.querySelectorAll('iframe')].find(f=>f.title==='${id}').contentWindow;const L=W.SP_LAYERS['${id}'];const T=W.SP_T3?.THREE??W.SP_T3;if(!T)return 'no THREE '+Object.keys(W).filter(k=>/T3|THREE|^P3/.test(k));
  const o={...W.SP_FULL.get(),px:4,outline:1};const out={};
- for(const [tag,kind,w,h] of [['wide','hi',480,272],['phone','phone',195,423]]){
-  W.SP_FRAMED=kind==='phone'?313/423:1;W.SP_PLAYER.S.out=[];W.SP_NUDGE=undefined;W.SP_DOWN=0;let done=false;
+ for(const [tag,kind,w,h] of [['wide','hi',${DRAWN.wide.w},${DRAWN.wide.h}],['phone','phone',${DRAWN.phone.w},${DRAWN.phone.h}]]){
+  W.SP_FRAMED=kind==='phone'?${(2 * DRAWN.phone.cy) / DRAWN.phone.h}:1;W.SP_PLAYER.S.out=[];W.SP_NUDGE=undefined;W.SP_DOWN=0;let done=false;
   W.__BAKE=({scene,camera,r,meshes,sw,sh})=>{if(done)return;done=true;const was=meshes.map(m=>m.material);const fog=scene.fog,bg=scene.background;scene.fog=null;scene.background=null;
    const rt=new T.WebGLRenderTarget(sw,sh,{magFilter:T.NearestFilter,minFilter:T.NearestFilter});
    const grab=(n)=>{const b=new Uint8Array(sw*sh*4);r.readRenderTargetPixels(rt,0,0,sw,sh,b);const c=document.createElement('canvas');c.width=sw;c.height=sh;const g=c.getContext('2d'),im=g.createImageData(sw,sh);for(let y=0;y<sh;y++)im.data.set(b.subarray((sh-1-y)*sw*4,(sh-y)*sw*4),y*sw*4);for(let i=3;i<im.data.length;i+=4)im.data[i]=255;g.putImageData(im,0,0);out[tag+'-'+n]=c.toDataURL()};
@@ -83,6 +95,7 @@ try {
     if (r[0] !== '{') throw new Error(`${id}: ${r}`);
     for (const [k, v] of Object.entries(JSON.parse(r))) if (String(v).startsWith('data:')) fs.writeFileSync(path.join(passes, `${id}-${k}.png`), Buffer.from(v.split(',')[1], 'base64'));
   }
+  if (!lens) throw new Error("the upright shot (phone.js) takes its size in other words now: mend LENS");
   if (!hooked) throw new Error("the rooms' start script draws its scene in other words now: mend HOOK");
   ws.close();
   const out = path.join(ROOT, 'public/loading');

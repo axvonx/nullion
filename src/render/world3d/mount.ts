@@ -65,6 +65,7 @@ export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountO
     ...(inWorkers ? { apart } : {}),
     quiet,
     loading: () => loading.underWay,
+    shown: (W) => loading.heldAt(W),
     acts: { want: (keys) => sound.wantActs(keys), play: (key, at) => sound.playAct(key, at), level: (gain) => sound.levelActs(gain), hush: () => sound.hushActs() },
     stage: {
       want: (key) => sound.wantStage(key ? music?.tracks[key] : undefined),

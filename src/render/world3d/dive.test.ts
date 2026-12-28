@@ -232,7 +232,7 @@ describe('the camera', () => {
   it('waits at the top of a room while the loading screen draws it, then goes down to where the run stands', () => {
     const depth = 540;
     const d = dive(() => depth, 'endless');
-    const sketch = { finished: false, broken: false, paint: () => undefined };
+    const sketch = { finished: false, broken: false, fit: () => false, paint: () => undefined };
     d.atTop = true;
     d.sketched('linker', sketch as never);
     for (let i = 0; i < 30; i++) go(d, depth, { mode: 'endless' });

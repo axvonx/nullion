@@ -35,6 +35,17 @@ export function pixelScale(viewportW: number, viewportH: number, dpr = 1): numbe
   return Math.min(coarse, Math.max(real, Math.ceil(Math.min(LEAST, coarse) * dpr)) / dpr);
 }
 
+/** The scene's canvas for a viewport: CSS pixels per scene pixel, its columns, and its rows. One row is spare, below: the sub-pixel slide moves the canvas up by under a scene pixel. */
+export function sceneGrid(viewportW: number, viewportH: number, dpr = 1): { scale: number; W: number; H: number } {
+  const scale = pixelScale(viewportW, viewportH, dpr);
+  return { scale, W: Math.ceil(viewportW / scale), H: Math.ceil(viewportH / scale) + 1 };
+}
+
+/** The height the scene covers: the full layout viewport, so a phone's keyboard opening or closing doesn't shrink the canvas and leave black under it. */
+export function coveredHeight(): number {
+  return Math.max(window.innerHeight, document.documentElement.clientHeight || 0);
+}
+
 /** The scene's resting cursor row, in scene pixels, for a viewport. */
 export function cursorRow(viewportW: number, viewportH: number, dpr = 1): number {
   const scale = pixelScale(viewportW, viewportH, dpr);

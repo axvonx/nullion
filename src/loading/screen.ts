@@ -1,9 +1,10 @@
 import '@fontsource/silkscreen/400.css';
 import '@fontsource/vt323/400.css';
 import './loading.css';
-import { cursorRow, markExtentY, pixelScale } from '../render/cursor-geom';
+import { coveredHeight, cursorRow, markExtentY, pixelScale, sceneGrid } from '../render/cursor-geom';
 import { reducedMotion } from '../looks';
-import { pictureFor } from '../render/world3d/picture';
+import { cornerOf, leanOf, pictureFor, type Picture } from '../render/world3d/picture';
+import type { LayerId } from '../core/layers';
 import { uiZoomFor } from '../ui/ui-scale';
 import { titlePlace } from '../ui/title-place';
 import { WORDMARK_FILL, drawWord, wordWidth } from '../ui/wordmark';
@@ -41,7 +42,7 @@ export class LoadingScreen {
   readonly marks: Record<string, number> = {};
 
   /** `game`: bytes of the game itself still to come, 0 when it already runs. */
-  start(room: string, game: number, to: 'title' | 'card') {
+  start(room: LayerId, game: number, to: 'title' | 'card') {
     this.close();
     this.room = room;
     this.to = to;
@@ -49,22 +50,30 @@ export class LoadingScreen {
     this.began = this.last = performance.now();
     this.behind = undefined;
     this.log.length = 0;
-    const { framing } = this.picture();
-    this.drawing = new Drawing(room, framing);
+    this.up = undefined;
+    this.drawing = new Drawing(room, this.picture().framing);
     void Promise.all(['24px VT323', '12px Silkscreen'].map((f) => document.fonts.load(f))).then(() => (this.lettered = true));
     this.raf = requestAnimationFrame(this.frame);
   }
   /** The room it draws. */
-  room = '';
+  room: LayerId | '' = '';
   /** Where the name ends up: on the title, or on the card that opens an Endless run. */
   private to: 'title' | 'card' = 'title';
   private lettered = false;
 
+  /** The picture as it stands, and the canvas width it is for. */
+  private up: (Picture & { W: number }) | undefined;
+
+  /** The scene's canvas and the room's picture on it, as the world behind has them (`Scene.resize`, `Dive.draw`). */
   private picture() {
-    const s = pixelScale(innerWidth, innerHeight, devicePixelRatio);
-    const W = Math.ceil(innerWidth / s);
-    const H = Math.ceil(innerHeight / s) + 1;
-    return { s, W, H, ...pictureFor(W, H, 0) };
+    const { scale, W, H } = sceneGrid(innerWidth, coveredHeight(), devicePixelRatio);
+    this.up = { W, ...pictureFor(W, H, this.heldAt(W)) };
+    return { scale, H, ...this.up };
+  }
+
+  /** How high its upright picture stands on a canvas `W` wide, 0 for none: it stays so when the page gets lower, and so does the room behind it. */
+  heldAt(W: number): number {
+    return this.up?.framing === 'phone' && this.up.W === W ? this.up.h : 0;
   }
 
   /**
@@ -103,12 +112,12 @@ export class LoadingScreen {
   private show() {
     const el = document.createElement('div');
     el.className = 'loading';
-    el.style.setProperty('zoom', String(uiZoomFor(innerWidth, innerHeight)));
     el.innerHTML = `<canvas class="ld-room" aria-hidden="true"></canvas><div class="ld-time" role="status"></div><button type="button" class="ld-skip"></button>`;
     this.letters = new Letters();
     this.letters.canvas.className = 'ld-word';
     el.append(this.letters.canvas);
     this.said = undefined;
+    this.sized = '';
     const skip = el.querySelector('button')!;
     skip.textContent = skipText();
     skip.addEventListener('click', () => this.skip());
@@ -131,6 +140,8 @@ export class LoadingScreen {
 
   private letters: Letters | undefined;
   private said: string | undefined;
+  /** The page its canvas is sized for. */
+  private sized = '';
 
   /** The name's place: where the title has it, or in Endless the card that follows. CSS pixels of the page, `c` to a font pixel. */
   private nameAt(): { c: number; padX: number; bottom: number; upright: boolean } {
@@ -267,27 +278,33 @@ export class LoadingScreen {
     const left = progress.tick(Math.max(0, now - this.last));
     this.last = now;
     this.log.push([now, left]);
+    const p = this.picture();
+    if (p.framing !== this.drawing!.framing) this.drawing = new Drawing(this.room as LayerId, p.framing); // the page was turned: it soon is as far as the other was
     const d = this.drawing!;
+    const corner = cornerOf(p, p.W, p.H, leanOf(this.room as LayerId));
+    let anew = d.fit(p, p.W, p.H, corner);
     if (!this.el) {
       if (this.behind && (this.behind.stands() || d.broken || !this.worth())) return this.go(undefined);
-      if (d.broken || now - this.began < JUDGE_MS || !d.canvas.width || d.canvas.width === 300 || !this.lettered) return;
+      if (d.broken || now - this.began < JUDGE_MS || !d.there || !this.lettered) return;
       if (progress.left() !== undefined && !this.worth()) return;
       this.show();
     }
     const over = this.behind?.stands() ?? false;
     const steps = over ? ([1, 1, 1, 1] as const) : this.steps();
-    let anew = d.advance(steps, over ? dt * 2.5 : dt, reducedMotion());
-    const p = this.picture();
+    anew = d.advance(steps, over ? dt * 2.5 : dt, reducedMotion()) || anew;
     const c = this.g!.canvas;
-    if (c.width !== p.W || c.height !== p.H) {
+    const zoom = uiZoomFor(innerWidth, innerHeight);
+    const size = [p.W, p.H, p.scale, zoom].join();
+    if (size !== this.sized) {
       anew = true;
+      this.sized = size;
       c.width = p.W;
       c.height = p.H;
-      const zoom = uiZoomFor(innerWidth, innerHeight);
-      c.style.width = `${(p.W * p.s) / zoom}px`;
-      c.style.height = `${(p.H * p.s) / zoom}px`;
+      this.el!.style.setProperty('zoom', String(zoom));
+      c.style.width = `${(p.W * p.scale) / zoom}px`;
+      c.style.height = `${(p.H * p.scale) / zoom}px`;
     }
-    if (anew) d.paint(this.g!, Math.round((p.W - p.w) / 2), p.framing === 'phone' ? 0 : Math.round((p.H - p.h) / 2), p.w, p.h);
+    if (anew) d.paint(this.g!, corner.x, corner.y);
     this.write(now, left, over);
     if (over && (d.finished || d.broken) && this.letters!.landed) this.go(undefined);
   };
