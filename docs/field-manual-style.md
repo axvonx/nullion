@@ -5,7 +5,7 @@ name, also called, description, In real life with its link, Takes after, Bugs, S
 Every number below is a constant in `src/game/manual-style.ts`, and `styleProblems()` enforces the mechanical rules.
 Change a limit in the code and here together.
 
-Status (2026-12-28): 70 pages follow the naming rules of §3 (`design/critter-names/batch-1.json`); the others keep their words until their turn.
+Status (2026-12-28): 170 pages follow the naming rules of §3 (`design/critter-names/batch-*.json`, written in by its `apply.py`); the others keep their words until their turn.
 
 ## 1. Voice
 
@@ -58,7 +58,7 @@ Then, for every name:
 - **An Error's name may be broken.** Chame/leon.
 - **No two names in the catalog share an animal or an opening word.**
 - **A prop follows the same rules, but takes a thing's name, not a person's.**
-- Names are unique, ignoring case, with no filler words (`NAME_FILLER`) and no dash clause.
+- Names are unique, ignoring case, with no filler words (`NAME_FILLER`; only checked for names from before the recipe) and no dash clause.
 
 What goes with a name:
 

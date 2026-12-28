@@ -254,7 +254,7 @@ describe('the page', () => {
   });
 
   it('shows one that has none of the new fields', async () => {
-    await show('golem-firmware');
+    await show(MANUAL_ENTRIES.find((x) => homes(x).length && !x.also && !x.term && !x.link && !x.takes)!.id);
     expect(wall().page).toMatchObject({ also: '', corner: '' });
     expect(wall().page!.sections.some((s) => s.out)).toBe(false);
     expect(document.querySelectorAll('.ct-page a')).toHaveLength(0);

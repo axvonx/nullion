@@ -78,6 +78,7 @@ describe('styleProblems', () => {
     });
     it('avoids filler words, which only cost index rows', () => {
       expectFlags(entry({ name: 'Some Sky Sprite' }), /filler word "some"/);
+      expect(styleProblems(entry({ name: 'Plus Ones', term: 'transitive' }), []).filter((p) => p.includes('filler'))).toEqual([]);
     });
     it('keeps articles to the first word', () => {
       expectFlags(entry({ name: 'Sky of the Sprite' }), /article after the first word/);

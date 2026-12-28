@@ -1,11 +1,14 @@
-# The turnstile
+# Hareloom
 
 id: turnstile-libraries · tag: TURNSTILE · kind: critter · rarity: epic · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-When a slow tortoise blocks the gate, a waiting rabbit lends it a number and it sprints through.
+also: turnstile · term: priority loan
 
-> With priority inheritance, a thread holding a lock runs at the priority of the most urgent thread waiting on it.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+A rabbit stuck behind a slow tortoise lends it a number, and the tortoise sprints through the gate.
+
+> The Mars Pathfinder lander kept resetting in 1997, because an urgent task was waiting on a lock that a lowly one held.
+[Priority inversion, Wikipedia](https://en.wikipedia.org/wiki/Priority_inversion)
 
 ## Sightings
 - runtime · cast:turnstile-libraries
@@ -15,7 +18,7 @@ When a slow tortoise blocks the gate, a waiting rabbit lends it a number and it 
 - kernel-arch · cast:turnstile-libraries
 
 ## Bugs
-The tortoise forgets all about it on the other side.
+The loan is forgotten on the other side of the gate.
 
 ## Rumour
 the slow one in the gate gets a loan

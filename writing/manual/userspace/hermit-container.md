@@ -1,11 +1,14 @@
-# Container crab
+# Hermit Crate
 
 id: hermit-container · tag: IMAGE · kind: critter · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Lives inside a shipping container and takes everything it needs along when it moves.
+also: Container crab · term: container image
 
-> A container image bundles a program with the libraries and files it needs, while the running container shares the host kernel.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+A crab lives inside a shipping container and takes everything it needs along when it moves.
+
+> A container image packs a program together with the libraries and files that it needs to run.
+[What is an image, Docker](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-an-image/)
 
 ## Sightings
 - userspace · cast:hermit-container

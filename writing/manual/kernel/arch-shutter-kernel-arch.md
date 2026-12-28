@@ -1,11 +1,14 @@
-# The shuttered ear
+# Earlid
 
 id: arch-shutter-kernel-arch · tag: IRQ-MASK · kind: critter · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Holds a no-entry shutter over its ear and hears a knock only after lifting it.
+also: shuttered ear · term: masked interrupt
 
-> While an interrupt is masked it waits as pending, and several arrivals on one line may be noticed only once.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Holds a no-entry shutter over its one ear and hears a knock only after lifting it.
+
+> An interrupt that arrives while its line is masked is marked as pending and dealt with afterwards.
+[Generic interrupt handling, Linux kernel](https://docs.kernel.org/core-api/genericirq.html)
 
 ## Sightings
 - kernel · cast:arch-shutter-kernel-arch

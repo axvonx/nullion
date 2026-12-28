@@ -235,7 +235,7 @@ describe('going back', () => {
     const m = await opened(undefined, 'firmware');
     type('golem');
     qa('.mn-filing button')[1]!.click();
-    expect([line().value, searching(), drawer()]).toEqual(['', false, 'A']);
+    expect([line().value, searching(), drawer()]).toEqual(['', false, '#']); // 0tter begins with a nought
     qa('.mn-filing button')[0]!.click();
     type('golem');
     press('ArrowDown', q('.mn-wheel'));

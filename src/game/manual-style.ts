@@ -27,6 +27,9 @@ export const NEW_NAME_MAX_WORDS = 2;
 export const LONG_NAMES: Readonly<Record<string, string>> = {
   'teapot-418-browser': 'what the status code itself says',
   'slime-mould-internet': "the owner's pick, 2026-12-28",
+  'grep-magnet-userspace': "the owner's pick, 2026-12-28",
+  'km-pagecache': "the owner's pick, 2026-12-28",
+  'km-swaptank': "the owner's pick, 2026-12-28",
 };
 export const TAG_BASE_MAX = 14;
 export const BLURB_MAX = 140;
@@ -49,6 +52,7 @@ const TIER_WORD = /\b(common|uncommon|rare|mythic)\b/i;
 const ABBREVIATION = /\b(e\.g|i\.e|etc|vs|approx)\./i;
 const ARTICLES = new Set(['a', 'an', 'the']);
 /** Words that add nothing to a NAME but still cost a permuted-index row. */
+/** For names from before the recipe: the owner settles each new one, and in two words nothing is filler ("Plus Ones"). */
 export const NAME_FILLER = new Set(['thing', 'things', 'stuff', 'some', 'very', 'really', 'just', 'always', 'never', 'kind', 'sort', 'ones', 'one']);
 /** Hype words the register rules out. */
 export const MARKETING_WORDS = new Set([
@@ -243,7 +247,7 @@ export function styleProblems(e: ManualEntry, all: readonly ManualEntry[]): stri
   nameWords.forEach((w, i) => {
     const bare = w.toLowerCase().replace(/[^\p{L}\p{N}-]/gu, '');
     if (draft) return;
-    if (NAME_FILLER.has(bare)) out.push(`name uses filler word "${bare}"`);
+    if (NAME_FILLER.has(bare) && !isRenamed(e)) out.push(`name uses filler word "${bare}"`);
     if (i > 0 && ARTICLES.has(bare) && !Object.hasOwn(LONG_NAMES, e.id)) out.push(`name uses an article after the first word ("${w}")`);
   });
   if (name.includes('—') || name.includes(' - ')) out.push('name must not carry a dash clause; the manual prints the tag before the dash');

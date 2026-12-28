@@ -1,11 +1,14 @@
-# The goose from space
+# Goosebump
 
 id: space-goose-smram · tag: BITFLIP-GOOSE · kind: critter · rarity: error · status: preliminary
+
+also: goose from space · term: bit flip
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
 Takes a spark from above in the number that sets her neck length and finds herself much taller.
 
-> A particle from a cosmic ray can flip a bit in memory, and error-correcting memory exists to catch such flips.
+> A bit flipped by a cosmic ray was blamed for 4,096 extra votes in a Belgian election in 2003.
+[Single-event upset, Wikipedia](https://en.wikipedia.org/wiki/Single-event_upset)
 
 ## Sightings
 - kernel · cast:space-goose-smram

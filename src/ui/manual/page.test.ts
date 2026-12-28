@@ -72,11 +72,17 @@ describe('a found page', () => {
     p.show(entry('space-goose-smram'));
     expect(qa('.mn-sec').map((h) => h.textContent)).toEqual(['Description', 'In real life', 'Bugs', 'See also']);
     expect(q('.mn-words .mn-name')!.textContent).toBe(entry('space-goose-smram').name);
-    expect(qa('.mn-also, .mn-out')).toEqual([]); // named before there were any
     expect(q('.mn-words')!.lastElementChild!.querySelector('.mn-stamp')).not.toBeNull();
     expect(q('.mn-plate')!.lastElementChild).toBe(q('.mn-rarity'));
     expect(q('.mn-rarity')!.textContent).toBe('error0.4%');
     expect(q('.mn-words')!.textContent).toContain(entry('space-goose-smram').blurb);
+  });
+
+  it('has no old name and no way out where the entry has none', () => {
+    const { p, qa } = page(), e = MANUAL_ENTRIES.find((x) => !x.also && !x.term && !x.link && !x.takes && isListed(x, () => false))!;
+    log(e.id);
+    p.show(e);
+    expect(qa('.mn-also, .mn-out')).toEqual([]);
   });
 
   it('says neither how it behaves nor where it lives, which its figures show', () => {

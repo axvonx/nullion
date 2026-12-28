@@ -1,11 +1,14 @@
-# Swap Tank
+# Tanks for Memory
 
 id: km-swaptank · tag: SWAP · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-A riveted tank that takes what memory cannot hold and gives it back slowly.
+also: Swap Tank · term: swap
 
-> Under memory pressure the kernel can move anonymous pages out to swap space on disk and read them back when they are touched.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+A riveted vessel takes what will not fit elsewhere and gives it back slowly.
+
+> When memory runs short, the system can move pages out to disk and read them back when they are needed.
+[Memory paging, Wikipedia](https://en.wikipedia.org/wiki/Memory_paging)
 
 ## Sightings
 - kernel-mm · cast:km-swaptank

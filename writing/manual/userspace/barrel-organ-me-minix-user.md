@@ -1,11 +1,14 @@
-# The choosy barrel organ
+# Signature Tune
 
 id: barrel-organ-me-minix-user · tag: CODE-SIGNING · kind: critter · rarity: uncommon · status: preliminary
+
+also: choosy barrel organ · term: code signing
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
 Spits out any card that lacks a seal and plays the sealed one with pleasure.
 
-> The Intel Management Engine verifies a digital signature on its firmware and refuses code that fails the check.
+> Signed code carries proof of who made it and that nobody has altered it since.
+[Code signing, Wikipedia](https://en.wikipedia.org/wiki/Code_signing)
 
 ## Sightings
 - userspace · cast:barrel-organ-me-minix-user

@@ -1,11 +1,14 @@
-# The stuck pair
+# Stalemates
 
 id: sch-tongs-kernel-sched · tag: DEADLOCK · kind: critter · rarity: rare · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Two workers each grip what the other needs and stay locked until one is removed from outside.
+also: stuck pair · term: deadlock
 
-> A deadlock needs four conditions at once: mutual exclusion, hold and wait, no preemption and a circular wait.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Two workers each grip what the other needs, and neither lets go until one is taken away.
+
+> A deadlock needs four things at once: exclusive use, holding while waiting, no taking back and a circle of waits.
+[Deadlock, Wikipedia](https://en.wikipedia.org/wiki/Deadlock_(computer_science))
 
 ## Sightings
 - runtime · cast:sch-tongs-kernel-sched

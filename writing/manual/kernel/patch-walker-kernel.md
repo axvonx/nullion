@@ -1,14 +1,20 @@
-# The stride-mender
+# Legacy
 
 id: patch-walker-kernel · tag: LIVEPATCH · kind: critter · rarity: uncommon · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Swaps a rusty leg for a new one in the middle of a walk and never misses a step.
+also: stride-mender · term: live patching
 
-> Linux live patching redirects calls from a faulty kernel function to a fixed one while the system keeps running.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Swaps a rusty limb for a new one in the middle of a walk and never misses a step.
+
+> Live patching sends calls meant for a faulty kernel function to a fixed one, without a restart.
+[Livepatch, Linux kernel](https://docs.kernel.org/livepatch/livepatch.html)
 
 ## Sightings
 - kernel · cast:patch-walker-kernel
+
+## Bugs
+Three to go.
 
 ## Rumour
 one leg is newer than the others

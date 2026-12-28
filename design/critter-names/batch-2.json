@@ -1,0 +1,785 @@
+[
+ {
+  "id": "fate-kernel-sched",
+  "file": "writing/manual/runtime/fate-kernel-sched.md",
+  "name": "Fate",
+  "term": "scheduler",
+  "also": null,
+  "blurb": "Weaves herself out of golden thread, spins a length, measures it, cuts it and comes undone.",
+  "note": "Linux keeps account of how long each task has run and uses that to decide which one runs next.",
+  "link": {
+   "label": "EEVDF scheduler, Linux kernel",
+   "url": "https://docs.kernel.org/scheduler/sched-eevdf.html"
+  },
+  "takes": {
+   "text": "The three Fates of Greek myth, who spin, measure and cut the thread of each life.",
+   "url": "https://en.wikipedia.org/wiki/Moirai"
+  },
+  "bugs": "Is made of the same material as the work."
+ },
+ {
+  "id": "sch-tongs-kernel-sched",
+  "file": "writing/manual/runtime/sch-tongs-kernel-sched.md",
+  "name": "Stalemates",
+  "term": "deadlock",
+  "also": "stuck pair",
+  "blurb": "Two workers each grip what the other needs, and neither lets go until one is taken away.",
+  "note": "A deadlock needs four things at once: exclusive use, holding while waiting, no taking back and a circle of waits.",
+  "link": {
+   "label": "Deadlock, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deadlock_(computer_science)"
+  },
+  "takes": null,
+  "bugs": "Both report that the other one started it."
+ },
+ {
+  "id": "turnstile-libraries",
+  "file": "writing/manual/runtime/turnstile-libraries.md",
+  "name": "Hareloom",
+  "term": "priority loan",
+  "also": "turnstile",
+  "blurb": "A rabbit stuck behind a slow tortoise lends it a number, and the tortoise sprints through the gate.",
+  "note": "The Mars Pathfinder lander kept resetting in 1997, because an urgent task was waiting on a lock that a lowly one held.",
+  "link": {
+   "label": "Priority inversion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Priority_inversion"
+  },
+  "takes": null,
+  "bugs": "The loan is forgotten on the other side of the gate."
+ },
+ {
+  "id": "blobfish-linker",
+  "file": "writing/manual/libraries/blobfish-linker.md",
+  "name": "ELFin",
+  "term": "ELF sections",
+  "also": "Half set",
+  "blurb": "Partway between soft and firm, a pink fish settles into three labelled parts.",
+  "note": "In an ELF program .text holds the instructions, .data the variables with starting values and .bss those that start at zero.",
+  "link": {
+   "label": "elf(5), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man5/elf.5.html"
+  },
+  "takes": null,
+  "bugs": "The third part weighs nothing in the file and knows it."
+ },
+ {
+  "id": "book-flapper-libraries",
+  "file": "writing/manual/libraries/book-flapper-libraries.md",
+  "name": "Flybrary",
+  "term": "dlopen",
+  "also": "Flapping book",
+  "blurb": "Lies shut until something taps it, takes a short flight, then shuts again.",
+  "note": "The dlopen function loads a shared library while a program is already running, and dlclose lets it go again.",
+  "link": {
+   "label": "dlopen(3), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man3/dlopen.3.html"
+  },
+  "takes": null,
+  "bugs": "Has never been returned on time."
+ },
+ {
+  "id": "book-gap-libraries",
+  "file": "writing/manual/libraries/book-gap-libraries.md",
+  "name": "Shelf Doubt",
+  "term": "fragmentation",
+  "also": "Fragmented shelf",
+  "blurb": "A red book tries each narrow gap in the row and is turned away from all of them.",
+  "note": "External fragmentation leaves free memory in pieces too small for a request that their total could easily satisfy.",
+  "link": {
+   "label": "Fragmentation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fragmentation_(computing)"
+  },
+  "takes": null,
+  "bugs": "Suspects the gaps have been talking."
+ },
+ {
+  "id": "card-bot-libraries",
+  "file": "writing/manual/libraries/card-bot-libraries.md",
+  "name": "Indexter",
+  "term": "symbol table",
+  "also": "Symbol-drawer bot",
+  "blurb": "Takes a name, riffles its drawer of cards and holds up the matching number.",
+  "note": "A symbol table lists the names a program or library uses and where in memory each one is found.",
+  "link": {
+   "label": "Symbol table, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Symbol_table"
+  },
+  "takes": null,
+  "bugs": "Cannot put a face to any of them."
+ },
+ {
+  "id": "cuckoo-linker",
+  "file": "writing/manual/libraries/cuckoo-linker.md",
+  "name": "Interloader",
+  "term": "LD_PRELOAD",
+  "also": "Preload cuckoo",
+  "blurb": "Squeezes into the nest ahead of the others and takes the worm meant for the smaller chick.",
+  "note": "On Linux, libraries named in LD_PRELOAD load ahead of others, so their functions answer in place of later ones with the same name.",
+  "link": {
+   "label": "ld.so(8), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man8/ld.so.8.html"
+  },
+  "takes": {
+   "text": "Cuckoos, which lay their eggs in the nests of other birds.",
+   "url": "https://en.wikipedia.org/wiki/Common_cuckoo"
+  },
+  "bugs": "Calls the smaller chick a duplicate."
+ },
+ {
+  "id": "dead-beef-kernel-mm",
+  "file": "writing/manual/libraries/dead-beef-kernel-mm.md",
+  "name": "Dead Beef",
+  "term": "",
+  "also": null,
+  "blurb": "The ghost of a cow hops about, leaving her own name written over the ground behind her.",
+  "note": "The value 0xDEADBEEF was once written into memory that nobody had set yet, so that it stood out to anyone looking.",
+  "link": {
+   "label": "Hexspeak, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hexspeak"
+  },
+  "takes": null,
+  "bugs": "Was freed some time ago and has not accepted it."
+ },
+ {
+  "id": "dust-sleeper-libraries",
+  "file": "writing/manual/libraries/dust-sleeper-libraries.md",
+  "name": "Dustin",
+  "term": "deprecated",
+  "also": "Retired dust bunny",
+  "blurb": "Sleeps beside a crossed-out sign until the telephone rings, does the old job and dozes off.",
+  "note": "Deprecated code still works but is marked for replacement or removal, which gives its callers time to move.",
+  "link": {
+   "label": "Deprecation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deprecation"
+  },
+  "takes": null,
+  "bugs": "Removal has been planned for the next major version for several major versions."
+ },
+ {
+  "id": "half-second-linker",
+  "file": "writing/manual/libraries/half-second-linker.md",
+  "name": "Infiltraitor",
+  "term": "xz backdoor",
+  "also": "half-second helper",
+  "blurb": "A beetle in an ant mask helps carry the key, then quietly fits a tooth of its own to it.",
+  "note": "A backdoor in the xz library came to light in 2024 after SSH logins took about half a second too long.",
+  "link": {
+   "label": "The first report, Openwall",
+   "url": "https://www.openwall.com/lists/oss-security/2024/03/29/4"
+  },
+  "takes": null,
+  "bugs": "Flawless teamwork apart from the timing."
+ },
+ {
+  "id": "hoop-snake-libs-libraries",
+  "file": "writing/manual/libraries/hoop-snake-libs-libraries.md",
+  "name": "Codependents",
+  "term": "dependency cycle",
+  "also": "Each-other snakes",
+  "blurb": "Two snakes hold each other by the tail and can only travel as a single hoop.",
+  "note": "When two packages each need the other first, tools must refuse the pair or treat it as one.",
+  "link": {
+   "label": "Circular dependency, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Circular_dependency"
+  },
+  "takes": null,
+  "bugs": "Each is waiting for the other to go first."
+ },
+ {
+  "id": "hydra-libraries",
+  "file": "writing/manual/libraries/hydra-libraries.md",
+  "name": "Hydra",
+  "term": "dependency hell",
+  "also": null,
+  "blurb": "Settles each quarrel between its heads by eating one, and grows more to quarrel.",
+  "note": "Two libraries can need different versions of a third, and there may be room for only one.",
+  "link": {
+   "label": "Dependency hell, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dependency_hell"
+  },
+  "takes": {
+   "text": "The many-headed water monster of Greek myth, which grew two heads for each one cut off.",
+   "url": "https://en.wikipedia.org/wiki/Lernaean_Hydra"
+  },
+  "bugs": "Every head was right about the others."
+ },
+ {
+  "id": "missing-piece-linker",
+  "file": "writing/manual/libraries/missing-piece-linker.md",
+  "name": "Jigsorry",
+  "term": "undefined symbol",
+  "also": "Lost piece",
+  "blurb": "Tries every side of itself against the slot and fits none of them.",
+  "note": "A program that needs a function which no loaded library defines stops with an undefined symbol error.",
+  "link": {
+   "label": "dlopen(3), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man3/dlopen.3.html"
+  },
+  "takes": null,
+  "bugs": "Fits perfectly on the machine of whoever cut it."
+ },
+ {
+  "id": "mole-linker",
+  "file": "writing/manual/libraries/mole-linker.md",
+  "name": "Holey Roller",
+  "term": "ASLR",
+  "also": "Shuffle mole",
+  "blurb": "A mole comes up somewhere different each time, as a die dictates.",
+  "note": "Address space layout randomisation puts libraries, stack and heap at unpredictable addresses, so attacks are harder to aim.",
+  "link": {
+   "label": "ASLR, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Address_space_layout_randomization"
+  },
+  "takes": {
+   "text": "Whac-A-Mole, the arcade game of moles that pop up at random.",
+   "url": "https://en.wikipedia.org/wiki/Whac-A-Mole"
+  },
+  "bugs": "Now and then forgets where it lives as well."
+ },
+ {
+  "id": "runaway-quill-libraries",
+  "file": "writing/manual/libraries/runaway-quill-libraries.md",
+  "name": "Inkroacher",
+  "term": "buffer overflow",
+  "also": "Overflowing quill",
+  "blurb": "Fills its own page and carries on writing straight across the neighbour’s.",
+  "note": "A buffer overflow writes past the end of its space into the memory next door, and C does not check for it.",
+  "link": {
+   "label": "Buffer overflow, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Buffer_overflow"
+  },
+  "takes": null,
+  "bugs": "The neighbour had drawn a heart there."
+ },
+ {
+  "id": "shared-socket-linker",
+  "file": "writing/manual/libraries/shared-socket-linker.md",
+  "name": "Three Socketeers",
+  "term": "shared library",
+  "also": "shared socket",
+  "blurb": "Three bulbs draw their light from a single strip.",
+  "note": "The code of a shared library can sit in memory once and serve every program that uses it.",
+  "link": {
+   "label": "Shared library, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shared_library"
+  },
+  "takes": null,
+  "bugs": "Nobody remembers who is allowed to unplug it."
+ },
+ {
+  "id": "silverfish-libraries",
+  "file": "writing/manual/libraries/silverfish-libraries.md",
+  "name": "Quicksilver",
+  "term": "technical debt",
+  "also": "Quick-fix silverfish",
+  "blurb": "Props itself up on one more sticking plaster where a new leg ought to go.",
+  "note": "Ward Cunningham compared hasty code to a loan, which charges interest until the code is put right.",
+  "link": {
+   "label": "Technical debt, Martin Fowler",
+   "url": "https://martinfowler.com/bliki/TechnicalDebt.html"
+  },
+  "takes": null,
+  "bugs": "The proper repair is scheduled."
+ },
+ {
+  "id": "tag-along-books-libraries",
+  "file": "writing/manual/libraries/tag-along-books-libraries.md",
+  "name": "Plus Ones",
+  "term": "transitive",
+  "also": "tag-along books",
+  "blurb": "One tiny book walks in with a long train of others behind it.",
+  "note": "A transitive dependency is one a project never asked for, needed by something that it did ask for.",
+  "link": {
+   "label": "Transitive dependency, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Transitive_dependency"
+  },
+  "takes": null,
+  "bugs": "Only the first was invited."
+ },
+ {
+  "id": "tear-calendar-libraries",
+  "file": "writing/manual/libraries/tear-calendar-libraries.md",
+  "name": "Doomsdate",
+  "term": "year 2038",
+  "also": "Year 2038 calendar",
+  "blurb": "Tears off one page too many, lands in 1901 and falls over.",
+  "note": "A signed 32-bit count of seconds since 1970 runs out on 19 January 2038, and the next one reads as December 1901.",
+  "link": {
+   "label": "Year 2038 problem, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Year_2038_problem"
+  },
+  "takes": null,
+  "bugs": "Has given everybody plenty of notice."
+ },
+ {
+  "id": "tower-libraries",
+  "file": "writing/manual/libraries/tower-libraries.md",
+  "name": "Underling",
+  "term": "left-pad",
+  "also": "Tower and tiny block",
+  "blurb": "A contented tower of busy programs rests one end on a very small block that is getting tired.",
+  "note": "In 2016 the removal of left-pad, a package of 11 lines, broke builds across many projects until it was restored.",
+  "link": {
+   "label": "npm left-pad incident, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Npm_left-pad_incident"
+  },
+  "takes": {
+   "text": "An xkcd comic in which all modern infrastructure leans on one thankless little project.",
+   "url": "https://xkcd.com/2347/"
+  },
+  "bugs": "The tower thanks it roughly once per collapse."
+ },
+ {
+  "id": "two-trip-pigeon-linker",
+  "file": "writing/manual/libraries/two-trip-pigeon-linker.md",
+  "name": "Homer",
+  "term": "lazy binding",
+  "also": "Second-time pigeon",
+  "blurb": "Wanders all over on the first trip and flies dead straight on the second.",
+  "note": "With lazy binding, a library function is looked up only when it is first called, and later calls go straight there.",
+  "link": {
+   "label": "Dynamic linker, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dynamic_linker"
+  },
+  "takes": {
+   "text": "Homing pigeons, bred to find their way back over very long distances.",
+   "url": "https://en.wikipedia.org/wiki/Homing_pigeon"
+  },
+  "bugs": "Describes the first trip as research."
+ },
+ {
+  "id": "barrel-organ-me-minix-user",
+  "file": "writing/manual/userspace/barrel-organ-me-minix-user.md",
+  "name": "Signature Tune",
+  "term": "code signing",
+  "also": "choosy barrel organ",
+  "blurb": "Spits out any card that lacks a seal and plays the sealed one with pleasure.",
+  "note": "Signed code carries proof of who made it and that nobody has altered it since.",
+  "link": {
+   "label": "Code signing, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Code_signing"
+  },
+  "takes": null,
+  "bugs": "Judges the seal, not the music."
+ },
+ {
+  "id": "cage-gerbil-userspace",
+  "file": "writing/manual/userspace/cage-gerbil-userspace.md",
+  "name": "Small World",
+  "term": "namespaces",
+  "also": "Container gerbil",
+  "blurb": "A gerbil runs about its whole kingdom and bumps into the bars whenever it reaches further.",
+  "note": "Linux namespaces give a container its own view of process numbers, mounts and network, on a kernel it shares.",
+  "link": {
+   "label": "namespaces(7), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man7/namespaces.7.html"
+  },
+  "takes": null,
+  "bugs": "Believes itself to be process number one."
+ },
+ {
+  "id": "cow-kernel-mm",
+  "file": "writing/manual/userspace/cow-kernel-mm.md",
+  "name": "Copycow",
+  "term": "copy-on-write",
+  "also": "Copy-on-write cow",
+  "blurb": "One animal does for two until a patch needs changing, and only then are there two.",
+  "note": "After a fork, parent and child share the same memory, and a page is copied only when one of them writes to it.",
+  "link": {
+   "label": "Copy-on-write, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Copy-on-write"
+  },
+  "takes": null,
+  "bugs": "Puts off everything else as well."
+ },
+ {
+  "id": "cricket-me-minix-user",
+  "file": "writing/manual/userspace/cricket-me-minix-user.md",
+  "name": "JiMINIX",
+  "term": "hidden MINIX",
+  "also": "Stowaway cricket",
+  "blurb": "Has been living in the beige case all along, to the surprise of whoever opens it.",
+  "note": "Intel’s Management Engine, a small computer inside the computer, runs on the MINIX 3 operating system since version 11.",
+  "link": {
+   "label": "Intel Management Engine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_Management_Engine"
+  },
+  "takes": {
+   "text": "Jiminy Cricket, the small voice that goes everywhere with Pinocchio.",
+   "url": "https://en.wikipedia.org/wiki/Jiminy_Cricket"
+  },
+  "bugs": "Did not sign the guest book."
+ },
+ {
+  "id": "dipping-bird-userspace",
+  "file": "writing/manual/userspace/dipping-bird-userspace.md",
+  "name": "Yessica",
+  "term": "yes",
+  "also": "Yes bird",
+  "blurb": "Nods without end, and each nod leaves another y on the floor.",
+  "note": "The Unix yes command prints y, or any words it is given, over and over until it is stopped.",
+  "link": {
+   "label": "yes (Unix), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yes_(Unix)"
+  },
+  "takes": {
+   "text": "The drinking bird, a glass toy that dips its beak in water over and over.",
+   "url": "https://en.wikipedia.org/wiki/Drinking_bird"
+  },
+  "bugs": "Has not heard the question."
+ },
+ {
+  "id": "domovoi-userspace",
+  "file": "writing/manual/userspace/domovoi-userspace.md",
+  "name": "Domovoi",
+  "term": "daemon",
+  "also": null,
+  "blurb": "A hairy old house spirit tends the stove unasked, and lets it go cold when nobody thinks of him.",
+  "note": "A daemon is a program that works away in the background with nobody directing it.",
+  "link": {
+   "label": "Daemon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Daemon_(computing)"
+  },
+  "takes": {
+   "text": "The domovoi of Slavic folklore, the spirit who protects a household.",
+   "url": "https://en.wikipedia.org/wiki/Domovoy"
+  },
+  "bugs": "Is noticed mainly when he stops."
+ },
+ {
+  "id": "dormouse-me-minix-user",
+  "file": "writing/manual/userspace/dormouse-me-minix-user.md",
+  "name": "Dormantern",
+  "term": "always on",
+  "also": "Night-shift dormouse",
+  "blurb": "Takes up its light and starts the rounds once the screen has gone to sleep.",
+  "note": "Intel’s Management Engine goes on running while the computer is switched off, as long as the board has power.",
+  "link": {
+   "label": "Intel Management Engine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_Management_Engine"
+  },
+  "takes": null,
+  "bugs": "Reports that all is quiet, to nobody in particular."
+ },
+ {
+  "id": "ghost-tray-me-minix-user",
+  "file": "writing/manual/userspace/ghost-tray-me-minix-user.md",
+  "name": "Disc-embodied",
+  "term": "remote media",
+  "also": "Disc from afar",
+  "blurb": "A cloud lowers a disc into the open tray, and the machine takes it for its own.",
+  "note": "Intel’s remote management can attach a distant disc image to a computer and start the machine from it.",
+  "link": {
+   "label": "Intel AMT, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_Active_Management_Technology"
+  },
+  "takes": null,
+  "bugs": "The tray has never asked where they come from."
+ },
+ {
+  "id": "grep-magnet-userspace",
+  "file": "writing/manual/userspace/grep-magnet-userspace.md",
+  "name": "Get a Grep",
+  "term": "grep",
+  "also": "grep magnet",
+  "blurb": "Passes over a row of paper strips and lifts only the ones marked in red.",
+  "note": "The name grep comes from g/re/p, an ed command that prints every line matching a regular expression.",
+  "link": {
+   "label": "grep, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Grep"
+  },
+  "takes": null,
+  "bugs": "Will not be held responsible for the pattern."
+ },
+ {
+  "id": "hermit-container",
+  "file": "writing/manual/userspace/hermit-container.md",
+  "name": "Hermit Crate",
+  "term": "container image",
+  "also": "Container crab",
+  "blurb": "A crab lives inside a shipping container and takes everything it needs along when it moves.",
+  "note": "A container image packs a program together with the libraries and files that it needs to run.",
+  "link": {
+   "label": "What is an image, Docker",
+   "url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-an-image/"
+  },
+  "takes": null,
+  "bugs": "Says it works inside the box."
+ },
+ {
+  "id": "lost-film-userspace",
+  "file": "writing/manual/userspace/lost-film-userspace.md",
+  "name": "Understudy",
+  "term": "backup",
+  "also": "Clapperboard and copy",
+  "blurb": "When rm eats the big clapperboard, the little one wakes and claps it back together.",
+  "note": "Much of Toy Story 2 was deleted while it was being made, and a copy kept at home saved the film.",
+  "link": {
+   "label": "Toy Story 2, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Toy_Story_2"
+  },
+  "takes": null,
+  "bugs": "The official backups were not working, as it turned out."
+ },
+ {
+  "id": "no-date-userspace",
+  "file": "writing/manual/userspace/no-date-userspace.md",
+  "name": "0tter",
+  "term": "Unix time",
+  "also": "Dateless otter",
+  "blurb": "Loses the date off its front, is left with nought, and dresses for the year that nought implies.",
+  "note": "Unix time counts seconds from the start of 1 January 1970, so a timestamp of zero reads as that date.",
+  "link": {
+   "label": "Unix time, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Unix_time"
+  },
+  "takes": null,
+  "bugs": "Owns the platform shoes and sees no reason to apologise."
+ },
+ {
+  "id": "pipe-inchworm-userspace",
+  "file": "writing/manual/userspace/pipe-inchworm-userspace.md",
+  "name": "STDINchworm",
+  "term": "pipe",
+  "also": "Pipe inchworm",
+  "blurb": "Swallows a marble at one end and hands it out at the other.",
+  "note": "A shell pipe feeds what one program writes straight into the next, through a buffer in the kernel.",
+  "link": {
+   "label": "pipe(7), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man7/pipe.7.html"
+  },
+  "takes": null,
+  "bugs": "Takes no interest in what the marbles are."
+ },
+ {
+  "id": "possum-userspace",
+  "file": "writing/manual/userspace/possum-userspace.md",
+  "name": "Possumbie",
+  "term": "zombie process",
+  "also": "Zombie possum",
+  "blurb": "A young possum lies quite still with its result held up, waiting for its mother to take it.",
+  "note": "A zombie is a process that has finished but keeps its place in the process table until its parent reads the result.",
+  "link": {
+   "label": "Zombie process, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zombie_process"
+  },
+  "takes": {
+   "text": "Playing possum, the habit of dropping as if dead when threatened.",
+   "url": "https://en.wikipedia.org/wiki/Apparent_death"
+  },
+  "bugs": "Cannot be killed, having already seen to that."
+ },
+ {
+  "id": "rabbit",
+  "file": "writing/manual/userspace/rabbit.md",
+  "name": "Bunlimited",
+  "term": "fork bomb",
+  "also": "Fork rabbit",
+  "blurb": "Makes another of itself, as do they all, until the light on the machine turns red.",
+  "note": "A fork bomb is a program that keeps starting copies of itself until the system has no room left.",
+  "link": {
+   "label": "Fork bomb, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fork_bomb"
+  },
+  "takes": {
+   "text": "The fork bomb’s other name, the rabbit virus.",
+   "url": "https://en.wikipedia.org/wiki/Fork_bomb"
+  },
+  "bugs": "The first one says it only wanted some help."
+ },
+ {
+  "id": "tin-comeback-mouse-me-minix-user",
+  "file": "writing/manual/userspace/tin-comeback-mouse-me-minix-user.md",
+  "name": "Karmouse",
+  "term": "restart server",
+  "also": "Wind-up tin mouse",
+  "blurb": "Keels over, is fetched into the watching kennel and trots out again as good as new.",
+  "note": "MINIX 3 has a reincarnation server, which notices a driver that has stopped answering and starts a fresh copy.",
+  "link": {
+   "label": "MINIX 3, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/MINIX_3"
+  },
+  "takes": null,
+  "bugs": "Remembers nothing about last time, which may be why it happens again."
+ },
+ {
+  "id": "zip-bomb-userspace",
+  "file": "writing/manual/userspace/zip-bomb-userspace.md",
+  "name": "Petapurse",
+  "term": "zip bomb",
+  "also": "bottomless purse",
+  "blurb": "A small pink clasp opens on more of the same until the pile buries it, then swallows the lot.",
+  "note": "The file 42.zip is 42 kilobytes and unpacks through five layers of nested archives to 4.5 petabytes.",
+  "link": {
+   "label": "Zip bomb, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zip_bomb"
+  },
+  "takes": null,
+  "bugs": "Fits in any pocket, briefly."
+ },
+ {
+  "id": "arch-shutter-kernel-arch",
+  "file": "writing/manual/kernel/arch-shutter-kernel-arch.md",
+  "name": "Earlid",
+  "term": "masked interrupt",
+  "also": "shuttered ear",
+  "blurb": "Holds a no-entry shutter over its one ear and hears a knock only after lifting it.",
+  "note": "An interrupt that arrives while its line is masked is marked as pending and dealt with afterwards.",
+  "link": {
+   "label": "Generic interrupt handling, Linux kernel",
+   "url": "https://docs.kernel.org/core-api/genericirq.html"
+  },
+  "takes": null,
+  "bugs": "Heard one knock and has no idea there were three."
+ },
+ {
+  "id": "arch-sign-kernel-arch",
+  "file": "writing/manual/kernel/arch-sign-kernel-arch.md",
+  "name": "Double Take",
+  "term": "seqlock",
+  "also": "flip sign",
+  "blurb": "Shows a number halfway through changing with a red cross, and the finished one with a green tick.",
+  "note": "A seqlock reader checks a counter before and after reading, and tries again if a writer got in between.",
+  "link": {
+   "label": "Sequence counters, Linux kernel",
+   "url": "https://docs.kernel.org/locking/seqlock.html"
+  },
+  "takes": null,
+  "bugs": "Has shown a nine that never happened."
+ },
+ {
+  "id": "arch-tumble-kernel-arch",
+  "file": "writing/manual/kernel/arch-tumble-kernel-arch.md",
+  "name": "Net Loss",
+  "term": "triple fault",
+  "also": "three nets",
+  "blurb": "Drops a ball past one hoop, then the next, then the last, after which everything starts over.",
+  "note": "On x86, a fault raised while the processor is handling a double fault is a triple fault, which usually resets the machine.",
+  "link": {
+   "label": "Triple fault, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Triple_fault"
+  },
+  "takes": null,
+  "bugs": "There was never going to be a fourth."
+ },
+ {
+  "id": "b6-r1-key-ring-1",
+  "file": "writing/manual/kernel/b6-r1-key-ring-1.md",
+  "name": "Turnkey",
+  "term": "spinlock",
+  "also": "key keeper",
+  "blurb": "Passes one gold token between spinning tops, and the rest whirl on the spot until it is theirs.",
+  "note": "A thread waiting for a spinlock stays on the processor and loops until the lock is free, instead of going to sleep.",
+  "link": {
+   "label": "Spinlock, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spinlock"
+  },
+  "takes": null,
+  "bugs": "Everyone in the queue looks extremely busy."
+ },
+ {
+  "id": "blk-parity-kernel-block",
+  "file": "writing/manual/kernel/blk-parity-kernel-block.md",
+  "name": "Paradice",
+  "term": "RAID parity",
+  "also": "parity four",
+  "blurb": "Three white cubes and a blue one that shows their total, so that any that pops can be worked out again.",
+  "note": "RAID 5 spreads parity across its disks, so that the contents of any one failed disk can be worked out from the rest.",
+  "link": {
+   "label": "Standard RAID levels, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Standard_RAID_levels"
+  },
+  "takes": null,
+  "bugs": "Lost two at once, one time, and does not discuss it."
+ },
+ {
+  "id": "blk-retry-kernel-block",
+  "file": "writing/manual/kernel/blk-retry-kernel-block.md",
+  "name": "Reel Time",
+  "term": "I/O timeout",
+  "also": "Impatient reel",
+  "blurb": "Knocks on a sleeping drive, watches the dial, knocks again and finally marks it with a red cross.",
+  "note": "Linux puts a time limit on each command it sends to a drive, and may retry or abort one that overruns.",
+  "link": {
+   "label": "SCSI error handling, Linux kernel",
+   "url": "https://docs.kernel.org/scsi/scsi_eh.html"
+  },
+  "takes": null,
+  "bugs": "Calls this patience."
+ },
+ {
+  "id": "bolt-press-me-minix-kern",
+  "file": "writing/manual/kernel/bolt-press-me-minix-kern.md",
+  "name": "Voltmail",
+  "term": "IRQ message",
+  "also": "Lightning folder",
+  "blurb": "Catches a flash from the sky and folds it into an ordinary letter for a driver to read.",
+  "note": "In MINIX 3 a hardware interrupt reaches its driver as a message, like any other.",
+  "link": {
+   "label": "MINIX 3, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/MINIX_3"
+  },
+  "takes": null,
+  "bugs": "Every letter is marked urgent."
+ },
+ {
+  "id": "book-gap-mm-kernel-mm",
+  "file": "writing/manual/kernel/book-gap-mm-kernel-mm.md",
+  "name": "Twofer",
+  "term": "memory compaction",
+  "also": "Two-tile porter",
+  "blurb": "Carries a pair of tiles past plenty of single gaps, none of which will take them.",
+  "note": "Linux sometimes needs one unbroken stretch of memory, and can move pages about until there is one.",
+  "link": {
+   "label": "Memory concepts, Linux kernel",
+   "url": "https://docs.kernel.org/admin-guide/mm/concepts.html"
+  },
+  "takes": null,
+  "bugs": "Has been told to put one down and will not hear of it."
+ },
+ {
+  "id": "bottomless-bin-kernel-vfs",
+  "file": "writing/manual/kernel/bottomless-bin-kernel-vfs.md",
+  "name": "Devin Null",
+  "term": "",
+  "also": "Bottomless bin",
+  "blurb": "Swallows any amount of paper, tips itself over and shows nothing inside.",
+  "note": "Anything written to /dev/null is thrown away, and the write is still reported as a success.",
+  "link": {
+   "label": "Null device, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Null_device"
+  },
+  "takes": null,
+  "bugs": "Accepts all complaints."
+ },
+ {
+  "id": "card-swapper-kernel-entry",
+  "file": "writing/manual/kernel/card-swapper-kernel-entry.md",
+  "name": "Officer Overlook",
+  "term": "double fetch",
+  "also": "inspector",
+  "blurb": "Ticks a card as sound, then stamps whatever a quick hand has put in its place.",
+  "note": "A double fetch is a kernel bug: user memory is read twice, and somebody changes it between the two reads.",
+  "link": {
+   "label": "A study of double fetches, USENIX",
+   "url": "https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/wang-pengfei"
+  },
+  "takes": null,
+  "bugs": "Has never thought to look twice at the thing it looks at twice."
+ },
+ {
+  "id": "cat-kernel",
+  "file": "writing/manual/kernel/cat-kernel.md",
+  "name": "Purrpetrator",
+  "term": "tainted kernel",
+  "also": "Tainted cat",
+  "blurb": "Puts a paw in a locked box it cannot see into and wears the purple stain from then on.",
+  "note": "Loading a proprietary module taints the Linux kernel, and it stays tainted even after the module is unloaded.",
+  "link": {
+   "label": "Tainted kernels, Linux kernel",
+   "url": "https://docs.kernel.org/admin-guide/tainted-kernels.html"
+  },
+  "takes": null,
+  "bugs": "Washing does not help."
+ }
+]

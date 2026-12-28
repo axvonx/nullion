@@ -1,11 +1,14 @@
-# The mirrored pair
+# Duckplicates
 
 id: mirror-ducks-kernel-block · tag: RAID-1 · kind: critter · rarity: uncommon · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Two ducks that copy whatever lands on either one until they match again.
+also: mirrored pair · term: RAID mirroring
 
-> RAID 1 writes the same data to two or more disks, so the array survives while any one of them still works.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Two birds copy whatever lands on either one until they match again.
+
+> RAID 1 writes the same data to two or more disks, so nothing is lost while any one of them still works.
+[Standard RAID levels, Wikipedia](https://en.wikipedia.org/wiki/Standard_RAID_levels)
 
 ## Sightings
 - kernel · cast:mirror-ducks-kernel-block

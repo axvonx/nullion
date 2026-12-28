@@ -1,0 +1,767 @@
+[
+ {
+  "id": "dangling-shadow-userspace",
+  "file": "writing/manual/kernel/dangling-shadow-userspace.md",
+  "name": "Pointless",
+  "term": "dangling link",
+  "also": "Dangling link",
+  "blurb": "An arm aims at an empty square on the floor where a folder used to be.",
+  "note": "A symbolic link stores a path and not the file itself, so it can go on pointing after the file is gone.",
+  "link": {
+   "label": "symlink(7), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man7/symlink.7.html"
+  },
+  "takes": null,
+  "bugs": "Is certain it was there a moment ago."
+ },
+ {
+  "id": "dormouse-kernel-sched",
+  "file": "writing/manual/kernel/dormouse-kernel-sched.md",
+  "name": "Dormail",
+  "term": "blocked task",
+  "also": "Blocked dormouse",
+  "blurb": "Sleeps over a teacup until a letter arrives, deals with it, and goes straight back to sleep.",
+  "note": "A task that is waiting for input is blocked: it is given no processor time until the input arrives.",
+  "link": {
+   "label": "Process state, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Process_state"
+  },
+  "takes": {
+   "text": "The Dormouse at the Mad Hatter’s tea party, who will not stay awake.",
+   "url": "https://en.wikipedia.org/wiki/The_Dormouse"
+  },
+  "bugs": "Reads only the first line."
+ },
+ {
+  "id": "dormouse-kernel",
+  "file": "writing/manual/kernel/dormouse-kernel.md",
+  "name": "Hibernacorn",
+  "term": "hibernation",
+  "also": "Hibernating dormouse",
+  "blurb": "Packs its nuts away, pulls the plug and lies under the snow until it can carry on exactly where it stopped.",
+  "note": "Hibernation writes the contents of memory to disk, powers the computer off and restores them at the next start.",
+  "link": {
+   "label": "Hibernation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hibernation_(computing)"
+  },
+  "takes": null,
+  "bugs": "Wakes convinced that it is still Tuesday."
+ },
+ {
+  "id": "fair-jug-kernel-sched",
+  "file": "writing/manual/kernel/fair-jug-kernel-sched.md",
+  "name": "Jugstice",
+  "term": "fair scheduling",
+  "also": "fair jug",
+  "blurb": "Pours for whichever glass has had the least so far.",
+  "note": "A fair scheduler runs the task that has had the least processor time so far.",
+  "link": {
+   "label": "CFS scheduler, Linux kernel",
+   "url": "https://docs.kernel.org/scheduler/sched-design-CFS.html"
+  },
+  "takes": null,
+  "bugs": "The glasses still compare."
+ },
+ {
+  "id": "gauge-crab-kernel-vfs",
+  "file": "writing/manual/kernel/gauge-crab-kernel-vfs.md",
+  "name": "Trolleyglot",
+  "term": "VFS",
+  "also": "Any-rail trolley",
+  "blurb": "Refits its wheels to whatever track comes next and rolls on as before.",
+  "note": "A virtual file system lets programs use very different kinds of storage, local or across a network, in the same way.",
+  "link": {
+   "label": "Virtual file system, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Virtual_file_system"
+  },
+  "takes": null,
+  "bugs": "Has an accent on all of them."
+ },
+ {
+  "id": "golem-firmware",
+  "file": "writing/manual/kernel/golem-firmware.md",
+  "name": "Golem",
+  "term": "boot signature",
+  "also": null,
+  "blurb": "Wakes as clay with 55 AA lit on his brow, stands guard, and turns grey when a hand wipes the word away.",
+  "note": "A PC boot sector ends with the two bytes 55 AA, the signature that marks it as something to boot from.",
+  "link": {
+   "label": "Master boot record, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Master_boot_record"
+  },
+  "takes": {
+   "text": "The golem of Jewish folklore, a figure of clay brought to life by ritual.",
+   "url": "https://en.wikipedia.org/wiki/Golem"
+  },
+  "bugs": "Cannot be reasoned with, only signed."
+ },
+ {
+  "id": "gremlin-drivers",
+  "file": "writing/manual/kernel/gremlin-drivers.md",
+  "name": "Gremlin",
+  "term": "heisenbug",
+  "also": null,
+  "blurb": "Jams whatever machine is nearest, and when noticed vanishes into his own goggles, leaving it in working order.",
+  "note": "Some faults vanish when someone tries to observe them, often because looking alters the timing.",
+  "link": {
+   "label": "Heisenbug, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Heisenbug"
+  },
+  "takes": {
+   "text": "The gremlins that British airmen blamed for faults in their aircraft.",
+   "url": "https://en.wikipedia.org/wiki/Gremlin"
+  },
+  "bugs": "Cannot reproduce."
+ },
+ {
+  "id": "hasty-disk-kernel-block",
+  "file": "writing/manual/kernel/hasty-disk-kernel-block.md",
+  "name": "Diskingenuous",
+  "term": "write cache",
+  "also": "hasty disk",
+  "blurb": "Raises a green tick for the page in its hand and only afterwards gets round to storing it.",
+  "note": "A drive with a volatile cache can report a write as done before it is safe, until it is told to flush.",
+  "link": {
+   "label": "Write-back cache control, Linux kernel",
+   "url": "https://docs.kernel.org/block/writeback_cache_control.html"
+  },
+  "takes": null,
+  "bugs": "Has never once lost data that it will admit to."
+ },
+ {
+  "id": "idle-bot-kernel",
+  "file": "writing/manual/kernel/idle-bot-kernel.md",
+  "name": "Yawnix",
+  "term": "idle task",
+  "also": "Idle bot",
+  "blurb": "Naps on the one warm spot and shuffles off the moment a gear with real work turns up.",
+  "note": "When no task is ready, the system runs an idle task, which can halt the processor until something interrupts it.",
+  "link": {
+   "label": "Idle (CPU), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Idle_(CPU)"
+  },
+  "takes": null,
+  "bugs": "Accounts for most of the hours worked."
+ },
+ {
+  "id": "kb-pallet",
+  "file": "writing/manual/kernel/kb-pallet.md",
+  "name": "Crate Minds",
+  "term": "merged request",
+  "also": "Request pallet",
+  "blurb": "Four boxes strapped into one load, so that the disk needs to be bothered only once.",
+  "note": "Linux can merge requests for neighbouring sectors, so that several small reads reach the disk as one.",
+  "link": {
+   "label": "Multi-queue block layer, Linux kernel",
+   "url": "https://docs.kernel.org/block/blk-mq.html"
+  },
+  "takes": null,
+  "bugs": "Nobody knows which of the four was in a hurry."
+ },
+ {
+  "id": "km-reclaim",
+  "file": "writing/manual/kernel/km-reclaim.md",
+  "name": "Broom Service",
+  "term": "direct reclaim",
+  "also": "Reclaim cart",
+  "blurb": "A cart with two bins, parked until free space runs low.",
+  "note": "When free memory is nearly gone, Linux makes a program that asks for more wait until enough has been cleared.",
+  "link": {
+   "label": "Memory concepts, Linux kernel",
+   "url": "https://docs.kernel.org/admin-guide/mm/concepts.html"
+  },
+  "takes": null,
+  "bugs": "The sign on the handle says do not disturb."
+ },
+ {
+  "id": "kr-watchdog",
+  "file": "writing/manual/kernel/kr-watchdog.md",
+  "name": "Hourglast",
+  "term": "watchdog",
+  "also": "Watchdog Hourglass",
+  "blurb": "Sand runs in a frame that must be turned in time, or the whole machine is started again.",
+  "note": "A watchdog timer resets a computer whose software stops checking in.",
+  "link": {
+   "label": "Watchdog API, Linux kernel",
+   "url": "https://docs.kernel.org/watchdog/watchdog-api.html"
+  },
+  "takes": null,
+  "bugs": "Does not accept notes from a doctor."
+ },
+ {
+  "id": "leap-second-kernel-arch",
+  "file": "writing/manual/kernel/leap-second-kernel-arch.md",
+  "name": "Leap Second",
+  "term": "",
+  "also": "Leap-second jerboa",
+  "blurb": "Hops one stone at a time until the clock reads 23:59:60, where there is no stone, and runs hot in mid-air.",
+  "note": "The extra second added in 2012 set off a Linux bug that left many servers running at full load.",
+  "link": {
+   "label": "The 2012 leap second, LWN",
+   "url": "https://lwn.net/Articles/504744/"
+  },
+  "takes": null,
+  "bugs": "Looks down, which is the mistake."
+ },
+ {
+  "id": "lost-found-sack-kernel-vfs",
+  "file": "writing/manual/kernel/lost-found-sack-kernel-vfs.md",
+  "name": "Lost+Found",
+  "term": "",
+  "also": "Lost property box",
+  "blurb": "Takes in the pages that lightning has left without a name or a folder, and gives each a number.",
+  "note": "After a crash, fsck puts files whose names cannot be recovered into a folder called lost+found.",
+  "link": {
+   "label": "fsck, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fsck"
+  },
+  "takes": null,
+  "bugs": "Nobody has ever come to collect number 12."
+ },
+ {
+  "id": "mirror-ducks-kernel-block",
+  "file": "writing/manual/kernel/mirror-ducks-kernel-block.md",
+  "name": "Duckplicates",
+  "term": "RAID mirroring",
+  "also": "mirrored pair",
+  "blurb": "Two birds copy whatever lands on either one until they match again.",
+  "note": "RAID 1 writes the same data to two or more disks, so nothing is lost while any one of them still works.",
+  "link": {
+   "label": "Standard RAID levels, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Standard_RAID_levels"
+  },
+  "takes": null,
+  "bugs": "Also copies mistakes, promptly and in full."
+ },
+ {
+  "id": "mm-squeeze-kernel-mm",
+  "file": "writing/manual/kernel/mm-squeeze-kernel-mm.md",
+  "name": "Compressario",
+  "term": "zswap",
+  "also": "squeeze-box",
+  "blurb": "Presses a stack of paper flat, carries it about and returns it at full height when asked.",
+  "note": "Linux can keep swapped pages squeezed in memory, spending some processor time to avoid the slower disk.",
+  "link": {
+   "label": "zswap, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zswap"
+  },
+  "takes": null,
+  "bugs": "Sits on its own suitcase."
+ },
+ {
+  "id": "mm-tiles-kernel-mm",
+  "file": "writing/manual/kernel/mm-tiles-kernel-mm.md",
+  "name": "Versatile",
+  "term": "huge pages",
+  "also": "loose floor",
+  "blurb": "Small squares line up, fuse into a large one and later burst apart again.",
+  "note": "Linux can join many small pages of memory into one huge page, and split it again when memory runs short.",
+  "link": {
+   "label": "Transparent hugepages, Linux kernel",
+   "url": "https://docs.kernel.org/admin-guide/mm/transhuge.html"
+  },
+  "takes": null,
+  "bugs": "Never the same floor twice."
+ },
+ {
+  "id": "mm-wire-kernel-mm",
+  "file": "writing/manual/kernel/mm-wire-kernel-mm.md",
+  "name": "Hollow Promise",
+  "term": "demand paging",
+  "also": "empty promise",
+  "blurb": "Stands as a wire frame that is filled in only where something has actually touched it.",
+  "note": "With demand paging, a page is brought into physical memory only when a program tries to use it.",
+  "link": {
+   "label": "Demand paging, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Demand_paging"
+  },
+  "takes": null,
+  "bugs": "Has promised considerably more than it owns."
+ },
+ {
+  "id": "mode-hat-kernel-entry",
+  "file": "writing/manual/kernel/mode-hat-kernel-entry.md",
+  "name": "Mode Hatter",
+  "term": "system call",
+  "also": "Two-hat runner",
+  "blurb": "Crosses the line, changes caps, does the privileged errand and changes back on the return.",
+  "note": "A system call switches the processor from user mode to kernel mode, and back again when the work is done.",
+  "link": {
+   "label": "System call, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/System_call"
+  },
+  "takes": {
+   "text": "The Mad Hatter of Alice’s Adventures in Wonderland.",
+   "url": "https://en.wikipedia.org/wiki/Mad_Hatter"
+  },
+  "bugs": "Has been caught halfway in the wrong cap."
+ },
+ {
+  "id": "mount-pot-kernel-vfs",
+  "file": "writing/manual/kernel/mount-pot-kernel-vfs.md",
+  "name": "Branch Manager",
+  "term": "mount",
+  "also": "Walking tree pot",
+  "blurb": "A walking pot carries a small tree up to a sawn-off limb of the big one, plants itself there and later walks off.",
+  "note": "Mounting attaches the files on a device to one place in the big tree of files, and unmounting detaches them.",
+  "link": {
+   "label": "mount(8), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man8/mount.8.html"
+  },
+  "takes": null,
+  "bugs": "Will not leave while anyone is using it."
+ },
+ {
+  "id": "night-sweeper-kernel-mm",
+  "file": "writing/manual/kernel/night-sweeper-kernel-mm.md",
+  "name": "Sweepwalker",
+  "term": "kswapd",
+  "also": "sweeper",
+  "blurb": "Dozes until the crumbs pile up, clears the floor and dozes off again.",
+  "note": "The Linux thread kswapd wakes when free memory runs low and clears out pages until there is enough.",
+  "link": {
+   "label": "Memory concepts, Linux kernel",
+   "url": "https://docs.kernel.org/admin-guide/mm/concepts.html"
+  },
+  "takes": null,
+  "bugs": "Now and then sweeps up something that was wanted."
+ },
+ {
+  "id": "panic-hen-kernel",
+  "file": "writing/manual/kernel/panic-hen-kernel.md",
+  "name": "Henpanicked",
+  "term": "kernel panic",
+  "also": "Panic hen",
+  "blurb": "Stops dead at a fault there is no coming back from and blinks the two lamps on its head.",
+  "note": "A Linux kernel panic stops the machine and makes the lights on the keyboard blink.",
+  "link": {
+   "label": "Kernel panic, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kernel_panic"
+  },
+  "takes": null,
+  "bugs": "Lays no more eggs until someone presses the button."
+ },
+ {
+  "id": "pantograph-me-minix-kern",
+  "file": "writing/manual/kernel/pantograph-me-minix-kern.md",
+  "name": "Pantocopier",
+  "term": "message passing",
+  "also": "pantograph",
+  "blurb": "Peers at a house on one side of a wall and draws the same house on the other.",
+  "note": "In MINIX the parts of the system are kept apart and talk only by messages, which the kernel copies across.",
+  "link": {
+   "label": "MINIX 3, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/MINIX_3"
+  },
+  "takes": {
+   "text": "The pantograph, a jointed frame that copies a drawing as it is traced.",
+   "url": "https://en.wikipedia.org/wiki/Pantograph"
+  },
+  "bugs": "Copies the smudges too."
+ },
+ {
+  "id": "patch-walker-kernel",
+  "file": "writing/manual/kernel/patch-walker-kernel.md",
+  "name": "Legacy",
+  "term": "live patching",
+  "also": "stride-mender",
+  "blurb": "Swaps a rusty limb for a new one in the middle of a walk and never misses a step.",
+  "note": "Live patching sends calls meant for a faulty kernel function to a fixed one, without a restart.",
+  "link": {
+   "label": "Livepatch, Linux kernel",
+   "url": "https://docs.kernel.org/livepatch/livepatch.html"
+  },
+  "takes": null,
+  "bugs": "Three to go."
+ },
+ {
+  "id": "picky-toad-kernel-entry",
+  "file": "writing/manual/kernel/picky-toad-kernel-entry.md",
+  "name": "Toadblock",
+  "term": "seccomp",
+  "also": "Picky toad",
+  "blurb": "Swallows the round callers through its barred mouth and turns the square one away.",
+  "note": "Seccomp limits which system calls a process may make, and the kernel can kill a process that tries another.",
+  "link": {
+   "label": "seccomp, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Seccomp"
+  },
+  "takes": null,
+  "bugs": "Has never explained the rule about squares."
+ },
+ {
+  "id": "raccoon-kernel",
+  "file": "writing/manual/kernel/raccoon-kernel.md",
+  "name": "Wash Panda",
+  "term": "zeroed pages",
+  "also": "Washing raccoon",
+  "blurb": "Scrubs each scribbled page until nothing is left on it, then adds it to a clean stack.",
+  "note": "New memory from Linux arrives filled with zeros, so nothing that a previous owner wrote can be read from it.",
+  "link": {
+   "label": "mmap(2), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man2/mmap.2.html"
+  },
+  "takes": null,
+  "bugs": "Has washed a few pages that were only being dried."
+ },
+ {
+  "id": "round-robin-kernel-sched",
+  "file": "writing/manual/kernel/round-robin-kernel-sched.md",
+  "name": "Round Robin",
+  "term": "",
+  "also": "robin",
+  "blurb": "Hops the same number of times for every chick on the ring, stops to be wound up and carries on.",
+  "note": "This kind of scheduling gives each task an equal slice of time, one after another in a circle.",
+  "link": {
+   "label": "Round-robin scheduling, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Round-robin_scheduling"
+  },
+  "takes": null,
+  "bugs": "Every chick believes it was skipped."
+ },
+ {
+  "id": "rowhammer-ept",
+  "file": "writing/manual/kernel/rowhammer-ept.md",
+  "name": "Woodpeckerror",
+  "term": "Rowhammer",
+  "also": "hammering woodpecker",
+  "blurb": "Hammers one row of bricks over and over until bricks in the rows beside it turn over.",
+  "note": "Reading one row of a memory chip fast and often enough can flip bits in the rows next to it.",
+  "link": {
+   "label": "Rowhammer, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Row_hammer"
+  },
+  "takes": null,
+  "bugs": "Has not touched the bricks in question and can prove it."
+ },
+ {
+  "id": "runaway-quill-mm-kernel-mm",
+  "file": "writing/manual/kernel/runaway-quill-mm-kernel-mm.md",
+  "name": "Quillotine",
+  "term": "guard page",
+  "also": "Guard page quill",
+  "blurb": "A feather scribbles along a row of cells without looking and stops short at the red one.",
+  "note": "A page nobody may touch can be placed after a buffer, so that a write running off the end fails at once.",
+  "link": {
+   "label": "Electric Fence, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electric_Fence"
+  },
+  "takes": null,
+  "bugs": "Was in the middle of a senten."
+ },
+ {
+  "id": "sandglass-runner-me-minix-kern",
+  "file": "writing/manual/kernel/sandglass-runner-me-minix-kern.md",
+  "name": "Sandstill",
+  "term": "time slice",
+  "also": "Sandglass runner",
+  "blurb": "Runs until its glass is empty, then waits for a hand from above to say what happens next.",
+  "note": "In MINIX 3, a scheduler outside the kernel decides what happens to a process that has used up its time.",
+  "link": {
+   "label": "User-space scheduling, MINIX 3",
+   "url": "https://wiki.minix3.org/doku.php?id=developersguide:userspacescheduling"
+  },
+  "takes": null,
+  "bugs": "Suspects that its glass is smaller than the others."
+ },
+ {
+  "id": "sch-sofa-kernel-sched",
+  "file": "writing/manual/kernel/sch-sofa-kernel-sched.md",
+  "name": "Traffic Jamb",
+  "term": "convoy effect",
+  "also": "long sofa",
+  "blurb": "A sofa wedges itself in the only doorway while three wind-up toys wait behind it for a moment’s work each.",
+  "note": "In the convoy effect, short jobs queued behind one long job wait far longer than their own work takes.",
+  "link": {
+   "label": "Scheduling, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Scheduling_(computing)"
+  },
+  "takes": null,
+  "bugs": "Is nearly through, and has been for some time."
+ },
+ {
+  "id": "shouting-disks-kernel-block",
+  "file": "writing/manual/kernel/shouting-disks-kernel-block.md",
+  "name": "Decibellow",
+  "term": "vibration",
+  "also": "shouted-at disks",
+  "blurb": "A howler shouts into a stack of platters, which lose their place until the stack reaches over and shuts his mouth.",
+  "note": "In a well-known video of 2008, an engineer shouts at a rack of disks and they visibly slow down.",
+  "link": {
+   "label": "Shouting in the Datacenter, YouTube",
+   "url": "https://www.youtube.com/watch?v=tDacjrSCeq4"
+  },
+  "takes": null,
+  "bugs": "Prefers to be asked quietly."
+ },
+ {
+  "id": "slip-mouth-kernel-entry",
+  "file": "writing/manual/kernel/slip-mouth-kernel-entry.md",
+  "name": "Errnold",
+  "term": "errno",
+  "also": "slip-giver",
+  "blurb": "Refuses a request politely, with a numbered slip from its mouth that says why.",
+  "note": "On Linux a failed call leaves behind an error number, such as 2 for a file that does not exist.",
+  "link": {
+   "label": "errno(3), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man3/errno.3.html"
+  },
+  "takes": null,
+  "bugs": "Thirteen is not an insult, only permission denied."
+ },
+ {
+  "id": "space-goose-smram",
+  "file": "writing/manual/kernel/space-goose-smram.md",
+  "name": "Goosebump",
+  "term": "bit flip",
+  "also": "goose from space",
+  "blurb": "Takes a spark from above in the number that sets her neck length and finds herself much taller.",
+  "note": "A bit flipped by a cosmic ray was blamed for 4,096 extra votes in a Belgian election in 2003.",
+  "link": {
+   "label": "Single-event upset, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Single-event_upset"
+  },
+  "takes": null,
+  "bugs": "Three was a perfectly good length."
+ },
+ {
+  "id": "stone-sleeper-kernel",
+  "file": "writing/manual/kernel/stone-sleeper-kernel.md",
+  "name": "Bedrock",
+  "term": "D state",
+  "also": "Stone sleeper",
+  "blurb": "Sits as a lantern, ignoring every order to die until the bell it is waiting for rings.",
+  "note": "A process in uninterruptible sleep, marked D by ps, ignores even an order to die until its wait is over.",
+  "link": {
+   "label": "sleep, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sleep_(system_call)"
+  },
+  "takes": null,
+  "bugs": "Has outlasted several administrators."
+ },
+ {
+  "id": "tick-clock-kernel-arch",
+  "file": "writing/manual/kernel/tick-clock-kernel-arch.md",
+  "name": "Ticktator",
+  "term": "timer tick",
+  "also": "Timer tick",
+  "blurb": "Rings at a steady beat to call the processor back, and dozes off when there is nothing to call it for.",
+  "note": "A regular timer interrupt hands control back to the kernel, and Linux can leave it out while a processor is idle.",
+  "link": {
+   "label": "Reducing ticks, Linux kernel",
+   "url": "https://docs.kernel.org/timers/no_hz.html"
+  },
+  "takes": null,
+  "bugs": "Takes full credit for the time."
+ },
+ {
+  "id": "two-armed-juggler-kernel-mm",
+  "file": "writing/manual/kernel/two-armed-juggler-kernel-mm.md",
+  "name": "Thrash Talker",
+  "term": "thrashing",
+  "also": "Two-armed juggler",
+  "blurb": "Runs pages to and from the cabinet so busily that the work on the screen stays at zero.",
+  "note": "A thrashing system spends its time moving memory to disk and back, and gets very little else done.",
+  "link": {
+   "label": "Thrashing, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thrashing_(computer_science)"
+  },
+  "takes": null,
+  "bugs": "Has asked for more arms, which is the wrong part."
+ },
+ {
+  "id": "two-name-page-kernel-vfs",
+  "file": "writing/manual/kernel/two-name-page-kernel-vfs.md",
+  "name": "Tag Team",
+  "term": "hard link",
+  "also": "Two-name page",
+  "blurb": "Hangs from a rail by its labels and stays up as long as one of them holds.",
+  "note": "A file with several names is removed only when the last name is gone and no program still has it open.",
+  "link": {
+   "label": "unlink(2), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man2/unlink.2.html"
+  },
+  "takes": null,
+  "bugs": "Neither name is the real one."
+ },
+ {
+  "id": "walrus-runtime",
+  "file": "writing/manual/kernel/walrus-runtime.md",
+  "name": "Tuskmaster",
+  "term": "compaction",
+  "also": "Compacting walrus",
+  "blurb": "Shoves the scattered blocks up against one another until the gaps between them make one long space.",
+  "note": "Some garbage collectors slide everything still in use together, which leaves the free memory in one piece.",
+  "link": {
+   "label": "Mark–compact algorithm, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mark%E2%80%93compact_algorithm"
+  },
+  "takes": null,
+  "bugs": "Has never asked whether a block was comfortable."
+ },
+ {
+  "id": "crit-kernel-entry-alt",
+  "file": "writing/manual/kernel-entry/crit-kernel-entry-alt.md",
+  "name": "Courier New",
+  "term": "syscall number",
+  "also": "Hooded Courier",
+  "blurb": "Sits in a magenta hood with a sealed scroll under one arm, then hops on to its next stop.",
+  "note": "A program asks Linux for a service by number, left in a register for the kernel to read.",
+  "link": {
+   "label": "syscall(2), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man2/syscall.2.html"
+  },
+  "takes": null,
+  "bugs": "Every letter takes up exactly the same room."
+ },
+ {
+  "id": "ks-balance",
+  "file": "writing/manual/kernel-sched/ks-balance.md",
+  "name": "See Level",
+  "term": "load balancing",
+  "also": "Load-Balance Seesaw",
+  "blurb": "Shifts crates from the heavy end to the light one until the plank sits about even.",
+  "note": "Linux looks for the busiest processor now and then, and moves some of its tasks to one with less to do.",
+  "link": {
+   "label": "Scheduler domains, Linux kernel",
+   "url": "https://docs.kernel.org/scheduler/sched-domains.html"
+  },
+  "takes": null,
+  "bugs": "Is most tiring to watch when it is working."
+ },
+ {
+  "id": "ks-idle",
+  "file": "writing/manual/kernel-sched/ks-idle.md",
+  "name": "Rock Bottom",
+  "term": "idle states",
+  "also": "Idle Rocker",
+  "blurb": "An empty chair sways gently in a room where nothing needs doing.",
+  "note": "The longer Linux expects a processor to have nothing to do, the deeper the sleep it can choose for it.",
+  "link": {
+   "label": "CPU idle time, Linux kernel",
+   "url": "https://docs.kernel.org/admin-guide/pm/cpuidle.html"
+  },
+  "takes": null,
+  "bugs": "Very busy doing this."
+ },
+ {
+  "id": "ks-nice",
+  "file": "writing/manual/kernel-sched/ks-nice.md",
+  "name": "Nice-o-Meter",
+  "term": "niceness",
+  "also": "Nice Dial",
+  "blurb": "A tall dial, red at one end and green at the other, sets how readily a task gives way.",
+  "note": "Niceness on Linux runs from -20 to 19, and a nicer task gets a smaller share of the processor.",
+  "link": {
+   "label": "nice, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nice_(Unix)"
+  },
+  "takes": null,
+  "bugs": "Goes to 19, for reasons that made sense at the time."
+ },
+ {
+  "id": "ks-switchto",
+  "file": "writing/manual/kernel-sched/ks-switchto.md",
+  "name": "Turncoats",
+  "term": "context switch",
+  "also": "Context Coat Rack",
+  "blurb": "One goes on the peg with its pockets untouched while the other is taken down.",
+  "note": "A context switch saves what one task had in the processor and restores what the next one had.",
+  "link": {
+   "label": "Context switch, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Context_switch"
+  },
+  "takes": null,
+  "bugs": "Somebody has once left with the wrong pockets."
+ },
+ {
+  "id": "ks-timeclock",
+  "file": "writing/manual/kernel-sched/ks-timeclock.md",
+  "name": "Punch Card",
+  "term": "CPU time",
+  "also": "Time clock",
+  "blurb": "Stamps when a turn begins and again when it ends, and keeps all six in a rack.",
+  "note": "The Unix time command tells apart how long a program took and how long the processor really worked on it.",
+  "link": {
+   "label": "time (Unix), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Time_(Unix)"
+  },
+  "takes": null,
+  "bugs": "Waiting does not count as overtime."
+ },
+ {
+  "id": "ks-vruntime",
+  "file": "writing/manual/kernel-sched/ks-vruntime.md",
+  "name": "Odometrio",
+  "term": "vruntime",
+  "also": "Vruntime Odometers",
+  "blurb": "Counters show how long each task has run, with a lamp beside the lowest.",
+  "note": "Linux keeps a virtual running time for each task and uses it to see who is owed a turn.",
+  "link": {
+   "label": "EEVDF scheduler, Linux kernel",
+   "url": "https://docs.kernel.org/scheduler/sched-eevdf.html"
+  },
+  "takes": null,
+  "bugs": "Winding one back is frowned upon."
+ },
+ {
+  "id": "km-pagecache",
+  "file": "writing/manual/kernel-mm/km-pagecache.md",
+  "name": "Cache and Carry",
+  "term": "page cache",
+  "also": "Page Cache Shelves",
+  "blurb": "Iron shelves of equal boxes keep what came up from the disk close at hand.",
+  "note": "Linux keeps file data in memory that nobody else is using, so that reading it again is quick.",
+  "link": {
+   "label": "Page cache, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Page_cache"
+  },
+  "takes": null,
+  "bugs": "The shelves look full, but there is always room."
+ },
+ {
+  "id": "km-readahead",
+  "file": "writing/manual/kernel-mm/km-readahead.md",
+  "name": "Pagehopper",
+  "term": "readahead",
+  "also": "Readahead Hopper",
+  "blurb": "An iron funnel fills its tray with the next sheets before anyone asks.",
+  "note": "Reading ahead loads the next part of a file into memory early, so that a program need not wait for the disk.",
+  "link": {
+   "label": "readahead(2), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man2/readahead.2.html"
+  },
+  "takes": null,
+  "bugs": "Is baffled by anyone who skips to the end."
+ },
+ {
+  "id": "km-swaptank",
+  "file": "writing/manual/kernel-mm/km-swaptank.md",
+  "name": "Tanks for Memory",
+  "term": "swap",
+  "also": "Swap Tank",
+  "blurb": "A riveted vessel takes what will not fit elsewhere and gives it back slowly.",
+  "note": "When memory runs short, the system can move pages out to disk and read them back when they are needed.",
+  "link": {
+   "label": "Memory paging, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Memory_paging"
+  },
+  "takes": null,
+  "bugs": "A busy sight glass is seldom good news."
+ },
+ {
+  "id": "km-writeback",
+  "file": "writing/manual/kernel-mm/km-writeback.md",
+  "name": "Dirty Laundry",
+  "term": "writeback",
+  "also": "Writeback Hamper",
+  "blurb": "A basket of changed pages raises a flag when it is time to carry them to the disk.",
+  "note": "A page changed in memory but not yet on disk is called dirty, and an fsync call makes sure it gets there.",
+  "link": {
+   "label": "fsync(2), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man2/fsync.2.html"
+  },
+  "takes": null,
+  "bugs": "It is aired only at night."
+ }
+]
