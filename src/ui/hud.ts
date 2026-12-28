@@ -339,6 +339,7 @@ ${REVEAL_HTML}`;
         this.root.classList.toggle('end-down', at !== null && at.down > 0);
         this.root.style.setProperty('--end-down', String(at?.down ?? 1));
         this.root.style.setProperty('--end-dim', String(at?.dim ?? 0));
+        this.house.cardAbove(at?.above ?? null);
       },
       atEnd: () => !this.singularity.isAside && !this.house.isOpen,
     });

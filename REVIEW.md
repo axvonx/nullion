@@ -16,6 +16,8 @@ queue current").
 `docs/house.md`; published at your yes, 2026-12-28, with Endless's last screen as recorded. Yours to decide:
 
 - **On your own phone:** checked at a phone's size on a computer only. Is it smooth, and is the little house easy to hit?
+- **Folded at rest** (your ask, 2026-12-28): it comes down when you scroll up past the top of the card. Does a pull on your phone feel right?
+  It is folded too in a room with the card hidden, which is Claude's reading.
 - **The three labels for screen readers** are drafts: `writing/house.md`.
 - **Quick jump** (`pins/quick-jump.md`) is still to be built; Claude's pick is that it uses this house.
 

@@ -2004,9 +2004,22 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       expect(down()).toBe(1);
       expect(h.$('.house-hang').hidden).toBe(false);
       expect(card.querySelectorAll('.eod-stack li')).toHaveLength(33);
+      // The house is whole while the bar comes in, and folds over the last of the way: the card then lies right under it.
+      const px = (name: string) => parseInt(h.mount.style.getPropertyValue(name), 10);
+      Object.defineProperty(h.$('[data-el="endTop"]'), 'offsetHeight', { value: 800 });
+      let t = now + 13500;
+      const topAt = (y: number) => {
+        screen.scrollTop = y;
+        screen.dispatchEvent(new Event('scroll'));
+        for (let i = 0; i < 10; i++) h.hud.update((t += 50), g.depth);
+        return px('--card-top');
+      };
+      expect(topAt(800)).toBe(px('--card-rest'));
+      expect(topAt(780)).toBe(px('--card-rest') + 20);
+      expect(topAt(600)).toBe(px('--card-rest') + 54);
+      expect(topAt(800)).toBe(px('--card-rest'));
 
       // Out into the house, and into another room: the world is back.
-      let t = now + 13500;
       const settle = () => {
         for (let i = 0; i < 40; i++) h.hud.update((t += 50), g.depth);
       };
@@ -2093,6 +2106,51 @@ describe('the house of a finished run', () => {
     expect(h.mount.classList.contains('has-house')).toBe(true);
     expect(h.mount.style.getPropertyValue('--card-top')).toMatch(/^\d+px$/);
     expect(h.hud.wandering).toBe(false);
+  });
+
+  it('keeps to its roof and rock, comes down when scrolled up past the top of the card, and folds as the card is read on', () => {
+    const h = finished();
+    const px = (name: string) => parseInt(h.mount.style.getPropertyValue(name), 10);
+    const tall = () => parseInt(h.key.style.height, 10);
+    const screen = h.$('.console');
+    const wheel = (deltaY: number) => {
+      h.$('[data-el="wordmark"]').dispatchEvent(new WheelEvent('wheel', { deltaY, bubbles: true }));
+      h.settle();
+    };
+    const folded = px('--card-rest');
+    const small = tall();
+    expect(px('--card-top')).toBe(folded);
+    wheel(-120);
+    const whole = px('--card-top');
+    expect(whole - folded).toBe(tall() - small);
+    expect(whole - folded).toBe(14 * Math.ceil(layersFor('daily').filter((l) => l.from <= h.game.depth).length / 2)); // every storey
+    // down again
+    wheel(120);
+    expect(px('--card-top')).toBe(folded);
+    // reading on folds it, and a scroll up only counts at the top
+    wheel(-120);
+    screen.scrollTop = 40;
+    screen.dispatchEvent(new Event('scroll'));
+    h.settle();
+    expect(px('--card-top')).toBe(folded);
+    wheel(-120);
+    expect(px('--card-top')).toBe(folded);
+    screen.scrollTop = 0;
+    // a nudge is not enough
+    wheel(-4);
+    expect(px('--card-top')).toBe(folded);
+    // by key
+    h.press('ArrowUp');
+    h.settle();
+    expect(px('--card-top')).toBe(whole);
+    // whole as the way back out of the big one, folded again in a room
+    wheel(120);
+    h.key.click();
+    h.settle();
+    expect(tall()).toBe(small + whole - folded);
+    h.press('Escape');
+    h.settle();
+    expect(tall()).toBe(small);
   });
 
   it('opens over the world with the card put away, and goes back into a room of the run', () => {

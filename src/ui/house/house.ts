@@ -8,16 +8,17 @@ import { text } from '../../text';
 import { toCss, uiZoom } from '../ui-scale';
 import { sheet, type Pen } from './canvas';
 import { lookFrom, middleOf, nearestRoom, panWithin, planFor, roomAt, roomX, roomY, type Look, type Plan } from './layout';
-import { amberEdge, littleHeight, littleHouse, type LittleHouse } from './little';
+import { amberEdge, littleFold, littleHeight, littleHouse, type LittleHouse } from './little';
 import { clamp, ease, mix, soft, weave } from './noise';
 import { paintAhead, type BigHouse } from './painter';
 import { Pictures } from './pictures';
 import { Plume } from './plume';
-import { SHEET, SHUT_HEIGHT, WindowHouse } from './window';
+import { SHEET, SHUT_FOLD, SHUT_HEIGHT, WindowHouse } from './window';
 
 /**
  * The way back up the stack once a run is over (owner, 2026-12-27/28): a little house hangs from the round panel;
  * pressing it steps out of the room into the big one, every room you came through cut open; pressing a room goes in.
+ * The little one keeps to its roof and its rock, and comes down whole when the player scrolls up past the top of the card.
  * It only shows and asks: where the player stands is the world's (HouseHost.visit), and the game is not touched.
  */
 export interface HouseRun {
@@ -72,6 +73,9 @@ const TAP = 9;
 const PULL = 10;
 /** The little house drops in this long after the end card came up. */
 const WAIT = 0.6;
+/** Folded away or let down in this long; left half way for this long, it goes the way it was going. */
+const FOLD = 0.18;
+const REST = 0.16;
 /** Stills that have not come by then are left for later: the house hangs with their colours. */
 const PATIENCE = 4;
 /** A screen's new shape has to hold this long before the house is made again for it: a dragged window edge has a new one every frame. */
@@ -114,7 +118,8 @@ export class House {
   /** The shape seen last and since when, and the house in the making for it: the old one stays up until that is whole. */
   private shape = { key: '', since: 0 };
   private next: { fitted: Fitted; house: BigHouse | undefined; since: number } | undefined;
-  private day: { house: LittleHouse; hot: HTMLCanvasElement } | undefined;
+  /** The daily's, by how many of its rows are up in its roof: drawn when it first hangs so. */
+  private day: ((up: number) => { house: LittleHouse; hot: HTMLCanvasElement }) | undefined;
   private window: WindowHouse | undefined;
 
   // ---- how it moves
@@ -142,13 +147,21 @@ export class House {
   private sway = 0;
   private swing = 0;
   private pull = 0;
-  private tuck = 0;
+  /** How much of the little house is let down: 0 its roof and rock, 1 all of it. `letTo`: where the player's scrolling has it. */
+  private down = 0;
+  private letTo = 0;
+  private letBy = 0;
+  private letSince = 0;
+  private touching: number | undefined;
+  /** At Endless's last screen the page has it: how far the card is above its place, in the page's pixels. */
+  private above: number | null = null;
+  private roomMade = -1;
 
   // ---- the pointer
   private over: { x: number; y: number } | undefined;
   private overKey: { x: number; y: number } | undefined;
   private grip: { x: number; y: number; moved: number } | undefined;
-  private keyGrip: { x: number; y: number; from: number; moved: number; floors: boolean; touch: boolean } | undefined;
+  private keyGrip: { x: number; y: number; from: number; moved: number; floors: boolean; lets: boolean; touch: boolean } | undefined;
 
   constructor(
     private readonly root: HTMLElement,
@@ -178,6 +191,7 @@ export class House {
     this.wireKey();
     this.wireBig();
     this.wireKeys();
+    this.wireScroll();
   }
 
   /** The whole house is what the player looks at, or is on its way in or out. */
@@ -196,7 +210,7 @@ export class House {
     this.callOff = undefined;
     this.run = run;
     this.wentOut = this.out = this.kicked = false;
-    this.z = this.v = this.drop = this.fall = this.hung = this.sway = this.swing = this.pull = this.tuck = this.since = this.flash = 0;
+    this.z = this.v = this.drop = this.fall = this.hung = this.sway = this.swing = this.pull = this.down = this.letTo = this.letBy = this.since = this.flash = 0;
     this.glide = this.lit = this.wanted = this.focused = this.last = undefined;
     this.house = this.left = undefined;
     this.dim = [];
@@ -238,7 +252,6 @@ export class House {
   private makeRoomForIt() {
     const run = this.run;
     if (!run) return;
-    const h = run.face === 'day' ? littleHeight(run.rooms.length) : SHUT_HEIGHT;
     const bar = this.slots.closest<HTMLElement>('.bar')!;
     const b = bar.getBoundingClientRect(); // it may be on its way in (Endless's last screen)
     const panel = this.slots.getBoundingClientRect();
@@ -247,9 +260,102 @@ export class House {
     const middle = panel.left + panel.width / 2;
     this.hang.style.left = `${Math.round(toCss(Math.min(middle + reach, Math.max(middle - reach, window.innerWidth / 2)) - b.left))}px`;
     this.hang.style.top = `${Math.round(toCss(chip))}px`;
-    const under = run.face === 'day' ? 4 : window.matchMedia('(max-width: 480px)').matches ? 28 : 22;
-    this.root.style.setProperty('--card-top', `${bar.offsetTop + Math.round(toCss(chip)) + 6 + h * 2 + under}px`);
+    const under = run.face === 'day' ? 4 : 14; // the daily's rock ends in a point, which may reach over the card's edge
+    const { whole, fold } = this.sizes(run);
+    const top = bar.offsetTop + Math.round(toCss(chip)) + 6 + under;
+    this.hangsTo = bar.offsetTop + Math.round(toCss(chip)) + HANG_TOP + 8 + whole * 2 + 12; // and the plate it hangs on
+    this.roomMade = this.up(run);
+    this.root.style.setProperty('--card-top', `${top + (whole - this.roomMade) * 2}px`);
+    this.root.style.setProperty('--card-rest', `${top + (whole - fold) * 2}px`);
   }
+  private hangsTo = 0;
+
+  /** The little house's height, and how much of it goes up into the roof, in its own pixels. */
+  private sizes(run: HouseRun) {
+    const n = run.rooms.length;
+    return run.face === 'day' ? { whole: littleHeight(n), fold: littleFold(n) } : { whole: SHUT_HEIGHT, fold: SHUT_FOLD };
+  }
+  private up(run: HouseRun): number {
+    return Math.round((1 - this.down) * this.sizes(run).fold);
+  }
+
+  // ---------------------------------------------------------------------------------------------
+  // Let down by scrolling up
+
+  /** The player scrolls up past the top (or down again, less than nothing), by so many of the page's pixels. */
+  private let(by: number) {
+    if (!this.run || this.out || this.above !== null || by === 0) return;
+    this.letTo = clamp(this.letTo + by / (2 * this.sizes(this.run).fold));
+    this.letBy = by;
+    this.letSince = 0;
+  }
+
+  /** Endless's last screen: the card comes up the page, and the house folds as it comes to its place. `above`: how far it still has to go; null off that page. */
+  cardAbove(above: number | null) {
+    if (above === null && this.above !== null) this.letTo = 0;
+    this.above = above;
+  }
+
+  private wireScroll() {
+    /** Neither the card nor anything under the pointer has anything left to scroll up to. */
+    const atTop = (e: Event) => {
+      if (this.host.cardUp() && this.root.querySelector('.console')!.scrollTop > 0) return false;
+      for (let el = e.target instanceof Element ? e.target : null; el; el = el.parentElement) if (el.scrollTop > 0) return false;
+      return true;
+    };
+    const ours = () => this.run !== undefined && !this.hang.hidden && this.root.isConnected && this.host.keysFree();
+    window.addEventListener(
+      'wheel',
+      (e) => {
+        if (e.defaultPrevented || e.ctrlKey || !ours()) return; // (with Ctrl it is a zoom)
+        const by = toCss(e.deltaY * (e.deltaMode === 1 ? 16 : 1));
+        if (by > 0 || atTop(e)) this.let(-by);
+      },
+      { passive: true },
+    );
+    const one = (e: TouchEvent) => (e.touches.length === 1 && e.target !== this.key ? e.touches[0]!.clientY : undefined);
+    window.addEventListener('touchstart', (e) => (this.touching = one(e)), { passive: true });
+    window.addEventListener(
+      'touchmove',
+      (e) => {
+        const y = one(e);
+        const by = y === undefined || this.touching === undefined ? 0 : toCss(y - this.touching);
+        this.touching = y;
+        if (ours() && (by < 0 || atTop(e))) this.let(by);
+      },
+      { passive: true },
+    );
+    for (const type of ['touchend', 'touchcancel'] as const) window.addEventListener(type, () => (this.touching = undefined), { passive: true });
+    // the card is read on: however it was scrolled, the room is the card's
+    this.root.addEventListener(
+      'scroll',
+      (e) => {
+        if (e.target instanceof Element && e.target.classList.contains('console') && e.target.scrollTop > 2 && this.above === null) this.letTo = 0;
+      },
+      { capture: true, passive: true },
+    );
+    window.addEventListener('keydown', (e) => {
+      if (!['ArrowUp', 'PageUp', 'Home'].includes(e.key) || e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || this.out || !ours() || !atTop(e)) return;
+      this.let(1e4);
+    });
+  }
+
+  /** Whole while it is the way back out of the big house; else as far down as the player has scrolled it. */
+  private fold(dt: number, run: HouseRun, still: boolean) {
+    const { fold } = this.sizes(run);
+    const covered = this.host.cardUp();
+    if (covered !== this.covered) this.letTo = 0;
+    this.covered = covered;
+    this.letSince += dt;
+    if (this.touching === undefined && !this.keyGrip?.lets && this.letSince > REST) this.letTo = this.letTo > (this.letBy > 0 ? 0.25 : 0.75) ? 1 : 0;
+    const paged = covered && this.above !== null;
+    const to = paged ? clamp(this.above! / (2 * fold)) : this.out && !covered ? 1 : this.letTo;
+    const step = dt / (paged ? 0.06 : FOLD);
+    this.down = still || this.hung === 0 ? to : to > this.down ? Math.min(to, this.down + step) : Math.max(to, this.down - step);
+    if (this.window) this.window.up = this.up(run);
+    if (this.up(run) !== this.roomMade) this.makeRoomForIt();
+  }
+  private covered = false;
 
   // ---------------------------------------------------------------------------------------------
   // Out into the house and back
@@ -364,7 +470,7 @@ export class House {
       if (e.button !== 0 || !e.isPrimary) return;
       const p = spot(e);
       this.overKey = p;
-      this.keyGrip = { ...p, from: p.y, moved: 0, floors: this.window?.isOpen ?? false, touch: e.pointerType === 'touch' };
+      this.keyGrip = { ...p, from: p.y, moved: 0, floors: this.window?.isOpen ?? false, lets: !this.window?.isOpen && !this.out && this.letTo < 1 && this.above === null, touch: e.pointerType === 'touch' };
       key.setPointerCapture(e.pointerId);
     });
     key.addEventListener('pointermove', (e) => {
@@ -376,6 +482,7 @@ export class House {
       const dy = p.y - g.y;
       g.moved += Math.abs(p.x - g.x) + Math.abs(dy);
       if (g.floors) this.window?.drag(dy / 2);
+      else if (g.lets) this.let(dy);
       else if (!this.window) this.pull = clamp(p.y - g.from, 0, 14);
       g.x = p.x;
       g.y = p.y;
@@ -402,9 +509,10 @@ export class House {
     key.addEventListener(
       'wheel',
       (e) => {
+        if (!this.window?.isOpen && !this.out) return; // it is let down, or goes up again (wireScroll)
         e.preventDefault();
         if (this.window?.isOpen) this.window.push(e.deltaY * 2.2);
-        else if (this.out) this.push(e.deltaY);
+        else this.push(e.deltaY);
       },
       { passive: false },
     );
@@ -582,8 +690,15 @@ export class House {
     const rooms = run.rooms.map((r, i) => ({ ...r, picture: p.at(i) }));
     if (run.face === 'run') this.window = new WindowHouse(rooms, run.ground, run.total, reducedMotion);
     else {
-      const house = littleHouse(rooms, run.ground);
-      this.day = { house, hot: amberEdge(house.c) };
+      const drawn = new Map<number, { house: LittleHouse; hot: HTMLCanvasElement }>();
+      this.day = (up) => {
+        let d = drawn.get(up);
+        if (!d) {
+          const house = littleHouse(rooms, run.ground, up);
+          drawn.set(up, (d = { house, hot: amberEdge(house.c) }));
+        }
+        return d;
+      };
     }
     this.hang.hidden = false;
   }
@@ -596,7 +711,7 @@ export class House {
     this.card = go(this.card, this.host.cardUp() ? 1 : 0, 3.2);
     if (this.house || !this.out) this.z = go(this.z, this.out ? 1 : 0, 1 / ZOOM); // pressed before it is painted: it opens once it is
     if (this.wanted !== undefined && this.z >= 0.9) this.enter(this.wanted);
-    this.tuck = go(this.tuck, this.plan?.upright && !this.host.cardUp() && !this.window ? 1 : 0, 3);
+    this.fold(dt, run, still);
     this.flash = Math.max(0, this.flash - dt / 1.6);
     // the little house: it drops in on its chains, and swings
     if (!this.keyGrip) this.pull *= Math.exp(-dt * 11);
@@ -629,7 +744,7 @@ export class House {
       this.pan += this.v * dt;
       this.v *= Math.exp(-dt * 3.2);
     }
-    if (this.house) this.pan = panWithin(plan, run.rooms.length, this.house.ridge - this.house.y0, this.pan);
+    if (this.house) this.pan = panWithin(plan, run.rooms.length, this.house.ridge - this.house.y0, this.pan, this.hangsTo * uiZoom());
   }
 
   // ---------------------------------------------------------------------------------------------
@@ -728,7 +843,7 @@ export class House {
     const { window: endless, day } = this;
     if (!endless && !day) return;
     const g = this.hangG;
-    const height = endless ? 440 : day!.house.h * 2 + 64;
+    const height = endless ? 440 : littleHeight(run.rooms.length) * 2 + 64;
     const k = Math.max(1, Math.round((window.devicePixelRatio || 1) * uiZoom()));
     if (this.hangC.width !== HANG_W * k || this.hangC.height !== height * k) {
       this.hangC.width = HANG_W * k;
@@ -740,7 +855,7 @@ export class House {
     g.clearRect(0, 0, HANG_W, height);
     const hot = this.overKey !== undefined || this.key.matches(':focus-visible');
     if (endless) this.drawWindow(endless, hot);
-    else this.drawDay(run, day!, hot);
+    else this.drawDay(run, day!(this.up(run)), hot);
   }
 
   private sized = '';
@@ -789,11 +904,10 @@ export class House {
   private drawDay(run: HouseRun, { house, hot: amber }: { house: LittleHouse; hot: HTMLCanvasElement }, hot: boolean) {
     const g = this.hangG;
     const cx = HANG_W / 2;
-    const tucked = Math.round(ease(this.tuck) * 22);
-    const dy = Math.round(-(1 - this.drop) * (house.h + 12) + this.pull * 0.5 - tucked) * 2 + 8;
+    const dy = Math.round(-(1 - this.drop) * (house.h + 12) + this.pull * 0.5) * 2 + 8;
     const at = (y: number) => Math.round(this.sway * (y + 8) * 0.09) * 2;
-    this.keyAt(92, house.h * 2 + 10 - tucked * 2);
-    this.plate(112, house.h * 2 + 20 - tucked * 2, ease(this.z) * (1 - this.card));
+    this.keyAt(92, house.h * 2 + 10);
+    this.plate(112, house.h * 2 + 20, ease(this.z) * (1 - this.card));
     this.chains(house.h, 30, dy, at);
     // somebody is home: slow puffs, square ones
     for (let i = 0; i < 5; i++) {
@@ -811,6 +925,7 @@ export class House {
     const here = this.here;
     const each = Math.min(0.13, 1.3 / run.rooms.length);
     house.windows.forEach((w, i) => {
+      if (w.h <= 0) return;
       const x = cx + w.x * 2 + at(w.y);
       const y = HANG_TOP + dy + w.y * 2;
       if (this.hung < 0.75 + i * each) {

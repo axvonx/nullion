@@ -14,8 +14,9 @@ export const SHEET = { w: 240, h: 420 } as const;
 const MID = SHEET.w / 4;
 /** Closed: the window's wall and the rock under it. Open: half its width, the height seen, the rock, a room, from one floor to the next, the stairwell. */
 const SHUT = { hw: 15, roof: 14, body: 27, rock: 20 };
-/** How tall it is at rest. */
+/** How tall it is closed, and how much of that goes up into the roof: the window's wall. */
 export const SHUT_HEIGHT = SHUT.roof + 2 + SHUT.body + SHUT.rock;
+export const SHUT_FOLD = SHUT.body;
 const OPEN = { hw: 51, roof: 11, body: 92, rock: 14, rw: 43, rh: 26, step: 17, shaft: 10 };
 /** How quickly it opens, per second; how a scroll dies away. */
 const SPEED = 5;
@@ -98,6 +99,8 @@ export class WindowHouse {
   /** 0 closed, 1 open; and which it is going to. */
   private k = 0;
   private opening = false;
+  /** How many rows of its wall are up in the roof while it is closed: from none to `SHUT_FOLD`. */
+  up = 0;
   /** How far its floors are scrolled, in art pixels, and how fast they go. */
   private y = 0;
   private v = 0;
@@ -127,7 +130,7 @@ export class WindowHouse {
   private size(): Size {
     const k = this.openness;
     const s = (a: number, b: number) => Math.round(mix(a, b, k));
-    return { k, hw: s(SHUT.hw, OPEN.hw), roof: s(SHUT.roof, OPEN.roof), body: s(SHUT.body, OPEN.body), rock: s(SHUT.rock, OPEN.rock) };
+    return { k, hw: s(SHUT.hw, OPEN.hw), roof: s(SHUT.roof, OPEN.roof), body: s(SHUT.body - this.up, OPEN.body), rock: s(SHUT.rock, OPEN.rock) };
   }
   get height() {
     const d = this.size();
@@ -269,14 +272,20 @@ export class WindowHouse {
     g.drawImage(this.shell(d, o.hot), 0, 0);
     if (k < 0.45) {
       g.globalAlpha = 1 - k / 0.45;
-      this.window(blocks(g, 2), top, foot, o.here);
+      g.save();
+      g.beginPath();
+      g.rect(0, top * 2, SHEET.w, SHEET.h);
+      g.clip();
+      this.window(blocks(g, 2), top - this.up, o.here);
+      g.restore();
+      this.sign(blocks(g, 2), foot);
       g.globalAlpha = 1;
     }
     if (k > 0.15) this.inside(d, top, foot, o);
     if (k > 0.9) this.name(foot, o);
   }
 
-  private window(r: Block, top: number, foot: number, here: number) {
+  private window(r: Block, top: number, here: number) {
     const { g } = this;
     const y = top + 2;
     r(MID - 14, y - 1, 28, 23, OUTLINE);
@@ -297,7 +306,10 @@ export class WindowHouse {
     } else r(MID - 12, y + 1, 24, 19, tint);
     r(MID - 15, y + 21, 30, 2, '#c79a62');
     r(MID - 15, y + 23, 30, 1, '#5a3a28');
-    // the sign
+  }
+
+  private sign(r: Block, foot: number) {
+    const { g } = this;
     const s = `${Math.round(this.shown)}/${this.total}`;
     g.font = '16px Silkscreen';
     const w = Math.ceil(g.measureText(s).width / 4) + 3;

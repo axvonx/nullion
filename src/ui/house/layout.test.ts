@@ -46,6 +46,14 @@ describe('the house on any screen', () => {
     for (let i = 0; i < 7; i++) expect(panWithin(p, 7, -240, middleOf(p, i))).toBe(middleOf(p, i)); // every room can be brought to the middle
     expect(panWithin(p, 7, -240, -1e6)).toBeLessThan(0);
   });
+
+  it.each(SCREENS)('%i x %i at %d: looked up at as far as it goes, its ridge is clear of the little house', (W, H, dpr) => {
+    const p = planFor(W, H, dpr);
+    for (const under of [0, 190, 250]) {
+      const look = lookFrom(p, W, H, 0, panWithin(p, 7, -200, -1e6, under), 1);
+      expect(look.y - 200 * look.u).toBeGreaterThan(under - look.u) /* a drawn pixel */;
+    }
+  });
 });
 
 describe('the painted house', () => {

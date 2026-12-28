@@ -14,8 +14,16 @@ was designed, round by round, with its references: `design/way-back/README.md`.
   (`SingularityFinale.aside`).
 - **Where it hangs:** under the round panel, as near the middle of the screen as the panel reaches, and it goes along when the panel
   grows or moves (`makeRoomForIt`; on phones Endless's panel is a row of its own).
+- **Folded at rest** (owner, 2026-12-28): so that it does not keep its room for good, only its roof and its rock hang there, the storeys gone
+  up into the roof, and the card's title is right under it. **Scrolling up past the top of the card** (wheel, finger, ArrowUp, Page Up, Home, or
+  dragging the house itself) lets it down, as fast as the card goes down; left half way it goes on the way it was going. Reading on, or
+  scrolling down, folds it. In a room with the card put away it is folded too. Out in the big house it is always whole, on phones as well
+  (it used to go up behind the panel there, without its roof), and the big one's ridge can be scrolled clear of it.
+- **On Endless's last screen** the page does it: the house comes in whole with the bar and folds over the last of the way, so the card ends right
+  under it (`EndCardHost.ending`'s `above`, `House.cardAbove`; `--card-rest` is where the card starts below the folded house, `--card-top` below
+  the house as it hangs now).
 - **The daily's little house** ('day') has a window for each room, lit where you are.
-  **Endless's** ('run', "One window") shows the room you are in and `18/33`; pointed at, or tapped once, it grows into a small house whose
+  **Endless's** ('run', "One window") shows the room you are in and `18/33`, folded only the number; pointed at, or tapped once, it grows into a small house whose
   floors scroll, and pressing a room there shows that room in the big one.
 - **The big house** goes down to the deepest layer reached. The room you are in goes on living: it is the scene's own canvas, drawn in
   its place. The others are their stills (`StillRoom`).

@@ -98,8 +98,9 @@ export interface EndCardHost {
   /** A visible message (a stats file that could not be read). */
   notify(message: string, kind: 'info' | 'error'): void;
   openManual(): void;
-  /** Endless's last screen: how far the top bar is in and how dark the picture is (0 to 1), or null when it is gone. */
-  ending(at: { down: number; dim: number } | null): void;
+  /** Endless's last screen: how far the top bar is in and how dark the picture is (0 to 1), and how far the card is above its place under the bar
+   *  (in pixels; null where there are no words to scroll back to), or null when it is gone. */
+  ending(at: { down: number; dim: number; above: number | null } | null): void;
   /** The last screen is what lies behind the card: not another room of the run, nor its house. */
   atEnd(): boolean;
   /** Endless from the end card, or null where it isn't offered (see `EndlessHook`). */
@@ -408,7 +409,8 @@ export class EndCard {
     const u = this.stowed || this.els.endTop.hidden ? 1 : clamp01(c.scrollTop / (Math.max(1, c.clientHeight) * 0.75));
     this.els.endMore.style.opacity = String(1 - clamp01(u * 4));
     this.els.endMore.style.pointerEvents = u > 0.2 ? 'none' : '';
-    this.host.ending({ down: u, dim: this.stowed ? 0 : u * 0.74 });
+    const above = this.stowed || this.els.endTop.hidden ? null : Math.max(0, this.els.endTop.offsetHeight - c.scrollTop);
+    this.host.ending({ down: u, dim: this.stowed ? 0 : u * 0.74, above });
   }
 
   /** Put the card away (a new game, or a rail demo taking over the console). */

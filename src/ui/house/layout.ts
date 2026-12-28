@@ -79,9 +79,9 @@ export function nearestRoom(p: Plan, n: number, pan: number): number {
   return b;
 }
 
-/** How far up and down it can be looked at: the ridge comes clear of the little house hanging over it, the last room up to where a thumb is. `ridge`: the roof's top, from the first room's. */
-export function panWithin(p: Plan, n: number, ridge: number, pan: number): number {
-  const top = ridge - (p.upright ? 104 : 150) * (p.vw / (p.upright ? 195 : 640)) + p.vh / 2;
+/** How far up and down it can be looked at: the ridge comes clear of the little house hanging over it, the last room up to where a thumb is. `ridge`: the roof's top, from the first room's. `under`: where the little house ends, in screen pixels. */
+export function panWithin(p: Plan, n: number, ridge: number, pan: number, under = 0): number {
+  const top = ridge - Math.max((p.upright ? 104 : 150) * (p.vw / (p.upright ? 195 : 640)), under / p.px) + p.vh / 2;
   const foot = middleOf(p, n - 1) + p.rh * 0.42;
   return clamp(pan, Math.min(top, foot), foot);
 }

@@ -8,6 +8,9 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- End screen: the little house keeps to its roof and its rock, with the card's title right under it, and comes down whole when you scroll up past the top; reading on folds it again. (patch)
+- The house: on a phone the little house hangs whole over the big one; its roof was hidden behind the panel. (patch)
+
 ## 0.48.5-alpha — 2026-12-28
 
 - Card Catalog: a drawer that will not open shakes far more gently, and comes out less far; the flat cabinet's empty places too. (patch)

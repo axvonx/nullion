@@ -97,6 +97,7 @@
   filter: none;
   transform: none;
   overflow: hidden auto;
+  overflow-anchor: none;
   scrollbar-width: none;
 }
 
@@ -154,8 +155,11 @@
   max-width: 600px;
   min-height: calc(100dvh / var(--ui, 1));
   margin: 0 auto;
-  padding: calc(var(--card-top, 60px) + 6px) 16px 60px;
+  padding: calc(var(--card-rest, 60px) + 6px) 16px 60px; /* below the house folded: scrolled up from there, it comes down as fast as the card does */
 }
+
+/* With no words above it, the house pushes it down (src/ui/house). */
+.console.is-ending .end-top[hidden] ~ .eod-body { padding-top: calc(var(--card-top, 60px) + 6px); }
 
 /* Its panel is the only thing between the picture and the words on it. */
 .result.is-bottom .eod-summary { background: #131118; }

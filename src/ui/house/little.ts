@@ -12,7 +12,7 @@ export interface LittleHouse {
   readonly c: HTMLCanvasElement;
   readonly cx: number;
   readonly h: number;
-  /** Each room's window, `x` from the middle. */
+  /** What is seen of each room's window, `x` from the middle; no height if it is up in the roof. */
   readonly windows: readonly { x: number; y: number; w: number; h: number }[];
 }
 
@@ -20,11 +20,16 @@ const OUTLINE = '#08070b';
 /** The row its walls start at, and from one pair of windows to the next. */
 const TOP = 15;
 const STEP = 7;
-/** How tall it is with this many rooms. */
-export const littleHeight = (rooms: number) => TOP + 2 + Math.ceil(rooms / 2) * STEP + 9;
+/** How far its storeys can go up into its roof: all of them, so that only the roof and the rock are left. */
+export const littleFold = (rooms: number) => Math.ceil(rooms / 2) * STEP;
+/** How tall it is with this many rooms, whole. */
+export const littleHeight = (rooms: number) => TOP + 2 + littleFold(rooms) + 9;
 
-/** `ground`: the first room under the grass (as many as there are rooms if none is). */
-export function littleHouse(rooms: readonly RoomView[], ground: number): LittleHouse {
+/**
+ * `ground`: the first room under the grass (as many as there are rooms if none is). `up`: how many of its rows have gone
+ * up into the roof, from none to `littleFold`.
+ */
+export function littleHouse(rooms: readonly RoomView[], ground: number, up = 0): LittleHouse {
   const N = rooms.length;
   const paneH = 5;
   const step = STEP;
@@ -32,18 +37,19 @@ export function littleHouse(rooms: readonly RoomView[], ground: number): LittleH
   const rows = Math.ceil(N / 2);
   const top = TOP;
   const cx = 24;
-  const h = littleHeight(N);
-  const grass = top + Math.ceil(ground / 2) * step + 1;
+  const h = littleHeight(N) - up;
+  const grass = Math.max(top, top + Math.ceil(ground / 2) * step - up) + 1;
   const [c, g] = sheet(48, h + 6);
   const r = blocks(g);
   // the rock first: it narrows to a point, chipped at the edge
   for (let y = grass; y < h; y++) {
     const f = (y - grass) / (h - grass);
-    const least = y < top + rows * step + 1 ? 14 : 0;
-    const w = Math.max(least, Math.round(20 * Math.pow(1 - f, 0.42) + (hash(y >> 1, 3) - 0.5) * 3));
+    const least = y < top + rows * step + 1 - up ? 14 : 0;
+    const row = y + up; // its stones go with it
+    const w = Math.max(least, Math.round(20 * Math.pow(1 - f, 0.42) + (hash(row >> 1, 3) - 0.5) * 3));
     r(cx - w - 1, y, w * 2 + 2, 1, OUTLINE);
     for (let x = -w; x < w; x++) {
-      const u = hash((x + 40) >> 1, (y + ((x + 40) % 5)) >> 2);
+      const u = hash((x + 40) >> 1, (row + ((x + 40) % 5)) >> 2);
       r(cx + x, y, 1, 1, x < -w + 2 ? '#6b5560' : x > w - 3 ? '#221a24' : u > 0.75 ? '#574550' : u < 0.25 ? '#2e2430' : '#40323d');
     }
   }
@@ -59,6 +65,30 @@ export function littleHouse(rooms: readonly RoomView[], ground: number): LittleH
   r(cx - 14, top - 2, 28, wallH, '#8d6340');
   r(cx - 14, top - 2, 1, wallH, '#c79a62');
   r(cx + 13, top - 2, 1, wallH, '#5a3a28');
+  // the stair, then a window for each room: its own colour over a very small picture of it
+  g.save();
+  g.beginPath();
+  g.rect(0, top, c.width, h);
+  g.clip();
+  r(cx - 2, top + 2 - up, 4, rows * step - 1, OUTLINE);
+  for (let y = top + 3; y < top + rows * step; y += 2) r(cx - 1 + ((y >> 1) % 2), y - up, 2, 1, '#8d704e');
+  const windows = rooms.map(({ tint, picture }, i) => {
+    const x = i % 2 ? cx + 2 : cx - paneW - 2;
+    const y = top + 2 + (i >> 1) * step - up;
+    r(x - 1, y - 1, paneW + 2, paneH + 2, OUTLINE);
+    r(x, y, paneW, paneH, tint);
+    if (picture) {
+      g.imageSmoothingEnabled = true;
+      g.globalAlpha = 0.45;
+      g.drawImage(picture, x, y, paneW, paneH);
+      g.globalAlpha = 1;
+      g.imageSmoothingEnabled = false;
+    }
+    r(x, y, paneW, 1, '#ffffff66');
+    const seen = Math.max(y, top + 1); // the eaves cover the rest
+    return { x: x - cx, y: seen, w: paneW, h: Math.max(0, y + paneH - seen) };
+  });
+  g.restore();
   // the chimney and the roof
   r(cx + 8, 0, 6, 10, OUTLINE);
   r(cx + 9, 1, 4, 9, '#a5604a');
@@ -81,24 +111,6 @@ export function littleHouse(rooms: readonly RoomView[], ground: number): LittleH
   r(cx - 2, 7, 4, 4, '#4a2a2a');
   r(cx - 1, 7, 2, 3, '#ffd070');
   r(cx - 1, 7, 2, 1, '#fff0b0');
-  // the stair, then a window for each room: its own colour over a very small picture of it
-  r(cx - 2, top + 2, 4, rows * step - 1, OUTLINE);
-  for (let y = top + 3; y < top + rows * step; y += 2) r(cx - 1 + ((y >> 1) % 2), y, 2, 1, '#8d704e');
-  const windows = rooms.map(({ tint, picture }, i) => {
-    const x = i % 2 ? cx + 2 : cx - paneW - 2;
-    const y = top + 2 + (i >> 1) * step;
-    r(x - 1, y - 1, paneW + 2, paneH + 2, OUTLINE);
-    r(x, y, paneW, paneH, tint);
-    if (picture) {
-      g.imageSmoothingEnabled = true;
-      g.globalAlpha = 0.45;
-      g.drawImage(picture, x, y, paneW, paneH);
-      g.globalAlpha = 1;
-      g.imageSmoothingEnabled = false;
-    }
-    r(x, y, paneW, 1, '#ffffff66');
-    return { x: x - cx, y, w: paneW, h: paneH };
-  });
   return { c, cx, h, windows };
 }
 
