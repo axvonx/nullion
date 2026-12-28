@@ -78,6 +78,9 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
   card; a known thing new to the layer blinks; one logged already shakes its head; now and then a glint hints at something new. The one
   flat thing is a known thing's name. Reduced motion keeps the flat versions. Its sound rings and
   one-at-a-time sound icons are not in use; the sound marks below took their place.
+- **How large a thing is** (`P3.boxOf` in the workshop's `props3t-kit.js`): what the pointer hits and what every mark is sized by. Hidden parts and parts shrunk to
+  nothing do not count: drawings put a part away by shrinking it and parking it 90 units off, and the Bounce frog's brackets once covered Drivers in gray that way
+  (2026-12-27). `boxes.test.ts` pins the measurement; after a new critter or prop, `tools/props/slot.sh node dive/boxcheck.mjs <rooms>` looks at everybody on the roster.
 - **Sound marks** (`FX.sound` in `props3t-fx.js`; owner, 2026-12-25: "build the little asterisk-like sound icons into the game as 3D
   elements that exist in the world"): whoever sounds lets a small solid thing out, in the colours of the flat cues: a note, a spark (the
   asterisk), a burst, a puff. It stands in the scene, so what is in front hides it; it sways as it rises for about a second, up to twelve at
