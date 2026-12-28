@@ -9,8 +9,13 @@ player-facing release notes, when they exist, live in `writing/`.
 ## Unreleased
 
 - World: on a dive the camera takes about 0.7 s to go down each room it comes into, softly, instead of 0.2 to 0.35 s, which looked like a jump. A dive through four rooms takes about 1.5 s longer; where there are only still pictures nothing changes. (patch)
-- World: the marks round the Bounce frog no longer cover the room in gray, and pointing beside it no longer counts as pointing at it: a part a critter has put away is left out of its size. (patch)
 - World: in Endless, critters that come in threes (Band gap, Microarchitecture, Microcode) are pointed at one by one: the empty space between them no longer counts, and the marks go round the one you point at. (patch)
+
+## 0.44.0-alpha — 2026-12-28
+
+- World: on most days a critter plays a tune, the squeezebox in Application or the barrel organ in Userspace: Daisy Bell or Idle loop, whichever the day brings, and the other one in Endless. It holds back while you type, and a dive leaves it behind overhead. (minor)
+- Sound: on a phone the first touch starts the sound wherever it lands. (patch)
+- World: the marks round the Bounce frog no longer cover the room in gray, and pointing beside it no longer counts as pointing at it: a part a critter has put away is left out of its size. (patch)
 
 ## 0.43.0-alpha — 2026-12-27
 

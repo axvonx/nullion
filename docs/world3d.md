@@ -90,6 +90,8 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 - **A visitor with a stage** (`visits` and `own` in the workshop's `props3t/drivers.play.js`): on about one day in sixteen the Audio Driver
   sets up in Drivers, and whoever would walk through or stand on its stage stays home. Its movement follows the place in its track
   (`SP_SONG`). How it is heard: `docs/sound.md`, "Music from the stage". `?dj` makes today its day (debug builds).
+- **A critter with the day's tune** (`musician` in `play.js`, `props3t/music/`): it is always there, never sent home, and moves to its notes.
+  `docs/sound.md`, "Critters that play".
 - **Reactions acted out by the room** (`props3t-react.js`; `Dive.act` says which, `roomReaction` in `reaction-fx.ts` when), in all ten
   daily rooms, with the room's own props. Off-by-one hops each prop into its neighbour's place and the last one past the end
   (`hop`, each kept as large in the picture as it was); Works on my machine starts Bit Flip's flip and sticks halfway (`tip`; the

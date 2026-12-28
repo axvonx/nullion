@@ -4,7 +4,7 @@ import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vite
 import type { StackMode } from '../../core/layers';
 import { layerIndexAt, layersFor, rulesFor } from '../../core/modes';
 import type { TierId } from '../../core/tiers';
-import type { StageAt } from '../../audio/stage-music';
+import { stageMix, TUNE, type StageAt } from '../../audio/stage-music';
 import type { Passage } from '../scene';
 import { CROSSINGS, crossingInto } from './crossings';
 import { buildingShare, Dive, pictureFor, poseOf } from './dive';
@@ -921,6 +921,95 @@ describe("the Audio Driver's music", () => {
     expect(w.step(25)).toBeNull();
     w.fall(33);
     expect(w.cues).toEqual([]);
+  });
+});
+
+describe("a critter with the day's tune", () => {
+  const KEY = 'barrel-organ-me-minix-user';
+  const home = DAILY.findIndex((l) => l.id === 'userspace');
+  const from = DAILY[home]!.from;
+  function world() {
+    const heard: { at: StageAt | null; key: string | undefined }[] = [];
+    const cues: [number, string | undefined][] = [];
+    const now = { playing: true, typing: false };
+    const stage = { want() {}, cue: (s: number, key?: string) => cues.push([s, key]), follow: (at: StageAt | null, key?: string) => heard.push({ at, key }), now: () => undefined };
+    const d = new Dive({ mode: 'daily', day: 1, goal: () => 0, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {}, stage, playing: () => now.playing, typing: () => now.typing });
+    DAILY.forEach((l, i) => {
+      (d as unknown as { place(i: number): { live: unknown } }).place(i).live = {
+        id: l.id, ready: true, failed: undefined, warm: true, pic: document.createElement('canvas'), picTop: 0, gone: 0, want: {}, seen: [], way: undefined,
+        stage: i === home ? { x: 0.2, y: 0.7, key: KEY } : undefined,
+        draw() {}, shows: () => true, enter() {}, sounds() {}, belowFrom: () => undefined, drawBelow() {}, point() {}, close() {},
+      };
+    });
+    const step = (depth: number, o: object = {}) => {
+      d.draw(document.createElement('canvas').getContext('2d')!, { W: 96, H: 60, depth, dt: 1 / 30, frozen: false, reduced: false, mode: 'daily', ...o });
+      return heard.at(-1)!;
+    };
+    const rest = (secs: number, o: object = {}) => {
+      let s = step(from, o);
+      for (let i = 0; i < 30 * secs; i++) s = step(from, o);
+      return s;
+    };
+    return { d, step, rest, cues, now, heard };
+  }
+
+  it('begins a moment before a dive arrives, under its own key', () => {
+    const w = world();
+    w.step(from - 4);
+    const way = w.d.plan(from, 2000);
+    expect(w.cues).toHaveLength(1);
+    const [secs, key] = w.cues[0]!;
+    expect(key).toBe(KEY);
+    const ends = way.crossings.at(-1)!.ends / 1000;
+    expect(secs).toBeLessThan(ends);
+    expect(secs).toBeGreaterThanOrEqual(Math.max(0, ends - 1.5));
+  });
+
+  it('stays let out while the player thinks, and is held back while they type or an answer is up', () => {
+    const w = world();
+    const s = w.rest(40);
+    expect(s.key).toBe(KEY);
+    expect(s.at!.near).toBe(1);
+    expect(s.at!.open).toBeGreaterThan(0.95);
+    w.now.typing = true;
+    expect(w.rest(1.5).at!.open).toBeLessThan(0.05);
+    w.now.typing = false;
+    expect(w.rest(3).at!.open).toBeGreaterThan(0.95);
+    expect(w.rest(1.5, { covered: true }).at!.open).toBeLessThan(0.05);
+    expect(w.rest(0, { covered: true }).at!.near).toBe(1); // it goes on through the answer
+  });
+
+  it('is silent before the first prompt and after the last', () => {
+    const w = world();
+    w.now.playing = false;
+    expect(w.rest(1).at!.near).toBe(0);
+    w.now.playing = true;
+    expect(w.rest(1).at!.near).toBe(1);
+  });
+
+  it('goes on unheard while its room is built again, and is gone with the world', () => {
+    const w = world();
+    w.rest(1);
+    const p = (w.d as unknown as { place(i: number): { live: unknown } }).place(home);
+    const { live } = p;
+    p.live = undefined; // the phone was turned
+    const s = w.rest(20);
+    expect(s.key).toBe(KEY);
+    expect(s.at!.near).toBeGreaterThan(0.001); // StageMusic goes on
+    expect(stageMix(s.at!, false, TUNE).gain).toBeLessThan(1e-5);
+    p.live = live;
+    expect(w.rest(1).at!.near).toBe(1);
+    w.d.dispose();
+    expect(w.heard.at(-1)!.at).toBeNull();
+  });
+
+  it('is not heard by a player who rests in another room', () => {
+    const w = world();
+    for (const i of [home - 1, home + 1]) {
+      let s = w.step(DAILY[i]!.from);
+      for (let k = 0; k < 240; k++) s = w.step(DAILY[i]!.from);
+      expect(s.at!.near, DAILY[i]!.id).toBe(0);
+    }
   });
 });
 

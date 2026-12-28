@@ -211,14 +211,14 @@ function stand(spot, floor, camera, THREE, live, size, layer, step = 0, dx = 0, 
  *   heading  which way it faces in its drawing (a turn about the upright, 0 = along x); pace: how much faster than its card; hide: colours of the card's own ground
  *   r        the lane is a round: there along one row, a half turn of radius r, and back along the other, always in sight
  *   side, not   the side of the places it belongs to (their first letter); the critter that has this floor to itself
- * It starts at its place, goes along its lane, out of sight at the end (past the picture's edge, or behind something) and comes in again at the other end. Two on one day have a lane each. */
+ * One that plays the day's tune walks by the music (M.way, props3t/music). It starts at its place, goes along its lane, out of sight at the end (past the picture's edge, or behind something) and comes in again at the other end. Two on one day have a lane each. */
 function walkOn(e, L, S, live, camera, THREE, size, t) {
   const W = P3.view().walk ?? L.walk, w = live.walk, { w: VW, h: VH } = P3.view(), c = (e.walk_ ??= (() => {
     const free = W.lanes.filter((l) => !S.out.some((q) => q !== e && !q.gone && q.ev !== 'leave' && (q.lane === l.id || q.k === l.not))), lane = (!S.solo && free.find((l) => l.side && l.side === e.spot?.[0])) || free[0]; if (!lane) throw new Error(`critters: no lane left for ${e.k}`); e.lane = lane.id;
     const y = L.floor, at = (x) => new THREE.Vector3(x, y, -lane.z), ndc = (x) => at(x).project(camera).x, u = stand(W.like, y, camera, THREE, live, size).u, reach = Math.max(-live.box[0], live.box[1], -live.box.full[0], live.box.full[1]) * u, xOf = (q) => (q - ndc(0)) / (ndc(1) - ndc(0));
     const [a, b] = lane.x ?? [xOf(-1) - reach * 1.1, xOf(1) + reach * 1.1], spot = S.solo || !e.spot ? null : L.spots.find((s) => s.id === e.spot), x0 = spot?.px && !lane.x && W === L.walk ? xOf(spot.px[0] / 150 - 1) : a + (b - a) * (lane.start ?? 0.3);
     return { lane, u, a, b, x0, step: w.d(1) - w.d(0) }; })());
-  const T = Math.max(0, t - (e.at ?? 0)) * (w.pace ?? 1) / live.o.secs, gone = (Math.floor(T) * c.step + w.d(T % 1) - w.d(0)) * c.u, r = c.lane.r ?? 0, len = c.b - c.a, span = r ? 2 * (len + Math.PI * r) : len, s = (((c.x0 - c.a + gone) % span) + span) % span;
+  const T = Math.max(0, t - (e.at ?? 0)) * (w.pace ?? 1) / live.o.secs, gone = (live.M.way?.() ?? Math.floor(T) * c.step + w.d(T % 1) - w.d(0)) * c.u, r = c.lane.r ?? 0, len = c.b - c.a, span = r ? 2 * (len + Math.PI * r) : len, s = (((c.x0 - c.a + gone) % span) + span) % span;
   let x = c.a + s, z = c.lane.z - r, a = 0; // a: which way it goes, 0 = to the right, turning away from the eye
   if (r && s > len) { const h = Math.PI * r, q = s - len; if (q < h) { a = q / r; x = c.b + r * Math.sin(a); z = c.lane.z - r * Math.cos(a); } else if (q < h + len) { a = Math.PI; x = c.b - (q - h); z = c.lane.z + r; } else { a = (q - len) / r; x = c.a + r * Math.sin(a); z = c.lane.z - r * Math.cos(a); } }
   const p = new THREE.Vector3(x, L.floor, -z), q = p.clone().project(camera), m = (camera.projectionMatrix.elements[5] * (VH / 2)) / -p.clone().applyMatrix4(camera.matrixWorldInverse).z * c.u, B = live.box;
