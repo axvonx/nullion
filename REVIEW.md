@@ -13,15 +13,15 @@ queue current").
 - **Stress-testing category rules:** what to build so these are caught before players meet them: `docs/research/boundary-stress-test.md`.
 - **Short typos and rare answers:** measured, not built. Refusing to correct guesses under 7 letters into a Race condition or deeper would turn away about 1 in 50 typos that are corrected rightly today.
 
-## The cutaway, your way back up the stack (prototype, 2026-12-27)
+## The house, your way back up the stack (built, not online yet, 2026-12-28)
 
-You picked the cutaway, entered by a little house that hangs from the top panel. Both houses are now drawn: `.lavish/way-back/index.html`, notes in `design/way-back/README.md`. Yours to decide:
+Built into the game at your green light: `docs/house.md`, recordings on `.lavish/way-back/index.html`. Yours to decide:
 
-- **The big house's roof:** old clay tiles, mossy shakes or thatch. Claude's pick: old clay, the little house's own tiles.
-- **Endless's little house** (you picked One window): what pressing a room in its open, scrollable form does. Claude's pick: open the big house and glide to that room.
-- **The green light for the rest** to plan the build for the game.
-- **Four details, set to Claude's picks on the page:** the panel's answers as shortcuts, no mark for missed critters, the house ending at your deepest layer, and Endless's quick jump using the same house.
-- **The words on the plank** ("Your whole stack" is a placeholder).
+- **Is it ready to publish?** Merge, a minor version, and the push. A push also publishes whatever else is on master by then.
+- **On your own phone:** checked at a phone's size on a computer only. Is it smooth, and is the little house easy to hit?
+- **The words on the plank** ("Your whole stack") and the three labels for screen readers are drafts: `writing/house.md`.
+- **Endless's last screen** has no house: reaching the very bottom hides the world for good. Leave it so, or hang the house there too?
+- **Quick jump** (`pins/quick-jump.md`) is still to be built; Claude's pick is that it uses this house.
 
 ## Endless's last screen (online since 0.41.0-alpha)
 

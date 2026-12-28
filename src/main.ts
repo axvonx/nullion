@@ -208,7 +208,7 @@ async function boot() {
         frames: rooms === 'frames',
         music: pick as MusicPick,
         rest: musicRest,
-        playing: () => settings.get().mode === 'scroll' || (DEBUG && new URLSearchParams(location.search).has('depth')) || (game.phase.kind !== 'ready' && game.phase.kind !== 'done'),
+        playing: () => settings.get().mode === 'scroll' || (DEBUG && new URLSearchParams(location.search).has('depth')) || (game.phase.kind !== 'ready' && game.phase.kind !== 'done') || hud.wandering,
         stillOnly: saved.kind === 'ok' && saved.value.until > day && saved.value.game === VERSION,
         onSlow: () => stillUntil.write({ until: day + STILL_DAYS, game: VERSION }),
       }),

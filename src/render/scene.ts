@@ -1,6 +1,6 @@
 import { easeOutBack, easeOutCubic } from '../core/math';
 import { ENDLESS_LAYERS, type Layer, type LayerId, type StackMode } from '../core/layers';
-import { MODE_RULES, layersFor, layerIndexAt, maxDepthFor, rulesFor } from '../core/modes';
+import { MODE_RULES, layerAt, layersFor, layerIndexAt, maxDepthFor, rulesFor } from '../core/modes';
 import { TIER_INK, type TierId } from '../core/tiers';
 import { look, reducedMotion } from '../looks';
 import { enforce } from '../core/enforce';
@@ -170,6 +170,8 @@ export interface Backdrop {
   wake(w: HoleWake | undefined): void;
   /** How its rooms are doing, in a line, for the debug build. */
   readonly health?: string;
+  /** Stand where the cursor is, at once. */
+  park(): void;
   /** No long steps now, whatever the world itself thinks of the moment (the intro is playing over it). */
   held: boolean;
   /** A frame in which it is covered and not drawn: it may still get its rooms ready. */
@@ -1184,6 +1186,17 @@ export class Scene {
       this.depth = this.target;
       this.cam = this.target;
     }
+  }
+
+  /** Stand at a depth at once, with no dive, crossing or sound of going there (the house of a finished run, src/ui/house). */
+  visit(depth: number) {
+    this.setTarget(depth, true);
+    this.lastLayer = layerIndexAt(depth, this.stackMode);
+    sound.setLayer(layerAt(depth, this.stackMode).id);
+    this.cross = undefined;
+    this.tearUntil = 0;
+    this.hoverScene = undefined;
+    this.backdrop?.park();
   }
 
   /**

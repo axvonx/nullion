@@ -296,9 +296,9 @@ export class EndCard {
 
   /**
    * Hide or show the card (the reveal's hide / show, for the end card): hidden, the card folds down into a small
-   * "show" bar; showing pops it back up. Reduced motion skips the fold and the pop.
+   * "show" bar; showing pops it back up. Reduced motion skips the fold and the pop. `quiet`: the focus stays where it is.
    */
-  private stow(on: boolean) {
+  stow(on: boolean, quiet = false) {
     enforce(this.shownNow, 'end card: stow while the card is not shown');
     if (on === this.stowed) return;
     clearTimeout(this.foldTimer);
@@ -307,7 +307,7 @@ export class EndCard {
       card.classList.remove('folding');
       card.classList.add('stowed');
       this.els.eodShow.hidden = false;
-      this.els.eodShow.focus({ preventScroll: true });
+      if (!quiet) this.els.eodShow.focus({ preventScroll: true });
     };
     this.stowed = on;
     if (on) {

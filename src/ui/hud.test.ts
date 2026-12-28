@@ -2,10 +2,10 @@
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { buildAnswerSet } from '../core/answers';
 import { PROMPTS_PER_DAY } from '../core/layers';
+import { ANSWER_MS, layerIndexAt, layersFor } from '../core/modes';
 import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
 import { bankTestSet, bankTestTerms, TEST_QUESTIONS } from '../test-support/bank-set';
 import { bankChipsFor, bankHintFor, bankSourcesFor, bankSubtitleFor } from '../data/bank';
-import { ANSWER_MS } from '../core/modes';
 import { Game, READ_MS } from '../game/game';
 import { mountDynamicQuips } from './dynamic-quips';
 import { storageKey } from '../keys';
@@ -18,6 +18,16 @@ import { Hud } from './hud';
 import { sound } from '../audio/sound';
 import { manualStore } from '../game/manual';
 import { FieldManual } from './manual/manual';
+
+// The big house takes a quarter of a second to paint (src/ui/house/layout.test.ts paints it); here only that it is there counts.
+vi.mock('./house/painter', () => ({
+  paintAhead: (_plan: unknown, _tints: unknown, _ground: unknown, then: (h: unknown) => void) => {
+    then({ c: document.createElement('canvas'), w: 640, h: 1400, x0: 80, y0: 528, ridge: 288, smoke: { x: 480, y: 270 }, scale: 1 });
+    return () => undefined;
+  },
+}));
+
+vi.mock('./house/pictures', () => ({ Pictures: class { count = 0; all = true; at() {} gather() { return false; } } })); // (nothing serves the rooms' stills here)
 
 /**
  * The HUD's flow against the real Game and answer set, with a recording stand-in for the canvas scene:
@@ -35,6 +45,7 @@ beforeAll(() => {
     {
       get: (_t, prop) => {
         if (prop === 'getImageData') return (_x: number, _y: number, w: number, h: number) => ({ data: new Uint8ClampedArray(Math.max(1, w * h * 4)) });
+        if (prop === 'createImageData') return (w: number, h: number) => ({ data: new Uint8ClampedArray(Math.max(1, w * h * 4)) });
         if (prop === 'createRadialGradient' || prop === 'createLinearGradient') return () => ({ addColorStop: () => undefined });
         if (prop === 'createPattern') return () => ({ setTransform: () => undefined });
         if (prop === 'measureText') return (s: string) => ({ width: s.length * 6 });
@@ -117,6 +128,11 @@ class FakeScene {
   }
   react() {}
   setTarget(d: number) {
+    this.displayDepth = d;
+  }
+  visits: number[] = [];
+  visit(d: number) {
+    this.visits.push(d);
     this.displayDepth = d;
   }
 }
@@ -1979,5 +1995,136 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
     } finally {
       vi.useRealTimers();
     }
+  });
+});
+
+describe('the house of a finished run', () => {
+  /** A day played to its end, every answer of one tier, and long enough after it for the little house to hang. */
+  function finished(tier: TierId = 'race') {
+    const h = setup();
+    for (let r = 0; r < 7; r++) {
+      h.toAnswering();
+      expect(h.$('.house-hang').hidden).toBe(true);
+      h.submit(h.answerFor(tier));
+      h.unwind();
+    }
+    for (let i = 0; i < 100; i++) h.step(50);
+    const settle = () => {
+      for (let i = 0; i < 40; i++) h.step(50);
+    };
+    const press = (key: string) => {
+      const ev = new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true });
+      (document.activeElement ?? document.body).dispatchEvent(ev);
+      return ev;
+    };
+    return { ...h, settle, press, key: h.$<HTMLButtonElement>('.house-key'), card: h.$('[data-el="result"]'), rooms: () => [...h.mount.querySelectorAll<HTMLButtonElement>('.house-rooms button')] };
+  }
+
+  it('hangs from the panel once the day is over, over a card that starts below it', () => {
+    const h = finished();
+    expect(h.$('.house-hang').hidden).toBe(false);
+    expect(h.mount.classList.contains('has-house')).toBe(true);
+    expect(h.mount.style.getPropertyValue('--card-top')).toMatch(/^\d+px$/);
+    expect(h.hud.wandering).toBe(false);
+  });
+
+  it('opens over the world with the card put away, and goes back into a room of the run', () => {
+    const h = finished();
+    const depth = h.game.depth;
+    h.key.click();
+    h.settle();
+    expect(h.card.matches('.folding, .stowed')).toBe(true);
+    expect(h.$('.house-big').hidden).toBe(false);
+    expect(h.hud.wandering).toBe(true);
+    expect(h.rooms().map((b) => b.textContent)).toEqual(layersFor('daily').filter((l) => l.from <= depth).map((l) => l.name));
+    h.rooms()[2]!.click();
+    h.settle();
+    expect(h.scene.visits).toEqual([layersFor('daily')[2]!.from]);
+    expect(h.$('.house-big').hidden).toBe(true);
+    // the run itself is not touched, and the panels go on telling how it ended
+    expect(h.game.depth).toBe(depth);
+    expect(h.game.phase.kind).toBe('done');
+    // the last room is where the run ended, not its top
+    h.key.click();
+    h.settle();
+    h.rooms().at(-1)!.click();
+    expect(h.scene.visits.at(-1)).toBe(depth);
+  });
+
+  it('by keyboard: arrows go from room to room, Enter would press one, Escape goes back in without the menu', () => {
+    const h = finished();
+    h.key.click();
+    h.settle();
+    const n = h.rooms().length;
+    expect(h.press('ArrowUp').defaultPrevented).toBe(true);
+    expect(document.activeElement).toBe(h.rooms()[n - 2]);
+    h.press('Home');
+    expect(document.activeElement).toBe(h.rooms()[0]);
+    h.press('ArrowUp');
+    expect(document.activeElement).toBe(h.rooms()[0]);
+    h.press('Escape');
+    h.settle();
+    expect(h.$<HTMLElement>('.game-menu').hidden).toBe(true);
+    expect(h.$('.house-big').hidden).toBe(true);
+    expect(h.scene.visits).toEqual([]); // back where it was
+    expect(document.activeElement).toBe(h.key);
+    h.press('Escape');
+    expect(h.$<HTMLElement>('.game-menu').hidden).toBe(false);
+  });
+
+  it('an answer in the panel shows the room it landed in while the house is open, and nothing before', () => {
+    const h = finished();
+    const slots = () => [...h.mount.querySelectorAll<HTMLElement>('.slot[data-round]')];
+    slots()[0]!.click();
+    h.step();
+    expect(h.$('.house-big').hidden).toBe(true);
+    h.key.click();
+    h.settle();
+    slots()[0]!.click();
+    h.settle();
+    const first = layerIndexAt(h.game.rounds[0]!.locked!.pushed);
+    const here = slots().map((s, i) => (s.classList.contains('here') ? i : -1)).filter((i) => i >= 0);
+    let depth = 0;
+    expect(here).toEqual(h.game.rounds.flatMap((r, i) => (layerIndexAt((depth += r.locked!.pushed)) === first ? [i] : [])));
+  });
+
+  it('the show key brings the card back over it, and the little house puts it away again', () => {
+    const h = finished();
+    h.key.click();
+    h.settle();
+    h.$<HTMLButtonElement>('[data-el="eodShow"]').click();
+    h.settle();
+    expect(h.card.matches('.folding, .stowed')).toBe(false);
+    h.key.click();
+    h.settle();
+    expect(h.card.matches('.folding, .stowed')).toBe(true);
+    expect(h.$('.house-big').hidden).toBe(false); // still out in the house
+  });
+
+  it('is taken down by a new game, and by scroll mode', () => {
+    const h = finished();
+    h.key.click();
+    h.settle();
+    h.hud.setScrollMode(true);
+    h.step();
+    expect(h.$('.house-hang').hidden).toBe(true);
+    expect(h.$('.house-big').hidden).toBe(true);
+    h.hud.setScrollMode(false);
+    h.settle();
+    h.hud.setGame(new Game(SET, 1, { timer: true, unlimited: false, autocorrect: 'confirm' }), '2026-11-26');
+    expect(h.$('.house-hang').hidden).toBe(true);
+    expect(h.mount.classList.contains('has-house')).toBe(false);
+    expect(h.hud.wandering).toBe(false);
+  });
+
+  it('cuts under reduced motion', () => {
+    looks.set({ motion: 'reduced' });
+    const h = finished();
+    h.key.click();
+    h.step();
+    expect(h.$('.house-big').hidden).toBe(false);
+    h.rooms()[0]!.click();
+    h.step();
+    expect(h.$('.house-big').hidden).toBe(true);
   });
 });

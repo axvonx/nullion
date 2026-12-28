@@ -43,6 +43,14 @@ const TC = { checking: mdSection(tableCheckMd, 'checking'), accept: mdSection(ta
 enforce(GLITCH_LINES.length > 0, 'writing/debug/glitch.md has no lines');
 enforce(TC.checking.length && TC.accept.length && TC.reject.length, 'writing/debug/table-check.md: a section is empty');
 
+/** Ways to finish a run: the tiers its answers take turns in, and how deep an Endless one goes. */
+export const FINISHES = {
+  usual: { label: 'usual', tiers: SAMPLE_DAY_TIERS, endless: 1240 },
+  shallow: { label: 'shallow', tiers: ['npe', 'off-by-one', 'off-by-one'], endless: 200 },
+  perfect: { label: 'all Bit Flips', tiers: ['bitflip'], endless: 2250 },
+} as const satisfies Record<string, { label: string; tiers: readonly TierId[]; endless: number }>;
+export type FinishHow = keyof typeof FINISHES;
+
 export function makeDemos(h: DebugHooks) {
   // Only one demo at a time: starting another cancels the pending steps of the last.
   let timers: number[] = [];
@@ -172,6 +180,34 @@ export function makeDemos(h: DebugHooks) {
       h.hud.demoBegin(day[0]!.q.prompt);
       h.scene.setTarget(total, true);
       later(600, () => showSampleEndCard(day, total));
+    },
+
+    /**
+     * Plays the run that is up to its end, at once, with real answers: unlike the end card's demo the game is really
+     * over then, so everything a finished run has is there (the house, the save, the stats).
+     */
+    async finishRun(how: FinishHow) {
+      cancel();
+      const g = h.game();
+      const over = () => g.phase.kind === 'done'; // (a call: the phase changes under us)
+      enforce(!over(), 'debug: this run is over already (Run → Restart day)');
+      await g.set.prepare(g.set.questions.map((q) => q.id));
+      const now = Date.now();
+      const { tiers, endless } = FINISHES[how];
+      if (g.phase.kind === 'ready') g.start(now);
+      for (let i = 0; !over(); i++) {
+        if (g.phase.kind === 'reading') g.advance(now);
+        const r = g.current();
+        enforce(r, 'debug: a run under way has a prompt');
+        if (g.phase.kind === 'answering') {
+          const res = g.submit(realAnswer(r.question, tiers[i % tiers.length]!).name, now);
+          enforce(res.kind === 'accepted', `debug: ${r.question.id} did not take its own answer`);
+        }
+        if (g.rules.promptSource === 'pool' && g.depth >= endless) g.abort();
+        else g.advance(now);
+      }
+      h.scene.setTarget(g.depth, true);
+      h.hud.onPhaseChange();
     },
 
     /** One tier's full sequence: a dive by its frames, the cursor's reaction and the screen's mirror, then the reveal. */
