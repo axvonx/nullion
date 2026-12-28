@@ -5,12 +5,10 @@ import { STACK_ORDER, type LayerId } from '../../core/layers';
 import { castKeyOf, MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '../../game/manual';
 import { isListed, layerName, manTag } from '../../game/manual-book';
 import { inOrder } from '../../game/manual-file';
-import { shownRate } from '../../game/rarity';
 import { DEFAULT_PREFS, prefs } from '../../prefs';
 import type { LivePlate } from './live';
 import { ManualPage } from './page';
 
-vi.mock('../../game/rarity', async (real) => ({ ...(await real<typeof import('../../game/rarity')>()), shownRate: vi.fn() }));
 
 const entry = (id: string): ManualEntry => {
   const e = manualEntryById(id);
@@ -39,7 +37,6 @@ beforeEach(() => {
   document.body.replaceChildren();
   manualStore.reset();
   prefs.set({ ...DEFAULT_PREFS, motion: 'full' });
-  vi.mocked(shownRate).mockReset();
 });
 afterEach(() => {
   for (const p of made.splice(0)) p.leave();
@@ -76,7 +73,7 @@ describe('a found page', () => {
     expect(qa('.mn-sec').map((h) => h.textContent)).toEqual(['Name', 'Habitat', 'Description', 'Bugs', 'See also']);
     expect(q('.mn-words')!.lastElementChild!.querySelector('.mn-stamp')).not.toBeNull();
     expect(q('.mn-plate')!.lastElementChild).toBe(q('.mn-rarity'));
-    expect(q('.mn-rarity')!.textContent).toBe('error');
+    expect(q('.mn-rarity')!.textContent).toBe('error0.4%');
     expect(q('.mn-words')!.textContent).toContain(entry('space-goose-smram').blurb);
   });
 
@@ -132,16 +129,13 @@ describe('a found page', () => {
     });
   });
 
-  it('gives a rate only where one is measured, per days or runs', () => {
+  it('gives the share of the rarity after its word, and nothing else', () => {
     const { p, q } = page();
     for (const id of ['crit-sentinel', 'crit-internet']) log(id);
-    p.show(entry('crit-sentinel'));
-    expect(q('.mn-rarity')!.textContent).toBe('common');
-    vi.mocked(shownRate).mockReturnValue(0.2);
-    p.show(entry('crit-sentinel'));
-    expect(q('.mn-rarity')!.textContent).toBe('common20% of days');
-    p.show(entry('crit-internet'));
-    expect(q('.mn-rarity')!.textContent).toBe('common20% of runs');
+    for (const id of ['crit-sentinel', 'crit-internet']) {
+      p.show(entry(id));
+      expect(q('.mn-rarity')!.textContent).toBe('common58%');
+    }
   });
 });
 

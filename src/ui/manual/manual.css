@@ -89,7 +89,6 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
 .mn-hit-pic > canvas { background: #121116; }
 .mn-hit-words { min-width: 0; display: grid; font-size: 18px; line-height: 1.12; overflow-wrap: break-word; }
 .mn-hit.is-unfound .mn-hit-name { font-style: italic; }
-.mn-hit .mn-pencil { font-size: 21px; line-height: 1.05; }
 .mn-hit-layer { max-width: 116px; font-size: 14px; line-height: 1.1; text-align: right; }
 
 /* The letters: one slider, with the letter under the finger large beside it. */
@@ -173,11 +172,9 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
 .mn-wheel-across .mn-wheel-cell { flex-direction: column; padding: 0 9px; text-align: center; }
 .mn-wheel-upright .mn-wheel-cell { justify-content: flex-start; gap: 8px; padding: 0 26px 0 14px; }
 
-.mn-wheel-no { flex: none; font: 700 13px/1 'Courier Prime', ui-monospace, monospace; color: var(--red); }
 .mn-wheel-name { min-width: 0; font-size: 17px; line-height: 1.03; }
 .is-on > .mn-wheel-name { font-weight: 700; }
 .mn-wheel-cell.is-sealed { color: #6b5a42; }
-.mn-wheel-cell.is-sealed > .mn-wheel-no { color: inherit; }
 .mn-wheel-cell.is-blank { background: #000; }
 .mn-wheel-new { position: absolute; right: 10px; top: 9px; width: 9px; height: 9px; border-radius: 50%; background: #d3281f; }
 

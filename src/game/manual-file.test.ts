@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { STACK_ORDER, type LayerId } from '../core/layers';
 import { openStore } from '../storage';
 import { MANUAL_ENTRIES, ManualStore, isInRooms, type ManualEntry } from './manual';
-import { homeLayer, manTag, ratePer } from './manual-book';
+import { homeLayer, manTag } from './manual-book';
 import { drawers, order, sealedCount, unread, visible, type Seen } from './manual-file';
 
 const seen = (found: readonly string[], reached: readonly LayerId[], wet: readonly string[] = []): Seen => ({
@@ -29,19 +29,15 @@ describe('home layer and rate', () => {
     expect(homeLayer(entry('possum-internet'))).toBe('application');
     expect(homeLayer(entry('br-cors-turnstile'))).toBe('browser');
   });
-  it('counts days for anything in a Daily layer, else runs', () => {
-    expect(ratePer(entry('possum-internet'))).toBe('days');
-    expect(ratePer(entry('br-cors-turnstile'))).toBe('runs');
-  });
-  it('leaves man tags as they were', () => {
-    expect(manTag(entry('crit-sentinel'))).toBe('POST-BOT(7)');
+  it('has man tags without a number', () => {
+    expect(manTag(entry('crit-sentinel'))).toBe('POST-BOT');
   });
 });
 
 describe('filing by layer', () => {
   it('has a drawer for each layer of the stack, top to bottom', () => {
     expect(drawers('layer', all).map((d) => d.id)).toEqual([...STACK_ORDER]);
-    expect(drawers('layer', all).find((d) => d.id === 'firmware')).toMatchObject({ no: '7', name: 'Firmware', sealed: false });
+    expect(drawers('layer', all).find((d) => d.id === 'firmware')).toMatchObject({ name: 'Firmware', sealed: false });
   });
   it('gives a thing a card in each of its layers', () => {
     expect(holding(all, 'golem-firmware')).toEqual(['kernel', 'kernel-block', 'firmware']);
@@ -95,14 +91,14 @@ describe('filing by name and rarity', () => {
     expect(drawers('rarity', all).map((d) => d.id)).toEqual(RARITY_DRAWERS);
     expect(drawers('rarity', none).map((d) => d.id)).toEqual([...RARITY_DRAWERS, 'unfound']);
     expect(drawers('rarity', none).slice(0, -1).every((d) => d.entries.length === 0)).toBe(true);
-    expect(drawers('rarity', all)[4]).toMatchObject({ name: 'Legendary', no: '', sealed: false });
+    expect(drawers('rarity', all)[4]).toMatchObject({ name: 'Legendary', sealed: false });
   });
 });
 
 describe('order in a drawer', () => {
   const found = ['golem-firmware', 'possum-internet', 'teapot-418-browser'];
   const s = seen(found, STACK_ORDER);
-  const d = { id: 'x', no: '', name: '', sealed: false, unread: false, entries: ['crit-sentinel', 'teapot-418-browser', 'possum-internet', 'golem-firmware'].map(entry) };
+  const d = { id: 'x', name: '', sealed: false, unread: false, entries: ['crit-sentinel', 'teapot-418-browser', 'possum-internet', 'golem-firmware'].map(entry) };
   it('puts found things first, by name without "The"', () => {
     // Error 418, The golem, Masquerade opossum
     expect(ids(order(d, 'name', s))).toEqual(['teapot-418-browser', 'golem-firmware', 'possum-internet', 'crit-sentinel']);
@@ -113,7 +109,7 @@ describe('order in a drawer', () => {
 });
 
 describe('the order of things not found', () => {
-  const drawer = (entries: ManualEntry[]) => ({ id: 'x', no: '', name: '', sealed: false, unread: false, entries });
+  const drawer = (entries: ManualEntry[]) => ({ id: 'x', name: '', sealed: false, unread: false, entries });
   const pair = (first: string, second: string) => [
     { ...entry('golem-firmware'), id: 'one', name: first },
     { ...entry('golem-firmware'), id: 'two', name: second },

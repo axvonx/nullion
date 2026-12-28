@@ -25,7 +25,6 @@ export interface Page {
   key: string;
   name: string;
   tag: string;
-  no: string;
   place: string;
   rarity: ManualRarity | null;
   /** Pencilled after the rarity, or nothing. */
@@ -459,16 +458,14 @@ export class Opened {
       g.textAlign = 'center';
       g.textBaseline = 'middle';
       g.fillStyle = tab.met ? RED : '#4a3a26';
-      if (!tab.met || !(named || on)) {
-        g.font = `700 ${tab.no.length > 2 ? 36 : 44}px ${TYPED}`;
-        g.fillText(tab.met ? tab.no : '?', W / 2, 66);
-      } else {
+      if (!tab.met) {
+        g.font = `700 44px ${TYPED}`;
+        g.fillText('?', W / 2, 66);
+      } else if (named || on) {
         const px = fitted(g, tab.name, W - 34, 50, 22), one = px >= 34 || !tab.name.includes(' '), lines = one ? [tab.name] : inTwo(g, tab.name, 1, 40), size = one ? px : Math.min(...lines.map((l) => fitted(g, l, W - 34, 40, 22)));
-        g.font = `700 38px ${TYPED}`;
-        g.fillText(tab.no, W / 2, one ? 36 : 27);
         g.fillStyle = on ? INK : '#4a3a26';
         g.font = `700 ${size}px ${SERIF}`;
-        lines.forEach((l, k) => g.fillText(l, W / 2, (one ? 84 : 64) + k * size * 0.95));
+        lines.forEach((l, k) => g.fillText(l, W / 2, (one ? 66 : 46) + k * size * 0.95));
       }
       const m = this.s.card(g.canvas);
       m.alphaTest = 0.5;
@@ -504,7 +501,7 @@ export class Opened {
     const ends: number[] = [];
 
     g.fillStyle = RED;
-    const where = `${page.no} ${page.place}`.trim();
+    const where = page.place;
     g.font = `700 ${U * 0.95}px ${TYPED}`;
     const need_ = g.measureText(`${where}  ${page.tag}`).width;
     if (need_ > wide) g.font = `700 ${(U * 0.95 * wide) / need_}px ${TYPED}`;

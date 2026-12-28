@@ -19,9 +19,11 @@ describe('Field Manual chapters', () => {
       const layers = e.sightings.map((s) => s.layer).filter((l) => STACK_ORDER.includes(l));
       expect(homeLayer(e), e.id).toBe(layers.find((l) => DAILY.includes(l)) ?? layers[0]);
     }
-    // Lock Ness: home in the Kernel (chapter 5), whatever drawer it is taken from. The turnstile is only in Browser.
-    expect(manTag(entry('lock-ness'))).toBe('LOCK-NESS(5)');
-    expect(manTag(entry('br-cors-turnstile'))).toMatch(/\(0b\)$/);
+    // Lock Ness: home in the Kernel, whatever drawer it is taken from. The turnstile is only in Browser.
+    expect(homeLayer(entry('lock-ness'))).toBe('kernel');
+    expect(manTag(entry('lock-ness'))).toBe('LOCK-NESS');
+    expect(homeLayer(entry('br-cors-turnstile'))).toBe('browser');
+    expect(manTag(entry('br-cors-turnstile'))).not.toMatch(/\(/);
     // Small Ben is also in the Kthread Kabin (True Endless), which has no drawer.
     expect(homeLayer(entry('small-ben'))).toBe('application');
   });

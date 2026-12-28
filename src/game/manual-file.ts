@@ -1,7 +1,7 @@
 import { STACK_ORDER, type LayerId } from '../core/layers';
 import { text } from '../text';
 import { MANUAL_ENTRIES, MANUAL_RARITIES, type ManualEntry, type ManualRarity } from './manual';
-import { chapterNo, isListed, layerName } from './manual-book';
+import { isListed, layerName } from './manual-book';
 import { fnv } from './rarity';
 
 /** The Field Manual filed into drawers: by layer, A to Z or rarity. No DOM. */
@@ -20,7 +20,6 @@ export interface Seen {
 export interface Drawer {
   id: string;
   /** The layer's chapter number; empty outside filing by layer. */
-  no: string;
   name: string;
   sealed: boolean;
   /** Whether a page in it has a wet stamp. */
@@ -66,8 +65,8 @@ export function order(d: Drawer, by: 'name' | 'rarity', s: Seen): ManualEntry[] 
   return [...d.entries].sort((a, b) => Number(s.isFound(b.id)) - Number(s.isFound(a.id)) || rank(b) - rank(a) || usual(a, b));
 }
 
-function drawer(s: Seen, id: string, name: string, entries: ManualEntry[], no = '', sealed = false): Drawer {
-  const d: Drawer = { id, no, name, sealed, unread: entries.some((e) => s.isUnread(e.id)), entries };
+function drawer(s: Seen, id: string, name: string, entries: ManualEntry[], sealed = false): Drawer {
+  const d: Drawer = { id, name, sealed, unread: entries.some((e) => s.isUnread(e.id)), entries };
   return { ...d, entries: order(d, 'name', s) };
 }
 
@@ -83,7 +82,7 @@ export function drawers(how: Filing, s: Seen, entries: readonly ManualEntry[] = 
     return STACK_ORDER.map((layer) => {
       const sealed = !s.hasReached(layer);
       const inIt = sealed ? [] : shown.filter((e) => e.sightings.some((x) => x.layer === layer));
-      return drawer(s, layer, layerName(layer), inIt, chapterNo(layer), sealed);
+      return drawer(s, layer, layerName(layer), inIt, sealed);
     });
   const found = shown.filter((e) => s.isFound(e.id));
   const unfound = shown.filter((e) => !s.isFound(e.id));

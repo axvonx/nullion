@@ -7,7 +7,7 @@ import { button, isSecondFinger, make, whenLetGo } from './dom';
 import { fitIn, type LivePlate } from './live';
 import { plateCanvas } from './plate';
 
-/** The card intro(7), on how to read the manual: the first of the first drawer. It has no page. */
+/** The card intro, on how to read the manual: the first of the first drawer. It has no page. */
 export const INTRO = 'intro';
 export type Item = ManualEntry | typeof INTRO;
 

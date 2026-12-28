@@ -145,7 +145,7 @@ describe('a drawer', () => {
     reachAll();
     const t = view();
     t.v.show(drawerOf(STACK_ORDER[0]!), 'rarity');
-    expect(t.cards()[0]!.textContent).toBe('intro(7)');
+    expect(t.cards()[0]!.textContent).toBe('intro');
     t.v.lift(0);
     expect(t.title()).toBe('intro — how to read this manual');
     expect(t.q('.mn-card-open').hidden).toBe(true);

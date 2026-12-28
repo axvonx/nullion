@@ -52,7 +52,7 @@ export function layerAliases(layer: LayerId): string[] {
   return [...new Set([...ENDLESS_LAYERS, ...TRUE_ENDLESS_LAYERS, ...LAYERS].filter((l) => l.id === layer).map((l) => l.name))];
 }
 
-/** A layer's chapter number: "5", or "0b" for one that is only in Endless. */
+/** A layer's chapter number, which older saves keep their place by (ui/manual/place.ts) and nobody sees: "5", or "0b" for one that is only in Endless. */
 export function chapterNo(layer: LayerId): string {
   const i = DAILY_IDS.indexOf(layer);
   const no = i >= 0 ? String(i + 1) : ENDLESS_CHAPTER_NO[layer];
@@ -75,12 +75,7 @@ export function homeLayer(e: ManualEntry): LayerId {
   return home.layer;
 }
 
-/** Whether the entry's rarity figures count days (it is seen in a Daily layer) or runs. */
-export function ratePer(e: ManualEntry): 'days' | 'runs' {
-  return DAILY_SET.has(homeLayer(e)) ? 'days' : 'runs';
-}
-
-/** The entry's man tag: its name and its home chapter number, e.g. LOCK-NESS(5) or TURNSTILE(0b). */
+/** The entry's man tag: its name as a manual page, e.g. LOCK-NESS. No number: players see none (owner, 2026-12-28). */
 export function manTag(e: ManualEntry): string {
-  return `${e.manTag.replace(/\(.*\)$/, '') || e.id.toUpperCase()}(${chapterNo(homeLayer(e))})`;
+  return e.manTag.replace(/\(.*\)$/, '') || e.id.toUpperCase();
 }

@@ -244,7 +244,7 @@ export class Wheel {
     const d = this.drawers[i];
     if (!d) return c.classList.add('is-blank'); // the one past the last
     c.classList.toggle('is-sealed', d.sealed);
-    c.replaceChildren(...(d.no ? [part('mn-wheel-no', d.no)] : []), part('mn-wheel-name', d.name), ...(d.unread ? [part('mn-wheel-new')] : []));
+    c.replaceChildren(part('mn-wheel-name', d.name), ...(d.unread ? [part('mn-wheel-new')] : []));
   }
 }
 

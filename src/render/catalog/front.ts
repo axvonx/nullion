@@ -3,7 +3,7 @@ import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
 import type { ManualRarity } from '../../game/manual';
 import { attribute, block, chance, dice, holder, type Pen2D, placed, sheet, texture, thing, weld } from './kit';
-import { badge, BLUE, fitted, garbled, INK, inTwo, mess, paper, type Picture, PIXEL, RARITY, RED, SERIF, torn, TYPED } from './paper';
+import { badge, BLUE, fitted, garbled, INK, inTwo, mess, paper, type Picture, PIXEL, RARITY, SERIF, torn, TYPED } from './paper';
 import { write } from './pen';
 import type { Stuff } from './stuff';
 import { misprint, ownWear, reseed, scuff } from './wear';
@@ -17,7 +17,6 @@ export const CARD = [4.5, 3.55] as const;
 /** One of the layers a creature lives in. */
 export interface Tab {
   layer: LayerId;
-  no: string;
   name: string;
   met: boolean;
 }
@@ -30,7 +29,7 @@ export interface Figure {
 }
 
 export type Front =
-  | { kind: 'title'; id: string; no: string; name: string; note: string; rarity: ManualRarity | null; sealed: boolean }
+  | { kind: 'title'; id: string; name: string; note: string; rarity: ManualRarity | null; sealed: boolean }
   /** The one on how to read it all. */
   | { kind: 'guide'; id: string; key: string; name: string; note: string }
   /** `lit`: the layer this drawer stands for. */
@@ -238,11 +237,6 @@ export class Fronts {
       scuff(g, 688, 400, seed);
       g.textAlign = 'center';
       if (f.rarity) badge(g, f.rarity, 344, 62, 72);
-      if (f.no) {
-        g.fillStyle = RED;
-        g.font = `700 60px ${TYPED}`;
-        g.fillText(f.no, 344, 70);
-      }
       const lines = inTwo(g, f.name, 640, 100), two = lines.length > 1, px = Math.min(...lines.map((l) => fitted(g, l, 640, two ? 86 : 100)));
       g.fillStyle = INK;
       g.font = `700 ${px}px ${SERIF}`;
@@ -254,9 +248,9 @@ export class Fronts {
     });
   }
 
-  /** An index tab on a card, for a layer it lives in: its number, or a question mark. The one this drawer stands for is lit. */
+  /** An index tab on a card, for a layer it lives in: with a question mark until it was found there. The one this drawer stands for is lit. */
   private tab(t: Tab, lit: boolean): Material {
-    const id = `${t.no}|${lit}|${t.met}`;
+    const id = `${lit}|${t.met}`;
     let m = this.nubs.get(id);
     if (!m) {
       const g = sheet(136, 168);
@@ -265,10 +259,12 @@ export class Fronts {
       g.fillStyle = 'rgba(70,40,10,.35)';
       g.fillRect(0, 0, 5, 168);
       g.fillRect(131, 0, 5, 168);
-      g.textAlign = 'center';
-      g.font = `700 ${(lit ? 84 : 72) * (t.no.length > 2 ? 0.8 : 1)}px ${TYPED}`;
-      g.fillStyle = lit ? '#b8220f' : t.met ? '#3d2610' : '#2a1a08';
-      g.fillText(t.met ? t.no : '?', 68, 66);
+      if (!t.met) {
+        g.textAlign = 'center';
+        g.font = `700 ${lit ? 84 : 72}px ${TYPED}`;
+        g.fillStyle = lit ? '#b8220f' : '#2a1a08';
+        g.fillText('?', 68, 66);
+      }
       m = this.s.card(g.canvas);
       if (lit) {
         m.emissive.set('#ffa726');

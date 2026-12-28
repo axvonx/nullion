@@ -6,9 +6,9 @@ import { sound } from '../../audio/sound';
 import { enforce } from '../../core/enforce';
 import { STACK_ORDER, type LayerId } from '../../core/layers';
 import { castKeyOf, MANUAL_RARITIES, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
-import { layerName, manTag, ratePer } from '../../game/manual-book';
+import { layerName, manTag } from '../../game/manual-book';
 import { inOrder, visible } from '../../game/manual-file';
-import { formatRate, shownRate } from '../../game/rarity';
+import { rarityShare } from '../../game/rarity';
 import { LAYER_ART } from '../../layers';
 import { reducedMotion } from '../../looks';
 import { GLYPH_H, GLYPH_W, WATERMARK_GLYPHS, lineWidth } from '../../render/v4/watermark';
@@ -153,7 +153,7 @@ export class ManualPage {
     else this.picture('is-drawn', plateCanvas(s, ...DRAWING, 'sprite', this.moving));
     this.enliven(key ?? null, e.name);
     const caption = make('p', 'mn-caption', text('cabinet.page.caption', { name: e.name, layer: layerName(s.layer) }));
-    this.lay(manTag(e), [caption, this.figures(e, all, s), this.rarity(e, s)], this.sections(e, all, s));
+    this.lay(manTag(e), [caption, this.figures(e, all, s), this.rarity(e)], this.sections(e, all, s));
   }
 
   /** A page not found yet: the silhouette from the shallowest layer reached, and the rumour. Where none is reached it is sealed, rumour and all. */
@@ -241,12 +241,10 @@ export class ManualPage {
     return !manualStore.hasReached(layer) && !manualStore.hasLayer(e.id, layer);
   }
 
-  /** Pencilled under the figures, the word gone over with a highlighter. What the 3D rooms hold has no measured share: the word stands alone. */
-  private rarity(e: ManualEntry, s: ManualSighting): HTMLElement {
+  /** Pencilled under the figures, the word gone over with a highlighter. */
+  private rarity(e: ManualEntry): HTMLElement {
     const p = make('p', 'mn-pencil mn-rarity', make('span', `mn-hl is-${e.rarity}`, MANUAL_RARITIES[e.rarity].label.toLowerCase()));
-    const rate = formatRate(shownRate(e, s));
-    if (s.topicId) p.append(sqSep(), text('cabinet.page.rate-questions'));
-    else if (rate) p.append(sqSep(), ratePer(e) === 'runs' ? text('cabinet.page.rate-runs', { rate }) : text('cabinet.page.rate-days', { rate }));
+    p.append(sqSep(), rarityShare(e.rarity));
     return p;
   }
 

@@ -21,7 +21,7 @@ queue current").
 
 ## The new dive screen (online since 0.46.0-alpha)
 
-Your third round of `.lavish/dive-ui/index.html`, in the game itself: keys on one plate, the live stack with its pictures, and the rope (without its black boxes and rarer list since 0.48.2-alpha). Yours to decide:
+Your third round of `.lavish/dive-ui/index.html`, in the game itself: keys on one plate, the live stack with its pictures, and the rope (without its black boxes and rarer list since 0.48.3-alpha). Yours to decide:
 
 - **On your own phone:** checked at phone sizes on a computer only.
 
