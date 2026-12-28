@@ -20,6 +20,8 @@ const DROP_MS = 420;
 const SETTLE_MS = 1300;
 /** Once it hangs, the rope is redrawn this often: it only sways. */
 const IDLE_MS = 90;
+/** How much of the dither is black behind small words on the room. */
+export const SHADE = 0.86;
 
 /** On a narrow screen the rows drop the word their icon and colour already say. */
 const SHORT: Partial<Record<TierId, string>> = { npe: 'Null pointer', race: 'Race' };
@@ -82,16 +84,17 @@ function drawRope(ctx: CanvasRenderingContext2D, ink: Rgb, len: number, loose: n
   }
 }
 
-/** PROTOTYPE: three strengths to choose from (?shade=). */
-function shadesFor(lay: LineLayout, rows: readonly HTMLElement[]): Shade[] {
-  const kind = new URLSearchParams(location.search).get('shade') ?? 'halo';
-  const w = (r: HTMLElement, sel: string) => r.querySelector<HTMLElement>(sel)?.offsetWidth ?? 0;
-  const L = (r: HTMLElement) => -(w(r, '.rh-name') + 14);
-  const R = (r: HTMLElement) => w(r, '.rh-frames') + 14;
-  const { rope, beaten } = lay;
-  if (!rope || kind === 'none') return [];
-  if (kind === 'column') return [{ left: Math.min(...rows.map(L)), right: Math.max(...rows.map(R)), top: beaten[0]!.y - 6, bottom: rope.bottom, feather: 90, strength: 0.9 }];
-  return rows.map((r, i) => ({ left: L(r) + 10, right: R(r) - 6, top: beaten[i]!.y - 5, bottom: beaten[i]!.y + 5, feather: 44, strength: 0.86 }));
+/** The dither behind each rarity's name and frames: soft patches that melt into each other, so no edge shows. */
+function shadesFor(beaten: readonly LineRow[], rows: readonly HTMLElement[]): Shade[] {
+  const width = (r: HTMLElement, sel: string) => r.querySelector<HTMLElement>(sel)?.offsetWidth ?? 0;
+  return rows.map((r, i) => ({
+    left: -width(r, '.rh-name') - 4,
+    right: width(r, '.rh-frames') + 8,
+    top: beaten[i]!.y - 5,
+    bottom: beaten[i]!.y + 5,
+    feather: 44,
+    strength: SHADE,
+  }));
 }
 
 export class RevealLine {
@@ -134,7 +137,7 @@ export class RevealLine {
       if (lay.beaten.length) {
         // Its length runs out as the square of the time, so a bead is passed at the root of how far down it is.
         const rows = lay.beaten.map((r) => this.row(r, framesOf(r.tier), DROP_MS * Math.sqrt(Math.max(0, r.y - rope.top) / span) - ago, lay.named));
-        if (lay.named) this.shadeList = shadesFor(lay, rows);
+        if (lay.named) this.shadeList = shadesFor(lay.beaten, rows);
       }
     }
   }

@@ -2380,15 +2380,16 @@ html.kb-open .still .console.low { animation: none; }
 @media (max-width: 385px) {
   #app.unwinding .ls-block.is-current:nth-child(n + 5) .ls-pic { height: 0; margin-top: 0; }
 }
-/* At 320 px the rope's names and frames take the whole width: the stack is its icons meanwhile, and its words wait for a tap. */
+/* At 320 px the rope's names and frames take the whole width: the stack is its icons meanwhile. */
 @media (max-width: 340px) {
   #app.unwinding .layer-stack { width: auto; }
   #app.unwinding .layer-stack :is(.ls-pic, .ls-bitmap) { display: none; }
-  .layer-stack .ls-block.is-tip-auto:not(.is-tip-pinned) .ls-tip { display: none; }
 }
 /* On a phone the stack shares its height with the reveal's name and answer, and Endless's is long: only the newest
    four keep their names then, a dozen more are stripes, and what is above those is left out. */
 @media (max-width: 760px) {
+  /* A new layer's explanation waits for a tap: by itself it would lie over the room (owner, 2026-12-28). */
+  .layer-stack .ls-block.is-tip-auto:not(.is-tip-pinned) .ls-tip { display: none; }
   :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5 of :not(.is-plucked)) { height: 3px; margin-top: 0; overflow: hidden; opacity: 0.65; }
   :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5 of :not(.is-plucked)) :is(.ls-inner, .ls-pic) { display: none; }
   :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5 of :not(.is-plucked))::after { display: none; }

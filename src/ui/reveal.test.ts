@@ -1,4 +1,5 @@
 // @vitest-environment happy-dom
+import type { Shade } from '../render/scene';
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { Scene } from '../render/scene';
 import type { LayerStack } from './layer-stack';
@@ -24,8 +25,10 @@ class FakeScene {
   markCss() {
     return { top: 250, bottom: 320, left: 490, right: 534 };
   }
-  setVignette(on: boolean) {
+  shades: readonly Shade[] = [];
+  setVignette(on: boolean, opts?: { shades?: readonly Shade[] }) {
     this.vignette.push(on);
+    this.shades = opts?.shades ?? [];
   }
   setHold(on: boolean, unstick?: boolean) {
     this.holds.push({ on, unstick });
@@ -241,6 +244,19 @@ describe('the hanging line', () => {
     t.reveal.showTier('leak', 'x', 3);
     expect(Math.min(...rows(t).map((r) => r.y))).toBeGreaterThan(90);
     expect(t.q('.rh-rope').style.top).toBe('46px');
+  });
+
+  it("darkens the room behind each name with the scene's dither, not with a box of its own", () => {
+    const t = setup();
+    place(t, { bar: 40, console: 700 });
+    t.reveal.showTier('leak', 'x', 3);
+    const ys = rows(t).map((r) => r.y);
+    expect(ys).toHaveLength(3);
+    expect(t.scene.shades.map((s) => (s.top + s.bottom) / 2)).toEqual(ys);
+    expect(t.scene.shades.every((s) => s.strength < 1)).toBe(true); // never solid black
+    expect(t.root.querySelector('.rh-bed')).toBeNull();
+    t.reveal.showTimeout();
+    expect(t.scene.shades).toEqual([]);
   });
 
   it('is laid again when the window changes, also after being folded away', () => {

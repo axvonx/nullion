@@ -14,7 +14,7 @@ import type { Scene } from '../render/scene';
 import { $, framesLabel, renderGlitchLine, replay, setText, sqSep } from './dom';
 import type { LayerStack } from './layer-stack';
 import { lineLayout, revealLayout, type LineLayout } from './reveal-layout';
-import { RevealLine } from './reveal-line';
+import { RevealLine, SHADE } from './reveal-line';
 import { tierIconSmall } from './tier-icons';
 import { playTierName } from './tier-name-fx';
 import { toCss, uiZoom } from './ui-scale';
@@ -388,7 +388,7 @@ export class Reveal {
     const shades = this.hang.shades().map((s) => ({ left: mid + s.left * z, right: mid + s.right * z, top: s.top * z, bottom: s.bottom * z, feather: s.feather * z, strength: s.strength }));
     // The frame count stands on nothing: over a bright room it needs the dither too.
     const n = this.host.layerStack.depthRect();
-    if (n.width > 0) shades.push({ left: n.left + 6 * z, right: n.right - 6 * z, top: n.top + 6 * z, bottom: n.bottom - 6 * z, feather: 36 * z, strength: 0.86 });
+    if (n.width > 0) shades.push({ left: n.left + 6 * z, right: n.right - 6 * z, top: n.top + 6 * z, bottom: n.bottom - 6 * z, feather: 36 * z, strength: SHADE });
     return { span: this.contentSpan(), shades };
   }
 
