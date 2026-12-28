@@ -1,4 +1,5 @@
 import { enforce } from '../core/enforce';
+import { clamp01 } from '../core/math';
 import { TIERS, TIER_INK, type TierId } from '../core/tiers';
 import { LINE_TAIL, type LineLayout, type LineRow } from './reveal-layout';
 import { tierIconSmall } from './tier-icons';
@@ -20,6 +21,9 @@ const SETTLE_MS = 1300;
 /** Once it hangs, the rope is redrawn this often: it only sways. */
 const IDLE_MS = 90;
 
+/** How far the whole rope wobbles: about a drawn pixel either way, so it stays under its beads. */
+const WOBBLE = 1.1;
+
 /** On a narrow screen the rows drop the word their icon and colour already say. */
 const SHORT: Partial<Record<TierId, string>> = { npe: 'Null pointer', race: 'Race' };
 
@@ -32,28 +36,32 @@ const mix = (a: Rgb, b: Rgb, t: number) => `rgb(${a.map((v, i) => Math.round(v +
 
 /** The four strands the end has come apart into: where each lies at its tip, how long it is, and its shade. */
 const STRANDS = [
-  { x: -5.5, len: 7, shade: 0 },
-  { x: -2, len: 10, shade: 1 },
-  { x: 1.8, len: 9, shade: 2 },
-  { x: 5.5, len: 6, shade: 1 },
+  { x: -4.4, len: 7, shade: 0 },
+  { x: -1.6, len: 10, shade: 1 },
+  { x: 1.4, len: 9, shade: 2 },
+  { x: 4.4, len: 6, shade: 1 },
 ] as const;
 const FRAY = Math.max(...STRANDS.map((s) => s.len));
 
 /**
  * One picture of the rope: `len` of its pixels are out, the last `loose` of them hang free, swinging by `swing`
- * pixels at the end, `t` seconds in. Drawn as pixels: a black edge first, then the twist, then the frayed end.
+ * pixels at the end, `t` seconds in, and all of it wobbles by `wobble` pixels. Drawn as pixels: a black edge first, then the twist, then the frayed end.
  */
-function drawRope(ctx: CanvasRenderingContext2D, ink: Rgb, len: number, loose: number, swing: number, t: number) {
+function drawRope(ctx: CanvasRenderingContext2D, ink: Rgb, len: number, loose: number, swing: number, wobble: number, t: number) {
   const mid = (COLS - 1) / 2;
   const shades = [mix(ink, [255, 255, 255], 0.35), mix(ink, [0, 0, 0], 0), mix(ink, [0, 0, 0], 0.42)] as const;
   const from = len - loose;
-  // It bends one way and then the other, as a rope does that was coiled, and the sway runs down it.
-  const spine = (y: number) => {
-    const s = Math.max(0, (y - from) / loose);
-    return Math.sin(s * 4.6) * -4.4 * Math.min(1, s * 1.6) + s * s * Math.sin(t * 1.9 - s * 1.7) * swing;
+  const body = Math.max(0, len - FRAY);
+  // The loose part bows to one side and is back under itself where it frays, so the strands fall straight down. The
+  // sway runs down it, and a slighter wave down the whole rope, which only its knot at the top holds still.
+  const bow = Math.min(4, Math.max(0, loose - FRAY) * 0.22);
+  const spine = (at: number) => {
+    const y = Math.min(at, body);
+    const s = clamp01((y - from) / Math.max(1, body - from));
+    const wave = Math.sin(t * 1.7 - y * 0.16) * wobble * Math.min(1, y / 10);
+    return ((1 - Math.cos(s * Math.PI * 2)) / 2) * -bow + s * s * Math.sin(t * 1.9 - s * 1.7) * swing + wave;
   };
   const cells: { x: number; y: number; c: string }[] = [];
-  const body = Math.max(0, len - FRAY);
   for (let y = 0; y < body; y++) {
     const x0 = Math.round(mid + spine(y));
     for (let dx = -1; dx <= 1; dx++) {
@@ -66,7 +74,7 @@ function drawRope(ctx: CanvasRenderingContext2D, ink: Rgb, len: number, loose: n
       const f = j / FRAY;
       const y = body + j;
       const own = Math.sin(t * 2.6 + i * 1.8) * 0.8 * f;
-      cells.push({ x: Math.round(mid + spine(y) + (i - 1.5) * 0.7 + (s.x - (i - 1.5) * 0.7) * f ** 1.4 + own), y, c: shades[s.shade] });
+      cells.push({ x: Math.round(mid + spine(y) + (i - 1.5) * 0.7 + (s.x - (i - 1.5) * 0.7) * f + own), y, c: shades[s.shade] });
     }
   });
   ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
@@ -165,7 +173,7 @@ export class RevealLine {
     // However long the rope is, only its last stretch swings: the rest is held straight by its own weight.
     const loose = Math.min(rows, Math.min(loosePx, LINE_TAIL * 2.5) / PX);
     if (still) {
-      drawRope(ctx, ink, rows, loose, 0, 0);
+      drawRope(ctx, ink, rows, loose, 0, 0, 0);
       return;
     }
     let drawn = -Infinity;
@@ -177,7 +185,7 @@ export class RevealLine {
       drawn = now;
       const p = Math.min(1, ms / DROP_MS);
       const kick = Math.max(0, 1 - Math.max(0, ms - DROP_MS) / SETTLE_MS);
-      drawRope(ctx, ink, Math.max(1, Math.round(rows * p * p)), loose, 1.6 + 6 * kick * kick, (ms / 1000) * (1 + 3 * kick));
+      drawRope(ctx, ink, Math.max(1, Math.round(rows * p * p)), loose, 1.6 + 6 * kick * kick, WOBBLE, (ms / 1000) * (1 + 3 * kick));
     };
     step(performance.now());
   }
