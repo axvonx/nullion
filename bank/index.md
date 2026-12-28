@@ -232,7 +232,7 @@
 | logic-gate | Name a logic gate | hardware-security-history | retired | 0 | 0 | 7 |
 | malware-family | Name a famous piece of malware (like WannaCry or Stuxnet) | hardware-security-history | approved | 1266 | 1264 | 3 |
 | memory-technology | Name a computer memory technology | hardware-security-history | approved | 167 | 164 | 7 |
-| microprocessor | Name a microprocessor | hardware-security-history | approved | 873 | 871 | 24 |
+| microprocessor | Name a microprocessor | hardware-security-history | approved | 874 | 872 | 24 |
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | approved | 2397 | 2396 | 100 |
 | personal-computer-1970s | Name a personal computer from the 1970s | hardware-security-history | approved | 88 | 87 | 0 |
 | post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 113 | 112 | 3 |
@@ -280,8 +280,8 @@
 | dependency-injection-framework | Name a dependency injection framework | languages-tools | approved | 222 | 221 | 2 |
 | design-pattern | Name a design pattern | languages-tools | approved | 291 | 289 | 0 |
 | design-principle | Name a software design principle | languages-tools | approved | 142 | 140 | 1 |
-| documentation-generator | Name a documentation generator | languages-tools | approved | 159 | 157 | 3 |
-| domain-specific-language | Name a domain-specific language | languages-tools | approved | 707 | 706 | 10 |
+| documentation-generator | Name a documentation generator | languages-tools | approved | 160 | 158 | 3 |
+| domain-specific-language | Name a domain-specific language | languages-tools | approved | 708 | 707 | 10 |
 | dotnet-class | Name a .NET class | languages-tools | approved | 443 | 442 | 0 |
 | frontend-ui-library | Name a front-end UI library | languages-tools | approved | 264 | 262 | 24 |
 | garbage-collection-algorithm | Name a garbage collection algorithm | languages-tools | approved | 110 | 108 | 0 |
@@ -370,7 +370,7 @@
 | linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 291 | 281 | 3 |
 | lock | Name a type of lock | os-systems | approved | 176 | 69 | 2 |
 | macho-load-command | Name a Mach-O load command | os-systems | retired | 0 | 0 | 7 |
-| macos-command | Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux) | os-systems | approved | 171 | 170 | 5 |
+| macos-command | Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux) | os-systems | approved | 172 | 171 | 5 |
 | memory-allocator | Name a memory allocator | os-systems | approved | 141 | 140 | 1 |
 | memory-consistency-model | Name a memory consistency model | os-systems | approved | 98 | 97 | 0 |
 | microsoft-api | Name a Windows or .NET API or framework | os-systems | approved | 198 | 197 | 1 |
@@ -394,7 +394,7 @@
 | well-known-port | Name a well-known port number | os-systems | approved | 704 | 702 | 12 |
 | window-manager | Name a window manager | os-systems | approved | 160 | 158 | 0 |
 | windows-bug-check | Name a Windows stop code (BSOD) | os-systems | approved | 432 | 430 | 0 |
-| windows-command | Name a Windows command | os-systems | approved | 429 | 427 | 0 |
+| windows-command | Name a Windows command | os-systems | approved | 430 | 428 | 0 |
 | windows-kernel-object-type | Name a Windows kernel object type | os-systems | retired | 0 | 0 | 7 |
 | windows-service | Name a Windows service | os-systems | draft | 356 | 355 | 6 |
 | windows-system-file | Name a file that ships with Windows or MS-DOS (a core system file such as a DLL, EXE, driver, boot or config file) | os-systems | approved | 1063 | 1061 | 3 |

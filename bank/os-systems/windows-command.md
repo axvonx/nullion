@@ -1,6 +1,6 @@
 # Name a Windows command
 id: windows-command · domain: os-systems · status: approved
-> A command-line program or built-in command of the Windows or MS-DOS command prompt (dir, ipconfig, chkdsk, robocopy, bcdedit, icacls), but not PowerShell cmdlets, GUI programs or third-party tools.
+> A command-line program or built-in command of the Windows or MS-DOS command prompt (dir, ipconfig, chkdsk, robocopy, bcdedit, icacls), but not PowerShell cmdlets, most GUI programs or third-party tools.
 
 ## Off-by-one
 - dir | directory | list directory (auto)
@@ -128,6 +128,7 @@ id: windows-command · domain: os-systems · status: approved
 - NTRIGHTS (auto)
 - NETDIAG (auto)
 - power (auto)
+- regedit | Registry Editor (auto)
 
 ## Memory leak
 - subst (auto)

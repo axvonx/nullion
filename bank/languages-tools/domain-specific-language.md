@@ -83,6 +83,7 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - Stylus (auto)
 - WSDL | Web Services Description Language (auto)
 - Gradle (auto)
+- YAML | YAML Ain't Markup Language (auto)
 
 ## Memory leak
 - LilyPond | GNU LilyPond (auto)

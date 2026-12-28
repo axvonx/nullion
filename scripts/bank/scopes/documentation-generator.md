@@ -30,12 +30,13 @@ A program or project that builds documentation (an API reference, a documentatio
 - Couscous (align 2026-12-14: Builds project documentation sites from Markdown files.)
 - MarkBind (align 2026-12-14: Builds software project documentation sites from Markdown.)
 - Orchid (align 2026-12-14: Documentation engine for building project docs sites.)
+- GitBook: the original tool built books from Markdown. (owner, 2026-12-28)
 
 ## Out
 - Formats and markup languages: reStructuredText, Markdown, AsciiDoc, Texinfo, DocBook, HTML, PDF.
 - Converters that only change format: Pandoc, asciidoctor (rendering a single file), mandoc (a formatter).
 - Doc-comment syntax and tags: @param, docstrings, `///`, Javadoc tags, JSDoc blocks.
-- Hosts and sites: Read the Docs, GitHub Pages, GitBook, ReadMe.io, docs.python.org.
+- Hosts and sites: Read the Docs, GitHub Pages, ReadMe.io, docs.python.org.
 - Generic static site generators: Hugo, Jekyll, Eleventy are out when they are general-purpose site builders with no documentation focus; a tool built to produce documentation sites or books from docs content stays in (MkDocs, VitePress, VuePress, Starlight, Jupyter Book).
 - Changelog and release-note generators: git-cliff, conventional-changelog, release-drafter.
 - Linters and checkers that only verify docs: pydocstyle, Vale, doctest, markdownlint.

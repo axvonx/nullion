@@ -83,6 +83,7 @@ A single-chip central processing unit, from the 1970s to today, named as the chi
 - BlackParrot (align 2026-12-14: Open-source core named in its own docs and papers)
 - Intel Timna (align 2026-12-14: Named Intel processor design, like Pineview)
 - Rabbit 2000 (align 2026-12-14: Named chip sold as a microprocessor, Z80-derived)
+- Snapdragon 8 Gen 3: a phone chip with full application-class cores, like Exynos 2100 and Dimensity 9000; "Snapdragon" alone is a brand and stays out. (owner, 2026-12-28)
 
 ## Out
 - Bare instruction-set names: x86, ARM, MIPS, RISC-V, SPARC, PowerPC. They name an architecture, not a chip.

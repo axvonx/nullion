@@ -8,7 +8,6 @@ queue current").
 
 ## Answers the game should take (2026-12-28)
 
-- **`REVIEW-boundaries.md`:** 8 decisions from the first run of the check that compares sibling categories (YAML, GATT, regedit). Nothing changed yet.
 - **"Check your spelling":** the words shown when a short guess is one typo away from a rare answer (`writing/console.md`). Claude's draft.
 - **Five plain emoji words still pay 8 frames:** doctor, boat, truck, mailbox, scooter. Unicode counts those emoji as used less than most.
 

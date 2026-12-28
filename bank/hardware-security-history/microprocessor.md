@@ -60,6 +60,7 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - Athlon (K7) (auto)
 - Nova Lake | Intel Nova Lake | NVL (auto)
 - AMD Strix Halo | Strix Halo (auto)
+- Snapdragon 8 Gen 3 | Qualcomm Snapdragon 8 Gen 3 (auto)
 
 ## Memory leak
 - Xtensa | Tensilica Xtensa (auto)
