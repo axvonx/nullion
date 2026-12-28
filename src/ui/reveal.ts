@@ -1,6 +1,5 @@
 import { NEUTRAL_QUIPS } from '../game/quip-engine';
 import { enforce } from '../core/enforce';
-import type { Layer } from '../core/layers';
 import { layerAt, layerIndexAt, layersFor } from '../core/modes';
 import { TIERS, type TierId } from '../core/tiers';
 import type { Game, Round } from '../game/game';
@@ -13,8 +12,9 @@ import { bankSearchQuery } from '../data/bank';
 import { text } from '../text';
 import type { Scene } from '../render/scene';
 import { $, framesLabel, renderGlitchLine, replay, setText, sqSep } from './dom';
-import { LayerStack, createLayerBadge } from './layer-stack';
-import { revealLayout } from './reveal-layout';
+import type { LayerStack } from './layer-stack';
+import { lineLayout, revealLayout } from './reveal-layout';
+import { RevealLine, type LinePlace } from './reveal-line';
 import { tierIconSmall } from './tier-icons';
 import { playTierName } from './tier-name-fx';
 import { toCss, uiZoom } from './ui-scale';
@@ -64,16 +64,16 @@ export const REVEAL_HTML = `
       <div class="reveal" data-el="reveal" hidden role="status" aria-live="polite">
         <div class="rv-gauge" data-el="rvGauge" aria-hidden="true" hidden></div>
         <div class="rv-name" data-el="rvName"></div><div class="rv-name-fx" data-el="rvNameFx" aria-hidden="true"></div>
-        <div class="rv-body"><div class="rv-pips" data-el="rvPips" aria-hidden="true"></div><div class="rv-answer" data-el="rvAnswer"></div><div class="rv-line" data-el="rvLine"></div><div class="rv-reached" data-el="rvReached" hidden><span class="rv-reached-label">Reached</span><div class="rv-reached-list" data-el="rvReachedList"></div></div><button type="button" class="ui-key ui-key--quiet rv-hide" data-el="rvHide" hidden aria-label="Hide the reveal to look around and collect props">hide ▾</button></div>
+        <div class="rv-body"><div class="rv-pips" data-el="rvPips" aria-hidden="true"></div><div class="rv-answer" data-el="rvAnswer"></div><div class="rv-line" data-el="rvLine"></div><button type="button" class="ui-key ui-key--quiet rv-hide" data-el="rvHide" hidden aria-label="Hide the reveal to look around and collect props">hide ▾</button></div>
       </div>`;
 
 /** What the reveal reads from the HUD around it. */
 export interface RevealHost {
   scene(): Scene | undefined;
   game(): Game | undefined;
-  /** The RHS layer stack the "Reached" badges fly into. */
+  /** The layer stack, whose newest layer explains itself once the reveal is out of the way. */
   layerStack: LayerStack;
-  /** A rail demo or scroll mode: there is no descent to announce, so no "Reached" badges. */
+  /** A rail demo or scroll mode: there is no descent, so no layer has been reached. */
   isDemo(): boolean;
   isScrollMode(): boolean;
   /** The game clock (ms). */
@@ -86,8 +86,8 @@ export interface RevealHost {
 
 /**
  * The tier reveal: after a dive lands, the rarity front and centre near the cursor over a soft dim, the console's
- * entry box turned into "Unwind further", and any newly crossed layers stacked under it until they fly into the RHS
- * stack. It owns the reveal's DOM and the console's two reveal buttons, and drives the scene's vignette and hold.
+ * entry box turned into "Unwind further", and the line (reveal-line.ts) hung from the day's scores down to the name.
+ * It owns the reveal's DOM and the console's two reveal buttons, and drives the scene's vignette and hold.
  * The HUD opens it (`showRound`, `showTier`, `showTimeout`), ticks `update(now)` and calls `reset` for a new game.
  */
 export class Reveal {
@@ -97,8 +97,7 @@ export class Reveal {
   private readonly line: HTMLElement;
   private readonly pips: HTMLElement;
   private readonly gauge: HTMLElement;
-  private readonly reached: HTMLElement;
-  private readonly reachedList: HTMLElement;
+  private readonly hang = new RevealLine();
   private readonly hideBtn: HTMLElement;
   private readonly showBtn: HTMLElement;
   private readonly nextBtn: HTMLElement;
@@ -118,12 +117,12 @@ export class Reveal {
   private shownAt: number | undefined;
   /** What "Unwind further" does besides closing: the rail's demos set it; in play it advances the game. */
   private onUnwind: ((now: number) => void) | undefined;
-  /** Highest layer index already committed to the RHS stack in play mode (advances on reveal via "Reached" → fly-to-stack). */
-  private committedLayerIdx = 0;
-  /** Newly reached layer badges waiting in the reveal to fly into the RHS stack when "Unwind further" is pressed. */
-  private pendingReached: { badge: HTMLElement; layer: Layer }[] = [];
-  /** Optional simulated target depth for tutorial demos so "Reached" badges appear and fly into the RHS stack. */
-  private demoReachedDepth: number | undefined;
+  /** The deepest layer whose arrival has been told (its Field Manual drawer unsealed). */
+  private reachedIdx = 0;
+  /** The open reveal's dive came into a layer the run had not reached before. */
+  private newLayer = false;
+  /** What the open reveal's line shows; undefined on a time-out, which has none. */
+  private lineOf: { tier: TierId; framesOf: (t: TierId) => number } | undefined;
 
   constructor(
     private readonly root: HTMLElement,
@@ -137,8 +136,7 @@ export class Reveal {
     this.line = q('rvLine');
     this.pips = q('rvPips');
     this.gauge = q('rvGauge');
-    this.reached = q('rvReached');
-    this.reachedList = q('rvReachedList');
+    this.el.prepend(this.hang.el);
     this.hideBtn = q('rvHide');
     this.showBtn = q('rvShow');
     this.nextBtn = q('rvNext');
@@ -146,6 +144,13 @@ export class Reveal {
     this.nextBtn.addEventListener('click', () => this.unwind(host.clock()));
     this.hideBtn.addEventListener('click', () => this.stow(true));
     this.showBtn.addEventListener('click', () => this.stow(false));
+    // The console and the scores move with the window (a phone's keyboard, a turned phone): the line hangs between them.
+    window.addEventListener('resize', () => {
+      // A frame later: the page's zoom and the keyboard's height listen to the same event.
+      requestAnimationFrame(() => {
+        if (this.open && !this.stowed) this.relayLine();
+      });
+    });
   }
 
   get isOpen(): boolean {
@@ -226,9 +231,8 @@ export class Reveal {
     frames: number,
     autoMs: number,
     then?: () => void,
-    opts?: { note?: string; glitchForce?: boolean; reachedDepth?: number },
+    opts?: { note?: string; glitchForce?: boolean },
   ) {
-    this.demoReachedDepth = opts?.reachedDepth;
     this.onUnwind = () => {
       this.onUnwind = undefined;
       then?.();
@@ -248,14 +252,13 @@ export class Reveal {
     this.hide(unstickZLayers);
   }
 
-  /** A new game: close any reveal, forget the shown round and any demo, and start the reached layers at its depth. */
+  /** A new game: close any reveal, forget the shown round and any demo, and count the layers down to its depth as reached. */
   reset(g: Game) {
     this.shown = -1;
     this.onUnwind = undefined;
     this.setNextLabel(`${text('console.next')} ▾`);
     this.hide();
-    this.clearReached();
-    this.committedLayerIdx = layerIndexAt(g.depth, g.mode);
+    this.reachedIdx = layerIndexAt(g.depth, g.mode);
   }
 
   /** Once the open reveal has settled (its pop-in is done), offer the hide button. Play only, never demos. */
@@ -268,13 +271,12 @@ export class Reveal {
     if (now - this.shownAt >= REVEAL_SETTLE_MS) this.hideBtn.hidden = false;
   }
 
-  /** "Unwind further": launch any reached layer badges to the RHS stack, close the reveal, then move on. */
+  /** "Unwind further": close the reveal, let the stack's new layer explain itself, then move on. */
   unwind(now: number) {
     if (!this.open) return;
     const g = this.host.game();
     const isLastRound = Boolean(g?.endsAfterThisRound);
-    // Folded away, the reached badges have no on-screen start to fly from: they join the stack directly.
-    this.launchReachedFlight(Boolean(isLastRound) || this.stowed);
+    if (this.newLayer && !isLastRound) this.host.layerStack.tipNewest();
     sound.stopReactions();
     sound.unwind(layerAt(this.host.scene()?.displayDepth ?? 0, g?.mode).id);
     if (!isLastRound) this.host.scene()?.arrive();
@@ -286,7 +288,6 @@ export class Reveal {
   private openFor(kind: TierId | 'timeout') {
     const el = this.el;
     this.renderPips(kind);
-    this.host.layerStack.landRarity();
     // The tier's name sits just above the cursor's bracket mark and the details just below it, so the mascot,
     // mid-reaction, is framed between them; sizes step down where they'd meet the header chips or the console.
     // The maths is pure and unit-tested (reveal-layout.ts).
@@ -331,9 +332,12 @@ export class Reveal {
     this.root.querySelector('.console')?.classList.remove('morph');
     this.root.classList.add('unwinding');
     if (this.host.canFocus?.() ?? true) this.nextBtn.focus({ preventScroll: true });
-    this.showReachedLayers(kind);
-    // After the badges are in, so the dark core covers everything down to the hide button. Bit Flip's inverted
-    // screen turns that core white, so the reveal carries the same span as its own backing (--content-*, CSS px).
+    this.noteReached(kind);
+    this.lineOf = kind === 'timeout' || look('rarity') !== 'line' ? undefined : { tier: kind, framesOf: this.framesHere() };
+    if (this.lineOf) this.hang.show(this.lineOf.tier, this.linePlace(this.lineOf.tier), this.lineOf.framesOf, reducedMotion());
+    else this.hang.clear();
+    // The dark core covers everything down to the hide button. Bit Flip's inverted screen turns that core white, so
+    // the reveal carries the same span as its own backing (--content-*, CSS px).
     const span = this.contentSpan();
     this.el.style.setProperty('--content-top', `${Math.round(toCss(span.top))}px`);
     this.el.style.setProperty('--content-h', `${Math.round(toCss(span.bottom - span.top))}px`);
@@ -351,74 +355,47 @@ export class Reveal {
     return { top: this.name.offsetTop * z, bottom: (body.offsetTop + body.offsetHeight) * z };
   }
 
-  /** Show any newly crossed layer badge(s) stacked vertically under the reveal; they fly into the RHS stack when "Unwind further" is pressed. */
-  private showReachedLayers(kind: TierId | 'timeout') {
-    this.clearReached();
-    if (kind === 'timeout') return;
-    let crossed: Layer[];
-    if (this.demoReachedDepth !== undefined) {
-      const targetIdx = layerIndexAt(this.demoReachedDepth, 'daily');
-      if (targetIdx <= 0) return;
-      crossed = layersFor('daily').slice(1, targetIdx + 1);
-    } else {
-      const g = this.host.game();
-      if (!g || this.host.isDemo() || this.host.isScrollMode()) return;
-      const mode = g.mode;
-      const targetIdx = layerIndexAt(g.depth, mode);
-      if (targetIdx <= this.committedLayerIdx) return;
-      crossed = layersFor(mode).slice(this.committedLayerIdx + 1, targetIdx + 1);
-      this.committedLayerIdx = targetIdx;
-      for (const l of crossed) manualStore.noteReached(l.id); // unseals their Field Manual chapters
-    }
-
-    this.reachedList.replaceChildren();
-    this.pendingReached = crossed.map((layer) => {
-      const badge = createLayerBadge(layer);
-      badge.title = layer.name; // phones show only its icon
-      this.reachedList.append(badge);
-      return { badge, layer };
-    });
-    this.reached.hidden = false;
+  /** What each tier would have pushed from where this round's dive began (Endless scales them with depth). */
+  private framesHere(): (t: TierId) => number {
+    const g = this.host.game();
+    const pushed = g?.current()?.locked?.pushed;
+    if (!g || pushed === undefined || this.host.isDemo()) return (t) => TIERS[t].frames;
+    const from = g.depth - pushed;
+    return (t) => g.rules.framesFor(t, from);
   }
 
-  /** Fly any pending "Reached" badges from their reveal positions into the RHS stack in order. `direct`: join the stack without a flight (the last round, or the reveal folded away). */
-  private launchReachedFlight(direct: boolean) {
-    const items = this.pendingReached;
-    // The stack's tier list gives up its room as the reached layers fly in (760 ms each, 260 ms apart).
-    this.host.layerStack.closeRarity(direct || !items.length || reducedMotion() ? 260 : 760 + (items.length - 1) * 260);
-    this.pendingReached = [];
-    const demoDepth = this.demoReachedDepth;
-    this.demoReachedDepth = undefined;
-    if (!items.length) return;
-    const isTutorialFlight = demoDepth !== undefined;
+  /** Hang the line between the day's scores, the name, the details and the console, wherever those are now. */
+  private relayLine() {
+    if (this.lineOf) this.hang.relay(this.linePlace(this.lineOf.tier));
+  }
+
+  private linePlace(tier: TierId): LinePlace {
+    const at = (sel: string) => $(this.root, sel).getBoundingClientRect();
+    const { top, bottom } = this.contentSpan();
+    const from = Math.max(0, toCss(at('.bar-mid').bottom) + 6);
+    // Endless's history lies under the hearts on a phone: the rope passes it, the names start below.
+    const rowsTop = Math.max(from, toCss(at('[data-el="slots"]').bottom) + 6);
+    const stack = this.host.layerStack.leftEdge();
+    const own = this.el.getBoundingClientRect();
+    const right = stack === undefined ? Infinity : toCss(stack - (own.left + own.width / 2));
+    return { ...lineLayout(tier, from, toCss(top), toCss(bottom), toCss(at('.console').top), rowsTop), rowsTop, right };
+  }
+
+  /** The dive that just landed passed these layers for the first time: their Field Manual drawers unseal. */
+  private noteReached(kind: TierId | 'timeout') {
+    this.newLayer = false;
     const g = this.host.game();
-    if (!isTutorialFlight && (!g || this.host.isDemo() || this.host.isScrollMode())) return;
-    const mode = isTutorialFlight ? 'daily' : g!.mode;
-    const targetDepth = isTutorialFlight ? demoDepth : g!.depth;
-    if (direct && !isTutorialFlight) {
-      this.host.layerStack.flushTo(targetDepth, mode);
-      return;
-    }
-    const reduced = reducedMotion();
-    const gapMs = reduced ? 0 : 260;
-    items.forEach(({ badge, layer }, i) => {
-      this.host.layerStack.flyIntoStack(badge, layer, mode, {
-        reduced,
-        showTip: i === items.length - 1,
-        delayMs: i * gapMs,
-      });
-    });
+    if (kind === 'timeout' || !g || this.host.isDemo() || this.host.isScrollMode()) return;
+    const idx = layerIndexAt(g.depth, g.mode);
+    if (idx <= this.reachedIdx) return;
+    for (const l of layersFor(g.mode).slice(this.reachedIdx + 1, idx + 1)) manualStore.noteReached(l.id);
+    this.reachedIdx = idx;
+    this.newLayer = true;
   }
 
   private stopNameFx() {
     this.cancelNameFx?.();
     this.cancelNameFx = undefined;
-  }
-
-  private clearReached() {
-    this.pendingReached = [];
-    this.reached.hidden = true;
-    this.reachedList.replaceChildren();
   }
 
   /** Tiny 7-pip pixel rarity ladder on the reveal (hidden on timeout; distinct orange glitch pip for WOMM). */
@@ -429,8 +406,7 @@ export class Reveal {
       wrap.hidden = true;
       return;
     }
-    if (look('rarity') === 'stack') {
-      // The RHS stack's tier list carries the rarity (LayerStack.showRarity).
+    if (look('rarity') === 'line') {
       wrap.hidden = true;
       this.gauge.hidden = true;
       return;
@@ -505,7 +481,10 @@ export class Reveal {
     this.stowed = stow;
     this.el.classList.remove('in');
     this.el.classList.toggle('stowed', stow);
-    if (!stow) replay(this.el, 'back');
+    if (!stow) {
+      replay(this.el, 'back');
+      this.relayLine(); // the window may have changed while it was away
+    }
     this.root.classList.toggle('reveal-stowed', stow);
     this.showBtn.hidden = !stow;
     this.host.scene()?.setVignette(!stow, stow ? undefined : { span: this.contentSpan() });
@@ -516,12 +495,10 @@ export class Reveal {
   private hide(unstickZLayers = true) {
     if (!this.open) return;
     this.open = false;
-    this.demoReachedDepth = undefined;
     clearTimeout(this.fadeTimer);
     this.cancelGlitch?.();
     this.cancelGlitch = undefined;
     this.stopNameFx();
-    this.clearReached();
     this.root.classList.remove('unwinding', 'reveal-stowed');
     this.stowed = false;
     this.hideBtn.hidden = true;
@@ -534,6 +511,7 @@ export class Reveal {
     this.fadeTimer = window.setTimeout(() => {
       el.hidden = true;
       el.classList.remove('out');
+      this.hang.clear();
     }, REVEAL_FADE_MS);
   }
 }

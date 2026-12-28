@@ -21,6 +21,12 @@ You picked the cutaway, entered by a little house that hangs from the top panel.
 - **Four details, set to Claude's picks on the page:** the panel's answers as shortcuts, no mark for missed critters, the house ending at your deepest layer, and Endless's quick jump using the same house.
 - **The words on the plank** ("Your whole stack" is a placeholder).
 
+## The new dive screen (online since 0.46.0-alpha)
+
+Your third round of `.lavish/dive-ui/index.html`, in the game itself: keys on one plate, the live stack with its pictures, and the rope. Yours to decide:
+
+- **On your own phone:** checked at phone sizes on a computer only.
+
 ## Endless's last screen (online since 0.41.0-alpha)
 
 The tilted disc with "Goodbye, world!", as you picked it. Yours to decide:
@@ -35,14 +41,13 @@ You tried it on your phone and had it published (2026-12-25). Left for you, none
 - **Its words** are drafts: `writing/cabinet.md`, and `notices.manual.dropped-many` in `writing/notices.md`.
 - **Some pages name deeper layers** in their description, which the sealed drawers otherwise keep secret (Lock Ness mentions SMRAM). Fine, or reword?
 
-## The card catalog (branch `card-catalog`, not online)
+## The Card Catalog (online since 0.47.0-alpha)
 
-The 3D wall of drawers you approved in the prototype, now in the game. Yours to decide:
+The 3D wall of drawers in place of the flat Field Manual, published at your word (2026-12-28). Left for you, none of it urgent:
 
-- **The button's icon:** four drawers seen from the front are on the Lavish page; the one barely open is built.
-- **The courier's coats:** green in Virtual file system and blue in Block layer; say so if either is wrong for the room.
+- **On your own phone:** tried at a phone's size on a computer only. Is it smooth, and are Go to, Sort and Show easy to hit?
 - **Its new words** are drafts, in `writing/cabinet.md` (`cabinet.wall`, `order`, `which`, `date`, `label`, `slip`, `page`, `guide`, `bar`).
-- **On your own phone:** tried at a phone's size on a computer only.
+- **Looks per layer for the 26 creatures** that live in four layers or more: you said later.
 
 ## The Void and the art process (2026-12-26)
 

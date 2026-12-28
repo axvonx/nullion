@@ -248,7 +248,7 @@ It replaced the ring binder, and since the card catalog it is the fallback. Desi
 - **Explore after the run.** Once the day ends, the end card offers scroll-only exploration down to the deepest
   layer you reached + 1.
 - **"Today in the stack"** on the end card counts today's gated rarities by tier and layer, without naming them.
-- **The hover pill** loses its %. A logged sprite flies into the book icon (like the REACHED badges).
+- **The hover pill** loses its %. A logged sprite flies into the book icon.
 
 ## Volumes (2026-12-14 to 2026-12-25)
 

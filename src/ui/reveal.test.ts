@@ -2,6 +2,8 @@
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { Scene } from '../render/scene';
 import type { LayerStack } from './layer-stack';
+import type { Game } from '../game/game';
+import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
 import { REVEAL_HTML, Reveal, TIER_QUIPS } from './reveal';
 import { looks } from '../looks';
 
@@ -34,15 +36,15 @@ class FakeScene {
   }
 }
 
-function setup() {
-  document.body.innerHTML = `<div id="app">${REVEAL_HTML}<button data-el="rvShow" hidden>show</button><button data-el="rvNext">next</button></div>`;
+function setup(game?: Game) {
+  document.body.innerHTML = `<div id="app"><span class="bar-mid"><span data-el="slots"></span></span>${REVEAL_HTML}<section class="console"></section><button data-el="rvShow" hidden>show</button><button data-el="rvNext">next</button></div>`;
   const root = document.getElementById('app')!;
   const scene = new FakeScene();
   let now = 0;
   const reveal = new Reveal(root, {
     scene: () => scene as unknown as Scene,
-    game: () => undefined,
-    layerStack: { landRarity() {}, closeRarity() {} } as unknown as LayerStack,
+    game: () => game,
+    layerStack: { tipNewest() {}, leftEdge: () => undefined } as unknown as LayerStack,
     isDemo: () => false,
     isScrollMode: () => false,
     clock: () => now,
@@ -79,7 +81,7 @@ describe('Reveal', () => {
     expect(t.q('.rv-name').textContent).toBe('Bit Flip');
     expect(t.q('.rv-answer').textContent).toBe('Mercator+13 stack frames');
     expect(t.q('.rv-answer .sq-sep')).not.toBeNull();
-    // The rarity is the RHS stack's tier gauge (LayerStack.showRarity), so the reveal shows no pips of its own.
+    // The rarity is the line's to show (reveal-line.ts), so the reveal shows no pips.
     expect(t.q('.rv-pips').hidden).toBe(true);
     expect(t.root.classList.contains('unwinding')).toBe(true);
     expect(t.scene.vignette.at(-1)).toBe(true);
@@ -115,7 +117,7 @@ describe('Reveal', () => {
       expect(t.q('.rv-pips').querySelectorAll('.rv-pip.on')).toHaveLength(1);
       expect(t.q('.rv-pips').classList.contains('is-womm')).toBe(true);
     } finally {
-      looks.set({ rarity: 'stack' });
+      looks.set({ rarity: 'line' });
     }
   });
 
@@ -192,5 +194,84 @@ describe('Reveal', () => {
     expect(then).toHaveBeenCalledTimes(1);
     expect(t.reveal.isOpen).toBe(false);
     expect(t.scene.arrivals).toBe(1); // back to the world: a new layer's arrival may play now
+  });
+});
+
+describe('the hanging line', () => {
+  /** happy-dom lays nothing out: the parts it hangs between get their places here. */
+  const place = (t: ReturnType<typeof setup>, at: { bar: number; slots?: number; console: number }) => {
+    const box = (sel: string, top: number, bottom: number) => {
+      t.q(sel).getBoundingClientRect = () => new DOMRect(100, top, 100, bottom - top);
+    };
+    box('.bar-mid', 0, at.bar);
+    box('[data-el="slots"]', 0, at.slots ?? at.bar);
+    box('.console', at.console, at.console + 60);
+    const flow = (el: HTMLElement, top: number, height: number) => {
+      Object.defineProperty(el, 'offsetTop', { value: top, configurable: true });
+      Object.defineProperty(el, 'offsetHeight', { value: height, configurable: true });
+    };
+    flow(t.q('[data-el="rvName"]'), 260, 40);
+    flow(t.q('[data-el="rvHide"]').parentElement!, 360, 80);
+  };
+  const rows = (t: ReturnType<typeof setup>, rarer: boolean) =>
+    [...t.root.querySelectorAll<HTMLElement>('.rh-row')]
+      .filter((r) => r.classList.contains('is-rarer') === rarer)
+      .map((r) => ({ tier: r.dataset.tier as TierId, frames: r.querySelector('.rh-frames')?.textContent, y: parseFloat(r.style.top) }));
+
+  it('names what the answer beat above it and what is rarer below, each with its frames', () => {
+    const t = setup();
+    place(t, { bar: 40, console: 700 });
+    t.reveal.showTier('race', 'x', 5);
+    const want = (ids: readonly TierId[]) => ids.map((tier) => ({ tier, frames: `+${TIERS[tier].frames}` }));
+    const at = TIER_IDS.indexOf('race');
+    expect(rows(t, false).map(({ tier, frames }) => ({ tier, frames }))).toEqual(want(TIER_IDS.slice(0, at)));
+    expect(rows(t, true).map(({ tier, frames }) => ({ tier, frames }))).toEqual(want(TIER_IDS.slice(at + 1)));
+    expect(t.root.querySelectorAll('.rh-rope')).toHaveLength(1);
+  });
+
+  it("shows Endless's own numbers, counted from where the dive began", () => {
+    const framesFor = vi.fn((tier: TierId, from: number) => TIERS[tier].frames * 10 + from);
+    const game = { depth: 107, mode: 'endless', current: () => ({ locked: { pushed: 7 } }), rules: { framesFor } } as unknown as Game;
+    const t = setup(game);
+    place(t, { bar: 40, console: 700 });
+    t.reveal.showTier('npe', 'x', 7);
+    expect(rows(t, false).map((r) => r.frames)).toEqual(['+110', '+110']);
+    expect(rows(t, true).at(-1)!.frames).toBe('+230');
+  });
+
+  it("starts its names under Endless's history, while the rope still hangs from the hearts", () => {
+    const t = setup();
+    place(t, { bar: 40, slots: 90, console: 700 });
+    t.reveal.showTier('leak', 'x', 3);
+    expect(Math.min(...rows(t, false).map((r) => r.y))).toBeGreaterThan(90);
+    expect(t.q('.rh-rope').style.top).toBe('46px');
+    expect(parseFloat(t.q('.rh-bed:not(.is-rarer)').style.top)).toBeGreaterThanOrEqual(90);
+  });
+
+  it('is laid again when the window changes, also after being folded away', () => {
+    const t = setup();
+    place(t, { bar: 40, console: 700 });
+    t.reveal.showTier('leak', 'x', 3);
+    place(t, { bar: 60, console: 700 });
+    window.dispatchEvent(new Event('resize'));
+    vi.advanceTimersByTime(50);
+    expect(t.q('.rh-rope').style.top).toBe('66px');
+    t.q<HTMLButtonElement>('.rv-hide').click();
+    place(t, { bar: 80, console: 700 });
+    window.dispatchEvent(new Event('resize'));
+    vi.advanceTimersByTime(50);
+    expect(t.q('.rh-rope').style.top).toBe('66px');
+    t.q<HTMLButtonElement>('[data-el="rvShow"]').click();
+    expect(t.q('.rh-rope').style.top).toBe('86px');
+    expect(t.q('.rv-hang').classList.contains('is-still')).toBe(false); // it still sways
+  });
+
+  it('a time-out hangs none', () => {
+    const t = setup();
+    place(t, { bar: 40, console: 700 });
+    t.reveal.showTier('leak', 'x', 3);
+    t.reveal.showTimeout();
+    expect(t.q('.rv-hang').hidden).toBe(true);
+    expect(t.root.querySelectorAll('.rh-row')).toHaveLength(0);
   });
 });

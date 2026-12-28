@@ -461,6 +461,8 @@ export class OrbitPull {
     if (r.width > 0) {
       const flyer = el.cloneNode(true) as HTMLElement;
       flyer.classList.remove('is-tip-auto', 'is-tip-pinned', 'ls-enter', 'ls-bump', 'ls-bump-soft', 'ls-crunch');
+      // Its picture is folded by a rule of the stack's, which the clone leaves: the badge flies alone.
+      flyer.querySelector('.ls-pic')?.remove();
       flyer.classList.add('sg-pop-flyer');
       flyer.removeAttribute('tabindex');
       flyer.setAttribute('aria-hidden', 'true');
@@ -475,6 +477,7 @@ export class OrbitPull {
       ring.from = { x: toCss(r.left), y: toCss(r.top + r.height / 2), h: toCss(r.height) };
     }
     el.style.display = 'none';
+    el.classList.add('is-plucked'); // the phone's rule counts the badges that are left
     // The stack's own rule: only the deepest EXPANDED remaining blocks are full.
     const left = this.rings.filter((rg) => !rg.popped && rg.el);
     const squash = left.length - EXPANDED;
@@ -681,6 +684,7 @@ export class OrbitPull {
     for (const { el, display, strata } of this.touched) {
       el.style.display = display;
       el.classList.toggle('is-strata', strata);
+      el.classList.remove('is-plucked');
     }
     if (this.s.stack) this.s.stack.counter.style.visibility = this.counterVisibility;
     this.diskCanvas.width = 0;

@@ -13,6 +13,10 @@ player-facing release notes, when they exist, live in `writing/`.
 - Field Manual: it is called the Card Catalog now, and its button is a catalog drawer instead of a book. (patch)
 - World: the hooded courier's coat is the colour of its layer: magenta in System call entry, green in Virtual file system, blue in Block layer. (patch)
 
+## 0.46.0-alpha — 2026-12-28
+
+- Dive screen: menu, Field Manual, help and settings share one plate at the top left. The stack stands alone at the right on phones too, names and all, with a picture of the room you are in, and grows as you fall. After an answer a rope hangs from the day's scores through the rarities it beat, down to its own, with the rarer ones listed below; the reveal no longer lists the layers reached. (minor)
+
 ## 0.45.0-alpha — 2026-12-28
 
 - Answers: a kernel option typed with CONFIG_ in front, or a Java class with its package (java.lang.String), counts as that answer. (minor)

@@ -4,10 +4,15 @@ import { LAYER_ART } from '../layers';
 import { GLYPH_H, GLYPH_W, SPACE_W, WATERMARK_GLYPHS, lineWidth } from '../render/v4/watermark';
 import { toCss } from './ui-scale';
 import { enforce } from '../core/enforce';
-import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
-import { look, reducedMotion } from '../looks';
-import { tierIcon } from './tier-icons';
-import './layer-stack.css';
+
+/** Each room's little picture (cut out of its still by scripts/world3d/thumbs.py). True Endless's flat layers have none. */
+const THUMBS = Object.fromEntries(
+  Object.entries(import.meta.glob<string>('./layer-thumbs/*.webp', { eager: true, import: 'default', query: '?url&no-inline' })).map(([path, url]) => [
+    path.slice('./layer-thumbs/'.length, -'.webp'.length),
+    url,
+  ]),
+) as Partial<Record<LayerId, string>>;
+export const hasThumb = (id: LayerId) => THUMBS[id] !== undefined;
 
 /**
  * RHS top-down application stack indicator.
@@ -16,7 +21,8 @@ import './layer-stack.css';
  * Each layer has a palette-matched color, a minimal thematic 9×9 pixel icon, and a subtle
  * idle animation (frozen in Ring −2 and under reduced motion). When descending into a new
  * layer, the block flies in from below and crunches into the underside of the existing stack
- * with a squash, seam sparks, and a micro-recoil on the stack above it.
+ * with a squash, seam sparks, and a micro-recoil on the stack above it. The layer the player is in also shows a
+ * picture of its room, which folds shut when they leave it. The frame count hangs off the bottom as a small grey tab.
  */
 
 export type StackAnim = 'blink' | 'pulse' | 'tick' | 'scan' | 'beat' | 'none';
@@ -127,20 +133,22 @@ export function makeLayerIcon(theme: LayerTheme): SVGSVGElement {
 
 /**
  * Render the layer name using the same crude 5×7 bitmap font as the background watermarks, shrunken down
- * into a single-path crisp pixel SVG (2× scale for normal names, 1× scale for very long Endless names).
+ * into a single-path crisp pixel SVG (`is-long`: a very long Endless name, set smaller).
  */
 function makeBitmapLabel(name: string): SVGSVGElement {
   const text = name.toUpperCase();
   const w = Math.max(1, lineWidth(text));
-  const scale = w <= 78 ? 2 : 1;
+  const long = w > 78;
   const svg = document.createElementNS(SVG_NS, 'svg');
   svg.setAttribute('viewBox', `0 0 ${w} ${GLYPH_H}`);
   svg.setAttribute('preserveAspectRatio', 'xMinYMid meet');
-  svg.setAttribute('width', String(w * scale));
-  svg.setAttribute('height', String(GLYPH_H * scale));
+  // Its size is the sheet's (--ls-px: the drawn pixel, smaller for long names and on phones).
+  svg.style.setProperty('--w', String(w));
+  svg.style.setProperty('--h', String(GLYPH_H));
   svg.setAttribute('shape-rendering', 'crispEdges');
   svg.setAttribute('aria-hidden', 'true');
   svg.classList.add('ls-bitmap');
+  svg.classList.toggle('is-long', long);
   const d = bitmapPathData(text);
   if (d) {
     const path = document.createElementNS(SVG_NS, 'path');
@@ -151,13 +159,13 @@ function makeBitmapLabel(name: string): SVGSVGElement {
   return svg;
 }
 
-/** Build a standalone layer badge (same icon + crude 5×7 bitmap label + color theme as the RHS stack) for the reveal's "Reached" row. */
+/** Build a standalone layer badge (same icon + crude 5×7 bitmap label + color theme as the RHS stack) for the end card. */
 export function createLayerBadge(layer: Layer): HTMLElement {
   const theme = LAYER_ART[layer.id].stackTheme;
   const el = document.createElement('div');
   el.className = 'ls-badge';
   el.dataset.layer = layer.id;
-  // The label is a bitmap (and only an icon on phones): the name in words, for screen readers.
+  // The label is a bitmap: the name in words, for screen readers.
   el.setAttribute('role', 'img');
   el.setAttribute('aria-label', layer.name);
   el.style.setProperty('--ls-accent', theme.accent);
@@ -418,6 +426,15 @@ function makeBlock(layer: Layer, blurb?: string): HTMLLIElement {
   inner.className = 'ls-inner';
   inner.append(makeLayerIcon(theme));
   inner.append(makeBitmapLabel(layer.name));
+  const thumb = THUMBS[layer.id];
+  if (thumb) {
+    const pic = document.createElement('div');
+    pic.className = 'ls-pic';
+    const i = document.createElement('i');
+    i.style.backgroundImage = `url("${thumb}")`;
+    pic.append(i);
+    li.append(pic);
+  }
   li.append(inner);
 
   if (blurb) {
@@ -467,18 +484,9 @@ export class LayerStack {
   private mode: StackMode | undefined;
   private currentIdx = -1;
   private timers: number[] = [];
-  private flyers: HTMLElement[] = [];
   private tipTimer = 0;
   private onCrunch: ((id: LayerId) => void) | undefined;
   private blurbs: Partial<Record<LayerId, string>>;
-  /**
-   * The tier gauge (the reveal's rarity, look `rarity: stack`): the tiers, icon and name, in a region under the
-   * stack's blocks. It opens when an answer is accepted; a box with the cursor's corners follows the dive down the
-   * rows and the answer's tier lights as the reveal pops. On Unwind it shuts as the reached layers fly in.
-   */
-  private readonly rarityEl: HTMLElement;
-  /** The dive the box is following, from the answer until Unwind. */
-  private rarityDive: { tier: TierId; from: number; to: number; row: number } | undefined;
 
   constructor(onCrunch?: (id: LayerId) => void, blurbs: Partial<Record<LayerId, string>> = {}) {
     this.onCrunch = onCrunch;
@@ -491,12 +499,8 @@ export class LayerStack {
     const depth = document.createElement('div');
     depth.className = 'ls-depth';
     depth.dataset.el = 'depth';
-    const rarity = document.createElement('div');
-    rarity.className = 'ls-rarity';
-    rarity.setAttribute('aria-hidden', 'true');
-    nav.append(ol, rarity, depth);
+    nav.append(ol, depth);
     this.el = nav;
-    this.rarityEl = rarity;
     this.depthEl = depth;
     this.list = ol;
 
@@ -526,9 +530,9 @@ export class LayerStack {
     if (mode !== this.mode) {
       this.clearTimers();
       this.mode = mode;
+      this.el.dataset.mode = mode;
       this.currentIdx = -1;
       this.list.replaceChildren();
-      this.closeRarity();
     }
     if (idx === this.currentIdx) return;
 
@@ -538,7 +542,6 @@ export class LayerStack {
     if (idx < prev) {
       // Scrolled back up or reset: trim excess blocks cleanly.
       this.clearTimers();
-      if (idx === 0) this.closeRarity();
       while (this.list.children.length > idx + 1) {
         this.list.lastElementChild?.remove();
       }
@@ -604,6 +607,26 @@ export class LayerStack {
   }
 
   /**
+   * Follow a dive down, layer by layer, as the cursor comes into each. It only ever adds: the dive's little bounce at
+   * the end takes nothing away. The new layer's line of explanation waits for `tipNewest`, after the reveal.
+   */
+  follow(depth: number, mode: StackMode, reduced: boolean) {
+    if (mode === this.mode && layerIndexAt(Math.max(0, depth), mode) <= this.currentIdx) return;
+    this.sync(depth, mode, { animate: true, reduced, noTip: true });
+  }
+
+  /** The layer the player has come to says what it is, for a while. */
+  tipNewest() {
+    const newest = this.list.lastElementChild as HTMLElement | null;
+    if (newest?.querySelector('.ls-tip')) this.scheduleAutoTip(newest, TIP_SHOW_DELAY_MS);
+  }
+
+  /** Fold the picture shut and keep it so (Endless's finale plucks the badges one by one). `flushTo` opens it again. */
+  foldPicture() {
+    this.el.classList.add('is-folded');
+  }
+
+  /**
    * Show (or take away) the layer below the current one, greyed out and unnamed for screen readers: the tutorial's
    * "deeper in the machine" points at it. Any sync takes it away first, so it never counts as a reached layer.
    */
@@ -619,9 +642,15 @@ export class LayerStack {
     this.list.append(ghost);
   }
 
-  /** Update the soft stack-frame counter sitting below the RHS stack layers. */
+  /** The frame count: the bare number to look at, the whole of it ("18 stack frames") to hear. */
   setFrames(label: string) {
-    if (this.depthEl.textContent !== label) this.depthEl.textContent = label;
+    if (this.depthEl.textContent === label) return;
+    const m = /^(\d+)( .+)$/.exec(label);
+    enforce(m, `layer stack: "${label}" is not a frame count`);
+    const unit = document.createElement('span');
+    unit.className = 'ls-unit';
+    unit.textContent = m[2]!;
+    this.depthEl.replaceChildren(m[1]!, unit);
   }
 
   /** Where the RHS stack-frame counter sits on screen right now. */
@@ -634,11 +663,21 @@ export class LayerStack {
     return [...this.list.children] as HTMLElement[];
   }
 
-  /** Where each layer's block is on screen right now (empty widths when the stack is hidden or off). */
+  /** Where each layer's badge is on screen right now, its picture left out (empty widths when the stack is hidden or off). */
   blockRects(): Map<LayerId, DOMRect> {
     const out = new Map<LayerId, DOMRect>();
-    for (const b of this.list.children) out.set((b as HTMLElement).dataset.layer as LayerId, b.getBoundingClientRect());
+    for (const b of this.list.children) {
+      // An old layer squashed to a stripe has no badge to measure: the stripe is where it is.
+      const badge = b.querySelector('.ls-inner')!.getBoundingClientRect();
+      out.set((b as HTMLElement).dataset.layer as LayerId, badge.width > 0 ? badge : b.getBoundingClientRect());
+    }
     return out;
+  }
+
+  /** Where the stack's left side is on screen, undefined while it is hidden or off. */
+  leftEdge(): number | undefined {
+    const r = this.list.getBoundingClientRect();
+    return r.width > 0 ? r.left : undefined;
   }
 
   /** Toggle visibility (hidden on title screen or when look('layerStack') === 'off'). */
@@ -648,12 +687,7 @@ export class LayerStack {
 
   /** Keep clear of the right-hand debug rail when present. */
   setRightReserve(px: number) {
-    this.el.style.setProperty('--ls-right', `${16 + px}px`);
-  }
-
-  /** Keep clear of the top header bar even when it wraps onto two rows on narrow phones. */
-  setTopOffset(px: number) {
-    this.el.style.setProperty('--ls-top', `${px}px`);
+    this.el.style.setProperty('--ls-reserve', `${px}px`);
   }
 
   private bumpAbove(incoming: HTMLLIElement) {
@@ -683,193 +717,11 @@ export class LayerStack {
     });
   }
 
-  /**
-   * Append a single newly reached layer by flying a visual clone from `sourceEl` (in the reveal's "Reached" section)
-   * directly into its exact destination slot at the bottom of the RHS stack, then triggering the crunch impact + tooltip.
-   */
-  flyIntoStack(
-    sourceEl: HTMLElement,
-    layer: Layer,
-    mode: StackMode,
-    opts: { reduced: boolean; showTip: boolean; delayMs?: number },
-  ) {
-    const stack = layersFor(mode);
-    const targetIdx = stack.findIndex((l) => l.id === layer.id);
-    if (targetIdx < 0) return;
-    if (mode !== this.mode) {
-      this.clearTimers();
-      this.mode = mode;
-      this.currentIdx = -1;
-      this.list.replaceChildren();
-    }
-    if (targetIdx <= this.currentIdx) return;
-
-    // Ensure any intermediate layers exist (normally called strictly in order).
-    for (let i = this.currentIdx + 1; i < targetIdx; i++) {
-      this.list.append(makeBlock(stack[i]!, this.blurbs[stack[i]!.id]));
-    }
-
-    const block = makeBlock(layer, this.blurbs[layer.id]);
-    this.list.append(block);
-    this.currentIdx = targetIdx;
-    this.refreshStates(targetIdx);
-
-    const srcRect = sourceEl.getBoundingClientRect();
-    const dstRect = block.getBoundingClientRect();
-    const canFly = !opts.reduced && srcRect.width > 0 && dstRect.width > 0 && typeof document !== 'undefined';
-
-    if (!canFly) {
-      sourceEl.classList.add('ls-badge-gone');
-      if (opts.showTip && this.blurbs[layer.id]) this.scheduleAutoTip(block, TIP_SHOW_DELAY_MS);
-      return;
-    }
-
-    // Hide both the source badge and destination slot while the flying clone travels between them.
-    sourceEl.classList.add('ls-badge-gone');
-    block.style.opacity = '0';
-
-    const flyer = createLayerBadge(layer);
-    flyer.classList.add('ls-flyer', 'into-spine');
-    flyer.style.left = `${Math.round(toCss(srcRect.left))}px`;
-    flyer.style.top = `${Math.round(toCss(srcRect.top))}px`;
-    flyer.style.width = `${Math.round(toCss(srcRect.width))}px`;
-    document.body.append(flyer);
-    this.flyers.push(flyer);
-
-    const dx = Math.round(toCss(dstRect.left - srcRect.left));
-    const dy = Math.round(toCss(dstRect.top - srcRect.top));
-    const delayMs = Math.max(0, opts.delayMs ?? 0);
-    const flightMs = 760;
-
-    const launch = () => {
-      requestAnimationFrame(() => {
-        flyer.style.transform = `translate3d(${dx}px, ${dy}px, 0)`;
-        flyer.style.width = `${Math.round(toCss(dstRect.width))}px`;
-      });
-    };
-    if (delayMs > 0) {
-      const tGo = window.setTimeout(launch, delayMs);
-      this.timers.push(tGo);
-    } else {
-      launch();
-    }
-
-    const tLand = window.setTimeout(() => {
-      flyer.remove();
-      this.flyers = this.flyers.filter((f) => f !== flyer);
-      block.style.opacity = '';
-      block.classList.add('ls-crunch');
-      spawnSparks(block);
-      this.bumpAbove(block);
-      this.onCrunch?.(layer.id);
-      const tClean = window.setTimeout(() => block.classList.remove('ls-crunch'), 260);
-      this.timers.push(tClean);
-      if (opts.showTip && this.blurbs[layer.id]) this.scheduleAutoTip(block, TIP_SHOW_DELAY_MS);
-    }, delayMs + flightMs);
-    this.timers.push(tLand);
-  }
-
-  /**
-   * An answer was accepted and its dive is starting: open the tier list and follow the dive from `from` to `to`
-   * (tickRarity moves the box with the cursor, frame by frame). Only under the look `rarity: stack` (the default).
-   */
-  showRarity(tier: TierId, from: number, to: number) {
-    if (look('rarity') !== 'stack') return;
-    const el = this.rarityEl;
-    if (!el.firstChild) this.buildRarity();
-    this.rarityDive = { tier, from, to, row: TIER_IDS.indexOf(tier) };
-    for (const r of this.rarityRows()) r.classList.remove('lit', 'passed');
-    this.rarityBox().classList.remove('landed');
-    el.style.removeProperty('--lr-shut-ms');
-    el.classList.add('open');
-    this.placeRarity(0);
-    if (reducedMotion()) this.landRarity();
-  }
-
-  /** Each frame: put the box where the cursor is in its dive (the same eased progress, overshoot and all). */
-  tickRarity(depthShown: number) {
-    const d = this.rarityDive;
-    if (!d || this.rarityEl.querySelector('.lr-box.landed')) return;
-    const span = d.to - d.from;
-    const p = span > 0 ? (depthShown - d.from) / span : 1;
-    this.placeRarity(Math.max(0, Math.min(TIER_IDS.length - 1, p * d.row)));
-  }
-
-  /** The reveal is opening: the box sits on its tier and the tier lights. */
-  landRarity() {
-    const d = this.rarityDive;
-    if (!d) return;
-    this.placeRarity(d.row);
-    this.rarityRows()[d.row]!.classList.add('lit');
-    this.rarityBox().classList.add('landed');
-  }
-
-  /**
-   * Unwind: the list shuts, over `ms` (as long as the reached layers take to fly in, so it gives up its room as
-   * they arrive), and stays shut until the next answer.
-   */
-  closeRarity(ms = 260) {
-    this.rarityDive = undefined;
-    this.rarityEl.style.setProperty('--lr-shut-ms', `${ms}ms`);
-    this.rarityEl.classList.remove('open');
-  }
-
-  /** The tier rows and the box, built the first time the list opens (only the draft look shows it). */
-  private buildRarity() {
-    const rarity = this.rarityEl;
-    const list = document.createElement('div');
-    list.className = 'lr-list';
-    for (const id of TIER_IDS) {
-      const row = document.createElement('div');
-      row.className = 'lr-row';
-      row.dataset.tier = id;
-      const icon = tierIcon(id);
-      icon.classList.add('lr-icon');
-      const name = document.createElement('span');
-      name.className = 'lr-name';
-      name.textContent = TIERS[id].name;
-      row.append(icon, name);
-      list.append(row);
-    }
-    const box = document.createElement('i');
-    box.className = 'lr-box';
-    list.append(box);
-    const clip = document.createElement('div');
-    clip.className = 'lr-clip';
-    clip.append(list);
-    rarity.append(clip);
-  }
-
-  private rarityRows(): HTMLElement[] {
-    const rows = [...this.rarityEl.querySelectorAll<HTMLElement>('.lr-row')];
-    enforce(rows.length === TIER_IDS.length, 'tier list: a row is missing');
-    return rows;
-  }
-
-  private rarityBox(): HTMLElement {
-    const box = this.rarityEl.querySelector<HTMLElement>('.lr-box');
-    enforce(box, 'tier list: the box is missing');
-    return box;
-  }
-
-  /** The box at `pos` rows down (fractional between rows), its corners in the colour of the row it is mostly over. */
-  private placeRarity(pos: number) {
-    const rows = this.rarityRows();
-    const box = this.rarityBox();
-    const i = Math.floor(pos);
-    const f = pos - i;
-    const a = rows[i]!;
-    const b = rows[Math.min(rows.length - 1, i + 1)]!;
-    box.style.transform = `translateY(${a.offsetTop + (b.offsetTop - a.offsetTop) * f}px)`;
-    box.style.height = `${a.offsetHeight}px`;
-    box.dataset.tier = (f < 0.5 ? a : b).dataset.tier;
-    rows.forEach((r, k) => r.classList.toggle('passed', k <= pos + 0.5));
-  }
-
-  /** Cancel any in-flight badges and snap the stack cleanly to `depth`. */
+  /** Drop whatever is still landing and snap the stack cleanly to `depth`. */
   flushTo(depth: number, mode: StackMode) {
     this.clearTimers();
-    for (const child of this.list.children) (child as HTMLElement).style.opacity = '';
+    this.el.classList.remove('is-folded');
+    for (const child of this.list.children) child.classList.remove('ls-enter');
     this.sync(depth, mode, { animate: false, reduced: true });
   }
 
@@ -897,7 +749,5 @@ export class LayerStack {
     clearTimeout(this.tipTimer);
     for (const id of this.timers) clearTimeout(id);
     this.timers.length = 0;
-    for (const f of this.flyers) f.remove();
-    this.flyers.length = 0;
   }
 }

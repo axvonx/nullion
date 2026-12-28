@@ -1,7 +1,5 @@
 /* The menu (src/ui/menu.ts, docs/gameplay-ui.md): the ≡ key leads the top-left dock; the overlay dims the scene like
    a modal's backdrop and centres the clock and the buttons. */
-.bar-left .menu-key { pointer-events: auto; margin-top: 2px; }
-
 .game-menu {
   position: fixed;
   inset: 0;

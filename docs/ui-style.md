@@ -120,23 +120,26 @@ titlebar (`.ui-modal-bar`, amber title, × key) and a body that scrolls. It carr
 ### 7.1 Spatial Zones (Desktop & Mobile)
 
 ```text
-Desktop:  [≡][book]          [ · · · · · · · ]                 [hearts*][?][⚙]
-                                                             [RHS stack + frames]
-Phone:    the same, with the slots on a second row and the stack slimmed to an icon spine
-(* Endless only. The debug build adds the player's cursor icon after the book.)
+Computer: [≡|book|?|⚙]          [ · · · · · · · ][hearts*]          [stack]
+Phone:    [≡|book|?|⚙][ · · · · · · · ][stack]
+(* Endless only; on a phone its history goes under the keys. The debug build adds the player's cursor icon to the keys.)
 ```
 
-- **Left, the player's dock** (`barLeft`): the menu key (`src/ui/menu.ts`), then the Field Manual book.
-- **Right, the system** (`barRight`): Endless hearts, Help, Settings. The frame count lives in the RHS stack
-  (`src/ui/layer-stack.ts`).
+Three islands (owner, 2026-12-27), so the right side of the screen has one thing on it:
+
+- **Left, the keys** (`barLeft`): menu (`src/ui/menu.ts`), Field Manual, Help and Settings on one plate, divided by
+  hairlines. A new global control joins this plate; it never gets a place of its own.
+- **Middle, the day's scores** (`slots`), and Endless's hearts. The reveal's rope hangs from here.
+- **Right, the stack** (`src/ui/layer-stack.ts`), level with the bar, with the frame count on a tab under it. Under
+  385 px it starts below the bar.
 - **Retired from Header:** `.meta` (green LED + `#puzzle` chip) and standalone `.sound-btn` (Mute chip). Puzzle number continues to live on the End Card (`nullion #n`) and Share text; Mute lives inside Settings (`Sound: MUTE | SFX | FULL`).
 - **Title Screen cleanup:** Because the Standalone Book is always visible top-left, `.title-foot` has no Field Manual button. Title Screen stays focused on: Tagline → `UNWIND THE STACK ▾` → `How to play` → quiet build tag. The End Card keeps a Field Manual block (the HUD's book and badge, the VT323 logged count, specimen photos; `.fm-end`, owner 2026-12-14: no bar) so players discover what they logged after finishing.
-- **`?` Help Key:** Placed next to `⚙` on the top-right using `.ui-key--icon`, opens the How-to-Play modal mid-round, so players can check tiers without losing their spot; at any other time it starts the interactive tutorial.
+- **`?` Help Key:** Between the book and `⚙` on the keys' plate; opens the How-to-Play modal mid-round, so players can check tiers without losing their spot; at any other time it starts the interactive tutorial.
 
 ### 7.2 The Card Catalog's button (`src/ui/manual-icon.ts`)
 
 Distinct from square `.ui-key--icon` buttons: a drawer of the catalog from the front, a little way out, 16×16 pixels shown two to a pixel, with an amber unread badge
-(`.hud-book-badge`; the classes keep the name of the book it was until 2026-12-28). It lifts on hover and bounces (`.is-catching`) when a photo lands.
+(`.hud-book-badge`; the classes keep the name of the book it was until 2026-12-28). It lights with its key on hover and bounces (`.is-catching`) when a photo lands.
 
 ### 7.3 Smart-Context Prop-Snap Behavior
 

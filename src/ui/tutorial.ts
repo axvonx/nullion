@@ -217,7 +217,7 @@ function createMessageBox(opts: {
  *    tier name (in its tier colour, matched to "rarer") and exact frame count (amber, matched to "stack frames") + NEXT.
  * 3. Jumps the brackets onto the 7-tier bug ladder: the box appears, tiers pop in one after another, and the
  *    player's just-answered tier is bracketed in its colour + NEXT.
- * 4. On NEXT, flies the reached layers into the RHS stack, the next layer below shown greyed out, and brackets the
+ * 4. On NEXT, shows the RHS stack with the reached layers, the next layer below shown greyed out, and brackets the
  *    stack + NEXT.
  *
  * The spotlight is the cursor's own corner brackets: they leave the cursor (or the last target) and jump to the next
@@ -809,9 +809,9 @@ export class Tutorial {
     this.setDim('medium');
     this.host.layerStack.setVisible(true);
 
-    // Fly the reached layers into the RHS stack right now upon hitting NEXT, and show the next one down greyed out:
+    // The stack holds the reached layers right now upon hitting NEXT; show the next one down greyed out:
     // the answer's real depth, so a +1 answer stays in Application and the line still has somewhere to point.
-    // No auto tooltip: the callout is the explanation, and on a phone the tooltip covers the spine.
+    // No auto tooltip: the callout is the explanation, and on a phone the tooltip covers the room.
     this.host.layerStack.sync(this.answer.frames, 'daily', {
       animate: true,
       reduced: reducedMotion(),
