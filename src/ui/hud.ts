@@ -398,7 +398,7 @@ ${REVEAL_HTML}`;
     this.menu = new GameMenu(mount, this.els.barLeft, {
       game: () => this.game,
       clock: () => this.clock(),
-      busy: () => this.isBusy() || this.house.isOpen,
+      busy: () => this.isBusy() || (this.house.isOpen && !(this.card.isShown && !this.card.isStowed)),
       openManual: () => this.openManual(),
       openSettings: () => prefsMenu.open(),
       runActions: () => {
@@ -417,7 +417,9 @@ ${REVEAL_HTML}`;
     // While the house is open, an answer in the panel is a way to the room it landed in.
     this.els.slots.addEventListener('click', (ev) => {
       const s = ev.target instanceof Element ? ev.target.closest<HTMLElement>('.slot[data-round]') : null;
-      if (s && this.house.isOpen) this.house.show(this.landings()[Number(s.dataset.round)]!);
+      if (!s || !this.house.isOpen) return;
+      this.house.show(this.landings()[Number(s.dataset.round)]!);
+      s.blur(); // its label stays up while it has the focus, and would hang over the house and the room after it
     });
     this.floatEls = [...mount.querySelectorAll<HTMLElement>('.float')];
     mountTactileChrome(); // on document.body: the Field Manual mounts there, outside #app
@@ -1772,7 +1774,8 @@ ${REVEAL_HTML}`;
 
   /** Launch the interactive How-to-Play tutorial directly (used by Title/End-Card ? and the debug menu). */
   startTutorial(fromTitle = false) {
-    const savedDepth = this.scene?.displayDepth ?? this.game?.depth ?? 0;
+    // out of a finished run's house, back to where the run ended: its house is hung afresh, there
+    const savedDepth = (this.wandering ? this.game?.depth : this.scene?.displayDepth) ?? this.game?.depth ?? 0;
     return this.tutorial.start({ fromTitle, savedDepth, savedScroll: this.scrollMode });
   }
 

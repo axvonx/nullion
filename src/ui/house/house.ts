@@ -63,6 +63,17 @@ const PULL = 10;
 const WAIT = 0.6;
 /** Stills that have not come by then are left for later: the house hangs with their colours. */
 const PATIENCE = 4;
+/** A screen's new shape has to hold this long before the house is made again for it: a dragged window edge has a new one every frame. */
+const SETTLED = 0.25;
+
+/** What is drawn for one shape of screen. */
+interface Fitted {
+  W: number;
+  H: number;
+  dpr: number;
+  plan: Plan;
+  pictures: Pictures;
+}
 
 export class House {
   private readonly hang = document.createElement('div');
@@ -87,6 +98,11 @@ export class House {
   private plume: Plume | undefined;
   private corners: HTMLCanvasElement | undefined;
   private callOff: (() => void) | undefined;
+  /** The pictures are another set than the hanging house was drawn from. */
+  private fresh = false;
+  /** The shape seen last and since when, and the house in the making for it: the old one stays up until that is whole. */
+  private shape = { key: '', since: 0 };
+  private next: { fitted: Fitted; house: BigHouse | undefined; since: number } | undefined;
   private day: { house: LittleHouse; hot: HTMLCanvasElement } | undefined;
   private window: WindowHouse | undefined;
 
@@ -116,7 +132,7 @@ export class House {
   // ---- the pointer
   private over: { x: number; y: number } | undefined;
   private overKey: { x: number; y: number } | undefined;
-  private grip: { y: number; from: number; moved: number } | undefined;
+  private grip: { x: number; y: number; moved: number } | undefined;
   private keyGrip: { x: number; y: number; from: number; moved: number; floors: boolean; touch: boolean } | undefined;
 
   constructor(
@@ -169,7 +185,9 @@ export class House {
     this.day = undefined;
     this.window = undefined;
     this.pictures = undefined;
-    this.plan = undefined;
+    this.plan = this.next = undefined;
+    this.shape = { key: '', since: 0 };
+    this.grip = this.keyGrip = this.over = this.overKey = undefined;
     this.hang.hidden = this.big.hidden = this.rooms.hidden = true;
     this.root.classList.toggle('has-house', run !== undefined);
     this.root.classList.remove('house-open');
@@ -216,9 +234,9 @@ export class House {
     if (!this.run) return;
     this.swing += 5;
     this.fall += 2.2;
-    sound.uiClick();
     const covered = this.host.cardUp();
     if (this.out && !covered) return this.enter(this.at);
+    sound.uiClick();
     if (covered) this.host.putCardAway();
     if (!this.out) this.goOut();
   }
@@ -246,12 +264,14 @@ export class House {
 
   private enter(room: number) {
     if (!this.run || !this.out) return;
+    if (room !== this.at && this.z < 0.9) return; // still on the way out of the room it is in, which the picture is held by
     sound.uiClick();
     if (room !== this.at) {
       this.at = room;
       this.host.visit(room);
     }
     this.out = false;
+    this.grip = undefined; // the sheet goes with the pointer still down on it, and is never told that it let go
     this.v = 0;
     this.glide = undefined;
     if (this.rooms.contains(document.activeElement)) this.key.focus({ preventScroll: true });
@@ -301,13 +321,14 @@ export class House {
       if (e.pointerType !== 'touch') this.window?.open(false, this.here);
     });
     key.addEventListener('pointerdown', (e) => {
-      if (e.button !== 0) return;
+      if (e.button !== 0 || !e.isPrimary) return;
       const p = spot(e);
       this.overKey = p;
       this.keyGrip = { ...p, from: p.y, moved: 0, floors: this.window?.isOpen ?? false, touch: e.pointerType === 'touch' };
       key.setPointerCapture(e.pointerId);
     });
     key.addEventListener('pointermove', (e) => {
+      if (!e.isPrimary) return;
       const p = spot(e);
       this.overKey = p;
       const g = this.keyGrip;
@@ -321,7 +342,7 @@ export class House {
     });
     const up = (e: PointerEvent) => {
       const g = this.keyGrip;
-      if (!g) return;
+      if (!g || !e.isPrimary) return;
       this.keyGrip = undefined;
       this.window?.release();
       const far = this.pull > PULL;
@@ -375,25 +396,28 @@ export class House {
     const c = this.big;
     const spot = (e: PointerEvent) => ({ x: e.clientX, y: e.clientY });
     c.addEventListener('pointerdown', (e) => {
-      if (e.button !== 0 || !this.out) return;
+      if (e.button !== 0 || !e.isPrimary || !this.out) return; // one finger moves it: a second is not another drag
       e.preventDefault(); // the focus stays where it is
       this.over = spot(e);
-      this.grip = { y: e.clientY, from: e.clientY, moved: 0 };
+      this.grip = { ...spot(e), moved: 0 };
       this.v = 0;
       this.glide = undefined;
       c.setPointerCapture(e.pointerId);
     });
     c.addEventListener('pointermove', (e) => {
+      if (!e.isPrimary) return;
       this.over = spot(e);
       const g = this.grip;
       if (!g || !this.plan) return;
       const dy = (e.clientY - g.y) / this.plan.px;
-      g.moved += Math.abs(e.clientY - g.y);
+      g.moved += Math.abs(e.clientX - g.x) + Math.abs(e.clientY - g.y);
+      g.x = e.clientX;
       g.y = e.clientY;
       this.pan -= dy;
       this.v = mix(this.v, -dy * 60, 0.5);
     });
     const up = (e: PointerEvent) => {
+      if (!e.isPrimary) return;
       const g = this.grip;
       this.grip = undefined;
       if (!g || e.type !== 'pointerup' || g.moved >= TAP) return;
@@ -418,7 +442,7 @@ export class House {
 
   private wireKeys() {
     window.addEventListener('keydown', (e) => {
-      if (!this.out || !this.run || !this.root.isConnected || e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || !this.host.keysFree()) return;
+      if (!this.out || !this.run || !this.root.isConnected || e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || !this.host.keysFree() || this.host.cardUp()) return; // over it, the card has them
       const n = this.run.rooms.length;
       const to = { ArrowUp: this.here - 1, ArrowDown: this.here + 1, PageUp: this.here - 2, PageDown: this.here + 2, Home: 0, End: n - 1 }[e.key];
       if (e.key === 'Escape') {
@@ -452,35 +476,67 @@ export class House {
     this.drawBig(run);
   }
 
-  /** The screen's shape is the rooms' shape: another one is another house. */
+  /** The screen's shape is the rooms' shape: another one is another house, which takes this one's place when it is whole. */
   private fit(run: HouseRun) {
     const W = window.innerWidth;
     const H = Math.max(window.innerHeight, document.documentElement.clientHeight || 0); // the world's own measure (Scene.resize)
     const dpr = window.devicePixelRatio || 1;
-    if (W <= 0 || H <= 0 || (this.plan && W === this.W && H === this.H && dpr === this.dpr)) return;
+    if (W <= 0 || H <= 0) return;
+    const key = `${W} ${H} ${dpr}`;
+    if (key !== this.shape.key) {
+      this.shape = { key, since: this.since };
+      this.makeRoomForIt();
+    }
+    const has = (f: Fitted | undefined) => f !== undefined && f.W === W && f.H === H && f.dpr === dpr;
+    const { plan, pictures } = this;
+    const up = plan && pictures && { W: this.W, H: this.H, dpr: this.dpr, plan, pictures };
+    if (has(up)) {
+      if (this.next) this.callOff?.(); // back to the shape it had
+      this.next = undefined;
+      return;
+    }
+    if (!has(this.next?.fitted)) {
+      if (up && this.since - this.shape.since < SETTLED) return;
+      const to = planFor(W, H, dpr);
+      const fitted: Fitted = { W, H, dpr, plan: to, pictures: new Pictures(run.rooms.map((r) => r.id), to.upright, H / W) };
+      const next = { fitted, house: undefined as BigHouse | undefined, since: this.since };
+      this.callOff?.();
+      this.callOff = paintAhead(to, run.rooms.map((r) => r.tint), run.ground, (h) => {
+        if (this.next === next) next.house = h;
+        else this.setHouse(h); // it is up already, with nothing before it to wait behind
+      });
+      this.next = next;
+    }
+    const next = this.next!;
+    next.fitted.pictures.gather();
+    const whole = next.house !== undefined && (next.fitted.pictures.all || this.since - next.since > PATIENCE);
+    if (up && this.house && !whole) return;
+    this.next = undefined;
+    this.putUp(next.fitted);
+    if (next.house) this.setHouse(next.house);
+  }
+
+  private putUp({ W, H, dpr, plan, pictures }: Fitted) {
     const was = this.plan;
-    const plan = planFor(W, H, dpr);
-    const middle = was ? (this.pan / (was.rh / 2 + was.gap)) * (plan.rh / 2 + plan.gap) : middleOf(plan, this.at);
-    [this.W, this.H, this.dpr, this.plan, this.pan] = [W, H, dpr, plan, middle];
+    this.pan = was ? (this.pan / (was.rh / 2 + was.gap)) * (plan.rh / 2 + plan.gap) : middleOf(plan, this.at);
+    [this.W, this.H, this.dpr, this.plan, this.pictures] = [W, H, dpr, plan, pictures];
     this.big.width = Math.round(W * dpr);
     this.big.height = Math.round(H * dpr);
-    this.big.style.width = `${toCss(W)}px`;
-    this.big.style.height = `${toCss(H)}px`;
-    this.makeRoomForIt();
-    this.pictures = new Pictures(run.rooms.map((r) => r.id), plan.upright, H / W);
     this.corners = undefined;
-    this.callOff?.();
-    this.callOff = paintAhead(plan, run.rooms.map((r) => r.tint), run.ground, (h) => {
-      this.house = h;
-      this.plume = new Plume(h.scale);
-    });
+    this.fresh = true;
+  }
+
+  private setHouse(h: BigHouse) {
+    this.house = h;
+    this.plume = new Plume(h.scale);
   }
 
   /** The hanging house is drawn once its pictures are there, and once more if some came late. */
   private gather(run: HouseRun) {
     const p = this.pictures;
     if (!p) return;
-    const more = p.gather();
+    const more = p.gather() || this.fresh;
+    this.fresh = false;
     const drawn = this.day !== undefined || this.window !== undefined;
     if (drawn ? !(more && p.all) : !p.all && this.since < PATIENCE) return;
     const rooms = run.rooms.map((r, i) => ({ ...r, picture: p.at(i) }));

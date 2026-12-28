@@ -2080,8 +2080,10 @@ describe('the house of a finished run', () => {
     expect(h.$('.house-big').hidden).toBe(true);
     h.key.click();
     h.settle();
+    slots()[0]!.focus();
     slots()[0]!.click();
     h.settle();
+    expect(document.activeElement).not.toBe(slots()[0]); // or its label would stay up
     const first = layerIndexAt(h.game.rounds[0]!.locked!.pushed);
     const here = slots().map((s, i) => (s.classList.contains('here') ? i : -1)).filter((i) => i >= 0);
     let depth = 0;
@@ -2115,6 +2117,56 @@ describe('the house of a finished run', () => {
     expect(h.$('.house-hang').hidden).toBe(true);
     expect(h.mount.classList.contains('has-house')).toBe(false);
     expect(h.hud.wandering).toBe(false);
+  });
+
+  it('leaves the keys to the card that is brought back over it', () => {
+    const h = finished();
+    h.key.click();
+    h.settle();
+    h.$<HTMLButtonElement>('[data-el="eodShow"]').click();
+    h.settle();
+    const had = document.activeElement;
+    expect(h.press('ArrowUp').defaultPrevented).toBe(false);
+    expect(h.press('Home').defaultPrevented).toBe(false);
+    expect(document.activeElement).toBe(had);
+  });
+
+  it('How to play, opened from a room of the house, comes back to where the run ended', () => {
+    const h = finished();
+    h.key.click();
+    h.settle();
+    h.rooms()[0]!.click();
+    h.settle();
+    expect(h.scene.displayDepth).toBe(0);
+    void h.hud.startTutorial();
+    h.step();
+    expect(h.$('.house-hang').hidden).toBe(true);
+    h.press('Escape');
+    h.settle();
+    expect(h.$('.house-hang').hidden).toBe(false);
+    expect(h.scene.displayDepth).toBe(h.game.depth);
+  });
+
+  it('is dragged by one finger: a second one neither moves it nor lets go, and a swipe across is not a press', () => {
+    const h = finished();
+    h.key.click();
+    h.settle();
+    const big = h.$('.house-big');
+    big.setPointerCapture = () => undefined;
+    const point = (type: string, x: number, y: number, isPrimary = true) => {
+      big.dispatchEvent(new PointerEvent(type, { clientX: x, clientY: y, isPrimary, button: 0, pointerType: 'touch', pointerId: isPrimary ? 1 : 2, bubbles: true, cancelable: true }));
+      h.step();
+    };
+    point('pointerdown', 300, 300);
+    point('pointerdown', 500, 700, false);
+    point('pointermove', 500, 690, false);
+    point('pointerup', 500, 690, false);
+    expect(big.classList.contains('is-held')).toBe(true);
+    for (let x = 280; x > 60; x -= 40) point('pointermove', x, 300);
+    point('pointerup', 60, 300);
+    expect(big.classList.contains('is-held')).toBe(false);
+    expect(h.scene.visits).toEqual([]);
+    expect(h.mount.classList.contains('house-open')).toBe(true);
   });
 
   it('cuts under reduced motion', () => {
