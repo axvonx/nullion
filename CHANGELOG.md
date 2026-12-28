@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.48.2-alpha — 2026-12-28
+
 - Card Catalog: a search result for something not found says only "Not found yet" and its layer; the hints are neither shown nor searched. (patch)
 - Card Catalog: layers have no numbers any more, on tabs, the wheel, labels, pages or in search; a page shows its rarity's share as a percentage after the word. (patch)
 - Card Catalog: the wheel of layers sits in a housing, with a scalloped ring for the finger, and no longer shows its hidden parts while it turns; its cards turn with their names. (patch)
