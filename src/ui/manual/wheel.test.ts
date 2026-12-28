@@ -5,7 +5,7 @@ import type { Drawer } from '../../game/manual-file';
 import { DEFAULT_PREFS, prefs } from '../../prefs';
 import { Wheel } from './wheel';
 
-const drawer = (i: number, o: Partial<Drawer> = {}): Drawer => ({ id: `d${i}`, no: String(i + 1), name: `Drawer ${i + 1}`, sealed: false, unread: false, entries: [], ...o });
+const drawer = (i: number, o: Partial<Drawer> = {}): Drawer => ({ id: `d${i}`, name: `Drawer ${i + 1}`, sealed: false, unread: false, entries: [], ...o });
 const many = Array.from({ length: 34 }, (_, i) => drawer(i));
 
 let frames: Map<number, FrameRequestCallback>, clock: number, size: { w: number; h: number };

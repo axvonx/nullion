@@ -39,29 +39,6 @@ status: draft
 
 {name} as observed in {layer}.
 
-## cabinet.page.rate-days
-where: a page in the Card Catalog, pencilled after the rarity
-when: viewing the page of something logged that is also seen in the Daily, with a measured rate
-vars: {rate}
-status: draft
-
-{rate} of days
-
-## cabinet.page.rate-runs
-where: a page in the Card Catalog, pencilled after the rarity
-when: viewing the page of something logged that is seen only in Endless, with a measured rate
-vars: {rate}
-status: draft
-
-{rate} of runs
-
-## cabinet.page.rate-questions
-where: a page in the Card Catalog, pencilled after the rarity
-when: viewing a logged topic-bound prop that appears with its questions
-status: draft
-
-comes with its questions
-
 ## cabinet.page.sealed
 where: a page in the Card Catalog: a figure, a cell of the habitat strip under the mouse, or the picture's place
 when: it stands for a layer the player has not reached yet
@@ -416,31 +393,31 @@ where: the first card of the first drawer of the Card Catalog
 when: the manual is filed by layer
 status: draft
 
-intro(7)
+intro
 
 ## cabinet.intro.name
-where: the card intro(7), its heading
+where: the card intro, its heading
 when: it is lifted
 status: draft
 
 intro — how to read this manual
 
 ## cabinet.intro.description
-where: the card intro(7), first paragraph
+where: the card intro, first paragraph
 when: it is lifted
 status: draft
 
 Each drawer is one layer of the stack. A drawer stays sealed until your cursor has reached its layer.
 
 ## cabinet.intro.logging
-where: the card intro(7), second paragraph
+where: the card intro, second paragraph
 when: it is lifted
 status: draft
 
 Log what you see by clicking it while you dive. Each page is stamped with the day you first saw it.
 
 ## cabinet.intro.rarity
-where: the card intro(7), third paragraph
+where: the card intro, third paragraph
 when: it is lifted
 status: draft
 

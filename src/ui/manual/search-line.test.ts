@@ -84,16 +84,19 @@ describe('what it shows', () => {
     expect(qa('.mn-hit .mn-live')).toEqual([]);
   });
 
-  it('gives away nothing of a thing not found: its rumour and a layer that is reached, and no more', async () => {
+  it('gives away nothing of a thing not found: a layer that is reached, and no more', async () => {
     const golem = manualEntryById('golem-firmware')!;
     await opened();
-    type('forehead');
-    expect(hits()).toHaveLength(1);
+    type('forehead'); // in its rumour
+    expect(hits()).toHaveLength(0);
+    type('missing kernel');
+    expect(hits().length).toBeGreaterThan(0);
+    const all = q('.mn-hits').textContent;
+    for (const e of MANUAL_ENTRIES) if (e.rumour) expect(all).not.toContain(e.rumour);
     const html = hits()[0]!.outerHTML;
     expect(hits()[0]!.textContent).toContain('Not found yet');
-    expect(hits()[0]!.textContent).toContain(golem.rumour);
     expect(hits()[0]!.textContent).toContain('Kernel');
-    for (const word of [golem.id, golem.name, golem.manTag, golem.rarity, golem.kind, golem.blurb]) expect(html.toLowerCase()).not.toContain(word.toLowerCase());
+    for (const word of [golem.id, golem.name, golem.manTag, golem.blurb]) expect(html.toLowerCase()).not.toContain(word.toLowerCase());
     expect(hits()[0]!.querySelector('img, canvas')).toBeNull();
   });
 

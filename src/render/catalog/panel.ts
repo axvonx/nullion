@@ -1,10 +1,10 @@
 import {
   type BufferGeometry, CircleGeometry, ConeGeometry, CylinderGeometry, ExtrudeGeometry, Group, Mesh, MeshStandardMaterial, type Object3D, PlaneGeometry, Shape, SphereGeometry, type Texture,
-  TorusGeometry, Vector3,
+  Vector3,
 } from 'three';
 import type { ManualRarity } from '../../game/manual';
 import { block, clamp, holder, type Pen2D, placed, sheet, texture, thing, weld } from './kit';
-import { badge, BLUE, fitted, LABEL, paper, RED, SERIF, TYPED } from './paper';
+import { badge, BLUE, fitted, LABEL, paper, RED, SERIF } from './paper';
 import { write } from './pen';
 import type { Stuff } from './stuff';
 import { misprint, ownWear, scuff } from './wear';
@@ -17,12 +17,20 @@ import { misprint, ownWear, scuff } from './wear';
 /** The dial's stops, in degrees from the top. */
 const STOPS = [-108, -36, 36, 108] as const;
 const MOST = 125;
-/** The drum: its radius and width, and the angle from one name to the next. */
-const ROUND = 3.7, BROAD = 7.4, NOTCH = 0.42;
+/** The drum: its radius, the width of its names, and the angle from one name to the next. */
+const ROUND = 3.7, BROAD = 5.7, NOTCH = 0.42;
+/**
+ * It sits in a housing, like the wheels of an odometer, with a scalloped ring at its right for the finger, like an Enigma's rotor:
+ * half the height and width of the opening, the board round it, and how far out its front and the panel's are from the axle.
+ * Of the drum only what the opening shows is there, and a little behind the board: it can be drawn alone and nothing else shows.
+ */
+const OPEN = 2.8, WIDE = 3.4, RIM = 0.55, FRONT = 3.9, PANEL = 2.32;
+/** The finger's ring: its width, and its scallops to a name. */
+const RING = 0.72, TEETH = 4;
+const CARDS = 9;
 const IDLE = '#4a3a26', SLOT = '#1b0f06';
 
 export interface Name {
-  no: string;
   name: string;
   rarity: ManualRarity | null;
   fresh: boolean;
@@ -75,7 +83,7 @@ export class Panel {
   private readonly knob = new Group();
   private readonly latch = new Group();
   private readonly turn = new Group();
-  private readonly spokes = new Group();
+  private readonly ring = new Group();
   private readonly slider: Mesh;
   private readonly lever: Mesh;
   private readonly ink: Record<'line' | 'dial' | 'latch' | 'turn' | 'drum', { g: Pen2D; t: Texture }>;
@@ -91,13 +99,20 @@ export class Panel {
   private latchAt = 0;
   private turnAt = 0;
   private inked = NaN;
+  /** The drum's cards without their names, as many as CARDS; then they come round again. */
+  private readonly cards: HTMLCanvasElement;
 
   constructor(private readonly s: Stuff, private readonly click: () => void) {
     const inked = (w: number, h: number) => {
       const g = sheet(w, h);
       return { g, t: texture(g.canvas) };
     };
-    this.ink = { line: inked(1400, 130), dial: inked(780, 780), latch: inked(780, 190), turn: inked(300, 780), drum: inked(740, 1200) };
+    this.ink = { line: inked(1400, 130), dial: inked(780, 780), latch: inked(780, 190), turn: inked(300, 780), drum: inked(590, 1200) };
+    const cards = sheet(590, (CARDS * 1200 * NOTCH) / Math.PI), { width: cw, height: ch } = cards.canvas;
+    this.blank(cards, 3);
+    cards.fillStyle = 'rgba(70,40,10,.55)';
+    for (let i = 0; i <= CARDS; i++) cards.fillRect(0, (i * ch) / CARDS - 2, cw, 4);
+    this.cards = cards.canvas;
     this.lineOn = new MeshStandardMaterial({ map: this.ink.line.t, roughness: 0.93, envMapIntensity: 0.5 });
     const face = (of: 'dial' | 'latch' | 'turn', g: BufferGeometry, z: number, part: Part) => {
       const m = thing(g, s.label(this.ink[of].t), 0, 0, z, false);
@@ -136,25 +151,41 @@ export class Panel {
   }
 
   private buildDrum(): void {
-    const { s, drum, spokes } = this, g = new PlaneGeometry(BROAD, 1, 1, 50), p = g.attributes.position!;
+    const { s, drum, ring } = this, names = new PlaneGeometry(BROAD, 1, 1, 40), p = names.attributes.position!, uv = names.attributes.uv!, x = (RING + 0.12) / 2;
     for (let i = 0; i < p.count; i++) {
-      const a = p.getY(i) * Math.PI;
-      p.setXYZ(i, p.getX(i), Math.sin(a) * ROUND, Math.cos(a) * ROUND);
+      const a = p.getY(i) * 2.16;
+      p.setXYZ(i, p.getX(i) - x, Math.sin(a) * ROUND, Math.cos(a) * ROUND);
+      uv.setY(i, 0.5 + a / Math.PI);
     }
-    g.computeVertexNormals();
-    const rims: BufferGeometry[] = [], spoke = new CylinderGeometry(0.11, 0.14, 0.5, 8).rotateZ(Math.PI / 2), studs: BufferGeometry[] = [];
-    for (const x of [-BROAD / 2, BROAD / 2]) {
-      rims.push(placed(new TorusGeometry(ROUND + 0.05, 0.16, 10, 64), x, 0, 0, 0, Math.PI / 2));
-      for (let i = 0; i < 28; i++) {
-        const a = (i / 28) * Math.PI * 2;
-        studs.push(placed(spoke.clone(), x + Math.sign(x) * 0.1, Math.sin(a) * (ROUND + 0.13), Math.cos(a) * (ROUND + 0.13)));
-      }
+    names.computeVertexNormals();
+
+    // a piece of the ring with as many scallops as show: turned by less than one it looks like all of it turning
+    const edge = new Shape(), END = 0.86, N = 120, tooth = (Math.PI * 2 * TEETH) / NOTCH;
+    for (let i = 0; i <= N; i++) {
+      const a = (i / N) * 2 * END - END, r = 4.02 + 0.07 * Math.cos(a * tooth);
+      if (i) edge.lineTo(-Math.cos(a) * r, Math.sin(a) * r);
+      else edge.moveTo(-Math.cos(a) * r, Math.sin(a) * r);
     }
-    spokes.add(thing(weld(studs), s.old));
-    const y = NOTCH * ROUND * 0.52, frame: BufferGeometry[] = [];
-    for (const q of [-y, y]) frame.push(placed(block(BROAD + 1, 0.12, 0.14, 0.05), 0, q, ROUND + 0.14));
-    for (const x of [-BROAD / 2 - 0.45, BROAD / 2 + 0.45]) frame.push(placed(block(0.14, y * 2 + 0.12, 0.4, 0.05), x, 0, ROUND));
-    drum.add(thing(g, s.label(this.ink.drum.t), 0, 0, 0, false), thing(weld(rims), s.brass), spokes, thing(weld(frame), s.lacquer));
+    for (const a of [END, 0.5, 0, -0.5, -END]) edge.lineTo(-Math.cos(a) * 3, Math.sin(a) * 3);
+    ring.add(thing(placed(new ExtrudeGeometry(edge, { depth: RING - 0.16, bevelEnabled: true, bevelThickness: 0.08, bevelSize: 0.05, bevelSegments: 2 }), 0, 0, 0, 0, Math.PI / 2), s.knurl, WIDE - RING - 0.06));
+
+    const deep = FRONT - PANEL + 0.4, z = FRONT - deep / 2, board = (w: number, h: number, bx: number, by: number, along: 'x' | 'y', seed: number) => {
+      drum.add(thing(ownWear(block(w, h, deep, 0.1, along, seed, 12), seed), s.frame, bx, by, z));
+    };
+    for (const side of [-1, 1]) {
+      board(2 * (WIDE + RIM), RIM, 0, side * (OPEN + RIM / 2), 'x', 60 + side);
+      board(RIM, 2 * OPEN + 0.1, side * (WIDE + RIM / 2), 0, 'y', 64 + side);
+    }
+    const mark_ = (side: number) => placed(new ConeGeometry(0.24, 0.42, 4).rotateY(Math.PI / 4), side * (WIDE + 0.02), 0, FRONT + 0.1, 0, 0, (side * Math.PI) / 2);
+    drum.add(
+      thing(new PlaneGeometry(2 * WIDE, 2 * OPEN), new MeshStandardMaterial({ color: SLOT, roughness: 1, envMapIntensity: 0.2 }), 0, 0, PANEL + 0.04, false),
+      thing(names, s.label(this.ink.drum.t), 0, 0, 0, false),
+      ring,
+      thing(holder(2 * WIDE, 2 * OPEN, 0.2), s.trim, 0, 0, FRONT),
+      thing(weld([mark_(-1), mark_(1)]), s.lacquer),
+    );
+    // shadows are cast anew while it turns, without the rest of the panel: it must look the same without any on it
+    drum.traverse((o) => (o.receiveShadow = false));
     mark(drum, 'drum');
   }
 
@@ -190,7 +221,7 @@ export class Panel {
       put(this.dial, 0, 4.1, 1.75, 1);
       put(this.latch, 0, 9.7, 1.75, 1);
       put(this.turn, -4.05, 15.2, 1.75, 0.82);
-      put(this.drum, 0.95, 15.2, 0.5 - 0.6 * k, 0.76);
+      put(this.drum, 1.02, 15.2, 1.7 - PANEL * 0.76 * k, 0.76);
       sill.add(own(block(full, 2, 2.6, 0.16, 'x', 55, FRAME), s.frame, 0, 0.1 - top, 0.9));
     }
     this.inkAll();
@@ -202,7 +233,7 @@ export class Panel {
     const of = (o: Object3D, w: number, h: number, z = 0) => [new Vector3(-w / 2, h / 2, z), new Vector3(w / 2, -h / 2, z)].map((p) => o.localToWorld(p)) as [Vector3, Vector3];
     this.group.updateMatrixWorld(true);
     if (part === 'line') return of(this.beam.children[2]!, this.line, 1.3);
-    if (part === 'drum') return of(this.drum, BROAD, 2 * ROUND * 0.93, ROUND);
+    if (part === 'drum') return of(this.drum, 2 * WIDE, 2 * OPEN, FRONT);
     return part === 'dial' ? of(this.dial, 7.6, 7.6) : part === 'latch' ? of(this.latch, 7.8, 1.9) : of(this.turn, 2.4, 6.24);
   }
   /** The middle of the dial. */
@@ -264,7 +295,8 @@ export class Panel {
     this.knob.rotation.z = (-this.angle * Math.PI) / 180;
     this.slider.position.set(-2.6 + this.latchAt * 2.6, -0.47, 0.1);
     this.lever.position.set(0, 0.62 - this.turnAt * 1.24, 0.1);
-    this.spokes.rotation.x = -pos * NOTCH;
+    const tooth = NOTCH / TEETH, turned = pos * NOTCH;
+    this.ring.rotation.x = Math.round(turned / tooth) * tooth - turned;
     this.inkDrum(pos);
     return moved;
   }
@@ -278,11 +310,11 @@ export class Panel {
 
   /** px from one name to the next along the drum, which is `high` px on the screen. */
   static pitch(high: number): number {
-    return (high / (2 * 0.93)) * NOTCH;
+    return Panel.radius(high) * NOTCH;
   }
   /** How long a drum is that is `high` px on the screen, as game/drum.ts reckons. */
   static radius(high: number): number {
-    return high / (2 * 0.93);
+    return (high * ROUND) / (2 * OPEN);
   }
 
   // ---- ink
@@ -390,32 +422,22 @@ export class Panel {
   private inkDrum(pos: number): void {
     if (this.inked === pos) return;
     this.inked = pos;
-    const { g, t } = this.ink.drum, W = 740, H = 1200, per = (H * NOTCH) / Math.PI, { names } = this, at = clamp(Math.round(pos), 0, names.length - 1);
-    this.blank(g, 3);
+    const { g, t } = this.ink.drum, W = 590, H = 1200, per = (H * NOTCH) / Math.PI, { names, cards } = this, long = CARDS * per;
+    // the cards go round with their names: their wear, and the lines between them
+    for (let y = H / 2 - ((((pos + 4.5) % CARDS) + CARDS) % CARDS) * per - long; y < H; y += long) g.drawImage(cards, 0, y, W, long);
     g.textAlign = 'left';
-    for (let i = Math.floor(pos - 5); i <= pos + 5; i++) {
-      const y = H / 2 + (i - pos) * per, d = names[i], on = i === at;
-      if (on && d) {
-        g.fillStyle = '#fffaf0';
-        g.fillRect(0, y - per / 2, W, per);
-      }
-      g.fillStyle = 'rgba(70,40,10,.5)';
-      g.fillRect(0, y - per / 2 - 2, W, 4);
+    for (let i = Math.floor(pos - 4); i <= pos + 4; i++) {
+      const y = H / 2 + (i - pos) * per, d = names[i];
       if (!d) {
         if (i !== names.length || !this.set_?.blank) continue;
         g.fillStyle = '#0a0806';
-        g.fillRect(0, y - per / 2 + 2, W, per - 4);
+        g.fillRect(0, y - per / 2 + 3, W, per - 6);
         continue;
       }
       g.textBaseline = 'middle';
       if (d.rarity) badge(g, d.rarity, 82, y, 66);
-      if (d.no) {
-        g.fillStyle = RED;
-        g.font = `700 52px ${TYPED}`;
-        g.fillText(d.no, 44, y + 2);
-      }
-      const x = d.no || d.rarity ? 150 : 50;
-      g.fillStyle = on ? '#1c130a' : IDLE;
+      const x = d.rarity ? 150 : 60;
+      g.fillStyle = '#1c130a';
       fitted(g, d.name, W - x - 70, 78);
       g.fillText(d.name, x, y + 4);
       if (!d.fresh) continue;
@@ -424,6 +446,11 @@ export class Panel {
       g.arc(W - 38, y, 13, 0, 7);
       g.fill();
     }
+    // light falls on what faces out; it curves away into the dark of the housing. This stays where it is
+    const shade = g.createLinearGradient(0, 0, 0, H), rim = 0.86 / Math.PI;
+    for (const [at, dark] of [[0.5 - rim, 0.86], [0.5 - rim * 0.72, 0.5], [0.5 - rim * 0.3, 0.12], [0.5, 0], [0.5 + rim * 0.3, 0.12], [0.5 + rim * 0.72, 0.5], [0.5 + rim, 0.9]] as const) shade.addColorStop(at, `rgba(26,14,5,${dark})`);
+    g.fillStyle = shade;
+    g.fillRect(0, 0, W, H);
     g.textBaseline = 'alphabetic';
     t.needsUpdate = true;
   }
