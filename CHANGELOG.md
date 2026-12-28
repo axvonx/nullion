@@ -8,6 +8,9 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- World: the camera no longer jumps to the level view and back when the page changes size, in a room or on a way down. (patch)
+- World: in a 3D room that is ready only after you have landed in it, the camera goes down to its low, upward view in half a second instead of jumping there. (patch)
+
 ## 0.42.4-alpha — 2026-12-27
 
 - Sound: the sound engine is built while the game loads, so the first touch no longer makes it stutter. (patch)
