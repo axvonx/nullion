@@ -148,6 +148,8 @@ const BLOOM_FADE_S = 4;
 const LANDED_OPEN = 0.6;
 /** A critter's tune begins so many seconds before its room is there, and so comes up from below. */
 const TUNE_AHEAD = 1.2;
+/** So near is a stage that goes on but can't be heard: StageMusic stops at 0.001. */
+const UNHEARD = 0.002;
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k); };
@@ -382,6 +384,7 @@ export class Dive implements Backdrop {
 
   /** The whole world gone: the scene draws something else from now on. */
   dispose() {
+    this.opts.stage?.follow(null);
     this.off = true;
     this.clear();
   }
@@ -564,6 +567,7 @@ export class Dive implements Backdrop {
   }
 
   private giveUp(why: string, slow: boolean) {
+    this.heardIn = undefined; // no room is coming back
     if (this.off) return;
     this.off = true;
     this.why = why;
@@ -724,6 +728,8 @@ export class Dive implements Backdrop {
   private pointedAtStage = false;
   private rested = 0;
   private stageX = 0.8;
+  /** The player's own room, while music comes from it. */
+  private heardIn: { id: LayerId; key: string | undefined } | undefined;
 
   /**
    * The Audio Driver's music, from where its stage is (owner, 2026-12-26: "so it comes and goes directionally in the player's head phones
@@ -735,6 +741,13 @@ export class Dive implements Backdrop {
     const { stage } = this.opts;
     if (!stage) return;
     const i = this.stack.findIndex((l) => this.places.get(l.id)?.room?.stage);
+    const standsIn = this.stack[Math.max(0, Math.floor(this.at))]!.id;
+    if (i < 0 && this.heardIn?.id === standsIn && this.at >= 0) {
+      // its room is being built again (the phone was turned, its graphics were taken away): the music goes on unheard, to be joined where it is
+      stage.follow({ x: this.stageX * 2 - 1, up: 0, near: UNHEARD, open: this.open }, this.heardIn.key);
+      return;
+    }
+    this.heardIn = undefined;
     if (i < 0 || this.at < 0) {
       stage.follow(null);
       return;
@@ -742,9 +755,10 @@ export class Dive implements Backdrop {
     const at = this.places.get(this.stack[i]!.id)!.room!.stage!;
     const { key } = at;
     if (key && !(this.opts.playing?.() ?? true)) {
-      stage.follow(null);
+      stage.follow({ x: this.stageX * 2 - 1, up: 0, near: 0, open: this.open }, key); // it dies away
       return;
     }
+    if (this.stack[i]!.id === standsIn) this.heardIn = { id: standsIn, key };
     const d = this.at - i;
     const falling = this.falling;
     // a dive hears it a whole room ahead and behind; a player at rest only in its own room, where it can be seen

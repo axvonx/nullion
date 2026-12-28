@@ -1794,8 +1794,8 @@ export class SoundEngine {
   private staged = this.stage;
   wantStage(track?: Track) {
     const s = this.stageOf(track);
-    // one world has one tune: the last world's is let go, as each takes 23 MB
-    for (const [key, old] of track ? this.tunes : []) {
+    // one world has one music: the last world's tune is let go, as each takes 23 MB
+    for (const [key, old] of this.tunes) {
       if (old === s) continue;
       old.stop();
       this.stageWanted.delete(old);

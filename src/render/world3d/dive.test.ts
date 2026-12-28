@@ -4,7 +4,7 @@ import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vite
 import type { StackMode } from '../../core/layers';
 import { layerIndexAt, layersFor, rulesFor } from '../../core/modes';
 import type { TierId } from '../../core/tiers';
-import type { StageAt } from '../../audio/stage-music';
+import { stageMix, TUNE, type StageAt } from '../../audio/stage-music';
 import type { Passage } from '../scene';
 import { CROSSINGS, crossingInto } from './crossings';
 import { buildingShare, Dive, pictureFor, poseOf } from './dive';
@@ -855,7 +855,7 @@ describe("a critter with the day's tune", () => {
       for (let i = 0; i < 30 * secs; i++) s = step(from, o);
       return s;
     };
-    return { d, step, rest, cues, now };
+    return { d, step, rest, cues, now, heard };
   }
 
   it('begins a moment before a dive arrives, under its own key', () => {
@@ -887,9 +887,25 @@ describe("a critter with the day's tune", () => {
   it('is silent before the first prompt and after the last', () => {
     const w = world();
     w.now.playing = false;
-    expect(w.rest(1).at).toBeNull();
+    expect(w.rest(1).at!.near).toBe(0);
     w.now.playing = true;
     expect(w.rest(1).at!.near).toBe(1);
+  });
+
+  it('goes on unheard while its room is built again, and is gone with the world', () => {
+    const w = world();
+    w.rest(1);
+    const p = (w.d as unknown as { place(i: number): { live: unknown } }).place(home);
+    const { live } = p;
+    p.live = undefined; // the phone was turned
+    const s = w.rest(20);
+    expect(s.key).toBe(KEY);
+    expect(s.at!.near).toBeGreaterThan(0.001); // StageMusic goes on
+    expect(stageMix(s.at!, false, TUNE).gain).toBeLessThan(1e-5);
+    p.live = live;
+    expect(w.rest(1).at!.near).toBe(1);
+    w.d.dispose();
+    expect(w.heard.at(-1)!.at).toBeNull();
   });
 
   it('is not heard by a player who rests in another room', () => {

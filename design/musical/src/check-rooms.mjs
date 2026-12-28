@@ -1,5 +1,5 @@
 // slot.sh node check-rooms.mjs <workshop> <src/audio/music/tracks.json> <application|userspace> <out folder>: over 730 days, who plays the tune in this room
-// (days.json, for check-days.mjs), that they always have a place, that nothing else about any day changes; and pictures of it playing.
+// (days-<layer>.json), that they always have a place, that nothing else about any day changes; and pictures of it playing.
 import fs from 'node:fs'; const [F, tracks, layer, out] = process.argv.slice(2), { open } = await import(`${F}/tools/props/cdp.mjs`), B = await open(`${F}/layer-${layer}.html`, true), bad = [];
 const made = JSON.parse(fs.readFileSync(tracks)), who = { application: ['squeezebox-internet', 'squeeze'], userspace: ['barrel-organ-me-minix-user', 'organ'] }[layer], N = 730;
 try {

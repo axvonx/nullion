@@ -319,7 +319,7 @@ export class Room {
     win.SP_TURN = () => this.hooks.turn?.();
     const { stage } = this.hooks;
     if (stage) {
-      win.SP_SONG = () => stage.now();
+      win.SP_SONG = () => this.song();
       win.SP_MUSIC = this.hooks.music;
     }
     await quiet();
@@ -426,6 +426,19 @@ export class Room {
   private begunTurn = -1;
 
   /** What its critters and props do is heard and seen while the player stands in it (`live`). */
+  /**
+   * Where in the music the picture is: where the sound is, or for a critter's tune without one, where the page's clock is. While the
+   * room is drawn at one held moment the music's is held too.
+   */
+  private song(): number | undefined {
+    if (this.standing) return this.stoodSong;
+    const win = this.win!;
+    const star = win.SP_PLAYER?.musician(); // (the room's code may ask while it is still being built)
+    return (this.stoodSong = this.hooks.stage?.now() ?? (star ? (win.performance.now() / 1000) % this.hooks.music!.secs[star]! : undefined));
+  }
+  private standing = false;
+  private stoodSong: number | undefined;
+
   sounds(live: boolean, reduced: boolean) {
     const { win } = this;
     if (win) win.SP_CALM = reduced;
@@ -445,7 +458,7 @@ export class Room {
     // who plays the day's tune has no other sound, and a mark comes out of it as each phrase begins
     const star = win.SP_PLAYER.musician();
     const turns = star ? this.hooks.music!.turns[star]! : [];
-    const song = star ? this.hooks.stage?.now() : undefined;
+    const song = star ? this.song() : undefined;
     const phrase = song !== undefined && inPhrase(turns, song);
     const turn = phrase ? turns.findIndex((t) => song < t.b) : -1;
     if (live && phrase && turn !== this.begunTurn && on(star!)) win.P3FX.sound(this.id, star!, 'critter', reduced);
@@ -604,6 +617,7 @@ export class Room {
     const pose = poseKey(n);
     const old = this.picTop !== top || this.picPose !== pose || this.picWay !== !!this.way;
     const still = hold && this.through;
+    this.standing = still;
     if (same && ((hold && !moving && !old && !still) || now - this.drawnAt < 1000 / this.rate(moving) - 1)) return;
     this.drawnAt = now;
     this.mark();
