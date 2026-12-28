@@ -15,10 +15,11 @@ queue current").
 
 ## The cutaway, your way back up the stack (prototype, 2026-12-27)
 
-You picked the cutaway. The page now plays its entrance over the real screen: `.lavish/way-back/index.html`, notes in `design/way-back/README.md`. Yours to decide:
+You picked the cutaway, entered by a little house that hangs from the top panel. Both houses are now drawn: `.lavish/way-back/index.html`, notes in `design/way-back/README.md`. Yours to decide:
 
-- **What hangs from the top panel:** a little house (Claude's pick), a pull cord or a tab.
-- **Whether the panel's answers are shortcuts** to the rooms they landed in, whether a room shows that you missed someone, how far down the house goes, and whether Endless's quick jump uses it too.
+- **The green light** to plan the build for the game.
+- **Four details, set to Claude's picks on the page:** the panel's answers as shortcuts, no mark for missed critters, the house ending at your deepest layer, and Endless's quick jump using the same house.
+- **The words on the plank** ("Your whole stack" is a placeholder).
 
 ## Endless's last screen (online since 0.41.0-alpha)
 
