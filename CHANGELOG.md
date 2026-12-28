@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Answers: a guess under 7 letters is no longer corrected into a Race condition or deeper; the game says "Check your spelling" instead, so random short typing can't land on a rare answer. (minor)
+
 ## 0.43.0-alpha — 2026-12-27
 
 - Answers: a pasted emoji and a chat shortcode typed with its colons (:joy:) now count for "Name an emoji"; until now every pasted emoji was rejected. (minor)

@@ -162,6 +162,20 @@ export function guardedEditDistance(a: string, b: string, g: Uint8Array | undefi
   return Math.min(d[0]![a.length * w + b.length]!, d[1]![a.length * w + b.length]!);
 }
 
+/**
+ * A guess shorter than this is never corrected into a Race condition or deeper (owner, 2026-12-27): random short
+ * strings landed on rare answers, as in krillion ("sonos" scored a sailing dinghy). An exact name or alias still counts
+ * at any length. Measured on 24,065 simulated typos: it turns away 1 in 50 of those corrected rightly.
+ */
+export const SHORT_GUESS = 7;
+const RARE: ReadonlySet<TierId> = new Set(['race', 'heisenbug', 'bitflip']);
+
+/** A typo corrected into `entry`, or turned away with a word about spelling when SHORT_GUESS forbids it. */
+function correctedTo(entry: CategoryEntry, normalized: string, sure?: boolean): CheckResult {
+  if (normalized.length < SHORT_GUESS && RARE.has(entry.tier)) return { kind: 'rejected', normalized, spelling: true };
+  return { kind: 'accepted', entry, corrected: true, ...(sure === undefined ? {} : { sure }) };
+}
+
 /** A one-typo correction of a name this long is accepted without asking, even when the player asked to confirm. */
 export const SURE_CORRECTION_LEN = 7;
 
@@ -334,7 +348,8 @@ export interface CategoryEntry {
 export type CheckResult =
   /** `corrected`: a typo was fixed. `sure`: one typo on a long name, needing no confirmation. */
   | { kind: 'accepted'; entry: CategoryEntry; corrected: boolean; sure?: boolean }
-  | { kind: 'rejected'; normalized: string };
+  /** `spelling`: one slip away from a rare answer, too short a guess to correct (SHORT_GUESS): say "check your spelling". */
+  | { kind: 'rejected'; normalized: string; spelling?: true };
 
 /** Fast lookup over one category's entries. Duplicate keys within a category are a data bug. */
 export class CategoryIndex {
@@ -551,7 +566,7 @@ export class CategoryIndex {
       // "4040" is not a typo of the 4004.
       const swaps = new Set<CategoryEntry>();
       for (const [k, e] of this.candidates()) if (isAdjacentSwap(n, k) && !namesAnotherModel(n, k)) swaps.add(e);
-      return swaps.size === 1 ? { kind: 'accepted', entry: [...swaps][0]!, corrected: true } : { kind: 'rejected', normalized: n };
+      return swaps.size === 1 ? correctedTo([...swaps][0]!, n) : { kind: 'rejected', normalized: n };
     }
 
     const budget = typoBudget(n.length);
@@ -571,7 +586,7 @@ export class CategoryIndex {
       }
     }
     // An ambiguous typo is rejected rather than guessed: better a retry than a wrong answer.
-    if (best && !tie) return { kind: 'accepted', entry: best.entry, corrected: true, sure: best.d === 1 && n.length >= SURE_CORRECTION_LEN };
+    if (best && !tie) return correctedTo(best.entry, n, best.d === 1 && n.length >= SURE_CORRECTION_LEN);
     return { kind: 'rejected', normalized: n };
   }
 }
