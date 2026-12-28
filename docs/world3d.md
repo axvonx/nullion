@@ -42,6 +42,8 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
   sign out the top. Alongside the camera drop, the cursor itself sinks downward on screen (`CURSOR_SINK_FRAC` in
   `src/render/cursor-geom.ts`, driven by `Dive.sink()`) and eases back up across crossings into the next room. Whole
   depths always rest inside one room.
+- **From a still to its living room:** the stills are only ever the approved, level view, so changing between the two with the camera sunk is a jump. A room that stands late starts at the
+  still's view and goes down from there (`Place.taken`, `TAKE_OVER`), and a living picture of another size is stretched until the next one is there, since a worker takes a few frames (`Place.paint`).
 - **The usual fall** (`blend`): both rooms slide up, their colours drift together, the new one comes through along a wide
   uneven front, its lit things last.
 - **A dive plays the one-off into every room it passes** (owner, 2026-12-26: "I want dives that go through multiple layers to show the

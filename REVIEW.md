@@ -13,6 +13,13 @@ queue current").
 - **Stress-testing category rules:** what to build so these are caught before players meet them: `docs/research/boundary-stress-test.md`.
 - **Short typos and rare answers:** measured, not built. Refusing to correct guesses under 7 letters into a Race condition or deeper would turn away about 1 in 50 typos that are corrected rightly today.
 
+## Ways back up the stack (ideas, 2026-12-27)
+
+Six playable sketches for returning to layers after a day or a run: `.lavish/way-back/index.html`, notes in `design/way-back/README.md`. Yours to decide:
+
+- **Which ideas to take further.** Claude's pick is the cutaway, with the lift second.
+- **Whether missed critters show** as dark shapes, how far down you may go, and whether Endless's quick jump uses the same screen.
+
 ## Endless's last screen (online since 0.41.0-alpha)
 
 The tilted disc with "Goodbye, world!", as you picked it. Yours to decide:
