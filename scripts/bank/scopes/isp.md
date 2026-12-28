@@ -19,9 +19,9 @@ A company that sells or sold internet access to consumers or businesses, in any 
 - Defunct and historic ISPs, including dial-up.
 - Mobile carriers that sell data (T-Mobile, Vodafone, Jio, Sprint), because they sell internet access.
 - Any country, with no size threshold: small regional ISPs count if they sell access.
+- Backbone and business carriers that sell internet access: Cogent, GTT, Level 3. (owner, 2026-12-27)
 
 ## Out
-- Pure backbone and transit carriers with no retail customers: Cogent, GTT, and Level 3 as a standalone name. Lumen counts only through its CenturyLink consumer and business service.
 - Web hosts, cloud providers and CDNs: AWS, Cloudflare, Hetzner, GoDaddy.
 - Access technologies and standards: DSL, cable, fiber, 5G, dial-up, Wi-Fi.
 - Equipment and software makers: Cisco, Netgear, Qualcomm.

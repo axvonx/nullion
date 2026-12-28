@@ -1,0 +1,18 @@
+{
+ "id": "bluetooth-profile",
+ "prompt": "Name a Bluetooth profile",
+ "subtitle": "Official SIG profiles, not protocols like GATT or SDP",
+ "rows": [
+  {
+   "guess": "GATT",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "GATT is a protocol/layer, and the scope excludes it. Two readers typed it, and the 'GATT profiles' reading (GATT-based LE profiles) is sensible, so they may feel cheated.",
+   "cost": 2,
+   "sibling": "network-protocol",
+   "shared": 17
+  }
+ ]
+}

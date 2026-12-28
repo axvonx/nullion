@@ -4799,3 +4799,42 @@ class SyscallTables(unittest.TestCase):
         text = ("# <number> <abi> <name> <entry point>\n0\tcommon\tosf_syscall\talpha_syscall_zero\n17\tn64\treserved17\t\tsys_ni\n"
                 "137\tcommon\tafs_syscall\n6  o32  close  sys_close\n")
         self.assertEqual(self.ST.names(text), ["osf_syscall", "afs_syscall", "close"])
+
+
+class EmojiUsage(unittest.TestCase):
+    """2026-12-27: emoji were scored on namesakes ("mobile phone": 221,841 Stack Exchange questions), and the judge was
+    shown a glyph and a shortcode in place of the names players type."""
+
+    def test_usage_is_the_only_evidence(self):
+        import score as S
+        groups = {"💃": 5, "🍵": 9, "🛴": 12, "🇧🇶": 17, "👩‍⚕": 11}
+        level = lambda *n: S.evidence_level({"clicks": 0, "group": S.usage_group(groups, list(n))})  # noqa: E731
+        self.assertEqual([level("dancer", "💃"), level("tea", "🍵"), level("🛴"), level("🧑\u200d⚕")], ["lift", "some", "none", "none"])
+        self.assertEqual(level("white heart", "🤍"), "some")  # newer than the count: unknown is not rare
+        self.assertEqual(level("flag: Sark", "🇨🇶"), "none")  # the list's last row only samples such flags
+
+    def test_the_judge_sees_names_not_glyphs(self):
+        sys.path.insert(0, str(ROOT / "scripts" / "sources"))
+        import familiarity as F
+        self.assertEqual(F.label({"name": "woman dancing", "aliases": ["💃", ":dancer:", "dancer", "1st"]}),
+                         "'woman dancing' (also called dancer, 1st)")
+
+    def test_a_changed_page_stops_the_run(self):
+        EU = load("emoji_usage", "scripts/bank/emoji-usage.py")
+        self.assertEqual(EU.parse("<tr><td>0</td><td>😂 ❤️</td></tr><tr><td>17+</td><td>🇧🇶…</td></tr>"), {"😂": 0, "❤": 0, "🇧🇶": 17})
+        with self.assertRaises(SystemExit):
+            EU.parse("<tr><td>one</td></tr>")
+
+
+class Reroute(unittest.TestCase):
+    """2026-12-27: "Difference Engine" was out for "Name a calculator" while its close sibling took it."""
+
+    def test_only_a_close_sibling_counts(self):
+        RR = load("reroute", "scripts/bank/reroute.py")
+        machines = [{f"m{i}"} for i in range(12)]
+        answers = {"calculator": machines, "analog": [*machines[:6], {"differenceengine"}],
+                   "far": [{"m0"}, {"differenceengine"}, *({f"x{i}"} for i in range(20))]}
+        keys = {c: set().union(*a) for c, a in answers.items()}
+        self.assertEqual(RR.sibling("calculator", "differenceengine", answers, keys), ("analog", 6))
+        self.assertIsNone(RR.sibling("calculator", "x3", answers, keys))  # shares one answer: another subject
+        self.assertIsNone(RR.sibling("calculator", "nothing", answers, keys))

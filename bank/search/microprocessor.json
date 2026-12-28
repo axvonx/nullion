@@ -51,7 +51,6 @@
  "Athlon (K7)": "AMD Athlon K7 processor",
  "Nova Lake": "Intel Nova Lake processor",
  "AMD Strix Halo": "AMD Strix Halo processor codename",
- "Transputer": "INMOS Transputer processor",
  "Xtensa": "Tensilica Xtensa processor core",
  "MicroBlaze": "Xilinx MicroBlaze soft processor",
  "Alder Lake": "Intel Alder Lake processor",
@@ -130,6 +129,7 @@
  "Ampere Altra": "Ampere Altra Arm server processor",
  "AmpereOne": "AmpereOne Arm server processor",
  "AMD Strix Point": "AMD Strix Point processor codename",
+ "ARM3": "ARM3 processor Acorn",
  "Fairchild F8": "Fairchild F8 microprocessor",
  "PACE": "National PACE microprocessor",
  "ROMP": "IBM ROMP RISC microprocessor",
@@ -790,7 +790,6 @@
  "ARM Cortex-A57": "ARM Cortex-A57 processor core",
  "ARM Cortex-A73": "ARM Cortex-A73 processor core",
  "ARM Cortex-A77": "ARM Cortex-A77 processor core",
- "ARM3": "ARM3 processor Acorn",
  "Alpha 21066": "DEC Alpha 21066 processor",
  "Alpha 21068": "DEC Alpha 21068 processor",
  "Alpha EV45": "DEC Alpha EV45 21064A processor",
@@ -871,5 +870,7 @@
  "Zilog Z8003": "Zilog Z8003 microprocessor",
  "Zilog Z8004": "Zilog Z8004 microprocessor",
  "MOS Technology 6503": "MOS Technology 6503 microprocessor",
+ "Transputer": "INMOS Transputer processor",
+ "Snapdragon 8 Gen 3": "Qualcomm Snapdragon 8 Gen 3 mobile processor",
  "LR35902": "Sharp LR35902 Game Boy CPU"
 }

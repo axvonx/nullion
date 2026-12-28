@@ -37,6 +37,7 @@ id: cms · domain: languages-tools · status: approved
 - Microsoft SharePoint (auto)
 - Carrd (auto)
 - GitBook (auto)
+- Gatsby | GatsbyJS (auto)
 
 ## Memory leak
 - Liferay | Liferay Portal (auto)
@@ -138,7 +139,7 @@ id: cms · domain: languages-tools · status: approved
 - Saleor (auto)
 - Sylius (auto)
 - NodeBB (auto)
-- Hippo CMS | brXM (auto)
+- Hippo CMS | brXM | Hippo (auto)
 - Jahia (auto)
 - Crafter CMS | Crafter (auto)
 - SDL Tridion | Tridion (auto)

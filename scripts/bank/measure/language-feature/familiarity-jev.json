@@ -2726,5 +2726,29 @@
  "Error set type": {
   "score": 1.18,
   "confidence": 0.43
+ },
+ "foreach loop": {
+  "score": 4.93,
+  "confidence": 0.66
+ },
+ "weak references": {
+  "score": 2.3,
+  "confidence": 0.63
+ },
+ "unowned references": {
+  "score": 1.72,
+  "confidence": 0.59
+ },
+ "region types": {
+  "score": 0.73,
+  "confidence": 0.7
+ },
+ "ownership types": {
+  "score": 2.39,
+  "confidence": 0.6
+ },
+ "dynamic scope": {
+  "score": 1.92,
+  "confidence": 0.68
  }
 }

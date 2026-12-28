@@ -18,9 +18,10 @@ A specific IPv4 or IPv6 address, or a reserved range written as a block, that pe
 - IPv4 and IPv6 literals, including 2001:4860:4860::8888 and well-known prefixes such as fe80::/10. Judges match after normalising case, zero compression and leading zeros (::1 = 0:0:0:0:0:0:0:1).
 - IANA special-purpose blocks in CIDR form (127.0.0.0/8, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 169.254.0.0/16). A bare block address such as 10.0.0.0 or 192.168.0.0 is accepted as the same entry as its block.
 - Reserved single addresses with a defined meaning: 0.0.0.0, 255.255.255.255, 224.0.0.1, ff02::1.
+- localhost, as a name for 127.0.0.1. (owner, 2026-12-27)
 
 ## Out
-- Hostnames and aliases (localhost, google.com, "broadcast", "default gateway"). These are names, not addresses. localhost is accepted only if the owner decides to alias it to 127.0.0.1; until then it is rejected.
+- Hostnames and aliases (google.com, "broadcast", "default gateway"). These are names, not addresses.
 - Resolver or vendor names without an address ("Google DNS", "Cloudflare"). The address counts, the name does not.
 - IP as intellectual property, IP versions and protocol names (IP, IPv4, IPv6, multicast, CIDR).
 - Arbitrary addresses of specific websites or servers that are not published resolvers or IANA entries (a CDN edge, an example host's A record).

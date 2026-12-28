@@ -18,10 +18,11 @@ A command-line program or built-in command of the Windows or MS-DOS command prom
 - MS-DOS, Windows 9x, NT, and current Windows commands; removed or deprecated ones such as wmic and edlin count.
 - Command-line programs shipped with Windows or MS-DOS, including those from resource kits or optional features when documented as Windows commands (for example Microsoft's Windows commands reference).
 - A command by its command name (robocopy, not "Robust File Copy").
+- regedit: typed at the prompt, with its own switches, like mstsc and cleanmgr. (owner, 2026-12-28)
 
 ## Out
 - PowerShell cmdlets and functions (Get-ChildItem, Test-NetConnection), even though they run in a console.
-- GUI programs launched by name (notepad, mspaint, regedit's window, calc).
+- GUI programs launched by name (notepad, mspaint, calc).
 - Third-party tools (7z, curl builds installed separately, PuTTY, Sysinternals utilities).
 - Unix or WSL commands (ls, grep, bash) and Git Bash tools.
 - Windows APIs, environment variables, switches and flags (%PATH%, /s, /y), and batch syntax elements that are not commands.

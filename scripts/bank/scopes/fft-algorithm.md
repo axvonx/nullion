@@ -32,5 +32,5 @@ A named fast Fourier transform algorithm or variant that computes the discrete F
 - off-by-one: Cooley-Tukey, radix-2, Bluestein, Rader, split-radix
 - npe: Good-Thomas, Winograd, Stockham, Pease, Schönhage-Strassen
 - leak: FFTW, six-step FFT, vector-radix FFT, Nussbaumer's transform, Bruun's FFT
-- race: prime-factor FFT, Goertzel algorithm, real-FFT packing, pruned FFT, Yavne's algorithm
-- heisenbug: Cooley-Tukey decimation-in-frequency, four-step FFT, Chirp z-transform, Good-Thomas index map, Winograd Fourier transform algorithm
+- race: prime-factor FFT, Goertzel algorithm, real-FFT packing trick, pruned FFT, Yavne's algorithm
+- heisenbug: decimation-in-frequency FFT, four-step FFT, Chirp z-transform, Good-Thomas index map, Winograd Fourier transform algorithm

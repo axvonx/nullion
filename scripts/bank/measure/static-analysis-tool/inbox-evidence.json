@@ -1295,6 +1295,13 @@
    "when": "2026-12-22"
   }
  ],
+ "Ghidra": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "GitGalaxy": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -1502,6 +1509,13 @@
    "text": "HuntBugs",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "IDA Pro": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "ITS4": [
@@ -5391,6 +5405,13 @@
    "text": "quick-lint-js",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "radare2": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "rails_best_practices": [

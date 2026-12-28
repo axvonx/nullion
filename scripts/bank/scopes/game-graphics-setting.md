@@ -19,9 +19,10 @@ A graphics option that a PC game offers in its video, display or graphics settin
 - Aliases map to one entry: vsync, V-Sync and vertical sync; DLSS versions count as DLSS.
 - Texture filtering counts as anisotropic filtering.
 - Upscaling counts, as do render scale and resolution scale: they set how the image is rendered, not the display resolution.
+- Resolution, as the setting (not a value such as 4K). (owner, 2026-12-27)
 
 ## Out
-- Resolution, screen resolution and values such as 1080p or 4K: the current Accepts line excludes display resolutions. Players will type this often; admitting it is the owner's call.
+- Resolution values such as 1080p or 4K: name the setting, "resolution".
 - Presets and values (low, medium, high, ultra, on, off, 4x): they are not settings. "Graphics preset" as a control is not a value and counts.
 - Options found only in a GPU control panel or driver app, not in a game's menu.
 - Config-file keys, console variables and launch options (r_shadows, -novid).

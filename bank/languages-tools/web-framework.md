@@ -298,6 +298,7 @@ id: web-framework · domain: languages-tools · status: approved
 - Servant (auto)
 - Vapor (auto)
 - Crypton (auto)
+- Weblocks (auto)
 
 ## Bit Flip
 - Seaside

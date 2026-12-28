@@ -1,6 +1,6 @@
 # Scope: Name a programming language
 id: programming-language · by: claude (draft: the owner may veto any line)
-subtitle: Markup, query and hardware description languages, machine code and binaries don't count
+subtitle: Markup and query languages, machine code and binaries don't count
 
 A notation, with a defined syntax and meaning, in which people write programs that a compiler, interpreter or runtime executes, whether or not it is practical, popular or still in use. Each named language counts once under its own name, and its dialects, versions and implementations (Python 2, Common Lisp, GNU C) answer as that language.
 
@@ -25,6 +25,7 @@ A notation, with a defined syntax and meaning, in which people write programs th
 - Named languages from a family or lineage (ALGOL 60, Common Lisp, Standard ML) when people name the family by its usual name.
 - Esoteric and joke languages whose documentation or paper defines their syntax and semantics.
 - Shell command languages (Bash, Zsh, fish, PowerShell): the shell's language counts, even when Wikipedia titles the article after the program.
+- Hardware description languages: Verilog, VHDL, SystemVerilog. (owner, 2026-12-27)
 
 ## Out
 - Compilers, interpreters, runtimes, assemblers, linkers, parser generators and build systems (gcc, CPython, yacc, make).

@@ -4,7 +4,7 @@ id: well-known-ip-address · domain: os-systems · status: approved
 
 ## Off-by-one
 - 1.1.1.1 | 1.1.1.1 cloudflare dns (auto)
-- 127.0.0.1 | 127.000.000.001 (auto)
+- 127.0.0.1 | 127.000.000.001 | localhost (auto)
 - 8.8.8.8 | 8.8.8.8 google dns (auto)
 - 192.168.1.1 | 192.168.001.001 (auto)
 - 192.168.0.0/16 | 192.168.0.0 | 192.168.x.x (auto)

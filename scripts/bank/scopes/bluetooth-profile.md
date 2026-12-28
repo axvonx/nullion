@@ -18,9 +18,10 @@ A named Bluetooth SIG profile: a specification that defines how two devices use 
 - Every profile in the Bluetooth SIG specifications, including withdrawn and legacy ones (ICP, VDP, CTP).
 - Profiles named by acronym or by full name when that is how people say it ("Hands-Free Profile", "Advanced Audio Distribution Profile").
 - Low Energy profiles as profiles (BAP, CAP, HOGP, HAP), not as the services they use.
+- GATT, as the abbreviation of the Generic Attribute Profile. (owner, 2026-12-28)
 
 ## Out
-- Protocols and layers: L2CAP, RFCOMM, SDP, AVDTP, AVCTP, GATT, ATT, BNEP, SMP, HCI.
+- Protocols and layers: L2CAP, RFCOMM, SDP, AVDTP, AVCTP, ATT, BNEP, SMP, HCI.
 - Services and characteristics: Battery Service, Heart Rate Service, Device Information Service.
 - Codecs: SBC, AAC, aptX, LC3.
 - Stacks, daemons and tools: BlueZ, bluetoothd, Bluetooth Mesh models.
@@ -32,4 +33,4 @@ A named Bluetooth SIG profile: a specification that defines how two devices use 
 - npe: HSP, AVRCP, OPP, FTP, PBAP
 - leak: MAP, HOGP, DUN, BIP, HDP
 - race: GAP, BAP, VCP, CCP, CAP
-- heisenbug: ICP, CTP, HCRP, VDP, PAP
+- heisenbug: ICP, CTP, HCRP, VDP

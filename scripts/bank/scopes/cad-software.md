@@ -38,7 +38,7 @@ A computer-aided design program, library or kernel: software used to create, edi
 
 ## Examples
 - off-by-one: AutoCAD, SolidWorks, FreeCAD, KiCad, SketchUp
-- npe: Fusion 360, Inventor, CATIA, Revit, OpenSCAD, Blender's CAD add-ons
+- npe: Fusion 360, Inventor, CATIA, Revit, OpenSCAD
 - leak: Rhino, Onshape, Solid Edge, Altium Designer, ArchiCAD, LibreCAD
 - race: Parasolid, OpenCASCADE, SolveSpace, Mastercam, MicroStation, gEDA
 - heisenbug: Sketchpad, PADL-2, DAC-1, CADAM, Medusa

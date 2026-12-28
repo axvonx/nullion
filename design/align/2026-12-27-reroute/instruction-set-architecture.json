@@ -1,0 +1,18 @@
+{
+ "id": "instruction-set-architecture",
+ "prompt": "Name an instruction set architecture",
+ "subtitle": null,
+ "rows": [
+  {
+   "guess": "Apple Silicon",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "The gamer reading sensibly takes this as a processor brand or family, and the prompt allows product or brand answers. Apple Silicon is a family of SoCs that implement AArch64, so the scope excludes it as a chip, even though AArch64 is in the bank.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "shared": 67
+  }
+ ]
+}

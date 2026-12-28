@@ -33,4 +33,4 @@ A named texture compression format used to store image data for GPU or graphics-
 - npe: BC7, ETC2, EAC, ATC, ATITC
 - leak: BC4, BC5, BC6H, QTC, UASTC
 - race: Basis Universal, Crunch, GNF, RGBE, 3DC
-- heisenbug: Morton-ordered block schemes, ETC1S, fixed-rate neural texture codecs, S3TC variants, rate-distortion optimized formats
+- heisenbug: Morton-ordered block schemes, ETC1S, Neural Texture Compression, S3TC

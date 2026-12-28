@@ -217,7 +217,7 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - Successive shortest path algorithm | SSP (auto)
 
 ## Bit Flip
-- Gomory-Hu tree
+- Gomory-Hu tree | Gomory-Hu tree construction
   note: Encodes all pairwise minimum s-t cuts of an undirected graph in a single weighted tree.
 
 ## Inbox

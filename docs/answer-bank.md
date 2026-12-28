@@ -49,6 +49,7 @@ A guess is tried in this order. Ambiguity is always rejected, never guessed. The
    whole lead drops, fewer words win ("3.1" is Windows 3.1, not NT 3.1), and two entries in one round is a reject. A
    short form counts at any length with a digit, else at two letters or more, never a common two-letter word. Lead
    short forms are never typo bases.
+   The other way round, a guess may add the lead words to an exact name (`CONFIG_BPF`, `java.lang.Error`).
 5. **Known-name refusal:** a guess that is itself a known name is rejected, never corrected (StreamOS is not SteamOS).
    Known names are every bank name and alias (drafts, Inboxes, `design/inbox-rejected`) and the Wikipedia computing
    titles (`design/coverage/universe.tsv`). `npm run bank:near` writes the ones each category would otherwise correct
@@ -61,6 +62,10 @@ A guess is tried in this order. Ambiguity is always rejected, never guessed. The
    2+ characters on one end (`namesAnotherModel`). In a name of two or more words, edits are charged to the word they
    fall in (`keyGuards`, `guardedEditDistance`): the short words (4 characters or fewer) take one edit between them,
    and a short word in capitals takes only an adjacent swap.
+
+9. **Short guesses never reach rare answers by a typo (owner, 2026-12-27):** steps 7 and 8 turn away a guess under 7
+   letters whose answer is a Race condition or deeper (`SHORT_GUESS`), and the game says "Check your spelling". Exact
+   names, aliases and word order are untouched.
 
 **Canonical names (owner, 2026-11-28):** the entry's name as written (case-insensitive, no leading spaces) submits at
 once. Any other accepted guess is shown corrected and waits for Enter, whatever the Typo correction setting

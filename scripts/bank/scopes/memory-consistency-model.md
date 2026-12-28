@@ -16,11 +16,12 @@ A named rule for the order in which writes to shared memory become visible to ot
 - Any named model of shared-memory ordering from a CPU, language, kernel, GPU API or a paper, current or historical.
 - A model named by its project or standard name when that is how people say it ("the C++ memory model", "LKMM").
 - Classical models that exist only in the literature, if a paper or textbook names them.
+- Distributed models with a name: eventual consistency, strong consistency, read your writes, beside causal consistency. (owner, 2026-12-27)
 
 ## Out
 - Coherence protocols (MSI, MESI, MOESI, MESIF). They govern writes to one location, not the order across locations.
 - Fences, barriers and atomic operations (mfence, dmb, lwsync, memory_order_acquire, std::atomic, volatile).
-- Replicated-database and service consistency levels (eventual consistency, read-your-writes, quorum reads, CAP).
+- Database settings and theorems about replication (quorum reads, CAP).
 - Transaction isolation levels (snapshot isolation, serializability, read committed).
 - Synchronization primitives built on the model (mutexes, spinlocks, RCU, seqlocks).
 - Verification tools and litmus-test suites (herd7, CDSChecker, ThreadSanitizer).

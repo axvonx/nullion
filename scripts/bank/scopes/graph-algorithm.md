@@ -32,4 +32,4 @@ A named algorithm whose input is a graph (directed or undirected, weighted or no
 - npe: Bellman-Ford, Floyd-Warshall, Ford-Fulkerson, Hopcroft-Karp, Kahn's algorithm
 - leak: Tarjan's strongly connected components algorithm, Edmonds-Karp, Dinic's algorithm, Johnson's algorithm, Louvain method
 - race: Gomory-Hu tree construction, Stoer-Wagner minimum cut, Hopcroft-Tarjan planarity testing, Chu-Liu/Edmonds' algorithm, Borůvka's algorithm
-- heisenbug: Push-relabel (Goldberg-Tarjan), Edmonds' blossom algorithm, Hierholzer's algorithm, PageRank power iteration, Hungarian algorithm
+- heisenbug: Push-relabel, Edmonds' blossom algorithm, Hierholzer's algorithm, PageRank, Hungarian algorithm

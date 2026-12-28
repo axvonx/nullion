@@ -6,6 +6,7 @@
  "install": "npm install command",
  "uninstall": "npm uninstall command",
  "update": "npm update command",
+ "npx": "npx npm package runner command",
  "audit": "npm audit command",
  "ci": "npm ci clean install command",
  "link": "npm link command",
@@ -36,8 +37,6 @@
  "set": "npm set command",
  "bugs": "npm bugs command",
  "shrinkwrap": "npm shrinkwrap command lockfile",
- "star": "npm star command package",
- "unstar": "npm unstar command package",
  "approve-scripts": "npm approve-scripts command",
  "deny-scripts": "npm deny-scripts command",
  "find-dupes": "npm find-dupes command",
@@ -73,5 +72,7 @@
  "hook": "npm hook command registry webhooks",
  "birthday": "npm birthday easter egg command",
  "bundle": "npm bundle command deprecated pack",
+ "star": "npm star command package",
+ "unstar": "npm unstar command package",
  "unpublish": "npm unpublish command"
 }

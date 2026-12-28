@@ -33,4 +33,4 @@ A named style or model of programming, the way experts say it in a language's do
 - npe: reactive, dataflow, actor model, array programming, concatenative
 - leak: aspect-oriented, constraint, term rewriting, multi-stage, logic
 - race: CSP, transactional, synchronous, Linda tuple spaces, process calculus
-- heisenbug: reversible, quantum, Petri-net-based, homoiconic, stream-processing
+- heisenbug: reversible, quantum, Petri nets, homoiconic, stream-processing

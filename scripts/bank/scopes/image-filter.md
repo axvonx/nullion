@@ -29,7 +29,7 @@ A named image-processing operation, algorithm or effect that transforms pixels: 
 - Specific library implementation names that are only a port of a named filter (Pillow's `ImageFilter.EMBOSS` is the emboss kernel, not a separate answer).
 
 ## Examples
-- off-by-one: Gaussian blur, Sobel, bilinear, grayscale, sepia
+- off-by-one: Gaussian blur, Sobel, bilinear, sepia
 - npe: Canny, Floyd-Steinberg, Lanczos, unsharp mask, median filter
 - leak: Kuwahara, Bayer ordered dithering, bilateral filter, Perona-Malik diffusion, Butterworth filter
 - race: Atkinson dithering, Mitchell-Netravali, xBR, CLAHE, Laplacian of Gaussian

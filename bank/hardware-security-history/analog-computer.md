@@ -160,6 +160,7 @@ id: analog-computer · domain: hardware-security-history · status: approved
 - Triumphator (auto)
 - Vickers Predictor (auto)
 - Webb Adder (auto)
+- op amp computer | operational amplifier computer | electronic analog computer (auto)
 
 ## Bit Flip
 - FERMIAC | Monte Carlo trolley

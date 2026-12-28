@@ -1075,6 +1075,7 @@ id: windows-system-file · domain: os-systems · status: approved
 - Windows Ding.wav (auto)
 - img0.jpg (auto)
 - Windows Shutdown.wav (auto)
+- setupapi.dev.log (auto)
 
 ## Bit Flip
 - pentnt.exe | pentnt

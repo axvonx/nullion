@@ -1,6 +1,7 @@
 # Name a Linux kernel config option
 id: linux-kernel-config-option · domain: os-systems · status: approved
 > Any CONFIG_ symbol that is defined in a Kconfig file in the Linux kernel source tree.
+lead: config
 
 ## Off-by-one
 - swap | swap space | swap partition | CONFIG_SWAP (auto)

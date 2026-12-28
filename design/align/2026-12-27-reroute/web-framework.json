@@ -1,0 +1,18 @@
+{
+ "id": "web-framework",
+ "prompt": "Name a web framework",
+ "subtitle": "Frameworks for building web apps, not CSS kits or CMSs",
+ "rows": [
+  {
+   "guess": "Bootstrap",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "It is widely called a front-end or CSS framework, so a sensible reading includes it. The Accepts line (web applications or HTTP services) and the harvest sources (TechEmpower, TodoMVC) leave out CSS kits, so the player feels cheated.",
+   "cost": 0,
+   "sibling": "frontend-ui-library",
+   "shared": 44
+  }
+ ]
+}

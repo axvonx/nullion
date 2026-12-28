@@ -10,6 +10,14 @@ status: draft
 
 Not accepted
 
+## console.check-spelling
+where: the first words of the feedback line under the entry box, in place of “Not accepted”
+when: a guess under 7 letters is one typo away from a Race condition or deeper, so it is not corrected
+max: 30
+status: draft
+
+Check your spelling
+
 ## console.missing-link
 where: a link after “Not accepted” that opens a prefilled report
 when: the guess was not accepted

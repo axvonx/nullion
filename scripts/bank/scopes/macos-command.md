@@ -23,12 +23,12 @@ A command-line program, typed by name in a shell, that is Apple-specific and shi
 - The base command with any subcommand or flags: "defaults write" counts as defaults, "diskutil list" as diskutil.
 - osascript, as the command that runs AppleScript.
 - open: the macOS command for opening files and apps. Linux's usual counterpart is xdg-open.
+- dtrace: it ships with macOS and is not standard on Linux, which is what the prompt asks, though Sun wrote it. (owner, 2026-12-28)
 
 ## Out
 - ls, cd, grep, cat, chmod: standard commands or shell built-ins that Linux also has.
 - ps, sudo, killall: standard on Linux too, whatever the differences in options or behaviour.
 - sysctl: a BSD command that Linux also has.
-- dtrace: originated at Sun for Solaris and is shared with other systems, so it is not Apple-specific.
 - top, ping, ssh, curl, rsync, vim, nano, zsh, bash, git, make, clang: cross-platform, even when shipped by Apple.
 - brew, port, mas, wget and other third-party tools or package managers: they do not ship with macOS.
 - Tools that come only inside full Xcode with no macOS command name of their own: simctl, devicectl, actool. "xcrun simctl" counts as xcrun.

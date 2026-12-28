@@ -17,9 +17,10 @@ A named feature, subsystem or driver family that you switch on or off in the Lin
 - Any Kconfig option the kernel's own menus, help text or docs name as a feature, subsystem or driver family, current or long-removed.
 - A filesystem, protocol stack or security framework named by its project name when that is how people say it (ext4, Btrfs, SELinux, WireGuard).
 - A feature named by a well-known shorthand (KASLR, KSM, KCOV, KFENCE) or by its spelled-out form ("kernel address space layout randomization").
+- An option with its `CONFIG_` prefix (CONFIG_BPF) is that option. (owner, 2026-12-27)
 
 ## Out
-- `CONFIG_` symbols counted as their own answers, and Kconfig file names, make targets and tool names (`defconfig`, `menuconfig`, `Kconfig`, `oldconfig`).
+- Kconfig file names, make targets and tool names (`defconfig`, `menuconfig`, `Kconfig`, `oldconfig`).
 - Runtime settings and knobs: sysctls (`vm.swappiness`), boot parameters (`mitigations=off`), `/proc` and `/sys` paths.
 - Individual device drivers and boards (e1000e, a particular laptop's touchpad driver), except a whole driver family named as a family.
 - Kconfig menu headings that group options ("General setup", "Networking support", "Processor type and features").

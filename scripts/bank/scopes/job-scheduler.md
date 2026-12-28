@@ -22,6 +22,7 @@ A named system that starts jobs at set times, or places queued jobs onto machine
 - AWS Batch and EventBridge Scheduler count: one is a batch workload manager and the other runs jobs at set times.
 - Workflow orchestrators count only when they schedule runs (Prefect, Dagster, Airflow, Luigi, Oozie).
 - Mainframe JCL counts as the job control language of batch systems.
+- crontab, as a name for cron. (owner, 2026-12-27)
 
 ## Out
 - CPU and process schedulers: CFS, round-robin, the O(1) scheduler, and kube-scheduler's pod placement taken alone.
@@ -29,7 +30,7 @@ A named system that starts jobs at set times, or places queued jobs onto machine
 - Plain job queues without a scheduler: Sidekiq, Resque, bare RQ, SQS. Only a named scheduling component such as Celery beat counts.
 - Message brokers and streaming systems: RabbitMQ, Kafka, Redis.
 - Container runtimes and service-only orchestrators: Docker, containerd, Docker Swarm, which don't schedule timed or batch jobs.
-- Single commands, API calls and config keys: crontab, sbatch, `at`'s atq, cron expressions, `sleep`.
+- Single commands, API calls and config keys: sbatch, `at`'s atq, cron expressions, `sleep`.
 - One-off scripts or per-instance jobs: a nightly backup cron entry, a particular DAG.
 - Build systems and Makefiles.
 

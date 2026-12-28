@@ -20,9 +20,9 @@ A public class or interface in the Java SE standard library, as listed under "Al
 - Any public type in java.* or javax.* in the SE API docs, including java.lang, java.io, java.nio, java.util, java.awt and javax.swing.
 - Public nested types by their usual name, such as Map.Entry and Thread.State.
 - Fully qualified names, such as java.util.ArrayList, which count as ArrayList.
+- Exceptions and errors (NullPointerException, IOException, OutOfMemoryError): public classes like any other, also in java-exception. (owner, 2026-12-27)
 
 ## Out
-- Exceptions and errors (Throwable subclasses such as NullPointerException, IOException, OutOfMemoryError). They are deferred to the pending java-exception category, and this rejection is deliberate.
 - Third-party libraries (Spring, Guava, Apache Commons, JUnit).
 - jdk.internal.* classes and sun.* classes such as sun.misc.Unsafe.
 - Methods, fields and constants (ArrayList.add, Integer.MAX_VALUE): name the type, not its members.
@@ -36,4 +36,4 @@ A public class or interface in the Java SE standard library, as listed under "Al
 - npe: ArrayList, HashMap, Optional, Scanner, System
 - leak: StringBuilder, Thread, File, Random, Arrays
 - race: ConcurrentHashMap, AtomicInteger, ExecutorService, CompletableFuture, ReentrantLock
-- heisenbug: Cleaner, VarHandle, StampedeLock, Phaser, ForkJoinPool
+- heisenbug: Cleaner, VarHandle, StampedLock, Phaser, ForkJoinPool

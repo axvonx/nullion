@@ -39,6 +39,20 @@
    "when": "2026-12-25"
   }
  ],
+ "AccessControlException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "AccessDeniedException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "ActionListener": [
   {
    "source": "github:openjdk/jdk src/java.desktop/share/classes/java/awt/event",
@@ -91,6 +105,27 @@
    "under": "named by claude-opus-5-5-r1; also called java.lang.foreign.Arena",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "ArithmeticException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "ArrayIndexOutOfBoundsException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "AssertionError": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "AtomicLong": [
@@ -184,6 +219,13 @@
    "under": "openjdk/jdk/src/java.base/share/classes/java/security (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BufferOverflowException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "BufferedImage": [
@@ -336,6 +378,20 @@
    "when": "2026-12-06"
   }
  ],
+ "ClassCastException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "ClassNotFoundException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "Cleaner": [
   {
    "source": "model memory",
@@ -358,6 +414,13 @@
    "when": "2026-12-24"
   }
  ],
+ "ConcurrentModificationException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "Condition": [
   {
    "source": "github:openjdk/jdk src/java.base/share/classes/java/util/concurrent/locks",
@@ -370,6 +433,13 @@
    "under": "named by claude-opus-5-5-r1; also called java.util.concurrent.locks.Condition",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "ConnectException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "Connection": [
@@ -394,6 +464,13 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DateTimeParseException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "DefaultMutableTreeNode": [
@@ -478,6 +555,13 @@
    "when": "2026-12-24"
   }
  ],
+ "EOFException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "ElementType": [
   {
    "source": "model memory",
@@ -492,6 +576,34 @@
    "under": "named by claude-opus-5-5-r1; also called javax.swing.border.EmptyBorder",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "EmptyStackException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "Error": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "Exception": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "FileNotFoundException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "Flow.Subscriber": [
@@ -616,12 +728,47 @@
    "when": "2026-12-24"
   }
  ],
+ "IOException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "IllegalAccessException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "IllegalArgumentException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "IllegalStateException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "ImageIO": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IndexOutOfBoundsException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "InitialContext": [
@@ -638,6 +785,13 @@
    "when": "2026-12-24"
   }
  ],
+ "InputMismatchException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "IntBuffer": [
   {
    "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/package-summary.html",
@@ -650,6 +804,13 @@
    "under": "named by claude-opus-5-6-r1; also called java.nio.IntBuffer",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "InterruptedException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "JTextComponent": [
@@ -899,6 +1060,13 @@
    "when": "2026-12-24"
   }
  ],
+ "MalformedURLException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "Map.Entry": [
   {
    "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
@@ -1047,6 +1215,76 @@
    "when": "2026-12-24"
   }
  ],
+ "NoClassDefFoundError": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "NoRouteToHostException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "NoSuchElementException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "NoSuchFieldException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "NoSuchFileException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "NoSuchMethodError": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "NoSuchMethodException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "NullPointerException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "NumberFormatException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "OutOfMemoryError": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "PEM": [
   {
    "source": "batch-00.txt line 631",
@@ -1086,6 +1324,13 @@
    "under": "named by claude-opus-5-6-r1; also called java.security.spec.PKCS8EncodedKeySpec",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "ParseException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "Pattern": [
@@ -1234,6 +1479,13 @@
    "when": "2026-12-24"
   }
  ],
+ "RemoteException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "ResourceBundle.Control": [
   {
    "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
@@ -1292,12 +1544,40 @@
    "when": "2026-12-06"
   }
  ],
+ "RuntimeException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "SQLException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "SSLContext": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SSLException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "SSLHandshakeException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "SSLSocket": [
@@ -1322,12 +1602,33 @@
    "when": "2026-12-24"
   }
  ],
+ "SecurityException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "ServiceLoader.Provider": [
   {
    "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
    "text": "ServiceLoader.Provider",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
+  }
+ ],
+ "SocketException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "SocketTimeoutException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "SoftReference": [
@@ -1408,6 +1709,13 @@
    "when": "2026-12-25"
   }
  ],
+ "StackOverflowError": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "StampedLock": [
   {
    "source": "model memory",
@@ -1436,6 +1744,13 @@
    "under": "named by claude-opus-5-5-r1; also called java.util.stream.Stream.Builder",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "StringIndexOutOfBoundsException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "StringTemplate": [
@@ -1526,6 +1841,20 @@
    "when": "2026-12-24"
   }
  ],
+ "Throwable": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "TimeoutException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
  "TitledBorder": [
   {
    "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
@@ -1538,6 +1867,34 @@
    "under": "named by claude-opus-5-6-r1; also called javax.swing.border.TitledBorder",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "URISyntaxException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "UnknownHostException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "UnsupportedClassVersionError": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
+  }
+ ],
+ "UnsupportedOperationException": [
+  {
+   "source": "owner",
+   "via": "design/scopes/scope-rules-2026-12-27.md, accepted as recommended",
+   "when": "2026-12-27"
   }
  ],
  "VarHandle": [

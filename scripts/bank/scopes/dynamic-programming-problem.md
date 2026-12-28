@@ -29,4 +29,4 @@ A named problem or algorithm whose standard solution is dynamic programming: it 
 - npe: Needleman–Wunsch, Viterbi algorithm, Held–Karp, Floyd–Warshall, egg dropping problem
 - leak: word break, longest palindromic subsequence, optimal binary search tree, Bellman–Ford, subset sum
 - race: matrix chain multiplication, Smith–Waterman, forward algorithm, partition problem, unbounded knapsack
-- heisenbug: optimal polygon triangulation, Wagner–Fischer, longest increasing subsequence, Baum–Welch (as a DP-based variant), bitmask DP
+- heisenbug: optimal polygon triangulation, Wagner–Fischer, longest increasing subsequence, Baum–Welch algorithm

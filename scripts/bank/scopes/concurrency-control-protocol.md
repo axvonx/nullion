@@ -34,4 +34,4 @@ A protocol that decides how concurrent transactions, or the threads and tree ope
 - npe: strict two-phase locking, serializable snapshot isolation, Thomas write rule, Silo, wound-wait
 - leak: Calvin, TL2, NOrec, predicate locking, lock coupling
 - race: multiversion timestamp ordering, conservative two-phase locking, Lehman–Yao B-link protocol, SwissTM
-- heisenbug: two-version two-phase locking, Silberschatz–Kedem tree locking, Bayer–Schkolnick B-tree locking, Reed's multiversion timestamping, strong strict two-phase locking
+- heisenbug: two-version two-phase locking, Silberschatz–Kedem tree locking, Bayer–Schkolnick B-tree locking, strong strict two-phase locking

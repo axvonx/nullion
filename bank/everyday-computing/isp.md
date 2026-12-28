@@ -54,6 +54,8 @@ id: isp · domain: everyday-computing · status: approved
 - Telefónica | Movistar | Movistar Argentina | Telefónica Germany | Telefônica Brasil (auto)
 - China Telecom | China Telecommunications Corporation (auto)
 - SoftBank | SoftBank Group (auto)
+- Cogent | Cogent Communications (auto)
+- Level 3 | Level 3 Communications (auto)
 
 ## Memory leak
 - TalkTalk | TalkTalk Group | TalkTalk Business (auto)
@@ -661,6 +663,7 @@ id: isp · domain: everyday-computing · status: approved
 - YTL Communications (auto)
 - YouSee (auto)
 - Zong (auto)
+- GTT | GTT Communications (auto)
 
 ## Bit Flip
 - BowieNet

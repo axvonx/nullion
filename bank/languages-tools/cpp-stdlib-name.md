@@ -389,6 +389,8 @@ id: cpp-stdlib-name · domain: languages-tools · status: approved
 - std::views::transform | views::transform (auto)
 - std::ws | ws (auto)
 - std::pmr::memory_resource | memory_resource (auto)
+- std::launder | launder (auto)
+- hardware_destructive_interference_size | std::hardware_destructive_interference_size (auto)
 
 ## Bit Flip
 - valarray

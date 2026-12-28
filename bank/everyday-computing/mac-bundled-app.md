@@ -1,6 +1,6 @@
 # Name a program that came with a Mac
 id: mac-bundled-app · domain: everyday-computing · status: approved
-> A program Apple shipped with the Mac OS or bundled on new Macs (Safari, TextEdit, MacPaint, HyperCard, Stickies, GarageBand), iLife apps included, current or historical, but not third-party apps or Apple apps sold only separately, like Final Cut Pro.
+> A program Apple shipped with the Mac OS or bundled on new Macs (Safari, TextEdit, MacPaint, HyperCard, Stickies, GarageBand), iLife apps and command-line programs (vim, ssh) included, current or historical, but not third-party apps or Apple apps sold only separately, like Final Cut Pro.
 
 ## Off-by-one
 - Safari | Apple Safari (auto)
@@ -19,6 +19,8 @@ id: mac-bundled-app · domain: everyday-computing · status: approved
 - iMovie | Apple iMovie (auto)
 - Pages | Apple Pages (auto)
 - FaceTime (auto)
+- vim | vi (auto)
+- ls (auto)
 
 ## Works on my machine
 - Sherlock
@@ -79,6 +81,8 @@ id: mac-bundled-app · domain: everyday-computing · status: approved
 - Migration Assistant (auto)
 - Drive Setup (auto)
 - Archive Utility (auto)
+- ssh | OpenSSH (auto)
+- zsh | Z shell (auto)
 
 ## Memory leak
 - Freeform (auto)
@@ -86,6 +90,7 @@ id: mac-bundled-app · domain: everyday-computing · status: approved
 - Note Pad (auto)
 - Control Panel (auto)
 - Voice Memos (auto)
+- launchd (auto)
 
 ## Race condition
 - iSync | Apple iSync (auto)
@@ -128,6 +133,7 @@ id: mac-bundled-app · domain: everyday-computing · status: approved
 - Folder Actions Setup (auto)
 - ODBC Administrator (auto)
 - Ticket Viewer (auto)
+- diskutil (auto)
 
 ## Bit Flip
 - Grapher

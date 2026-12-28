@@ -25,6 +25,7 @@ An executable program on a Unix-like system that a user runs from a shell or scr
 - Programs named by POSIX, GNU coreutils, util-linux, BSD userland or a comparable toolset, on Linux, macOS, the BSDs, Solaris/illumos or AIX.
 - A command by its program name, as people say it (grep, not grep(1)).
 - cc (align 2026-12-09: Standard POSIX-era compiler driver; bank already lists c99, clang, yacc, lex)
+- rsync: ships with macOS and most Linux and BSD systems, and was already one of this rule's examples. (owner, 2026-12-27)
 
 ## Out
 - Daemons and background services: sshd, crond, syslogd, httpd (see unix-daemon).

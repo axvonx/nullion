@@ -58,14 +58,14 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Shared memory | Memory shared (auto)
 - Structured concurrency (auto)
 - nondeterministic programming | Nondeterministic (auto)
-- quantum programming | Quantum program | Quantum computing (auto)
+- quantum programming | Quantum program | Quantum computing | quantum (auto)
 - literate programming | Literate Program (auto)
 
 ## Race condition
 - communicating sequential processes | CSP (auto)
 - inductive logic programming | ILP (auto)
 - generative programming (auto)
-- reversible programming | reversible computing | Reversible computation (auto)
+- reversible programming | reversible computing | Reversible computation | reversible (auto)
 - reflective programming | Reflective (auto)
 - concatenative | concatenative programming (auto)
 - term rewriting | TRS | String rewriting (auto)
@@ -83,6 +83,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - SKI combinator calculus | SKI calculus (auto)
 - Interaction nets (auto)
 - stack-oriented programming | Stack-based | stack-based programming | Stack language | Stack-oriented language | Stacked based programming (auto)
+- transactional programming | transactional (auto)
 
 ## Heisenbug
 - concurrent constraint logic programming | CCLP (auto)
@@ -111,7 +112,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - functional logic programming | FLP (auto)
 - concurrent logic programming (auto)
 - inductive programming | Inductive (auto)
-- multi-stage programming | staged programming | MSP | Multistaged programming (auto)
+- multi-stage programming | staged programming | MSP | Multistaged programming | multi-stage (auto)
 - symbolic programming (auto)
 - concurrent object-oriented programming (auto)
 - constraint logic programming | CLP (auto)
@@ -123,7 +124,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - feature-oriented programming | FOP | feature-oriented software development | FOSD (auto)
 - invariant-based programming (auto)
 - process calculus | Process algebra | process calculi (auto)
-- synchronous programming (auto)
+- synchronous programming | synchronous (auto)
 - pi-calculus | π-calculus (auto)
 - Linda coordination model (auto)
 - abductive logic programming | ALP (auto)
@@ -170,6 +171,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Signal programming (auto)
 - Context-oriented programming (auto)
 - Tuple spaces | Linda | Linda tuple spaces (auto)
+- homoiconic | homoiconicity (auto)
 
 ## Bit Flip
 - choreographic programming

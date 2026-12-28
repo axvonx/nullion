@@ -1,0 +1,18 @@
+{
+ "id": "collision-detection-algorithm",
+ "prompt": "Name a collision detection algorithm",
+ "subtitle": null,
+ "rows": [
+  {
+   "guess": "raycasting",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "Gamers reasonably use raycasting for hit detection in games, but ray queries are excluded by the scope.",
+   "cost": 0,
+   "sibling": "computational-geometry-algorithm",
+   "shared": 14
+  }
+ ]
+}

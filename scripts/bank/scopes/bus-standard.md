@@ -29,4 +29,4 @@ A named standard for a computer system bus, expansion bus or peripheral interfac
 - npe: ISA, SCSI, I²C, NuBus, Wishbone
 - leak: EISA, PS/2, Fibre Channel, VMEbus, AMBA AXI
 - race: HyperTransport, Infinity Fabric, CAN, MIPI DSI, Zorro
-- heisenbug: Q-Bus, Unibus, IEEE-488 (GPIB), ADB, 1-Wire
+- heisenbug: Q-Bus, Unibus, GPIB, ADB, 1-Wire

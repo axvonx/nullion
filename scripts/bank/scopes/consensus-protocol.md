@@ -19,13 +19,14 @@ A named algorithm or protocol by which a set of processes or nodes agree on a va
 - Named variants and families that have their own name: Multi-Paxos, Fast Paxos, EPaxos, Sync HotStuff.
 - Blockchain consensus protocols by their name: Ouroboros, Algorand, Casper FFG.
 - A protocol by its project name when that is how people say it and the project is the protocol: Tendermint, Zab, Hashgraph.
+- Proof of work and proof of stake, as the families most players name first. (owner, 2026-12-27)
 
 ## Out
 - Products and systems that implement a protocol: etcd, ZooKeeper, Consul, Chubby, CockroachDB, Bitcoin, Ethereum, Hyperledger Fabric.
 - Atomic commit: two-phase commit and three-phase commit (they agree on commit or abort, not on a shared value; judges will argue this one).
 - Broadcast and replication without agreement: reliable broadcast (Bracha), gossip and epidemic dissemination, chain replication, primary-backup.
 - Leader election on its own: the bully algorithm, ring election, Raft's leader-election step.
-- Mechanisms and properties rather than protocols: proof of work, proof of stake, Byzantine fault tolerance, quorums, the FLP impossibility result, the CAP theorem.
+- Properties rather than protocols: Byzantine fault tolerance, quorums, the FLP impossibility result, the CAP theorem.
 - Messages, RPCs and phases inside a protocol: prepare, accept, AppendEntries, PreAccept, a view change.
 - Clocks: Lamport clocks, vector clocks, hybrid logical clocks.
 

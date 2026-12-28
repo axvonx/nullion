@@ -333,6 +333,7 @@ id: mobile-game · domain: everyday-computing · status: approved
 - Limbo (auto)
 - Civilization VI | Civ VI | Civ 6 | Civilization 6 (auto)
 - Superbrothers: Sword & Sworcery EP | Sword and Sworcery EP | Sword and Sworcery (auto)
+- Edge | EDGE (game) (auto)
 
 ## Memory leak
 - Osu! (auto)

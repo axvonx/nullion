@@ -174,6 +174,7 @@ id: xr-headset · domain: everyday-computing · status: approved
 - VR-1 | Virtual Research VR-1 (auto)
 - Nolo Sonic (auto)
 - Joint Helmet Mounted Cueing System (auto)
+- Trimble XR10 (auto)
 
 ## Bit Flip
 - OQPNVG
@@ -181,7 +182,6 @@ id: xr-headset · domain: everyday-computing · status: approved
 
 ## Inbox
 - RealWear Navigator (suggested: heisenbug)
-- Trimble XR10 (suggested: heisenbug)
 - RealWear HMT-1 (suggested: heisenbug)
 - MRG2.2 (suggested: heisenbug)
 - Apple Smart Glasses | Apple Smart Glasses by Apple (suggested: race)

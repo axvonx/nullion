@@ -1,7 +1,7 @@
 # Scope: Name a program that came with a Mac
 id: mac-bundled-app · by: claude (draft: the owner may veto any line)
 
-A graphical application that Apple shipped with the Mac OS or preinstalled on new Macs, from the original 1984 System software to current macOS. This covers the Dock apps people see first, the Utilities folder, classic desk accessories, and the iLife and iWork suites when they came preinstalled. The test is "was it on the machine, or in the box, when the owner got it", not "is it made by Apple". Renamed and successor apps count under every name they carried.
+An application or command-line program that Apple shipped with the Mac OS or preinstalled on new Macs, from the original 1984 System software to current macOS. This covers the Dock apps people see first, the Utilities folder, classic desk accessories, and the iLife and iWork suites when they came preinstalled. The test is "was it on the machine, or in the box, when the owner got it", not "is it made by Apple". Renamed and successor apps count under every name they carried.
 
 ## Sub-kinds
 - Everyday macOS apps: the Dock and Applications-folder apps of current macOS, such as Safari, Mail, Notes, Preview, Photos, Music, Messages, FaceTime, Calendar, Maps, TextEdit, Stickies, Chess.
@@ -20,9 +20,9 @@ A graphical application that Apple shipped with the Mac OS or preinstalled on ne
 - Apple apps preinstalled on new Macs, including iLife and iWork in the years they shipped that way.
 - Renamed or successor apps, accepted under both current and former names (Music and iTunes, Messages and iChat, Photos and iPhoto).
 - Apple apps that were bundled with the Mac OS at some point but later removed or moved to separate download (Chess, Front Row, Dashboard).
+- Command-line programs and daemons that ship with macOS: vim, ssh, ls, zsh, launchd, diskutil. (owner, 2026-12-27)
 
 ## Out
-- Unix command-line tools and daemons: ls, zsh, launchd, diskutil. They shipped with macOS but are not applications.
 - The OS or firmware itself: macOS, Mac OS X, System 7, the Mac OS ROM.
 - Apps that needed a separate download or purchase: Xcode, App Store installs, Final Cut Pro.
 - Third-party apps and trialware: Microsoft Office trial, Adobe apps, bundled third-party demos.

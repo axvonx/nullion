@@ -1,0 +1,29 @@
+{
+ "id": "electronic-component",
+ "prompt": "Name a component on a circuit board (e.g. a resistor), not PC hardware",
+ "subtitle": null,
+ "rows": [
+  {
+   "guess": "GPU",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "It is commonly called a computer component, but the scope excludes complex chips and PC hardware.",
+   "cost": 0,
+   "sibling": "computer-component",
+   "shared": 62
+  },
+  {
+   "guess": "motherboard",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "The PC-parts reading includes it, but the scope excludes whole boards and PC hardware.",
+   "cost": 0,
+   "sibling": "computer-component",
+   "shared": 62
+  }
+ ]
+}

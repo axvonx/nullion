@@ -1,0 +1,18 @@
+{
+ "id": "windows-command",
+ "prompt": "Name a Windows command",
+ "subtitle": null,
+ "rows": [
+  {
+   "guess": "regedit",
+   "from": [
+    "vet"
+   ],
+   "class": "misaligned",
+   "clause": "It is commonly typed at cmd or the Run box and is a sensible 'Windows command', but the scope excludes GUI programs.",
+   "cost": 0,
+   "sibling": "windows-system-file",
+   "shared": 237
+  }
+ ]
+}

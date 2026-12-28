@@ -41,7 +41,7 @@ A head-worn display device that provides virtual, augmented or mixed reality, so
 - npe: PlayStation VR, Valve Index, Apple Vision Pro, Magic Leap 1, Google Glass, Oculus Go
 - leak: Samsung Gear VR, HP Reverb, Pico, Snap Spectacles, Varjo, Xreal
 - race: Virtual Boy, Sword of Damocles, Daydream View, Lynx, Vive Focus, Samsung Odyssey
-- heisenbug: VPL EyePhone, Forte VFX1, Daqri Smart Helmet, Lenovo Mirage, Trimble XR, Sensorama
+- heisenbug: VPL EyePhone, Forte VFX1, Daqri Smart Helmet, Lenovo Mirage, Trimble XR10, Sensorama
 
 ## Rulings
 - 2026-12-09 · Oculus is a brand, not one answer: out until the redirect exists · by: align · owner may veto

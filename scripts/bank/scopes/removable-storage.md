@@ -26,4 +26,4 @@ A recording medium a person can take out of a drive: an optical disc, a magnetic
 - npe: Jaz, DVD-RAM, Blu-ray, LaserDisc, SuperDisk
 - leak: MO disc, HD DVD, UMD, Video CD, SyQuest EZ135
 - race: Bernoulli Box, Clik!, Photo CD, floptical, 8-inch floppy
-- heisenbug: Super Audio CD, 5.25-inch floppy, Iomega Clik!, Sony MD Data, CD-RW
+- heisenbug: Super Audio CD, 5.25-inch floppy, Iomega Clik!, CD-RW

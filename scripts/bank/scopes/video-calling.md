@@ -1,7 +1,7 @@
 # Scope: Name an app or service used to make voice or video calls over the internet
 id: video-calling · by: claude (draft: the owner may veto any line)
 
-A named app or service, current or discontinued, on any platform, whose main purpose is live voice or video calls, meetings or voice chat over the internet. The test is what the product is mainly for, so a text messenger does not count just because it can place calls.
+A named app or service, current or discontinued, on any platform, that people use for live voice or video calls, meetings or voice chat over the internet. A messaging app that places calls counts.
 
 ## Sub-kinds
 - video meetings: Zoom, Microsoft Teams, Google Meet, Webex, GoTo Meeting, BlueJeans, Jitsi Meet, BigBlueButton, Whereby
@@ -17,10 +17,9 @@ A named app or service, current or discontinued, on any platform, whose main pur
 - VoIP softphone clients, open-source ones included (Linphone, Jitsi, Ekiga).
 - Discontinued products (Skype, Google Duo, Ventrilo).
 - Aliases: bare short names (Teams, Meet, Hangouts) and old product names (Lync, Skype for Business) match the listed apps.
+- Messaging apps that place voice or video calls: WhatsApp, Signal, Messenger, Viber, Telegram, Slack, WeChat, LINE, KakaoTalk. (owner, 2026-12-27)
 
 ## Out
-- WhatsApp, Messenger, Telegram, Signal, Viber, WeChat: text messengers with a call feature. Admitting them would widen the category and is the owner's call.
-- Other chat apps with calls added (Slack, LINE, KakaoTalk, iMessage, Snapchat): the same reason.
 - Protocols and standards (VoIP, SIP, WebRTC, H.323): not apps or services.
 - Servers and PBX infrastructure (Asterisk, FreeSWITCH): they route calls and are not the app or service a person calls with.
 - Hardware (Polycom units, landlines, desk phones): not an app or service.

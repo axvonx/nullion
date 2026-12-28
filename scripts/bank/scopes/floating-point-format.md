@@ -20,7 +20,7 @@ A named binary or decimal floating-point representation (a published bit layout,
 - Formats named by their nickname when that is how people say it (half, single, double, quad, posit).
 
 ## Out
-- Data types and language keywords that merely map to a format: float, double, Float32, f64, `long double` as a C type.
+- Data types and language keywords that merely map to a format: Float32, f64, `long double` as a C type.
 - Library functions, constructors, and config flags (numpy.float32, `-mfp16-format`, torch.bfloat16 as a dtype object).
 - Individual values, bit patterns, and constants: 0x3F800000, NaN, Infinity, subnormals, machine epsilon, ULP.
 - Rounding modes, exception flags, and operations (round-to-nearest-even, fused multiply-add, denormal flush).

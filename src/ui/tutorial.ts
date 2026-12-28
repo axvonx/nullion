@@ -449,7 +449,7 @@ export class Tutorial {
     if (res.kind === 'rejected') {
       input.value = '';
       fb.className = 'feedback fault';
-      fb.textContent = text('console.rejected');
+      fb.textContent = res.spelling ? text('console.check-spelling') : text('console.rejected');
       replay(this.host.consoleEl, 'reject');
       scene?.rejectNudge();
       sound.reject('application');

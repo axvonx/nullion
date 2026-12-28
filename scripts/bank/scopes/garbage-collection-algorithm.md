@@ -31,4 +31,4 @@ An automatic memory reclamation scheme: a named algorithm or collector design th
 - npe: generational, Immix, Train algorithm
 - leak: reference counting, deferred reference counting, CMS
 - race: ZGC, Shenandoah, Go's concurrent tri-color collector
-- heisenbug: Baker's treadmill, Morris sliding compaction, Beltway
+- heisenbug: Baker's treadmill, Morris's sliding compaction, Beltway

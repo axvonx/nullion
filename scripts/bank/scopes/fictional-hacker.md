@@ -35,4 +35,4 @@ A fictional human (or human-like) character whose hacking or programming defines
 - npe: Zero Cool, Acid Burn, David Lightman, Hiro Protagonist
 - leak: Gilfoyle, Felicity Smoak, Aiden Pearce, Maurice Moss
 - race: Lain Iwakura, Penelope Garcia, Richard Hendricks, Darlene Alderson
-- heisenbug: Case, Marcus Holloway, Ed (Cowboy Bebop), The Lone Gunmen's Frohike
+- heisenbug: Case, Marcus Holloway, Ed (Cowboy Bebop), The Lone Gunmen

@@ -16,6 +16,7 @@ A named digital storefront where users browse, buy or download apps or games, on
 - Platform-owned stores and independent or alternative stores (F-Droid, itch.io, Aptoide).
 - A store by its brand name or its common short name (Steam, Google Play, Play Store, eShop).
 - Digital storefronts run by a publisher for its own games (Origin, Battle.net) when they sell games.
+- Browser extension stores and plugin marketplaces: Chrome Web Store, VS Code Marketplace. (owner, 2026-12-27)
 
 ## Out
 - Language package managers and registries (npm, PyPI, crates.io, RubyGems).
@@ -25,7 +26,6 @@ A named digital storefront where users browse, buy or download apps or games, on
 - Stores for non-app content: music, video, books, or ebooks (iTunes Store, Kindle Store) unless they sell apps or games.
 - Physical retailers and online shops for hardware (GameStop, Best Buy).
 - Individual apps or games sold in a store (Minecraft, WhatsApp).
-- Browser extension stores and plugin marketplaces (Chrome Web Store, VS Code Marketplace, WordPress plugins).
 - Per-region or per-device store instances (Google Play India), name the store instead.
 
 ## Examples

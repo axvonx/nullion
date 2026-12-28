@@ -9,6 +9,11 @@ player-facing release notes, when they exist, live in `writing/`.
 ## Unreleased
 
 - World: when a day or an Endless run is over, a little house hangs from the round panel. Press it to step out into the whole house, every room you came through, and go back into any of them. (minor)
+
+## 0.45.0-alpha — 2026-12-28
+
+- Answers: a kernel option typed with CONFIG_ in front, or a Java class with its package (java.lang.String), counts as that answer. (minor)
+- Answers: a guess under 7 letters is no longer corrected into a Race condition or deeper; the game says "Check your spelling" instead, so random short typing can't land on a rare answer. (minor)
 - World: on a dive the camera takes about 0.7 s to go down each room it comes into, softly, instead of 0.2 to 0.35 s, which looked like a jump. A dive through four rooms takes about 1.5 s longer; where there are only still pictures nothing changes. (patch)
 - World: in Endless, critters that come in threes (Band gap, Microarchitecture, Microcode) are pointed at one by one: the empty space between them no longer counts, and the marks go round the one you point at. (patch)
 

@@ -27,6 +27,6 @@ A named color space or encoding that defines how color values map to perceived o
 ## Examples
 - off-by-one: sRGB, CMYK, HSV, XYZ, Lab
 - npe: Adobe RGB (1998), Display P3, Rec. 709, Rec. 2020, ProPhoto RGB
-- leak: CIE RGB, CIE 1931 xyY, Oklab, Oklch, IPT
-- race: CIECAM02, ACEScg, ACES2065-1, PQ (SMPTE ST 2084), HLG
-- heisenbug: Munsell, NTSC RGB, PAL YUV, CIE LUV, gamma 2.2
+- leak: CIE RGB, CIE xyY, Oklab, Oklch, IPT
+- race: CIECAM02, ACEScg, ACES2065-1, SMPTE ST 2084, HLG
+- heisenbug: Munsell, CIE LUV
