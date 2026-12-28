@@ -130,7 +130,7 @@ Three islands (owner, 2026-12-27), so the right side of the screen has one thing
 - **Left, the keys** (`barLeft`): menu (`src/ui/menu.ts`), Field Manual, Help and Settings on one plate, divided by
   hairlines. A new global control joins this plate; it never gets a place of its own.
 - **Middle, the day's scores** (`slots`), and Endless's hearts. The reveal's rope hangs from here.
-- **Right, the stack** (`src/ui/layer-stack.ts`), level with the bar, with the frame count on a tab under it. Under
+- **Right, the stack** (`src/ui/layer-stack.ts`), level with the bar, with the frame count in small grey words under it. Under
   385 px it starts below the bar.
 - **Retired from Header:** `.meta` (green LED + `#puzzle` chip) and standalone `.sound-btn` (Mute chip). Puzzle number continues to live on the End Card (`nullion #n`) and Share text; Mute lives inside Settings (`Sound: MUTE | SFX | FULL`).
 - **Title Screen cleanup:** Because the Standalone Book is always visible top-left, `.title-foot` has no Field Manual button. Title Screen stays focused on: Tagline → `UNWIND THE STACK ▾` → `How to play` → quiet build tag. The End Card keeps a Field Manual block (the HUD's book and badge, the VT323 logged count, specimen photos; `.fm-end`, owner 2026-12-14: no bar) so players discover what they logged after finishing.

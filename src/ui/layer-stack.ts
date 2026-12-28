@@ -3,7 +3,6 @@ import { layerIndexAt, layersFor } from '../core/modes';
 import { LAYER_ART } from '../layers';
 import { GLYPH_H, GLYPH_W, SPACE_W, WATERMARK_GLYPHS, lineWidth } from '../render/v4/watermark';
 import { toCss } from './ui-scale';
-import { enforce } from '../core/enforce';
 
 /** Each room's little picture (cut out of its still by scripts/world3d/thumbs.py). True Endless's flat layers have none. */
 const THUMBS = Object.fromEntries(
@@ -642,15 +641,9 @@ export class LayerStack {
     this.list.append(ghost);
   }
 
-  /** The frame count: the bare number to look at, the whole of it ("18 stack frames") to hear. */
+  /** The frame count under the stack ("18 stack frames"). */
   setFrames(label: string) {
-    if (this.depthEl.textContent === label) return;
-    const m = /^(\d+)( .+)$/.exec(label);
-    enforce(m, `layer stack: "${label}" is not a frame count`);
-    const unit = document.createElement('span');
-    unit.className = 'ls-unit';
-    unit.textContent = m[2]!;
-    this.depthEl.replaceChildren(m[1]!, unit);
+    if (this.depthEl.textContent !== label) this.depthEl.textContent = label;
   }
 
   /** Where the RHS stack-frame counter sits on screen right now. */
@@ -672,12 +665,6 @@ export class LayerStack {
       out.set((b as HTMLElement).dataset.layer as LayerId, badge.width > 0 ? badge : b.getBoundingClientRect());
     }
     return out;
-  }
-
-  /** Where the stack's left side is on screen, undefined while it is hidden or off. */
-  leftEdge(): number | undefined {
-    const r = this.list.getBoundingClientRect();
-    return r.width > 0 ? r.left : undefined;
   }
 
   /** Toggle visibility (hidden on title screen or when look('layerStack') === 'off'). */

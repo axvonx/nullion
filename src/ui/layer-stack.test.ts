@@ -167,12 +167,11 @@ describe('LayerStack during a dive', () => {
     }
   });
 
-  it('shows a bare number for the frames, with the words for a screen reader', () => {
+  it('says how many stack frames deep the player is, words and all', () => {
     const stack = new LayerStack();
     stack.setFrames('18 stack frames');
     expect(stack.depthEl.textContent).toBe('18 stack frames');
-    expect(stack.depthEl.firstChild!.textContent).toBe('18');
-    expect(() => stack.setFrames('deep')).toThrow();
+    expect(stack.depthEl.children).toHaveLength(0); // nothing of it hidden
   });
 
   it('has a picture of every room of the daily and of Endless, and none for a layer without a room', () => {

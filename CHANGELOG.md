@@ -10,6 +10,10 @@ player-facing release notes, when they exist, live in `writing/`.
 
 - Loading screen: the room that draws itself lies exactly where the finished room then stands, on every screen. On phones and upright tablets it was stretched to the screen, and in wide windows the rooms that lean to their name (Userspace, Drivers, Firmware) sat to one side; turning or resizing the page while it loads keeps it in place too. (patch)
 
+## 0.48.3-alpha — 2026-12-28
+
+- Dive screen: the names on the rope lie on the result's own dither instead of black boxes, the rarer tiers are no longer listed below, and under Bit Flip the rope inverts with the screen. The count under the stack says "stack frames" again, small and grey, without its tab. On a phone a new layer no longer explains itself after Unwind further; tap its badge for that. (patch)
+
 ## 0.48.2-alpha — 2026-12-28
 
 - Card Catalog: a search result for something not found says only "Not found yet" and its layer; the hints are neither shown nor searched. (patch)
