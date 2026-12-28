@@ -1,0 +1,890 @@
+[
+ {
+  "id": "chameleon-jit",
+  "file": "writing/manual/jit/chameleon-jit.md",
+  "name": "Assumeleon",
+  "term": "speculation",
+  "also": "Guessing chameleon",
+  "blurb": "Takes the shape of a box before the next thing arrives, and is caught out when it is a ball.",
+  "note": "A JIT compiler builds fast code for the types it has seen so far, on the bet that the next one will match.",
+  "link": {
+   "label": "Maglev, V8",
+   "url": "https://v8.dev/blog/maglev"
+  },
+  "takes": null,
+  "bugs": "It was a box every time until now, which it would like noted."
+ },
+ {
+  "id": "light-lifter-jit",
+  "file": "writing/manual/jit/light-lifter-jit.md",
+  "name": "Shiftlifter",
+  "term": "strength reduction",
+  "also": "strength reducer",
+  "blurb": "Holds up a light weight that does the whole job of a heavier one.",
+  "note": "Strength reduction swaps a costly operation for a cheaper equal one, such as a shift in place of a multiplication.",
+  "link": {
+   "label": "Strength reduction, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Strength_reduction"
+  },
+  "takes": null,
+  "bugs": "Is asked at every party whether it lifts."
+ },
+ {
+  "id": "loop-unroller-jit",
+  "file": "writing/manual/jit/loop-unroller-jit.md",
+  "name": "Unrolly Poly",
+  "term": "loop unrolling",
+  "also": "unrolling drum",
+  "blurb": "A drum stops at every plate when curled up, and takes four in one go when laid flat.",
+  "note": "Loop unrolling repeats the body of a loop several times over, so the test for its end runs less often.",
+  "link": {
+   "label": "Loop unrolling, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Loop_unrolling"
+  },
+  "takes": null,
+  "bugs": "Takes up four times the room and calls it efficient."
+ },
+ {
+  "id": "own-rails-jit",
+  "file": "writing/manual/jit/own-rails-jit.md",
+  "name": "Just-in-Train",
+  "term": "just-in-time",
+  "also": "just-in-time train",
+  "blurb": "Lays each piece of rail a moment before its own wheels arrive.",
+  "note": "A just-in-time compiler turns a program into machine code while the program is already running.",
+  "link": {
+   "label": "JIT compilation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Just-in-time_compilation"
+  },
+  "takes": null,
+  "bugs": "Has no timetable for track not yet needed."
+ },
+ {
+  "id": "rut-roller-jit",
+  "file": "writing/manual/jit/rut-roller-jit.md",
+  "name": "Grooveball",
+  "term": "hot path",
+  "also": "Rut roller",
+  "blurb": "Rolls the same circle until the rut glows and hardens into a rail.",
+  "note": "Programs spend most of their time in a few hot loops, so a tracing JIT compiler finds those and works on them.",
+  "link": {
+   "label": "Tracing JIT, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tracing_just-in-time_compilation"
+  },
+  "takes": null,
+  "bugs": "Has been told there are other circles."
+ },
+ {
+  "id": "skate-bot-jit",
+  "file": "writing/manual/jit/skate-bot-jit.md",
+  "name": "Deoptimist",
+  "term": "deoptimisation",
+  "also": "Skating bot",
+  "blurb": "Skates at speed until a pebble gets in the way, walks past it, then straps the skates back on.",
+  "note": "When a guess behind fast code turns out wrong, the runtime deoptimises and carries on in slower, safer code.",
+  "link": {
+   "label": "Maglev, V8",
+   "url": "https://v8.dev/blog/maglev"
+  },
+  "takes": null,
+  "bugs": "Was assured the floor had no pebbles."
+ },
+ {
+  "id": "sweep-shears-linker",
+  "file": "writing/manual/jit/sweep-shears-linker.md",
+  "name": "Shearlock",
+  "term": "dead code",
+  "also": "Dead code shears",
+  "blurb": "Traces each wire to its end and snips the one that lights nothing.",
+  "note": "Dead-code elimination removes code that has no effect on what a program does.",
+  "link": {
+   "label": "Dead-code elimination, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dead-code_elimination"
+  },
+  "takes": null,
+  "bugs": "Has strong opinions about the bulb and keeps them to itself."
+ },
+ {
+  "id": "crit-linker-alt",
+  "file": "writing/manual/linker/crit-linker-alt.md",
+  "name": "Plugnacious",
+  "term": "dlsym",
+  "also": "Brass Plug",
+  "blurb": "An upright block with two yellow blades goes from socket to socket in tall hops, squashing as it lands.",
+  "note": "On Linux, a running program can ask a library for one of its functions by name and be told where it is.",
+  "link": {
+   "label": "dlsym(3), Linux manual",
+   "url": "https://man7.org/linux/man-pages/man3/dlsym.3.html"
+  },
+  "takes": null,
+  "bugs": "Has met sockets that wanted three."
+ },
+ {
+  "id": "one-man-band-linker",
+  "file": "writing/manual/linker/one-man-band-linker.md",
+  "name": "Bandalone",
+  "term": "static linking",
+  "also": "static one-man band",
+  "blurb": "Carries every instrument it needs on its own back and waits for no other player.",
+  "note": "A statically linked program has the library code it uses built into its own file.",
+  "link": {
+   "label": "Static library, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Static_library"
+  },
+  "takes": null,
+  "bugs": "Still plays the version of the tune it left home with."
+ },
+ {
+  "id": "too-short-linker",
+  "file": "writing/manual/linker/too-short-linker.md",
+  "name": "Version Shy",
+  "term": "symbol version",
+  "also": "Too-short glibc",
+  "blurb": "Stands against the height bar at 2.31 while the sign asks for 2.34, and does not get on.",
+  "note": "A program that needs a newer version of a library than the one installed is told that the version was not found.",
+  "link": {
+   "label": "Symbol versioning, MaskRay",
+   "url": "https://maskray.me/blog/2020-11-26-all-about-symbol-versioning"
+  },
+  "takes": null,
+  "bugs": "Stretching has not helped."
+ },
+ {
+  "id": "hot-ring-litho",
+  "file": "writing/manual/litho/hot-ring-litho.md",
+  "name": "Zone Ranger",
+  "term": "zone refining",
+  "also": "zone refiner",
+  "blurb": "Slides a glowing ring along the bar and sweeps the specks ahead of it to the far end.",
+  "note": "Zone refining moves a narrow molten band along a bar, and most impurities stay in the liquid and travel with it.",
+  "link": {
+   "label": "Zone melting, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zone_melting"
+  },
+  "takes": null,
+  "bugs": "All the dirt is still there, at the other end."
+ },
+ {
+  "id": "wafer-cutter-litho",
+  "file": "writing/manual/litho/wafer-cutter-litho.md",
+  "name": "Chipper",
+  "term": "dicing",
+  "also": "dicing saw",
+  "blurb": "A round blade rolls along the streets of a finished wafer and saws it into pieces.",
+  "note": "A finished wafer is cut into separate dies, by a dicing saw or a laser for example.",
+  "link": {
+   "label": "Wafer dicing, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wafer_dicing"
+  },
+  "takes": null,
+  "bugs": "Stays in its lane, having seen what happens otherwise."
+ },
+ {
+  "id": "either-not-both-rtl",
+  "file": "writing/manual/rtl/either-not-both-rtl.md",
+  "name": "XORcist",
+  "term": "XOR gate",
+  "also": "XOR lamp",
+  "blurb": "Lights up for one pressed switch and sulks at two.",
+  "note": "An exclusive-or gate gives a 1 when one, and only one, of its two inputs is 1.",
+  "link": {
+   "label": "XOR gate, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/XOR_gate"
+  },
+  "takes": null,
+  "bugs": "Has been offered both and declined."
+ },
+ {
+  "id": "two-ended-wire-rtl",
+  "file": "writing/manual/rtl/two-ended-wire-rtl.md",
+  "name": "Crosswire",
+  "term": "bus contention",
+  "also": "Two-driver wire",
+  "blurb": "Joins two stubborn blocks, one insisting on 1 and the other on 0, and grows hot between them.",
+  "note": "Bus contention is two devices trying to drive the same wire at once, which wastes power and can even burn out a transistor.",
+  "link": {
+   "label": "Bus contention, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bus_contention"
+  },
+  "takes": null,
+  "bugs": "Each end is waiting for an apology."
+ },
+ {
+  "id": "crit-cmos-pair",
+  "file": "writing/manual/cmos/crit-cmos-pair.md",
+  "name": "Holemate",
+  "term": "electron-hole pair",
+  "also": "Electron-Hole Pair",
+  "blurb": "A teal mite with a short flicking tail drifts past the quarry face.",
+  "note": "Light can knock an electron loose in silicon and leave a hole behind, and both are gone when they meet again.",
+  "link": {
+   "label": "Recombination, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carrier_generation_and_recombination"
+  },
+  "takes": null,
+  "bugs": "The reunion is always the last anyone hears of them."
+ },
+ {
+  "id": "b6-ept-chalk-ept",
+  "file": "writing/manual/ring-1/b6-ept-chalk-ept.md",
+  "name": "Paint Trail",
+  "term": "dirty pages",
+  "also": "dripping paint tin",
+  "blurb": "A leaking tin leaves a drip on every tile it has written on.",
+  "note": "To move a running virtual machine, the hypervisor tracks which pages were written since the last copy and sends those again.",
+  "link": {
+   "label": "Live migration, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Live_migration"
+  },
+  "takes": null,
+  "bugs": "Denies nothing."
+ },
+ {
+  "id": "b6-r1-disguise-ring-1",
+  "file": "writing/manual/ring-1/b6-r1-disguise-ring-1.md",
+  "name": "Shell Company",
+  "term": "CPUID",
+  "also": "plain chip",
+  "blurb": "Lowers a grey cover over a lit sign and passes for an older model.",
+  "note": "A hypervisor can answer when a guest asks what the processor can do, and may leave some features out.",
+  "link": {
+   "label": "CPUID, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/CPUID"
+  },
+  "takes": null,
+  "bugs": "Has nothing to declare, repeatedly."
+ },
+ {
+  "id": "b6-r1-knocker-ring-1",
+  "file": "writing/manual/ring-1/b6-r1-knocker-ring-1.md",
+  "name": "Second Guesser",
+  "term": "timing check",
+  "also": "suspicious stopwatch",
+  "blurb": "Times every answer and narrows its eyes when the red slice outgrows the green.",
+  "note": "Virtual hardware answers at a different pace from real hardware, so a program can suspect a hypervisor by timing it.",
+  "link": {
+   "label": "Compatibility Is Not Transparency, USENIX",
+   "url": "https://www.usenix.org/legacy/event/hotos07/tech/full_papers/garfinkel/garfinkel_html/"
+  },
+  "takes": null,
+  "bugs": "Trusts nobody who answers after a pause."
+ },
+ {
+  "id": "barreleye-ring-1",
+  "file": "writing/manual/ring-1/barreleye-ring-1.md",
+  "name": "Barreleye",
+  "term": "VM exit",
+  "also": null,
+  "blurb": "Looks up through its clear head from underneath and snaps up whatever a guest may not handle alone.",
+  "note": "A virtual machine stops and hands over to its hypervisor when it does something that must be imitated.",
+  "link": {
+   "label": "Using the KVM API, LWN",
+   "url": "https://lwn.net/Articles/658511/"
+  },
+  "takes": {
+   "text": "The barreleye, a deep-sea fish whose tube-shaped eyes look up through a clear head.",
+   "url": "https://en.wikipedia.org/wiki/Barreleye"
+  },
+  "bugs": "Has never been seen to look down."
+ },
+ {
+  "id": "foreshadow-ept",
+  "file": "writing/manual/ring-1/foreshadow-ept.md",
+  "name": "Foreshadow",
+  "term": "",
+  "also": "early-shadow cat",
+  "blurb": "A cat sits waiting while its shadow goes on ahead and takes the fish through a lid marked not here.",
+  "note": "This flaw of 2018, also called L1 Terminal Fault, let a program read data it had no right to from a processor’s cache.",
+  "link": {
+   "label": "Foreshadow, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Foreshadow"
+  },
+  "takes": null,
+  "bugs": "The lid was shut, which the shadow regards as a formality."
+ },
+ {
+  "id": "noisy-flat-ring-1",
+  "file": "writing/manual/ring-1/noisy-flat-ring-1.md",
+  "name": "Noisy Neighbour",
+  "term": "",
+  "also": "noisy flat",
+  "blurb": "One window blares louder and brighter, and the other tenants get by on what is left.",
+  "note": "When tenants share one system, a greedy one can slow down all the rest.",
+  "link": {
+   "label": "Noisy neighbour, Microsoft",
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/antipatterns/noisy-neighbor/noisy-neighbor"
+  },
+  "takes": null,
+  "bugs": "The complaints go to a landlord who is also virtualised."
+ },
+ {
+  "id": "tile-hopper-ept",
+  "file": "writing/manual/ring-1/tile-hopper-ept.md",
+  "name": "Hopscotched",
+  "term": "EPT violation",
+  "also": "Missing-tile hopper",
+  "blurb": "A rabbit halts at a gap in the floor, waits for a tile to be laid and tries again.",
+  "note": "When a guest touches memory that has not been mapped yet, KVM steps in, maps the page and lets it carry on.",
+  "link": {
+   "label": "KVM memory, Linux kernel",
+   "url": "https://docs.kernel.org/virt/kvm/x86/mmu.html"
+  },
+  "takes": null,
+  "bugs": "Blames the floor, correctly."
+ },
+ {
+  "id": "trapdoor-spider-ring-1",
+  "file": "writing/manual/ring-1/trapdoor-spider-ring-1.md",
+  "name": "Trapdoor Spider",
+  "term": "trap-and-emulate",
+  "also": "Trap spider",
+  "blurb": "Lies under a lid and deals with whatever steps where it should not.",
+  "note": "In trap-and-emulate, an operation that a guest may not perform is caught by the hypervisor, which imitates the result.",
+  "link": {
+   "label": "x86 virtualization, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/X86_virtualization"
+  },
+  "takes": {
+   "text": "Trapdoor spiders, which ambush their prey from under a hinged lid.",
+   "url": "https://en.wikipedia.org/wiki/Trapdoor_spider"
+  },
+  "bugs": "The visitor leaves convinced that nothing happened."
+ },
+ {
+  "id": "woodlouse-ring-1",
+  "file": "writing/manual/ring-1/woodlouse-ring-1.md",
+  "name": "Blue Pillbug",
+  "term": "Blue Pill",
+  "also": "Blue pill louse",
+  "blurb": "Creeps under a sleeping house and stands up with the whole thing on its back.",
+  "note": "Blue Pill, shown by Joanna Rutkowska in 2006, slipped a hypervisor underneath a system that was already running.",
+  "link": {
+   "label": "Blue Pill, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Blue_Pill_(software)"
+  },
+  "takes": {
+   "text": "The blue pill of The Matrix, which leaves whoever takes it inside the illusion.",
+   "url": "https://en.wikipedia.org/wiki/Red_pill_and_blue_pill"
+  },
+  "bugs": "The house did not notice it had moved."
+ },
+ {
+  "id": "b6-vmm-costume-vmm",
+  "file": "writing/manual/vmm/b6-vmm-costume-vmm.md",
+  "name": "Grandadapter",
+  "term": "NE2000",
+  "also": "Grandpa suit",
+  "blurb": "Shows the world a kindly old network card, with something much younger inside.",
+  "note": "The NE2000 network card was cloned so widely that virtual machines such as KVM can still pretend to have one.",
+  "link": {
+   "label": "NE1000 and NE2000, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/NE1000"
+  },
+  "takes": null,
+  "bugs": "The moustache is glued on."
+ },
+ {
+  "id": "b6-vmm-cuckoo-vmm",
+  "file": "writing/manual/vmm/b6-vmm-cuckoo-vmm.md",
+  "name": "Cuckoolate",
+  "term": "guest clock",
+  "also": "catch-up clock",
+  "blurb": "Wakes with a start and spins its hands forward to make up for the nap.",
+  "note": "A virtual machine can miss ticks of its clock while others are running, and has to make up for them afterwards.",
+  "link": {
+   "label": "KVM timekeeping, Linux kernel",
+   "url": "https://docs.kernel.org/virt/kvm/x86/timekeeping.html"
+  },
+  "takes": null,
+  "bugs": "Insists it was only resting its pendulum."
+ },
+ {
+  "id": "b6-vmm-jack-vmm",
+  "file": "writing/manual/vmm/b6-vmm-jack-vmm.md",
+  "name": "Houdisk",
+  "term": "VENOM",
+  "also": "way out",
+  "blurb": "A floppy on legs punches through its own lock.",
+  "note": "VENOM, a flaw found in 2015 in QEMU’s pretend floppy drive, could let a guest break out into its host.",
+  "link": {
+   "label": "VENOM, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/VENOM"
+  },
+  "takes": null,
+  "bugs": "The drive it imitates had been out of fashion for years."
+ },
+ {
+  "id": "baku-vmm",
+  "file": "writing/manual/vmm/baku-vmm.md",
+  "name": "Baku",
+  "term": "virtual machine",
+  "also": null,
+  "blurb": "A patterned beast drinks a sleeping computer’s bad dream about another computer and leaves the sleeper be.",
+  "note": "A virtual machine is kept isolated from the others that share the same physical computer.",
+  "link": {
+   "label": "Virtual machine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Virtual_machine"
+  },
+  "takes": {
+   "text": "The baku of Japanese folklore, which eats nightmares.",
+   "url": "https://en.wikipedia.org/wiki/Baku_(mythology)"
+  },
+  "bugs": "Has never been asked whether the dream wanted to be eaten."
+ },
+ {
+  "id": "hermit-guest",
+  "file": "writing/manual/vmm/hermit-guest.md",
+  "name": "Migracrab",
+  "term": "live migration",
+  "also": "Guest crab",
+  "blurb": "Backs out of one case and into another, taking its smile along.",
+  "note": "Live migration moves a running virtual machine from one physical computer to another without shutting it down.",
+  "link": {
+   "label": "Live migration, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Live_migration"
+  },
+  "takes": null,
+  "bugs": "Leaves a forwarding address and no furniture."
+ },
+ {
+  "id": "horse-vmm",
+  "file": "writing/manual/vmm/horse-vmm.md",
+  "name": "Horseplay",
+  "term": "virtio",
+  "also": "Stage horse",
+  "blurb": "Comes apart in the middle so that the front performer can hand a parcel to the back one.",
+  "note": "A virtio device is split in two: a front end inside the guest and a back end on the host.",
+  "link": {
+   "label": "Virtio networking, Red Hat",
+   "url": "https://www.redhat.com/en/blog/introduction-virtio-networking-and-vhost-net"
+  },
+  "takes": {
+   "text": "The pantomime horse, one costume with two actors in it.",
+   "url": "https://en.wikipedia.org/wiki/Pantomime_horse"
+  },
+  "bugs": "They take turns to be the back, and only one of them remembers it that way."
+ },
+ {
+  "id": "puffer-vmm",
+  "file": "writing/manual/vmm/puffer-vmm.md",
+  "name": "Puffet",
+  "term": "memory ballooning",
+  "also": "Bellows puffer",
+  "blurb": "Hangs on strings and swells on command, taking up room that someone else then gets back.",
+  "note": "In memory ballooning, a driver inside the guest claims memory it does not need so that the host can use it elsewhere.",
+  "link": {
+   "label": "Memory ballooning, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Memory_ballooning"
+  },
+  "takes": null,
+  "bugs": "Would like it known that this is not its natural size."
+ },
+ {
+  "id": "snapshot-stack-vmm",
+  "file": "writing/manual/vmm/snapshot-stack-vmm.md",
+  "name": "Snapback",
+  "term": "snapshot",
+  "also": "instant photo",
+  "blurb": "A camera takes a picture of the whole tower, so that a collapse can be undone.",
+  "note": "A snapshot saves a virtual machine as it was at one moment, so that it can be put back to that point later.",
+  "link": {
+   "label": "Virtual machine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Virtual_machine"
+  },
+  "takes": null,
+  "bugs": "Does not apologise for the emails that have already left."
+ },
+ {
+  "id": "every-lever-microcode",
+  "file": "writing/manual/microcode/every-lever-microcode.md",
+  "name": "Leverybody",
+  "term": "control word",
+  "also": "Single word, every lever",
+  "blurb": "Works a whole bench of switches in one movement, with an arm to spare for each.",
+  "note": "In horizontal microcode, one wide instruction holds the bits that control many parts of the processor at once.",
+  "link": {
+   "label": "Microcode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Microcode"
+  },
+  "takes": null,
+  "bugs": "Cannot scratch its own nose until the shift ends."
+ },
+ {
+  "id": "halt-catch-fire-microcode",
+  "file": "writing/manual/microcode/halt-catch-fire-microcode.md",
+  "name": "Halt and Catch Fire",
+  "term": "",
+  "also": null,
+  "blurb": "A black chip with staring eyes, holding the one order it cannot come back from without a reset.",
+  "note": "Two undocumented codes made the Motorola 6800 of 1974 lock up until it was reset, and programmers named the instruction.",
+  "link": {
+   "label": "Halt and Catch Fire, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Halt_and_Catch_Fire_(computing)"
+  },
+  "takes": null,
+  "bugs": "No fire has been observed, which is not the same as a promise."
+ },
+ {
+  "id": "mc-camshaft",
+  "file": "writing/manual/microcode/mc-camshaft.md",
+  "name": "Cam-Do",
+  "term": "sequencer",
+  "also": "Sequencer Camshaft",
+  "blurb": "A turning shaft lifts a row of rods in the same order at every revolution.",
+  "note": "Microcode turns one machine instruction into a sequence of small steps inside the processor.",
+  "link": {
+   "label": "Microcode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Microcode"
+  },
+  "takes": null,
+  "bugs": "Has one idea and is very good at it."
+ },
+ {
+  "id": "mc-cartridge",
+  "file": "writing/manual/microcode/mc-cartridge.md",
+  "name": "Fixtape",
+  "term": "microcode update",
+  "also": "Update Cartridge",
+  "blurb": "A cartridge in a stand, ready to feed the chip its corrected recipes.",
+  "note": "Linux can load a microcode update into the processor very early in every start, before the faults it cures can show.",
+  "link": {
+   "label": "Microcode loader, Linux kernel",
+   "url": "https://docs.kernel.org/arch/x86/microcode.html"
+  },
+  "takes": null,
+  "bugs": "The chip has forgotten every word of it by morning."
+ },
+ {
+  "id": "mc-fdiv",
+  "file": "writing/manual/microcode/mc-fdiv.md",
+  "name": "Abacussed",
+  "term": "FDIV bug",
+  "also": "Division Abacus",
+  "blurb": "A counting frame with a few beads gone still does long division with confidence.",
+  "note": "Missing values in a table made the Pentium of 1994 divide slightly wrong, and Intel set aside 475 million dollars over it.",
+  "link": {
+   "label": "Pentium FDIV bug, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pentium_FDIV_bug"
+  },
+  "takes": null,
+  "bugs": "Correct to several places, which was considered the problem."
+ },
+ {
+  "id": "mc-fuse",
+  "file": "writing/manual/microcode/mc-fuse.md",
+  "name": "Fuse Box",
+  "term": "macro-op fusion",
+  "also": "Fusion Clamp",
+  "blurb": "Squeezes two blocks that always travel together into one.",
+  "note": "Some processors join a comparison and the jump that follows it into a single operation, which runs faster.",
+  "link": {
+   "label": "Micro-operation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Micro-operation"
+  },
+  "takes": null,
+  "bugs": "Has never been able to take them apart again."
+ },
+ {
+  "id": "mc-patchram",
+  "file": "writing/manual/microcode/mc-patchram.md",
+  "name": "Patchwork",
+  "term": "match registers",
+  "also": "Patch Pegboard",
+  "blurb": "Rows of sockets take one peg for each recipe that needs putting right.",
+  "note": "A microcode update marks places in the chip’s fixed recipes, and at each one the processor jumps to a corrected copy.",
+  "link": {
+   "label": "Intel microcode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_microcode"
+  },
+  "takes": null,
+  "bugs": "The last peg is being saved for something important."
+ },
+ {
+  "id": "mc-roll",
+  "file": "writing/manual/microcode/mc-roll.md",
+  "name": "Swiss Roll",
+  "term": "microprogram",
+  "also": "Punched Roll",
+  "blurb": "A paper scroll punched long ago plays the same piece for whoever turns the crank.",
+  "note": "In 1951 Maurice Wilkes added decisions to stored control steps, so a processor’s own small programs could branch.",
+  "link": {
+   "label": "Microcode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Microcode"
+  },
+  "takes": null,
+  "bugs": "Plays the wrong notes perfectly every time."
+ },
+ {
+  "id": "mc-rom",
+  "file": "writing/manual/microcode/mc-rom.md",
+  "name": "ROMan Blind",
+  "term": "EPROM window",
+  "also": "Window ROM",
+  "blurb": "A chip with a round pane in its lid, kept covered against the daylight.",
+  "note": "Sunlight would wipe an EPROM in a matter of weeks, so its window was often covered with a label.",
+  "link": {
+   "label": "EPROM, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/EPROM"
+  },
+  "takes": null,
+  "bugs": "Has a lovely view and is not allowed it."
+ },
+ {
+  "id": "mc-seal",
+  "file": "writing/manual/microcode/mc-seal.md",
+  "name": "Sealed Deal",
+  "term": "signed update",
+  "also": "Seal Press",
+  "blurb": "Stamps the maker’s mark on a letter of new recipes, without which the chip will not open it.",
+  "note": "Intel encrypts its microcode updates so that a processor can check them and nobody can tamper with them.",
+  "link": {
+   "label": "Intel microcode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_microcode"
+  },
+  "takes": null,
+  "bugs": "The stamp is kept somewhere very safe, according to the stamp’s owner."
+ },
+ {
+  "id": "b6-r2-padlock-ring-2",
+  "file": "writing/manual/ring-2/b6-r2-padlock-ring-2.md",
+  "name": "Keyvore",
+  "term": "D_LCK",
+  "also": "key-eating lock",
+  "blurb": "Snaps shut, swallows the only thing that opens it and stays that way until the whole machine starts over.",
+  "note": "Once firmware sets the bit called D_LCK, the settings that guard SMRAM cannot be changed until the next reset.",
+  "link": {
+   "label": "SMRAM lock, QEMU",
+   "url": "https://lists.nongnu.org/archive/html/qemu-devel/2015-05/msg02168.html"
+  },
+  "takes": null,
+  "bugs": "Is always slightly full."
+ },
+ {
+  "id": "dust-sheet-smram",
+  "file": "writing/manual/ring-2/dust-sheet-smram.md",
+  "name": "Invisiblanket",
+  "term": "SMM",
+  "also": "Nothing to see here",
+  "blurb": "Flattens into an uninteresting heap whenever a magnifying glass passes overhead.",
+  "note": "System Management Mode, a mode meant for firmware and hidden from the operating system, first came with the Intel 386SL.",
+  "link": {
+   "label": "System Management Mode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/System_Management_Mode"
+  },
+  "takes": null,
+  "bugs": "Has eyes, which rather undermines the disguise."
+ },
+ {
+  "id": "elephant-ring-2",
+  "file": "writing/manual/ring-2/elephant-ring-2.md",
+  "name": "Elefan",
+  "term": "thermal control",
+  "also": "Fan-ear elephant",
+  "blurb": "Cools a smoking chip with its ears and trunk without being asked.",
+  "note": "System Management Mode can look after the hardware by itself, and shut the machine down if the processor gets too hot.",
+  "link": {
+   "label": "System Management Mode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/System_Management_Mode"
+  },
+  "takes": null,
+  "bugs": "Never forgets, and never mentions it either."
+ },
+ {
+  "id": "goat-ring-2",
+  "file": "writing/manual/ring-2/goat-ring-2.md",
+  "name": "Goatcrasher",
+  "term": "SMI",
+  "also": "Barge-in goat",
+  "blurb": "Walks straight through the no-entry barrier.",
+  "note": "The operating system can neither override nor switch off a system management interrupt.",
+  "link": {
+   "label": "System Management Mode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/System_Management_Mode"
+  },
+  "takes": null,
+  "bugs": "Was not on the list, and has eaten the list."
+ },
+ {
+  "id": "held-moth-ring-2",
+  "file": "writing/manual/ring-2/held-moth-ring-2.md",
+  "name": "Mothballed",
+  "term": "RSM",
+  "also": "Grey moth",
+  "blurb": "Hangs frozen in mid-flap among falling drops, then carries on as if nothing had paused.",
+  "note": "The RSM instruction ends System Management Mode and hands the processor back to whatever was interrupted.",
+  "link": {
+   "label": "RSM, x86 instruction reference",
+   "url": "https://www.felixcloutier.com/x86/rsm"
+  },
+  "takes": null,
+  "bugs": "Would swear the rain was lower a moment ago."
+ },
+ {
+  "id": "lost-time-ring-2",
+  "file": "writing/manual/ring-2/lost-time-ring-2.md",
+  "name": "Urashima Tarō",
+  "term": "missing time",
+  "also": null,
+  "blurb": "Freezes in mid-leap while his turtle and the clock carry on, then opens a box holding the missing time.",
+  "note": "Linux can hunt for interrupts it is never told about by reading a processor’s clock non-stop and looking for gaps.",
+  "link": {
+   "label": "Hardware latency detector, Linux kernel",
+   "url": "https://docs.kernel.org/trace/hwlat_detector.html"
+  },
+  "takes": {
+   "text": "Urashima Tarō of Japanese legend, home from a visit under the sea to find a century gone.",
+   "url": "https://en.wikipedia.org/wiki/Urashima_Tar%C5%8D"
+  },
+  "bugs": "Was told not to open the box."
+ },
+ {
+  "id": "magpie-ring-2",
+  "file": "writing/manual/ring-2/magpie-ring-2.md",
+  "name": "Magpie O’Clock",
+  "term": "lost ticks",
+  "also": "Tick thief",
+  "blurb": "Lifts a wedge out of the dial, and the hand jumps the gap without comment.",
+  "note": "System Management Mode can hold a processor long enough for clock ticks to get lost.",
+  "link": {
+   "label": "System Management Mode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/System_Management_Mode"
+  },
+  "takes": null,
+  "bugs": "Has never been caught in the act, only by the arithmetic."
+ },
+ {
+  "id": "meerkats-ring-2",
+  "file": "writing/manual/ring-2/meerkats-ring-2.md",
+  "name": "All Meer",
+  "term": "rendezvous",
+  "also": "Roll-call meerkats",
+  "blurb": "Three stand staring at an empty burrow until the fourth turns up.",
+  "note": "When one core enters System Management Mode it calls in the others, and work starts once all of them are there.",
+  "link": {
+   "label": "A rendezvous with SMIs, NCC Group",
+   "url": "https://www.nccgroup.com/research/a-rendezvous-with-system-management-interrupts/"
+  },
+  "takes": null,
+  "bugs": "The late one always has a story."
+ },
+ {
+  "id": "memory-sinkhole-smram",
+  "file": "writing/manual/ring-2/memory-sinkhole-smram.md",
+  "name": "Knightfall",
+  "term": "Memory Sinkhole",
+  "also": "walking hole",
+  "blurb": "A hole creeps under a guard’s plate so that what he reads there turns to zeros, and down he goes.",
+  "note": "The Memory Sinkhole attack slid a processor’s own interrupt registers over memory that System Management Mode trusted.",
+  "link": {
+   "label": "The sinkhole code, GitHub",
+   "url": "https://github.com/xoreaxeaxeax/sinkhole"
+  },
+  "takes": null,
+  "bugs": "The guard maintains that the floor was fine."
+ },
+ {
+  "id": "opened-parcel-ring-2",
+  "file": "writing/manual/ring-2/opened-parcel-ring-2.md",
+  "name": "Stoataway",
+  "term": "interdiction",
+  "also": "parcel weasel",
+  "blurb": "Climbs into a sealed parcel, leaves a bug in the server inside and puts the seal back.",
+  "note": "A spy catalogue leaked in 2013 lists implants for servers, one of them fitted while the machine was on its way to the buyer.",
+  "link": {
+   "label": "ANT catalog, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/NSA_ANT_catalog"
+  },
+  "takes": null,
+  "bugs": "Has a tick for the sign and no receipt for the bug."
+ },
+ {
+  "id": "peek-chest-smram",
+  "file": "writing/manual/ring-2/peek-chest-smram.md",
+  "name": "Peek-a-Box",
+  "term": "SMRAM",
+  "also": "Strongbox",
+  "blurb": "Raises its lid, looks left and right, and snaps shut again.",
+  "note": "System Management Mode runs from a memory of its own, which firmware has to close to every other mode.",
+  "link": {
+   "label": "System Management Mode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/System_Management_Mode"
+  },
+  "takes": null,
+  "bugs": "Expects to be told when it has been seen."
+ },
+ {
+  "id": "pretend-typewriter-smram",
+  "file": "writing/manual/ring-2/pretend-typewriter-smram.md",
+  "name": "Typecast",
+  "term": "USB legacy support",
+  "also": "Borrowed typewriter",
+  "blurb": "Clacks out an old-fashioned answer on behalf of a modern plug hidden behind it.",
+  "note": "Firmware can make a USB keyboard look like an old PS/2 one, so that software without USB support can use it.",
+  "link": {
+   "label": "USB legacy support, Linux kernel",
+   "url": "https://docs.kernel.org/arch/x86/usb-legacy-support.html"
+  },
+  "takes": null,
+  "bugs": "Rings a bell at the end of every line and cannot say why."
+ },
+ {
+  "id": "sm-dlck",
+  "file": "writing/manual/ring-2/sm-dlck.md",
+  "name": "Padlockdown",
+  "term": "unlocked SMRAM",
+  "also": "One-Way Latch",
+  "blurb": "A grey hasp that closes once and has no key for opening again.",
+  "note": "In 2006 researchers found that some machines never locked this memory, so the kernel could rewrite the code in it.",
+  "link": {
+   "label": "SMM check, CHIPSEC",
+   "url": "https://chipsec.github.io/modules/chipsec.modules.common.smm.html"
+  },
+  "takes": null,
+  "bugs": "Of no use at all to anyone who forgets to shut it."
+ },
+ {
+  "id": "tortoise-smram",
+  "file": "writing/manual/ring-2/tortoise-smram.md",
+  "name": "Turtleneck",
+  "term": "SMM callout",
+  "also": "Callout turtle",
+  "blurb": "Stretches out of its vault for a strawberry and sets off the alarm.",
+  "note": "A callout is management code running something outside its own memory, and a processor can be set to crash when it does.",
+  "link": {
+   "label": "A ThinkPad callout, Synacktiv",
+   "url": "https://www.synacktiv.com/en/publications/through-the-smm-class-and-a-vulnerability-found-there"
+  },
+  "takes": null,
+  "bugs": "Knows the rule and has seen the strawberry."
+ },
+ {
+  "id": "picture-over-safe-smram",
+  "file": "writing/manual/smram/picture-over-safe-smram.md",
+  "name": "Frame Buffer",
+  "term": "A0000",
+  "also": "Picture over safe",
+  "blurb": "A cheerful landscape hangs exactly where a strongbox sits behind it.",
+  "note": "On a PC the addresses from A0000 up belong to the graphics card, whose picture memory shows through there.",
+  "link": {
+   "label": "VGA, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Video_Graphics_Array"
+  },
+  "takes": null,
+  "bugs": "The hill in the picture has hinges."
+ },
+ {
+  "id": "sixteen-again-smram",
+  "file": "writing/manual/smram/sixteen-again-smram.md",
+  "name": "Sweet 16-Bit",
+  "term": "SMM addressing",
+  "also": "Sixteen again",
+  "blurb": "A small bot steps through the vault door as a much younger machine and comes out its own age.",
+  "note": "System Management Mode addresses memory in the manner of real mode, the way of the first 16-bit PCs, only with far more of it.",
+  "link": {
+   "label": "System Management Mode, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/System_Management_Mode"
+  },
+  "takes": null,
+  "bugs": "Never admits to missing the old segment arithmetic."
+ }
+]

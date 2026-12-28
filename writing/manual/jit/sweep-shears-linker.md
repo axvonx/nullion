@@ -1,11 +1,14 @@
-# Dead code shears
+# Shearlock
 
 id: sweep-shears-linker · tag: DEAD-CODE · kind: critter · rarity: uncommon · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Follows each wire to its end and snips the one that lights nothing.
+also: Dead code shears · term: dead code
 
-> Dead code elimination is a compiler pass that removes work whose result is never used and that has no other effect.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+Traces each wire to its end and snips the one that lights nothing.
+
+> Dead-code elimination removes code that has no effect on what a program does.
+[Dead-code elimination, Wikipedia](https://en.wikipedia.org/wiki/Dead-code_elimination)
 
 ## Sightings
 - jit · cast:sweep-shears-linker

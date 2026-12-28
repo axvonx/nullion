@@ -30,6 +30,7 @@ export const LONG_NAMES: Readonly<Record<string, string>> = {
   'grep-magnet-userspace': "the owner's pick, 2026-12-28",
   'km-pagecache': "the owner's pick, 2026-12-28",
   'km-swaptank': "the owner's pick, 2026-12-28",
+  'halt-catch-fire-microcode': 'the real term, kept whole',
 };
 export const TAG_BASE_MAX = 14;
 export const BLURB_MAX = 140;

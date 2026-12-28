@@ -1,12 +1,15 @@
-# The way out
+# Houdisk
 
 id: b6-vmm-jack-vmm · tag: WAY-OUT · kind: critter · rarity: legendary · status: preliminary
 
+also: way out · term: VENOM
+
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
 <!-- see also, once it is no longer a draft: vmm-qemu -->
-A floppy disk on legs that punches through its own lock.
+A floppy on legs punches through its own lock.
 
-> VENOM, a 2015 flaw in the emulated floppy disk controller of QEMU, could let a guest run code on the host.
+> VENOM, a flaw found in 2015 in QEMU’s pretend floppy drive, could let a guest break out into its host.
+[VENOM, Wikipedia](https://en.wikipedia.org/wiki/VENOM)
 
 ## Sightings
 - vmm · cast:b6-vmm-jack-vmm

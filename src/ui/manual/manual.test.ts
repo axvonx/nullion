@@ -506,7 +506,7 @@ describe('a page', () => {
     for (const e of MANUAL_ENTRIES) for (const s of e.sightings) if (e.seeAlso?.length || s.layer === 'firmware') manualStore.log(e.id, s.layer);
     const from = MANUAL_ENTRIES.find((e) => e.seeAlso?.length && castKeyOf(e.sightings[0]!))!, at = from.sightings[0]!.layer;
     await opened(from.id, at);
-    q('.mn-link').click();
+    q('.mn-link:not(.mn-out)').click();
     expect(q('.mn-page').getAttribute('aria-label')).not.toBe(from.name);
     q('.mn-back').click();
     expect(drawer()).toBe(layerName(at));

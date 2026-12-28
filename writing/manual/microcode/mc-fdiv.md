@@ -1,11 +1,14 @@
-# Division Abacus
+# Abacussed
 
 id: mc-fdiv · tag: FDIV · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-An abacus with a few beads gone, still doing long division with confidence.
+also: Division Abacus · term: FDIV bug
 
-> The 1994 Pentium FDIV bug came from five missing entries in a lookup table used for division, and Intel offered replacement chips.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+A counting frame with a few beads gone still does long division with confidence.
+
+> Missing values in a table made the Pentium of 1994 divide slightly wrong, and Intel set aside 475 million dollars over it.
+[Pentium FDIV bug, Wikipedia](https://en.wikipedia.org/wiki/Pentium_FDIV_bug)
 
 ## Sightings
 - microcode · cast:mc-fdiv

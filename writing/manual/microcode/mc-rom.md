@@ -1,14 +1,20 @@
-# Window ROM
+# ROMan Blind
 
 id: mc-rom · tag: EPROM · kind: prop · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-A chip with a round window in its lid, kept covered against the daylight.
+also: Window ROM · term: EPROM window
 
-> An EPROM keeps its contents without power and is erased by shining strong ultraviolet light through its quartz window.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+A chip with a round pane in its lid, kept covered against the daylight.
+
+> Sunlight would wipe an EPROM in a matter of weeks, so its window was often covered with a label.
+[EPROM, Wikipedia](https://en.wikipedia.org/wiki/EPROM)
 
 ## Sightings
 - microcode · cast:mc-rom
+
+## Bugs
+Has a lovely view and is not allowed it.
 
 ## Rumour
 do not leave it in the sun

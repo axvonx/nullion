@@ -1,11 +1,14 @@
-# The parcel weasel
+# Stoataway
 
 id: opened-parcel-ring-2 · tag: PARCEL-WEASEL · kind: critter · rarity: legendary · status: preliminary
+
+also: parcel weasel · term: interdiction
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
 Climbs into a sealed parcel, leaves a bug in the server inside and puts the seal back.
 
-> A spy catalogue leaked in 2013 listed server implants that hid in System Management Mode and could be fitted while a machine was in transit.
+> A spy catalogue leaked in 2013 lists implants for servers, one of them fitted while the machine was on its way to the buyer.
+[ANT catalog, Wikipedia](https://en.wikipedia.org/wiki/NSA_ANT_catalog)
 
 ## Sightings
 - ring-2 · cast:opened-parcel-ring-2

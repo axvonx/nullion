@@ -75,11 +75,17 @@ export function homeLayer(e: ManualEntry): LayerId {
   return home.layer;
 }
 
+/** Old names that were a phrase and not a thing, so nothing is "the" one. */
+const PHRASES = new Set(['Shapeless', 'Single word, every lever', 'Nothing to see here', 'Picture over safe', 'Sixteen again', 'Set in stone', 'Three out of order', 'Never-settles']);
+/** Old names that name somebody, whose capitals stay. */
+const PEOPLE = /\bSilent Bob\b/;
+
 /**
  * A name it had before, as running text: "Drawer Ghost" is "the drawer ghost". A word with a capital past its first letter (ELOOP, NaN, I/O) or a
- * digit stays as written, and what ends in a number has no article (error 418).
+ * digit stays as written, as does a person's name; a phrase and what ends in a number have no article (error 418).
  */
 export function oldName(also: string): string {
+  if (PEOPLE.test(also)) return also; // "Silent Bob's guard dog" is already somebody's
   const said = also.replace(/[\p{L}\p{N}/]+/gu, (w) => (/\p{N}|^.+\p{Lu}/u.test(w) ? w : w.toLowerCase()));
-  return /\p{N}$/u.test(said) ? said : `the ${said}`;
+  return PHRASES.has(also) || /\p{N}$/u.test(said) ? said : `the ${said}`;
 }

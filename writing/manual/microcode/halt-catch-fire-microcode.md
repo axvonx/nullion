@@ -1,11 +1,12 @@
-# Halt and catch fire
+# Halt and Catch Fire
 
 id: halt-catch-fire-microcode · tag: HCF · kind: critter · rarity: legendary · status: preliminary
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
 A black chip with staring eyes, holding the one order it cannot come back from without a reset.
 
-> An undocumented Motorola 6800 opcode locks the processor until it is reset, and programmers call such an instruction Halt and Catch Fire.
+> Two undocumented codes made the Motorola 6800 of 1974 lock up until it was reset, and programmers named the instruction.
+[Halt and Catch Fire, Wikipedia](https://en.wikipedia.org/wiki/Halt_and_Catch_Fire_(computing))
 
 ## Sightings
 - microcode · cast:halt-catch-fire-microcode

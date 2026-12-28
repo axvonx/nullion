@@ -1,11 +1,14 @@
-# The dicing saw
+# Chipper
 
 id: wafer-cutter-litho · tag: DICING · kind: critter · rarity: common · status: preliminary
 
-<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-Rolls along the streets of a finished wafer and saws its chips apart.
+also: dicing saw · term: dicing
 
-> A processed wafer is cut into separate dies along narrow scribe lines left free between them.
+<!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
+A round blade rolls along the streets of a finished wafer and saws it into pieces.
+
+> A finished wafer is cut into separate dies, by a dicing saw or a laser for example.
+[Wafer dicing, Wikipedia](https://en.wikipedia.org/wiki/Wafer_dicing)
 
 ## Sightings
 - litho · cast:wafer-cutter-litho
