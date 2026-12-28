@@ -219,7 +219,6 @@ export class Hud {
   private introHoldsTitle = false;
   private titleTimer = 0;
   private topicKey = '';
-  /** Cached bottom edge of the top HUD bar (CSS px), updated on resize/slot change to avoid 60Hz forced reflow. */
   private readonly reveal: Reveal;
   private readonly card: EndCard;
   private readonly tableCheck: TableCheck;
@@ -829,7 +828,7 @@ ${REVEAL_HTML}`;
   }
 
   /**
-   * Endless's bar: the hearts, then the answer history (the last 14 rounds, 7 on a narrow screen; once a run is longer, a
+   * Endless's bar: the hearts, then the answer history (the last 14 rounds, 7 at 1000 px and under; once a run is longer, a
    * dropdown on the left picks older ones by number: "1–14", "15–28", …), then the round counter.
    */
   private syncEndlessBar(g: Game, active: number, state: (i: number) => string) {
@@ -1540,7 +1539,7 @@ ${REVEAL_HTML}`;
     if (this.singularityTriggered || this.singularity.isActive) return;
     this.singularityTriggered = true;
     this.reveal.close(false);
-    // The stack holds new layers back during play; show the run's whole stack before the finale unwinds it.
+    // Whatever is still landing lands now: the finale unwinds the run's whole stack.
     this.layerStack.flushTo(depth, 'endless');
     this.layerStack.foldPicture();
     this.layerStack.setFrames(framesLabel(depth));

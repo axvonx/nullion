@@ -14,7 +14,7 @@ import type { Scene } from '../render/scene';
 import { $, framesLabel, renderGlitchLine, replay, setText, sqSep } from './dom';
 import type { LayerStack } from './layer-stack';
 import { lineLayout, revealLayout } from './reveal-layout';
-import { RevealLine } from './reveal-line';
+import { RevealLine, type LinePlace } from './reveal-line';
 import { tierIconSmall } from './tier-icons';
 import { playTierName } from './tier-name-fx';
 import { toCss, uiZoom } from './ui-scale';
@@ -146,7 +146,10 @@ export class Reveal {
     this.showBtn.addEventListener('click', () => this.stow(false));
     // The console and the scores move with the window (a phone's keyboard, a turned phone): the line hangs between them.
     window.addEventListener('resize', () => {
-      if (this.open && !this.stowed) this.hangLine(true);
+      // A frame later: the page's zoom and the keyboard's height listen to the same event.
+      requestAnimationFrame(() => {
+        if (this.open && !this.stowed) this.relayLine();
+      });
     });
   }
 
@@ -331,7 +334,8 @@ export class Reveal {
     if (this.host.canFocus?.() ?? true) this.nextBtn.focus({ preventScroll: true });
     this.noteReached(kind);
     this.lineOf = kind === 'timeout' || look('rarity') !== 'line' ? undefined : { tier: kind, framesOf: this.framesHere() };
-    this.hangLine(reducedMotion());
+    if (this.lineOf) this.hang.show(this.lineOf.tier, this.linePlace(this.lineOf.tier), this.lineOf.framesOf, reducedMotion());
+    else this.hang.clear();
     // The dark core covers everything down to the hide button. Bit Flip's inverted screen turns that core white, so
     // the reveal carries the same span as its own backing (--content-*, CSS px).
     const span = this.contentSpan();
@@ -361,15 +365,20 @@ export class Reveal {
   }
 
   /** Hang the line between the day's scores, the name, the details and the console, wherever those are now. */
-  private hangLine(still: boolean) {
-    if (!this.lineOf) {
-      this.hang.clear();
-      return;
-    }
+  private relayLine() {
+    if (this.lineOf) this.hang.relay(this.linePlace(this.lineOf.tier));
+  }
+
+  private linePlace(tier: TierId): LinePlace {
     const at = (sel: string) => $(this.root, sel).getBoundingClientRect();
     const { top, bottom } = this.contentSpan();
-    const lay = lineLayout(this.lineOf.tier, Math.max(0, toCss(at('.bar-mid').bottom) + 6), toCss(top), toCss(bottom), toCss(at('.console').top));
-    this.hang.show(this.lineOf.tier, lay, this.lineOf.framesOf, still);
+    const from = Math.max(0, toCss(at('.bar-mid').bottom) + 6);
+    // Endless's history lies under the hearts on a phone: the rope passes it, the names start below.
+    const rowsTop = Math.max(from, toCss(at('[data-el="slots"]').bottom) + 6);
+    const stack = this.host.layerStack.leftEdge();
+    const own = this.el.getBoundingClientRect();
+    const right = stack === undefined ? Infinity : toCss(stack - (own.left + own.width / 2));
+    return { ...lineLayout(tier, from, toCss(top), toCss(bottom), toCss(at('.console').top), rowsTop), rowsTop, right };
   }
 
   /** The dive that just landed passed these layers for the first time: their Field Manual drawers unseal. */
@@ -472,7 +481,10 @@ export class Reveal {
     this.stowed = stow;
     this.el.classList.remove('in');
     this.el.classList.toggle('stowed', stow);
-    if (!stow) replay(this.el, 'back');
+    if (!stow) {
+      replay(this.el, 'back');
+      this.relayLine(); // the window may have changed while it was away
+    }
     this.root.classList.toggle('reveal-stowed', stow);
     this.showBtn.hidden = !stow;
     this.host.scene()?.setVignette(!stow, stow ? undefined : { span: this.contentSpan() });

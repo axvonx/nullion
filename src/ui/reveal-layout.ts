@@ -160,12 +160,12 @@ export interface LineLayout {
  * The line that hangs from the day's scores through the rarities an answer beat, down to its own name (CSS px). A
  * bead sits as deep as its tier's frames are of the answer's, but never closer to the next than its name needs.
  * `top` is where the rope starts, `nameTop` the top of the tier's name, `bodyBottom` the end of the details and
- * `floor` the console's top.
+ * `floor` the console's top. `rowsTop` is where the first name may stand, when something lies beside the rope's top.
  */
-export function lineLayout(tier: TierId, top: number, nameTop: number, bodyBottom: number, floor: number): LineLayout {
+export function lineLayout(tier: TierId, top: number, nameTop: number, bodyBottom: number, floor: number, rowsTop = top): LineLayout {
   const at = TIER_IDS.indexOf(tier);
   const end = nameTop - LINE_NAME_GAP;
-  const first = top + 14;
+  const first = rowsTop + 14;
   const lastBead = end - clamp(end - first - (at - 1) * LINE_GAP_MIN, LINE_TAIL_MIN, LINE_TAIL);
   const room = lastBead - first;
 

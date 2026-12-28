@@ -2357,10 +2357,7 @@ html.kb-open .still .console.low { animation: none; }
 }
 .still .ls-flyer { transition: none; }
 
-/* The crunch where a flown badge lands. */
-.ls-block.ls-crunch {
-  animation: ls-crunch 240ms steps(4) 1;
-}
+/* The crunch where a flown badge lands on the end card. */
 @keyframes ls-crunch {
   0% { transform: scaleY(0.84) translateY(-2px); }
   50% { transform: scaleY(1.05) translateY(1px); }
@@ -2385,16 +2382,23 @@ html.kb-open .still .console.low { animation: none; }
 @media (max-width: 385px) {
   .layer-stack { --ls-top: 48px; }
 }
+/* A narrow phone's result starts high: from the fifth layer on, the picture makes way for it. */
+@media (max-width: 385px) {
+  #app.unwinding .ls-block.is-current:nth-child(n + 5) .ls-pic { height: 0; margin-top: 0; }
+}
+/* At 320 px the rope's names and frames take the whole width: the stack is its icons meanwhile, and its words wait for a tap. */
 @media (max-width: 340px) {
-  #app.unwinding .ls-block.is-current .ls-pic { height: 0; margin-top: 0; }
+  #app.unwinding .layer-stack { width: auto; }
+  #app.unwinding .layer-stack :is(.ls-pic, .ls-bitmap) { display: none; }
+  .layer-stack .ls-block.is-tip-auto:not(.is-tip-pinned) .ls-tip { display: none; }
 }
 /* On a phone the stack shares its height with the reveal's name and answer, and Endless's is long: only the newest
    four keep their names then, a dozen more are stripes, and what is above those is left out. */
 @media (max-width: 760px) {
-  :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5) { height: 3px; margin-top: 0; overflow: hidden; opacity: 0.65; }
-  :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5) :is(.ls-inner, .ls-pic) { display: none; }
-  :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5)::after { display: none; }
-  .layer-stack .ls-block:nth-last-child(n + 17) { display: none; }
+  :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5 of :not(.is-plucked)) { height: 3px; margin-top: 0; overflow: hidden; opacity: 0.65; }
+  :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5 of :not(.is-plucked)) :is(.ls-inner, .ls-pic) { display: none; }
+  :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5 of :not(.is-plucked))::after { display: none; }
+  .layer-stack .ls-block:nth-last-child(n + 17 of :not(.is-plucked)) { display: none; }
 }
 
 /* Short landscape viewports (e.g. phone landscape 844×390): scale title logo & tighten CTA so nothing clips. */

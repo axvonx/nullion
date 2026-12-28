@@ -824,9 +824,10 @@ export class SingularityFinale {
     const r = sceneCanvas.getBoundingClientRect();
     const scene = { left: toCss(r.left), top: toCss(r.top), width: toCss(r.width), height: toCss(r.height), sw: sceneCanvas.width, sh: sceneCanvas.height };
     const stack = this.opts?.stack;
-    // The stack is an expected absence when it's switched off or hidden: the rings then fade in where they form.
-    const shown = stack && stack.blocks.length > 0 && stack.blocks[0]!.getBoundingClientRect().width > 0 ? stack : null;
-    // The HUD cards: the bar's three groups fly separately (the bar itself is just their frame), plus any open panel.
+    // The stack is an expected absence when it's switched off or hidden: the rings then fade in where they form. The
+    // newest badge tells: a phone leaves the oldest out of a long stack.
+    const shown = stack && stack.blocks.length > 0 && stack.blocks.at(-1)!.getBoundingClientRect().width > 0 ? stack : null;
+    // The HUD cards: the bar's groups fly separately (the bar itself is just their frame), plus any open panel.
     const cardEls = [
       ...this.root.querySelectorAll<HTMLElement>('.bar > *'),
       ...['.reveal', '.notice', '.te-nav'].map((q) => this.root!.querySelector<HTMLElement>(q)),

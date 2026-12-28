@@ -674,6 +674,12 @@ export class LayerStack {
     return out;
   }
 
+  /** Where the stack's left side is on screen, undefined while it is hidden or off. */
+  leftEdge(): number | undefined {
+    const r = this.list.getBoundingClientRect();
+    return r.width > 0 ? r.left : undefined;
+  }
+
   /** Toggle visibility (hidden on title screen or when look('layerStack') === 'off'). */
   setVisible(on: boolean) {
     this.el.hidden = !on;

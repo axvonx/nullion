@@ -78,9 +78,14 @@ function drawRope(ctx: CanvasRenderingContext2D, ink: Rgb, len: number, loose: n
   }
 }
 
+/** Where the line goes: its layout, where its names may start, and the room right of the rope (CSS px). */
+export type LinePlace = LineLayout & { rowsTop: number; right: number };
+
 export class RevealLine {
   readonly el: HTMLElement;
   private raf = 0;
+  /** What hangs now, and since when, so it can be laid again without dropping again. */
+  private hung: { tier: TierId; framesOf: (t: TierId) => number; still: boolean; t0: number } | undefined;
 
   constructor() {
     this.el = document.createElement('div');
@@ -91,27 +96,41 @@ export class RevealLine {
   }
 
   /** Hang the line for `tier`. `framesOf` gives what each tier would have pushed here. `still`: it is just there. */
-  show(tier: TierId, lay: LineLayout, framesOf: (t: TierId) => number, still: boolean) {
-    this.clear();
+  show(tier: TierId, lay: LinePlace, framesOf: (t: TierId) => number, still: boolean) {
+    this.hung = { tier, framesOf, still, t0: performance.now() };
+    this.draw(lay);
+  }
+
+  /** The screen has changed under it: the same line in its new place, as far into its drop as it was. */
+  relay(lay: LinePlace) {
+    enforce(this.hung, 'reveal line: nothing hangs to lay again');
+    this.draw(lay);
+  }
+
+  private draw(lay: LinePlace) {
+    const { tier, framesOf, still, t0 } = this.hung!;
+    this.wipe();
+    const ago = performance.now() - t0;
     this.el.hidden = false;
     this.el.classList.toggle('is-still', still);
     const { rope } = lay;
     if (rope) {
       const span = rope.bottom - rope.top;
-      this.rope(tier, rope.top, span, rope.bottom - lay.looseFrom, still); // first: the beads lie over it
+      this.rope(tier, rope.top, span, rope.bottom - lay.looseFrom, still, t0); // first: the beads lie over it
       if (lay.beaten.length) {
         // Its length runs out as the square of the time, so a bead is passed at the root of how far down it is.
-        const rows = lay.beaten.map((r) => this.row(r, framesOf(r.tier), DROP_MS * Math.sqrt(Math.max(0, r.y - rope.top) / span), false, lay.named));
-        if (lay.named) this.bed(rope.top, lay.beaten.at(-1)!.y + 14, rows);
+        const rows = lay.beaten.map((r) => this.row(r, framesOf(r.tier), DROP_MS * Math.sqrt(Math.max(0, r.y - rope.top) / span) - ago, false, lay.named));
+        if (lay.named) this.bed(lay.rowsTop, lay.beaten.at(-1)!.y + 14, rows, lay.right);
       }
     }
     if (lay.rarer.length) {
       const first = lay.rarer[0]!.y;
       const last = lay.rarer.at(-1)!.y;
-      const rows = lay.rarer.map((r, k) => this.row(r, framesOf(r.tier), DROP_MS + 80 + k * 45, true, true));
-      this.bed(first - 18, last + 12, rows, true);
+      const rows = lay.rarer.map((r, k) => this.row(r, framesOf(r.tier), DROP_MS + 80 + k * 45 - ago, true, true));
+      this.bed(first - 18, last + 12, rows, Infinity, true);
       const dash = document.createElement('i');
       dash.className = 'rh-dash is-rarer';
+      dash.style.setProperty('--d', `${Math.round(DROP_MS + 80 - ago)}ms`);
       dash.style.top = `${first - 16}px`;
       dash.style.height = `${last - first + 16}px`;
       this.el.append(dash);
@@ -119,13 +138,18 @@ export class RevealLine {
   }
 
   clear() {
+    this.hung = undefined;
+    this.wipe();
+    this.el.hidden = true;
+  }
+
+  private wipe() {
     cancelAnimationFrame(this.raf);
     this.raf = 0;
-    this.el.hidden = true;
     this.el.replaceChildren();
   }
 
-  private rope(tier: TierId, top: number, span: number, loosePx: number, still: boolean) {
+  private rope(tier: TierId, top: number, span: number, loosePx: number, still: boolean, t0: number) {
     const c = document.createElement('canvas');
     c.className = 'rh-rope';
     const rows = Math.round(span / PX);
@@ -144,7 +168,6 @@ export class RevealLine {
       drawRope(ctx, ink, rows, loose, 0, 0);
       return;
     }
-    const t0 = performance.now();
     let drawn = -Infinity;
     const step = (now: number) => {
       this.raf = requestAnimationFrame(step);
@@ -156,7 +179,7 @@ export class RevealLine {
       const kick = Math.max(0, 1 - Math.max(0, ms - DROP_MS) / SETTLE_MS);
       drawRope(ctx, ink, Math.max(1, Math.round(rows * p * p)), loose, 1.6 + 6 * kick * kick, (ms / 1000) * (1 + 3 * kick));
     };
-    step(t0);
+    step(performance.now());
   }
 
   /** A rarity on the line: its name and picture left of it, what it pushes right of it, and its bead. */
@@ -193,15 +216,17 @@ export class RevealLine {
     return row;
   }
 
-  /** The dark behind some rows, as wide as the widest, so they read over any room. */
-  private bed(top: number, bottom: number, rows: readonly HTMLElement[], rarer = false) {
+  /** The dark behind some rows, as wide as the widest, so they read over any room; `right` is the room it has there. */
+  private bed(top: number, bottom: number, rows: readonly HTMLElement[], right: number, rarer = false) {
     const widest = (sel: string) => Math.max(...rows.map((r) => r.querySelector<HTMLElement>(sel)?.offsetWidth ?? 0));
     const bed = document.createElement('i');
     bed.className = rarer ? 'rh-bed is-rarer' : 'rh-bed';
     bed.style.top = `${top}px`;
     bed.style.height = `${bottom - top}px`;
     bed.style.setProperty('--l', `${widest('.rh-name') + 22}px`);
-    bed.style.setProperty('--r', `${widest('.rh-frames') + 22}px`);
+    const r = Math.min(widest('.rh-frames') + 22, right);
+    bed.style.setProperty('--r', `${r}px`);
+    bed.style.setProperty('--fringe', `${Math.min(12, right - r)}px`);
     this.el.prepend(bed);
   }
 }
