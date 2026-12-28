@@ -130,3 +130,5 @@ card gets shorter below the little house instead of sliding down; keys and scree
 Owner, on the recordings: "(1) not yet [...] (2) that's still something I want to settle, I think the scroll down should bring the UI down too, and the
 other information like regular endless ends, so prototype and build that out, (3) remove it, no need, bring in the endless end iteration". So the plank is
 gone, and the last screen of Endless got the bar, the house and the usual card; the house zooms out of "Goodbye, world!", which is its lowest room.
+
+Owner, on the last screen's recordings (2026-12-28): "looks good, let's publish it". Online as 0.48.0-alpha.

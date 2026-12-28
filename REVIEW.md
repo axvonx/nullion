@@ -11,13 +11,11 @@ queue current").
 - **"Check your spelling":** the words shown when a short guess is one typo away from a rare answer (`writing/console.md`). Claude's draft.
 - **Five plain emoji words still pay 8 frames:** doctor, boat, truck, mailbox, scooter. Unicode counts those emoji as used less than most.
 
-## The house, your way back up the stack (built, not online yet, 2026-12-28)
+## The house, your way back up the stack (online since 0.48.0-alpha)
 
-Built into the game at your green light: `docs/house.md`, recordings on `.lavish/way-back/index.html`. Yours to decide:
+`docs/house.md`; published at your yes, 2026-12-28, with Endless's last screen as recorded. Yours to decide:
 
-- **Is it ready to publish?** Merge, a minor version, and the push. A push also publishes whatever else is on master by then.
 - **On your own phone:** checked at a phone's size on a computer only. Is it smooth, and is the little house easy to hit?
-- **Endless's last screen,** as you asked (2026-12-28): scrolling down brings the top bar in, with the house, and the usual Endless card. Right as drawn?
 - **The three labels for screen readers** are drafts: `writing/house.md`.
 - **Quick jump** (`pins/quick-jump.md`) is still to be built; Claude's pick is that it uses this house.
 
