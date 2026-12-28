@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.44.0-alpha — 2026-12-28
+
 - World: on most days a critter plays a tune, the squeezebox in Application or the barrel organ in Userspace: Daisy Bell or Idle loop, whichever the day brings, and the other one in Endless. It holds back while you type, and a dive leaves it behind overhead. (minor)
 - Sound: on a phone the first touch starts the sound wherever it lands. (patch)
 - World: the marks round the Bounce frog no longer cover the room in gray, and pointing beside it no longer counts as pointing at it: a part a critter has put away is left out of its size. (patch)
