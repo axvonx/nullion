@@ -1,0 +1,5 @@
+<!doctype html><meta name=viewport content="width=device-width"><style>@font-face{font-family:Silkscreen;src:url(silkscreen-latin-400-normal.woff2)}body{margin:0;background:#222}div{display:inline-block}canvas{width:480px;image-rendering:pixelated}@media(max-width:719px){canvas{width:195px}}button{display:none}</style><script src=toys.js></script><body><script>
+document.fonts.load('8px Silkscreen').then(load).then(()=>{for(const k in KINDS){const d=document.createElement('div');d.innerHTML='<canvas></canvas>'+['hop','step','rise','sink','pull','in','out','next'].map(x=>`<button data-do=${x}></button>`).join('');document.body.append(d);TOYS[k]=new KINDS[k](d);TOYS[k].on=false;}window.OK=1}).catch(e=>{window.OK=2;document.title=e.message;throw e});
+// play the demo to t seconds without waiting for it
+function seek(s){for(const t of Object.values(TOYS)){t.on=false;while(t.t<s){t.t+=1/30;t.demo(1/30);t.step(1/30);}t.draw(t.g)}}
+</script>

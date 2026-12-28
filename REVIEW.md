@@ -6,6 +6,13 @@ them by hand. Tick or delete items as they're done; tell Claude which ones passe
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
 
+## Ways back up the stack (ideas, 2026-12-27)
+
+Six playable sketches for returning to layers after a day or a run: `.lavish/way-back/index.html`, notes in `design/way-back/README.md`. Yours to decide:
+
+- **Which ideas to take further.** Claude's pick is the cutaway, with the lift second.
+- **Whether missed critters show** as dark shapes, how far down you may go, and whether Endless's quick jump uses the same screen.
+
 ## Endless's last screen (online since 0.41.0-alpha)
 
 The tilted disc with "Goodbye, world!", as you picked it. Yours to decide:
