@@ -1,1 +1,0 @@
-python3 -I -c "import json;json.load(open('scripts/bank/mined/numerical-root-finding-method/batch-00.a-candidates.json'))" && python3 -I -c "import json;json.load(open('scripts/bank/mined/numerical-root-finding-method/batch-00.a-aliases.json'))" && echo OK

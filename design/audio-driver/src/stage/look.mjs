@@ -1,1 +1,0 @@
-import fs from 'node:fs'; import { open } from '../../../fidelity/tools/props/cdp.mjs'; const P = await open(new URL('look.html', import.meta.url).pathname); try { const r = await P.ev(`shots(${process.argv[3]})`); fs.writeFileSync(process.argv[2], Buffer.from(r.split(',')[1], 'base64')); if (P.errs.length) console.log(P.errs.slice(0, 5)); } finally { await P.close(); }

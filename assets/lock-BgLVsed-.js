@@ -1,0 +1,202 @@
+var e=`# Name a type of lock
+id: lock · domain: os-systems · status: approved
+> Any locking or mutual-exclusion primitive, algorithm or scheme.
+
+## Off-by-one
+- mutex | mutual exclusion lock | std::mutex | pthread mutex | pthread_mutex | struct mutex | unnamed mutex | Generic Mutex Subsystem
+- spinlock | spin lock | spinlock_t | slock_t | raw_spinlock_t
+- semaphore | struct semaphore | unnamed semaphore | Semaphore (programming)
+
+## Works on my machine
+- deadlock
+  note: two locks walk into a bar. neither leaves.
+- padlock
+  note: wrong kind of lock.
+
+## Null pointer exception
+- read-write lock | rwlock | readers-writer lock | reader-writer lock | shared-exclusive lock | std::shared_mutex | rw_lock | struct rwlock | Read/write lock pattern | rwlock_t
+- test-and-set lock | tas lock | test and set lock
+- optimistic lock | optimistic locking | optimistic concurrency control
+- pessimistic lock | pessimistic locking
+- two-phase locking | 2pl
+- shared lock | s lock | SHARE lock | ShareLock | read lock
+- row-level lock | row lock
+- table lock | table-level lock | relation-level lock
+- file lock | flock | file locking | file_lock | fcntl lock
+- distributed lock
+- global interpreter lock | GIL
+- counting semaphore
+- binary semaphore
+- Kernel mutex (auto)
+- DistributedMutex (auto)
+- RLock (auto)
+- ReentrantReadWriteLock (auto)
+- Kernel semaphore (auto)
+- ZooKeeper lock (auto)
+- Inode lock (auto)
+- Page table lock (auto)
+- Sleeping lock | Sleeping locks (auto)
+
+## Memory leak
+- recursive mutex | reentrant lock | reentrant mutex | recursive lock | ReentrantLock | std::recursive_mutex
+- adaptive mutex | adaptive lock
+- ticket lock | ticket spinlock
+- seqlock | sequence lock | seqcount | sequential lock
+- futex | fast userspace mutex | fast user mutex | Lightweight PI-futex | Lightweight PI-futexes
+- test-and-test-and-set lock | ttas lock | test and test and set lock | Test and test-and-set
+- backoff lock | exponential backoff lock
+- Peterson lock | peterson's algorithm | petersons lock
+- bakery lock | lamport's bakery algorithm | bakery algorithm | Lamport's bakery lock
+- Dekker's algorithm | dekker lock | dekkers algorithm
+- exclusive lock | x lock | ExclusiveLock | write lock
+- advisory lock | session-level advisory lock | transaction-level advisory lock
+- queue lock | queuing lock | queue-based lock
+- critical section | CRITICAL_SECTION | Critical sections
+- record lock | posix lock | Record locking
+- page lock | page-level lock
+- latch
+- intrinsic lock | monitor lock | Monitor | Monitor (synchronization)
+- named mutex
+- ShedLock (auto)
+
+## Race condition
+- MCS lock | mellor-crummey scott lock | Mellor-Crummey and Scott lock | mcs_spinlock
+- CLH lock | craig landin hagersten lock | Craig, Landin, and Hagersten lock
+- qspinlock | queued spinlock
+- big kernel lock | bkl
+- Anderson lock | array-based queue lock | array lock | Array Based Queuing Locks | array-based queuing lock
+- filter lock
+- intention lock | intent lock
+- Redlock
+- biased lock | biased locking
+- SRW lock | slim reader/writer lock | slim reader-writer lock | SRWLOCK
+- IX lock | intention exclusive lock
+- IS lock | intention shared lock
+- update lock | U lock
+- gap lock
+- next-key lock
+- predicate lock | SIREAD lock
+- executive spin lock | KSPIN_LOCK
+- Giant | Giant lock | giant mutex
+- mandatory lock
+- ACCESS EXCLUSIVE lock | AccessExclusiveLock
+
+## Heisenbug
+- qrwlock | queued rwlock | queued read-write lock
+- hierarchical backoff lock | hbo lock
+- lock cohorting | cohort lock | cohort locks
+- CNA lock | compact numa-aware lock
+- HMCS lock | hierarchical mcs lock
+- shuffle lock | shfllock
+- Hemlock
+- reciprocating lock
+- TWA lock | ticket lock with waiting array
+- partitioned ticket lock
+- thin lock
+- rw semaphore | rwsem | read-write semaphore | rw_semaphore
+- percpu rwsem | per-cpu rwsem | percpu rw semaphore | percpu_rw_semaphore | Per-CPU read-write semaphores | Percpu rw semaphores
+- local lock | local_lock | local_lock_t
+- rt mutex | rtmutex | rt_mutex
+- ww mutex | wound/wait mutex | wound-wait mutex | ww_mutex
+- lglock | local/global lock
+- brlock | big reader lock
+- osq lock | optimistic spin queue | osq
+- SIX lock | shared intention exclusive lock
+- ERESOURCE | executive resource
+- push lock | pushlock | EX_PUSH_LOCK
+- fast mutex | FAST_MUTEX
+- guarded mutex | KGUARDED_MUTEX
+- in-stack queued spin lock | in-stack queued spinlock
+- rmlock | read-mostly lock | sleepable read-mostly lock
+- sx lock | sx(9)
+- lockmgr lock | lockmgr
+- sleep mutex
+- insert intention lock
+- AUTO-INC lock | auto-increment lock
+- key-range lock
+- schema lock | Sch-M lock
+- LWLock | lightweight lock | light-weight lock | LW lock
+- StampedLock | stamped lock
+- parking lot lock | WTF::Lock
+- raw spinlock | raw_spinlock | raw_spin_lock
+- bit spinlock | bit_spin_lock
+- remove lock
+- interrupt spin lock
+- BPF spin lock | bpf_spin_lock
+- spin mutex
+- heavyweight lock
+- relation extension lock
+- ACCESS SHARE lock | AccessShareLock
+- ROW EXCLUSIVE lock | RowExclusiveLock
+- ROW SHARE lock | RowShareLock
+- SHARE ROW EXCLUSIVE lock | ShareRowExclusiveLock
+- SHARE UPDATE EXCLUSIVE lock | ShareUpdateExclusiveLock
+- fair lock | FIFO lock (auto)
+- Eisenberg & McGuire algorithm | Eisenberg and McGuire algorithm (auto)
+- locks with ordered sharing (auto)
+- Maekawa's algorithm (auto)
+- Naimi–Trehel algorithm (auto)
+- Szymański's algorithm (auto)
+- Raymond's algorithm (auto)
+- Lamport's distributed mutual exclusion algorithm | Lamport's mutual exclusion algorithm (auto)
+- multiple granularity locking | MGL (auto)
+- room synchronization | room sync (auto)
+- fissile lock (auto)
+  note: Dice & Kogan, 2020: a TAS fast path that fissions into an MCS-like slow path.
+- Robust Mutex | Setting the Mutex's Robust Attribute (auto)
+- Suzuki–Kasami algorithm (auto)
+- AHMCS lock (auto)
+- C-BO-MCS lock (auto)
+- HCLH lock | hierarchical CLH lock (auto)
+- K42 lock (auto)
+- Kessels' algorithm (auto)
+- MCS-TP lock (auto)
+- Mutexee (auto)
+- RH lock (auto)
+- SRCU | sleepable RCU | sleepable read-copy update (auto)
+- Batch oplock (auto)
+- Black-white bakery algorithm (auto)
+- Bulk update lock (auto)
+- Filter oplock (auto)
+- Folio lock (auto)
+- lck_rw (auto)
+- Lockref (auto)
+- Open file description lock | OFD lock (auto)
+- Remote Core Locking | RCL (auto)
+- schema stability lock (auto)
+- tournament lock (auto)
+- mtx_pool (auto)
+- Burns-Lamport algorithm (auto)
+- Chubby lock | Chubby (auto)
+- MicroLock (auto)
+- reader-writer spinlock (auto)
+- timed mutex | std::timed_mutex (auto)
+- BRAVO lock (auto)
+- Lamport's fast mutex | Lamport's fast mutual exclusion (auto)
+- OSSpinLock (auto)
+- RTNL lock (auto)
+- Yang-Anderson lock (auto)
+- etcd lock (auto)
+- Fenced lock (auto)
+- File lease (auto)
+- Metadata lock | MDL (auto)
+- mmap_lock | mmap_sem (auto)
+- Opportunistic lock (auto)
+- os_unfair_lock | unfair lock (auto)
+- per-VMA lock | VMA lock (auto)
+- tasklist_lock (auto)
+- Funnel (auto)
+- Index locking | Index lock (auto)
+- Ricart–Agrawala algorithm (auto)
+- Code locking (auto)
+- Wound-Wait | Wound/Wait Deadlock-Proof Mutex Design (auto)
+- RCU | read-copy-update (auto)
+
+## Bit Flip
+- Malthusian lock
+  note: Dave Dice's 2017 lock, named after Thomas Malthus: when too many threads wait, it deliberately puts the surplus to sleep, and the smaller crowd that keeps competing gets more work done.
+
+## Inbox
+- RWMutex (suggested: leak)
+- Byte-range lock (suggested: race)
+`;export{e as default};
