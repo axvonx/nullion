@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.50.1-alpha — 2026-12-28
+
 - World: while the next 3D rooms are made, the game freezes far less: their work for the graphics chip goes a little at a time, instead of all at once in front of the game's own pictures. Rooms further on stand a little later; one that a dive waits for is made as fast as ever. (patch)
 - World: on slow devices a fall shows about one and a half to two times as many pictures: it is held back by the graphics chip alone, no longer by a rule from when the rooms were drawn on the game's own thread. (patch)
 
