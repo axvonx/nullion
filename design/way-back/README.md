@@ -11,7 +11,7 @@ Going back to layers once a day or an Endless run is over. Ideas stage, 2026-12-
 **Round 1** (local page `.lavish/way-back/round-1.html`): six playable sketches. Sources here: `toys.js` (the sketches), `page.src.html` and
 `build.py` (the page), `check.mjs`, `shot.mjs`. References, licences and takes are in `build.py` (`CR`, `D`).
 
-**Round 2, the way in** (`.lavish/way-back/index.html`): the entrance over the real HUD. Sources in `way-in/`: `entrance.js` (the stage),
+**Rounds 2 and 3, the way in** (`.lavish/way-back/index.html`): the entrance over the real HUD. Sources in `way-in/`: `entrance.js` (the stage), `house.js` (both houses),
 `build.py` (the page), `capture.mjs` and `assets.py` (rooms and HUD taken from the real game), `check.mjs`.
 
 ## Claude's reading (depart from it if you have something better)
@@ -44,13 +44,21 @@ Endless run, not built). The page asks about both.
 > the top center that shows rarities in a run and essentially act as a button one can press to enter the cutaway menu. the cutaway is
 > certainly my pick but i just want to flesh out some of its mechanics"
 
-Settled by that: no count, and it is a place to wander, not a hunt. Round 2 proposes (not picked yet):
+Settled by that: no count, and it is a place to wander, not a hunt.
 
-- What hangs there: a **little house**, the cutaway in small, one window per layer in its accent colour, yours blinking (Claude's pick);
-  or a pull cord; or a tab. It opens and closes the house.
-- An amber plank under it says "Look around" (placeholder) until it is used: in a blind read without words, the house passed for an
-  ornament and none of the three said what they open.
+**The little house** (2026-12-27): "little house is great, now just flesh out the graphics and use the art process and do some polish on
+this and i'll greenlight once all is good". Round 3 (`.lavish/way-back/index.html`) is drawn and waits for that green light.
+
+## Round 3 as drawn (Claude's calls unless quoted above)
+
+- **One picture, two sizes.** Layers above the kernel stand in a timber house at dusk; the kernel and deeper are dug into the rock. The
+  little house is the same on its own lump of rock, one window per layer reached. Drawing: `way-in/house.js`; takes and references: `build.py`.
+- It drops on two chains when the run ends, swings, and its windows light from the top down. A plank ("Your whole stack", placeholder)
+  goes once the card is hidden. In a blind read without words, the first little house passed for an ornament.
+- In the house view it hangs on a dark plate (brown on brown was the review's worst clash); on a phone it tucks up behind the panel.
 - The end card moves down to make room. On a phone today the card covers the panel.
-- While the house is open, the answers in the panel are shortcuts to the rooms they landed in; Endless's history pages do the same.
-- The room nearest the middle is heard softly, and stepping in brings it up to full (no sound in the prototype).
-- Unmet critters are not marked (this drops round 1's dark shapes). The house ends at your deepest layer.
+- Answers in the panel are shortcuts to their rooms; unmet critters are not marked; the house ends at your deepest layer, on a closed hatch.
+- Proposed, not in the prototype: the room nearest the middle is heard softly, and stepping in brings it up to full.
+
+For the build: drawing the house took 0.14 to 0.46 s for a day and 0.35 to 1.0 s for 22 Endless layers, on a busy Mac. Draw it in pieces or in a
+worker, before it is needed. Not tried on a real phone.

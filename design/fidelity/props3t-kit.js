@@ -63,8 +63,15 @@ P3.seat = (vid, list) => {
   P3.seats[vid] = list;
 };
 const hash = (a, b) => { let h = (a * 374761393 + b * 668265263) | 0; h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
-/** The box of what shows of an object: hidden parts (a prop's sleeping creature) do not count. */
-const boxOf = (THREE, o) => { const b = new THREE.Box3(), q = new THREE.Box3(); o.updateMatrixWorld(true); o.traverseVisible((m) => { if (!m.isMesh) return; m.geometry.boundingBox ?? m.geometry.computeBoundingBox(); if (m.isInstancedMesh) { m.computeBoundingBox(); q.copy(m.boundingBox); } else q.copy(m.geometry.boundingBox); b.union(q.applyMatrix4(m.matrixWorld)); }); return b; };
+/** The box of what shows of an object. Hidden parts (a prop's sleeping creature) do not count, nor do parts shrunk to nothing: a drawing puts a part away by
+ * shrinking it to a thousandth and parking it 90 units off, and the Bounce frog's box once ran out of the picture with its hand (2026-12-27). A thing shrunk whole (it is leaving) keeps its box. */
+const NIL = 0.01;
+const boxOf = (THREE, o) => { const b = new THREE.Box3(), q = new THREE.Box3(); o.updateMatrixWorld(true);
+  const add = (m, all) => { if (!m.visible || (!all && m !== o && Math.max(Math.abs(m.scale.x), Math.abs(m.scale.y), Math.abs(m.scale.z)) < NIL)) return;
+    if (m.isMesh) { m.geometry.boundingBox ?? m.geometry.computeBoundingBox(); if (m.isInstancedMesh) { m.computeBoundingBox(); q.copy(m.boundingBox); } else q.copy(m.geometry.boundingBox); b.union(q.applyMatrix4(m.matrixWorld)); }
+    for (const c of m.children) add(c, all); };
+  add(o, false); if (b.isEmpty()) add(o, true); return b; };
+P3.boxOf = boxOf;
 const fits = (d, s) => (!s.only || s.only.includes(d.id)) && (!s.max || d.size.every((v, k) => v <= s.max[k] + 1e-6));
 /** The day's mix for a version: seat id -> prop id. Seats in order; each takes the day's next unused prop of its mount. */
 P3.mix = (vid, layer, day) => {

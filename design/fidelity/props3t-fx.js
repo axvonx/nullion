@@ -349,9 +349,8 @@ P3.after.push((ctx) => {
   const pivot = it.inst[k].pivot, THREE = ctx.kit.K.THREE;
   if (!a.c || a.c.pivot !== pivot) {
     if (a.c) end(a.c);
-    const obj = pivot.children[0], b = new THREE.Box3(); obj.updateMatrixWorld(true);
+    const obj = pivot.children[0], b = new THREE.Box3(), wb = P3.boxOf(THREE, obj); if (wb.isEmpty()) { a.c = null; return; } // nothing of it shows just now: it waits
     pivot.updateMatrixWorld(true); const toLocal = new THREE.Matrix4().copy(pivot.matrixWorld).invert();
-    const wb = new THREE.Box3().setFromObject(obj);
     for (let q = 0; q < 8; q++) b.expandByPoint((inv[q] ??= new THREE.Vector3()).set(q & 1 ? wb.max.x : wb.min.x, q & 2 ? wb.max.y : wb.min.y, q & 4 ? wb.max.z : wb.min.z).applyMatrix4(toLocal));
     const g = new THREE.Group(); pivot.add(g);
     const sz = b.getSize(new THREE.Vector3());
@@ -408,7 +407,8 @@ P3.after.push((ctx) => {
     if (window.SP_FX_OFF) { if (m.g) m.g.visible = false; continue; }
     if (!m.g) {
       const pivot = Object.entries(ctx.items).filter(([id]) => id === m.pid || id.split('@')[0] === m.pid).flatMap(([, it]) => it.inst).find((n) => n.pivot.visible)?.pivot; if (!pivot) { l.splice(l.indexOf(m), 1); continue; } // it has left since
-      const b = new THREE.Box3().setFromObject(pivot.children[0]), sz = b.getSize(new THREE.Vector3()); m.at = b.getCenter(new THREE.Vector3());
+      const b = P3.boxOf(THREE, pivot.children[0]); if (b.isEmpty()) { l.splice(l.indexOf(m), 1); continue; } // nothing of it shows just now
+      const sz = b.getSize(new THREE.Vector3()); m.at = b.getCenter(new THREE.Vector3());
       to.copy(eye).sub(m.at).setY(0).normalize(); m.at.addScaledVector(to, 0.5 * Math.min(sz.x, sz.z)); m.at.y = b.min.y + 0.55 * sz.y; // out of its middle, on our side
       const rows = globalThis.SP_PHONE ? globalThis.SP_PHONE.h / globalThis.SP_PHONE.grain : 170, a = m.at.clone().project(cam), e = m.at.clone().add(up).project(cam); m.unit = 1 / ((Math.abs(e.y - a.y) / 2) * rows); // metres a game pixel
       const rowOf = (v) => ((1 - v.y) / 2) * rows - (window.SP_DOWN || 0), foot = rowOf(m.at.clone().setY(b.min.y).project(cam)); let row = rowOf(a);
