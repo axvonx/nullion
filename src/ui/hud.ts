@@ -1483,7 +1483,7 @@ ${REVEAL_HTML}`;
         requestAnimationFrame(() => {
           const no = document.createElement('span');
           no.className = 'fb-rejected';
-          no.append(pixelIcon('cross'), text(res.spelling ? 'console.check-spelling' : 'console.rejected'));
+          no.append(pixelIcon('cross'), res.spelling ? text('console.check-spelling') : text('console.rejected'));
           const link = document.createElement('a');
           link.className = 'issue-link';
           link.href = url;
