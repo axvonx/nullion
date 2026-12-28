@@ -76,15 +76,16 @@ current layer over total layers, not sure)"; "make a few ideas for that endless 
 - A blind read (an AI agent, before the last fixes) read the number plate at once but not what it counted, and missed that the open house scrolls: hence
   the arrows and the roll as it opens. It has not seen the fixed version.
 
-## Round 5: little again (2026-12-28)
+## Rounds 5 and 6: the big house becomes a cottage (2026-12-28)
 
 Owner: "the little house is also quite big now, graphically speaking. try to slim it down with the textures, keep it honest to the "little
-house" so it looks charming rather than imposing and daunting, and texture things too (not sure how much that helps with 2D though, but maybe
-at least a little)". Read as the hanging house first; the big one was calmed to match (Claude's extension).
+house" so it looks charming rather than imposing and daunting, and texture things too". Round 5 shrank the hanging house: a misreading. Then,
+with a picture of the big house: "i was not referring to that little house in the small icon, that one was perfectly fine, although the expanded
+roof did look a little busy. revert to that and just make the on-hover expanded roof smaller, but this house was the one that looked way too
+expansive and large, make this one smaller/cosier, and revert that one".
 
-- **Hanging house, daily and Endless:** about two thirds the size on each side. Sagging mossy roof, crooked brick chimney, plank grain, grass, a
-  bush, roots under the rock; brown outlines instead of black. Signs use figures three pixels wide so they can stay small.
-- **House number** became a fraction on one plate (22 over 33).
-- **Big house:** thin frames and posts, one course of field stones instead of two of cut stone, a lower mossy roof with square attic windows, ivy,
-  bushes, a letter box, flecks in every material.
-- Scripts are now built into the page: an old copy open in a tab had loaded newer files and broken.
+- **Hanging house and the four Endless faces:** exactly as in round 4. Only the roof of the open one changed: lower, in two quiet tones.
+- **Big house:** rooms two thirds as wide and tall on a desktop (160x100 art pixels, were 240x150), a little smaller on a phone (70x152, were
+  84x182). Thin frames and posts, one course of field stones, a low mossy roof with two square windows, ivy, flecks in the materials.
+- **Around it:** sky, a tree, bushes, flowers, a fence and a letter box, so it reads as a cottage on a hill. A phone has no room for these.
+- Scripts are built into the page: an old copy open in a tab had loaded newer files and broken.
