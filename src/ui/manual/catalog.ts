@@ -23,6 +23,7 @@ import { hasModel } from '../../render/models/files';
 import { text } from '../../text';
 import { manualIconSvg } from '../manual-icon';
 import { button, isSecondFinger, make } from './dom';
+import { FOOT, PHONE_KIND, PhoneControls } from './phone';
 import { readPlace, writePlace } from './place';
 import { castUrl, figureOf, spriteFor } from './plate';
 import { howToReach } from './reach';
@@ -125,6 +126,8 @@ export class Catalog {
   private afterwards: (() => void) | null = null;
   private press: Press | null = null;
   private sized = '';
+  private phone: PhoneControls | null = null;
+  private slipped: string | null = null;
 
   /** `lost`: it cannot be drawn any more, and has to be given up. */
   constructor(grain: Grain, lost: () => void) {
@@ -154,6 +157,18 @@ export class Catalog {
       missing: (e) => reportError(e),
     }, { back: text('cabinet.page.shut') });
     this.wall.calm = reducedMotion();
+    if (PHONE_KIND) {
+      this.wall.plain = { foot: FOOT[PHONE_KIND], rail: PHONE_KIND === 'rail' };
+      this.phone = new PhoneControls(PHONE_KIND, {
+        file: (i) => this.file(HOWS[i]!), flip: () => this.flip(), show: (i) => this.show(WHICHES[i]!), jump: (i) => this.jump(i),
+        open: (i) => {
+          this.slipped = null;
+          this.act(i);
+          return this.slipped;
+        },
+      });
+      el.append(this.phone.el);
+    }
     canvas.addEventListener('webglcontextlost', () => signal.aborted || lost(), { signal });
     void sound.wantDrawers();
 
@@ -184,6 +199,7 @@ export class Catalog {
     this.life.abort();
     clearTimeout(this.typing);
     this.watch.disconnect();
+    this.phone?.dispose();
     this.wall.dispose();
     this.el.remove();
   }
@@ -203,6 +219,7 @@ export class Catalog {
 
   /** One step back: from an open drawer to the wall, from a search to all of it. False when there is nothing to step back from. */
   back(): boolean {
+    if (this.phone?.close()) return true;
     if (this.shown) this.pushBack();
     else if (this.query || this.line.value) this.search('');
     else return false;
@@ -260,6 +277,7 @@ export class Catalog {
     this.sort();
     this.wall.file(this.cells.map((c) => c.front), { row, roll, answers: this.query !== '' });
     this.settings();
+    this.phone?.fill(this.cells);
     this.byDrum = false;
     this.chosen = null;
     this.last = -1;
@@ -301,6 +319,7 @@ export class Catalog {
     this.keys.dial.setAttribute('aria-label', `${text('cabinet.filing.label')}: ${hows[HOWS.indexOf(how)]}`);
     this.keys.latch.setAttribute('aria-label', `${text('cabinet.wall.latch')}: ${whiches[WHICHES.indexOf(which)]}`);
     this.keys.turn.setAttribute('aria-label', `${text('cabinet.wall.order')}: ${ends[Number(this.turned[how])]}`);
+    this.phone?.set({ hows, how: HOWS.indexOf(how), ends, turned: this.turned[how], whiches, which: WHICHES.indexOf(which), sections: this.sections.map((section) => ({ section, note: noteOf(section, which) })) });
     this.grip.setAttribute('aria-valuemin', '1');
     this.grip.setAttribute('aria-valuemax', String(names.length));
   }
@@ -418,6 +437,7 @@ export class Catalog {
     this.last = i;
     sound.playDrawer('locked');
     sound.playDrawer('paper', { wait: 0.3, gain: 0.8 });
+    this.slipped = words;
     this.wall.tell(i, words);
     this.say(words);
   }
@@ -642,6 +662,10 @@ export class Catalog {
     if (!w || !h || now === this.sized) return;
     this.sized = now;
     this.wall.size(w, h, dense, CLOSE);
+    if (this.phone) {
+      this.phone.el.hidden = !this.wall.phone;
+      el.classList.toggle('is-plain', this.wall.phone);
+    }
   }
 
   // ---- the drum
@@ -680,6 +704,16 @@ export class Catalog {
     this.last = -1;
     this.announceDrum();
   }
+  private jump(i: number): void {
+    sound.playDrawer('notch', { gap: 0.03 });
+    this.byDrum = false;
+    this.last = -1;
+    this.wall.scrollTo(this.rowOf(i ? this.starts[i]! : 0));
+    this.chosen = { section: i, goal: this.wall.goal };
+    this.drumTo = i;
+    this.phone?.scrollTo(i);
+    this.phone?.here(i);
+  }
   private nudge(by: number): void {
     this.byDrum = true;
     this.drum.nudge(by);
@@ -692,6 +726,7 @@ export class Catalog {
   }
   private announceDrum(): void {
     const s = this.sections[this.drumTo];
+    this.phone?.here(this.drumTo);
     this.grip.setAttribute('aria-valuenow', String(this.drumTo + 1));
     if (s) this.grip.setAttribute('aria-valuetext', s.sealed ? text('cabinet.wheel.sealed', { name: s.name }) : s.name);
   }

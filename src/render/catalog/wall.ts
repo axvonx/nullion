@@ -80,6 +80,8 @@ export class Wall {
   readonly panel: Panel;
   cols = 5;
   phone = false;
+  /** TRIAL: plain controls on a phone: px they take at the bottom, and whether the wall makes room for a rail at the right. */
+  plain: { foot: number; rail: boolean } | null = null;
   private corner = 0;
   /** In rows: where it is, and where it is going. */
   at = 0;
@@ -363,8 +365,8 @@ export class Wall {
     v.w = phone ? wall + 1.3 : wall + 13;
     v.h = (v.w * h) / w;
     this.corner = phone ? corner : 0;
-    const foot = phone ? 4 : 0, free = phone ? (corner * v.w) / w : 0;
-    v.left = phone ? -wall / 2 : -v.w / 2 + 1.5;
+    const plain = phone ? this.plain : null, foot = plain ? (plain.foot * v.w) / w : phone ? 4 : 0, free = phone ? (corner * v.w) / w : 0;
+    v.left = phone ? -wall / 2 - (plain?.rail ? 0.55 : 0) : -v.w / 2 + 1.5;
     v.line = (phone ? v.w - 1.5 : wall - 1.2) - free;
     v.lineX = (phone ? 0 : v.left + wall / 2) - free / 2;
     v.first = v.h / 2 - BEAM;
@@ -402,7 +404,7 @@ export class Wall {
     for (const p of this.places) p.i = -2;
     this.pageVersion = -1;
     this.roll = null;
-    this.panel.build({ phone, w: v.w, h: v.h, far: v.far, left: v.left, wall, foot, line: v.line, lineX: v.lineX });
+    this.panel.build({ phone, plain: plain !== null, w: v.w, h: v.h, far: v.far, left: v.left, wall, foot, line: v.line, lineX: v.lineX });
     for (let c = 0; c < cols; c++) {
       this.shoot(`any|${c}`, null, 7 + c, c);
       this.shoot(`hole|${c}`, null, 7 + c, c, true);

@@ -54,6 +54,7 @@ type Part = Control['at'];
 
 export interface Room {
   phone: boolean;
+  plain: boolean;
   /** Inches: the window at the wall, the eye's distance, and the wall's left edge and width. */
   w: number;
   h: number;
@@ -208,7 +209,8 @@ export class Panel {
     beam.position.set(0, top - 2.35, 0);
     sill.add(own(block(3, v.h + 6, 2.2, 0.16, 'y', 57, FRAME), s.frame, v.left - 1.52, 0, 0.4));
     sill.visible = !v.phone;
-    if (v.phone) this.buildRow(v, own);
+    if (v.plain) this.con.clear();
+    else if (v.phone) this.buildRow(v, own);
     else {
       const right = v.left + v.wall, room = v.w / 2 - right;
       con.add(own(block(room + 1, v.h + 2, 2.4, 0.2, 'y', 54, FRAME), s.frame, 0.5, 0, 0.5));
