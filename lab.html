@@ -1,8 +1,8 @@
 <!doctype html><meta charset="utf-8"><title>lab</title>
 <style>body{margin:0;background:#888;font:12px sans-serif}#f{display:flex;gap:8px;align-items:flex-start}iframe{border:0;transform-origin:0 0}#b button{margin:2px}</style>
-<div id="b"></div><div id="f"></div><pre id="o"></pre>
+<div id="b"></div><div id="f" aria-hidden="true"></div><pre id="o"></pre>
 <script>
-const P=new URLSearchParams(location.search),k=+(P.get('k')||1),fr=[];
+localStorage.clear();sessionStorage.clear();const P=new URLSearchParams(location.search),k=+(P.get('k')||1),fr=[];
 for(const s of (P.get('s')||'390x844').split(',')){const [w,h]=s.split('x').map(Number);const d=document.createElement('div');d.style.cssText=`width:${w*k}px;height:${h*k}px;overflow:hidden;flex:none`;const i=document.createElement('iframe');i.width=w;i.height=h;i.style.transform=`scale(${k})`;i.src='index.html?'+(P.get('q')||'finish=usual');d.append(i);f.append(d);fr.push(i);
 i.onload=()=>{const e=i.contentDocument.createElement('style');e.textContent='[class^="dbg"],[class*=" dbg"],aside{display:none!important}';i.contentDocument.head.append(e)}}
 const each=fn=>fr.map(i=>fn(i.contentWindow,i.contentDocument));
