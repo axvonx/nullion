@@ -1078,7 +1078,7 @@ ${REVEAL_HTML}`;
     });
   }
 
-  /** Whether the world can be seen: the intro covers it for most of its length, and Endless's last screen for good, and then the scene need not draw. */
+  /** Whether the world can be seen: the intro covers it for most of its length, and Endless's last screen while the player is at it, and then the scene need not draw. */
   get worldShows(): boolean {
     return (this.intro?.worldShows ?? true) && !this.singularity.hidesWorld;
   }
@@ -1101,24 +1101,23 @@ ${REVEAL_HTML}`;
     const { game: g, scene } = this;
     enforce(g && scene, 'Hud.visitRoom before bind() and setGame()');
     const last = layerIndexAt(g.depth, g.mode) === room;
-    if (this.finalePlayed) {
-      this.singularity.aside(!last);
-      if (last) return; // the way back to the bottom of Endless is to its last screen
-    }
+    if (this.finalePlayed) this.singularity.aside(!last); // the way back to the bottom of Endless is to its last screen
     scene.visit(last ? g.depth : layersFor(g.mode)[room]!.from);
   }
 
   /** What the room the player stands in looks like now: the world, or Endless's last screen. */
   private roomView(): RoomView {
+    const W = window.innerWidth, H = Math.max(window.innerHeight, document.documentElement.clientHeight || 0);
     if (this.finalePlayed && !this.singularity.isAside) {
       const image = this.singularity.picture();
       enforce(image, 'hud: the last screen has no picture');
-      const img = image instanceof HTMLImageElement;
-      return { image, w: img ? image.naturalWidth : image.width, h: img ? image.naturalHeight : image.height, cursor: false };
+      const [iw, ih] = image instanceof HTMLImageElement ? [image.naturalWidth, image.naturalHeight] : [image.width, image.height];
+      const k = Math.min(iw / W, ih / H); // it covers the screen, whatever its own shape
+      return { image, x: (iw - W * k) / 2, y: (ih - H * k) / 2, w: W * k, h: H * k, cursor: false };
     }
-    const image = this.canvas, W = window.innerWidth, H = Math.max(window.innerHeight, document.documentElement.clientHeight || 0);
+    const image = this.canvas;
     const scale = pixelScale(W, H, window.devicePixelRatio);
-    return { image, w: Math.min(image.width, W / scale), h: Math.min(image.height, H / scale), cursor: true };
+    return { image, x: 0, y: 0, w: Math.min(image.width, W / scale), h: Math.min(image.height, H / scale), cursor: true };
   }
 
   /**
@@ -1134,7 +1133,7 @@ ${REVEAL_HTML}`;
     }
     this.house.update(now);
     // back at the end of Endless: its words, and the card under them
-    if (this.finalePlayed && this.card.isShown && this.card.isStowed && !this.house.isOpen && !this.singularity.isAside) this.card.stow(false, true);
+    if (this.finalePlayed && this.card.isShown && !this.house.isOpen && !this.singularity.isAside) this.card.backToWords();
   }
 
   private houseOf(g: Game, face: HouseRun['face']): HouseRun {

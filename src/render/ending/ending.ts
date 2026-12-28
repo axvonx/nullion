@@ -99,6 +99,7 @@ export class Ending {
   private slow = { ms: 0, n: 0 };
   private rh = 0;
   private dirty = true;
+  private shown = true;
   /** What lies in each slot: the room, and when its picture came (ms; 0: not yet). */
   private readonly slots = Array.from({ length: SLOTS }, () => ({ room: -1, came: 0 }));
 
@@ -146,6 +147,7 @@ export class Ending {
     const wide = window.innerWidth >= window.innerHeight;
     img.src = `${BASE}still-${wide ? 'wide' : 'phone'}.webp`;
     this.standing = img;
+    this.show(this.shown);
     this.host?.append(img);
   }
 
@@ -301,6 +303,7 @@ export class Ending {
   }
 
   show(on: boolean) {
+    this.shown = on; // the picture that stands in for it may come later
     for (const el of [this.canvas, this.standing]) if (el) el.style.visibility = on ? '' : 'hidden';
   }
 

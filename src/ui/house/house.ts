@@ -38,6 +38,8 @@ export interface HouseRun {
 
 export interface RoomView {
   readonly image: HTMLCanvasElement | HTMLImageElement;
+  readonly x: number;
+  readonly y: number;
   readonly w: number;
   readonly h: number;
   readonly cursor: boolean;
@@ -299,10 +301,10 @@ export class House {
 
   /** The end of Endless looks like nothing in its room's still, so its picture stays as it was left. */
   private keep() {
-    const { image, w, h, cursor } = this.host.view();
+    const { image, x, y, w, h, cursor } = this.host.view();
     if (cursor || w <= 0 || h <= 0) return;
     const [c, g] = sheet(480, Math.round((480 * h) / w));
-    g.drawImage(image, 0, 0, w, h, 0, 0, c.width, c.height);
+    g.drawImage(image, x, y, w, h, 0, 0, c.width, c.height);
     this.left = { room: this.at, picture: c };
   }
 
@@ -675,7 +677,7 @@ export class House {
       if (i === this.at) {
         // the room you are in goes on living: it is the world's own picture
         live = this.host.view();
-        if (live.w > 0 && live.h > 0) g.drawImage(live.image, 0, 0, live.w, live.h, x, y, w, h);
+        if (live.w > 0 && live.h > 0) g.drawImage(live.image, live.x, live.y, live.w, live.h, x, y, w, h);
       } else if (picture) g.drawImage(picture, x, y, w, h);
       else {
         g.fillStyle = run.rooms[i]!.tint;

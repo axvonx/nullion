@@ -850,9 +850,16 @@ describe("the Audio Driver's music", () => {
         return { s, room: d.at };
       });
     };
-    return { d, step, fall, cues };
+    return { d, step, fall, cues, last: () => heard.at(-1) };
   }
   const drivers = DAILY.findIndex((l) => l.id === 'drivers');
+
+  it('is let go of when the world is covered: nothing in it is heard', () => {
+    const w = world();
+    expect(w.step(25)).not.toBeNull();
+    w.d.unseen();
+    expect(w.last()).toBeNull();
+  });
 
   it('comes up from below as a dive nears its room, and goes away overhead as one leaves', () => {
     const w = world();

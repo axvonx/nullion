@@ -277,7 +277,12 @@ export class EndCard {
     };
     syncManualBadges();
     manualStore.subscribe(syncManualBadges);
-    this.els.eodHide.addEventListener('click', () => this.stow(true));
+    this.els.eodHide.addEventListener('click', () => {
+      const { endTop } = this.els;
+      if (!this.ending || endTop.hidden) return this.stow(true);
+      endTop.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'start' }); // what lies behind it is the page above
+      endTop.focus({ preventScroll: true });
+    });
     this.els.eodShow.addEventListener('click', () => this.stow(false));
     popPixels(this.els.endlessBtn);
     this.els.copy.addEventListener('click', () => {
@@ -378,6 +383,14 @@ export class EndCard {
       this.els.endTop.hidden = true;
       this.host.ending(null);
     }
+  }
+
+  /** The player is at the last screen again, from another room: at its words. */
+  backToWords() {
+    if (!this.ending || !this.els.endTop.hidden) return;
+    if (this.stowed) return this.stow(false);
+    this.openEnding(); // the card was opened over the house
+    this.els.endTop.focus({ preventScroll: true });
   }
 
   /** Its first page is the words, where they are behind it; over another room of the run it is the card alone. */
@@ -685,7 +698,7 @@ export class EndCard {
     if (g.rules.persistsRun) {
       if (hook.best) {
         const frames = framesLabel(hook.best.depth);
-        // On the last screen the run's frames stand right above it.
+        // On the last screen the run's frames stand above it.
         bestEl.textContent = !hook.best.isNew ? text('end-card.endless.best', { frames }) : bottom ? text('end-card.ending.new-best') : text('end-card.endless.new-best', { frames });
         bestEl.classList.toggle('is-new', hook.best.isNew);
         bestEl.hidden = false;

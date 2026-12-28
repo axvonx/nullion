@@ -67,18 +67,24 @@
 #app.end-up .house-big { z-index: 43; }
 
 #app.in-singularity.end-up .bar {
-  z-index: 53;
+  z-index: 49; /* over the card, under Settings and the menu (50 and up) */
   translate: 0 calc((var(--end-down) - 1) * (var(--card-top, 60px) + 24px));
 }
 
 #app.end-up:not(.end-down) .bar { visibility: hidden; }
+
+/* Something to tell is over the card, and can be closed. */
+#app.in-singularity.end-up .notice {
+  z-index: 50;
+  pointer-events: auto;
+}
 
 #app.in-singularity .console.is-ending:not(:has(.result.stowed)) {
   --under-bar: var(--card-top, 60px);
   mask-image: linear-gradient(transparent calc(var(--under-bar) - 12px), #000 var(--under-bar));
   position: fixed;
   inset: 0;
-  z-index: 52;
+  z-index: 48;
   width: auto;
   max-width: none;
   height: auto;
@@ -91,7 +97,6 @@
   filter: none;
   transform: none;
   overflow: hidden auto;
-  scroll-snap-type: y proximity;
   scrollbar-width: none;
 }
 
@@ -150,7 +155,6 @@
   min-height: calc(100dvh / var(--ui, 1));
   margin: 0 auto;
   padding: calc(var(--card-top, 60px) + 6px) 16px 60px;
-  scroll-snap-align: start;
 }
 
 /* Its panel is the only thing between the picture and the words on it. */

@@ -2019,7 +2019,8 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       expect(h.hud.worldShows).toBe(false);
       rooms()[4]!.click();
       settle();
-      expect(h.scene.visits).toEqual([layersFor('endless')[4]!.from]);
+      const fourth = layersFor('endless')[4]!.from;
+      expect(h.scene.visits).toEqual([fourth]);
       expect(h.hud.worldShows).toBe(true);
       expect(h.hud.wandering).toBe(true);
 
@@ -2035,10 +2036,24 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       settle();
       rooms().at(-1)!.click();
       settle();
-      expect(h.scene.visits).toHaveLength(1);
+      expect(h.scene.visits).toEqual([fourth, g.depth]); // unseen: the manual and the echo of sounds go by where the player is
       expect(h.hud.worldShows).toBe(false);
       expect(h.hud.wandering).toBe(false);
       expect(card.matches('.folding, .stowed')).toBe(false);
+      expect(h.$('[data-el="endTop"]').hidden).toBe(false);
+      expect(down()).toBe(0);
+      expect(document.activeElement).toBe(h.$('[data-el="endTop"]')); // not left on the bar, which is gone
+
+      // The card opened over the house has its words again once the player is back at them.
+      screen.scrollTop = 800;
+      screen.dispatchEvent(new Event('scroll'));
+      h.$<HTMLButtonElement>('.house-key').click();
+      settle();
+      vi.advanceTimersByTime(400);
+      h.$<HTMLButtonElement>('[data-el="eodShow"]').click();
+      expect(h.$('[data-el="endTop"]').hidden).toBe(true);
+      rooms().at(-1)!.click();
+      settle();
       expect(h.$('[data-el="endTop"]').hidden).toBe(false);
       expect(down()).toBe(0);
 
