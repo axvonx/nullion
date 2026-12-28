@@ -1,3 +1,4 @@
+import { sound } from '../../audio/sound';
 import { enforce } from '../../core/enforce';
 import { STACK_ORDER, type LayerId } from '../../core/layers';
 import { manualEntryById, manualStore, type ManualEntry } from '../../game/manual';
@@ -53,6 +54,7 @@ export class Cabinet {
     this.cover.append(this.page.el);
     this.cover.hidden = true;
     this.el.append(this.desk, this.cover);
+    void sound.wantDrawers(); // for a place that is tried in vain
     this.wide.addEventListener('change', () => this.standWheel(), { signal: this.life.signal });
   }
 

@@ -1,16 +1,14 @@
 import {
-  type DirectionalLight, FramebufferTexture, Group, Mesh, type MeshStandardMaterial, type Object3D, OrthographicCamera, PerspectiveCamera, PlaneGeometry, Raycaster, Scene, Vector2, Vector3,
+  type DirectionalLight, FramebufferTexture, Group, Mesh, MeshBasicMaterial, type Object3D, OrthographicCamera, Path, PerspectiveCamera, Raycaster, Scene, ShadowMaterial, Shape, ShapeGeometry, Vector2, Vector3,
   type WebGLRenderer, type WebGLRenderTarget,
 } from 'three';
 import { Baker, overPixels, Quad } from './bake';
-import { type Card, Drawer, type Front, Fronts, HIGH, soul, WIDE } from './front';
-import { chance, clamp, ease, mix, sheet } from './kit';
+import { type Card, Drawer, FRONT, type Front, Fronts, HIGH, soul, WIDE } from './front';
+import { HEAVES, STILL, stuck, STUCK_SECS } from '../../game/stuck';
+import { chance, clamp, mix } from './kit';
 import { type OpenedHooks, Opened, type Page, type View } from './opened';
 import { type Control, type Name, Panel, type Setting } from './panel';
-import { BLUE, paper } from './paper';
-import { writeLines } from './pen';
-import { type Grain, lit, renderer, type Stuff, stuff } from './stuff';
-import { scuff } from './wear';
+import { type Grain, lit, renderer, stuff } from './stuff';
 
 /**
  * The card catalog as it is drawn: a wall of drawers that scrolls between a beam and its controls, and the drawer that is open. It is told
@@ -66,14 +64,23 @@ interface Roll {
   landed: boolean[];
 }
 
+/** A sheet with a hole for one drawer in it, wide enough to cover those beside it. Under it, where the frame is the next one's, the hole ends with its front. */
+function ringed(): ShapeGeometry {
+  const box = <T extends Path>(p: T, x: number, low: number, y: number): T => {
+    p.moveTo(-x, low).lineTo(x, low).lineTo(x, y).lineTo(-x, y).closePath();
+    return p;
+  }, s = box(new Shape(), WIDE * 1.5, HIGH * -1.5, HIGH * 1.5);
+  s.holes.push(box(new Path(), WIDE / 2, FRONT[1] / -2, HIGH / 2));
+  return new ShapeGeometry(s);
+}
+
 /** Inches: the beam over the drawers, the sill under them, and the margin beside them. */
 const BEAM = 4.1, SILL = 1.1;
-/** How far a drawer stands out that is under the pointer, that was searched for, and that says it is locked. */
-const REACHED = 1.15, ANSWER = 0.35, STUCK = 1.5;
+/** How far a drawer stands out that is under the pointer, and that was searched for. */
+const REACHED = 1.15, ANSWER = 0.35;
 /** For drawing drawers anew, in ms a frame: while it moves, and when it stands still. */
 const BUSY = 4, IDLE = 9;
 const DENSEST = 2;
-const HINT = 4.6;
 
 export class Wall {
   readonly opened: Opened;
@@ -92,7 +99,6 @@ export class Wall {
   baked = 0;
 
   private readonly gl: WebGLRenderer;
-  private readonly s: Stuff;
   private readonly fronts: Fronts;
   private readonly baker: Baker;
   private readonly lamp: DirectionalLight;
@@ -107,6 +113,9 @@ export class Wall {
   private readonly studio = new Group();
   private readonly top = new Group();
   private readonly sitter: Drawer;
+  private readonly around = ringed();
+  private readonly unseen = new MeshBasicMaterial({ colorWrite: false });
+  private readonly shadow = new ShadowMaterial({ opacity: 0.5 });
   private readonly spare: Drawer[] = [];
   private readonly places: Place[] = [];
   private readonly laid = new Group();
@@ -123,8 +132,8 @@ export class Wall {
   private list: readonly (Front | null)[] = [];
   private answers = false;
   private roll: Roll | null = null;
-  private readonly slip: Mesh<PlaneGeometry, MeshStandardMaterial>;
-  private hint: { i: number; t: number } | null = null;
+  /** The drawers that were tried and will not open: since when, how much they give, and how far out they stood. */
+  private readonly tries = new Map<number, { since: number; much: number; from: number }>();
 
   private cssW = 0;
   private cssH = 0;
@@ -143,7 +152,7 @@ export class Wall {
 
   constructor(private readonly canvas: HTMLCanvasElement, grain: Grain, private readonly o: WallHooks, words: { back: string }) {
     this.gl = renderer(canvas);
-    const { scene, flat } = this, s = (this.s = stuff(grain));
+    const { scene, flat } = this, s = stuff(grain);
     this.lamp = lit(scene, this.gl);
     this.baker = new Baker(this.gl);
     this.fronts = new Fronts(s, () => this.wake());
@@ -152,10 +161,7 @@ export class Wall {
     this.opened = new Opened(this.fronts, s, hooks, words);
     this.sitter = this.fronts.drawer();
     this.studio.add(this.sitter.group);
-    this.slip = new Mesh(new PlaneGeometry(4.3, 2.5), s.card(sheet(688, 400).canvas));
-    this.slip.visible = false;
-    this.slip.castShadow = true;
-    this.top.add(...this.opened.objects, this.slip);
+    this.top.add(...this.opened.objects);
     scene.add(this.loose, this.studio, this.panel.group, this.top);
     flat.add(this.laid, this.deckOn.mesh, this.pageOn.mesh);
     this.fitTimer = window.setTimeout(() => this.misbehave(), 1200);
@@ -204,7 +210,7 @@ export class Wall {
     this.list = list;
     this.answers = answers;
     this.picked = this.over = -1;
-    this.dropHint();
+    this.tries.clear();
     this.goal = this.at = clamp(row, 0, this.most);
     this.roll = roll && !this.still && was.length ? { was, from, t: 0, long: answers ? 5 : 9, secs: answers ? 0.55 : 0.95, ticks: [], landed: [] } : null;
     this.wake();
@@ -231,29 +237,12 @@ export class Wall {
     else if (r > this.goal + this.v.rows - 1) this.scrollTo(r - this.v.rows + 1);
   }
 
-  /** A locked drawer that was tried: it rattles, and a slip comes out. */
-  tell(i: number, words: string): void {
-    const g = sheet(688, 400), m = this.slip.material;
-    paper(g, 688, 400, { base: '#f7f3e6', age: 0.4 });
-    g.strokeStyle = 'rgba(90,130,190,.35)';
-    for (let y = 92; y < 400; y += 66) {
-      g.beginPath();
-      g.moveTo(0, y);
-      g.lineTo(688, y);
-      g.stroke();
-    }
-    scuff(g, 688, 400, i);
-    g.fillStyle = BLUE;
-    writeLines(g, words, 34, 82, 78, 620, 66, 1 + Math.floor(chance(words) * 50));
-    this.slip.material = this.s.card(g.canvas);
-    m.map?.dispose();
-    m.dispose();
-    this.hint = { i, t: 0 };
+  /** A drawer that will not open was tried, one that gives by `much` of its way. False while it still shakes from the last time. */
+  strain(i: number, much = 1): boolean {
+    if (this.tries.has(i)) return false;
+    this.tries.set(i, { since: performance.now(), much, from: this.places.find((p) => p.i === i)?.out ?? 0 });
     this.wake();
-  }
-  private dropHint(): void {
-    this.hint = null;
-    this.slip.visible = false;
+    return true;
   }
 
   // ---- a drawer that opens
@@ -266,7 +255,7 @@ export class Wall {
   /** Takes drawer `i` out, a little (`t`), to be pulled on or opened. */
   take(i: number, front: Extract<Front, { kind: 'thing' | 'guide' }>, page: Page, t = 0): void {
     this.out = i;
-    this.dropHint();
+    this.tries.clear();
     this.lean.x = this.lean.y = 0;
     this.opened.take(front, page, this.spot(i), t, this.view);
   }
@@ -301,7 +290,7 @@ export class Wall {
     const all = open ? this.top : this.panel.group;
     all.updateMatrixWorld(true);
     for (const h of ray.intersectObject(all, true)) {
-      if (h.object === this.slip || !shows(h.object, all)) continue;
+      if (!shows(h.object, all)) continue;
       if (!open) {
         const c = this.panel.part(h.object, h.uv);
         return c ?? { at: 'nothing' };
@@ -433,15 +422,10 @@ export class Wall {
 
   private frame(dt: number): boolean {
     let busy = false;
-    const { roll, hint, panel, opened, lean } = this;
+    const { roll, tries, panel, opened, lean } = this;
     if (roll) {
       roll.t += dt;
       if (roll.t > roll.secs + this.cols * 0.07) this.roll = null;
-      busy = true;
-    }
-    if (hint) {
-      hint.t += dt;
-      if (hint.t > HINT) this.dropHint();
       busy = true;
     }
     if (this.at !== this.goal) {
@@ -454,7 +438,8 @@ export class Wall {
     }
     const drum = this.o.drum(dt * 1000);
     busy = panel.step(dt, drum.pos) || drum.moving || busy;
-    busy = this.lay(dt) || busy;
+    busy = this.lay(dt) || tries.size > 0 || busy;
+    for (const [i, { since }] of tries) if (this.last - since >= (this.still ? STILL.secs : STUCK_SECS) * 1000) tries.delete(i); // it was laid shut
     busy = opened.step(dt, this.view, this.held) || busy;
 
     const open = opened.group.visible, x = this.still ? 0 : lean.toX, y = this.still ? 0 : lean.toY, leans = open && Math.abs(x - lean.x) + Math.abs(y - lean.y) > 0.01;
@@ -522,12 +507,12 @@ export class Wall {
       gl.render(scene, eye);
       panel.alone(false);
     }
-    if (opened.group.visible || this.slip.visible) {
+    if (opened.group.visible) {
       gl.clearDepth();
       this.only(this.top);
       shadows();
       near.layers.set(0);
-      gl.render(scene, opened.group.visible ? near : eye);
+      gl.render(scene, near);
       if (rests) {
         if (!this.pagePicture || this.pagePicture.image.width !== v.W || this.pagePicture.image.height !== v.H) {
           this.pagePicture?.dispose();
@@ -536,7 +521,7 @@ export class Wall {
         gl.copyFramebufferToTexture(this.pagePicture);
         this.pageVersion = opened.version;
       }
-      if (opened.group.visible) this.creature();
+      this.creature();
     }
     this.only(this.loose, panel.group, this.top);
   }
@@ -585,9 +570,20 @@ export class Wall {
     }
   }
 
+  /** A drawer with the wall around it, unseen, which hides what of its frame and its hole lies behind the drawers beside it: those are only pictures. */
+  private walled(): Drawer {
+    const d = this.fronts.drawer(), around = new Mesh(this.around, this.unseen);
+    around.position.z = 0.09; // just behind the face of its frame
+    around.renderOrder = -1;
+    d.shade = new Mesh(this.around, this.shadow);
+    d.shade.receiveShadow = true;
+    d.shade.position.z = 0.1;
+    d.group.add(around, d.shade);
+    return d;
+  }
   private raise(p: Place): Drawer {
     if (!p.drawer) {
-      p.drawer = this.spare.pop() ?? this.fronts.drawer();
+      p.drawer = this.spare.pop() ?? this.walled();
       this.loose.add(p.drawer.group);
     }
     p.drawer.dress(p.front, p.i);
@@ -616,7 +612,7 @@ export class Wall {
 
   /** Lays the pictures out, and takes those that are wanted. True while anything moves or is missing. */
   private lay(dt: number): boolean {
-    const { v, cols, places, list, tiles, hint, opened, still } = this, roll = this.roll, high = Math.ceil(v.rows) + 2, began = performance.now();
+    const { v, cols, places, list, tiles, tries, opened, still } = this, roll = this.roll, high = Math.ceil(v.rows) + 2, began = performance.now();
     const wants: { near: number; key: string; f: Front | null; i: number; col: number; hole: boolean }[] = [], keyOf = (f: Front | null, i: number, c: number) => `${f?.id ?? 'plain'}|${i}|${c}|${this.rest(f)}`;
     this.stand(high * cols);
     this.alive = 0;
@@ -649,19 +645,25 @@ export class Wall {
           p.front = f;
           this.lower(p);
         }
-        const gone = opened.group.visible && this.out === i && !roll, tried = !roll && hint?.i === i ? hint : null, opens = f?.kind === 'thing' || f?.kind === 'guide';
-        const want = tried ? (f?.kind === 'title' ? 0.3 : STUCK) : !roll && opens && (this.over === i || this.picked === i) ? REACHED : !roll && this.picked === i ? ANSWER : this.rest(f);
+        const gone = opened.group.visible && this.out === i && !roll, tried = roll ? undefined : tries.get(i), opens = f?.kind === 'thing' || f?.kind === 'guide';
+        const want = !roll && opens && (this.over === i || this.picked === i) ? REACHED : !roll && this.picked === i ? ANSWER : this.rest(f);
+        let shake = 0, tilt = 0;
         p.out += (want - p.out) * (still ? 1 : Math.min(1, dt * 13));
         if (Math.abs(want - p.out) > 0.005) busy = true;
         else p.out = want;
+        if (tried) {
+          const t = (this.last - tried.since) / 1000, pose = stuck(t, still), { much } = tried;
+          p.out = pose.out * much + tried.from * clamp(1 - t / HEAVES[0].at);
+          tilt = pose.turn * much;
+          shake = pose.x * much;
+        }
         if (!roll && !gone && (p.out !== this.rest(f) || p.fit || tried)) {
           const d = this.raise(p), x = v.left + (c + 0.5) * WIDE;
           this.alive++;
           d.group.position.set(x, y, 0);
-          d.pose(p.out, p.jx, p.jz);
-          if (tried && tried.t < 0.3 && !still) d.slide.position.z += Math.sin(tried.t * 60) * 0.12;
+          d.shade!.visible = tried !== undefined;
+          d.pose(p.out, p.jx + shake, p.jz, tilt);
           p.quad.hide();
-          if (tried) this.showSlip(tried.t, x, y, d.slide.position.z);
           continue;
         }
         this.lower(p);
@@ -694,17 +696,6 @@ export class Wall {
     }
     this.forgetOld();
     return busy || wants.length > 0;
-  }
-
-  private showSlip(t: number, x: number, y: number, z: number): void {
-    const { slip } = this, up = ease((t - 0.12) / 0.3) * (1 - ease((t - HINT + 0.4) / 0.3));
-    slip.visible = true;
-    slip.position.set(x, y + 0.55, z + 0.6 + up * 0.5);
-    slip.scale.setScalar(Math.max(0.01, up * 1.2));
-    slip.rotation.z = -0.03;
-    // at the edge of a phone it would hang out of the window
-    const room = this.v.w / 2 - 2.9;
-    slip.position.x = clamp(x, -room, room);
   }
 
   /** How many rows a column has rolled, with its ticks and its landing. */

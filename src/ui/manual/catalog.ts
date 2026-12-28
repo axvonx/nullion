@@ -26,8 +26,8 @@ import { Bar, BAR } from './bar';
 import { button, isSecondFinger, make } from './dom';
 import { readPlace, writePlace } from './place';
 import { castUrl, figureOf, spriteFor } from './plate';
-import { howToReach } from './reach';
 import { stampDate } from './stamp';
+import { playStuck } from './stuck-sound';
 import { buzz } from './wheel';
 
 /** What it takes to stand the catalog up; rejects with Missing where that is not to be had. */
@@ -62,6 +62,8 @@ const SWIPE = 40, TURN = 0.011;
 const TRAIL = 90, COAST = 260;
 /** ms after the last letter typed until it is searched for. */
 const TYPED = 220;
+/** Of what a locked drawer gives when it is pulled, how much one does under a seal. */
+const SEALED = 0.45;
 /** What the × at the upper right takes up, in CSS px. */
 const CLOSE = 52;
 
@@ -375,7 +377,7 @@ export class Catalog {
     return Math.floor(cell / this.wall.cols);
   }
 
-  /** To a creature's drawer, which opens if it was found; else its slip comes out. */
+  /** To a creature's drawer, which opens if it was found; else it is stuck. */
   private goTo(e: ManualEntry, here?: LayerId): void {
     const at = homes(e), found = manualStore.isFound(e.id), met = at.filter((l) => manualStore.hasLayer(e.id, l)), reached = at.filter((l) => manualStore.hasReached(l));
     const layer = [here, ...met, ...reached].find((l): l is LayerId => l !== undefined && at.includes(l) && (!found || met.includes(l))) ?? at[0];
@@ -401,31 +403,28 @@ export class Catalog {
     return s.layer;
   }
 
+  /** How far to the side a drawer is heard. */
+  private panOf(i: number): number {
+    return ((i % this.wall.cols) / this.wall.cols - 0.5) * 0.8;
+  }
+
   /** A drawer is tried. */
   private act(i: number): void {
     const c = this.cells[i];
     if (!c || this.shown) return;
-    const { front, slot } = c;
+    const { front } = c;
     if (front.kind === 'thing' || front.kind === 'guide') {
       this.takeOut(i, front, 0);
       this.unfold();
       return;
     }
-    let words: string;
-    if (front.kind === 'title') {
-      if (!front.sealed) return;
-      words = howToReach(this.sections[c.section]!.id);
-    } else {
-      const { entry } = slot!;
-      words = manualStore.isFound(entry.id) ? text('cabinet.slip.elsewhere') : (entry.rumour ?? text('cabinet.slip.nothing'));
-    }
+    if (front.kind === 'title' && !front.sealed) return;
     this.wall.reveal(i);
     this.wall.picked = -1;
     this.last = i;
-    sound.playDrawer('locked');
-    sound.playDrawer('paper', { wait: 0.3, gain: 0.8 });
-    this.wall.tell(i, words);
-    this.say(words);
+    if (!this.wall.strain(i, front.kind === 'title' ? SEALED : 1)) return;
+    playStuck(this.panOf(i), reducedMotion());
+    this.say(text('cabinet.drawer.stuck'));
   }
 
   private pick(i: number): void {
@@ -464,7 +463,7 @@ export class Catalog {
   private unfold(): void {
     const { cell } = this.shown!;
     if (cell.kind === 'thing' && cell.rarity === 'error') sound.playDrawerError();
-    else sound.playDrawer(this.wall.out % 2 ? 'open' : 'open2', { pan: ((this.wall.out % this.wall.cols) / this.wall.cols - 0.5) * 0.8 });
+    else sound.playDrawer(this.wall.out % 2 ? 'open' : 'open2', { pan: this.panOf(this.wall.out) });
     this.wall.opened.unfold();
     this.mirror();
     this.read();

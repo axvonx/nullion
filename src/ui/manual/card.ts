@@ -1,3 +1,4 @@
+import { enforce } from '../../core/enforce';
 import { castKeyOf, MANUAL_RARITIES, type ManualEntry, type ManualSighting } from '../../game/manual';
 import { reducedMotion } from '../../looks';
 import { text } from '../../text';
@@ -26,7 +27,7 @@ export interface CardOptions {
 
 export interface Shown {
   item: Item;
-  /** How it looks; null for what is not found, which says nothing of it, and for the intro. */
+  /** How it looks; null for the intro. Of what is not found there is no card. */
   figure: ManualSighting | null;
   first: boolean;
   last: boolean;
@@ -76,15 +77,16 @@ export class LiftedCard {
   }
 
   show({ item, figure, first, last }: Shown): void {
-    const lifts = this.item === null, e = item === INTRO ? null : item, found = figure !== null;
+    const lifts = this.item === null, e = item === INTRO ? null : item;
+    enforce(!e || figure, `Field Manual: a card of ${e?.id}, which was not found`);
     this.el.hidden = false;
     if (lifts) this.el.classList.toggle('is-lifting', !reducedMotion());
     if (item !== this.item) this.el.scrollTop = 0;
     this.item = item;
-    const name = !e ? text('cabinet.intro.name') : found ? e.name : text('cabinet.page.not-found');
+    const name = e ? e.name : text('cabinet.intro.name');
     this.name.textContent = name;
     this.el.setAttribute('aria-label', name);
-    this.words.replaceChildren(...(!e ? intro() : found ? told(e) : e.rumour ? [make('p', 'mn-pencil', e.rumour)] : []));
+    this.words.replaceChildren(...(e ? told(e) : intro()));
     this.page.hidden = !e;
     // Not `disabled`, which would take the focus from the one just pressed.
     this.previous.setAttribute('aria-disabled', String(first));
@@ -110,11 +112,11 @@ export class LiftedCard {
   }
 
   private draw(e: ManualEntry | null, figure: ManualSighting | null): void {
-    const { live } = this.o, key = figure ? castKeyOf(figure) : undefined, now = !e ? INTRO : !figure ? '?' : `${e.id}|${key ?? figure.layer}`;
+    const { live } = this.o, key = figure ? castKeyOf(figure) : undefined, now = e && figure ? `${e.id}|${key ?? figure.layer}` : INTRO;
     if (now === this.pictured) return;
     this.pictured = now;
-    this.picture.className = `mn-card-pic ${!e ? 'is-intro' : !figure ? 'is-ghost' : key ? 'is-room' : 'is-drawn'}`;
-    this.picture.replaceChildren(key ? live.el : figure ? plateCanvas(figure, ...DRAWING, 'sprite', new Set()) : e ? make('b', '', '?') : manualIconSvg(112));
+    this.picture.className = `mn-card-pic ${!figure ? 'is-intro' : key ? 'is-room' : 'is-drawn'}`;
+    this.picture.replaceChildren(key ? live.el : figure ? plateCanvas(figure, ...DRAWING, 'sprite', new Set()) : manualIconSvg(112));
     live.show(key ?? null, key && e ? e.name : '');
     this.fit();
   }

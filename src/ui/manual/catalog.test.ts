@@ -1,9 +1,12 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { STACK_ORDER, type LayerId } from '../../core/layers';
+import { sound } from '../../audio/sound';
 import { homes } from '../../game/catalog-file';
 import { MANUAL_ENTRIES, manualStore } from '../../game/manual';
 import { isListed } from '../../game/manual-book';
+import { SLAM, STILL } from '../../game/stuck';
+import { DEFAULT_PREFS, prefs } from '../../prefs';
 import type { Front } from '../../render/catalog/front';
 import type { Page } from '../../render/catalog/opened';
 import { Missing } from '../../render/models/missing';
@@ -15,14 +18,14 @@ import { PLACE } from './place';
 const walls = vi.hoisted(() => [] as FakeWall[]);
 interface FakeWall {
   list: Front[];
-  told: string | null;
+  strained: number[];
   page: Page | null;
   out: number;
   disposed: boolean;
 }
 vi.mock('../../render/catalog/wall', () => ({
   Wall: class {
-    list: Front[] = []; told: string | null = null; out = -1; picked = -1; over = -1; cols = 5; at = 0; goal = 0; rowPx = 100; rolling = false; calm = false; disposed = false; view = {}; hub = [0, 0];
+    list: Front[] = []; strained: number[] = []; out = -1; picked = -1; over = -1; cols = 5; at = 0; goal = 0; rowPx = 100; rolling = false; calm = false; disposed = false; view = {}; hub = [0, 0];
     panel = { invite() {}, twist() {}, drop: () => 0 };
     opened: { t: number; page: Page | null; changing: boolean; unfold(): void; shut(): void; pull(): void; turn(): void; rattle: (l: string) => void; turnTo(p: Page): void };
     constructor(_c: unknown, _g: unknown, hooks: { shut(): void; landed(): void }) {
@@ -30,11 +33,11 @@ vi.mock('../../render/catalog/wall', () => ({
       walls.push(this as unknown as FakeWall);
     }
     get page() { return this.opened.page; }
-    file(list: Front[], { row }: { row: number }) { this.list = list; this.at = this.goal = row; this.told = null; }
+    file(list: Front[], { row }: { row: number }) { this.list = list; this.at = this.goal = row; }
     refresh(list: Front[]) { this.list = list; }
     take(i: number, _f: Front, p: Page) { this.out = i; this.opened.page = p; }
     change(i: number, _f: Front, p: Page) { this.out = i; this.opened.page = p; }
-    tell(_i: number, words: string) { this.told = words; }
+    strain(i: number) { this.strained.push(i); return this.strained.length === 1; }
     scrollTo(r: number) { this.at = this.goal = r; }
     rect() { return { x: 0, y: 0, w: 10, h: 100 }; }
     openedAt() { return [0, 0]; } tabAt() { return [0, 0]; } linkAt() { return [0, 0]; }
@@ -106,13 +109,54 @@ describe('the card catalog', () => {
     expect(wall().page!.layer).toBe(second);
   });
 
-  it('gives nothing away of what was not found: a locked drawer has no name, and tells its rumour', async () => {
+  it('gives nothing away of what was not found: a locked drawer has no name', async () => {
     STACK_ORDER.forEach((l) => manualStore.noteReached(l));
     await opened(many.id);
     expect(wall().out).toBe(-1);
-    expect(wall().told).toBeTruthy();
+    expect(wall().strained).toHaveLength(1);
     expect(wall().list.some(thing)).toBe(false);
     for (const f of wall().list) if (f.kind === 'locked') expect(Object.keys(f)).not.toContain('name');
+  });
+
+  // Owner, 2026-12-28: it gave a slip of paper with a hint on it ("look under the tower").
+  it('says of what was not found only that its drawer is stuck, which rattles and slams shut, once at a time', async () => {
+    STACK_ORDER.forEach((l) => manualStore.noteReached(l));
+    const play = vi.spyOn(sound, 'playDrawer').mockImplementation(() => undefined), hinted = MANUAL_ENTRIES.find((e) => e.rumour && homes(e).length && isListed(e, () => false))!, m = await opened(hinted.id);
+    expect(q('.ct-said')!.textContent).toBe(text('cabinet.drawer.stuck'));
+    expect(m.el.textContent).not.toContain(hinted.rumour);
+    const heard = (name: string) => play.mock.calls.filter(([n]) => n === name).map(([, o]) => o!.wait ?? 0), calls = play.mock.calls.length;
+    expect(heard('paper')).toEqual([]);
+    expect(heard('open2')).toHaveLength(3); // scrapes out, and catches
+    expect(heard('locked')).toHaveLength(3);
+    heard('locked').forEach((at, i) => expect(at).toBeGreaterThan(heard('open2')[i]!));
+    expect(heard('shut')[0]).toBeCloseTo(SLAM, 1);
+    expect(Math.max(...heard('locked'))).toBeLessThan(SLAM);
+    press('Enter'); // while it still shakes
+    expect([wall().strained.length, play.mock.calls.length]).toEqual([2, calls]);
+  });
+
+  it('is as mute about a layer that was not reached', async () => {
+    const play = vi.spyOn(sound, 'playDrawer').mockImplementation(() => undefined);
+    await opened(many.id, first);
+    const i = wall().list.findIndex((f) => f.kind === 'title' && f.sealed);
+    expect(i).toBeGreaterThanOrEqual(0);
+    wall().strained.length = 0;
+    play.mockClear();
+    aim.at = { at: 'drawer', i };
+    point('pointerdown', 10, 10);
+    point('pointerup', 10, 10);
+    expect(wall().strained).toEqual([i]);
+    expect(q('.ct-said')!.textContent).toBe(text('cabinet.drawer.stuck'));
+    expect(play.mock.calls.map(([n]) => n)).toContain('shut');
+  });
+
+  it('does not shake under reduced motion: a rattle, and it is shut', async () => {
+    prefs.set({ ...DEFAULT_PREFS, motion: 'reduced' });
+    STACK_ORDER.forEach((l) => manualStore.noteReached(l));
+    const play = vi.spyOn(sound, 'playDrawer').mockImplementation(() => undefined);
+    await opened(many.id);
+    expect(play.mock.calls.map(([n, o]) => [n, o!.wait ?? 0])).toEqual([['locked', 0], ['wood', STILL.secs]]);
+    prefs.set({ ...DEFAULT_PREFS });
   });
 
   it('steps back with Escape: the drawer, then the manual', async () => {

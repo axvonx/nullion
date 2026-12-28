@@ -10,6 +10,11 @@ player-facing release notes, when they exist, live in `writing/`.
 
 - Dive screen: the names on the rope lie on the result's own dither instead of black boxes, the rarer tiers are no longer listed below, and under Bit Flip the rope inverts with the screen. The count under the stack says "stack frames" again, small and grey, without its tab. On a phone a new layer no longer explains itself after Unwind further; tap its badge for that. (patch)
 
+## 0.48.1-alpha — 2026-12-28
+
+- Card Catalog: a drawer that will not open no longer hands out a slip of paper. It gives a little, catches, shakes and slams shut, with the sounds of it; the flat cabinet's empty places do the same. (patch)
+- Card Catalog: a drawer that stands out at the edge of the wall no longer shows the side of its hole over the drawer beside it, nor hides the tabs of the one below. (patch)
+
 ## 0.48.0-alpha — 2026-12-28
 
 - World: when a day or an Endless run is over, a little house hangs from the round panel. Press it to step out into the whole house, every room you came through, and go back into any of them. (minor)
