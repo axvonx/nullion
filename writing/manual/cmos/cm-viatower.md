@@ -8,7 +8,7 @@ A lone lit plug hops from one crossing of the stacked wires to the next.
 > A via is a vertical metal plug that joins wires on different layers through the insulator between them.
 
 ## Sightings
-- cmos · cm-viatower
+- cmos · cast:cm-viatower
 
 ## Rumour
 streets above streets, and stairs at the corners

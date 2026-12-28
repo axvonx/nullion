@@ -8,7 +8,7 @@ Jaws as broad as a bench close on a block, with the proper width marked in yello
 > An application binary interface fixes details such as which registers carry arguments and how structures are laid out.
 
 ## Sightings
-- linker · ld-abi-gauge
+- linker · cast:ld-abi-gauge
 
 ## Bugs
 Finds the misfit only after both halves have shipped.

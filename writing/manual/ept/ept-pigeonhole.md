@@ -8,7 +8,7 @@ A sorting cabinet in two tiers, where one lit parcel must be looked up in both.
 > With extended page tables, guest tables map virtual to guest-physical addresses, and a second set maps those to real ones.
 
 ## Sightings
-- ept · ept-pigeonhole
+- ept · cast:ept-pigeonhole
 
 ## Rumour
 the address on the parcel is not the final one

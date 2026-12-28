@@ -5,7 +5,6 @@ id: half-flashed-dodo-firmware · tag: HALF-DODO · kind: critter · rarity: err
 also: half-updated dodo · term: A/B update
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-<!-- see also, once it is no longer a draft: fw-capsule -->
 New from the waist up and old below, it hops about with two ends that disagree on where it is.
 
 > Some phones install an update into a spare copy of the system, so that a failed one leaves the old copy working.

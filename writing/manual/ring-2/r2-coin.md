@@ -8,8 +8,7 @@ A coin on its edge that has not come down on either side.
 > A flip-flop caught between its two states is called metastable, and it takes an unpredictable time to settle.
 
 ## Sightings
-- ring-2 · r2-coin · A monochrome coin standing on edge beneath a vertical motion streak.
-- smram · sm-r2-coin
+- ring-2 · cast:r2-coin · A monochrome coin standing on edge beneath a vertical motion streak.
 
 ## Rumour
 heads or tails, not yet

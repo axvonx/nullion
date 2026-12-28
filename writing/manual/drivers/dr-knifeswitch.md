@@ -8,7 +8,7 @@ Two copper blades on one handle that darken the whole bay when they are pulled.
 > Linux can cut power to an idle device while the rest of the machine runs, which is called runtime power management.
 
 ## Sightings
-- drivers · dr-knifeswitch
+- drivers · cast:dr-knifeswitch
 
 ## Rumour
 it stands open; mind the handle

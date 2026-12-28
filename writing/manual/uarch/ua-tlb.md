@@ -8,7 +8,7 @@ A wheel of index cards flicks round a few places, stops, and offers up another e
 > A translation lookaside buffer caches recent virtual-to-physical address translations to avoid walking the page tables.
 
 ## Sightings
-- uarch · ua-tlb
+- uarch · cast:ua-tlb
 
 ## Bugs
 A card that has gone stale must be thrown out by hand, by the kernel.

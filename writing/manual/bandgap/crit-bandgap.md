@@ -8,7 +8,7 @@ A dark hollow frame with a white core drifts through the air, or snaps from poin
 > In quantum tunnelling, a particle can appear beyond a barrier that it lacks the energy to climb over.
 
 ## Sightings
-- bandgap · critter
+- bandgap · cast:crit-bandgap
 
 ## Rumour
 there was a wall, and then it was past the wall

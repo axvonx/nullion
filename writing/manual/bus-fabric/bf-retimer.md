@@ -8,7 +8,7 @@ A lever latch holds a card in its slot until somebody asks properly for it back.
 > PCI Express hot-plug slots may have a latch sensor, so that software learns when the retention latch is opened.
 
 ## Sightings
-- bus-fabric · bf-retimer
+- bus-fabric · cast:bf-retimer
 
 ## Bugs
 Holds the card firmly and the impatient hand not at all.

@@ -8,7 +8,7 @@ A guarded lever between two copies, one of them kept in case the other goes bad.
 > Some motherboards carry a second firmware chip, so a failed update can be recovered from the spare copy.
 
 ## Sightings
-- firmware · fw-dualbios
+- firmware · cast:fw-dualbios
 
 ## Rumour
 lift the guard only when it is needed

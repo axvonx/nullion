@@ -8,7 +8,7 @@ Yellow, teal and orange blades point their different ways up an iron post, to be
 > On Linux the old RPATH entry is searched before LD_LIBRARY_PATH, and the newer RUNPATH entry after it.
 
 ## Sightings
-- linker · ld-rpath-post
+- linker · cast:ld-rpath-post
 
 ## Bugs
 Sends the program to a directory that existed only on the build machine.

@@ -5,7 +5,7 @@ import './manual.css';
 import { sound } from '../../audio/sound';
 import { enforce } from '../../core/enforce';
 import { STACK_ORDER, type LayerId } from '../../core/layers';
-import { castKeyOf, MANUAL_RARITIES, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
+import { MANUAL_RARITIES, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
 import { layerName, oldName } from '../../game/manual-book';
 import { inOrder, visible } from '../../game/manual-file';
 import { rarityShare } from '../../game/rarity';
@@ -17,8 +17,8 @@ import { fitIn, type LivePlate } from './live';
 import { plateCanvas } from './plate';
 import { stampDate } from './stamp';
 
-/** The most a 2D drawing, a silhouette and a figure's picture take, in CSS px. */
-const DRAWING = [260, 170] as const, GHOST = [260, 190] as const, FIGURE = [58, 44] as const;
+/** The most a silhouette and a figure's picture take, in CSS px. */
+const GHOST = [260, 190] as const, FIGURE = [58, 44] as const;
 /** How long a stamp falls, in ms: as `mn-thunk` in manual.css. */
 const THUNK = 300;
 
@@ -58,9 +58,6 @@ export class ManualPage {
   private readonly thunks = new Map<LayerId, number>();
   /** The layer last picked, by entry. */
   private readonly picked = new Map<string, LayerId>();
-  /** Repaints the 2D drawings that move. */
-  private readonly moving = new Set<() => void>();
-  private raf = 0;
 
   constructor(private readonly o: PageOptions) {
     const back = button('mn-back', () => o.back(), make('span', '', '◀'), text('cabinet.page.back'));
@@ -82,16 +79,12 @@ export class ManualPage {
       this.wet = new Set(e.sightings.map((s) => s.layer).filter((l) => manualStore.isWet(e.id, l)));
       queueMicrotask(() => manualStore.markRead(e.id)); // the store tells its listeners, who may show this page again
     }
-    this.moving.clear();
     if (manualStore.isFound(e.id)) this.found(e);
     else this.blank(e);
-    this.play();
   }
 
   leave(): void {
     this.forget();
-    this.moving.clear();
-    this.play();
     this.o.live.show(null, '');
   }
 
@@ -109,10 +102,8 @@ export class ManualPage {
     const s = seen.find((x) => x.layer === this.picked.get(e.id)) ?? seen[0] ?? all[0];
     enforce(s, `Field Manual: ${e.id} lives in no layer of the stack`);
     this.el.setAttribute('aria-label', e.name);
-    const key = castKeyOf(s);
-    if (key) this.picture('is-room');
-    else this.picture('is-drawn', plateCanvas(s, ...DRAWING, 'sprite', this.moving));
-    this.enliven(key ?? null, e.name);
+    this.picture('is-room');
+    this.enliven(s.castKey, e.name);
     const caption = make('p', 'mn-caption', text('cabinet.page.caption', { name: e.name, layer: layerName(s.layer) }));
     this.lay(e.term ?? '', [caption, this.figures(e, all, s), this.rarity(e)], this.sections(e, s));
   }
@@ -121,7 +112,7 @@ export class ManualPage {
   private blank(e: ManualEntry): void {
     const s = e.sightings.find((x) => STACK_ORDER.includes(x.layer) && manualStore.hasReached(x.layer)), nothing = text('cabinet.page.blank');
     this.el.setAttribute('aria-label', nothing);
-    if (s) this.picture('is-ghost', plateCanvas(s, ...GHOST, 'silhouette', this.moving));
+    if (s) this.picture('is-ghost', plateCanvas(s, ...GHOST, 'silhouette'));
     else this.picture('is-sealed', text('cabinet.page.sealed'));
     this.enliven(null, '');
     this.lay('???', [], [make('p', 'mn-blank', nothing), ...(s && e.rumour ? [make('p', 'mn-pencil mn-rumour', e.rumour)] : [])]);
@@ -143,8 +134,8 @@ export class ManualPage {
 
   // ---- the picture
 
-  /** What lies in the mount beside the plate: a drawing, or nothing. */
-  private picture(kind: 'is-room' | 'is-drawn' | 'is-ghost' | 'is-sealed', ...body: (Node | string)[]): void {
+  /** What lies in the mount beside the plate: a silhouette, or nothing. */
+  private picture(kind: 'is-room' | 'is-ghost' | 'is-sealed', ...body: (Node | string)[]): void {
     const { mount } = this, { live } = this.o;
     mount.className = `mn-mount ${kind}`;
     for (const n of [...mount.childNodes]) if (n !== live.el) n.remove();
@@ -162,16 +153,6 @@ export class ManualPage {
     if (this.key) fitIn(this.mount, this.o.live);
   }
 
-  /** Repaints while a 2D drawing is on show, and only then. */
-  private play(): void {
-    cancelAnimationFrame(this.raf);
-    if (!this.moving.size) return;
-    this.raf = requestAnimationFrame(() => {
-      for (const paint of this.moving) paint();
-      this.play();
-    });
-  }
-
   private figures(e: ManualEntry, all: ManualSighting[], shown: ManualSighting): HTMLElement {
     const row = make('div', 'mn-figs');
     for (const s of all) {
@@ -182,8 +163,8 @@ export class ManualPage {
         fig.classList.add('is-sealed');
         fig.append(text('cabinet.page.sealed'));
       } else {
-        box.append(plateCanvas(s, ...FIGURE, seen ? 'sprite' : 'silhouette', this.moving));
-        fig.classList.add(!seen ? 'is-unseen' : castKeyOf(s) ? 'is-room' : 'is-drawn');
+        box.append(plateCanvas(s, ...FIGURE, seen ? 'sprite' : 'silhouette'));
+        fig.classList.add(seen ? 'is-room' : 'is-unseen');
         fig.append(`${layerName(s.layer)}${seen ? '' : ' ?'}`);
       }
       if (seen) fig.setAttribute('aria-pressed', String(s === shown));

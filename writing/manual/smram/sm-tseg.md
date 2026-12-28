@@ -8,7 +8,7 @@ A riveted bulkhead, shut early in the boot, fencing off the top of memory.
 > TSEG is a region near the top of memory below 4 GB that firmware sets aside as protected System Management RAM.
 
 ## Sightings
-- smram · sm-tseg
+- smram · cast:sm-tseg
 
 ## Rumour
 the map says memory, the door says no

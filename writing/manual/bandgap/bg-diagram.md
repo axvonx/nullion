@@ -8,7 +8,7 @@ Five glass lifts carry beads from the lower deck to the upper one and later brin
 > A semiconductor's band gap separates the valence band from the conduction band, and an electron needs that energy to cross.
 
 ## Sightings
-- bandgap · bg-diagram
+- bandgap · cast:bg-diagram
 
 ## Rumour
 two floors and nowhere to stand between

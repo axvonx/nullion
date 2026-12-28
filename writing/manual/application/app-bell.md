@@ -8,7 +8,7 @@ A gold bell with one red mark on it, waiting for somebody to look.
 > A push notification travels through a service run by the platform, so an app can be told something while it is closed.
 
 ## Sightings
-- application · app-bell
+- application · cast:app-bell
 
 ## Rumour
 the little red square means someone wants something

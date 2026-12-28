@@ -8,7 +8,7 @@ A brass arm on an iron table chops a ribbon of paper into coloured chits.
 > Before parsing, a lexer cuts source text into tokens such as names, numbers and operators.
 
 ## Sightings
-- bytecode · bc-chopper
+- bytecode · cast:bc-chopper
 
 ## Bugs
 Cuts wherever it was told to, even through the middle of a good idea.

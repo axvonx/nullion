@@ -8,7 +8,7 @@ Its sprung arm waits behind a yellow pin, and goes over only when the pin is pul
 > With lazy binding, the address of a library function is looked up on its first call and kept for later ones.
 
 ## Sightings
-- linker · ld-lazy
+- linker · cast:ld-lazy
 
 ## Bugs
 Saves up every missing symbol for the worst possible moment.

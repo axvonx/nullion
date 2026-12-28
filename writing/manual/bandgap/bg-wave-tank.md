@@ -8,7 +8,7 @@ Its side crank turns, and the wave behind the glass heaves up and down without t
 > An electron confined to a small space has only certain allowed wave patterns, and so only certain energies.
 
 ## Sightings
-- bandgap · bg-wave-tank
+- bandgap · cast:bg-wave-tank
 
 ## Rumour
 a wave that stays put

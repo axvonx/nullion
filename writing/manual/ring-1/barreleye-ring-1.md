@@ -24,5 +24,4 @@ Has never been seen to look down.
 something below is looking straight up
 
 ## See also
-- hypervisor-eye
 - trapdoor-spider-ring-1

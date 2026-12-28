@@ -8,7 +8,7 @@ Light drops into one trench after another between the four standing walls.
 > Exposed positive photoresist dissolves in the developer, whereas exposed negative photoresist is what stays behind.
 
 ## Sightings
-- litho · li-resist
+- litho · cast:li-resist
 
 ## Rumour
 four walls left after the bath

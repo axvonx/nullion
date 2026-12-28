@@ -8,7 +8,7 @@ Turns this hidden system's packets off the shared cable before the rest goes on 
 > Network traffic for Intel Active Management Technology is diverted to the management engine before the host system sees it.
 
 ## Sightings
-- me-minix-user · mx-tcp-manifold
+- me-minix-user · cast:mx-tcp-manifold
 
 ## Rumour
 the firewall upstairs never saw a thing

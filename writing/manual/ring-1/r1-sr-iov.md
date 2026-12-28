@@ -8,7 +8,7 @@ A heavy pipe that comes up through the floor and splits into four small ones.
 > SR-IOV lets one PCI Express device present itself as several, so each virtual machine can have its own share.
 
 ## Sightings
-- ring-1 · r1-sr-iov
+- ring-1 · cast:r1-sr-iov
 
 ## Rumour
 one pipe from below, four on top

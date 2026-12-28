@@ -1,6 +1,6 @@
 import { STACK_ORDER } from '../../core/layers';
 import { enforce } from '../../core/enforce';
-import { castKeyOf, manualStore, type ManualEntry } from '../../game/manual';
+import { manualStore, type ManualEntry } from '../../game/manual';
 import { letter, order, type Drawer } from '../../game/manual-file';
 import { STILL, stuck, STUCK_SECS } from '../../game/stuck';
 import { reducedMotion } from '../../looks';
@@ -187,7 +187,7 @@ export class DrawerView {
 
   private make(item: Item, d: Drawer, tab: boolean): Laid {
     const figure = item === INTRO ? null : figureOf(item, d.id), isNew = item !== INTRO && manualStore.isUnread(item.id);
-    const face = [d.id, item === INTRO || (figure && (castKeyOf(figure) ?? figure.layer)), isNew, tab].join('|'), had = this.laid.get(item);
+    const face = [d.id, item === INTRO || figure?.castKey, isNew, tab].join('|'), had = this.laid.get(item);
     if (had?.face === face) return had;
     const el = button('mn-it', () => (item === INTRO || figure ? this.liftItem(item) : this.strain(item, el)));
     if (item === INTRO) el.append(make('span', 'mn-it-pic', manualIconSvg(56)), make('span', 'mn-it-name', text('cabinet.intro.tag')));
@@ -198,7 +198,7 @@ export class DrawerView {
       el.append(make('span', 'mn-it-pic', '?'));
     } else {
       el.classList.add(`is-${item.rarity}`);
-      el.append(make('span', `mn-it-pic${castKeyOf(figure) ? '' : ' is-drawn'}`, stillPicture(figure, ...PICTURE)), make('span', 'mn-it-name', item.name));
+      el.append(make('span', 'mn-it-pic', stillPicture(figure, ...PICTURE)), make('span', 'mn-it-name', item.name));
       if (tab) el.append(hidden('b', 'mn-it-tab', letter(item)));
       if (isNew) {
         el.append(hidden('i', 'mn-new'));

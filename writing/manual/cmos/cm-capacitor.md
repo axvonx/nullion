@@ -8,7 +8,7 @@ Charge climbs both copper plates, waits there, and then drains away all at once.
 > On-chip decoupling capacitors supply brief bursts of current close to the transistors that are switching.
 
 ## Sightings
-- cmos · cm-capacitor
+- cmos · cast:cm-capacitor
 
 ## Rumour
 two plates that keep their distance

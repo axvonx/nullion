@@ -8,7 +8,7 @@ Spins a broad teal pad while a swaying arm holds a wafer face down against it.
 > Chemical-mechanical polishing flattens a wafer between layers with a rotating pad and an abrasive slurry.
 
 ## Sightings
-- cmos · cm-cmp
+- cmos · cast:cm-cmp
 
 ## Bugs
 Cannot abide a hill.

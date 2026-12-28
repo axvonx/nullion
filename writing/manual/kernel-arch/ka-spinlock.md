@@ -8,7 +8,7 @@ The wheel round a red padlock never stops turning while somebody waits for it to
 > A spinlock waits by testing the lock in a loop, which pays off only when the holder will let go very soon.
 
 ## Sightings
-- kernel-arch · ka-spinlock
+- kernel-arch · cast:ka-spinlock
 
 ## Rumour
 free yet. free yet. free yet.

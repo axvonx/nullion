@@ -2,7 +2,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { STACK_ORDER, type LayerId } from '../../core/layers';
-import { castKeyOf, MANUAL_ENTRIES, manualEntryById, manualStore } from '../../game/manual';
+import { MANUAL_ENTRIES, manualEntryById, manualStore } from '../../game/manual';
 import { homeLayer, layerName } from '../../game/manual-book';
 import { drawers, unread } from '../../game/manual-file';
 import { ROOM_CAST } from '../../game/manual-registry';
@@ -504,7 +504,7 @@ describe('a page', () => {
   it('goes on to another under See also, and back to the drawer it came from', async () => {
     reachAll();
     for (const e of MANUAL_ENTRIES) for (const s of e.sightings) if (e.seeAlso?.length || s.layer === 'firmware') manualStore.log(e.id, s.layer);
-    const from = MANUAL_ENTRIES.find((e) => e.seeAlso?.length && castKeyOf(e.sightings[0]!))!, at = from.sightings[0]!.layer;
+    const from = MANUAL_ENTRIES.find((e) => e.seeAlso?.length)!, at = from.sightings[0]!.layer;
     await opened(from.id, at);
     q('.mn-link:not(.mn-out)').click();
     expect(q('.mn-page').getAttribute('aria-label')).not.toBe(from.name);
@@ -528,8 +528,7 @@ describe('the stills', () => {
     expect(files.sort()).toEqual(Object.keys(castPlates).sort());
   });
 
-  // Owner's release, 2026-12-25: a 3D prop whose page showed its old 2D drawing looked like a mistake.
-  it('is what a room prop and a species are shown by, and a drawing what only the 2D world holds', async () => {
+  it('is what a room prop and a species are shown by', async () => {
     reachAll();
     const m = await opened(), card = (id: string, layer: LayerId) => {
       manualStore.log(id, layer);
@@ -538,7 +537,6 @@ describe('the stills', () => {
     };
     // The room calls the chrono glass lib-hourglass.
     for (const [id, layer] of [['kr-oops', 'kernel'], ['chrono-glass', 'libraries'], ['crit-songbird', 'application'], ['no-date-userspace', 'userspace']] as const) expect(card(id, layer).querySelector('img'), id).not.toBeNull();
-    expect(card('lock-ness', 'ring-3').querySelector('canvas')).not.toBeNull();
   });
 
   it('has one for everything a 3D room holds', () => {

@@ -8,7 +8,7 @@ Cards are set on a turning tray by one side and lifted off by the other as they 
 > A ring buffer is a fixed array whose read and write positions wrap, letting one side fill while the other drains.
 
 ## Sightings
-- me-minix-kern · mk-ringbuffer
+- me-minix-kern · cast:mk-ringbuffer
 
 ## Rumour
 full tray, hold the card

@@ -8,9 +8,7 @@ An armoured chute with a hinged slot, for letters between two processors that sh
 > The host talks to Intel's Management Engine through an interface named HECI, also called MEI.
 
 ## Sightings
-- ring-3 · r3-mailbox
-- microcode · mc-r3-mailbox
-- litho · li-r3-mailbox
+- ring-3 · cast:r3-mailbox
 
 ## Rumour
 letters go in and answers come out, sometimes

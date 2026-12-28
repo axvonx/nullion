@@ -8,7 +8,7 @@ An old network card stands on its gold edge, although the machine holds no such 
 > QEMU emulates the NE2000 network card closely enough for a guest to run it with an ordinary driver.
 
 ## Sightings
-- vmm · vmm-ghostcard
+- vmm · cast:vmm-ghostcard
 
 ## Rumour
 the driver never suspects

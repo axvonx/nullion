@@ -8,7 +8,7 @@ Clicks round one column step at a time, showing a single pattern in its frame be
 > A finite state machine is in exactly one of a fixed set of states, and its state and input decide the next one.
 
 ## Sightings
-- rtl · rtl-state-drum
+- rtl · cast:rtl-state-drum
 
 ## Rumour
 it is always somewhere, and only one somewhere

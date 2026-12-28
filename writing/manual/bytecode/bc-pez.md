@@ -8,7 +8,7 @@ Blocks ride a spring inside a brass chute, and only the top one can be reached.
 > In a stack machine, an add instruction names no operands; it pops the top two values and pushes their sum.
 
 ## Sightings
-- bytecode · bc-pez
+- bytecode · cast:bc-pez
 
 ## Bugs
 Refuses to discuss the block at the bottom.

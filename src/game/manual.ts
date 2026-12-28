@@ -1,18 +1,17 @@
 import { text } from '../text';
 import { enforce } from '../core/enforce';
 import { STACK_ORDER, type LayerId } from '../core/layers';
-import { LAYER_ART } from '../layers';
 import { DEBUG } from '../keys';
-import type { ManualEntry, ManualRarity, ManualSighting } from '../data/manual-format';
+import type { ManualEntry, ManualRarity } from '../data/manual-format';
 import { MANUAL_ENTRIES, ROOM_CAST } from './manual-registry';
 import { store as appStore, type Store } from '../storage';
-import { MANUAL_V1, MANUAL_V2, prune, type ManualSaveV2, type Stamp } from './manual-save';
+import { MANUAL_V1, MANUAL_V2, split, type ManualSaveV2, type Stamp } from './manual-save';
 
 /**
  * Field Manual ("MAN(7) · Field Manual") — Volume I character & specimen registry + persistent discovery store.
  *
- * Each entry represents a named character, critter, prop family, or question-reactive anomaly in Nullion's world.
- * An entry has ONE rarity tier across all layers (each appearance is gated separately and its shown % is measured: src/game/rarity.ts), and one or more `sightings` ordered
+ * Each entry represents a named critter or prop of the 3D rooms.
+ * An entry has ONE rarity tier across all layers (its shown % is measured: src/game/rarity.ts), and one or more `sightings` ordered
  * from highest (shallowest) to lowest (deepest) layer. Discovering an entry in any layer unlocks it; spotting it
  * again in a different layer logs a new sighting and unlocks that layer's appearance in the profile dropdown.
  *
@@ -47,101 +46,20 @@ export function layerRank(id: LayerId): number {
 
 const BY_ID = new Map<string, ManualEntry>(MANUAL_ENTRIES.map((e) => [e.id, e]));
 
-interface Hit {
-  entry: ManualEntry;
-  sighting: ManualSighting;
-}
-export interface ManualLookups {
-  byEntity: ReadonlyMap<string, Hit>;
-  byCritter: ReadonlyMap<LayerId, Hit>;
-  byTopic: ReadonlyMap<string, Hit>;
-  /** `<layer>/<cast key>`: one character may stand in several 3D rooms. */
-  byCast: ReadonlyMap<string, Hit>;
-}
-
-/** Index `entries` by what their sightings point at (placed entity, critter species layer, topic prop). */
-export function buildLookups(entries: readonly ManualEntry[]): ManualLookups {
-  const byEntity = new Map<string, Hit>();
-  const byCritter = new Map<LayerId, Hit>();
-  const byTopic = new Map<string, Hit>();
-  const byCast = new Map<string, Hit>();
-  for (const entry of entries) {
-    for (const sighting of entry.sightings) {
-      if (sighting.entityId) byEntity.set(sighting.entityId, { entry, sighting });
-      if (sighting.critterLayer) byCritter.set(sighting.critterLayer, { entry, sighting });
-      if (sighting.topicId) byTopic.set(sighting.topicId, { entry, sighting });
-      if (sighting.castKey) byCast.set(`${sighting.layer}/${sighting.castKey}`, { entry, sighting });
-    }
-  }
-  return { byEntity, byCritter, byTopic, byCast };
-}
-
-const LOOKUPS = buildLookups(MANUAL_ENTRIES);
+/** `<layer>/<cast key>` to its page. */
+const BY_CAST = new Map(MANUAL_ENTRIES.flatMap((e) => e.sightings.map((s) => [`${s.layer}/${s.castKey}`, e] as const)));
 
 export function manualEntryById(id: string): ManualEntry | undefined {
   return BY_ID.get(id);
 }
 
-/** Find the manual entry for a placed v4 entity ID (returns the entry and the sighting layer to record). */
-export function entryForEntity(entityId: string, layer: LayerId): { entry: ManualEntry; layer: LayerId } | undefined {
-  const hit = LOOKUPS.byEntity.get(entityId);
-  if (!hit) return undefined;
-  return { entry: hit.entry, layer: hit.sighting.layer ?? layer };
-}
-
-/** Find the manual entry for a biosphere critter on `layer` (maps Endless layers to their core species). */
-export function entryForCritter(layer: LayerId, lookups: ManualLookups = LOOKUPS): { entry: ManualEntry; layer: LayerId } | undefined {
-  const direct = lookups.byCritter.get(layer);
-  if (direct) return { entry: direct.entry, layer: direct.sighting.layer };
-  const fb = LAYER_ART[layer].family;
-  const fallbackHit = lookups.byCritter.get(fb);
-  return fallbackHit ? { entry: fallbackHit.entry, layer: fallbackHit.sighting.layer } : undefined;
-}
-
-/** Find the manual entry for a question-reactive topic display. */
-export function entryForTopic(topicId: string): { entry: ManualEntry; layer: LayerId } | undefined {
-  const hit = LOOKUPS.byTopic.get(topicId);
-  return hit ? { entry: hit.entry, layer: hit.sighting.layer } : undefined;
-}
-
-/** Cast keys of a layer's own species whose page has another id (the others' keys, less any `@<room>`, are their pages' ids). */
-const SPECIES_KEYS: Readonly<Record<string, string>> = { 'r1-wisp': 'crit-wisp', 'crit-spurious': 'crit-kernel-arch', 'crit-demon': 'crit-landauer' };
-
 /**
- * Find the manual entry for a critter or prop in `room`'s 3D room, by its key there (src/render/world3d/cast.json): the
- * page with that `cast:` sighting, the page of the 2D prop with that id in the same layer, or the page of that id (the
- * layers' own species, and a few props the rooms call by their page). Undefined when it has no page; a key that is not in
- * the room at all is a bug and throws.
+ * The page of a critter or prop in `room`'s 3D room, by its key there (src/render/world3d/cast.json). Undefined when it has no page;
+ * a key that is not in the room at all is a bug and throws.
  */
-export function entryForCast(key: string, room: LayerId): { entry: ManualEntry; layer: LayerId } | undefined {
+export function entryForCast(key: string, room: LayerId): ManualEntry | undefined {
   enforce(ROOM_CAST.get(room)?.has(key), `manual: ${key} is not in the ${room} room (src/render/world3d/cast.json)`);
-  const cast = LOOKUPS.byCast.get(`${room}/${key}`);
-  if (cast) return { entry: cast.entry, layer: room };
-  const prop = LOOKUPS.byEntity.get(key);
-  if (prop?.sighting.layer === room) return { entry: prop.entry, layer: room };
-  const own = BY_ID.get(SPECIES_KEYS[key] ?? key.replace(/@.*$/, ''));
-  return own?.sightings.some((s) => s.layer === room) ? { entry: own, layer: room } : undefined;
-}
-
-/** The other way round: what stands in a layer's 3D room for a sighting there, however the page writes it. */
-const CAST_KEYS = new Map<ManualSighting, string>();
-/** Entries with a page a 3D room can log: what the Daily can still meet. */
-const IN_ROOMS = new Set<ManualEntry>();
-for (const [room, keys] of ROOM_CAST)
-  for (const key of keys) {
-    const entry = entryForCast(key, room)?.entry;
-    if (!entry) continue;
-    const sighting = entry.sightings.find((s) => s.layer === room)!;
-    enforce(!CAST_KEYS.has(sighting), `manual: ${key} and ${CAST_KEYS.get(sighting)} in the ${room} room share the page ${entry.id}`);
-    CAST_KEYS.set(sighting, key);
-    IN_ROOMS.add(entry);
-  }
-/** The key (src/render/world3d/cast.json) of what `sighting` is in its layer's 3D room; undefined when no room holds it. */
-export function castKeyOf(sighting: ManualSighting): string | undefined {
-  return CAST_KEYS.get(sighting);
-}
-export function isInRooms(entry: ManualEntry): boolean {
-  return IN_ROOMS.has(entry);
+  return BY_CAST.get(`${room}/${key}`);
 }
 
 // -----------------------------------------------------------------------------
@@ -166,13 +84,12 @@ export interface ManualStoreOptions {
 
 const wetKey = (entryId: string, layer: LayerId) => `${entryId}|${layer}`;
 
-/** The most pages that are gone the notice names; the browser's log has them all. */
-const NAMED = 3;
-
 export class ManualStore {
   private found = new Map<string, Map<LayerId, Stamp>>();
   private wet = new Set<string>();
   private reached = new Set<LayerId>();
+  /** What the save holds of pages and appearances there are no more (the 2D world's): neither shown nor counted, and written back as it was. */
+  private gone: Pick<ManualSaveV2, 'seen' | 'wet'> = { seen: {}, wet: [] };
   private debugUnlockAll = false;
   private listeners = new Set<() => void>();
   private context: () => SightingContext = () => ({ puzzle: null });
@@ -199,26 +116,29 @@ export class ManualStore {
       this.loadNotice = text('notices.manual.unreadable', { reason: r.reason });
       return;
     }
-    const { save: clean, dropped } = prune(r.value, (id, layer) => BY_ID.get(id)?.sightings.some((x) => x.layer === layer) ?? false);
-    if (dropped.length > NAMED) {
-      const count = dropped.length, pages = dropped.slice(0, NAMED).join(', ');
-      this.loadNotice = text('notices.manual.dropped-many', { count, pages });
-      console.warn(`Field Manual: pages that no longer exist: ${dropped.join(', ')}`);
-    } else if (dropped.length) this.loadNotice = text('notices.manual.dropped', { pages: dropped.join(', ') });
-    for (const [id, layers] of Object.entries(clean.seen)) this.found.set(id, new Map(Object.entries(layers) as [LayerId, Stamp][]));
-    for (const w of clean.wet) this.wet.add(w);
-    for (const l of clean.reached ?? []) if (LAYER_ORDER.has(l as LayerId)) this.reached.add(l as LayerId);
-    if (fromV1 || dropped.length) {
+    const { here, gone } = split(r.value, (id, layer) => BY_ID.get(id)?.sightings.some((x) => x.layer === layer) ?? false);
+    this.gone = gone;
+    for (const [id, layers] of Object.entries(here.seen)) this.found.set(id, new Map(Object.entries(layers) as [LayerId, Stamp][]));
+    // A page found only where it stands no more stays found: it is shown where it still stands.
+    for (const [id, layers] of Object.entries(gone.seen)) {
+      const entry = BY_ID.get(id), stamp = Object.values(layers)[0];
+      if (entry && stamp && !this.found.has(id)) this.found.set(id, new Map([[entry.sightings[0]!.layer, stamp]]));
+    }
+    for (const w of here.wet) this.wet.add(w);
+    for (const l of r.value.reached ?? []) if (LAYER_ORDER.has(l as LayerId)) this.reached.add(l as LayerId);
+    if (fromV1) {
       this.save();
-      if (fromV1) this.store.record('manual.v1', MANUAL_V1).remove();
+      this.store.record('manual.v1', MANUAL_V1).remove();
     }
   }
 
   private save() {
+    const { gone } = this, seen = { ...gone.seen };
+    for (const [id, layers] of this.found) seen[id] = { ...gone.seen[id], ...Object.fromEntries(layers) };
     const obj: ManualSaveV2 = {
       v: 2,
-      seen: Object.fromEntries([...this.found].map(([id, layers]) => [id, Object.fromEntries(layers)])),
-      wet: [...this.wet],
+      seen,
+      wet: [...gone.wet, ...this.wet],
       reached: [...this.reached],
     };
     this.store.record('manual.v2', MANUAL_V2).write(obj); // unavailable or full: this page still has it
@@ -382,6 +302,7 @@ export class ManualStore {
     this.found.clear();
     this.wet.clear();
     this.reached.clear();
+    this.gone = { seen: {}, wet: [] };
     this.debugUnlockAll = false;
     this.save();
     this.emit();

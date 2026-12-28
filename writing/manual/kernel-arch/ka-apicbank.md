@@ -8,7 +8,7 @@ A steel board of call tiles under five lamps, lighting one tile at a time.
 > An I/O APIC keeps a redirection table that says which vector and which processor each interrupt input goes to.
 
 ## Sightings
-- kernel-arch · ka-apicbank
+- kernel-arch · cast:ka-apicbank
 
 ## Rumour
 one tile per caller, and somebody watches the board

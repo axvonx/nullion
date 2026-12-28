@@ -8,7 +8,7 @@ Eight cards ride the rim of a carousel, waiting their turn to be taken and worke
 > A network card commonly reads a ring of descriptors in memory, each giving the address of a buffer to use.
 
 ## Sightings
-- bus-fabric · bf-dmaring
+- bus-fabric · cast:bf-dmaring
 
 ## Rumour
 round and round, one card per job

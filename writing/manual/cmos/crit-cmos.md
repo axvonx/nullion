@@ -8,7 +8,7 @@ A copper mite with two dark eyes scuttles over the quarry floor, or tucks in its
 > In an n-channel transistor, electrons carry the current from source to drain when the gate voltage lets them.
 
 ## Sightings
-- cmos · critter
+- cmos · cast:crit-cmos
 
 ## Rumour
 small, orange and negative

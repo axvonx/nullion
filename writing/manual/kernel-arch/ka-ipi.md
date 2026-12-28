@@ -8,7 +8,7 @@ A telegraph key on a stone plinth, for one core to tap when it wants another to 
 > Operating systems send inter-processor interrupts to make other cores reschedule or drop stale address translations.
 
 ## Sightings
-- kernel-arch · ka-ipi
+- kernel-arch · cast:ka-ipi
 
 ## Rumour
 tap twice and the core next door looks up

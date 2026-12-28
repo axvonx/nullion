@@ -8,7 +8,7 @@ An amber lamp blinks, and lines of green come up on a pager as tall as a door.
 > A service worker is a script that runs apart from any page, and a push message can wake it after the site is closed.
 
 ## Sightings
-- browser · br-worker-pager
+- browser · cast:br-worker-pager
 
 ## Bugs
 Nods off between calls and forgets whatever it did not write down.

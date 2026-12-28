@@ -8,7 +8,7 @@ Gears turning under a sealed dome, where a driver can fly apart without hurting 
 > MINIX 3 runs device drivers as ordinary user processes, so a crash in one need not bring down the kernel.
 
 ## Sightings
-- me-minix-kern · mk-sandbox
+- me-minix-kern · cast:mk-sandbox
 
 ## Rumour
 what breaks under glass stays under glass

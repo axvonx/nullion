@@ -8,7 +8,7 @@ A green-edged box where new objects are kept close together and few stay long.
 > Generational collectors rely on most objects dying young, so they clear the small space for new ones often.
 
 ## Sightings
-- runtime · rt-nursery · A green-bordered dark box holding four alternating yellow and mint-green squares.
+- runtime · cast:rt-nursery · A green-bordered dark box holding four alternating yellow and mint-green squares.
 
 ## Rumour
 the newest things sleep in the green box

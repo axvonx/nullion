@@ -5,7 +5,6 @@ id: domovoi-userspace · tag: DOMOVOI · kind: critter · rarity: mythic · stat
 term: daemon
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-<!-- see also, once it is no longer a draft: us-pid1 -->
 A hairy old house spirit tends the stove unasked, and lets it go cold when nobody thinks of him.
 
 > A daemon is a program that works away in the background with nobody directing it.

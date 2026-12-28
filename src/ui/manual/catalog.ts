@@ -7,7 +7,7 @@ import { enforce } from '../../core/enforce';
 import { STACK_ORDER, type LayerId } from '../../core/layers';
 import { catalog, homes, HOWS, WHICHES, type How, type Section, type Seeing, type Slot, type Which } from '../../game/catalog-file';
 import { Drum } from '../../game/drum';
-import { castKeyOf, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
+import { manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
 import { layerName, oldName } from '../../game/manual-book';
 import { inOrder, unread, visible } from '../../game/manual-file';
 import { rarityShare } from '../../game/rarity';
@@ -24,7 +24,7 @@ import { manualIconSvg } from '../manual-icon';
 import { Bar, BAR } from './bar';
 import { button, isSecondFinger, make, outside } from './dom';
 import { readPlace, writePlace } from './place';
-import { castUrl, figureOf, spriteFor } from './plate';
+import { castUrl, figureOf } from './plate';
 import { stampDate } from './stamp';
 import { playStuck } from './stuck-sound';
 import { buzz } from './wheel';
@@ -979,22 +979,9 @@ async function fetched(url: string): Promise<Picture> {
   return img;
 }
 
-/** How something looks in a layer: the 3D room's still and model, or the 2D world's own drawing. */
-function figured(s: ManualSighting): Figure {
-  const cast = castKeyOf(s);
-  if (cast) return { id: cast, model: hasModel(cast) ? cast : null, still: () => pictured(cast, () => fetched(castUrl(cast))) };
-  const id = `${s.layer}:${s.entityId ?? s.critterLayer ?? s.topicId}`;
-  return {
-    id, model: null,
-    still: () => pictured(id, async () => {
-      const sprite = spriteFor(s), c = document.createElement('canvas'), g = c.getContext('2d');
-      enforce(sprite && g, `Field Manual: ${id} has nothing to draw`);
-      c.width = sprite.w;
-      c.height = sprite.h;
-      sprite.draw(g, 0);
-      return c;
-    }),
-  };
+/** How something looks in a layer: its still and its model. */
+function figured({ castKey: cast }: ManualSighting): Figure {
+  return { id: cast, model: hasModel(cast) ? cast : null, still: () => pictured(cast, () => fetched(castUrl(cast))) };
 }
 function drawnIcon(): Promise<Picture> {
   return pictured(GUIDE, async () => {

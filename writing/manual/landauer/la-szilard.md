@@ -8,7 +8,7 @@ One rattling grain drives the piston outward and hoists the little weight on its
 > Szilard's engine of 1929 turns one bit of knowledge about a single molecule into at most kT ln 2 of work.
 
 ## Sightings
-- landauer · la-szilard
+- landauer · cast:la-szilard
 
 ## Rumour
 knowing which side is worth a small lift

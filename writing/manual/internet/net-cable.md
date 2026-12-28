@@ -8,7 +8,7 @@ On two chocks lies a sawn-off length, thick as a barrel, with lit threads of gla
 > Fibre-optic cables on the seabed carry almost all of the internet traffic that passes between continents.
 
 ## Sightings
-- internet · net-cable
+- internet · cast:net-cable
 
 ## Bugs
 Spends much of its repair budget on anchors and fishing gear.

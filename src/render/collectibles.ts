@@ -1,5 +1,4 @@
 import type { LayerId } from '../core/layers';
-import { entryForCritter } from '../game/manual';
 import { hash } from './art-common';
 
 /** A screen-space box in scene pixels. */
@@ -98,12 +97,6 @@ export class Collectibles {
    */
   hit(sx: number, sy: number, blocked = false): ManualTarget | undefined {
     if (blocked) return undefined;
-    for (let i = this.critters.length - 1; i >= 0; i--) {
-      const c = this.critters[i]!;
-      if (!inside(c.box, sx, sy)) continue;
-      const found = entryForCritter(c.layer);
-      if (found) return { ...c.box, entryId: found.entry.id, layer: found.layer };
-    }
     for (let i = this.manual.length - 1; i >= 0; i--) {
       const t = this.manual[i]!;
       if (inside(t, sx, sy)) return t;

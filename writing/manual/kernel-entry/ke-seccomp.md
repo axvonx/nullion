@@ -8,7 +8,7 @@ Coins clatter down three sieves in a brass box, and now and then a square one is
 > A seccomp filter is a small BPF program run on each system call, and once installed it cannot be removed.
 
 ## Sightings
-- kernel-entry · ke-seccomp
+- kernel-entry · cast:ke-seccomp
 
 ## Rumour
 the square coin never makes it to the bottom

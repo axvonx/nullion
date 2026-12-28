@@ -17,9 +17,8 @@ import { ALL_LAYER_IDS, type LayerId } from '../core/layers';
  *   [Animation, MDN](https://developer.mozilla.org/en-US/docs/Glossary/Animation)      (optional, right under the note)
  *
  *   ## Sightings
- *   - application · critter · Sunlit blue & gold feathers gliding across the desktop sky.
- *   - application · app-spinner
- *   - application · topic:tp-dsa-tree · Appears on screens during Data Structures & Algorithms prompts.
+ *   - application · cast:crit-songbird · Sunlit blue & gold feathers gliding across the desktop sky.
+ *   - kernel · cast:km-reclaim
  *
  *   ## Takes after  (optional: one line, and under it, optional, `<https://…>`)
  *   Ariel, the airy spirit of The Tempest.
@@ -29,37 +28,29 @@ import { ALL_LAYER_IDS, type LayerId } from '../core/layers';
  *   ## Rumour    (optional, one line)
  *   ## See also  (optional, `- <entry id>` lines)
  *
- * - The title line is the name; the header fields come in the order shown. `status` is `draft` (shown in debug
- *   builds only), `preliminary` (ships, held to every style rule, but its words are an agent's and wait for the owner's
- *   rewrite: `npm run writing:report` lists them) or `approved`. `page` is optional: entries with one come first in their chapter, lowest first;
+ * - The title line is the name; the header fields come in the order shown. `status` is `preliminary` (ships, held to
+ *   every style rule, but its words are an agent's and wait for the owner's rewrite: `npm run writing:report` lists
+ *   them) or `approved`. `page` is optional: entries with one come first in their chapter, lowest first;
  *   the rest follow, by id.
  * - `also` is a name it went by before, `term` the real term of computing it stands for. The link under the note is one
  *   outside page on the real thing; `Takes after` is what it was borrowed from. Links are https.
- * - A sighting is `<layer> · <what> · <detail note>`; the detail note is optional and may itself contain " · ".
- *   `<what>` is `critter` (the layer's biosphere species), `topic:<topic prop id>` (a question-reactive display),
- *   `cast:<key>` (a critter or prop of that layer's 3D room, src/render/world3d/cast.json), or an entity id in that
- *   layer's library. Sightings run shallowest layer first, one per layer.
+ * - A sighting is `<layer> · cast:<key> · <detail note>`: a critter or prop of that layer's 3D room, by its key there
+ *   (src/render/world3d/cast.json). The detail note is optional and may itself contain " · ". Sightings run shallowest layer first, one per layer.
  * - The file lives in the folder of its first sighting's layer and is named for its id.
  */
 
 /** From everyday to once in a blue moon; `error` is last: something that should not be there at all. */
 export const MANUAL_RARITY_IDS = ['common', 'uncommon', 'rare', 'epic', 'legendary', 'mythic', 'error'] as const;
 export type ManualRarity = (typeof MANUAL_RARITY_IDS)[number];
-export const MANUAL_KINDS = ['critter', 'prop', 'anomaly'] as const;
+export const MANUAL_KINDS = ['critter', 'prop'] as const;
 export type ManualKind = (typeof MANUAL_KINDS)[number];
-export const MANUAL_STATUSES = ['draft', 'preliminary', 'approved'] as const;
+export const MANUAL_STATUSES = ['preliminary', 'approved'] as const;
 export type ManualStatus = (typeof MANUAL_STATUSES)[number];
 
 export interface ManualSighting {
   layer: LayerId;
-  /** Entity ID in V4_LIBRARIES[layer] (for props & anchors). */
-  entityId?: string;
-  /** Critter species layer (for biosphere critters): always the sighting's own layer. */
-  critterLayer?: LayerId;
-  /** Topic prop ID in topics.ts (for question-reactive anomalies). */
-  topicId?: string;
   /** Key of a critter or prop in this layer's 3D room (src/render/world3d/cast.json). */
-  castKey?: string;
+  castKey: string;
   /** Optional note describing how this character looks or behaves at this layer. */
   detailNote?: string;
 }
@@ -81,7 +72,7 @@ export interface ManualEntry {
   manTag: string;
   kind: ManualKind;
   rarity: ManualRarity;
-  /** `draft`: from the naming desk's generator, debug builds only. `preliminary`: ships, waits for the owner's prose. */
+  /** `preliminary`: ships, waits for the owner's prose. */
   status: ManualStatus;
   /** Optional page order inside its chapter (lowest first, before entries without one). */
   page?: number;
@@ -230,26 +221,16 @@ export function parseManualFile(path: string, text: string): ManualEntry {
   const sightings: ManualSighting[] = [];
   while (i < lines.length && lines[i]!.startsWith('- ')) {
     const bits = lines[i]!.slice(2).split(SEP);
-    if (bits.length < 2) fail('a sighting is "- <layer> · <entity id | critter | topic:id | cast:key> · <detail note>"');
+    if (bits.length < 2) fail('a sighting is "- <layer> · cast:<key> · <detail note>"');
     const layer = bits[0]!;
     if (!LAYERS.has(layer)) fail(`unknown layer "${layer}"`);
     const what = bits[1]!;
     const detail = bits.length > 2 ? bits.slice(2).join(SEP) : undefined;
     if (detail !== undefined && detail.trim() === '') fail('the detail note after the second " · " is empty');
-    const s: ManualSighting = { layer: layer as LayerId };
-    if (what === 'critter') s.critterLayer = layer as LayerId;
-    else if (what.startsWith('topic:')) {
-      s.topicId = what.slice('topic:'.length);
-      if (!ID_RE.test(s.topicId)) fail(`topic id "${s.topicId}" must be lowercase words joined by hyphens`);
-    } else if (what.startsWith('cast:')) {
-      s.castKey = what.slice('cast:'.length);
-      if (!ID_RE.test(s.castKey.replace('@', '-'))) fail(`cast key "${s.castKey}" must be lowercase words joined by hyphens, with @<room> for a species in several rooms`);
-    } else {
-      if (!ID_RE.test(what)) fail(`"${what}" is not an entity id, "critter", "topic:<id>" or "cast:<key>"`);
-      s.entityId = what;
-    }
-    if (detail !== undefined) s.detailNote = detail;
-    sightings.push(s);
+    if (!what.startsWith('cast:')) fail(`"${what}" is not "cast:<key>"`);
+    const castKey = what.slice('cast:'.length);
+    if (!ID_RE.test(castKey.replace('@', '-'))) fail(`cast key "${castKey}" must be lowercase words joined by hyphens, with @<room> for a species in several rooms`);
+    sightings.push({ layer: layer as LayerId, castKey, ...(detail !== undefined ? { detailNote: detail } : {}) });
     i++;
   }
   if (sightings.length === 0) fail('## Sightings needs at least one "- " line');
@@ -326,10 +307,7 @@ export function formatManualEntry(e: ManualEntry, comments: readonly string[] = 
   if (other.length) out.push(other.join(SEP), '');
   for (const c of comments) out.push(`<!-- ${c} -->`);
   out.push(e.blurb, '', `> ${e.note}`, ...(e.link ? [`[${e.link.label}](${e.link.url})`] : []), '', '## Sightings');
-  for (const s of e.sightings) {
-    const what = s.critterLayer ? 'critter' : s.topicId ? `topic:${s.topicId}` : s.castKey ? `cast:${s.castKey}` : s.entityId;
-    out.push(['- ' + s.layer, what, ...(s.detailNote !== undefined ? [s.detailNote] : [])].join(SEP));
-  }
+  for (const s of e.sightings) out.push(['- ' + s.layer, `cast:${s.castKey}`, ...(s.detailNote !== undefined ? [s.detailNote] : [])].join(SEP));
   if (e.takes) out.push('', '## Takes after', e.takes.text, ...(e.takes.url !== undefined ? [`<${e.takes.url}>`] : []));
   if (e.bugs !== undefined) out.push('', '## Bugs', e.bugs);
   if (e.rumour !== undefined) out.push('', '## Rumour', e.rumour);

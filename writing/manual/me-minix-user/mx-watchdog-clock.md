@@ -8,7 +8,7 @@ A bare clockwork that somebody has to reset, again and again, to show all is wel
 > A watchdog timer counts toward expiry unless software resets it, and on expiry takes action such as a restart.
 
 ## Sightings
-- me-minix-user · mx-watchdog-clock
+- me-minix-user · cast:mx-watchdog-clock
 
 ## Rumour
 silence is taken badly

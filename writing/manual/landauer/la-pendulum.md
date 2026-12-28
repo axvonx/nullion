@@ -8,7 +8,7 @@ Swings out and back beneath its brass pivot and looks the same in either directi
 > A logically reversible computation discards no information, so Landauer's bound does not force it to give off heat.
 
 ## Sightings
-- landauer · la-pendulum
+- landauer · cast:la-pendulum
 
 ## Rumour
 run the film backwards and see

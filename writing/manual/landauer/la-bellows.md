@@ -8,7 +8,7 @@ Squeezes now and then and lets out a few sparks, which never come back.
 > Erasing a bit is logically irreversible, because the old value cannot be worked out from the result.
 
 ## Sightings
-- landauer · la-bellows
+- landauer · cast:la-bellows
 
 ## Rumour
 a puff that cannot be taken back

@@ -8,7 +8,7 @@ A nine-pin plug on a thick cable, still talking when fancier devices are not.
 > A Linux guest can put its console on an emulated serial port, which the host can show in an ordinary terminal.
 
 ## Sightings
-- vmm · vmm-serial
+- vmm · cast:vmm-serial
 
 ## Rumour
 if all else is dark, try the old wire

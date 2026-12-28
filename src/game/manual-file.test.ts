@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { STACK_ORDER, type LayerId } from '../core/layers';
 import { openStore } from '../storage';
-import { MANUAL_ENTRIES, ManualStore, isInRooms, type ManualEntry } from './manual';
+import { MANUAL_ENTRIES, ManualStore, type ManualEntry } from './manual';
 import { homeLayer } from './manual-book';
 import { drawers, order, sealedCount, unread, visible, type Seen } from './manual-file';
 
@@ -57,11 +57,6 @@ describe('filing by layer', () => {
     expect(visible(entry('golem-firmware'), seen([], []))).toBe(false);
     expect(holding(s, 'golem-firmware')).toEqual([]);
     expect(ids(drawers('rarity', s).find((d) => d.id === 'mythic')!.entries)).toEqual(['golem-firmware']);
-  });
-  it('leaves out a page no room holds until it is logged', () => {
-    const old = MANUAL_ENTRIES.find((e) => !isInRooms(e))!;
-    expect(visible(old, none)).toBe(false);
-    expect(visible(old, seen([old.id], STACK_ORDER))).toBe(true);
   });
   it('marks a drawer holding an unread page', () => {
     const s = seen(['golem-firmware'], STACK_ORDER, ['golem-firmware']);

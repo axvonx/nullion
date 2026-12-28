@@ -8,7 +8,7 @@ A railway switch stand that keeps each device's traffic on the track it was give
 > DMA remapping hardware such as Intel VT-d can give each device its own page tables for memory access.
 
 ## Sightings
-- ept · ept-switchstand
+- ept · cast:ept-switchstand
 
 ## Rumour
 cards do not get to choose their rails

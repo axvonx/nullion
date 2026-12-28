@@ -8,7 +8,7 @@ An alarm beacon on a short stem, built without an off switch.
 > A non-maskable interrupt is not held off when the processor disables ordinary interrupts, so it can catch a hung core.
 
 ## Sightings
-- kernel-arch · ka-nmi
+- kernel-arch · cast:ka-nmi
 
 ## Rumour
 it rings for those who stopped listening

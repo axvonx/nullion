@@ -8,8 +8,7 @@ A round green cell that keeps the time while everything else is off.
 > A coin cell on the motherboard keeps the real-time clock running when the computer is unplugged.
 
 ## Sightings
-- firmware · fw-cmos
-- me-minix-kern · mk-fw-cmos
+- firmware · cast:fw-cmos
 
 ## Rumour
 the smallest thing here that stays awake

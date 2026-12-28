@@ -24,4 +24,3 @@ where a wheel turns slowly, check the temperature
 
 ## See also
 - r3-thermal
-- cooling-spinner

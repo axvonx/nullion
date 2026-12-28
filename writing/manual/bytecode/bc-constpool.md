@@ -8,7 +8,7 @@ Nine brass cubbies hold one thing apiece in a tall navy cabinet.
 > A Java class file keeps literals and names in a constant pool, and instructions refer to them by number.
 
 ## Sightings
-- bytecode · bc-constpool
+- bytecode · cast:bc-constpool
 
 ## Rumour
 say it once, then just give the cubby number

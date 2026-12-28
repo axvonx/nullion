@@ -8,7 +8,7 @@ Under a cap of snow, a brass plate gives the number of the network that begins h
 > Every autonomous system on the internet has a number of its own, which routing between networks uses to name it.
 
 ## Sightings
-- internet · net-milestone
+- internet · cast:net-milestone
 
 ## Rumour
 look for a number on a stone with snow on its head

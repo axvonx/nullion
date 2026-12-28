@@ -8,7 +8,7 @@ Four slots across its face light in turn as work is laid on the iron.
 > Register allocation decides which values are kept in the few processor registers and which are spilled to memory.
 
 ## Sightings
-- jit · jit-register-anvil
+- jit · cast:jit-register-anvil
 
 ## Bugs
 Always has one value more than it has slots.

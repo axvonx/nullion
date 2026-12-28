@@ -8,7 +8,7 @@ A wall dial with four notches that decides which door is tried first.
 > UEFI keeps the order in which to try boot entries in a stored variable named BootOrder.
 
 ## Sightings
-- firmware · fw-bootdial
+- firmware · cast:fw-bootdial
 
 ## Rumour
 the pointer picks who goes first

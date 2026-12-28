@@ -8,7 +8,7 @@ Crates ride a short belt from the guest to the host, with no pretence of real ha
 > Virtio drivers and devices exchange buffers through queues in shared memory, called virtqueues.
 
 ## Sightings
-- vmm · vmm-virtio
+- vmm · cast:vmm-virtio
 
 ## Rumour
 both ends know it is a game

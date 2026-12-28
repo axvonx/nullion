@@ -8,7 +8,7 @@ An orange wiper wanders among eight studs on a great brass dial.
 > A call site that has seen too many types of receiver is called megamorphic and falls back to a slower lookup.
 
 ## Sightings
-- jit · jit-megamorphic
+- jit · cast:jit-megamorphic
 
 ## Rumour
 the hand never settles on one stud for long

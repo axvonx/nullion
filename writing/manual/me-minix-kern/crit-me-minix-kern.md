@@ -8,7 +8,7 @@ A plated courier with a message pouch dashes across the flags and stops dead, th
 > MINIX 3 messages have a fixed size, so the kernel can copy one without allocating a buffer for it.
 
 ## Sightings
-- me-minix-kern · critter
+- me-minix-kern · cast:crit-me-minix-kern
 
 ## Rumour
 long letters go some other way

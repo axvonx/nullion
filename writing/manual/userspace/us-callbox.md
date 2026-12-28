@@ -8,9 +8,7 @@ A blue booth by the road with a lamp on top and a direct line to the kernel.
 > A program asks the kernel for work such as reading a file by making a system call, which switches the processor to kernel mode.
 
 ## Sightings
-- userspace · us-callbox
-- me-minix-user · mx-us-callbox
-- kthread-kabin · kabin-us-callbox
+- userspace · cast:us-callbox
 
 ## Rumour
 for anything serious, use the blue booth

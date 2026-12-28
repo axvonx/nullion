@@ -8,7 +8,7 @@ A mould car trundles along the slow rail until the lever falls, then carries on 
 > On-stack replacement moves a running loop into compiled code without waiting for the function to be called again.
 
 ## Sightings
-- jit · jit-osr-switch
+- jit · cast:jit-osr-switch
 
 ## Rumour
 changing tracks without stopping the car

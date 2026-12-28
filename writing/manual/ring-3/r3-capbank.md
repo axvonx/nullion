@@ -8,7 +8,7 @@ A row of matching plates that hand out charge whenever somebody nearby needs it 
 > Decoupling capacitors close to a circuit supply short bursts of current and keep its voltage steady.
 
 ## Sightings
-- ring-3 · r3-capbank · A 14x9 row of matched capacitors forming a capacitor bank.
+- ring-3 · cast:r3-capbank · A 14x9 row of matched capacitors forming a capacitor bank.
 
 ## Rumour
 a row of small reservoirs

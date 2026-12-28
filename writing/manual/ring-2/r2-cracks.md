@@ -8,8 +8,7 @@ A round dial with a crack across it, showing a time nobody else agrees with.
 > Time spent in System Management Mode is hidden from the operating system, which sees it only as an unexplained delay.
 
 ## Sightings
-- ring-2 · r2-cracks · A round dark dial with a ring at the top and a jagged crack running down its face.
-- smram · sm-r2-cracks · A small branching pattern of surface cracks.
+- ring-2 · cast:r2-cracks · A round dark dial with a ring at the top and a jagged crack running down its face.
 
 ## Rumour
 the hands are not wrong, they were held

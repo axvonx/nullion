@@ -8,9 +8,7 @@ A red pennant on a tall pole, raised to tell a process that something has happen
 > A process can catch or ignore most signals, but SIGKILL and SIGSTOP can be neither caught nor ignored.
 
 ## Sightings
-- userspace · us-signal · A tall grey flagpole flying a waving two-tone red pennant.
-- me-minix-user · mx-us-signal · A vertical ochre flagpole on a dark base flying a two-tone amber-and-brown pennant.
-- kthread-kabin · kabin-us-signal
+- userspace · cast:us-signal · A tall grey flagpole flying a waving two-tone red pennant.
 
 ## Rumour
 watch the red flag

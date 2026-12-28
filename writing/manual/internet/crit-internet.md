@@ -8,7 +8,7 @@ A plump white bird glides over the snow with a cyan trail behind it, then folds 
 > RFC 1149, published on 1 April 1990, describes how to carry internet packets by bird.
 
 ## Sightings
-- internet · critter
+- internet · cast:crit-internet
 
 ## Rumour
 high delay, low throughput, feathers

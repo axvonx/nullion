@@ -22,6 +22,3 @@ The house did not notice it had moved.
 
 ## Rumour
 the house did not notice it had moved
-
-## See also
-- hypervisor-eye

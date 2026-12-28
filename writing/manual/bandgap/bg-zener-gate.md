@@ -8,7 +8,7 @@ A jagged arc jumps about inside the glass, between one metal cap and the other.
 > Reverse breakdown in a diode is mostly tunnelling at low voltages, the Zener effect, and avalanche at higher ones.
 
 ## Sightings
-- bandgap · bg-zener-gate
+- bandgap · cast:bg-zener-gate
 
 ## Rumour
 it gives way on purpose and survives

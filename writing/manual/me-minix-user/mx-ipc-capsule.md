@@ -8,7 +8,7 @@ The station where a server drops a short note into the tube and waits for the re
 > MINIX 3 servers do not call into one another; they exchange small fixed-size messages through the kernel.
 
 ## Sightings
-- me-minix-user · mx-ipc-capsule
+- me-minix-user · cast:mx-ipc-capsule
 
 ## Rumour
 ask by capsule, then sit and wait

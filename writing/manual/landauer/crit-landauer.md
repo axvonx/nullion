@@ -8,7 +8,7 @@ A cold blue tile flips between one and zero as it crosses the black water, then 
 > A stored bit needs two states held apart by an energy barrier, or heat alone will flip it.
 
 ## Sightings
-- landauer · critter
+- landauer · cast:crit-demon
 
 ## Rumour
 it comes back a moment later, as either

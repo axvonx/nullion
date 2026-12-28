@@ -8,7 +8,7 @@ Tickets light as their jobs finish, in any order, yet leave the rail strictly fr
 > A reorder buffer retires instructions in program order even when they execute out of order, which keeps exceptions precise.
 
 ## Sightings
-- uarch · ua-rob
+- uarch · cast:ua-rob
 
 ## Rumour
 the slow ticket at the front holds up the finished ones

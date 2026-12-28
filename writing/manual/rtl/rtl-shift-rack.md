@@ -8,7 +8,7 @@ At every beat the sprung end feeds a tile onto the rail, and the one at the far 
 > A shift register is a chain of flip-flops that passes each bit one place along on every clock tick.
 
 ## Sightings
-- rtl · rtl-shift-rack
+- rtl · cast:rtl-shift-rack
 
 ## Rumour
 first on, first off, one place at a time

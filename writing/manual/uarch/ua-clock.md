@@ -8,7 +8,7 @@ Trembles without pause in its cut-open can, sending small arcs out to either sid
 > A processor clock usually starts from a quartz crystal, whose frequency phase-locked loops then multiply many times over.
 
 ## Sightings
-- uarch · ua-clock
+- uarch · cast:ua-clock
 
 ## Rumour
 something small is shivering, and keeping count

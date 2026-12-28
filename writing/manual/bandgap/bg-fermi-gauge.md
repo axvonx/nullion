@@ -8,7 +8,7 @@ Holds a column of blue liquid whose bright surface bobs a little beside the mark
 > The Fermi level is the energy at which a state has an even chance of being occupied by an electron.
 
 ## Sightings
-- bandgap · bg-fermi-gauge
+- bandgap · cast:bg-fermi-gauge
 
 ## Rumour
 half full, and it matters where the line is

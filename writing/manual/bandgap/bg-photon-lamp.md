@@ -8,7 +8,7 @@ A ray goes in, three come out, and a bead rides up to the high shelf while the l
 > A photon carrying at least the energy of the band gap can lift an electron into the conduction band.
 
 ## Sightings
-- bandgap · bg-photon-lamp
+- bandgap · cast:bg-photon-lamp
 
 ## Rumour
 shine on it and something climbs

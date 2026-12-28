@@ -8,7 +8,7 @@ Its top punched card slides off the slanted wire tray, and another soon drops in
 > A store buffer holds writes that have not yet reached the cache, and a later load on the same core can be served from it.
 
 ## Sightings
-- uarch · ua-storebuf
+- uarch · cast:ua-storebuf
 
 ## Rumour
 the letter is written but not yet posted

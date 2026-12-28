@@ -8,7 +8,7 @@ Counts on four rods, raised beads dropping as the carry is handed leftward from 
 > In a ripple-carry adder each bit waits for the carry from the bit below, so wider numbers take longer to add.
 
 ## Sightings
-- rtl · rtl-carry-abacus
+- rtl · cast:rtl-carry-abacus
 
 ## Bugs
 Has been asked to hurry and cannot.

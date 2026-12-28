@@ -7,5 +7,4 @@ Dozens of tiny wooden drawers, each pointing to an exact function buried in the 
 > Linkers look up exported symbol tables just like a library card catalogue.
 
 ## Sightings
-- libraries · lib-catalogue
-- linker · ld-lib-catalogue
+- libraries · cast:lib-catalogue

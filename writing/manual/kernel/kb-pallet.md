@@ -12,7 +12,7 @@ Four boxes strapped into one load, so that the disk needs to be bothered only on
 
 ## Sightings
 - kernel · cast:kb-pallet
-- kernel-block · kb-pallet
+- kernel-block · cast:kb-pallet
 
 ## Bugs
 Nobody knows which of the four was in a hurry.

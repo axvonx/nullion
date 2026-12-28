@@ -8,7 +8,7 @@ Walks before the case in short square steps, while its twin does the same in mir
 > With nested paging, each guest address is translated twice, once by the guest's tables and once by the host's.
 
 ## Sightings
-- ept · critter
+- ept · cast:crit-ept
 
 ## Rumour
 two windows for eyes, and a twin across the floor

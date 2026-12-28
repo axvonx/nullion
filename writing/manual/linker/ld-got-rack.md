@@ -8,7 +8,7 @@ Rows of brass hooks hang on an iron frame, with one bright key larger than the r
 > Position-independent code finds outside symbols through a Global Offset Table of addresses that the linker fills in.
 
 ## Sightings
-- linker · ld-got-rack
+- linker · cast:ld-got-rack
 
 ## Rumour
 check the hook before going to look for the key

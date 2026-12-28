@@ -8,7 +8,7 @@ Two cords loop across a cabinet of sockets, joining two pairs at the same moment
 > A crossbar switch can carry several transfers at once, so long as no two need the same input or output port.
 
 ## Sightings
-- bus-fabric · bf-crossbar
+- bus-fabric · cast:bf-crossbar
 
 ## Rumour
 everyone talks, nobody crosses wires

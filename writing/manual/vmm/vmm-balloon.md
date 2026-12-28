@@ -8,7 +8,7 @@ A folded bellows hangs from a wooden cross until the host wants some memory back
 > A virtio balloon driver claims pages inside a guest and reports them to the host, which can use that memory elsewhere.
 
 ## Sightings
-- vmm · vmm-balloon
+- vmm · cast:vmm-balloon
 
 ## Bugs
 Takes the memory back with a perfectly straight face.

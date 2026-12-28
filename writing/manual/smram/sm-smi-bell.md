@@ -8,7 +8,7 @@ When this bell on its iron post rings, every core drops what it holds and comes 
 > A System Management Interrupt cannot be masked by the operating system and takes priority over ordinary interrupts.
 
 ## Sightings
-- smram · sm-smi-bell
+- smram · cast:sm-smi-bell
 
 ## Rumour
 no program hears it, all of them stop

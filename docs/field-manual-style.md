@@ -144,7 +144,7 @@ These rewrite placeholder entries, under the names they had in 2026-11. Each "be
 The checker (`styleProblems`) catches: id, name and tag shape, uniqueness and lengths; filler and articles in names; for a page with any of the
 new fields, the shorter name, no leading "The", and https links; one-sentence fields and their full stops; abbreviations with stops; emoji, exclamation marks,
 second person, marketing words, rarity words and percentages; a blurb that restates the name;
-SEE ALSO references; sighting order, layer names and the critter, anomaly and prop field rules.
+SEE ALSO references; sighting order, layer names and the critter and prop field rules.
 
 The checker cannot catch: whether a note's fact is true; whether a blurb is dry enough; whether a BUGS line is
 funny; whether a name works said aloud, or shares an animal or an opening word with another; whether a link's page says what the note says. A reviewer does those, and the
@@ -154,7 +154,7 @@ entry is not done until one has read the fact against a source.
 
 1. **BUGS is optional.** Write one when there's a good line; never pad (`BUGS_REQUIRED = false`).
 2. ~~The NAME line prints `tag — Name`.~~ The tag is no longer shown (owner, 2026-12-28).
-3. **No new rumours** (owner, 2026-12-28). The ones there are stay until the flat cabinet goes (`pins/remove-2d.md`): one line of at most
+3. **No new rumours** (owner, 2026-12-28). The ones there are stay for the flat cabinet (no WebGL): one line of at most
    `RUMOUR_MAX` characters, no "!". An entry without one shows a bare blank page there.
 4. **No source field.** A checkable fact needs no citation unless it's very specific: "the first computer bug was a
    moth" is fine unsourced; an exact cycle count or a CVE number should name where it comes from in the note itself.

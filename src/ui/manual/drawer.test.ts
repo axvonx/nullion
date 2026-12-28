@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { STACK_ORDER, type LayerId } from '../../core/layers';
-import { castKeyOf, MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '../../game/manual';
+import { MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '../../game/manual';
 import { drawers, inOrder, letter, order, type Drawer } from '../../game/manual-file';
 import { DEFAULT_PREFS, prefs } from '../../prefs';
 import { sound } from '../../audio/sound';
@@ -74,7 +74,7 @@ describe('a drawer', () => {
     expect(unfound).toEqual([...unfound].sort(inOrder(manualStore)));
     const cards = t.cards().slice(2);
     expect(new Set(cards.map((c) => c.outerHTML)).size).toBe(1); // all alike
-    for (const e of unfound) for (const secret of [e.id, e.name, e.manTag, ...e.sightings.map((s) => castKeyOf(s) ?? e.id)]) expect(cards[0]!.outerHTML).not.toContain(secret);
+    for (const e of unfound) for (const secret of [e.id, e.name, e.manTag, ...e.sightings.map((s) => s.castKey)]) expect(cards[0]!.outerHTML).not.toContain(secret);
   });
 
   it('keeps an unfound card where it is: tried, it shakes and slams once, and says only that it is stuck', () => {
@@ -103,7 +103,7 @@ describe('a drawer', () => {
     expect(title()).toBe(last);
   });
 
-  it('shows stills and drawings, loads them only as they are needed, and never a model', () => {
+  it('shows stills, loads them only as they are needed, and never a model', () => {
     reachAll();
     for (const e of MANUAL_ENTRIES) if (e.sightings.some((s) => s.layer === 'kernel')) manualStore.log(e.id, 'kernel');
     const t = view();
@@ -111,7 +111,7 @@ describe('a drawer', () => {
     const imgs = t.qa('.mn-it img') as HTMLImageElement[];
     expect(imgs.length).toBeGreaterThan(20);
     for (const i of imgs) expect(i.loading).toBe('lazy');
-    expect(t.qa('.mn-it canvas').length).toBeGreaterThan(0); // Lock Ness, from the 2D world
+    expect(imgs).toHaveLength(t.cards().length);
     expect(t.plate.show).not.toHaveBeenCalled();
   });
 
@@ -307,7 +307,7 @@ describe('a lifted card', () => {
     expect(title()).toBe(e.name);
     expect(card.textContent).toContain(e.rarity);
     expect(card.textContent).toContain(e.blurb);
-    expect(plate.show).toHaveBeenLastCalledWith(castKeyOf(e.sightings.find((s) => s.layer === 'firmware')!), e.name);
+    expect(plate.show).toHaveBeenLastCalledWith(e.sightings.find((s) => s.layer === 'firmware')!.castKey, e.name);
     expect(card.contains(creature)).toBe(true);
     q('.mn-card-open').click();
     expect(open.mock.calls).toEqual([[e]]);
@@ -425,18 +425,6 @@ describe('a lifted card', () => {
     expect(up()).toBe(false);
     expect(plate.show).toHaveBeenLastCalledWith(null, '');
     expect(document.activeElement).toBe(cards()[1]);
-  });
-
-  it('uses the drawing of what no room holds, without the plate', () => {
-    reachAll();
-    manualStore.log('lock-ness', 'ring-3');
-    const t = view();
-    t.v.show(drawerOf('ring-3'), 'name');
-    t.v.lift(0);
-    expect(t.title()).toBe('Lock Ness');
-    expect(t.q('.mn-card canvas')).not.toBeNull();
-    expect(t.q('.mn-card').contains(t.plate.el)).toBe(false);
-    expect(t.plate.show.mock.calls.every(([key]) => key === null)).toBe(true);
   });
 
   it('lifts without moving under reduced motion', () => {

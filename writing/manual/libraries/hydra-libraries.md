@@ -5,7 +5,6 @@ id: hydra-libraries · tag: DEP-HELL · kind: critter · rarity: mythic · statu
 term: dependency hell
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-<!-- see also, once it is no longer a draft: lib-tangle -->
 Settles each quarrel between its heads by eating one, and grows more to quarrel.
 
 > Two libraries can need different versions of a third, and there may be room for only one.

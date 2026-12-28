@@ -8,7 +8,7 @@ A small glowing box with a browser tab for an ear floats over the square and set
 > A div element has no meaning of its own, so pages use it to group other content for layout and styling.
 
 ## Sightings
-- browser · critter
+- browser · cast:crit-browser
 
 ## Rumour
 drifts until something gives it a position

@@ -8,7 +8,7 @@ A lever swings over to choose which of two incoming rails sends its bright cart 
 > A multiplexer passes one of several inputs to its output, as chosen by its select signals.
 
 ## Sightings
-- rtl · rtl-track-switch
+- rtl · cast:rtl-track-switch
 
 ## Rumour
 two ways in, one way out

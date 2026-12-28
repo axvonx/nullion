@@ -8,7 +8,7 @@ Knife switches with yellow grips fill a black board, some closed and some standi
 > A dynamic linker matches each symbol a program needs with a definition, and the first found in search order wins.
 
 ## Sightings
-- linker · ld-switchboard
+- linker · cast:ld-switchboard
 
 ## Rumour
 every closed blade is a name that found its place

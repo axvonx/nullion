@@ -8,7 +8,7 @@ Lies full length in its cradle, the thin seed still at its tip, while a glint ru
 > The Czochralski method grows one silicon crystal by dipping a seed into the melt and slowly pulling it up.
 
 ## Sightings
-- litho · li-boule
+- litho · cast:li-boule
 
 ## Rumour
 long, violet and all of one piece

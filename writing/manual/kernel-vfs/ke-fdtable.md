@@ -8,7 +8,7 @@ Perched on a pole, it shows a number and pokes a paper stub out below.
 > Opening a file returns the lowest unused descriptor, which is often 3 because 0, 1 and 2 are already taken.
 
 ## Sightings
-- kernel-vfs · ke-fdtable
+- kernel-vfs · cast:ke-fdtable
 
 ## Bugs
 Forgets nothing until a program remembers to close it.

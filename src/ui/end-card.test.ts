@@ -53,7 +53,7 @@ describe('EndCard', () => {
       expect(t.q('[data-el="manualEndPhotos"]').hidden).toBe(true);
       expect(t.q('[data-el="manualEndBadge"]').hidden).toBe(true);
       expect(t.q('[data-el="manualEndBook"] svg')).not.toBeNull();
-      manualStore.log('small-ben', 'ring-2');
+      manualStore.log('cerberus-kernel-entry', 'ring-2');
       expect(t.q('[data-el="manualEndPhotos"]').hidden).toBe(false);
       expect(t.q('[data-el="manualEndPhotos"]').querySelectorAll('.fm-photo canvas')).toHaveLength(1);
       expect(t.q('[data-el="manualEndBadge"]').textContent).toBe('1');

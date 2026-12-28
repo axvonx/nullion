@@ -8,7 +8,7 @@ A white panel of coloured tiles under a search bar, all of them waiting to be st
 > On Linux desktops, a small text file called a desktop entry tells the launcher a program's name, its icon and the command to run.
 
 ## Sightings
-- application · app-launcher
+- application · cast:app-launcher
 
 ## Rumour
 rows of bright tiles, none of them running yet

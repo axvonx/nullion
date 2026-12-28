@@ -13,7 +13,6 @@ import { drawSetpiece } from './v4/setpieces';
 import { WATERMARK_ALPHA, drawName, layoutName, nameHeight, type NamePattern } from './v4/watermark';
 import { drawTopicProp, pickTopicFlip, type TopicTag } from './v4/topics';
 import { placeBandForSpec, specKey, type WorldSpecV4 } from './v4/world';
-import { entryForEntity, entryForTopic } from '../game/manual';
 
 /**
  * Layer art (v4): a seeded world of hand-drawn entities, placed once.
@@ -252,11 +251,9 @@ function entities(ctx: Ctx, b: Band, id: LayerId) {
     else drawEntity(ctx, e.def, e.v, e.look, e.x, sy, e.flip, T + e.ph);
     // Reactions copy and jiggle props, not whole buildings.
     if (report) {
-      const hit = flipped ? entryForTopic(flipped.id) : entryForEntity(e.def.id, id);
       report.addProp({
         // Reactions copy and jiggle props, not whole buildings.
         ...(!e.anchor && e.w <= 40 && e.h <= 32 ? { reaction: { x: e.x - 1, y: R(sy) - 1, w: e.w + 2, h: e.h + 2 } } : {}),
-        ...(hit ? { manual: { x: e.x, y: R(sy), w: e.w, h: e.h, entryId: hit.entry.id, layer: hit.layer } } : {}),
       });
     }
   }

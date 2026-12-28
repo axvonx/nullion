@@ -8,13 +8,7 @@ A spoked wheel that gives each coloured square its turn at the top.
 > Round-robin scheduling gives every runnable task a fixed slice of time and then sends it to the back of the queue.
 
 ## Sightings
-- kernel · kr-schedwheel
-- kernel-entry · ke-kr-schedwheel
-- kernel-vfs · kv-kr-schedwheel
-- kernel-mm · km-kr-schedwheel
-- kernel-block · kb-kr-schedwheel
-- kernel-sched · ks-kr-schedwheel
-- kernel-arch · ka-kr-schedwheel
+- kernel · cast:kr-schedwheel
 
 ## Rumour
 every colour gets a turn at the top

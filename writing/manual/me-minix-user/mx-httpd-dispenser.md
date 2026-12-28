@@ -8,7 +8,7 @@ Hands out slips from a web server that the computer's own system never hears fro
 > Intel Active Management Technology serves its web interface on TCP port 16992, or 16993 with TLS.
 
 ## Sightings
-- me-minix-user · mx-httpd-dispenser
+- me-minix-user · cast:mx-httpd-dispenser
 
 ## Rumour
 there is a website in the chipset

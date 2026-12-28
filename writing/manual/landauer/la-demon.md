@@ -8,7 +8,7 @@ Its sliding door lifts just long enough to let one hot grain over to the hot sid
 > Maxwell's demon seems to beat the second law until the cost of erasing what it remembers is counted.
 
 ## Sightings
-- landauer · la-demon
+- landauer · cast:la-demon
 
 ## Bugs
 Has to forget eventually, and dreads it.

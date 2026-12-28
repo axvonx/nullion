@@ -8,7 +8,7 @@ As tall as a door, it stands in a brass holder, and the pattern of its holes is 
 > The Jacquard loom read punched cards to choose its threads, an idea Charles Babbage borrowed for his Analytical Engine.
 
 ## Sightings
-- bytecode · bc-punchcard
+- bytecode · cast:bc-punchcard
 
 ## Bugs
 Loses all meaning when the stack is dropped on the floor.

@@ -8,7 +8,7 @@ A brass intercom with its own line, answering while the rest of the computer is 
 > Intel Active Management Technology can manage a machine remotely while it is off, given standby power and a network.
 
 ## Sightings
-- me-minix-user · mx-amt-intercom
+- me-minix-user · cast:mx-amt-intercom
 
 ## Rumour
 off is a strong word

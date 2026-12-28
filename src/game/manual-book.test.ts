@@ -1,9 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { LAYERS, STACK_ORDER } from '../core/layers';
-import { MANUAL_ENTRIES, entryForCast, isInRooms } from './manual';
-import { chapterNo, homeLayer, isListed, oldName } from './manual-book';
-import { drawers } from './manual-file';
-import { ROOM_CAST } from './manual-registry';
+import { MANUAL_ENTRIES } from './manual';
+import { chapterNo, homeLayer, oldName } from './manual-book';
 
 const DAILY = LAYERS.map((l) => l.id);
 const entry = (id: string) => MANUAL_ENTRIES.find((e) => e.id === id)!;
@@ -25,28 +23,8 @@ describe('Field Manual chapters', () => {
       const layers = e.sightings.map((s) => s.layer).filter((l) => STACK_ORDER.includes(l));
       expect(homeLayer(e), e.id).toBe(layers.find((l) => DAILY.includes(l)) ?? layers[0]);
     }
-    // Lock Ness: home in the Kernel, whatever drawer it is taken from. The turnstile is only in Browser.
-    expect(homeLayer(entry('lock-ness'))).toBe('kernel');
+    // The golem: home in the Kernel, whatever drawer it is taken from. The turnstile is only in Browser.
+    expect(homeLayer(entry('golem-firmware'))).toBe('kernel');
     expect(homeLayer(entry('br-cors-turnstile'))).toBe('browser');
-    // Small Ben is also in the Kthread Kabin (True Endless), which has no drawer.
-    expect(homeLayer(entry('small-ben'))).toBe('application');
-  });
-
-  it('list what the 3D rooms hold and what the player has logged, and hide an old page that is neither', () => {
-    const none = () => false;
-    for (const [room, keys] of ROOM_CAST)
-      for (const k of keys) {
-        const hit = entryForCast(k, room);
-        expect(hit, `${k} in ${room} has no page`).toBeDefined();
-        expect(isListed(hit!.entry, none), k).toBe(true);
-      }
-    const lock = entry('lock-ness');
-    expect(isInRooms(lock)).toBe(false);
-    expect(isListed(lock, none)).toBe(false);
-    expect(isListed(lock, (id) => id === 'lock-ness')).toBe(true);
-    const lying = (found: string[]) => new Set(drawers('layer', { isFound: (id) => found.includes(id), hasReached: () => true, hasLayer: () => false, isUnread: () => false }).flatMap((d) => d.entries));
-    expect(lying([]).has(lock)).toBe(false);
-    expect(lying(['lock-ness']).has(lock)).toBe(true);
-    expect([...lying([])].every(isInRooms)).toBe(true);
   });
 });

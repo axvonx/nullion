@@ -8,7 +8,7 @@ Glowing tape loops off a spindle and over a brass guide roller.
 > A tracing JIT compiler records one path taken through a hot loop and compiles that path.
 
 ## Sightings
-- jit · jit-trace-recorder
+- jit · cast:jit-trace-recorder
 
 ## Rumour
 it writes down one lap, step by step

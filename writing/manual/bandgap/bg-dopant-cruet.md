@@ -8,7 +8,7 @@ A blue crystal now and then tumbles from the top of the shaker to lie beside it.
 > Doping adds a few foreign atoms to silicon, where phosphorus brings spare electrons and boron leaves holes.
 
 ## Sightings
-- bandgap · bg-dopant-cruet
+- bandgap · cast:bg-dopant-cruet
 
 ## Rumour
 a pinch is all the recipe asks

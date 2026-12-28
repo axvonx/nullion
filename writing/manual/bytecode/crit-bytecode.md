@@ -8,7 +8,7 @@ A little standing frame round a glowing core hops across the boards, flicking th
 > A parser joins the tokens of a program into nodes, and each node may hold further nodes beneath it.
 
 ## Sightings
-- bytecode · critter
+- bytecode · cast:crit-bytecode
 
 ## Rumour
 a yellow light in a navy frame, looking for a parent

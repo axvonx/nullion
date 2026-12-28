@@ -8,7 +8,7 @@ Counts upward on four white number wheels behind a narrow window.
 > A determinate progress bar needs to know the total amount of work before it can show how much is done.
 
 ## Sightings
-- application · app-odometer
+- application · cast:app-odometer
 
 ## Rumour
 the numbers only go one way

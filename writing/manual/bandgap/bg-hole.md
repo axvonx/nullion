@@ -8,7 +8,7 @@ The gap in this crystal model moves about as one neighbour after another fills i
 > A hole is a missing electron in the valence band, and it behaves as a carrier of positive charge.
 
 ## Sightings
-- bandgap · bg-hole
+- bandgap · cast:bg-hole
 
 ## Rumour
 the thing that moves is what is not there

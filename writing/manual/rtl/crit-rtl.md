@@ -8,7 +8,7 @@ A flat grey body on six legs carries a tall white head along the rock, in straig
 > A logic gate's output changes a short time after its inputs do, a wait called the propagation delay.
 
 ## Sightings
-- rtl · critter
+- rtl · cast:crit-rtl
 
 ## Rumour
 one eye, six legs, no curves

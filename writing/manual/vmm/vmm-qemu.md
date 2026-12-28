@@ -8,7 +8,7 @@ One cabinet, two shelves, and on each a small computer that believes it is alone
 > QEMU can emulate a whole machine, processor included, or use KVM to run guest code on the real processor.
 
 ## Sightings
-- vmm · vmm-qemu
+- vmm · cast:vmm-qemu
 
 ## Rumour
 neither one knows about the shelf

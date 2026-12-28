@@ -8,7 +8,7 @@ Cords loop between its four bays, and a single green lamp walks along the fronts
 > At an internet exchange point, separate networks plug into shared switches and pass traffic to each other directly.
 
 ## Sightings
-- internet · net-ixp
+- internet · cast:net-ixp
 
 ## Rumour
 the neighbours all meet in one room with cords

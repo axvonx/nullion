@@ -2,8 +2,8 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { sound } from '../../audio/sound';
 import { STACK_ORDER, type LayerId } from '../../core/layers';
-import { castKeyOf, MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '../../game/manual';
-import { isListed, layerName } from '../../game/manual-book';
+import { MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '../../game/manual';
+import { layerName } from '../../game/manual-book';
 import { inOrder } from '../../game/manual-file';
 import { DEFAULT_PREFS, prefs } from '../../prefs';
 import type { LivePlate } from './live';
@@ -79,7 +79,7 @@ describe('a found page', () => {
   });
 
   it('has no old name and no way out where the entry has none', () => {
-    const { p, qa } = page(), e = MANUAL_ENTRIES.find((x) => !x.also && !x.term && !x.link && !x.takes && isListed(x, () => false))!;
+    const { p, qa } = page(), e = MANUAL_ENTRIES.find((x) => !x.also && !x.term && !x.link && !x.takes)!;
     log(e.id);
     p.show(e);
     expect(qa('.mn-also, .mn-out')).toEqual([]);
@@ -117,10 +117,10 @@ describe('a found page', () => {
 
     it('names what is found, first and in the order written', () => {
       log('space-goose-smram', 'kernel');
-      log('lock-ness', 'kernel');
-      const { links, goes } = shown(referring('kr-oops', 'space-goose-smram', 'lock-ness'));
-      expect(links.map((a) => a.textContent)).toEqual([entry('space-goose-smram').name, entry('lock-ness').name, 'Not found yet']);
-      expect(goes()).toEqual(['space-goose-smram', 'lock-ness', 'kr-oops']);
+      log('golem-firmware', 'kernel');
+      const { links, goes } = shown(referring('kr-oops', 'space-goose-smram', 'golem-firmware'));
+      expect(links.map((a) => a.textContent)).toEqual([entry('space-goose-smram').name, entry('golem-firmware').name, 'Not found yet']);
+      expect(goes()).toEqual(['space-goose-smram', 'golem-firmware', 'kr-oops']);
     });
 
     it('says of one not found in a reached layer only that, and still goes there', () => {
@@ -140,12 +140,6 @@ describe('a found page', () => {
       manualStore.noteReached('smram'); // the goose's, not the stone's
       expect(shown(e).goes()).toEqual(['space-goose-smram']);
     });
-
-    it('leaves out an old page that no room has and nobody has logged', () => {
-      for (const l of STACK_ORDER) manualStore.noteReached(l);
-      const old = MANUAL_ENTRIES.find((x) => !isListed(x, () => false))!;
-      expect(shown(referring(old.id, 'kr-oops')).goes()).toEqual(['kr-oops']);
-    });
   });
 
   it('gives the share of the rarity after its word, and nothing else', () => {
@@ -164,7 +158,7 @@ describe('its figures', () => {
     log('crit-sentinel');
     p.show(entry('crit-sentinel'));
     expect(figures().map((f) => f.textContent)).toEqual([layerName('firmware'), layerName('ring-1')]);
-    expect(keys()).toEqual([castKeyOf(entry('crit-sentinel').sightings[0]!)]);
+    expect(keys()).toEqual([entry('crit-sentinel').sightings[0]!.castKey]);
     figures()[1]!.focus();
     figures()[1]!.click();
     expect(plate.show).toHaveBeenLastCalledWith('r1-sentinel', 'Metrodrone');
@@ -197,20 +191,6 @@ describe('its figures', () => {
     p.show(entry('space-goose-smram'));
     expect(plate.show).toHaveBeenCalledTimes(1);
     expect(figures()[3]!.getAttribute('aria-pressed')).toBe('true');
-  });
-
-  it('draws what only the 2D world holds', () => {
-    const { p, keys, q } = page();
-    log('lock-ness', 'ring-3');
-    const s = entry('lock-ness').sightings.find((x) => x.layer === 'ring-3')!;
-    expect(castKeyOf(s)).toBeUndefined();
-    p.show(entry('lock-ness'));
-    expect(keys()).toEqual([null]);
-    expect(q('.mn-mount canvas')).not.toBeNull();
-    // Then the next page's creature has the place to itself.
-    log('crit-sentinel');
-    p.show(entry('crit-sentinel'));
-    expect(q('.mn-mount canvas')).toBeNull();
   });
 
   it('gives the creature the place it has, and with a mouse room to tilt', () => {
@@ -356,18 +336,11 @@ describe('stamps', () => {
 });
 
 describe('leaving', () => {
-  it('lets the creature go, keeps the plate, and stops drawing', () => {
-    const frames = new Map<number, FrameRequestCallback>();
-    let n = 0;
-    vi.stubGlobal('requestAnimationFrame', (f: FrameRequestCallback) => (frames.set(++n, f), n));
-    vi.stubGlobal('cancelAnimationFrame', (id: number) => void frames.delete(id));
-    vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockReturnValue(new Proxy({}, { get: () => () => ({ data: new Uint8ClampedArray(1 << 16) }), set: () => true }) as never); // happy-dom has no canvas
+  it('lets the creature go and keeps the plate', () => {
     const { p, plate } = page();
-    log('lock-ness', 'ring-3');
-    p.show(entry('lock-ness'));
-    expect(frames.size).toBe(1); // a 2D drawing moves
+    log('crit-sentinel');
+    p.show(entry('crit-sentinel'));
     p.leave();
-    expect(frames.size).toBe(0);
     expect(plate.show).toHaveBeenLastCalledWith(null, '');
     expect(plate.dispose).not.toHaveBeenCalled();
   });

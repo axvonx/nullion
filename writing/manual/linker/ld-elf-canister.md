@@ -8,7 +8,7 @@ Riveted blue round the top and clasped in brass, a man-high steel can waits to b
 > An ELF file begins with four magic bytes, the value 0x7F followed by the letters E, L and F.
 
 ## Sightings
-- linker · ld-elf-canister
+- linker · cast:ld-elf-canister
 
 ## Rumour
 the label is on the front, as any loader knows

@@ -8,8 +8,7 @@ A strip of parchment pinned to the floor by crimson wax that must not be broken.
 > An application binary interface fixes how compiled code passes arguments and lays out data, so old programs work with new libraries.
 
 ## Sightings
-- libraries · lib-abi-seal
-- linker · ld-lib-abi-seal
+- libraries · cast:lib-abi-seal
 
 ## Rumour
 look for red wax on the floor

@@ -8,7 +8,7 @@ Each register gets an index plate in this steel drawer, filed away for later.
 > On a System Management Interrupt, the processor saves its register state into System Management RAM.
 
 ## Sightings
-- smram · sm-savestate
+- smram · cast:sm-savestate
 
 ## Rumour
 everything in hand goes in the drawer

@@ -8,8 +8,7 @@ Two meshed wheels behind a cutaway plate, turning one kind of address into anoth
 > Extended Page Tables translate the addresses a guest believes are physical into the real ones of the host.
 
 ## Sightings
-- ring-1 · r1-ept
-- ept · ept-r1-ept
+- ring-1 · cast:r1-ept
 
 ## Rumour
 watch the second wheel, not the first

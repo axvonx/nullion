@@ -7,5 +7,4 @@ Younger users swear someone 3D-printed the Save icon and hid it in the BIOS vaul
 > For decades, 3.5-inch floppy disks booted machines and flashed BIOS updates.
 
 ## Sightings
-- firmware · fw-floppy
-- me-minix-kern · mk-fw-floppy
+- firmware · cast:floppy-relic

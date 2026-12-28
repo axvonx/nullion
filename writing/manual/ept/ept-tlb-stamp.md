@@ -8,7 +8,7 @@ A big rubber stamp over its pad, ready with an answer already worked out once.
 > A translation lookaside buffer caches recent address translations, so most accesses need no page walk.
 
 ## Sightings
-- ept · ept-tlb-stamp
+- ept · cast:ept-tlb-stamp
 
 ## Bugs
 Keeps stamping the old address until told the news.

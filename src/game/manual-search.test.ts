@@ -63,7 +63,6 @@ describe('search', () => {
     expect(ids('legendaries')).toContain('teapot-418-browser');
     expect(ids('crit golem')).toContain('golem-firmware');
     expect(ids('critters golem')).toContain('golem-firmware');
-    expect(ids('anomalies').length).toBeGreaterThan(0);
     expect(ids('legendary', none)).toEqual([]);
     expect(ids('critters', none)).toEqual([]);
     expect(ids('my golem')).toEqual([]); // two letters are not enough

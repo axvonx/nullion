@@ -8,7 +8,7 @@ A pale frame slides from column to column over the board and stops to read each 
 > An FPGA builds much of its logic from look-up tables, small memories holding the output for every combination of inputs.
 
 ## Sightings
-- rtl · rtl-truth-pegboard
+- rtl · cast:rtl-truth-pegboard
 
 ## Rumour
 the answers were all pegged in beforehand

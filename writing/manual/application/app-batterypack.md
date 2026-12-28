@@ -8,7 +8,7 @@ Sits under the desk with its lamp lit and a charge bar that never quite reaches 
 > An uninterruptible power supply runs a computer from its battery long enough to save work and shut down cleanly.
 
 ## Sightings
-- application · app-batterypack
+- application · cast:app-batterypack
 
 ## Rumour
 look for the box that hums when the lights go out

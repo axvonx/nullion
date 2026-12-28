@@ -8,7 +8,7 @@ A square ember skids across the foundry sand in bursts, then sits a moment and d
 > Compilers that work while a program runs spend their effort on hot code, the small part that is executed most.
 
 ## Sightings
-- jit · critter
+- jit · cast:crit-jit
 
 ## Rumour
 still warm from the last loop

@@ -1,11 +1,10 @@
 import { enforce } from '../../core/enforce';
-import { castKeyOf, MANUAL_RARITIES, type ManualEntry, type ManualSighting } from '../../game/manual';
+import { MANUAL_RARITIES, type ManualEntry, type ManualSighting } from '../../game/manual';
 import { reducedMotion } from '../../looks';
 import { text } from '../../text';
 import { manualIconSvg } from '../manual-icon';
 import { button, isSecondFinger, make, whenLetGo } from './dom';
 import { fitIn, type LivePlate } from './live';
-import { plateCanvas } from './plate';
 
 /** The card intro, on how to read the manual: the first of the first drawer. It has no page. */
 export const INTRO = 'intro';
@@ -13,8 +12,6 @@ export type Item = ManualEntry | typeof INTRO;
 
 /** How far a swipe goes to turn to the next card, and how far a press may stray and still be one, in px. */
 const SWIPE = 40, TAP = 6;
-/** The most a 2D drawing takes, in CSS px. */
-const DRAWING = [220, 140] as const;
 
 export interface CardOptions {
   /** The manual's one plate, lent. */
@@ -112,11 +109,11 @@ export class LiftedCard {
   }
 
   private draw(e: ManualEntry | null, figure: ManualSighting | null): void {
-    const { live } = this.o, key = figure ? castKeyOf(figure) : undefined, now = e && figure ? `${e.id}|${key ?? figure.layer}` : INTRO;
+    const { live } = this.o, key = figure?.castKey, now = e && key ? `${e.id}|${key}` : INTRO;
     if (now === this.pictured) return;
     this.pictured = now;
-    this.picture.className = `mn-card-pic ${!figure ? 'is-intro' : key ? 'is-room' : 'is-drawn'}`;
-    this.picture.replaceChildren(key ? live.el : figure ? plateCanvas(figure, ...DRAWING, 'sprite', new Set()) : manualIconSvg(112));
+    this.picture.className = `mn-card-pic ${key ? 'is-room' : 'is-intro'}`;
+    this.picture.replaceChildren(key ? live.el : manualIconSvg(112));
     live.show(key ?? null, key && e ? e.name : '');
     this.fit();
   }

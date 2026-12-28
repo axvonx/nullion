@@ -8,7 +8,7 @@ Keeps its wafers upright in their slots, raising one now and then and setting it
 > Wafers are carried into batch furnaces standing in slotted holders called boats, often made of quartz.
 
 ## Sightings
-- litho · li-wafer-boat
+- litho · cast:li-wafer-boat
 
 ## Rumour
 a plate rack where no plate is touched

@@ -8,7 +8,7 @@ Ten bare pins in a green frame, left open for anybody who has the right cable.
 > JTAG began as a way to test the connections on a circuit board and is also widely used to debug chips.
 
 ## Sightings
-- firmware · fw-jtag · A black-centered green rectangular shroud containing two rows of five square pin contacts.
+- firmware · cast:fw-jtag · A black-centered green rectangular shroud containing two rows of five square pin contacts.
 
 ## Rumour
 ten pins and no label

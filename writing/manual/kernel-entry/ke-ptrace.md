@@ -8,7 +8,7 @@ A hooded brass head swivels slowly on its tripod, watching.
 > The ptrace system call lets one process stop, inspect and change another, and debuggers and strace are built on it.
 
 ## Sightings
-- kernel-entry · ke-ptrace
+- kernel-entry · cast:ke-ptrace
 
 ## Rumour
 something is looking over a program's shoulder

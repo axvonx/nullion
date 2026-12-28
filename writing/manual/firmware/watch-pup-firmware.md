@@ -18,6 +18,3 @@ Cannot tell a healthy program from a broken one that is still kind to dogs.
 
 ## Rumour
 a good dog that must be patted on schedule
-
-## See also
-- watchdog-timer

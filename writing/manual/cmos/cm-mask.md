@@ -8,7 +8,7 @@ Waits on its easel while a glint now and then slides across the pattern in the g
 > A photomask carries the pattern of one chip layer, which lithography projects onto the wafer, usually at a quarter size.
 
 ## Sightings
-- cmos · cm-mask
+- cmos · cast:cm-mask
 
 ## Rumour
 the picture that is never hung, only copied

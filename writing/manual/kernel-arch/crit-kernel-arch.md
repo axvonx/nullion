@@ -8,7 +8,7 @@ A red spark-mite in a grey helmet dashes across the floor, stops dead and waits 
 > A spurious interrupt is one that arrives with no device claiming to have raised it.
 
 ## Sightings
-- kernel-arch · critter
+- kernel-arch · cast:crit-spurious
 
 ## Rumour
 everybody looked up, and nobody had rung

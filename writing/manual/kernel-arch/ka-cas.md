@@ -8,7 +8,7 @@ Takes two keys at once, one from each side, and turns only if the first still fi
 > Compare-and-swap writes a new value only if a location still holds the expected one, as a single atomic step.
 
 ## Sightings
-- kernel-arch · ka-cas
+- kernel-arch · cast:ka-cas
 
 ## Bugs
 Cannot tell that the lock was changed and then changed back.

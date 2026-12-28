@@ -8,7 +8,7 @@ A page creeps upward behind a window frame on two posts, showing only what fits.
 > The part of a page seen without scrolling is called above the fold, a phrase borrowed from folded newspapers.
 
 ## Sightings
-- browser · br-viewport
+- browser · cast:br-viewport
 
 ## Bugs
 Puts the one thing wanted just below the bottom edge.

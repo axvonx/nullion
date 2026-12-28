@@ -8,7 +8,7 @@ A key switch with the key left in, letting all comers into the hidden room until
 > On Intel chipsets, the D_OPEN bit lets code outside System Management Mode reach its memory, for setup at boot.
 
 ## Sightings
-- smram · sm-dopen
+- smram · cast:sm-dopen
 
 ## Rumour
 somebody forgot to take the key once

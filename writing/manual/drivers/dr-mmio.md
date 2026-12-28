@@ -8,7 +8,7 @@ A tall rack of small switches and bulbs that answers to addresses, as memory wou
 > With memory-mapped I/O, a driver controls a device by reading and writing addresses that belong to device registers.
 
 ## Sightings
-- drivers · dr-mmio
+- drivers · cast:dr-mmio
 
 ## Rumour
 flip a switch by writing to it

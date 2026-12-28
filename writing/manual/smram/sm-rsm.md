@@ -8,7 +8,7 @@ A heavy bolt with a single lever, thrown when the pause is over.
 > The RSM instruction leaves System Management Mode and restores the saved processor state.
 
 ## Sightings
-- smram · sm-rsm
+- smram · cast:sm-rsm
 
 ## Rumour
 pull once and nobody knows time passed

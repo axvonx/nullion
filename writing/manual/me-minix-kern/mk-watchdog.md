@@ -8,7 +8,7 @@ Turns its key and, now and then, has its side hammer strike the brass bell on to
 > The MINIX 3 reincarnation server watches device drivers and starts a fresh copy of one that crashes or stops replying.
 
 ## Sightings
-- me-minix-kern · mk-watchdog
+- me-minix-kern · cast:mk-watchdog
 
 ## Rumour
 it rings, and something dead gets up again

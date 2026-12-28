@@ -5,7 +5,6 @@ id: magpie-ring-2 · tag: TICK-THIEF · kind: critter · rarity: rare · status:
 also: Tick thief · term: lost ticks
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-<!-- see also, once it is no longer a draft: r2-stopwatch -->
 Lifts a wedge out of the dial, and the hand jumps the gap without comment.
 
 > System Management Mode can hold a processor long enough for clock ticks to get lost.

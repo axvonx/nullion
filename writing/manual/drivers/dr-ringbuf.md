@@ -8,7 +8,7 @@ A round table of eight trays that carries packets past a gate and comes back for
 > A network card and its driver share a ring of descriptors, each pointing to a buffer in memory for a packet.
 
 ## Sightings
-- drivers · dr-ringbuf
+- drivers · cast:dr-ringbuf
 
 ## Rumour
 eight trays, always coming round again

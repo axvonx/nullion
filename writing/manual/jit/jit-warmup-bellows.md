@@ -8,7 +8,7 @@ Leather ribs swell and close on a trestle, brightening the coals at the nozzle.
 > Benchmarks of JIT-compiled languages often discard the first runs, which are slowed by interpreting and compiling.
 
 ## Sightings
-- jit · jit-warmup-bellows
+- jit · cast:jit-warmup-bellows
 
 ## Rumour
 give it a few puffs before you time anything

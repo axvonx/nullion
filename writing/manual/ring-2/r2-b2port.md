@@ -8,7 +8,7 @@ A round button on an iron plate, still pressed in although nobody is there.
 > On Intel chipsets, a write to I/O port B2 can raise a system management interrupt on purpose.
 
 ## Sightings
-- ring-2 · r2-b2port
+- ring-2 · cast:r2-b2port
 
 ## Rumour
 the button is in, and nobody is on the step

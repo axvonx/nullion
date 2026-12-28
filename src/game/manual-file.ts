@@ -1,7 +1,7 @@
 import { STACK_ORDER, type LayerId } from '../core/layers';
 import { text } from '../text';
 import { MANUAL_ENTRIES, MANUAL_RARITIES, type ManualEntry, type ManualRarity } from './manual';
-import { isListed, layerName } from './manual-book';
+import { layerName } from './manual-book';
 import { fnv } from './rarity';
 
 /** The Field Manual filed into drawers: by layer, A to Z or rarity. No DOM. */
@@ -53,9 +53,9 @@ export function inOrder(s: Seen): (a: ManualEntry, b: ManualEntry) => number {
   };
 }
 
-/** Listed, and found or living in a layer the player has reached. */
+/** Found, or living in a layer the player has reached. */
 export function visible(e: ManualEntry, s: Seen): boolean {
-  return isListed(e, (id) => s.isFound(id)) && (s.isFound(e.id) || e.sightings.some((x) => s.hasReached(x.layer)));
+  return s.isFound(e.id) || e.sightings.some((x) => s.hasReached(x.layer));
 }
 
 /** A drawer's cards: found things first, by name or rarest first; then the rest (inOrder). */

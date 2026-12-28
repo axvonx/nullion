@@ -8,7 +8,7 @@ A magenta packet on four legs runs the grating to and fro, white end first.
 > From version 6.0, PCI Express sends its traffic in flits of a fixed size, 256 bytes each.
 
 ## Sightings
-- bus-fabric · critter
+- bus-fabric · cast:crit-bus-fabric
 
 ## Rumour
 two pace, two dart, all the same length

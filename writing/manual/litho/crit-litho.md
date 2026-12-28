@@ -8,7 +8,7 @@ A crowned speck with a ray at each side flits through the cavern, flickering lig
 > In chip making, a killer defect is a flaw large enough, and badly enough placed, to stop a die from working.
 
 ## Sightings
-- litho · critter
+- litho · cast:crit-litho
 
 ## Rumour
 keep it off the wafer

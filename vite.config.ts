@@ -11,18 +11,11 @@ const MANUAL_MODULE = 'virtual:manual-files';
 
 /**
  * `virtual:manual-files`: the text of every writing/manual/<layer>/<id>.md, keyed by `writing/manual/<layer>/<id>.md`.
- * A production build (`vite build` without VITE_DEBUG=1) leaves out files whose header says `status: draft`, so
- * drafts never reach the shipped bundle. The dev server, the debug build and tests get every file.
- * A file whose header can't be read as a draft is kept, and the parser then rejects it loudly.
  */
 function manualFiles(): Plugin {
-  let showDrafts = false;
   const resolved = `\0${MANUAL_MODULE}`;
   return {
     name: 'nullion-manual-files',
-    config(_, { command }) {
-      showDrafts = command === 'serve' || process.env.VITE_DEBUG === '1';
-    },
     resolveId: (id) => (id === MANUAL_MODULE ? resolved : undefined),
     load(id) {
       if (id !== resolved) return undefined;
@@ -33,9 +26,7 @@ function manualFiles(): Plugin {
           if (!f.endsWith('.md')) continue;
           const abs = resolve(MANUAL_DIR, layer.name, f);
           this.addWatchFile(abs);
-          const text = readFileSync(abs, 'utf8');
-          if (!showDrafts && /^id: .* · status: draft$/m.test(text)) continue;
-          files[`writing/manual/${layer.name}/${f}`] = text;
+          files[`writing/manual/${layer.name}/${f}`] = readFileSync(abs, 'utf8');
         }
       }
       return `export default ${JSON.stringify(files)};`;
@@ -59,7 +50,7 @@ const WRITING_GUIDES = new Set(['README.md', 'VOICE.md']);
 
 /**
  * `virtual:writing`: the text of every top-level writing/<surface>.md (not README.md / VOICE.md, not writing/manual/,
- * which `virtual:manual-files` carries), keyed by `writing/<surface>.md`. Unlike the manual, drafts ship: this is
+ * which `virtual:manual-files` carries), keyed by `writing/<surface>.md`. Drafts ship: this is
  * the game's own text. Debug-only text stays in code, so nothing here is debug-only. `virtual:writing/loading` is
  * loading.md alone, for the loading screen, which is there before the rest.
  */

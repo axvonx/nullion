@@ -70,22 +70,15 @@ export function fromV1(o: unknown): ManualSaveV2 {
 export const MANUAL_V2: Codec<ManualSaveV2> = { decode: parseV2 };
 export const MANUAL_V1: Codec<ManualSaveV2> = { decode: fromV1 };
 
-/**
- * Drop sightings whose entry or layer no longer exists (an entry was renamed or lost an appearance). Returns the
- * cleaned save and a description of what was dropped, for the player notice.
- */
-export function prune(save: ManualSaveV2, valid: (entryId: string, layer: string) => boolean): { save: ManualSaveV2; dropped: string[] } {
-  const dropped: string[] = [];
-  const seen: ManualSaveV2['seen'] = {};
-  for (const [id, layers] of Object.entries(save.seen)) {
-    for (const [layer, st] of Object.entries(layers)) {
-      if (valid(id, layer)) (seen[id] ??= {})[layer] = st;
-      else dropped.push(`${id} (${layer})`);
-    }
-  }
-  const wet = save.wet.filter((w) => {
+type Kept = Pick<ManualSaveV2, 'seen' | 'wet'>;
+
+/** What a save holds of appearances there are (`here`), and of those there are no more (`gone`): a page was taken out, or stands in fewer layers. */
+export function split(save: ManualSaveV2, valid: (entryId: string, layer: string) => boolean): { here: Kept; gone: Kept } {
+  const here: Kept = { seen: {}, wet: [] }, gone: Kept = { seen: {}, wet: [] };
+  for (const [id, layers] of Object.entries(save.seen)) for (const [layer, stamp] of Object.entries(layers)) ((valid(id, layer) ? here : gone).seen[id] ??= {})[layer] = stamp;
+  for (const w of save.wet) {
     const [id, layer] = w.split('|') as [string, string | undefined];
-    return layer !== undefined && seen[id]?.[layer] !== undefined;
-  });
-  return { save: { v: 2, seen, wet, ...(save.reached ? { reached: save.reached } : {}) }, dropped };
+    (layer !== undefined && here.seen[id]?.[layer] !== undefined ? here : gone).wet.push(w);
+  }
+  return { here, gone };
 }

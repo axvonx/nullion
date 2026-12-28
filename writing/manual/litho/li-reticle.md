@@ -8,7 +8,7 @@ Its inner rings drift off centre and then ease back until they sit on the cross.
 > Lithography machines measure alignment marks on the wafer so that each new layer lands on the ones below.
 
 ## Sightings
-- litho · li-reticle
+- litho · cast:li-reticle
 
 ## Rumour
 a bullseye that will not accept nearly

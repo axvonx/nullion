@@ -8,7 +8,7 @@ A single drop lands on the spinning wafer and spreads at once into a bright skin
 > Spin coating leaves a thin, even film of photoresist, its thickness set mostly by spin speed and viscosity.
 
 ## Sightings
-- litho · li-coater
+- litho · cast:li-coater
 
 ## Rumour
 one drop is plenty if it spins

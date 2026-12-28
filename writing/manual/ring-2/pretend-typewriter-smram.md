@@ -5,7 +5,6 @@ id: pretend-typewriter-smram · tag: OLD-TYPEWRITER · kind: critter · rarity: 
 also: Borrowed typewriter · term: USB legacy support
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-<!-- see also, once it is no longer a draft: fw-setupterm -->
 Clacks out an old-fashioned answer on behalf of a modern plug hidden behind it.
 
 > Firmware can make a USB keyboard look like an old PS/2 one, so that software without USB support can use it.

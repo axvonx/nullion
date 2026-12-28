@@ -5,7 +5,6 @@ id: hoop-snake-libs-libraries · tag: DEP-CYCLE · kind: critter · rarity: unco
 also: Each-other snakes · term: dependency cycle
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-<!-- see also, once it is no longer a draft: lib-tangle -->
 Two snakes hold each other by the tail and can only travel as a single hoop.
 
 > When two packages each need the other first, tools must refuse the pair or treat it as one.

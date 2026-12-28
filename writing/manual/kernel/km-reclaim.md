@@ -12,7 +12,7 @@ A cart with two bins, parked until free space runs low.
 
 ## Sightings
 - kernel · cast:km-reclaim
-- kernel-mm · km-reclaim
+- kernel-mm · cast:km-reclaim
 
 ## Bugs
 The sign on the handle says do not disturb.

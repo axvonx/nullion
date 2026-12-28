@@ -8,9 +8,9 @@ An upright beetle with a brass key on its front patrols the floor at a trot and 
 > The kernel uses the number a program passes with a system call to find the handler in a table.
 
 ## Sightings
-- kernel-entry · critter
-- kernel-vfs · critter
-- kernel-block · critter
+- kernel-entry · cast:crit-kernel-entry
+- kernel-vfs · cast:crit-kernel-entry@kernel-vfs
+- kernel-block · cast:crit-kernel-entry@kernel-block
 
 ## Rumour
 ask by number, not by name

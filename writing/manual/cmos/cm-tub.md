@@ -8,7 +8,7 @@ Two basins, violet and orange, sit side by side with a teal wall standing betwee
 > A CMOS chip builds n-channel transistors in p-type silicon and p-channel transistors in n-type wells.
 
 ## Sightings
-- cmos · cm-tub
+- cmos · cast:cm-tub
 
 ## Rumour
 two baths that must not mix

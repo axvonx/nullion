@@ -8,7 +8,7 @@ A tiny amber monitor on two legs walks its lane in small steps, then stops to lo
 > MINIX 3 runs its system servers as ordinary processes in user mode, each with an address space of its own.
 
 ## Sightings
-- me-minix-user · critter
+- me-minix-user · cast:crit-me-minix-user
 
 ## Rumour
 a server with no special powers and a steady walk

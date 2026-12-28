@@ -5,7 +5,6 @@ id: la-hide-landauer · tag: HOLO-HIDE · kind: critter · rarity: epic · statu
 also: Tiled black hole · term: holographic bound
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-<!-- see also, once it is no longer a draft: la-horizon -->
 Swallows a 1 and grows one more tile of skin.
 
 > Theory says the most information a region of space can hold grows with its surface and not with its volume.

@@ -8,7 +8,7 @@ One bite short and as big as a cartwheel, it waits in a wooden rack for the cook
 > A third-party cookie belongs to a site other than the one being visited, and can follow a browser from site to site.
 
 ## Sightings
-- browser · br-cookie
+- browser · cast:br-cookie
 
 ## Rumour
 someone small has plans for the big biscuit

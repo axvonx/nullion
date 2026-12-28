@@ -8,7 +8,7 @@ Draws two square waves that march across its dark screen without end.
 > A logic analyzer records many digital signals as highs and lows, while an oscilloscope shows the shape of the voltage.
 
 ## Sightings
-- rtl · rtl-logic-analyzer
+- rtl · cast:rtl-logic-analyzer
 
 ## Rumour
 the bench screen that only knows up and down

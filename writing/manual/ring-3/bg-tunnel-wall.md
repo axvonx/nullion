@@ -12,7 +12,7 @@ A thick stone block with a glowing bead stuck halfway in its side.
 
 ## Sightings
 - ring-3 · cast:bg-tunnel-wall
-- bandgap · bg-tunnel-wall
+- bandgap · cast:bg-tunnel-wall
 
 ## Bugs
 Has been declared solid by everyone but the bead.

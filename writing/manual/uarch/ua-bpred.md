@@ -8,7 +8,7 @@ Where the little track forks, a lever and signal arm swing to one side and later
 > A branch predictor guesses which way a branch will go before it is resolved, and a wrong guess discards the work done past it.
 
 ## Sightings
-- uarch · ua-bpred
+- uarch · cast:ua-bpred
 
 ## Bugs
 Is very sure of itself, and mostly with reason.

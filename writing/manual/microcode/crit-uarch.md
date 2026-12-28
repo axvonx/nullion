@@ -8,8 +8,8 @@ A small chip with a slot through its face darts in bursts, or glides in step wit
 > Many processors split a complex instruction into simpler micro-operations before executing it.
 
 ## Sightings
-- microcode · critter
-- uarch · critter
+- microcode · cast:crit-uarch@microcode
+- uarch · cast:crit-uarch
 
 ## Rumour
 one instruction went in and several of these came out

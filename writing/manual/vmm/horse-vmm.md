@@ -5,7 +5,7 @@ id: horse-vmm · tag: STAGE-HORSE · kind: critter · rarity: common · status: 
 also: Stage horse · term: virtio
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-<!-- see also, once it is no longer a draft: vmm-virtio, r1-paravirt -->
+<!-- see also, once it is no longer a draft: vmm-virtio -->
 Comes apart in the middle so that the front performer can hand a parcel to the back one.
 
 > A virtio device is split in two: a front end inside the guest and a back end on the host.

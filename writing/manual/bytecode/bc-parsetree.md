@@ -8,7 +8,7 @@ One framed box stands over two and then four, and a light works down from the to
 > A parser builds a tree from tokens by the rules of a grammar, so operator precedence shows in how branches nest.
 
 ## Sightings
-- bytecode · bc-parsetree
+- bytecode · cast:bc-parsetree
 
 ## Rumour
 your sum, standing up with its parts apart

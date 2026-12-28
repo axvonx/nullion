@@ -8,7 +8,7 @@ Its two openings fill with light from left to right while the rest of the plate 
 > A binary photomask is a quartz plate coated in chrome, clear where light should pass and opaque elsewhere.
 
 ## Sightings
-- litho · li-mask
+- litho · cast:li-mask
 
 ## Rumour
 light goes through where it is let

@@ -8,7 +8,7 @@ Three notched rings turn in a brass cradle until both ends have settled on the s
 > The TLS handshake lets two ends agree on a cipher and on shared keys over a line that others may be listening to.
 
 ## Sightings
-- internet · net-cipher
+- internet · cast:net-cipher
 
 ## Rumour
 click, click, and then nobody else can follow

@@ -8,7 +8,7 @@ Its one card turns as the crank comes round, and holds that face until the next 
 > An edge-triggered D flip-flop takes its input at the clock edge and holds that value until the next edge.
 
 ## Sightings
-- rtl · rtl-flip-latch
+- rtl · cast:rtl-flip-latch
 
 ## Rumour
 it looks once per turn and remembers

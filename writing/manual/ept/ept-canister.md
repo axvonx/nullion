@@ -8,7 +8,7 @@ A dispatch canister with a message for a guest, delivered without stopping the m
 > Posted interrupts let a processor deliver an interrupt to a running virtual processor without an exit to the hypervisor.
 
 ## Sightings
-- ept · ept-canister
+- ept · cast:ept-canister
 
 ## Rumour
 the guest keeps running and still gets the post

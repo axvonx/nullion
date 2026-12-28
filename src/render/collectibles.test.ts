@@ -1,9 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { ALL_LAYER_IDS } from '../core/layers';
-import { entryForCritter } from '../game/manual';
 import { Collectibles } from './collectibles';
 
-const critterLayer = ALL_LAYER_IDS.find((l) => entryForCritter(l));
 const prop = { x: 100, y: 100, w: 20, h: 20, entryId: 'some-prop', layer: 'application' as const };
 
 describe('Collectibles', () => {
@@ -24,22 +21,9 @@ describe('Collectibles', () => {
     expect(c.hit(110, 110)?.entryId).toBe('top');
   });
 
-  it('prefers a critter over a prop it overlaps', () => {
-    expect(critterLayer).toBeDefined();
-    const c = new Collectibles();
-    c.addProp({ manual: prop });
-    c.addCritter({ x: 105, y: 105, w: 12, h: 11 }, critterLayer!);
-    const hit = c.hit(110, 110);
-    expect(hit?.entryId).toBe(entryForCritter(critterLayer!)!.entry.id);
-    expect(hit).toMatchObject({ x: 105, y: 105, w: 12, h: 11, layer: critterLayer });
-    // Off the critter, the prop is still there.
-    expect(c.hit(101, 101)).toBe(prop);
-  });
-
   it('hits nothing while blocked (the reveal vignette covers the world)', () => {
     const c = new Collectibles();
     c.addProp({ manual: prop });
-    c.addCritter({ x: 105, y: 105, w: 12, h: 11 }, critterLayer!);
     expect(c.hit(110, 110, true)).toBeUndefined();
     expect(c.hit(110, 110, false)).toBeDefined();
   });
@@ -58,7 +42,6 @@ describe('Collectibles', () => {
   it('beginFrame forgets everything', () => {
     const c = new Collectibles();
     c.addProp({ reaction: { x: 1, y: 2, w: 3, h: 4 }, manual: prop });
-    c.addCritter({ x: 105, y: 105, w: 12, h: 11 }, critterLayer!);
     c.beginFrame();
     expect(c.reactionBoxes()).toHaveLength(0);
     expect(c.targets()).toHaveLength(0);

@@ -8,7 +8,7 @@ Cranks away on the quay, its six number wheels rolling on with each turn of the 
 > An arithmetic logic unit carries out integer operations such as addition, comparison and bitwise logic.
 
 ## Sightings
-- uarch · ua-alu
+- uarch · cast:ua-alu
 
 ## Rumour
 one turn of the crank, one sum

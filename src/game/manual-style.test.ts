@@ -13,7 +13,7 @@ const CLEAN: ManualEntry = {
   status: 'approved',
   blurb: 'Glides lazily over sunlit app windows and perches on flat titlebars.',
   note: 'Window managers composite each window into its own buffer before drawing the screen.',
-  sightings: [{ layer: 'application', critterLayer: 'application', detailNote: 'Blue and gold feathers over the desktop.' }],
+  sightings: [{ layer: 'application', castKey: 'crit-sky', detailNote: 'Blue and gold feathers over the desktop.' }],
   bugs: 'Mistakes the progress bar for a perch.',
   rumour: 'heard it nests on window titlebars.',
   seeAlso: [],
@@ -27,7 +27,7 @@ const OTHER: ManualEntry = {
   kind: 'prop',
   blurb: 'A brass padlock hangs on the permissions door.',
   note: 'File permissions decide which users may read or write a file.',
-  sightings: [{ layer: 'kernel', entityId: 'kr-mutex' }],
+  sightings: [{ layer: 'kernel', castKey: 'kr-mutex' }],
   bugs: 'Opens for anyone who asks politely.',
 };
 
@@ -113,7 +113,7 @@ describe('styleProblems', () => {
       expectFlags(entry({ manTag: 'SONGBIRD(4)' }), /says chapter 4 but the home chapter .* is 1/);
     });
     it('an Endless-only entry carries no suffix', () => {
-      const e = entry({ manTag: 'SONGBIRD(1)', sightings: [{ layer: 'internet', critterLayer: 'internet' }] });
+      const e = entry({ manTag: 'SONGBIRD(1)', sightings: [{ layer: 'internet', castKey: 'crit-sky' }] });
       expectFlags(e, /Endless-only entry/);
     });
   });
@@ -226,14 +226,14 @@ describe('styleProblems', () => {
       expectFlags(entry({ sightings: [] }), /needs at least one sighting/);
     });
     it('must name a known layer', () => {
-      expectFlags(entry({ sightings: [{ layer: 'nowhere' as ManualEntry['sightings'][number]['layer'] }] }), /unknown layer/);
+      expectFlags(entry({ sightings: [{ layer: 'nowhere' as ManualEntry['sightings'][number]['layer'], castKey: 'crit-sky' }] }), /unknown layer/);
     });
     it('must run shallowest first', () => {
       expectFlags(
         entry({
           sightings: [
-            { layer: 'kernel', entityId: 'kr-mutex' },
-            { layer: 'application', entityId: 'app-clock' },
+            { layer: 'kernel', castKey: 'kr-mutex' },
+            { layer: 'application', castKey: 'app-clock' },
           ],
         }),
         /shallowest first/,
@@ -244,42 +244,32 @@ describe('styleProblems', () => {
         entry({
           kind: 'prop',
           sightings: [
-            { layer: 'application', entityId: 'app-clock' },
-            { layer: 'application', entityId: 'app-clock' },
+            { layer: 'application', castKey: 'app-clock' },
+            { layer: 'application', castKey: 'app-clock' },
           ],
         }),
         /two sightings on layer "application"/,
       );
     });
-    it('critters set critterLayer to their own layer', () => {
-      expectFlags(entry({ sightings: [{ layer: 'application', critterLayer: 'runtime' }] }), /must be "critter"/);
-    });
-    it('anomalies need a topicId', () => {
-      expectFlags(entry({ kind: 'anomaly', sightings: [{ layer: 'application' }] }), /anomaly sighting .* needs a topicId/);
-    });
-    it('props carry no critterLayer or topicId', () => {
-      expectFlags(entry({ kind: 'prop', sightings: [{ layer: 'application', critterLayer: 'application' }] }), /only critters set critterLayer/);
-      expectFlags(entry({ kind: 'prop', sightings: [{ layer: 'application', topicId: 'tp-x' }] }), /only anomalies set topicId/);
-    });
     it(`detail notes are one line of at most ${DETAIL_NOTE_MAX} characters`, () => {
       expectFlags(
-        entry({ sightings: [{ layer: 'application', critterLayer: 'application', detailNote: 'x'.repeat(DETAIL_NOTE_MAX + 1) }] }),
+        entry({ sightings: [{ layer: 'application', castKey: 'crit-sky', detailNote: 'x'.repeat(DETAIL_NOTE_MAX + 1) }] }),
         /detailNote on "application" is \d+ characters/,
       );
       expectFlags(
-        entry({ sightings: [{ layer: 'application', critterLayer: 'application', detailNote: 'Blue\nfeathers' }] }),
+        entry({ sightings: [{ layer: 'application', castKey: 'crit-sky', detailNote: 'Blue\nfeathers' }] }),
         /must be one line/,
       );
     });
     it('detail notes avoid rarity words and second person', () => {
       expectFlags(
-        entry({ sightings: [{ layer: 'application', critterLayer: 'application', detailNote: 'A mythic bird you can spot.' }] }),
+        entry({ sightings: [{ layer: 'application', castKey: 'crit-sky', detailNote: 'A mythic bird you can spot.' }] }),
         /detailNote on "application" names a rarity tier/,
       );
     });
   });
 
-  it('kind must be critter, prop or anomaly', () => {
+  it('kind must be critter or prop', () => {
     expectFlags(entry({ kind: 'monster' as ManualEntry['kind'] }), /kind "monster" is not/);
   });
 

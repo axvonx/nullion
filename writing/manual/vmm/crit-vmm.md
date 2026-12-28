@@ -8,7 +8,7 @@ A winged beetle and its reflection glide apart above the stage, then come togeth
 > A virtual machine monitor can imitate a hardware device closely enough that the guest's own driver runs it.
 
 ## Sightings
-- vmm · critter
+- vmm · cast:crit-vmm
 
 ## Rumour
 only one of the pair is made of anything

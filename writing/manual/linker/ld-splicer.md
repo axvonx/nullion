@@ -8,7 +8,7 @@ Tape runs from reel to reel beneath a press with a long yellow handle.
 > A relocation entry marks a place in a binary where an address must be adjusted once the load address is known.
 
 ## Sightings
-- linker · ld-splicer
+- linker · cast:ld-splicer
 
 ## Rumour
 snip the old address, press in the new

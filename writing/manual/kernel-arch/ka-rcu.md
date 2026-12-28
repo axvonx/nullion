@@ -8,7 +8,7 @@ Beside two short rails, a lever that sends newcomers to the new track while the 
 > Under read-copy-update, readers take no lock, and an old copy is freed only after every earlier reader has finished.
 
 ## Sightings
-- kernel-arch · ka-rcu
+- kernel-arch · cast:ka-rcu
 
 ## Bugs
 Waits politely for a reader who went to lunch.

@@ -8,7 +8,7 @@ Little flags drop to show a lit square, and nobody stands waiting for an answer.
 > A MINIX 3 notification is a message that never blocks its sender and carries little more than who sent it.
 
 ## Sightings
-- me-minix-kern · mk-annunciator
+- me-minix-kern · cast:mk-annunciator
 
 ## Rumour
 a flag fell. somebody will look.

@@ -4,7 +4,6 @@ import { STACK_ORDER, type LayerId } from '../../core/layers';
 import { sound } from '../../audio/sound';
 import { homes } from '../../game/catalog-file';
 import { MANUAL_ENTRIES, manualStore } from '../../game/manual';
-import { isListed } from '../../game/manual-book';
 import { SLAM, STILL } from '../../game/stuck';
 import { DEFAULT_PREFS, prefs } from '../../prefs';
 import type { Front } from '../../render/catalog/front';
@@ -54,7 +53,7 @@ vi.mock('../../render/catalog/stuff', () => ({ stuffFiles: () => files.get() }))
 
 const { FieldManual } = await import('./manual');
 
-const many = MANUAL_ENTRIES.find((e) => homes(e).length >= 4 && isListed(e, () => false))!, [first, second] = homes(many) as [LayerId, LayerId];
+const many = MANUAL_ENTRIES.find((e) => homes(e).length >= 4)!, [first, second] = homes(many) as [LayerId, LayerId];
 const wall = () => walls.at(-1)!, thing = (f: Front) => f.kind === 'thing', q = (sel: string) => document.querySelector<HTMLElement>(sel);
 const press = (key: string) => (document.activeElement ?? document.body).dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }));
 const made: InstanceType<typeof FieldManual>[] = [];
@@ -121,7 +120,7 @@ describe('the card catalog', () => {
   // Owner, 2026-12-28: it gave a slip of paper with a hint on it ("look under the tower").
   it('says of what was not found only that its drawer is stuck, which rattles and slams shut, once at a time', async () => {
     STACK_ORDER.forEach((l) => manualStore.noteReached(l));
-    const play = vi.spyOn(sound, 'playDrawer').mockImplementation(() => undefined), hinted = MANUAL_ENTRIES.find((e) => e.rumour && homes(e).length && isListed(e, () => false))!, m = await opened(hinted.id);
+    const play = vi.spyOn(sound, 'playDrawer').mockImplementation(() => undefined), hinted = MANUAL_ENTRIES.find((e) => e.rumour && homes(e).length)!, m = await opened(hinted.id);
     expect(q('.ct-said')!.textContent).toBe(text('cabinet.drawer.stuck'));
     expect(m.el.textContent).not.toContain(hinted.rumour);
     const heard = (name: string) => play.mock.calls.filter(([n]) => n === name).map(([, o]) => o!.wait ?? 0), calls = play.mock.calls.length;
@@ -245,7 +244,7 @@ describe('the page', () => {
 
   // Owner, 2026-12-28: "Behavior" and "Lives in" are redundant.
   it('has neither Behavior nor Lives in nor the note of a sighting, for a species of several layers', async () => {
-    const e = MANUAL_ENTRIES.find((x) => homes(x).length > 1 && x.sightings[0]!.critterLayer && x.sightings[0]!.detailNote)!;
+    const e = MANUAL_ENTRIES.find((x) => homes(x).length > 1 && x.sightings[0]!.detailNote)!;
     await show(e.id);
     expect(wall().page!.lead).toEqual([e.blurb]);
     const usual = [text('cabinet.page.note'), text('cabinet.page.takes'), text('cabinet.page.bugs'), text('cabinet.page.see-also')];

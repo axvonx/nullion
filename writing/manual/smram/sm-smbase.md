@@ -8,7 +8,7 @@ A compass on three legs, its needle set on where the hidden room begins in memor
 > Each processor has an SMBASE address for its handler and save area, and firmware moves it from the reset default.
 
 ## Sightings
-- smram · sm-smbase
+- smram · cast:sm-smbase
 
 ## Rumour
 every core has its own north

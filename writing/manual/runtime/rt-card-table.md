@@ -8,7 +8,7 @@ Two rows of index cards on a wall, with the touched ones left standing up.
 > A card table marks which regions of old memory were written to, so a minor collection need not scan all of it.
 
 ## Sightings
-- runtime · rt-card-table
+- runtime · cast:rt-card-table
 
 ## Rumour
 the raised cards are the ones to check

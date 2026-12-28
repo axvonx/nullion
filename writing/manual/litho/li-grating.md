@@ -8,7 +8,7 @@ One ray strikes the grooved plate and leaves the other side as a widening fan.
 > A diffraction grating sends light where waves from neighbouring grooves arrive in step, at angles that depend on colour.
 
 ## Sightings
-- litho · li-grating
+- litho · cast:li-grating
 
 ## Rumour
 one ray goes in and more come out

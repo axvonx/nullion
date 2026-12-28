@@ -8,7 +8,7 @@ A grey meter on a post that counts what each process has used and says nothing a
 > Linux control groups can cap how much processor time and memory a group of processes may use.
 
 ## Sightings
-- userspace · us-meter
+- userspace · cast:us-meter
 
 ## Rumour
 the green number is somebody's bill

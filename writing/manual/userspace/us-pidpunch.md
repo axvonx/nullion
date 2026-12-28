@@ -8,8 +8,7 @@ A red kerbside dispenser that gives every new arrival a number.
 > Linux hands out process IDs in rising order and goes back to low free ones when it reaches the limit.
 
 ## Sightings
-- userspace · us-pidpunch
-- kthread-kabin · kabin-us-pidpunch
+- userspace · cast:us-pidpunch
 
 ## Rumour
 take a number, any new process must

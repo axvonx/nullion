@@ -8,7 +8,7 @@ Its padlocked iron gate lifts a hand's breadth between two waist-high towers, th
 > On x86-64, a Linux program enters the kernel with the syscall instruction and a number naming the service wanted.
 
 ## Sightings
-- kernel-entry · ke-gatehouse
+- kernel-entry · cast:ke-gatehouse
 
 ## Rumour
 a very small castle with a very strict gate

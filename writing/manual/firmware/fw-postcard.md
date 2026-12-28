@@ -8,8 +8,7 @@ A dark green card that shows two characters and lets others work out what they m
 > During the power-on self-test, PC firmware writes progress codes that a diagnostic card can show as two hexadecimal digits.
 
 ## Sightings
-- firmware · fw-postcard
-- me-minix-kern · mk-fw-postcard
+- firmware · cast:fw-postcard
 
 ## Rumour
 read the two glowing digits

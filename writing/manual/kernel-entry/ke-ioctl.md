@@ -8,7 +8,7 @@ Three brass handwheels take turns spinning along a cast iron pipe.
 > The ioctl system call carries commands for a device that do not fit reading or writing, each chosen by a number.
 
 ## Sightings
-- kernel-entry · ke-ioctl
+- kernel-entry · cast:ke-ioctl
 
 ## Bugs
 Takes any argument at all and lets the driver work out what it meant.

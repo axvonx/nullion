@@ -8,7 +8,7 @@ A framed cork panel that holds a map in place with a single red pin.
 > A web page has to ask permission before the browser will tell it where the device is.
 
 ## Sightings
-- application · app-corkboard
+- application · cast:app-corkboard
 
 ## Rumour
 one red pin, one map

@@ -52,7 +52,6 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
 .mn .mn-it.is-uncommon { --mark: #3fae68; } .mn .mn-it.is-rare { --mark: #9a5fd0; } .mn .mn-it.is-epic { --mark: #3f8fd8; } .mn .mn-it.is-legendary { --mark: #1fae9d; } .mn .mn-it.is-mythic { --mark: #e0527f; }
 .mn-it-pic { flex: none; display: grid; place-items: center; width: 100%; height: 72px; }
 .mn-it-pic > :is(img, canvas) { display: block; image-rendering: pixelated; }
-.mn-it-pic.is-drawn > canvas { outline: 3px solid #121116; background: #121116; }
 .mn-it-name { flex: 1; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; max-height: 31px; overflow: hidden; overflow-wrap: anywhere; }
 /* An empty place, where its card would lie. */
 .mn-it.is-unfound { background: rgba(18, 6, 0, 0.3); color: #dcc08a; box-shadow: inset 1px 2px 4px rgba(10, 3, 0, 0.6), 0 1px 0 rgba(255, 214, 150, 0.16); }
@@ -108,7 +107,6 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
 @keyframes mn-lift { from { transform: translateY(60%); opacity: 0; } }
 .mn-card :is(h3, p) { margin: 0; }
 .mn-card-pic { display: grid; place-items: center; height: 160px; overflow: hidden; background: var(--slate); box-shadow: inset 1px 2px 5px rgba(10, 12, 18, 0.55); }
-.mn-card-pic.is-drawn { background: #121116; }
 .mn-card-pic.is-intro { background: #ebe1c9; box-shadow: inset 1px 2px 4px rgba(70, 40, 5, 0.3); color: #93825a; font-size: 90px; }
 .mn-card-pic canvas { display: block; image-rendering: pixelated; }
 .mn-card-pic > .mn-live { cursor: grab; }
@@ -203,7 +201,6 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
 .mn-mount { position: relative; display: grid; place-items: center; height: 230px; overflow: hidden; outline: 1px solid var(--rule2); outline-offset: 3px; margin: 3px; }
 /* The rooms' stills have a dark outline: slate behind them, so that it shows. */
 .mn-mount.is-room, .mn-fig.is-room > .mn-fig-box { background: var(--slate); }
-.mn-mount.is-drawn, .mn-fig.is-drawn > .mn-fig-box { background: #121116; }
 .mn-mount.is-ghost { outline: 0; }
 .mn-mount.is-ghost > canvas { opacity: 0.22; }
 .mn-mount.is-sealed, .mn-fig.is-sealed > .mn-fig-box { background: repeating-linear-gradient(135deg, #dddbd5 0 4px, #cfcdc6 4px 8px); }

@@ -8,7 +8,7 @@ A fuzzy green roller rests on the ribbed ramp of a tray, with wet paint at the l
 > When a change affects only how an element looks, such as its colour, a browser can repaint it without redoing layout.
 
 ## Sightings
-- browser · br-paint-roller
+- browser · cast:br-paint-roller
 
 ## Rumour
 wet paint in the square, mind the tray

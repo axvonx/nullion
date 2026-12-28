@@ -8,7 +8,7 @@ A silver block with a lit white centre sweeps to and fro at an even pace and doe
 > A processor in System Management Mode runs code from a protected memory region, out of the operating system's sight.
 
 ## Sightings
-- smram · critter
+- smram · cast:crit-smram
 
 ## Rumour
 level, unhurried and locked

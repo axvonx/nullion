@@ -8,7 +8,7 @@ Small lights travel along three rails stacked one above another between porcelai
 > Chips stack many layers of metal wiring above the transistors, with insulating material between them.
 
 ## Sightings
-- cmos · cm-busbar
+- cmos · cast:cm-busbar
 
 ## Rumour
 three roads that pass and never touch

@@ -8,7 +8,7 @@ A single key, long as an arm, swings from a hook on its board.
 > An inline cache records at a call site which method the last kind of object led to, to skip the next lookup.
 
 ## Sightings
-- jit · jit-inline-cache
+- jit · cast:jit-inline-cache
 
 ## Rumour
 one key, kept by the door it opens

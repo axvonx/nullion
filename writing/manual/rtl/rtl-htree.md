@@ -8,7 +8,7 @@ On each tick a spark leaves the middle clock and reaches all four bells at the s
 > An H-tree routes the clock so that every endpoint is the same wire length from the source, which keeps skew low.
 
 ## Sightings
-- rtl · rtl-htree
+- rtl · cast:rtl-htree
 
 ## Rumour
 four bells, and not one rings first

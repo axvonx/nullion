@@ -3,24 +3,8 @@
 Decisions from the design session on 2026-11-26 (the working page was `.lavish/field-manual.html`). The
 current approved `writing/manual/**/*.md` entries (names, blurbs, notes) are scaffolding. Every word of them gets rewritten.
 
-## Rarity is real
-
-- **Gates.** Each `(entry, layer)` appearance spawns on a share of days picked by hashing `(puzzle, entry id, layer)`:
-  - common: every day;
-  - uncommon: 1 in 2;
-  - rare: 1 in 5;
-  - mythic: 1 in 14.
-  
-  It's the same for every player, like the world. On an off day the prop is **absent from the world**, not just
-  unclickable.
-- **The shown % is measured, never typed.** `presenceRate` (`src/game/rarity.ts`) measures each appearance's share
-  of `RATE_WINDOW` (1,461) seeded days. `src/render/v4/rarity-world.test.ts` checks
-  that placement follows the gates.
-- **Gated props are non-anchors**, or the placement rules get an explicit "may be absent" case.
-- **Critters.** A layer's core species is always present (common). The alternate species
-  (`critters.alt` in a layer's module) become the uncommon and rare critters, gated the same way, each with its own entry.
-- **Reach is separate from rarity.** The page shows the habitat; it doesn't fold the odds of reaching a layer into
-  the %.
+Only what stands in the 3D rooms has a page. The 2D world's critters and props, and the 99 pages no room held, were taken out on 2026-12-28 (owner);
+their drawings are in git at 4eee20071.
 
 ## The card catalog: a wall of drawers in 3D (2026-12-28)
 
@@ -93,7 +77,7 @@ It replaced the ring binder, and since the card catalog it is the fallback. Desi
 ## An entry page
 
 - **Left leaf.**
-  - The plate: the thing itself, alive and turning where it stands in a 3D room, else its 2D drawing at whole-number scale.
+  - The plate: the thing itself, alive and turning where it stands in a 3D room, or its still.
   - One figure for each layer it appears in, with silhouettes for appearances not yet seen; choosing one shows what stands there.
 - **Rarity, under the left leaf's figures.** A hand-pencilled note, e.g. "rare · 20%", with the tier word
   scrawled over by a highlighter mark. There is no SYNOPSIS section.
@@ -105,48 +89,6 @@ It replaced the ring binder, and since the card catalog it is the fallback. Desi
 - **A locked entry** reads "This page intentionally left blank.", with a faint silhouette and a one-line pencilled
   rumour giving the habitat hint.
 - **Not included:** field marks, sighting counters, errata slips, dog-ears.
-
-## Variations (owner's idea, 2026-11-27)
-
-- **Many props and critters are the same character** in another colour or size: the critter colour variants, and
-  near-copies of a prop across layers.
-- **These can merge into one entry with variations.** In a page's figure strip each thumbnail is outlined in its
-  layer's colour, so several variations from the same layer sit side by side with the same outline. This replaces
-  "one figure per layer".
-- **The naming desk records these as "Variation of…" decisions.**
-
-## Naming desk
-
-- **Purpose:** a local page for working through every entity (props, anchors, and critter species with their colour variants).
-- **For each one:**
-  - images, with a dropdown of its appearances;
-  - three proposed names from Gemini, with the reasoning shown on hover;
-  - a write-in name;
-  - a decision: keep, variation of…, merge into…, catalogue only, rework the art, delete, or other, with a note;
-  - free design notes.
-- **Run it:** `node scripts/naming-desk.mjs` serves it at http://127.0.0.1:4870.
-- **Decisions** autosave to `design/naming/decisions.json`. Every entity is listed, explicitly "open" until decided.
-- **Regenerating its inputs:**
-  - `scripts/naming-inventory.mjs` rebuilds `inventory.json` and `sprites/` (it needs the dev server and a
-    debuggable Chrome);
-  - `design/naming/run-proposals.sh` fills `proposals/<layer>.json` through agy (Gemini);
-  - the proposal prompt is `design/naming/prompt.md`.
-- **Triage.** `design/naming/run-priority.sh` gives every entity a priority from 1 (green) to 5 (red). Gemini's
-  recommendations are pre-selected as `by: "llm"`; anything the owner touches becomes `by: "owner"`.
-- **Deduplication.**
-  - `design/naming/dedup.json` is a 2026-11-27 snapshot of duplicates proven from the code (Endless donor reuse) and
-    the pixels. Its generator was retired with the library builder: borrowed copies keep the `<prefix>-<donor id>`
-    scheme, and the art-pass inventory rebuild folds new pixel-identical copies the same way.
-  - `scripts/naming-apply-dedup.py` folds the proven ones into their donor as `by: "verified"` merges (308 on
-    2026-11-27). It never touches owner decisions, and `--undo` reverses them.
-  - Unproven pairs show as red, with the evidence.
-- **Cull.**
-  - `design/naming/run-cull.sh` (hydrogen-low) and `scripts/naming-apply-cull.py` marked 163 entities for deletion
-    (`by: "cull"`; `--undo` reverses them).
-  - The world keeps them as unnamed scenery until replacement art restores each layer to 20 prop types. Then they
-    leave the world. Details are in `docs/decisions.md`.
-- **Concurrent edits.** The server merges saves entity by entity, and the newer `updatedAt` wins, so a script and an
-  open page never overwrite each other.
 
 ## Writing entries
 
@@ -167,9 +109,7 @@ It replaced the ring binder, and since the card catalog it is the fallback. Desi
   [Animation, MDN](https://developer.mozilla.org/en-US/docs/Glossary/Animation)
 
   ## Sightings
-  - application · critter · Sunlit blue & gold feathers gliding across the desktop sky.
-  - application · app-spinner
-  - application · topic:tp-dsa-tree · Appears on screens during Data Structures & Algorithms prompts.
+  - application · cast:crit-songbird · Sunlit blue & gold feathers gliding across the desktop sky.
 
   ## Takes after  (optional, one line, and under it, optional, <https://…>)
   ## Bugs         (optional, one line)
@@ -180,44 +120,28 @@ It replaced the ring binder, and since the card catalog it is the fallback. Desi
   - Optional too: `also` (its old name) and `term` (the real one), on one line, either or both, and the link under the note. What goes in
     them: `docs/field-manual-style.md`, §3. Links are https; `npm run manual:links` asks each whether it still answers.
   - `page` is optional; entries with one come first in their chapter, lowest first, then the rest by id.
-  - A sighting's second field is an entity id in that layer's library, `critter` (the layer's core
-    species), `topic:<topic prop id>`, or `cast:<key>` (a critter or prop of that layer's 3D room). The detail note is optional. Sightings run shallowest layer first, one per layer.
+  - A sighting's second field is `cast:<key>`: a critter or prop of that layer's 3D room. The detail note is optional. Sightings run shallowest layer first, one per layer.
   - `status: preliminary` pages ship. An agent wrote their words so that the thing can be logged, they are held to every
     style rule, and they wait for the owner's rewrite (`npm run writing:report -- --pages` lists them).
-  - `status: draft` pages are shown in debug builds only, and a shipped page may not name one under SEE ALSO. The `virtual:manual-files` plugin in `vite.config.ts` leaves
-    them out of production bundles, so unfinished copy never ships.
-  - At load, `manual-registry.ts` `enforce()`s that every sighting resolves (entity in that layer's library, critter
-    species, topic prop, the room's cast), that nothing is claimed twice, and that SEE ALSO names real entries.
-- **Drafts come from the naming desk:** `python3 -I scripts/manual-from-desk.py` writes a draft for every desk record
-  whose entity still exists, is not deleted or folded into another record, has a resolved name, and has no manual file
-  yet. Verified merges and variants become extra sightings. It never edits an existing file, so rerunning it only adds
-  pages for new records. Promote a draft by editing it and setting `status: approved`.
+  - At load, `manual-registry.ts` `enforce()`s that every sighting is in its room's cast, that nothing is claimed twice, and that SEE ALSO names real entries.
 - **The style guide is `docs/field-manual-style.md`.** `styleProblems()` in `src/game/manual-style.ts`
   checks its rules. `manual-registry.test.ts` runs it over every loaded entry: approved entries must match their
-  recorded `LEGACY_STYLE_DEBT` exactly (the debt can only shrink), and drafts are exempt only from the rules that need
-  hand-written prose (name wording, blurb and note shape and length, detail note length).
+  recorded `LEGACY_STYLE_DEBT` exactly (the debt can only shrink).
 - The owner may hand-write the entries.
 
 ## The 3D rooms' cast (2026-12-25)
 
 - **Who is in a room** is `src/render/world3d/cast.json`, the keys of each room's critters and props.
   `scripts/world3d/cast.mjs` writes it from the finished rooms; every `cast:` sighting is checked against it at load.
-- **A click** asks `entryForCast(key, room)` in `src/game/manual.ts`: the page with that `cast:` sighting, else the page of
-  the 2D prop with that id in the same layer, else the page of that id (a layer's own species). A test holds every key
-  to a page that ships.
+- **A click** asks `entryForCast(key, room)` in `src/game/manual.ts`: the page with that `cast:` sighting. A test holds every key to a page.
 - **Their pages** come from `scripts/manual-from-cast.mjs` (`status: preliminary`), which never touches a page that
   exists. A character in several rooms has one page, filed under the first, with a sighting for each room.
 - **Rarity.** Seven steps: common, uncommon, rare, epic, legendary, mythic, error. The rooms deal their own critters
-  (`design/fidelity/ideas/lib/roll.js`); a page shows the rarity's share of them after the word (`RARITY_SHARE`, dealt again by `rarity.test.ts`). The gates at the top of this
-  document still place the 2D world, and refuse epic, legendary and error.
+  (`design/fidelity/ideas/lib/roll.js`); a page shows the rarity's share of them after the word (`RARITY_SHARE`, dealt again by `rarity.test.ts`).
 - **Plates** are stills in `public/cast/`, one for every key in `cast.json`, fetched when a page first shows one;
-  `src/render/models/cast-plates.json` has their sizes. They lie on slate, because they are drawn with a dark outline. An
-  appearance in a layer with a room shows what stands there (`castKeyOf` in `src/game/manual.ts`); any other keeps its 2D
-  drawing. After a room's cast changes, run `scripts/world3d/cast.mjs`, then `scripts/world3d/prop-stills.mjs` (draws the
-  props and the 2D game's own critters from the rooms), then `scripts/world3d/plates.py --sheet out.png`, and look at the
+  `src/render/models/cast-plates.json` has their sizes. They lie on slate, because they are drawn with a dark outline. After a room's cast changes, run `scripts/world3d/cast.mjs`, then `scripts/world3d/prop-stills.mjs` (draws the
+  props and the layers' own critters from the rooms), then `scripts/world3d/plates.py --sheet out.png`, and look at the
   sheet. Their models, which can be turned, come after the stills: `scripts/world3d/models.mjs`, then `scripts/world3d/reach.mjs`.
-- **What the drawers list** (`isListed` in `src/game/manual-book.ts`): pages of what the rooms hold, and any page already
-  logged. An old page that is neither is left out until it is logged. The save is never touched.
 
 ## Creatures you can turn (2026-12-25)
 
@@ -247,54 +171,18 @@ It replaced the ring binder, and since the card catalog it is the fallback. Desi
 
 - `nullion.manual.v2`: per `(entry, layer)` appearance, the first-seen `{ puzzle, at }`, plus the wet-stamp set.
 - Migrate v1 once: its sightings get `puzzle: null`, shown undated.
-- Unknown ids are dropped and a corrupt save is quarantined, each with a visible notice. Never silent.
+- **What it holds of pages there are no more** (the 2D world's) is neither shown nor counted, without a word, and is written back as it was
+  (`split` in `src/game/manual-save.ts`). A page found only in a layer it no longer stands in stays found, and is shown where it does.
+- A corrupt save is quarantined with a visible notice. Never silent.
 - Included in the planned JSON export.
 
 ## Around the manual
 
 - **Explore after the run.** Once the day ends, the end card offers scroll-only exploration down to the deepest
   layer you reached + 1.
-- **"Today in the stack"** on the end card counts today's gated rarities by tier and layer, without naming them.
 - **The hover pill** loses its %. A logged sprite flies into the book icon.
 
 ## Volumes (2026-12-14 to 2026-12-25)
 
 Until the cabinet the manual was three volumes on a shelf: Daily, Endless, and a blank one for The Nulland Void (`docs/decisions.md`, True Endless). One
 cabinet holds Daily and Endless now, and the black drawer keeps the third's place. Numbers, tags and homes did not change.
-
-## What gets a page
-
-- **Written pages:**
-  - all 40 species (a core species on each of the 29 layers (the five split layers of 2026-12-06 share their family's), plus 11 alternates);
-  - the 38 anchors;
-  - about 2 signature props per layer;
-  
-  That's roughly 135 pages. Every other scatter prop goes into **Appendix A · Specimen Catalogue**: plates only,
-  auto-named, collectible, no prose.
-- **Daily-only rares.** Draw an alternate species for each of the 9 Daily layers that lack one (today only
-  Application has one, the butterfly). Those 10 are the Daily-only rare critters, and they never spawn in Endless.
-- **Sprite pass first.** Before any Endless page is written, every species gets a distinct silhouette with at least
-  a 6×6 px body. As of 2026-11-26, SMRAM, Landauer and Bandgap are specks; and the two
-  MINIX species are recolours of each other.
-
-## Build order
-
-1. **Rarity gates in placement, plus the measuring test. Done 2026-11-26.**
-   - `src/game/rarity.ts`: `spawnsOn`, `gateFor`, `presenceRate`.
-   - `PlaceGeom.gate` in `v4/place.ts`, wired up in `v4/world.ts`.
-   - Tests: `src/game/rarity.test.ts` and `src/render/v4/rarity-world.test.ts`. The second checks phone, laptop and
-     desktop viewports: an off-day prop is never placed, bleed included, and an on-day prop is placed on at least
-     95% of its days.
-   - Scaffolding changes:
-     - critter entries are common (core species);
-     - the four entries with an anchor appearance (small-ben, silicon-heart, kernel-furnace, vault-keeper) are
-       common, because anchors are landmarks and never gated;
-     - question-reactive anomalies show no %, since no honest day-share describes them.
-2. **Save v2. Done 2026-11-26.**
-   - `src/game/manual-save.ts`: strict parse, the v1 migration, and pruning of entries or layers that no longer
-     exist.
-   - `ManualStore` stamps `{ at, puzzle, prompt? }` and tracks wet stamps.
-   - `main.ts` supplies the context and shows load notices.
-   - Tests: `src/game/manual-save.test.ts`.
-3. **The UI.** The binder, 2026-11-27, with volumes from 2026-12-14; replaced by the cabinet 2026-12-25.
-4. Entry content: hand-written against the style guide.

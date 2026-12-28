@@ -8,7 +8,7 @@ A short belt carries lit blocks under a stamp, a drill, a press and a lamp, one 
 > A pipeline starts a new instruction before the last has finished, raising throughput without making any one instruction faster.
 
 ## Sightings
-- uarch · ua-pipeline
+- uarch · cast:ua-pipeline
 
 ## Bugs
 One wrong turn upstream and the whole belt is swept clear.

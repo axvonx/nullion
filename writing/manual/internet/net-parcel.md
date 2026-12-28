@@ -8,7 +8,7 @@ Tied with twine and sealed in red, it sits in a sorting tray with its addresses 
 > An IP router forwards a packet by the destination address in its header and need not read what the packet carries.
 
 ## Sightings
-- internet · net-parcel
+- internet · cast:net-parcel
 
 ## Bugs
 Nobody has promised that it will arrive.

@@ -8,7 +8,7 @@ Ten ports in two rows, from which the machine's cards and drives all hang.
 > The root complex joins the processor and memory to the PCI Express tree, which software explores at start.
 
 ## Sightings
-- bus-fabric · bf-pcieswitch
+- bus-fabric · cast:bf-pcieswitch
 
 ## Rumour
 ask each door who lives there

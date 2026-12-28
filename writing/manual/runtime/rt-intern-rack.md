@@ -8,7 +8,7 @@ A wide iron board of key blanks, with a single hook for each different shape.
 > String interning keeps one copy of each distinct string, so two interned strings can be compared by address alone.
 
 ## Sightings
-- runtime · rt-intern-rack
+- runtime · cast:rt-intern-rack
 
 ## Rumour
 two of the same key would hang on the same hook

@@ -8,7 +8,7 @@ Under a striped hood, a yellow lever drops now and then and the lit cross starts
 > When a guess made by the HotSpot compiler proves wrong, a planted trap drops the compiled code back to the interpreter.
 
 ## Sightings
-- jit · jit-deopt
+- jit · cast:jit-deopt
 
 ## Rumour
 when the lever falls, somebody guessed wrong

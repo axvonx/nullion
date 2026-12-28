@@ -8,7 +8,7 @@ Now and then a blade on the iron post swings round, and the traffic is expected 
 > With BGP, autonomous systems announce to each other which address ranges they can reach and by what path.
 
 ## Sightings
-- internet · net-signpost
+- internet · cast:net-signpost
 
 ## Bugs
 Believes a neighbour who points confidently in the wrong direction.

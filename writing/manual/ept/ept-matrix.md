@@ -8,7 +8,7 @@ Two towers and one bridge, between the addresses a guest believes in and the rea
 > With four levels of guest tables and four of extended tables, one page walk can read up to 24 table entries.
 
 ## Sightings
-- ept · ept-matrix
+- ept · cast:ept-matrix
 
 ## Rumour
 every crossing is paid for twice over

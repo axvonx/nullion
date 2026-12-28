@@ -21,13 +21,13 @@ for (const f of files) {
 console.log('total'.padEnd(16), String(draft).padStart(6), String(owner).padStart(6));
 
 const manual = join(dir, 'manual');
-const count = { approved: 0, preliminary: 0, draft: 0 };
+const count = { approved: 0, preliminary: 0 };
 console.log('\nmanual/ preliminary pages, waiting for the owner\'s words');
 for (const layer of readdirSync(manual).sort()) {
   const waiting = [];
   for (const f of readdirSync(join(manual, layer)).sort()) {
     const page = readFileSync(join(manual, layer, f), 'utf8');
-    const status = /^id: .* · status: (approved|preliminary|draft)\b/m.exec(page)?.[1];
+    const status = /^id: .* · status: (approved|preliminary)\b/m.exec(page)?.[1];
     if (!status) throw new Error(`writing/manual/${layer}/${f}: no status in its header`);
     count[status]++;
     if (status === 'preliminary') waiting.push({ f, name: page.slice(2, page.indexOf('\n')), unsure: /^<!-- unsure: (.*) -->$/m.exec(page)?.[1] });

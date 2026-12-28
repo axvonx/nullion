@@ -5,7 +5,6 @@ id: hermit-guest · tag: GUEST-CRAB · kind: critter · rarity: common · status
 also: Guest crab · term: live migration
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-<!-- see also, once it is no longer a draft: r1-migrate -->
 Backs out of one case and into another, taking its smile along.
 
 > Live migration moves a running virtual machine from one physical computer to another without shutting it down.

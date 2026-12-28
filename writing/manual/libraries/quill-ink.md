@@ -7,4 +7,4 @@ Fresh ink for the quiet clerks who maintain the standard library’s ancient ind
 > Standard libraries bundle battle-tested helpers so every programmer doesn’t reinvent sorting.
 
 ## Sightings
-- libraries · lib-inkwell
+- libraries · cast:lib-inkwell

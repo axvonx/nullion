@@ -653,7 +653,7 @@ export class Scene {
     if (!this.backdropOn) return this.collectibles.hit(x, y, this.vignette.on);
     const hit = this.vignette.on ? undefined : this.backdrop?.hit(x, y);
     const found = hit && entryForCast(hit.key, hit.layer);
-    return hit && found ? { x: hit.x, y: hit.y, w: hit.w, h: hit.h, entryId: found.entry.id, layer: found.layer } : undefined;
+    return hit && found ? { x: hit.x, y: hit.y, w: hit.w, h: hit.h, entryId: found.id, layer: hit.layer } : undefined;
   }
 
   /**
@@ -681,7 +681,7 @@ export class Scene {
     if (hash(slot * 53 + 11) >= (manualStore.foundCount() < 3 ? 0.55 : 0.22)) return;
     const fresh = world.seen().filter((s) => {
       const e = entryForCast(s.key, s.layer);
-      return e && !manualStore.hasLayer(e.entry.id, e.layer) && s.y > 28 && s.y + s.h < this.H - 46 && s.x > 16 && s.x + s.w < this.W - 16;
+      return e && !manualStore.hasLayer(e.id, s.layer) && s.y > 28 && s.y + s.h < this.H - 46 && s.x > 16 && s.x + s.w < this.W - 16;
     });
     const pick = fresh[Math.floor(hash(slot * 97 + 7) * fresh.length)];
     if (pick) world.cheer(pick, 'hint', 'common');

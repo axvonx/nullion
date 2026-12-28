@@ -8,7 +8,7 @@ Brass dividers open and close along a ticked scale on a wooden stand.
 > A Java class file can carry a table that maps bytecode offsets to source lines, which stack traces use.
 
 ## Sightings
-- bytecode · bc-compass
+- bytecode · cast:bc-compass
 
 ## Bugs
 Points to the right line of the wrong version of the file.

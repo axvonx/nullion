@@ -8,7 +8,7 @@ One cord, many sockets: each program has a number, and a message goes to the num
 > MINIX 3 addresses messages to endpoint numbers, which change when a process slot is reused.
 
 ## Sightings
-- me-minix-kern · mk-endpoint
+- me-minix-kern · cast:mk-endpoint
 
 ## Rumour
 new tenant, new number

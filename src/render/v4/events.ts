@@ -1,6 +1,7 @@
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
-import type { PlacementGate } from '../../game/rarity';
+import type { PlaceGeom } from './place';
+type PlacementGate = NonNullable<PlaceGeom['gate']>;
 import { ent, type EntityDef } from './kit';
 
 /**

@@ -8,7 +8,7 @@ Cranked whenever a part of this small system falls over, to start it up again.
 > The MINIX 3 reincarnation server restarts drivers and servers that crash or stop responding.
 
 ## Sightings
-- me-minix-user · mx-rs-starter
+- me-minix-user · cast:mx-rs-starter
 
 ## Bugs
 Has revived the same driver nine times without asking what is wrong with it.

@@ -8,7 +8,7 @@ Orange grains leave the pit in this copper bar and sail across to the heap furth
 > Electromigration is the drift of metal atoms under heavy current, and in time it can break or short a wire.
 
 ## Sightings
-- cmos · cm-void
+- cmos · cast:cm-void
 
 ## Bugs
 Gets worse the harder it works.

@@ -8,7 +8,7 @@ Somebody's shape shifts behind the middle panel of frosted glass, too blurred to
 > A page's ordinary style selectors do not match elements inside a shadow tree, which keeps a component's insides apart.
 
 ## Sightings
-- browser · br-shadow-screen
+- browser · cast:br-shadow-screen
 
 ## Bugs
 Lets inherited fonts and colours walk straight through.

@@ -8,7 +8,7 @@ Four stone steps lead down to a lantern, and only the last step knows the place.
 > With four-level paging, the processor reads four table entries in turn to translate an address it has not cached.
 
 ## Sightings
-- ept · ept-walker
+- ept · cast:ept-walker
 
 ## Rumour
 each step only says where the next one is

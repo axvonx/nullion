@@ -7,5 +7,4 @@ Hums quietly on the workbench, drawing a crisp cyan sine wave that never misses 
 > Hardware engineers use oscilloscopes to see real voltage waves on circuit-board pins.
 
 ## Sightings
-- drivers · dr-scope
-- bus-fabric · bf-dr-scope
+- drivers · cast:dr-scope

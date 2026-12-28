@@ -8,7 +8,7 @@ A squat desk speaker with a red key to hold down while talking.
 > A chat app usually keeps one connection open so that new messages arrive without the app asking again and again.
 
 ## Sightings
-- application · app-intercom
+- application · cast:app-intercom
 
 ## Rumour
 press the red key and speak

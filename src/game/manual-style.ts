@@ -10,11 +10,7 @@ import type { ManualEntry, ManualSighting } from './manual';
  *
  * Pure and DOM-free. The numeric limits are exported so the guide and the code name the same numbers.
  *
- * Drafts (`status: draft`, written by scripts/manual-from-desk.py) are exempt from the rules that need hand-written
- * prose, and only from those: the name wording limits, blurb and note shape and length, the blurb
- * restating the name, and detail note length. Everything else (identity, tag, kind, sightings, references, hygiene
- * such as "you", "!", emoji, rarity words) applies to them as to approved entries. `preliminary` pages ship, so they
- * get no exemption.
+ * `preliminary` pages ship, so they are held to every rule, as approved ones are.
  */
 
 export const ID_MAX = 40;
@@ -74,7 +70,7 @@ export const MARKETING_WORDS = new Set([
   'magical',
 ]);
 
-const KINDS = new Set(['critter', 'prop', 'anomaly']);
+const KINDS = new Set(['critter', 'prop']);
 const DAILY = new Set<LayerId>(LAYERS.map((l) => l.id));
 
 function words(text: string): string[] {
@@ -131,7 +127,7 @@ function dailyHome(e: ManualEntry): { sighting: ManualSighting; chapter: number 
   return { sighting: s, chapter: LAYERS.findIndex((l) => l.id === s.layer) + 1 };
 }
 
-function sightingProblems(e: ManualEntry, draft: boolean): string[] {
+function sightingProblems(e: ManualEntry): string[] {
   const out: string[] = [];
   if (e.sightings.length === 0) out.push('needs at least one sighting');
   let lastRank = -1;
@@ -146,16 +142,9 @@ function sightingProblems(e: ManualEntry, draft: boolean): string[] {
     if (layers.has(s.layer)) out.push(`two sightings on layer "${s.layer}"`);
     layers.add(s.layer);
 
-    if (e.kind === 'critter' && s.critterLayer !== s.layer && !s.castKey)
-      out.push(`critter sighting on "${s.layer}" must be "critter" (the layer's species) or "cast:<key>"`);
-    if (e.kind === 'anomaly' && !s.topicId) out.push(`anomaly sighting on "${s.layer}" needs a topicId`);
-    if (e.kind !== 'critter' && s.critterLayer) out.push(`only critters set critterLayer (sighting on "${s.layer}")`);
-    if (e.kind !== 'anomaly' && s.topicId) out.push(`only anomalies set topicId (sighting on "${s.layer}")`);
-    if (e.kind === 'anomaly' && s.entityId) out.push(`anomaly sighting on "${s.layer}" must not set entityId`);
-
     if (s.detailNote !== undefined) {
       const label = `detailNote on "${s.layer}"`;
-      if (!draft && s.detailNote.length > DETAIL_NOTE_MAX)
+      if (s.detailNote.length > DETAIL_NOTE_MAX)
         out.push(`${label} is ${s.detailNote.length} characters; the limit is ${DETAIL_NOTE_MAX}`);
       if (/[\r\n]/.test(s.detailNote)) out.push(`${label} must be one line`);
       out.push(...proseProblems(label, s.detailNote));
@@ -237,18 +226,16 @@ export function styleProblems(e: ManualEntry, all: readonly ManualEntry[]): stri
   if (!ID_RE.test(e.id)) out.push('id must be lowercase words joined by hyphens, like crit-songbird');
   if (e.id.length > ID_MAX) out.push(`id is ${e.id.length} characters; the limit is ${ID_MAX}`);
   if (idCount > 1) out.push(`id is shared with ${idCount - 1} other entry`);
-  if (!KINDS.has(e.kind)) out.push(`kind "${e.kind}" is not critter, prop or anomaly`);
+  if (!KINDS.has(e.kind)) out.push(`kind "${e.kind}" is not critter or prop`);
 
   const name = e.name;
-  const draft = e.status === 'draft';
   out.push(...textProblems('name', name));
   if (name.trim() === '') out.push('name is empty');
-  if (!draft && name.length > NAME_MAX) out.push(`name is ${name.length} characters; the limit is ${NAME_MAX}`);
+  if (name.length > NAME_MAX) out.push(`name is ${name.length} characters; the limit is ${NAME_MAX}`);
   const nameWords = name.split(/\s+/).filter(Boolean);
-  if (!draft && nameWords.length > NAME_MAX_WORDS) out.push(`name has ${nameWords.length} words; the limit is ${NAME_MAX_WORDS}`);
+  if (nameWords.length > NAME_MAX_WORDS) out.push(`name has ${nameWords.length} words; the limit is ${NAME_MAX_WORDS}`);
   nameWords.forEach((w, i) => {
     const bare = w.toLowerCase().replace(/[^\p{L}\p{N}-]/gu, '');
-    if (draft) return;
     if (NAME_FILLER.has(bare) && !isRenamed(e)) out.push(`name uses filler word "${bare}"`);
     if (i > 0 && ARTICLES.has(bare) && !Object.hasOwn(LONG_NAMES, e.id)) out.push(`name uses an article after the first word ("${w}")`);
   });
@@ -262,18 +249,16 @@ export function styleProblems(e: ManualEntry, all: readonly ManualEntry[]): stri
 
   // DESCRIPTION: blurb then note, each one sentence, each prose-clean. The blurb may not just re-say the name;
   // the note may name the concept it stands for ("a watchdog timer").
-  if (!draft) {
-    out.push(...singleSentenceProblems('blurb', e.blurb, BLURB_MAX));
-    out.push(...singleSentenceProblems('note', e.note, NOTE_MAX));
-  }
+  out.push(...singleSentenceProblems('blurb', e.blurb, BLURB_MAX));
+  out.push(...singleSentenceProblems('note', e.note, NOTE_MAX));
   out.push(...proseProblems('blurb', e.blurb));
   out.push(...proseProblems('note', e.note));
   const bare = name.replace(/^(the|a|an)\s+/i, '').trim().toLowerCase();
-  if (!draft && bare.length >= 4 && e.blurb.toLowerCase().includes(bare)) out.push(`blurb restates the name "${name}"`);
+  if (bare.length >= 4 && e.blurb.toLowerCase().includes(bare)) out.push(`blurb restates the name "${name}"`);
 
   // Rumour: the hand-written pencil line on the locked page. Lowercase is fine (it's a note); still no "!" or emoji.
   if (e.rumour === undefined) {
-    if (RUMOUR_REQUIRED && !draft) out.push('rumour is missing; every entry needs one');
+    if (RUMOUR_REQUIRED) out.push('rumour is missing; every entry needs one');
   } else {
     const r = e.rumour.trim();
     if (!r) out.push('rumour is empty');
@@ -301,6 +286,6 @@ export function styleProblems(e: ManualEntry, all: readonly ManualEntry[]): stri
     seenRef.add(id);
   }
 
-  out.push(...sightingProblems(e, draft));
+  out.push(...sightingProblems(e));
   return out;
 }

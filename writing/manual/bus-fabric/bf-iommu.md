@@ -8,7 +8,7 @@ A booth and striped barrier where a device stops before it may write to memory.
 > An IOMMU translates the addresses that devices use and blocks any access that has no permitted mapping.
 
 ## Sightings
-- bus-fabric · bf-iommu
+- bus-fabric · cast:bf-iommu
 
 ## Bugs
 Waves everything through when nobody has switched it on.

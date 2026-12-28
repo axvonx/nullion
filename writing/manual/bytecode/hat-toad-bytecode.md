@@ -22,4 +22,3 @@ count the hats; only the top one moves
 
 ## See also
 - tile-hopper-bytecode
-- stack-frame

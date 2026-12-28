@@ -8,8 +8,7 @@ A two-tier trolley that brings along every volume the last volume asked for.
 > A dynamic loader finds the shared libraries a program needs, then the libraries those need, before the program starts.
 
 ## Sightings
-- libraries · lib-cart
-- linker · ld-lib-cart · A two-tiered grey metal book trolley on caster wheels loaded with coloured volumes.
+- libraries · cast:lib-cart
 
 ## Rumour
 the squeak between the shelves

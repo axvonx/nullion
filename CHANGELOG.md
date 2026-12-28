@@ -11,6 +11,7 @@ player-facing release notes, when they exist, live in `writing/`.
 - Card Catalog: 335 critters and props have new, shorter names (the billboard with eyes is Advert-eyes) and new words. A page says what else a thing was called, has the real term in its corner, links out to a page on the real thing, and says what it takes after, from folklore, books or nature. (minor)
 - Card Catalog: the search finds a thing by its old name and its real term too, and by a name typed without its signs. (patch)
 - Card Catalog: pages no longer have the layer's name, the man tag, the second line of description, Behavior or Lives in; See also calls things by their names. (patch)
+- Card Catalog: the old flat drawings are gone. A page for each critter and prop of the 3D rooms, 620 of them; the pages no room held (such as the old Cipher Sentinel) are taken out, and are kept in a save that had them without being shown or counted. (minor)
 
 ## 0.48.6-alpha — 2026-12-28
 

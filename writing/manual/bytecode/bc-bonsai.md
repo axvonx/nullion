@@ -8,7 +8,7 @@ Every branch of its blocky little trunk forks in exactly two, under flat clipped
 > An abstract syntax tree keeps the structure of a program and drops details such as spacing and most brackets.
 
 ## Sightings
-- bytecode · bc-bonsai
+- bytecode · cast:bc-bonsai
 
 ## Rumour
 a tree that only ever splits in two

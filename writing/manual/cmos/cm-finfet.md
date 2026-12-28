@@ -8,7 +8,7 @@ Little sparks run through the thin fin whenever the gate saddled across it light
 > A FinFET raises the channel into a fin so that the gate wraps three sides of it and controls leakage better.
 
 ## Sightings
-- cmos · cm-finfet
+- cmos · cast:cm-finfet
 
 ## Rumour
 a saddle with no rider, holding on from three sides

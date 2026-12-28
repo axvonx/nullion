@@ -8,7 +8,7 @@ A tape of bars runs past on a stout table, mostly short and green, now and then 
 > At 60 frames a second a browser has under 17 milliseconds for each frame, and a late one shows as a stutter.
 
 ## Sightings
-- browser · br-perf-recorder
+- browser · cast:br-perf-recorder
 
 ## Bugs
 Has never drawn a bar for the time it takes to draw bars.

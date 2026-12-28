@@ -8,7 +8,7 @@ A boxy brown beetle carries a plug ahead of it up and down the floor, hopping as
 > On Linux, the dynamic linker loads the shared libraries a program needs before the program's own code starts.
 
 ## Sightings
-- linker · critter
+- linker · cast:crit-linker
 
 ## Rumour
 it is looking for the socket with its name on

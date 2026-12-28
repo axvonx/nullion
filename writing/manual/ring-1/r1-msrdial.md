@@ -8,7 +8,7 @@ A squat pedestal with a dial that points at the reason the guest stopped.
 > On a VM exit, Intel processors record an exit reason that tells the hypervisor why the guest was stopped.
 
 ## Sightings
-- ring-1 · r1-msrdial
+- ring-1 · cast:r1-msrdial
 
 ## Rumour
 the pointer shows why it stopped

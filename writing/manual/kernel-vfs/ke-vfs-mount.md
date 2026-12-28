@@ -8,7 +8,7 @@ A third blade slides onto the post and off again, adding a way to go and taking 
 > Files in a directory with something mounted over it are hidden, not deleted, and return when it is unmounted.
 
 ## Sightings
-- kernel-vfs · ke-vfs-mount
+- kernel-vfs · cast:ke-vfs-mount
 
 ## Rumour
 there was one more direction here a moment ago

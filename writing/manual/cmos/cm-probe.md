@@ -8,7 +8,7 @@ Lowers a needle onto a contact, lights its lamp at the touch, and lifts away aga
 > Wafer testing touches each die with fine probes so that faulty ones are marked before the wafer is cut apart.
 
 ## Sightings
-- cmos · cm-probe
+- cmos · cast:cm-probe
 
 ## Rumour
 a light tap to see who answers

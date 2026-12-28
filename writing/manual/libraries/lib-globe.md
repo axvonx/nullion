@@ -8,8 +8,7 @@ A small globe on a wooden stand, turned to whichever country is reading.
 > A locale tells a program how to write dates, numbers and money, and in what order to sort words.
 
 ## Sightings
-- libraries · lib-globe
-- linker · ld-lib-globe
+- libraries · cast:lib-globe
 
 ## Rumour
 give it a spin and the commas move

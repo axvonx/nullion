@@ -5,7 +5,7 @@ id: snapshot-stack-vmm · tag: SNAPSHOT · kind: critter · rarity: common · st
 also: instant photo · term: snapshot
 
 <!-- preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved -->
-<!-- see also, once it is no longer a draft: vmm-snapshot, r1-snapshot -->
+<!-- see also, once it is no longer a draft: vmm-snapshot -->
 A camera takes a picture of the whole tower, so that a collapse can be undone.
 
 > A snapshot saves a virtual machine as it was at one moment, so that it can be put back to that point later.

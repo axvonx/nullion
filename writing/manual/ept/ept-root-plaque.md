@@ -8,7 +8,7 @@ One lit keyhole in an iron plate marks where a guest's tables begin.
 > On Intel processors, the extended page table pointer holds the physical address of the top table for a guest.
 
 ## Sightings
-- ept · ept-root-plaque
+- ept · cast:ept-root-plaque
 
 ## Rumour
 lose this and every other table is lost

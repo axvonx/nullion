@@ -8,7 +8,7 @@ A wooden box of numbered shutters that drops a flag when one of its callers is r
 > The epoll interface lets a program wait on many files at once and be told only about the ones that are ready.
 
 ## Sightings
-- kernel · kr-callboard
+- kernel · cast:kr-callboard
 
 ## Rumour
 a shutter drops when somebody rings

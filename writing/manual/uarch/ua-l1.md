@@ -8,7 +8,7 @@ Three drawers close to hand, the top one sliding out again and again to show its
 > The level one cache is the smallest and fastest of the caches, and is commonly split into one part for instructions and one for data.
 
 ## Sightings
-- uarch · ua-l1
+- uarch · cast:ua-l1
 
 ## Rumour
 the nearest drawer holds what was just wanted

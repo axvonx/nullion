@@ -1,6 +1,6 @@
 import './manual.css';
 import type { LayerId } from '../../core/layers';
-import { castKeyOf, manualStore, type ManualEntry } from '../../game/manual';
+import { manualStore, type ManualEntry } from '../../game/manual';
 import { layerName } from '../../game/manual-book';
 import { sealedCount } from '../../game/manual-file';
 import { layerFor, search } from '../../game/manual-search';
@@ -93,7 +93,7 @@ export class Results {
   }
 
   private row(e: ManualEntry, had: Row | undefined): Row {
-    const layer = layerFor(e, this.query ?? '', manualStore), figure = figureOf(e, layer), face = [layer, figure && (castKeyOf(figure) ?? figure.layer)].join('|');
+    const layer = layerFor(e, this.query ?? '', manualStore), figure = figureOf(e, layer), face = [layer, figure?.castKey].join('|');
     if (had?.face === face) return had;
     const pic = make('span', 'mn-hit-pic', figure ? stillPicture(figure, ...PICTURE) : '?');
     pic.setAttribute('aria-hidden', 'true');

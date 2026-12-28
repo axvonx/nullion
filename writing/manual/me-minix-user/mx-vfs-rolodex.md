@@ -8,7 +8,7 @@ A wheel of cards with a knob, turned by one server for whoever asks for a file b
 > The MINIX 3 virtual file system server takes file calls and passes the work to the server for that file system.
 
 ## Sightings
-- me-minix-user · mx-vfs-rolodex
+- me-minix-user · cast:mx-vfs-rolodex
 
 ## Rumour
 even the files are behind a counter

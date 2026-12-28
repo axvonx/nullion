@@ -7,11 +7,4 @@ Broadcasts silent 1-bit pings from the bottom of the silicon die, even when the 
 > Out-of-band management engines can answer network pings while the main CPU is powered down.
 
 ## Sightings
-- ring-3 · r3-guard
-- microcode · mc-r3-guard
-- uarch · ua-r3-guard
-- rtl · rtl-r3-guard
-- cmos · cm-r3-guard
-- litho · li-r3-guard
-- bandgap · bg-r3-guard
-- landauer · la-r3-guard
+- ring-3 · cast:r3-guard

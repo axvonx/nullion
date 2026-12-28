@@ -8,7 +8,7 @@ Its arms stay put under a red lamp until the answer is yes, then turn once under
 > Before some cross-origin requests, a browser sends an OPTIONS request to ask the server whether the real one is allowed.
 
 ## Sightings
-- browser · br-cors-turnstile
+- browser · cast:br-cors-turnstile
 
 ## Bugs
 Takes the blame for rules that the server wrote.

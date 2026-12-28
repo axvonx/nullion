@@ -8,7 +8,7 @@ A short lantern with a dark lens, a grey one and a white one, lit in turn as the
 > Tri-colour marking paints objects white, grey or black, and those still white when marking ends are garbage.
 
 ## Sightings
-- runtime · rt-tricolor-signal
+- runtime · cast:rt-tricolor-signal
 
 ## Rumour
 white at the end means out with the rubbish

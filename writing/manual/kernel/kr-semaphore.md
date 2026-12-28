@@ -8,13 +8,7 @@ A signal post with three lenses that lets only so many through before it turns r
 > Edsger Dijkstra introduced the semaphore, a counter that tasks lower to enter and raise when they leave.
 
 ## Sightings
-- kernel · kr-semaphore
-- kernel-entry · ke-kr-semaphore
-- kernel-vfs · kv-kr-semaphore
-- kernel-mm · km-kr-semaphore
-- kernel-block · kb-kr-semaphore
-- kernel-sched · ks-kr-semaphore
-- kernel-arch · ka-kr-semaphore
+- kernel · cast:kr-semaphore
 
 ## Rumour
 red means the count has reached zero

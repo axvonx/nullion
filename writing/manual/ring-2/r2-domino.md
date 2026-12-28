@@ -8,8 +8,7 @@ Three dominoes stopped partway through falling over.
 > A system management interrupt normally brings every processor core into the hidden mode together, stopping all other work.
 
 ## Sightings
-- ring-2 · r2-domino
-- smram · sm-r2-domino
+- ring-2 · cast:r2-domino
 
 ## Rumour
 the middle one never lands

@@ -8,7 +8,7 @@ Pulls its lit bolt in only when both levers on top are down at once.
 > Every other logic gate can be built out of NAND gates alone.
 
 ## Sightings
-- rtl · rtl-nand-press
+- rtl · cast:rtl-nand-press
 
 ## Rumour
 two levers, and it only gives way to both

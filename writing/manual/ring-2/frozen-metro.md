@@ -7,5 +7,4 @@ Caught leaning right at the peak of its swing — waiting for an RSM instruction
 > Ring −2 (SMM) is invisible to the OS; when it pauses execution, time literally stands still above it.
 
 ## Sightings
-- ring-2 · r2-metronome
-- smram · sm-r2-metronome
+- ring-2 · cast:r2-metronome

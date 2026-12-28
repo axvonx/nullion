@@ -8,7 +8,7 @@ A brass balance that shifts its weights whenever one side hangs too low.
 > An AVL tree keeps the heights of any two sibling subtrees within one of each other by rotating nodes after a change.
 
 ## Sightings
-- libraries · lib-scales
+- libraries · cast:lib-scales
 
 ## Rumour
 never more than one step out of level

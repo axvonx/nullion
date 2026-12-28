@@ -1,6 +1,6 @@
 import { enforce } from '../core/enforce';
 import { ENDLESS_LAYERS, LAYERS, STACK_ORDER, TRUE_ENDLESS_LAYERS, type LayerId } from '../core/layers';
-import { isInRooms, type ManualEntry } from './manual';
+import type { ManualEntry } from './manual';
 
 /**
  * How the Field Manual numbers and names its chapters, one for each layer, and which of them an entry is at home in (docs/field-manual.md).
@@ -58,14 +58,6 @@ export function chapterNo(layer: LayerId): string {
   const no = i >= 0 ? String(i + 1) : ENDLESS_CHAPTER_NO[layer];
   enforce(no, `manual-book: layer ${layer} has no chapter number in ENDLESS_CHAPTER_NO`);
   return no;
-}
-
-/**
- * Whether the manual has a page for `e`. It lists what the 3D rooms hold, and any page the player has already logged; an old page that is
- * neither can no longer be met, so it stays out (nothing saved is touched, and the page comes in the moment it is logged).
- */
-export function isListed(e: ManualEntry, isFound: (entryId: string) => boolean): boolean {
-  return isInRooms(e) || isFound(e.id);
 }
 
 /** The layer the entry is at home in: its shallowest appearance in the Daily, else in Endless. */

@@ -8,7 +8,7 @@ Hands out the next stretch of paper and moves its brass pointer along by the sam
 > A bump allocator serves a request by moving one pointer forward, which makes allocation very cheap until the space runs out.
 
 ## Sightings
-- runtime · rt-bump-dispenser
+- runtime · cast:rt-bump-dispenser
 
 ## Rumour
 take a ticket; the pointer moves up

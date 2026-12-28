@@ -318,18 +318,14 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
 
 - **Setpieces (2026-12-02):** all four rework batches landed 2026-12-02 (`docs/art-style.md`, "Setpieces"); look at them in
   the browser. S5 is agreed and True Endless is exempt.
-- **Field Manual gaps (2026-12-02):** the world things that have no page are listed exactly in `KNOWN_UNPAGED`
-  (`src/game/manual-registry.test.ts`), including the 2026-12-06 kernel layers' props. Name them in the naming desk (`npm run naming`), then `python3 -I scripts/manual-from-desk.py`
-  drafts their pages. The True Endless ones first need an inventory rebuild (`scripts/naming-inventory.mjs`).
-  A new prop without a page now fails `npm test`.
 
 ## 3. Writing (whenever you want to start)
 
 - `writing/VOICE.md`: yours to write: what the game sounds like.
 - `writing/*.md`: 376 strings (2026-12-21), all `status: draft`. Rewrite any and mark it `status: owner`;
   agents never overwrite those. `npm run writing:report` shows draft vs owner counts.
-- `writing/manual/`: 38 approved Field Manual pages (with recorded style debt), 360 `preliminary` ones (2026-12-25: they
-  ship, in an agent's words, for the 3D rooms' critters and props) and 266 LLM drafts (debug builds only). Rewrite any
+- `writing/manual/`: 23 approved Field Manual pages (with recorded style debt) and 597 `preliminary` ones (2026-12-28: they
+  ship, in an agent's words, for the 3D rooms' critters and props). Rewrite any
   and set `status: approved`; nothing overwrites a page that exists. `npm run writing:report -- --pages` lists the
   preliminary ones by folder, with what their writers were unsure of (5 pages).
 

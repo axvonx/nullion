@@ -8,7 +8,7 @@ Tick by tick, a man-high pendulum marks the step on to the next instruction.
 > A virtual machine's program counter records its place in the bytecode, and a jump works by changing it.
 
 ## Sightings
-- bytecode · bc-metronome
+- bytecode · cast:bc-metronome
 
 ## Rumour
 you can hear the mill keeping its place

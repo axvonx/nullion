@@ -1,7 +1,6 @@
 import { enforce } from '../../core/enforce';
 import { type StackMode } from '../../core/layers';
 import { layersFor } from '../../core/modes';
-import { gateFor } from '../../game/rarity';
 import { withEvents } from './events';
 import { LAYER_ART } from '../../layers';
 import { V4_LIBRARIES } from './libraries';
@@ -62,8 +61,7 @@ function buildGeom(spec: WorldSpecV4): PlaceGeom {
   return {
     W: spec.W,
     densityScale: densityForWidth(spec.W),
-    // Field Manual rarity: which gated props are in the world for this seed (the puzzle in Daily, the run in Endless).
-    gate: withEvents(gateFor(spec.seed), spec.events ?? []),
+    gate: withEvents(undefined, spec.events ?? []),
     cursorLane: spec.cursorLane,
     panelLanes: spec.panelLanes,
     bands: spec.bands.map((b, i) => {

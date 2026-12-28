@@ -8,7 +8,7 @@ A heavy brown book with gold clasps that nearly every other book here refers to.
 > The C standard library gives programs functions such as printf and malloc, and on Linux most programs link to it.
 
 ## Sightings
-- libraries · lib-codex
+- libraries · cast:lib-codex
 
 ## Rumour
 the thickest book on the shelf

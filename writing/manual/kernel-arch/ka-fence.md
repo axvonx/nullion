@@ -8,7 +8,7 @@ A striped arm rests across the way under a red lamp, and nothing behind it goes 
 > A memory barrier limits how reads and writes may be reordered across it, as other processors see them.
 
 ## Sightings
-- kernel-arch · ka-fence
+- kernel-arch · cast:ka-fence
 
 ## Rumour
 the queue may not be jumped here

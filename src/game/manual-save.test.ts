@@ -1,7 +1,7 @@
-import { describe, expect, it, vi } from 'vitest';
+import { describe, expect, it } from 'vitest';
 import { openStore } from '../storage';
 import { MANUAL_ENTRIES, ManualStore } from './manual';
-import { drawers } from './manual-file';
+import { drawers, unread } from './manual-file';
 
 /** An in-memory Storage. */
 function mem(init: Record<string, string> = {}) {
@@ -30,50 +30,50 @@ describe('Field Manual save v2', () => {
     let t = NOW;
     const store = new ManualStore(prod(s), { now: () => t, migrateV1: false });
     store.setContext(() => ({ puzzle: 12, prompt: 'Name a type of lock' }));
-    store.log('lock-ness', 'kernel');
+    store.log('crit-threadbot', 'kernel');
     t += 86_400_000;
     store.setContext(() => ({ puzzle: 13 }));
-    store.log('lock-ness', 'kernel');
-    store.log('lock-ness', 'firmware');
-    expect(store.firstSeen('lock-ness', 'kernel')).toEqual({ at: NOW, puzzle: 12, prompt: 'Name a type of lock' });
-    expect(store.firstSeen('lock-ness', 'firmware')).toEqual({ at: NOW + 86_400_000, puzzle: 13 });
-    expect(store.firstSeen('lock-ness', 'ring-2')).toBeUndefined();
+    store.log('crit-threadbot', 'kernel');
+    store.log('crit-threadbot', 'kernel-mm');
+    expect(store.firstSeen('crit-threadbot', 'kernel')).toEqual({ at: NOW, puzzle: 12, prompt: 'Name a type of lock' });
+    expect(store.firstSeen('crit-threadbot', 'kernel-mm')).toEqual({ at: NOW + 86_400_000, puzzle: 13 });
+    expect(store.firstSeen('crit-threadbot', 'kernel-sched')).toBeUndefined();
   });
 
   it('keeps fresh stamps wet until the page is viewed, per appearance', () => {
     const store = new ManualStore(prod(mem()), { now: () => NOW, migrateV1: false });
-    store.log('lock-ness', 'kernel');
-    store.log('lock-ness', 'firmware');
-    expect(store.isWet('lock-ness', 'kernel')).toBe(true);
-    expect(store.isUnread('lock-ness')).toBe(true);
-    store.markRead('lock-ness');
-    expect(store.isWet('lock-ness', 'kernel')).toBe(false);
-    expect(store.isUnread('lock-ness')).toBe(false);
-    store.log('lock-ness', 'ring-2');
-    expect(store.isWet('lock-ness', 'ring-2')).toBe(true);
-    expect(store.isWet('lock-ness', 'firmware')).toBe(false);
+    store.log('crit-threadbot', 'kernel');
+    store.log('crit-threadbot', 'kernel-mm');
+    expect(store.isWet('crit-threadbot', 'kernel')).toBe(true);
+    expect(store.isUnread('crit-threadbot')).toBe(true);
+    store.markRead('crit-threadbot');
+    expect(store.isWet('crit-threadbot', 'kernel')).toBe(false);
+    expect(store.isUnread('crit-threadbot')).toBe(false);
+    store.log('crit-threadbot', 'kernel-sched');
+    expect(store.isWet('crit-threadbot', 'kernel-sched')).toBe(true);
+    expect(store.isWet('crit-threadbot', 'kernel-mm')).toBe(false);
   });
 
   it('round-trips through storage', () => {
     const s = mem();
     const a = new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
     a.setContext(() => ({ puzzle: 12, prompt: 'Name a type of lock' }));
-    a.log('lock-ness', 'kernel');
+    a.log('crit-threadbot', 'kernel');
     a.log('crit-songbird', 'application');
     a.markRead('crit-songbird');
     const b = new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
     expect(b.takeLoadNotice()).toBeUndefined();
-    expect(b.firstSeen('lock-ness', 'kernel')).toEqual({ at: NOW, puzzle: 12, prompt: 'Name a type of lock' });
-    expect(b.isWet('lock-ness', 'kernel')).toBe(true);
+    expect(b.firstSeen('crit-threadbot', 'kernel')).toEqual({ at: NOW, puzzle: 12, prompt: 'Name a type of lock' });
+    expect(b.isWet('crit-threadbot', 'kernel')).toBe(true);
     expect(b.isFound('crit-songbird')).toBe(true);
     expect(b.isUnread('crit-songbird')).toBe(false);
   });
 
   it('migrates a v1 save once: undated sightings, unread entries wet, v1 key removed', () => {
-    const s = mem({ [MANUAL_V1_KEY]: JSON.stringify({ found: { 'lock-ness': ['kernel', 'firmware'], 'crit-songbird': ['application'] }, unread: ['lock-ness'] }) });
+    const s = mem({ [MANUAL_V1_KEY]: JSON.stringify({ found: { 'crit-threadbot': ['kernel', 'kernel-mm'], 'crit-songbird': ['application'] }, unread: ['crit-threadbot'] }) });
     const store = new ManualStore(prod(s), { now: () => NOW, migrateV1: true });
-    expect(store.firstSeen('lock-ness', 'firmware')).toEqual({ at: null, puzzle: null });
-    expect(store.isWet('lock-ness', 'kernel')).toBe(true);
+    expect(store.firstSeen('crit-threadbot', 'kernel-mm')).toEqual({ at: null, puzzle: null });
+    expect(store.isWet('crit-threadbot', 'kernel')).toBe(true);
     expect(store.isUnread('crit-songbird')).toBe(false);
     expect(s.raw.has(MANUAL_V1_KEY)).toBe(false);
     expect(s.raw.has(MANUAL_V2_KEY)).toBe(true);
@@ -92,41 +92,49 @@ describe('Field Manual save v2', () => {
     }
   });
 
-  it('drops sightings of entries or layers that no longer exist, and says so', () => {
-    const s = mem({
-      [MANUAL_V2_KEY]: JSON.stringify({
-        v: 2,
-        seen: { 'lock-ness': { application: { at: NOW, puzzle: 3 }, kernel: { at: NOW, puzzle: 3 } }, 'renamed-thing': { kernel: { at: NOW, puzzle: 3 } } },
-        wet: ['renamed-thing|kernel'],
-      }),
-    });
-    const store = new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
-    expect(store.foundLayers('lock-ness')).toEqual(['kernel']);
-    expect(store.takeLoadNotice()).toMatch(/renamed-thing/);
-    // The cleaned save is written back, so the notice doesn't repeat on the next load.
-    expect(new ManualStore(prod(s), { now: () => NOW, migrateV1: false }).takeLoadNotice()).toBeUndefined();
-  });
-
-  // Bug (checked in the game, 2026-12-26): it named every page, covered the title and Start, and had its Dismiss below the screen.
-  it('names a few of the pages that are gone, and counts them, however many they are', () => {
-    vi.spyOn(console, 'warn').mockImplementation(() => undefined);
-    const load = (n: number) => {
-      const seen = Object.fromEntries(Array.from({ length: n }, (_, i) => [`gone-${i}`, { kernel: { at: NOW, puzzle: 3 } }]));
-      return new ManualStore(prod(mem({ [MANUAL_V2_KEY]: JSON.stringify({ v: 2, seen, wet: [] }) })), { now: () => NOW, migrateV1: false }).takeLoadNotice()!;
+  describe('of pages that were taken out (the 2D world, 2026-12-28)', () => {
+    const stamp = (puzzle: number) => ({ at: NOW, puzzle });
+    const old = {
+      v: 2,
+      // Lock Ness has no page any more; the master key's stands in Firmware alone; the interrupt flag's no longer in Drivers.
+      seen: { 'lock-ness': { kernel: stamp(3), 'ring-3': stamp(4) }, 'master-key': { firmware: stamp(5), cmos: stamp(6) }, 'silicon-heart': { drivers: stamp(7) }, 'crit-songbird': { application: stamp(8) } },
+      wet: ['lock-ness|kernel', 'master-key|cmos', 'crit-songbird|application'],
+      reached: ['kernel', 'slab-spa'],
     };
-    expect(load(3)).toContain('gone-0 (kernel), gone-1 (kernel), gone-2 (kernel)');
-    for (const n of [4, 600]) {
-      const said = load(n);
-      expect(said).toContain(String(n));
-      expect(said).toContain('gone-2');
-      expect(said).not.toContain('gone-3');
-      expect(said.length).toBeLessThan(200);
-      expect(vi.mocked(console.warn).mock.lastCall!.join(' ')).toContain(`gone-${n - 1} (kernel)`); // the log has them all
-    }
-    vi.restoreAllMocks();
+    const load = (s: ReturnType<typeof mem>) => new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
+
+    it('shows and counts the pages there are, and says nothing', () => {
+      const a = load(mem({ [MANUAL_V2_KEY]: JSON.stringify(old) }));
+      expect(a.takeLoadNotice()).toBeUndefined();
+      expect(a.foundLayers('master-key')).toEqual(['firmware']);
+      expect(a.isFound('lock-ness')).toBe(false);
+      expect([a.foundCount(), a.unreadCount()]).toEqual([3, 1]);
+      expect(a.recentSightings(9).map((x) => x.entryId).sort()).toEqual(['crit-songbird', 'master-key', 'silicon-heart']);
+      expect(unread(a).map((e) => e.id)).toEqual(['crit-songbird']);
+    });
+
+    it('keeps a page found only where it no longer stands: it is shown where it does', () => {
+      const a = load(mem({ [MANUAL_V2_KEY]: JSON.stringify(old) })), [first] = MANUAL_ENTRIES.find((e) => e.id === 'silicon-heart')!.sightings;
+      expect(first!.layer).not.toBe('drivers');
+      expect(a.foundLayers('silicon-heart')).toEqual([first!.layer]);
+      expect(a.firstSeen('silicon-heart', first!.layer)).toEqual(stamp(7));
+    });
+
+    it('writes back all it held of them, however often it is saved', () => {
+      const s = mem({ [MANUAL_V2_KEY]: JSON.stringify(old) });
+      load(s).log('crit-mote', 'ring-3');
+      const b = load(s);
+      b.markRead('crit-songbird');
+      const now = JSON.parse(s.raw.get(MANUAL_V2_KEY)!) as typeof old;
+      expect(now.seen).toMatchObject(old.seen);
+      expect(now.wet.sort()).toEqual(['crit-mote|ring-3', 'lock-ness|kernel', 'master-key|cmos']);
+      expect(b.foundCount()).toBe(4);
+      b.reset();
+      expect(JSON.parse(s.raw.get(MANUAL_V2_KEY)!)).toEqual({ v: 2, seen: {}, wet: [], reached: [] });
+    });
   });
 
-  it('keeps every sighting of the 2D world, also of pages the 3D rooms no longer hold', () => {
+  it('keeps every sighting there is', () => {
     const s = mem();
     const a = new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
     for (const e of MANUAL_ENTRIES) for (const x of e.sightings) a.log(e.id, x.layer);
@@ -139,8 +147,8 @@ describe('Field Manual save v2', () => {
 
   it('without storage it still works for the session and never throws', () => {
     const store = new ManualStore(prod(null), { now: () => NOW, migrateV1: false });
-    expect(store.log('lock-ness', 'kernel').isNewEntry).toBe(true);
-    expect(store.isFound('lock-ness')).toBe(true);
+    expect(store.log('crit-threadbot', 'kernel').isNewEntry).toBe(true);
+    expect(store.isFound('crit-threadbot')).toBe(true);
   });
 
   it('remembers reached layers (sealed chapters), and logging something in a layer counts as reaching it', () => {
@@ -149,7 +157,7 @@ describe('Field Manual save v2', () => {
     expect(a.hasReached('application')).toBe(true);
     expect(a.hasReached('kernel')).toBe(false);
     a.noteReached('kernel');
-    a.log('lock-ness', 'firmware');
+    a.log('golem-firmware', 'firmware');
     const b = new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
     expect(b.hasReached('kernel')).toBe(true);
     expect(b.hasReached('firmware')).toBe(true);

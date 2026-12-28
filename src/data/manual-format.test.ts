@@ -16,8 +16,8 @@ const FULL: ManualEntry = {
   link: { label: 'Lock (computer science), Wikipedia', url: 'https://en.wikipedia.org/wiki/Lock_(computer_science)' },
   takes: { text: 'The Loch Ness Monster.', url: 'https://en.wikipedia.org/wiki/Loch_Ness_Monster' },
   sightings: [
-    { layer: 'kernel', entityId: 'kr-mutex', detailNote: 'Iron mutex · guarding a shared structure.' },
-    { layer: 'ring-3', entityId: 'r3-ringosc' },
+    { layer: 'kernel', castKey: 'kr-mutex', detailNote: 'Iron mutex · guarding a shared structure.' },
+    { layer: 'ring-3', castKey: 'r3-ringosc' },
   ],
   bugs: 'Opens for anyone who asks politely.',
   rumour: 'heard it lives below the kernel.',
@@ -43,13 +43,13 @@ describe('parseManualFile', () => {
     expect(parseManualFile(PATH, TEXT)).toEqual(FULL);
   });
 
-  it('reads critter and topic sightings, optional detail notes and comment lines', () => {
+  it('reads optional detail notes and comment lines', () => {
     const e: ManualEntry = {
       ...FULL,
       id: 'crit-x',
       kind: 'critter',
       page: undefined,
-      sightings: [{ layer: 'application', critterLayer: 'application', detailNote: 'Blue.' }, { layer: 'runtime', topicId: 'tp-sort-bars' }],
+      sightings: [{ layer: 'application', castKey: 'crit-x', detailNote: 'Blue.' }, { layer: 'runtime', castKey: 'crit-x@runtime' }],
       bugs: undefined,
       rumour: undefined,
       seeAlso: undefined,
@@ -70,6 +70,7 @@ describe('parseManualFile', () => {
     expect(text).toContain('- application · cast:hermit-window\n');
     expect(parseManualFile('writing/manual/application/crab.md', text)).toEqual(e);
     expectError(text.replace('cast:hermit-window', 'cast:Hermit'), /cast key "Hermit"/, 'writing/manual/application/crab.md');
+    for (const old of ['critter', 'topic:tp-sort-bars', 'app-clock']) expectError(text.replace('cast:hermit-window', old), /is not "cast:<key>"/, 'writing/manual/application/crab.md');
   });
 
   it('names the file and the line of each kind of mistake', () => {
@@ -79,9 +80,9 @@ describe('parseManualFile', () => {
     expectError(TEXT.replace('rarity: uncommon', 'rarity: shiny'), /:3: rarity "shiny"/);
     expectError(TEXT.replace('status: approved', 'status: maybe'), /:3: status "maybe"/);
     expectError(TEXT.replace('page: 3', 'page: 0'), /:3: page "0"/);
-    expectError(TEXT.replace('- kernel · kr-mutex', '- basement · kr-mutex'), /unknown layer "basement"/);
-    expectError(TEXT.replace('- ring-3 · r3-ringosc', '- ring-3 · R3 Ring'), /"R3 Ring" is not an entity id/);
-    expectError(TEXT.replace('## Sightings\n- kernel · kr-mutex · Iron mutex · guarding a shared structure.\n- ring-3 · r3-ringosc\n', '## Sightings\n'), /needs at least one/);
+    expectError(TEXT.replace('- kernel · cast:kr-mutex', '- basement · cast:kr-mutex'), /unknown layer "basement"/);
+    expectError(TEXT.replace('- ring-3 · cast:r3-ringosc', '- ring-3 · r3-ringosc'), /"r3-ringosc" is not "cast:<key>"/);
+    expectError(TEXT.replace('## Sightings\n- kernel · cast:kr-mutex · Iron mutex · guarding a shared structure.\n- ring-3 · cast:r3-ringosc\n', '## Sightings\n'), /needs at least one/);
     expectError(TEXT.replace('## Bugs', '## Rumour'), /out of order|repeated/);
     expectError(TEXT.replace('## See also\n- small-ben', '## See also'), /needs at least one/);
     expectError(TEXT + '\n## Extras\nx\n', /expected one of ## Takes after, ## Bugs/);
