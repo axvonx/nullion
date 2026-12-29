@@ -80,7 +80,7 @@ describe('a drawer', () => {
   it('keeps an unfound card where it is: tried, it shakes and slams once, and says only that it is stuck', () => {
     reachAll();
     logIn('firmware', 2);
-    const play = vi.spyOn(sound, 'playDrawer').mockImplementation(() => undefined), shake = vi.fn(), t = view(), d = drawerOf('firmware');
+    const play = vi.spyOn(sound.drawers, 'play').mockImplementation(() => undefined), shake = vi.fn(), t = view(), d = drawerOf('firmware');
     HTMLElement.prototype.animate = shake;
     t.v.show(d, 'name');
     const e = order(d, 'name', catalogStore)[2]!, it = t.cards()[2]!;

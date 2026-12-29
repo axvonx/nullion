@@ -3,7 +3,8 @@ import { text } from '#src/text';
 import { BANK_LABEL, BANK_URL, VERSION_LABEL } from '#src/version';
 import { enforce } from '#src/core/enforce';
 import { prefs, type Prefs } from '#src/prefs';
-import { normalizeVolume, sound, type VolumeLevel } from '#src/audio/sound';
+import { normalizeVolume, type VolumeLevel } from '#src/audio/output';
+import { sound } from '#src/audio/sound';
 import { RARITY_IDS } from '#src/data/catalog-format';
 import { RARITIES } from '#src/game/catalog';
 import { clearMisses, loadMisses, missesMarkdown } from '#src/game/misses';
@@ -106,7 +107,7 @@ function buildSwitchRow<K extends 'sound' | 'autocorrect' | 'motion'>(def: Switc
     if (def.key === 'sound') {
       const mode = stop.value as Prefs['sound'];
       sound.setMode(mode);
-      if (mode !== 'off') sound.unlock();
+      if (mode !== 'off') sound.out.unlock();
     }
   };
 

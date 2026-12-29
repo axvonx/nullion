@@ -14,7 +14,7 @@ import { easeInOutCubic } from '#src/math/ease';
  */
 export function prepareSingularityScore(): Promise<AudioBuffer> | null {
   if (reducedMotion()) return null;
-  return sound.prepareSingularityScore(orbitScoreBed());
+  return sound.finale.prepareScore(orbitScoreBed());
 }
 
 export interface SingularityOpts {
@@ -156,7 +156,7 @@ export class SingularityFinale {
     this.ending = new Ending(this.reduced);
     this.ending.fetchAhead();
 
-    if (this.reduced) sound.singularityPull(REDUCED_PULL_MS / 1000);
+    if (this.reduced) sound.finale.pull(REDUCED_PULL_MS / 1000);
 
     const loop = (now: number) => {
       if (!this.active) return;
@@ -293,7 +293,7 @@ export class SingularityFinale {
       this.centring = null;
       this.orbit = this.startOrbit(c.canvas);
       this.startedAt = now;
-      sound.singularityScore(orbitScoreBed(), this.orbit.scoreCues());
+      sound.finale.score(orbitScoreBed(), this.orbit.scoreCues());
       return;
     }
 
@@ -308,7 +308,7 @@ export class SingularityFinale {
         this.hideAllPulledPanels();
         this.releaseAct1Resources();
         // The score carries its own tail through the black beat.
-        if (this.reduced) sound.singularityBlackout(blackoutMs / 1000);
+        if (this.reduced) sound.finale.blackout(blackoutMs / 1000);
         this.renderBlackout(bg);
         this.mountEndingSoon();
         return;
@@ -322,8 +322,8 @@ export class SingularityFinale {
       this.restorePanels(true);
       // The console comes back only as the victory card: until then it would show the empty prompt box.
       this.consoleShown(false);
-      if (this.reduced) sound.singularityExplode();
-      else sound.singularityBloom();
+      if (this.reduced) sound.finale.explode();
+      else sound.finale.bloom();
     }
 
     if (!this.cardShown && elapsed >= showCardAt) {

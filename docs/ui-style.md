@@ -67,7 +67,7 @@ Under `.still` (reduced motion) no key moves; only colour and border respond.
 
 One delegated listener (`mountTactileChrome`) gives every press two behaviours:
 
-1. **Micro-foley click:** `sound.uiClick()` for buttons, `sound.uiSwitch(stop)` pitched by detent for switches and
+1. **Micro-foley click:** `sound.game.click()` for buttons, `sound.game.switchTo(stop)` pitched by detent for switches and
    volume bars. It honours the sound and volume settings.
 2. **Glitch easter egg, rare and non-strobing:** about 1 in 10 `.ui-key` clicks, with a 1,800 ms global cooldown and
    never under reduced motion, plays one artifact of at most 140 ms: `ui-gl-chroma` (cyan/magenta split), `ui-gl-shear`

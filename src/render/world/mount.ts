@@ -66,12 +66,12 @@ export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountO
     quiet,
     loading: () => loading.underWay,
     shown: (W) => loading.heldAt(W),
-    acts: { want: (keys) => sound.wantActs(keys), play: (key, at) => sound.playAct(key, at), level: (gain) => sound.levelActs(gain), hush: () => sound.hushActs() },
+    acts: { want: (keys) => sound.acts.want(keys), play: (key, at) => sound.acts.play(key, at), level: (gain) => sound.acts.setLevel(gain), hush: () => sound.acts.hush() },
     stage: {
-      want: (key) => sound.wantStage(key ? music?.tracks[key] : undefined),
-      cue: (secs, key) => sound.cueStage(secs, key ? music?.tracks[key] : undefined),
-      follow: (at, key) => sound.followStage(at, key ? music?.tracks[key] : undefined),
-      now: () => (music && !playing() ? waiting(music.told, performance.now() / 1000) : sound.stageNow()),
+      want: (key) => sound.music.want(key ? music?.tracks[key] : undefined),
+      cue: (secs, key) => sound.music.cue(secs, key ? music?.tracks[key] : undefined),
+      follow: (at, key) => sound.music.follow(at, key ? music?.tracks[key] : undefined),
+      now: () => (music && !playing() ? waiting(music.told, performance.now() / 1000) : sound.music.now()),
     },
     music: music?.told,
     playing,
@@ -86,6 +86,6 @@ export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountO
   });
   scene.backdrop = dive;
   // a still picture takes the usual falls
-  if (!still) sound.wantWays(layersFor(mode).flatMap((l) => crossingInto(l.id)?.id ?? []));
+  if (!still) sound.ways.want(layersFor(mode).flatMap((l) => crossingInto(l.id)?.id ?? []));
   return dive;
 }

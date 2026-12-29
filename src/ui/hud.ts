@@ -315,7 +315,7 @@ ${REVEAL_HTML}`;
     });
     this.titleLogo = new TitleLogo();
     this.els.titleHead.append(this.titleLogo.canvas);
-    this.layerStack = new LayerStack((id) => sound.stackCrunch(id), LAYER_BLURBS);
+    this.layerStack = new LayerStack((id) => sound.game.stackCrunch(id), LAYER_BLURBS);
     mount.append(this.layerStack.el);
     this.reveal = new Reveal(mount, {
       scene: () => this.scene,
@@ -555,7 +555,7 @@ ${REVEAL_HTML}`;
       const foot = this.els.titleScreen.querySelector('.title-foot');
       enforce(foot, 'hud: the title screen has no start card');
       scene.triggerTitleGlitch(ev, [foot.getBoundingClientRect()]);
-      sound.playTitleGlitch(ev.kind);
+      sound.game.titleGlitch(ev.kind);
     };
     this.els.titleStart.addEventListener('click', () => this.startFromTitle(now()));
     this.els.titleStart.addEventListener('pointerenter', () => this.titleLogo.pulse('bitflip'));
@@ -952,8 +952,8 @@ ${REVEAL_HTML}`;
     const fresh = g.phase.kind === 'ready';
     this.teleporting = fresh;
     this.syncTitle();
-    sound.unlock();
-    sound.diveStart();
+    sound.out.unlock();
+    sound.game.diveStart();
     this.teleportTimer = window.setTimeout(() => {
       card.remove();
       this.teleporting = false;
@@ -1117,8 +1117,8 @@ ${REVEAL_HTML}`;
   private startFromTitle(now: number) {
     const g = this.game;
     if (!g || g.phase.kind !== 'ready') return;
-    sound.unlock();
-    sound.diveStart();
+    sound.out.unlock();
+    sound.game.diveStart();
     this.hideTitle();
     this.scene?.introDive();
     g.start(now);
@@ -1236,7 +1236,7 @@ ${REVEAL_HTML}`;
       const secs = Math.max(1, Math.ceil((p.until - wall) / 1000));
       if (secs !== this.lastReadSec) {
         this.lastReadSec = secs;
-        sound.countdownTick(secs, layerAt(depthShown, g.mode).id);
+        sound.game.countdownTick(secs, layerAt(depthShown, g.mode).id);
       }
       const wantPlaceholder = text('console.countdown', { secs });
       if (this.input.placeholder !== wantPlaceholder) this.input.placeholder = wantPlaceholder;
@@ -1250,7 +1250,7 @@ ${REVEAL_HTML}`;
       if (this.input.disabled) {
         this.lastReadSec = -1;
         this.lastLowSec = -1;
-        sound.roundOpen(layerAt(depthShown, g.mode).id);
+        sound.game.roundOpen(layerAt(depthShown, g.mode).id);
         this.input.disabled = false;
         this.input.focus({ preventScroll: true });
         this.els.feedback.textContent = '';
@@ -1391,7 +1391,7 @@ ${REVEAL_HTML}`;
     const lowSecs = low ? Math.ceil((left * durationMs) / 1000) : -1;
     if (lowSecs > 0 && lowSecs !== this.lastLowSec) {
       this.lastLowSec = lowSecs;
-      sound.lowTimeTick(layerAt(this.scene?.displayDepth ?? 0, this.game?.mode).id);
+      sound.game.lowTimeTick(layerAt(this.scene?.displayDepth ?? 0, this.game?.mode).id);
     } else if (!low) {
       this.lastLowSec = -1;
     }
@@ -1400,7 +1400,7 @@ ${REVEAL_HTML}`;
 
   private barkFx() {
     replay(this.els.console, 'bark');
-    sound.bark();
+    sound.game.bark();
   }
 
   /** Timeout: the watchdog barks: the card jolts and flashes red (only the flash, under reduced motion). */
@@ -1535,7 +1535,7 @@ ${REVEAL_HTML}`;
         });
         replay(this.els.console, 'reject');
         scene.rejectNudge();
-        sound.reject(layerAt(scene.displayDepth, g.mode).id);
+        sound.game.reject(layerAt(scene.displayDepth, g.mode).id);
         if (cur) recordMiss(store, { q: cur.question.id, prompt: cur.question.prompt, guess: res.guess, at: this.clock() });
         if (this.outsideTier) this.lookOutside(res.guess, this.outsideTier, scene, g);
         return;
@@ -1563,7 +1563,7 @@ ${REVEAL_HTML}`;
         this.input.setSelectionRange(res.entry.name.length, res.entry.name.length);
         fb.className = 'feedback hint';
         fb.textContent = text('console.suggestion', { name: res.entry.name });
-        sound.suggest(layerAt(scene.displayDepth, g.mode).id);
+        sound.game.suggest(layerAt(scene.displayDepth, g.mode).id);
         replay(fb, 'settle-in');
         return;
       case 'accepted': {
@@ -1651,7 +1651,7 @@ ${REVEAL_HTML}`;
   endOfDay(rows: RecordRow[], depth: number, puzzle: number, opts?: { arrived?: boolean }) {
     if (!this.scene) throw new Error('Hud.endOfDay before bind()');
     const arrived = opts?.arrived ?? false;
-    if (!arrived) sound.endOfDay();
+    if (!arrived) sound.game.endOfDay();
     // Clear transient info notices so they never overlap the End Card wordmark.
     if (!this.els.notice.hidden && this.els.notice.classList.contains('info')) {
       this.els.notice.hidden = true;

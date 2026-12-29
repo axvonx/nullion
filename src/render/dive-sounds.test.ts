@@ -12,12 +12,14 @@ function play(crossings: readonly PassageCrossing[], o: { recorded?: (id: string
   let now = o.since ?? 0;
   const log: string[] = [];
   const voice = {
-    playWay: (id: string, mid: number) => {
-      if (o.recorded && !o.recorded(id)) return false;
-      log.push(`${id} at ${Math.round(now)}, middle at ${Math.round(now + mid * 1000)}`);
-      return true;
+    ways: {
+      play: (id: string, mid: number) => {
+        if (o.recorded && !o.recorded(id)) return false;
+        log.push(`${id} at ${Math.round(now)}, middle at ${Math.round(now + mid * 1000)}`);
+        return true;
+      },
     },
-    playDive: (_f: number, _t: string, layer: LayerId, ms: number) => void log.push(`plunge from ${layer} at ${Math.round(now)} for ${Math.round(ms)}`),
+    answer: { dive: (_f: number, _t: string, layer: LayerId, ms: number) => void log.push(`plunge from ${layer} at ${Math.round(now)} for ${Math.round(ms)}`) },
   };
   const s = new DiveSounds(voice, crossings, DIVE, now);
   for (now of o.frames ?? Array.from({ length: 1040 }, (_, i) => i * 10)) s.tick(now);

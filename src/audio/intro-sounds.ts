@@ -1,5 +1,5 @@
 import { unreachable } from '#src/core/enforce';
-import type { SoundKit } from './sound';
+import type { SoundKit } from './voices';
 import { sfxHz } from './tonal';
 
 /**

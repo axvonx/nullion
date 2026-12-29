@@ -231,7 +231,7 @@ export class CatalogPage {
       stamp.classList.add('is-wet');
       if (!this.thunks.has(layer)) {
         this.thunks.set(layer, now);
-        sound.stackCrunch(layer);
+        sound.game.stackCrunch(layer);
       }
       // Marking the page read shows it again before the stamp has fallen: the new one falls too.
       if (now - began < THUNK && !reducedMotion()) stamp.classList.add('is-thunk');

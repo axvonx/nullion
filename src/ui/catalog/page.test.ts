@@ -293,7 +293,7 @@ describe('stamps', () => {
   });
 
   it('thunk down once a visit, each with its sound', async () => {
-    const t = page(), thud = vi.spyOn(sound, 'stackCrunch').mockImplementation(() => undefined), e = entry('crit-sentinel');
+    const t = page(), thud = vi.spyOn(sound.game, 'stackCrunch').mockImplementation(() => undefined), e = entry('crit-sentinel');
     let now = 1000;
     vi.spyOn(performance, 'now').mockImplementation(() => now);
     const thunks = () => t.q('.cc-stamp')!.classList.contains('is-thunk');
@@ -314,7 +314,7 @@ describe('stamps', () => {
   });
 
   it('do not fall under reduced motion', () => {
-    vi.spyOn(sound, 'stackCrunch').mockImplementation(() => undefined);
+    vi.spyOn(sound.game, 'stackCrunch').mockImplementation(() => undefined);
     prefs.set({ ...DEFAULT_PREFS, motion: 'reduced' });
     const t = page();
     log('crit-sentinel');

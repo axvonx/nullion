@@ -24,11 +24,11 @@ export function mountTactileChrome(root: HTMLElement = document.body): () => voi
 
     // 1. Micro-foley
     if (target.classList.contains('ks-stop')) {
-      sound.uiSwitch(Number(target.dataset.i ?? 1));
+      sound.game.switchTo(Number(target.dataset.i ?? 1));
     } else if (target.classList.contains('vol-bar')) {
-      sound.uiSwitch(Number(target.dataset.lvl ?? 2) - 1);
+      sound.game.switchTo(Number(target.dataset.lvl ?? 2) - 1);
     } else {
-      sound.uiClick();
+      sound.game.click();
     }
 
     // 2. Rare non-strobing per-click glitch easter egg on `.ui-key` buttons

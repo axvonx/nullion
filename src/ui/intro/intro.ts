@@ -130,12 +130,12 @@ export class Intro {
     // Capture, so nothing in the game sees the keys that belong to the intro.
     window.addEventListener('keydown', (ev) => this.onKey(ev), { capture: true, signal });
     this.el.addEventListener('pointerdown', (ev) => {
-      sound.unlock();
+      sound.out.unlock();
       if (!(ev.target instanceof HTMLButtonElement)) this.type();
     }, { signal });
     window.addEventListener('resize', () => this.place(), { signal });
     // A touch counts as the player's permission to play sound only as it lifts.
-    this.el.addEventListener('pointerup', () => sound.unlock(), { signal });
+    this.el.addEventListener('pointerup', () => sound.out.unlock(), { signal });
     (this.still ? this.readyBtn : this.el).focus({ preventScroll: true }); // the layer's label reads the words out
   }
 
@@ -163,7 +163,7 @@ export class Intro {
     // Only keys that type (and Esc) are the intro's: F5, F11, Tab and the rest stay the browser's.
     if (ev.key.length !== 1 && !['Enter', 'Backspace', 'Escape'].includes(ev.key)) return;
     ev.stopImmediatePropagation();
-    sound.unlock();
+    sound.out.unlock();
     if (ev.key === 'Escape') {
       ev.preventDefault();
       return this.skip();
@@ -181,7 +181,7 @@ export class Intro {
     this.typeNextAt = this.t + PAUSE_S;
   }
   private letter() {
-    sound.playIntro('key', this.typed.length);
+    sound.game.intro('key', this.typed.length);
     this.typed.push(this.t);
   }
 
@@ -239,7 +239,7 @@ export class Intro {
   }
 
   private cues(from: number, to: number) {
-    for (const [at, beat, i] of this.def.cues as readonly (readonly [number, IntroBeat, number])[]) if (at > from && at <= to) sound.playIntro(beat, i);
+    for (const [at, beat, i] of this.def.cues as readonly (readonly [number, IntroBeat, number])[]) if (at > from && at <= to) sound.game.intro(beat, i);
   }
 
   /** The real game's part of the shot. */
@@ -275,7 +275,7 @@ export class Intro {
 
   private press() {
     if (this.shot !== 'ready' && this.shot !== 'still') return;
-    sound.unlock();
+    sound.out.unlock();
     this.release();
     if (this.still) {
       this.surface();

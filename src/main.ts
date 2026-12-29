@@ -101,9 +101,9 @@ async function boot() {
   });
   // `nullion.version` in the browser console says which build is running (quote it in bug reports).
   (window as unknown as { nullion: { version: string; bank: typeof BANK } }).nullion = { version: VERSION, bank: BANK };
-  window.addEventListener('pointerdown', () => sound.unlock(), { once: true });
-  window.addEventListener('pointerup', () => sound.unlock(), { once: true }); // a finger may start sound only as it lifts
-  window.addEventListener('keydown', () => sound.unlock(), { once: true });
+  window.addEventListener('pointerdown', () => sound.out.unlock(), { once: true });
+  window.addEventListener('pointerup', () => sound.out.unlock(), { once: true }); // a finger may start sound only as it lifts
+  window.addEventListener('keydown', () => sound.out.unlock(), { once: true });
 
   // A new player (nothing of the game's saved in this browser) gets the intro once, over the day once it has loaded.
   // Debug links go where they point; `?intro=1` plays it there, over a fresh day.
@@ -321,7 +321,7 @@ async function boot() {
         hud.teleportIn(shown);
       }, p.kind === 'reading' || p.kind === 'answering');
     }
-    sound.setLayer(rules.soundLayerId ?? layerAt(game.depth, mode).id);
+    sound.out.setLayer(rules.soundLayerId ?? layerAt(game.depth, mode).id);
   };
 
 
@@ -341,7 +341,7 @@ async function boot() {
 
   hud.bind(scene, clock);
   // All sound stops while the tab is hidden or the window unfocused, and comes back with it (fixed, no setting).
-  const syncBackground = () => sound.setBackground(document.visibilityState === 'hidden' || !document.hasFocus());
+  const syncBackground = () => sound.out.setBackground(document.visibilityState === 'hidden' || !document.hasFocus());
   document.addEventListener('visibilitychange', syncBackground);
   window.addEventListener('blur', syncBackground);
   window.addEventListener('focus', syncBackground);
@@ -393,7 +393,7 @@ async function boot() {
   if (DEBUG && new URLSearchParams(location.search).get('world') === '3d') scene.backdrop = (await import('#src/debug/world')).mountWorld3d({ scene, game: () => game, day: puzzleNumber(new Date()), mode: endlessDebugMode === 'endless' ? 'endless' : 'daily' });
   scene.markStarted();
   if (playIntro) {
-    sound.prepare(); // makes the page wait, so before the film's first picture
+    sound.out.prepare(); // makes the page wait, so before the film's first picture
     // Marked as seen before it plays; where that can't be kept it doesn't play, rather than play on every visit.
     if (introLink || store.record('intro.seen', sameShape({ on: true })).write({ on: true }) === 'ok') hud.playIntro();
     else hud.dropIntro();
@@ -402,7 +402,7 @@ async function boot() {
     loading.drop();
     hud.uncover(true);
   }
-  if (DEBUG) Object.assign((window as unknown as { nullion: object }).nullion, { loading, progress, game: () => game, world: () => world?.dive, song: () => sound.stageNow() }); // for the recorder and scripts/perf
+  if (DEBUG) Object.assign((window as unknown as { nullion: object }).nullion, { loading, progress, game: () => game, world: () => world?.dive, song: () => sound.music.now() }); // for the recorder and scripts/perf
 
   // Endless has the answers to what it may ask next fetched while the round before is played.
   let looked: { game: Game; rev: number } | undefined;
@@ -453,7 +453,7 @@ async function boot() {
     // It makes the page wait: behind the loading screen, and only once the first room is on its way in its worker, which this must not hold up.
     if (!soundStands && (!world || (drawn.get(world.dive) ?? 0) >= 2)) {
       soundStands = true;
-      sound.prepare();
+      sound.out.prepare();
     }
     hud.update(now, scene.displayDepth, wall);
     requestAnimationFrame(tick);

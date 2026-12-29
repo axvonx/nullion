@@ -1,7 +1,7 @@
 import { InvalidRecord, store, type Codec } from './storage';
 import { DEFAULT_SEARCH_ENGINE, engineOf, type SearchEngineId } from './search';
 import { RARITY_IDS, type Rarity } from '#src/data/catalog-format';
-import type { SoundMode, VolumeLevel } from '#src/audio/sound';
+import type { SoundMode, VolumeLevel } from '#src/audio/output';
 
 export type MotionPref = 'system' | 'full' | 'reduced';
 

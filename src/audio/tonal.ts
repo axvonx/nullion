@@ -47,3 +47,8 @@ export function nearestInKey(hz: number, key: readonly number[] = C_MAJOR): numb
 
 /** C major pentatonic (C D E G A): what critter calls are tuned to. */
 export const C_PENTATONIC: readonly number[] = [0, 2, 4, 7, 9];
+
+/** Scale degree `d` of C major from C5, the home note of every game sound effect (docs/sound.md, "Tonal map"). */
+export const N = (d: number) => sfxHz(d);
+/** The same an octave down, home C4: the climb, the chords and the title. */
+export const N4 = (d: number) => sfxHz(d, -1);

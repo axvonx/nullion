@@ -71,16 +71,16 @@ describe("a critter's tune as it plays", () => {
 
 describe('which music the game holds', () => {
   it("is one tune at a time, and none on the Audio Driver's day", () => {
-    const { tunes } = sound as unknown as { tunes: Map<string, StageMusic> };
+    const { tunes } = sound.music as unknown as { tunes: Map<string, StageMusic> };
     const want = vi.spyOn(StageMusic.prototype, 'want').mockResolvedValue();
-    sound.wantStage(TRACK);
-    sound.wantStage(TRACK);
+    sound.music.want(TRACK);
+    sound.music.want(TRACK);
     expect(tunes.size).toBe(1);
     const stop = vi.spyOn([...tunes.values()][0]!, 'stop');
-    sound.wantStage(trackOf('organ', 'idle'));
+    sound.music.want(trackOf('organ', 'idle'));
     expect([...tunes.keys()].map((k) => k.split(' ')[0])).toEqual(['organ-idle']);
     expect(stop).toHaveBeenCalled();
-    sound.wantStage();
+    sound.music.want();
     expect(tunes.size).toBe(0);
     expect(want).toHaveBeenCalled();
     want.mockRestore();

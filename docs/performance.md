@@ -105,7 +105,7 @@ Colours differ from the browser's by 8 of 255 at most, by 1 for half of them. **
 
 A page's first `AudioContext` makes the page wait for Chrome to start its audio process: 90 to 160 ms on the M4 whether the page is slowed or not, as the page itself has nothing to do. A second one takes 0.5 ms, waking a sleeping one 0.2 ms.
 It fell at the player's first touch, in the middle of the title or the start of the first dive. (`play.mjs` shows it at the first Enter only because it presses buttons without touching them.) The world's 2.6 s reverb took another 15 to 25 ms at the first thing heard in the world.
-Now `SoundEngine.prepare` builds both asleep while the game loads, and the touch only wakes them. `main.ts` calls it once the first room is on its way in its worker (called earlier it held the room up,
+Now `Output.prepare` builds both asleep while the game loads, and the touch only wakes them. `main.ts` calls it once the first room is on its way in its worker (called earlier it held the room up,
 and a returning player's title came 0.5 s later on the slowed M4), or before the intro's first picture.
 Three plays each, alternated, slowed: the halt of 101 to 104 ms at the first tap before, none after. **Its price:** a returning player's title comes later by the wait itself, 0.13 s on the M4 and 0.2 s slowed.
 A player who turns sound on later still has the halt at that press. WebKit 27.2 (Playwright's build) wakes the sleeping engine at the first tap; there making one takes only 1 to 6 ms. Never measured on a phone.

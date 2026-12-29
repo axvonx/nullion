@@ -13,7 +13,7 @@ are in `docs/sound-derivation.md`.
   ear in the SFX lab over per-layer C minor and E♭ major drafts). These are the player's sounds and the game's
   answers: countdown, round open, reject, suggest, watchdog, unwind, switches, the title dive and glitches, the tier
   reactions, dives, landings, the cursor morph, the end of day.
-  - `sfxHz(d)` in `src/audio/tonal.ts` is scale degree `d` from C5 (`N(d)` in `sound.ts`; `N4(d)` an octave down).
+  - `sfxHz(d)` in `src/audio/tonal.ts` is scale degree `d` from C5 (`N(d)` for short; `N4(d)` an octave down).
   - Off-by-one slips down C major's own half step (F4 → E4). Race condition's second copy is 51 cents sharp on
     purpose. Bit Flip and WOMM keep their smooth climb (every step higher than the last, so the steps between its
     ends are not notes), from C4 to G5; Bit Flip's chord lands on C, WOMM freezes on G.
@@ -36,13 +36,13 @@ are in `docs/sound-derivation.md`.
 
 ## World sounds ring out; arriving has a flourish
 
-- **World sounds ring out** on the finale's bus (`ringOut` in `src/audio/sound.ts`; `makeBus` in
+- **World sounds ring out** on the finale's bus (`ringOut` in `src/audio/voices.ts`; `makeBus` in
   `singularity-score.ts`): lo-fi, a 0.26 s console echo and a 2.6 s reverb, so the notes of an arrival
   hang in the room for a moment (owner, 2026-12-06, SFX lab V1). The sends follow the layer's own reverb, so a
   dry layer (Ring −3) stays dry. Game sound effects stay dry.
 - **A layer's own sounds are on C major pentatonic** (C D E G A) there: each keeps its random spread, moved to the nearest
   note (`flourishKit`; SFX lab E5).
-- **Arriving in a new layer** plays its arrival flourish (`playArrival`; SFX lab R2): six of the layer's own sounds
+- **Arriving in a new layer** plays its arrival flourish (`GameSounds.arrival`; SFX lab R2): six of the layer's own sounds
   in turn (critter call, foley, setpiece, crossing), each falling further down the pentatonic and wider in stereo,
   on the bus, about 2–4 s with the tail. It is seen too: one cue per note fanning out from the cursor
   (`SoundCues.addArrival`).
@@ -54,7 +54,7 @@ are in `docs/sound-derivation.md`.
 ## The reveal's foley
 
 The reveal's tier name acts out its bug (`src/ui/reveal/tier-name-fx.ts`), and each thing that happens in it makes a light,
-dry sound (`playNameBeat` in `src/audio/sound.ts`; owner, 2026-12-06, SFX lab round 8: "full but no whooshing except
+dry sound (`nameBeat` in `src/audio/answer-sounds.ts`; owner, 2026-12-06, SFX lab round 8: "full but no whooshing except
 for bit flip"). The effect calls `beat` from the same timers as the picture, so the two can't drift.
 
 - It is a "game answers" sound, but it sits under the in-world tier reaction, which keeps the music: notes are short,
@@ -93,7 +93,7 @@ What critters and props do is marked by solid things in the room itself (`docs/r
 ## What critters and props do: finished recordings
 
 In the rooms named in `HEARD` (`src/render/world/acts.ts`; every room but Ring −2, where time has stopped: it stays silent, owner, 2026-12-26) an act has one recording on that act's own clock:
-`src/audio/acts/<key>.m4a`, listed in `acts.json`, read by `src/audio/acts.ts`, played by `playAct` in `src/audio/sound.ts`.
+`src/audio/acts/<key>.m4a`, listed in `acts.json`, read by `src/audio/acts.ts`, played by `src/audio/act-sounds.ts`.
 
 - **AAC, 128k** (owner, 2026-12-28; they were FLAC, 37 MB, now 21), as the ways down. The lossless masters are in `.lavish/sound3d/src/masters/`, outside git; `scripts/sound/ship.py`
   makes the game's files from them. Every browser engine takes off the codec's padding, so the times in `acts.json` and `ways.json` hold.
@@ -112,14 +112,14 @@ In the rooms named in `HEARD` (`src/render/world/acts.ts`; every room but Ring �
 ## The card catalog: finished recordings
 
 The Card Catalog's drawers, latch, dial, drum and paper (`src/audio/drawers.ts`, files in `public/catalog/sound/`, credits in `public/sound-credits.txt`, all CC0).
-`sound.wantDrawers()` fetches them when the catalog is first opened; `playDrawer(name)` plays one. An opened drawer adds its rarity's few notes (`playRarity`), and an Error's
-a glitch (`playDrawerError`). A drawer that will not open is timed to its motion (`src/ui/catalog/stuck-sound.ts`): a scrape and a rattle at each of three heaves, knocks as it shakes, and the slam as it hits. They follow the sound-effects switch, and are louder on a phone. The owner found them right by ear in the prototype (2026-12-28).
+`sound.drawers.want()` fetches them when the catalog is first opened; `DrawerSounds.play(name)` plays one. An opened drawer adds its rarity's few notes (`playRarity`), and an Error's
+a glitch (`error` in `src/audio/drawer-sounds.ts`). A drawer that will not open is timed to its motion (`src/ui/catalog/stuck-sound.ts`): a scrape and a rattle at each of three heaves, knocks as it shakes, and the slam as it hits. They follow the sound-effects switch, and are louder on a phone. The owner found them right by ear in the prototype (2026-12-28).
 
 ## The ways down: finished recordings
 
 Every way down between rooms, the daily's nine and Endless's 24 (`src/render/world/crossings.ts`), is a finished recording
 (owner, 2026-12-25 and 26; the direction is in `docs/sound-direction.md`, "How loud"). Each is one mix, timed to its pictures and with its room's echo in it: `src/audio/ways/<id>.m4a`, listed in `ways.json`, read by
-`src/audio/ways.ts`, played by `playWay` in `src/audio/sound.ts`.
+`src/audio/ways.ts`, played by `src/audio/way-sounds.ts`.
 
 - **Lined up by the middle.** `Dive.plan` says when the way is half over and the recording's own middle (`mid`) is put
   there. Whatever a dive does before or after, every one passes the middle at the same speed: over every dive of every
@@ -131,7 +131,7 @@ Every way down between rooms, the daily's nine and Endless's 24 (`src/render/wor
   that were passed meanwhile are left out instead of all sounding at once.
 - **It bypasses the compressor** (it is already at the game's level) and follows mute and volume. The reveal lets it ring;
   "Unwind further" fades it.
-- **Fetched per stack.** `wantWays` gets the ids of the stack on screen, first met first: a daily player never downloads
+- **Fetched per stack.** `WaySounds.want` gets the ids of the stack on screen, first met first: a daily player never downloads
   Endless's.
 - **When it can't be had** (offline, still pictures, reduced motion, sound off) the usual synthesised sounds play.
 - **A crossing's length and its recording belong together:** `ways.test.ts` fails when `seconds` in `crossings.ts` is not
@@ -199,9 +199,10 @@ the squeezebox walker in Application or the barrel organ in Userspace.
 
 ## Sound & favicon
 
-- **Procedural Web Audio (`src/audio/sound.ts`; each layer's timbre and sound recipes are its `sound` profile in `src/layers/sound.ts`):** on by default (`prefs.sound = 'full'`, `prefs.volume = 3` / 75%), configured in the Settings modal (`src/ui/prefs-menu.ts`: Sound `MUTE / SFX / FULL`, 4-bar Volume `25–100%`, Typo correction `ASK / AUTO`, Motion `CALM / SYS / FULL`). Uses custom 25%/12.5% pulse waves, 2-op FM synthesis, `WaveShaperNode` bitcrushing, procedural stereo `ConvolverNode` reverb (wet mix adapts per layer, bone-dry in Ring −2/−3), `StereoPannerNode` + synchronized volume swells (Race condition, Memory leak, Heisenbug), tactile UI key/switch clicks (`uiClick`, `uiSwitch`), quiet title-screen glitch micro-foley, synced dive/morph/tier/boundary SFX, plus an `exportWav()` helper. (Recorded `/sounds/<id>.wav` overrides existed but nothing ever loaded one: removed 2026-12-05; bring them back with a caller.)
+- **The engine's parts (`src/audio/`):** `sound.ts` only holds them together. `output.ts` is the way out (one `Rig` per audio context) and whether anything may sound; `voices.ts` is the synthesizer; the sounds are `game-sounds.ts`, `answer-sounds.ts`, `finale-sounds.ts` and, as recordings, `drawer-sounds.ts`, `way-sounds.ts`, `act-sounds.ts`, `world-music.ts`.
+- **Procedural Web Audio (`src/audio/voices.ts`; each layer's timbre and sound recipes are its `sound` profile in `src/layers/sound.ts`):** on by default (`prefs.sound = 'full'`, `prefs.volume = 3` / 75%), configured in the Settings modal (`src/ui/prefs-menu.ts`: Sound `MUTE / SFX / FULL`, 4-bar Volume `25–100%`, Typo correction `ASK / AUTO`, Motion `CALM / SYS / FULL`). Uses custom 25%/12.5% pulse waves, 2-op FM synthesis, `WaveShaperNode` bitcrushing, procedural stereo `ConvolverNode` reverb (wet mix adapts per layer, bone-dry in Ring −2/−3), `StereoPannerNode` + synchronized volume swells (Race condition, Memory leak, Heisenbug), tactile UI key/switch clicks (`click`, `switchTo`), quiet title-screen glitch micro-foley, synced dive/morph/tier/boundary SFX, plus an `exportWav()` helper. (Recorded `/sounds/<id>.wav` overrides existed but nothing ever loaded one: removed 2026-12-05; bring them back with a caller.)
 - **Endless finale score (`src/audio/singularity-score.ts`, owner-approved "Amber" mix, 2026-11-30):** designed in the sound lab (`.lavish/singularity-sound.html`, a local, gitignored review page with the finale video and per-cue tracks). The hole wakes on a chorused pad and sub swell whose tail stretches into a warm string ensemble; a cascade of descending C minor runs (entries C7, G7, C6, G6 …, each cycling faster with the pops) in glass bells with the ensemble growing under them, blurring into a choir that slides down into the gulp; pops faintly tuned along the C/G cyclic descent, swallows sinking along it, a fast run down the key for the cursor's fall; then a grand C major bloom at the pop-out (the one stark turn). Cue times come from the orbit timeline itself (`orbitScoreBed` for the fixed part, `OrbitPull.scoreCues` for the per-run joins, pops and swallows). The bed (wake, cascade, choir, Landauer hit, cursor run, gulp swell) is too dense to synthesize live (the cascade peaks at ~270 notes/s and the real-time audio thread stalls, so the sound cut out mid-finale): it is rendered offline once at 22.05 kHz (the bus already cuts above 12.5 kHz; several times faster than 48 kHz), in the background when an Endless run starts (`prepareSingularityScore`; the debug demo starts it as it dives, never waiting on it), building its nodes in chunks at offline suspend points, and played back as a buffer, joining late at the right offset if it isn't ready. Only the per-run cues are synthesized live, by a lookahead scheduler (0.7 s ahead). Verify with the audio clock (`ctx.currentTime` keeping pace with wall time), not frame times. Under reduced motion the finale keeps the older procedural pull/blackout/explode sounds.
-- **Built asleep while the game loads** (`SoundEngine.prepare`, called in `main.ts`; why: `docs/performance.md`): the first touch wakes it (`unlock`). Until then nothing plays, as `ensureCtx` returns null: sounds would pile up on the stopped clock and burst out together.
-- **Background silence (owner, 2026-11-28; fixed, not a setting):** while the tab is hidden or the window unfocused, the AudioContext is suspended and nothing plays (`SoundEngine.setBackground`, wired in `main.ts` to `visibilitychange`, `blur` and `focus`); everything resumes when the page is back.
+- **Built asleep while the game loads** (`Output.prepare`, called in `main.ts`; why: `docs/performance.md`): the first touch wakes it (`unlock`). Until then nothing plays, as `wake` returns null: sounds would pile up on the stopped clock and burst out together.
+- **Background silence (owner, 2026-11-28; fixed, not a setting):** while the tab is hidden or the window unfocused, the AudioContext is suspended and nothing plays (`Output.setBackground`, wired in `main.ts` to `visibilitychange`, `blur` and `focus`); everything resumes when the page is back.
 - **`sounds/` directory:** kept locally and gitignored (`/sounds/` in `.gitignore`) for now while SFX are generated procedurally in JS; if custom recorded audio assets are added later, remove `/sounds/` from `.gitignore` to track them.
 - **Animated favicon (`src/ui/favicon.ts`, `index.html`):** transparent hollow pixel-art `0` with 1px dark outline and periodic non-strobing glitch frames (static under reduced motion).

@@ -1,4 +1,4 @@
-import type { SoundProfile } from '#src/audio/sound';
+import type { SoundProfile } from '#src/audio/layer-sound';
 import type { LayerId } from '#src/core/layers';
 
 /** What each layer sounds like: its synth timbre and the recipes of its small sounds (docs/sound.md), top of the stack first. */

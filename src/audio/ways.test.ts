@@ -43,18 +43,18 @@ describe('playing one', () => {
     vi.stubGlobal('OfflineAudioContext', class { decodeAudioData = read; });
     vi.stubGlobal('fetch', async () => ({ ok, status: ok ? 200 : 404, arrayBuffer: async () => new ArrayBuffer(8) }));
     const e = new SoundEngine();
-    e.unlock();
+    e.out.unlock();
     return { e, started, gains, read };
   }
 
   it('lines the middle of the recording up with the middle of the way', async () => {
     const { e, started, read } = await engine();
-    e.wantWays(ALL);
+    e.ways.want(ALL);
     await vi.waitFor(() => expect(read).toHaveBeenCalledTimes(RECORDED));
     await Promise.resolve();
     const { mid } = WAY_SOUNDS.ledge!;
-    expect(e.playWay('ledge', mid + 0.4)).toBe(true); // a fall before it: it waits
-    expect(e.playWay('ledge', mid - 0.3)).toBe(true); // a dive that sets off sooner than the film did: it joins late
+    expect(e.ways.play('ledge', mid + 0.4)).toBe(true); // a fall before it: it waits
+    expect(e.ways.play('ledge', mid - 0.3)).toBe(true); // a dive that sets off sooner than the film did: it joins late
     expect(started[0]![0]).toBeCloseTo(10.4);
     expect(started[0]![1]).toBe(0);
     expect(started[1]![0]).toBe(10);
@@ -63,29 +63,29 @@ describe('playing one', () => {
 
   it("fetches only the stack's own, and the rest when another stack asks", async () => {
     const { e, read } = await engine();
-    e.wantWays(['ledge', 'stair', 'a way without a recording']);
+    e.ways.want(['ledge', 'stair', 'a way without a recording']);
     await vi.waitFor(() => expect(read).toHaveBeenCalledTimes(2));
     await Promise.resolve();
-    expect(e.playWay('harness', 1)).toBe(false);
-    e.wantWays(['ledge', 'harness']);
+    expect(e.ways.play('harness', 1)).toBe(false);
+    e.ways.want(['ledge', 'harness']);
     await vi.waitFor(() => expect(read).toHaveBeenCalledTimes(3));
     await Promise.resolve();
-    expect(e.playWay('harness', 1)).toBe(true);
+    expect(e.ways.play('harness', 1)).toBe(true);
   });
 
   it('leaves the usual sounds to it when a recording is missing or sound is off', async () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
     const missing = await engine(false);
-    missing.e.wantWays(ALL);
+    missing.e.ways.want(ALL);
     await vi.waitFor(() => expect(warn).toHaveBeenCalledTimes(RECORDED));
-    expect(missing.e.playWay('ledge', 1)).toBe(false);
+    expect(missing.e.ways.play('ledge', 1)).toBe(false);
     warn.mockRestore();
     const off = await engine();
     off.e.setMode('off');
-    off.e.wantWays(ALL);
+    off.e.ways.want(ALL);
     await Promise.resolve();
     expect(off.read).not.toHaveBeenCalled(); // and nothing is fetched
-    expect(off.e.playWay('ledge', 1)).toBe(false);
+    expect(off.e.ways.play('ledge', 1)).toBe(false);
     off.e.setMode('full');
     await vi.waitFor(() => expect(off.read).toHaveBeenCalledTimes(RECORDED));
   });

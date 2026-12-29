@@ -2,7 +2,10 @@ import { describe, expect, it, vi } from 'vitest';
 import { STACK_ORDER } from '#src/core/layers';
 import { TIER_IDS } from '#src/core/tiers';
 import { LAYER_ART } from '#src/layers/index';
-import { SoundEngine, arrivalNotes, encodeWav, normalizeVolume } from './sound';
+import { arrivalNotes } from './layer-sound';
+import { normalizeVolume } from './output';
+import { SoundEngine } from './sound';
+import { encodeWav } from './wav';
 
 function makeMockAudioContext() {
   let oscCount = 0;
@@ -134,8 +137,8 @@ describe('sound engine', () => {
     (globalThis as unknown as { window: { AudioContext: unknown } }).window = { AudioContext: MockAudioContext };
     try {
       const engine = new SoundEngine();
-      engine.unlock();
-      engine.playArrival('application');
+      engine.out.unlock();
+      engine.game.arrival('application');
       const started = counts().oscCount + counts().noiseCount;
       expect(started).toBeGreaterThan(0);
       const before = counts().stopped;
@@ -152,21 +155,21 @@ describe('sound engine', () => {
     (globalThis as unknown as { window: { AudioContext: unknown } }).window = { AudioContext: MockAudioContext };
     try {
       const engine = new SoundEngine();
-      engine.unlock();
-      engine.playTier('bitflip', 'kernel');
+      engine.out.unlock();
+      engine.answer.tier('bitflip', 'kernel');
       const before = counts().oscCount;
       expect(before).toBeGreaterThan(0);
-      const ctx = (engine as unknown as { ctx: { state: string } }).ctx;
-      engine.setBackground(true);
+      const ctx = engine.out.rig!.ctx;
+      engine.out.setBackground(true);
       expect(ctx.state).toBe('suspended');
-      engine.unlock(); // a stray gesture or timer while away never wakes it
-      engine.playTier('bitflip', 'kernel');
-      engine.roundOpen('kernel');
+      engine.out.unlock(); // a stray gesture or timer while away never wakes it
+      engine.answer.tier('bitflip', 'kernel');
+      engine.game.roundOpen('kernel');
       expect(ctx.state).toBe('suspended');
       expect(counts().oscCount).toBe(before);
-      engine.setBackground(false);
+      engine.out.setBackground(false);
       expect(ctx.state).toBe('running');
-      engine.playTier('bitflip', 'kernel');
+      engine.answer.tier('bitflip', 'kernel');
       expect(counts().oscCount).toBeGreaterThan(before);
     } finally {
       (globalThis as unknown as { window: unknown }).window = prevWin;
@@ -201,15 +204,15 @@ describe('sound engine', () => {
 
     it('stands asleep, and the first touch wakes that one: neither it nor the reverbs are built in the middle of play', () =>
       untouched((engine, made, _work, touch) => {
-        engine.prepare();
+        engine.out.prepare();
         expect(made.map((c) => c.state)).toEqual(['suspended']); // even where the browser would let it sound at once
-        const inner = engine as unknown as { worldBus: unknown; noiseBuf: unknown };
+        const inner = engine.out.rig as unknown as { worldBus: unknown; noiseBuf: unknown };
         const { worldBus, noiseBuf } = inner;
         expect(worldBus).toBeTruthy();
         expect(noiseBuf).toBeTruthy();
         touch();
-        engine.unlock();
-        engine.playTier('bitflip', 'kernel');
+        engine.out.unlock();
+        engine.answer.tier('bitflip', 'kernel');
         expect(made.map((c) => c.state)).toEqual(['running']);
         expect(inner.worldBus).toBe(worldBus);
         expect(inner.noiseBuf).toBe(noiseBuf);
@@ -217,12 +220,12 @@ describe('sound engine', () => {
 
     it('plays nothing before the first touch: it would all pile up on the stopped clock and burst out at once', () =>
       untouched((engine, made, work) => {
-        engine.prepare();
+        engine.out.prepare();
         const before = work();
-        engine.uiClick();
-        engine.playTier('bitflip', 'kernel');
-        engine.roundOpen('kernel');
-        engine.playIntro('key', 0);
+        engine.game.click();
+        engine.answer.tier('bitflip', 'kernel');
+        engine.game.roundOpen('kernel');
+        engine.game.intro('key', 0);
         expect(work()).toBe(before);
         expect(made[0]!.state).toBe('suspended');
       }));
@@ -230,7 +233,7 @@ describe('sound engine', () => {
     it('is not built at all with sound off', () =>
       untouched((engine, made) => {
         engine.setMode('off');
-        engine.prepare();
+        engine.out.prepare();
         expect(made).toEqual([]);
       }));
   });
@@ -243,12 +246,9 @@ describe('sound engine', () => {
     (globalThis as unknown as { window: { AudioContext: unknown } }).window = { AudioContext: MockAudioContext };
     try {
       const engine = new SoundEngine();
-      engine.unlock();
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      const E = engine as any;
-      const ctx = E.ensureCtx();
-      expect(ctx).toBeTruthy();
-      const kit = E.kit(ctx);
+      engine.out.unlock();
+      const { ctx } = engine.out.wake()!;
+      const kit = engine.voices;
       const before = gains.length;
       kit.voice({ freq: 440, at: 0.5, dur: 0.1 });
       kit.voice({ freq: 440, at: 0.5, dur: 0.3, swell: true });
@@ -265,13 +265,13 @@ describe('sound engine', () => {
   it('safely no-ops when AudioContext is unavailable', () => {
     const engine = new SoundEngine();
     expect(() => {
-      engine.unlock();
-      engine.diveStart();
-      engine.countdownTick(3, 'application');
-      engine.roundOpen('application');
-      engine.reject('application');
-      engine.playTier('bitflip', 'kernel');
-      engine.playLayerCross('firmware');
+      engine.out.unlock();
+      engine.game.diveStart();
+      engine.game.countdownTick(3, 'application');
+      engine.game.roundOpen('application');
+      engine.game.reject('application');
+      engine.answer.tier('bitflip', 'kernel');
+      engine.game.crossing('firmware');
       engine.stopReactions();
     }).not.toThrow();
   });
@@ -282,36 +282,36 @@ describe('sound engine', () => {
     (globalThis as unknown as { window: { AudioContext: unknown } }).window = { AudioContext: MockAudioContext };
     try {
       const engine = new SoundEngine();
-      engine.diveStart();
-      engine.countdownTick(3, 'application');
-      engine.roundOpen('application');
-      engine.lowTimeTick('kernel');
-      engine.reject('kernel');
-      engine.suggest('kernel');
-      engine.bark();
-      engine.unwind('firmware');
-      engine.endOfDay();
+      engine.game.diveStart();
+      engine.game.countdownTick(3, 'application');
+      engine.game.roundOpen('application');
+      engine.game.lowTimeTick('kernel');
+      engine.game.reject('kernel');
+      engine.game.suggest('kernel');
+      engine.game.bark();
+      engine.game.unwind('firmware');
+      engine.game.endOfDay();
       for (const tier of TIER_IDS) {
-        engine.playTier(tier, 'kernel');
-        engine.playDive(tier === 'bitflip' ? 13 : 1, tier, 'kernel', 1000);
-        engine.playLand(tier === 'bitflip' ? 13 : 1, tier, 'kernel');
+        engine.answer.tier(tier, 'kernel');
+        engine.answer.dive(tier === 'bitflip' ? 13 : 1, tier, 'kernel', 1000);
+        engine.answer.land(tier === 'bitflip' ? 13 : 1, tier, 'kernel');
       }
-      engine.playMorph('kernel');
+      engine.answer.morph('kernel');
       engine.setVolume(4);
       engine.setVolume('high');
       expect(normalizeVolume('low')).toBe(1);
       expect(normalizeVolume('medium')).toBe(3);
       expect(normalizeVolume('high')).toBe(4);
       expect(normalizeVolume(2)).toBe(2);
-      engine.uiClick();
-      engine.uiSwitch(2);
-      engine.playTitleGlitch('mirror-flip');
-      engine.playTitleGlitch('bitflip');
-      engine.playTitleGlitch('mini-ghosts');
-      engine.setAmbienceFrozen(true);
-      engine.setAmbienceFrozen(false);
+      engine.game.click();
+      engine.game.switchTo(2);
+      engine.game.titleGlitch('mirror-flip');
+      engine.game.titleGlitch('bitflip');
+      engine.game.titleGlitch('mini-ghosts');
+      engine.out.frozen = true;
+      engine.out.frozen = false;
       for (const id of STACK_ORDER) {
-        engine.playLayerCross(id);
+        engine.game.crossing(id);
       }
 
       const afterPlay = counts();
@@ -323,14 +323,14 @@ describe('sound engine', () => {
       // SFX-only mode keeps SFX working while disabling ambience.
       engine.setMode('sfx');
       const beforeSfx = counts().oscCount;
-      engine.unwind('application');
+      engine.game.unwind('application');
       expect(counts().oscCount).toBeGreaterThan(beforeSfx);
 
       // Muting stops active reaction nodes and prevents further scheduling.
       engine.setMode('off');
       const beforeMuted = counts().oscCount;
-      engine.playTier('bitflip', 'kernel');
-      engine.playLayerCross('firmware');
+      engine.answer.tier('bitflip', 'kernel');
+      engine.game.crossing('firmware');
       expect(counts().oscCount).toBe(beforeMuted);
     } finally {
       (globalThis as unknown as { window: unknown }).window = prevWin;

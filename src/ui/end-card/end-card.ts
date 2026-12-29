@@ -477,7 +477,7 @@ export class EndCard {
       reduced,
       delayMs: 320,
       staggerMs: Math.min(110, Math.floor(1200 / Math.max(1, flights.length))),
-      onLand: (l) => sound.stackCrunch(l.id),
+      onLand: (l) => sound.game.stackCrunch(l.id),
       onDone: () => ol.classList.remove('is-flying'),
     });
     this.cancelFlight = () => {

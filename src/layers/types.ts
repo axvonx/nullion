@@ -1,4 +1,4 @@
-import type { SoundProfile } from '#src/audio/sound';
+import type { SoundProfile } from '#src/audio/layer-sound';
 import type { DailyLayerId } from '#src/core/layers';
 import type { CursorForm } from '#src/render/cursor-geom';
 import type { PaletteMode } from '#src/render/palettes';

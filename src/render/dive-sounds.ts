@@ -1,11 +1,13 @@
+import type { AnswerSounds } from '#src/audio/answer-sounds';
+import type { WaySounds } from '#src/audio/way-sounds';
 import type { LayerId } from '#src/core/layers';
 import type { TierId } from '#src/core/tiers';
 import type { PassageCrossing } from './scene';
 
 /** What plays them (src/audio/sound.ts). */
 export interface DiveVoice {
-  playWay(id: string, mid: number): boolean;
-  playDive(frames: number, tier: TierId, layer: LayerId, durMs: number): void;
+  ways: Pick<WaySounds, 'play'>;
+  answer: Pick<AnswerSounds, 'dive'>;
 }
 
 /** A way down that begins later than this (ms) has a fall of its own before it. */
@@ -38,12 +40,12 @@ export class DiveSounds {
     const [first] = crossings;
     if (first) this.way(first, sinceStart);
     const nextWay = crossings.find((c) => c.id !== undefined && (c !== first || this.heard.has(c.into)));
-    if (!first || !this.heard.has(first.into) || first.begins > FALL_BEFORE_MS) voice.playDive(frames, tier, from, nextWay?.begins ?? dur);
+    if (!first || !this.heard.has(first.into) || first.begins > FALL_BEFORE_MS) voice.answer.dive(frames, tier, from, nextWay?.begins ?? dur);
     this.cues = crossings
       .slice(1)
       .flatMap((c, k): Cue[] => {
         const before = crossings[k]!;
-        const plunge: Cue = { at: c.begins, crossing: c, play: () => void (this.heard.has(c.into) || voice.playDive(frames, tier, before.into, c.ends - c.begins)) };
+        const plunge: Cue = { at: c.begins, crossing: c, play: () => void (this.heard.has(c.into) || voice.answer.dive(frames, tier, before.into, c.ends - c.begins)) };
         if (c.id !== undefined) return [{ at: c.begins - WAY_AHEAD_MS, crossing: c, play: (t) => this.way(c, t) }, plunge];
         return before.id === undefined ? [] : [plunge]; // a fall that goes on from a usual one is still the same plunge
       })
@@ -59,6 +61,6 @@ export class DiveSounds {
   }
 
   private way(c: PassageCrossing, sinceStart: number) {
-    if (c.id !== undefined && this.voice.playWay(c.id, (c.mid - sinceStart) / 1000)) this.heard.add(c.into);
+    if (c.id !== undefined && this.voice.ways.play(c.id, (c.mid - sinceStart) / 1000)) this.heard.add(c.into);
   }
 }

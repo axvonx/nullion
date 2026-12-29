@@ -21,7 +21,8 @@ import { TitleGlitches } from './title-glitches';
 import { CURSOR_FRAC, MARK_RX, MARK_RY, coveredHeight, cursorNudge, cursorSinkRows, markCenter, markExtentX, markExtentY, pixelScale, sceneGrid, type CursorForm } from './cursor-geom';
 import { type HoleSpot, type HoleWake, type OrbitWarp } from './black-hole';
 import type { TitleGlitchEvent } from './title-glitches';
-import { arrivalNotes, sound } from '#src/audio/sound';
+import { arrivalNotes } from '#src/audio/layer-sound';
+import { sound } from '#src/audio/sound';
 import { toCss } from '#src/pixel/ui-scale';
 import { text } from '#src/text';
 import { SoundCues } from './sound-cues';
@@ -448,7 +449,7 @@ export class Scene {
     const id = this.pendingArrival;
     this.pendingArrival = null;
     if (!id) return;
-    sound.playArrival(id);
+    sound.game.arrival(id);
     this.soundCues.addArrival(arrivalNotes(id), this.W / 2, this.cursorAtY, performance.now());
   }
 
@@ -572,7 +573,7 @@ export class Scene {
         at: now,
         repeat,
       });
-      if (res.isNewEntry || res.isNewLayer) sound.suggest(hit.layer);
+      if (res.isNewEntry || res.isNewLayer) sound.game.suggest(hit.layer);
     });
   }
 
@@ -1010,7 +1011,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
   visit(depth: number) {
     this.setTarget(depth, true);
     this.lastLayer = layerIndexAt(depth, this.stackMode);
-    sound.setLayer(layerAt(depth, this.stackMode).id);
+    sound.out.setLayer(layerAt(depth, this.stackMode).id);
     this.cross = undefined;
     this.tearUntil = 0;
     this.hoverScene = undefined;
@@ -1024,7 +1025,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
   returnToTop() {
     this.setTarget(0, true);
     this.lastLayer = 0;
-    sound.setLayer(layersFor(this.stackMode)[0]!.id);
+    sound.out.setLayer(layersFor(this.stackMode)[0]!.id);
     this.lastForm = undefined;
     this.reaction = undefined;
     this.reactionLandedAt = -Infinity;
@@ -1047,7 +1048,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
   react(tier: TierId, leakNow = true) {
     const now = performance.now();
     this.reaction = { tier, start: now };
-    sound.playTier(tier, layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
+    sound.answer.tier(tier, layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
     const seed = Math.floor(now);
     this.paint.start(tier, leakNow, seed, this.W, this.cursorAtY);
   }
@@ -1217,7 +1218,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     }
     const layers = layersFor(this.stackMode);
     const to = layers[layerIndexAt(d.to, this.stackMode)]!.id;
-    if (d.react && !d.sounds?.heard.has(to)) sound.playLand(Math.round(d.to - d.from), d.react, to);
+    if (d.react && !d.sounds?.heard.has(to)) sound.answer.land(Math.round(d.to - d.from), d.react, to);
     // Landing in a new layer: its arrival flourish waits until the player unwinds back to the world (`arrive`).
     this.pendingArrival = d.react && to !== layers[layerIndexAt(d.from, this.stackMode)]!.id ? to : null;
     if (d.react === 'leak') this.paint.leakAtLanding();
@@ -1336,8 +1337,8 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
         }
       }
       this.lastLayer = layerIdx;
-      if (this.dive?.sounds?.heard.has(layer.id)) sound.setLayer(layer.id);
-      else sound.playLayerCross(layer.id);
+      if (this.dive?.sounds?.heard.has(layer.id)) sound.out.setLayer(layer.id);
+      else sound.game.crossing(layer.id);
     }
   }
 
@@ -1361,7 +1362,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     this.roomReaction = reduced ? undefined : roomReaction(act, rel);
     // Works on my machine and Ring −2 freeze the entire world clock (props, cursor blink/brackets/sway, bubbles, ambience).
     const worldFrozen = frozen || this.fx.freeze || this.fx.hang;
-    sound.setAmbienceFrozen(worldFrozen);
+    sound.out.frozen = worldFrozen;
     if (!worldFrozen) this.artTime += dt;
     return { act, worldFrozen };
   }
@@ -1597,7 +1598,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     if (form !== this.lastForm) {
       if (this.lastForm !== undefined) {
         if (!reduced) this.morphStart = now;
-        if (!this.dive?.sounds?.heard.has(layerId)) sound.playMorph(layerId);
+        if (!this.dive?.sounds?.heard.has(layerId)) sound.answer.morph(layerId);
       }
       this.lastForm = form;
     }

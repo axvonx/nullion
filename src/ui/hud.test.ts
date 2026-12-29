@@ -909,7 +909,7 @@ describe('end card', () => {
     endless.tick(now);
     h.hud.update(now, 0);
     expect(endless.phase.kind).toBe('answering');
-    const reject = vi.spyOn(sound, 'reject');
+    const reject = vi.spyOn(sound.game, 'reject');
     try {
       h.$<HTMLInputElement>('#guess').value = 'not a real answer';
       h.$<HTMLFormElement>('form').dispatchEvent(new Event('submit', { cancelable: true }));

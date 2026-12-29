@@ -94,8 +94,9 @@ beforeEach(() => {
   vi.stubGlobal('requestAnimationFrame', (f: (t: number) => void) => machine.frames.push(f));
   machine.up.clear();
   heard = [];
-  vi.spyOn(sound, 'playWay').mockImplementation((id) => (heard.push(id), true));
-  for (const k of ['playDive', 'playLand', 'playLayerCross', 'playMorph', 'playTier'] as const) vi.spyOn(sound, k).mockImplementation(() => undefined);
+  vi.spyOn(sound.ways, 'play').mockImplementation((id) => (heard.push(id), true));
+  for (const k of ['dive', 'land', 'morph', 'tier'] as const) vi.spyOn(sound.answer, k).mockImplementation(() => undefined);
+  vi.spyOn(sound.game, 'crossing').mockImplementation(() => undefined);
   vi.spyOn(console, 'error').mockImplementation(() => {});
 });
 afterEach(() => {
@@ -162,7 +163,7 @@ describe('behind the loading screen', () => {
     Object.assign(window, { innerWidth: w, innerHeight: h, devicePixelRatio: dpr });
     Object.defineProperty(document, 'fonts', { configurable: true, value: { load: async () => [] } });
     vi.spyOn(Image.prototype, 'decode' as never).mockReturnValue(new Promise(() => undefined) as never);
-    vi.spyOn(sound, 'wantWays').mockImplementation(() => undefined);
+    vi.spyOn(sound.ways, 'want').mockImplementation(() => undefined);
     Object.assign(machine, { ms: 4000, turns: null, own: 40 });
     machine.waits = () => loading.underWay;
     const scene = new Scene(document.createElement('canvas'));

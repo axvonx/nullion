@@ -1,4 +1,4 @@
-import type { NameBeat } from '#src/audio/sound';
+import type { NameBeat } from '#src/audio/answer-sounds';
 import type { TierId } from '#src/core/tiers';
 import './tier-name-fx.css';
 import { CORAL, CYAN, VIOLET, YELLOW } from '#src/palette';
@@ -17,7 +17,7 @@ import { CORAL, CYAN, VIOLET, YELLOW } from '#src/palette';
  * spans with plain spaces between them, extra copies come from `data-text` pseudo-elements, and everything thrown
  * around (chips, drops, SIGSEGV) lives in `layer`, an aria-hidden overlay.
  *
- * The run calls `beat` at each moment that makes a sound (the reveal's foley, `sound.playNameBeat`; SFX lab round 8,
+ * The run calls `beat` at each moment that makes a sound (the reveal's foley, `sound.answer.nameBeat`; SFX lab round 8,
  * owner 2026-12-06), from the same timers as the picture. The still pose and its idle loop are silent.
  */
 

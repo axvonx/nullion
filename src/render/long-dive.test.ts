@@ -34,12 +34,12 @@ beforeEach(() => {
   looks.set({ motion: 'full' });
   vi.spyOn(performance, 'now').mockImplementation(() => now);
   const note = (what: string) => void log.push({ what, at: now });
-  vi.spyOn(sound, 'playWay').mockImplementation((id, mid) => (recorded.has(id) ? (log.push({ what: id, at: now + mid * 1000 }), true) : false));
-  vi.spyOn(sound, 'playDive').mockImplementation(() => note('plunge'));
-  vi.spyOn(sound, 'playLand').mockImplementation(() => note('land'));
-  vi.spyOn(sound, 'playLayerCross').mockImplementation((id) => note(`cross ${id}`));
-  vi.spyOn(sound, 'playMorph').mockImplementation(() => note('morph'));
-  vi.spyOn(sound, 'playTier').mockImplementation(() => undefined);
+  vi.spyOn(sound.ways, 'play').mockImplementation((id, mid) => (recorded.has(id) ? (log.push({ what: id, at: now + mid * 1000 }), true) : false));
+  vi.spyOn(sound.answer, 'dive').mockImplementation(() => note('plunge'));
+  vi.spyOn(sound.answer, 'land').mockImplementation(() => note('land'));
+  vi.spyOn(sound.game, 'crossing').mockImplementation((id) => note(`cross ${id}`));
+  vi.spyOn(sound.answer, 'morph').mockImplementation(() => note('morph'));
+  vi.spyOn(sound.answer, 'tier').mockImplementation(() => undefined);
 });
 afterEach(() => vi.mocked(performance.now).mockRestore());
 

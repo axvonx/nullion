@@ -368,7 +368,7 @@ export class House {
     this.fall += 2.2;
     const covered = this.host.cardUp();
     if (this.out && !covered) return this.enter(this.at);
-    sound.uiClick();
+    sound.game.click();
     if (covered) this.host.putCardAway();
     if (!this.out) this.goOut();
   }
@@ -402,7 +402,7 @@ export class House {
       return;
     }
     this.wanted = undefined;
-    sound.uiClick();
+    sound.game.click();
     if (room !== this.at) {
       this.keep();
       this.at = room;
@@ -532,7 +532,7 @@ export class House {
     w.open(false, this.here);
     if (room === undefined) return this.press();
     this.swing += 2;
-    sound.uiClick();
+    sound.game.click();
     this.show(room);
   }
 

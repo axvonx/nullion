@@ -120,7 +120,7 @@ describe('the card catalog', () => {
   // Owner, 2026-12-28: it gave a slip of paper with a hint on it ("look under the tower").
   it('says of what was not found only that its drawer is stuck, which rattles and slams shut, once at a time', async () => {
     STACK_ORDER.forEach((l) => catalogStore.noteReached(l));
-    const play = vi.spyOn(sound, 'playDrawer').mockImplementation(() => undefined), hinted = CATALOG_ENTRIES.find((e) => e.rumour && homes(e).length)!, m = await opened(hinted.id);
+    const play = vi.spyOn(sound.drawers, 'play').mockImplementation(() => undefined), hinted = CATALOG_ENTRIES.find((e) => e.rumour && homes(e).length)!, m = await opened(hinted.id);
     expect(q('.ct-said')!.textContent).toBe(text('cabinet.drawer.stuck'));
     expect(m.el.textContent).not.toContain(hinted.rumour);
     const heard = (name: string) => play.mock.calls.filter(([n]) => n === name).map(([, o]) => o!.wait ?? 0), calls = play.mock.calls.length;
@@ -135,7 +135,7 @@ describe('the card catalog', () => {
   });
 
   it('is as mute about a layer that was not reached', async () => {
-    const play = vi.spyOn(sound, 'playDrawer').mockImplementation(() => undefined);
+    const play = vi.spyOn(sound.drawers, 'play').mockImplementation(() => undefined);
     await opened(many.id, first);
     const i = wall().list.findIndex((f) => f.kind === 'title' && f.sealed);
     expect(i).toBeGreaterThanOrEqual(0);
@@ -152,7 +152,7 @@ describe('the card catalog', () => {
   it('does not shake under reduced motion: a rattle, and it is shut', async () => {
     prefs.set({ ...DEFAULT_PREFS, motion: 'reduced' });
     STACK_ORDER.forEach((l) => catalogStore.noteReached(l));
-    const play = vi.spyOn(sound, 'playDrawer').mockImplementation(() => undefined);
+    const play = vi.spyOn(sound.drawers, 'play').mockImplementation(() => undefined);
     await opened(many.id);
     expect(play.mock.calls.map(([n, o]) => [n, o!.wait ?? 0])).toEqual([['locked', 0], ['wood', STILL.secs]]);
     prefs.set({ ...DEFAULT_PREFS });

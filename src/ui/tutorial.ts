@@ -438,7 +438,7 @@ export class Tutorial {
       fb.textContent = res.spelling ? text('console.check-spelling') : text('console.rejected');
       replay(this.host.consoleEl, 'reject');
       scene?.rejectNudge();
-      sound.reject('application');
+      sound.game.reject('application');
       return true;
     }
 
@@ -451,7 +451,7 @@ export class Tutorial {
       input.setSelectionRange(res.entry.name.length, res.entry.name.length);
       fb.className = 'feedback hint';
       fb.textContent = text('console.suggestion', { name: res.entry.name });
-      sound.suggest('application');
+      sound.game.suggest('application');
       replay(fb, 'settle-in');
       return true;
     }
@@ -576,8 +576,8 @@ export class Tutorial {
     this.host.root.classList.remove('tut-step-intro');
     this.introEl.hidden = true;
     this.calloutBarEl.append(this.skipBtn);
-    sound.unlock();
-    sound.diveStart();
+    sound.out.unlock();
+    sound.game.diveStart();
     this.host.scene()?.introDive();
 
     const q = this.set.questions[0]!;
@@ -618,7 +618,7 @@ export class Tutorial {
     this.host.feedbackEl.textContent = '';
 
     replay(this.host.consoleEl, 'bark');
-    sound.bark();
+    sound.game.bark();
     this.setDim('medium');
     this.showCallout(text('title.tutorial.timeout'), { aboveConsole: true });
     this.showNextDock(text('title.tutorial.okay'));
@@ -656,7 +656,7 @@ export class Tutorial {
       if (this.step !== 'diving') return;
       idx++;
       this.host.input.value = idx < name.length ? `${name.slice(0, idx)}▌` : name;
-      sound.countdownTick(Math.max(1, name.length - idx + 1), 'application');
+      sound.game.countdownTick(Math.max(1, name.length - idx + 1), 'application');
       if (idx < name.length) {
         this.typeTimer = window.setTimeout(typeNext, 200);
       } else {

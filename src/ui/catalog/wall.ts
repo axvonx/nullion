@@ -149,8 +149,8 @@ export class CatalogWall {
     el.append(canvas, line, this.keys.dial, this.keys.latch, this.keys.turn, grip, this.bar.el, page, said);
 
     this.wall = new Wall(canvas, grain, {
-      sound: (name, o) => sound.playDrawer(name as DrawerSound, o),
-      glitch: (small) => sound.playDrawerError(small),
+      sound: (name, o) => sound.drawers.play(name as DrawerSound, o),
+      glitch: (small) => sound.drawers.error(small),
       shut: () => this.hasShut(),
       landed: () => this.landed(),
       moved: () => this.place(),
@@ -159,7 +159,7 @@ export class CatalogWall {
     }, { back: text('cabinet.page.shut') });
     this.wall.calm = reducedMotion();
     canvas.addEventListener('webglcontextlost', () => signal.aborted || lost(), { signal });
-    void sound.wantDrawers();
+    void sound.drawers.want();
 
     canvas.addEventListener('pointerdown', (e) => this.down(e), { signal });
     canvas.addEventListener('pointermove', (e) => this.move(e), { signal });
@@ -175,7 +175,7 @@ export class CatalogWall {
     this.holdDrum(signal);
     for (const what of ['focus', 'blur'] as const) line.addEventListener(what, () => this.invite(), { signal });
     line.addEventListener('input', () => {
-      sound.playDrawer('tick', { gain: 1.3 });
+      sound.drawers.play('tick', { gain: 1.3 });
       this.invite();
       this.typed(this.line.value);
     }, { signal });
@@ -313,21 +313,21 @@ export class CatalogWall {
   }
 
   private file(how: How): void {
-    if (how !== this.how) sound.playDrawer('detent', { rate: 0.8, pan: 0.5, wait: 0.12 });
+    if (how !== this.how) sound.drawers.play('detent', { rate: 0.8, pan: 0.5, wait: 0.12 });
     else if (!this.query) return this.settings(); // the knob goes back to its stop
     this.how = how;
     this.forget();
     this.lay({ roll: true });
   }
   private flip(): void {
-    sound.playDrawer('latch', { pan: 0.5, rate: this.turned[this.how] ? 1.08 : 0.92 });
+    sound.drawers.play('latch', { pan: 0.5, rate: this.turned[this.how] ? 1.08 : 0.92 });
     this.turned[this.how] = !this.turned[this.how];
     this.forget();
     this.lay({ roll: true });
   }
   private show(which: Which): void {
     if (which === this.which) return;
-    sound.playDrawer('latch', { pan: 0.5 });
+    sound.drawers.play('latch', { pan: 0.5 });
     this.which = which;
     this.lay({ roll: true });
   }
@@ -461,8 +461,8 @@ export class CatalogWall {
   }
   private unfold(): void {
     const { cell } = this.shown!;
-    if (cell.kind === 'thing' && cell.rarity === 'error') sound.playDrawerError();
-    else sound.playDrawer(this.wall.out % 2 ? 'open' : 'open2', { pan: this.panOf(this.wall.out) });
+    if (cell.kind === 'thing' && cell.rarity === 'error') sound.drawers.error();
+    else sound.drawers.play(this.wall.out % 2 ? 'open' : 'open2', { pan: this.panOf(this.wall.out) });
     this.wall.opened.unfold();
     this.mirror();
     this.read();
@@ -477,10 +477,10 @@ export class CatalogWall {
     const { shown } = this;
     if (!shown) return;
     const { cell } = shown;
-    sound.playDrawer('wood', { rate: 0.8, gain: 0.8 });
+    sound.drawers.play('wood', { rate: 0.8, gain: 0.8 });
     if (cell.kind === 'thing') {
-      if (cell.rarity === 'error') sound.playDrawerError(true);
-      else sound.playRarity(cell.rarity);
+      if (cell.rarity === 'error') sound.drawers.error(true);
+      else sound.drawers.rarity(cell.rarity);
     }
     this.stamp();
     this.mirror();
@@ -489,7 +489,7 @@ export class CatalogWall {
     const { wet, stamped, layer } = this.shown!;
     if (!wet.has(layer) || stamped.has(layer)) return;
     stamped.add(layer);
-    sound.stackCrunch(layer);
+    sound.game.stackCrunch(layer);
   }
 
   private pushBack(then: (() => void) | null = null): void {
@@ -497,7 +497,7 @@ export class CatalogWall {
     this.press = null; // or the hand that was pulling it would go on
     this.wall.hold(false);
     this.afterwards = then;
-    sound.playDrawer('latch', { gain: 0.6 });
+    sound.drawers.play('latch', { gain: 0.6 });
     this.shown = null;
     this.mirror();
     this.remember();
@@ -525,7 +525,7 @@ export class CatalogWall {
   private swap(i: number): void {
     const { front, slot } = this.cells[i]!;
     enforce(front.kind === 'thing' || front.kind === 'guide', `Card Catalog: drawer ${i} does not open`);
-    sound.playDrawer('paper');
+    sound.drawers.play('paper');
     this.last = i;
     this.wall.change(i, front, this.begin(front, slot));
     this.mirror();
@@ -538,7 +538,7 @@ export class CatalogWall {
     if (!shown?.entry || wall.opened.t < 1 || layer === shown.layer) return;
     const { entry } = shown;
     if (!catalogStore.hasLayer(entry.id, layer)) {
-      sound.playDrawer('locked', { gain: 0.6 });
+      sound.drawers.play('locked', { gain: 0.6 });
       wall.opened.rattle(layer);
       return;
     }
@@ -547,8 +547,8 @@ export class CatalogWall {
       this.looks.set(entry.id, layer);
       this.stale = true;
     }
-    sound.playDrawer('notch', { gain: 1.6 });
-    sound.playDrawer('paper', { wait: 0.03 });
+    sound.drawers.play('notch', { gain: 1.6 });
+    sound.drawers.play('paper', { wait: 0.03 });
     wall.opened.turnTo(this.written(entry, layer, shown.wet), wall.view);
     this.stamp();
     this.mirror();
@@ -687,7 +687,7 @@ export class CatalogWall {
     return { pos: drum.pos, moving: drum.moving };
   }
   private notch(i: number): void {
-    if (!this.wall.rolling) sound.playDrawer('notch', { gain: this.byDrum ? 1 : 0.5, pan: 0.5, gap: 0.03 });
+    if (!this.wall.rolling) sound.drawers.play('notch', { gain: this.byDrum ? 1 : 0.5, pan: 0.5, gap: 0.03 });
     if (!this.byDrum || this.shown) return;
     buzz();
     this.drumTo = i;
@@ -698,7 +698,7 @@ export class CatalogWall {
   }
   /** On a phone: at once to a section. */
   private toSection(i: number): void {
-    sound.playDrawer('notch');
+    sound.drawers.play('notch');
     this.last = -1;
     this.wall.scrollTo(this.rowOf(i ? this.starts[i]! : 0));
     this.chosen = { section: i, goal: this.wall.goal };
@@ -832,7 +832,7 @@ export class CatalogWall {
     if (!p.pulling) {
       if (dy <= 0) return;
       p.pulling = true;
-      sound.playDrawer('open', { gain: 0.5 });
+      sound.drawers.play('open', { gain: 0.5 });
       this.takeOut(i, front, 0);
     }
     wall.opened.pull(Math.max(0, Math.min(1, dy / PULLED)) * 0.36, wall.view);

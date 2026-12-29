@@ -11,16 +11,16 @@ const SHUTS = { from: 0.5, lead: 0.008 } as const;
 /** A drawer that will not open (game/stuck.ts): at each heave it scrapes out and rattles, it knocks as it shakes, and slams home. */
 export function playStuck(pan: number, still: boolean): void {
   if (still) {
-    sound.playDrawer('locked', { ...RATTLES[0], pan, gap: 0 });
-    sound.playDrawer('wood', { wait: STILL.secs, gain: 0.7, pan, gap: 0 });
+    sound.drawers.play('locked', { ...RATTLES[0], pan, gap: 0 });
+    sound.drawers.play('wood', { wait: STILL.secs, gain: 0.7, pan, gap: 0 });
     return;
   }
   HEAVES.forEach(({ at }, i) => {
-    sound.playDrawer('open2', { ...SCRAPE, wait: at - HEAVES[0].at, gain: 1.8 * EFFORT[i]!, pan, gap: 0 });
-    sound.playDrawer('locked', { ...RATTLES[i % 2]!, wait: at, gain: EFFORT[i]!, pan, gap: 0 });
+    sound.drawers.play('open2', { ...SCRAPE, wait: at - HEAVES[0].at, gain: 1.8 * EFFORT[i]!, pan, gap: 0 });
+    sound.drawers.play('locked', { ...RATTLES[i % 2]!, wait: at, gain: EFFORT[i]!, pan, gap: 0 });
   });
-  KNOCKS.forEach(({ at, hard }, i) => sound.playDrawer(i % 2 ? 'wood' : 'wood2', { wait: at, gain: 0.15 + 0.35 * hard, rate: 1.15 - 0.2 * hard, pan, gap: 0 }));
-  sound.playDrawer('shut', { from: SHUTS.from, wait: SLAM - SHUTS.lead, gain: 1.5, pan, gap: 0 });
-  sound.playDrawer('wood2', { wait: SLAM, gain: 1.2, rate: 0.62, pan, gap: 0 });
-  sound.playDrawer('wood', { wait: AGAIN, gain: 0.25, rate: 0.85, pan, gap: 0 });
+  KNOCKS.forEach(({ at, hard }, i) => sound.drawers.play(i % 2 ? 'wood' : 'wood2', { wait: at, gain: 0.15 + 0.35 * hard, rate: 1.15 - 0.2 * hard, pan, gap: 0 }));
+  sound.drawers.play('shut', { from: SHUTS.from, wait: SLAM - SHUTS.lead, gain: 1.5, pan, gap: 0 });
+  sound.drawers.play('wood2', { wait: SLAM, gain: 1.2, rate: 0.62, pan, gap: 0 });
+  sound.drawers.play('wood', { wait: AGAIN, gain: 0.25, rate: 0.85, pan, gap: 0 });
 }

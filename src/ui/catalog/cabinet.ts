@@ -54,7 +54,7 @@ export class Cabinet {
     this.cover.append(this.page.el);
     this.cover.hidden = true;
     this.el.append(this.desk, this.cover);
-    void sound.wantDrawers(); // for a place that is tried in vain
+    void sound.drawers.want(); // for a place that is tried in vain
     this.wide.addEventListener('change', () => this.standWheel(), { signal: this.life.signal });
   }
 

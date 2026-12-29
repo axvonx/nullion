@@ -202,7 +202,7 @@ export class Reveal {
     this.cancelGlitch?.();
     this.cancelGlitch = renderGlitchLine(this.line, line, { force: glitchForce, reduced: reducedMotion() });
     this.openFor(tier);
-    this.cancelNameFx = playTierName(this.name, this.nameFx, tier, reducedMotion(), (b) => sound.playNameBeat(b));
+    this.cancelNameFx = playTierName(this.name, this.nameFx, tier, reducedMotion(), (b) => sound.answer.nameBeat(b));
   }
 
   /** The watchdog's lower-key reveal: smaller, no icon pose or rarity, just that the round pushed nothing. */
@@ -278,7 +278,7 @@ export class Reveal {
     const isLastRound = Boolean(g?.endsAfterThisRound);
     if (this.newLayer && !isLastRound) this.host.layerStack.tipNewest();
     sound.stopReactions();
-    sound.unwind(layerAt(this.host.scene()?.displayDepth ?? 0, g?.mode).id);
+    sound.game.unwind(layerAt(this.host.scene()?.displayDepth ?? 0, g?.mode).id);
     if (!isLastRound) this.host.scene()?.arrive();
     this.hide();
     if (this.onUnwind) this.onUnwind(now);
