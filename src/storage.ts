@@ -45,10 +45,39 @@ type AnyName = (typeof KEY_NAMES)[number];
 export type KeyName = Exclude<AnyName, `${string}.*`>;
 export type FamilyName = Extract<AnyName, `${string}.*`>;
 
-/** Thrown by a codec for data that is present but not what it should be. Its message is the reason shown. */
-export class InvalidRecord extends Error {}
+/** What is wrong with stored data. Code and tests go by this; the message is for people, and may be reworded. */
+export type RecordFault =
+  /** The text is not JSON. */
+  | 'not-json'
+  /** A field is missing or of the wrong type. */
+  | 'shape'
+  /** Written by a version this build does not know. */
+  | 'version'
+  /** The right type, but not one of the values it may have. */
+  | 'value'
+  /** Another day's, mode's or run's. */
+  | 'other-game'
+  /** It names something the game no longer has. */
+  | 'gone'
+  /** Its parts do not agree with each other. */
+  | 'contradiction';
 
-export type Read<T> = { kind: 'none' } | { kind: 'ok'; value: T } | { kind: 'invalid'; reason: string };
+/** Thrown by a codec for data that is present but not what it should be. Its message is the reason shown. */
+export class InvalidRecord extends Error {
+  constructor(readonly code: RecordFault, reason: string) {
+    super(reason);
+    this.name = 'InvalidRecord';
+  }
+}
+
+/** A stored record that could not be read. It has been quarantined. */
+export interface Unreadable {
+  kind: 'invalid';
+  code: RecordFault;
+  reason: string;
+}
+
+export type Read<T> = { kind: 'none' } | { kind: 'ok'; value: T } | Unreadable;
 export type WriteResult = 'ok' | 'unavailable' | 'full';
 
 export interface Codec<T> {
@@ -85,6 +114,7 @@ export interface ReadOpts {
 
 export interface Problem {
   key: string;
+  code: RecordFault;
   reason: string;
   /** Where the raw text went, or null when it could not be kept (storage refused the write). */
   quarantine: string | null;
@@ -106,6 +136,9 @@ export interface Store {
   onProblem(fn: (p: Problem) => void): () => void;
 }
 
+/** For codecs: a JSON object, its fields still unchecked. */
+export const isObject = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
+
 /** A codec for any JSON value, for records whose readers validate on their own (being migrated to real codecs). */
 export const ANY: Codec<unknown> = { decode: (json) => json };
 
@@ -116,7 +149,7 @@ export function sameShape<T extends object>(defaults: T): Codec<T> {
     decode(json) {
       const o = json as Record<string, unknown>;
       for (const [k, v] of Object.entries(defaults)) {
-        if (kind(o[k]) !== kind(v)) throw new InvalidRecord(`${k} is ${JSON.stringify(o[k])}, expected a ${kind(v)}`);
+        if (kind(o[k]) !== kind(v)) throw new InvalidRecord('shape', `${k} is ${JSON.stringify(o[k])}, expected a ${kind(v)}`);
       }
       return o as T;
     },
@@ -167,11 +200,11 @@ export function openStore(backend: SaveStorage | null, debug: boolean): Store {
     }
   };
 
-  const quarantine = (name: string, raw: string, reason: string, callerReports: boolean): Problem => {
+  const quarantine = (name: string, raw: string, { code, message: reason }: InvalidRecord, callerReports: boolean): Problem => {
     const slot = keyOf(`quarantine.${name}`);
     const kept = rawSet(slot, raw) === 'ok';
     rawRemove(keyOf(name));
-    const p: Problem = { key: keyOf(name), reason, quarantine: kept ? slot : null, callerReports };
+    const p: Problem = { key: keyOf(name), code, reason, quarantine: kept ? slot : null, callerReports };
     problems.push(p);
     for (const fn of listeners) fn(p);
     return p;
@@ -184,16 +217,16 @@ export function openStore(backend: SaveStorage | null, debug: boolean): Store {
       read(): Read<T> {
         const raw = rawGet(key);
         if (raw === null) return { kind: 'none' };
-        let reason: string;
+        let fault: InvalidRecord;
         try {
           return { kind: 'ok', value: codec.decode(JSON.parse(raw)) };
         } catch (e) {
-          if (e instanceof SyntaxError) reason = `not valid JSON (${e.message})`;
-          else if (e instanceof InvalidRecord) reason = e.message;
+          if (e instanceof SyntaxError) fault = new InvalidRecord('not-json', `not valid JSON (${e.message})`);
+          else if (e instanceof InvalidRecord) fault = e;
           else throw e; // a bug in the codec, not bad data
         }
-        quarantine(name, raw, reason, callerReports);
-        return { kind: 'invalid', reason };
+        quarantine(name, raw, fault, callerReports);
+        return { kind: 'invalid', code: fault.code, reason: fault.message };
       },
       write: (value) => rawSet(key, JSON.stringify(codec.encode ? codec.encode(value) : value)),
       remove: () => rawRemove(key),
@@ -228,7 +261,7 @@ export function openStore(backend: SaveStorage | null, debug: boolean): Store {
     live<T extends object>(name: KeyName, codec: Codec<T>, defaults: T): Live<T> {
       const merged: Codec<T> = {
         decode(json) {
-          if (typeof json !== 'object' || json === null || Array.isArray(json)) throw new InvalidRecord('not an object');
+          if (!isObject(json)) throw new InvalidRecord('shape', 'not an object');
           return codec.decode({ ...defaults, ...json });
         },
         ...(codec.encode ? { encode: codec.encode } : {}),

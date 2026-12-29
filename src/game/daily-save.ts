@@ -1,8 +1,8 @@
 import { enforce } from '#src/core/enforce';
 import type { StackMode } from '#src/core/layers';
 import { rulesFor } from '#src/core/modes';
-import { ANY, InvalidRecord, type Codec, type Store } from '#src/storage';
-import { Game, InvalidSaveError } from './game';
+import { ANY, type Codec, type Store, type Unreadable } from '#src/storage';
+import { Game } from './game';
 
 
 /**
@@ -18,18 +18,13 @@ export type DailyLoad =
   | { kind: 'none' }
   | { kind: 'resumed' }
   /** A save existed but was unusable. It has been quarantined (src/storage.ts); the caller must tell the player. */
-  | { kind: 'invalid'; reason: string };
+  | Unreadable;
 
 /** Today's save is read by restoring it into the game: Game.restore is its validator. */
 function restoring(game: Game): Codec<true> {
   return {
     decode(json) {
-      try {
-        game.restore(json);
-      } catch (e) {
-        if (e instanceof InvalidSaveError) throw new InvalidRecord(e.message);
-        throw e; // a real bug in restore(), not a bad save
-      }
+      game.restore(json); // an InvalidSaveError is an InvalidRecord; anything else is a bug
       return true;
     },
     encode: () => game.snapshot(),

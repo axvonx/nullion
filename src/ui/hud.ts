@@ -54,7 +54,7 @@ const DRAFT_CODEC: Codec<Draft> = {
   decode(j) {
     const d = j as Partial<Draft> | null;
     if (d && typeof d.k === 'string' && typeof d.v === 'string') return { k: d.k, v: d.v };
-    throw new InvalidRecord('the saved draft answer was not readable');
+    throw new InvalidRecord('shape', 'the saved draft answer was not readable');
   },
 };
 const draftRecord = () => store.record('draft', DRAFT_CODEC);

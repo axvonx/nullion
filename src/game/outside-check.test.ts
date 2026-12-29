@@ -42,11 +42,11 @@ describe('outside answers: the Wikipedia verdict', () => {
   });
 
   it('rejects missing articles, disambiguations, lists, other titles and off-topic articles', () => {
-    expect(judgeOutside('Zzyzx', CODEC, { query: { pages: [{ title: 'Zzyzx', missing: true }] } })).toMatchObject({ kind: 'reject', reason: 'no article' });
-    expect(judgeOutside('Spark', CODEC, page('Spark', 'Spark may refer to: a codec', [], { pageprops: { disambiguation: '' } }))).toMatchObject({ reason: 'disambiguation page' });
-    expect(judgeOutside('List of codecs', CODEC, page('List of codecs', 'codecs'))).toMatchObject({ reason: 'a list article' });
-    expect(judgeOutside('Banana', CODEC, page('Banana codec', 'A codec.'))).toMatchObject({ kind: 'reject' });
-    expect(judgeOutside('Banana', CODEC, page('Banana', 'A banana is an elongated, edible fruit.', ['Edible fruits']))).toMatchObject({ kind: 'reject', reason: 'article never calls it a "video codec"' });
+    expect(judgeOutside('Zzyzx', CODEC, { query: { pages: [{ title: 'Zzyzx', missing: true }] } })).toMatchObject({ kind: 'reject', code: 'no-article' });
+    expect(judgeOutside('Spark', CODEC, page('Spark', 'Spark may refer to: a codec', [], { pageprops: { disambiguation: '' } }))).toMatchObject({ code: 'disambiguation' });
+    expect(judgeOutside('List of codecs', CODEC, page('List of codecs', 'codecs'))).toMatchObject({ code: 'list' });
+    expect(judgeOutside('Banana', CODEC, page('Banana codec', 'A codec.'))).toMatchObject({ kind: 'reject', code: 'other-title' });
+    expect(judgeOutside('Banana', CODEC, page('Banana', 'A banana is an elongated, edible fruit.', ['Edible fruits']))).toMatchObject({ kind: 'reject', code: 'off-topic' });
   });
 
   it('looks up the exact title first, then searches; a failed request is an error, not a reject', async () => {

@@ -1,3 +1,4 @@
+import { fetched } from '#src/data/fetched';
 import { enforce } from '#src/core/enforce';
 import { ENDLESS_LAYERS, type LayerId } from '#src/core/layers';
 import { LAYER_ART } from '#src/layers/index';
@@ -40,8 +41,8 @@ class Pictures {
     const had = this.held.get(room);
     if (had) return had;
     const p = (async () => {
-      const r = await fetch(roomPicture(ROOMS[room]!.id, this.side));
-      if (!r.ok) throw new Error(`ending: ${ROOMS[room]!.id}: ${r.status}`);
+      const { id } = ROOMS[room]!;
+      const r = await fetched(roomPicture(id, this.side), `ending: ${id}`);
       return createImageBitmap(await r.blob());
     })();
     this.held.set(room, p);

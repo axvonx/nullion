@@ -1,6 +1,6 @@
 import { enforce } from '#src/core/enforce';
 import { byTier, type TierId } from '#src/core/tiers';
-import { InvalidRecord, type Codec, type Store } from '#src/storage';
+import { InvalidRecord, type Codec, type Store, type Unreadable } from '#src/storage';
 import type { RunResult } from './endless-save';
 import type { DayResult } from './stats';
 
@@ -143,12 +143,12 @@ export const dayTier = (d: DayResult, tier: TierId) => d.t.filter((t) => t === t
 const OPENED_CODEC: Codec<Set<string>> = {
   decode(j) {
     if (Array.isArray(j) && j.every((x) => typeof x === 'string')) return new Set(j as string[]);
-    throw new InvalidRecord(`the stored list of opened achievements was not readable: ${JSON.stringify(j).slice(0, 80)}`);
+    throw new InvalidRecord('shape', `the stored list of opened achievements was not readable: ${JSON.stringify(j).slice(0, 80)}`);
   },
   encode: (opened) => [...opened].sort(),
 };
 
-export type OpenedLoad = { kind: 'ok'; opened: Set<string> } | { kind: 'invalid'; reason: string };
+export type OpenedLoad = { kind: 'ok'; opened: Set<string> } | Unreadable;
 
 /** The ids the player has opened: none when there is no record (or no storage); one that isn't a list of ids is
  *  quarantined and reported, like a bad save. */

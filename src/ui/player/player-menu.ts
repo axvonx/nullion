@@ -1,3 +1,4 @@
+import type { Unreadable } from '#src/storage';
 import { enforce, unreachable } from '#src/core/enforce';
 import { MAX_DEPTH } from '#src/core/layers';
 import { layerAt, layersFor } from '#src/core/modes';
@@ -57,7 +58,7 @@ export interface DailyRecord {
 export interface PlayerProfile {
   /** Puzzle number of today. */
   today: number;
-  daily: DailyRecord | { kind: 'none' } | { kind: 'invalid'; reason: string };
+  daily: DailyRecord | { kind: 'none' } | Unreadable;
   endlessBest: EndlessBest | null;
   /** Why the stored Endless best was unreadable (it was removed); shown on the You tab. */
   endlessInvalid?: string;

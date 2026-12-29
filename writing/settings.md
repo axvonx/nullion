@@ -260,6 +260,24 @@ status: draft
 
 Failed
 
+## settings.misses.failed-why
+where: under the missed-guesses row's name
+when: copying the guesses failed; {reason} is the browser's own
+max: 70
+vars: {reason}
+status: draft
+
+Could not copy ({reason}).
+
+## settings.misses.reset
+where: under the missed-guesses row's name
+when: the stored guesses could not be read and were set aside
+max: 90
+vars: {reason}
+status: draft
+
+Log reset: {reason}.
+
 ## settings.misses.clear
 where: the missed-guesses row's clear button
 when: Settings is open

@@ -380,7 +380,7 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement): { open(): 
   const readMisses = () => {
     const l = loadMisses(store);
     if (l.kind === 'invalid') {
-      mCount.textContent = `Log reset: ${l.reason}.`;
+      mCount.textContent = text('settings.misses.reset', { reason: l.reason });
       mCopy.disabled = mClear.disabled = true;
       return [];
     }
@@ -402,7 +402,7 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement): { open(): 
       mCopy.textContent = text('settings.misses.copied');
     } catch (e) {
       mCopy.textContent = text('settings.misses.failed');
-      mCount.textContent = `Could not copy (${e instanceof Error ? e.message : String(e)}).`;
+      mCount.textContent = text('settings.misses.failed-why', { reason: e instanceof Error ? e.message : String(e) });
     }
     window.setTimeout(() => (mCopy.textContent = text('settings.misses.copy')), 1600);
   });

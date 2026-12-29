@@ -26,12 +26,12 @@ export const DEFAULT_PREFS: Prefs = { autocorrect: 'confirm', sound: 'full', vol
 /** One of `allowed`, or the record is unreadable. */
 function oneOf<T extends string>(field: string, v: unknown, allowed: readonly T[]): T {
   if (typeof v === 'string' && (allowed as readonly string[]).includes(v)) return v as T;
-  throw new InvalidRecord(`${field} is ${JSON.stringify(v)}, not one of ${allowed.join(', ')}`);
+  throw new InvalidRecord('value', `${field} is ${JSON.stringify(v)}, not one of ${allowed.join(', ')}`);
 }
 
 /** Any number of the rarities, in their own order. */
 function raritiesOf(field: string, v: unknown): Rarity[] {
-  if (!Array.isArray(v)) throw new InvalidRecord(`${field} is ${JSON.stringify(v)}, not a list`);
+  if (!Array.isArray(v)) throw new InvalidRecord('shape', `${field} is ${JSON.stringify(v)}, not a list`);
   const picked = new Set(v.map((r) => oneOf(field, r, RARITY_IDS)));
   return RARITY_IDS.filter((r) => picked.has(r));
 }
@@ -42,7 +42,7 @@ export const PREFS_CODEC: Codec<Prefs> = {
     const o = json as Record<string, unknown>;
     const legacyVolume = { low: 1, medium: 3, high: 4 } as const;
     const vol = typeof o.volume === 'string' && o.volume in legacyVolume ? legacyVolume[o.volume as keyof typeof legacyVolume] : o.volume;
-    if (vol !== 1 && vol !== 2 && vol !== 3 && vol !== 4) throw new InvalidRecord(`volume is ${JSON.stringify(o.volume)}`);
+    if (vol !== 1 && vol !== 2 && vol !== 3 && vol !== 4) throw new InvalidRecord('value', `volume is ${JSON.stringify(o.volume)}`);
     return {
       autocorrect: oneOf('autocorrect', o.autocorrect, ['confirm', 'auto']),
       sound: o.sound === 'on' ? 'full' : oneOf('sound', o.sound, ['full', 'sfx', 'off']),

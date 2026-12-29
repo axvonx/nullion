@@ -125,7 +125,7 @@ describe('a plate that comes alive', () => {
   });
 
   it.each(['the file', 'WebGL'])('keeps the still when %s fails, and says so once', async (what) => {
-    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined), l = fakeLook(), no = () => Promise.reject(new Missing(`no ${what}`));
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined), l = fakeLook(), no = () => Promise.reject(new Missing('file', `no ${what}`));
     const plate = new LivePlate(what === 'WebGL' ? { load: () => Promise.resolve(model(A)), look: no } : { load: no, look: () => Promise.resolve(l.as) });
     for (let n = 0; n < 2; n++) {
       plate.show(A, 'an ant');
@@ -166,7 +166,7 @@ describe('a plate that comes alive', () => {
   it('hears of a fault even when a file is missing too', async () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined), thrown = vi.fn(), fault = new TypeError('a bug');
     vi.stubGlobal('reportError', thrown);
-    new LivePlate({ load: () => Promise.reject(new Missing('no file')), look: () => Promise.reject(fault) }).show(A, 'an ant');
+    new LivePlate({ load: () => Promise.reject(new Missing('file', 'no file')), look: () => Promise.reject(fault) }).show(A, 'an ant');
     await heard();
     expect(thrown.mock.calls).toEqual([[fault]]);
     expect(warn).toHaveBeenCalledOnce();

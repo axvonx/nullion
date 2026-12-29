@@ -67,7 +67,7 @@ describe('player menu', () => {
   it('says plainly when there is no daily record, or when it cannot be read', () => {
     const none = setup(() => ({ ...sampleProfile(TODAY), daily: { kind: 'none' } }));
     expect(none.panel()).toMatch(/No finished days yet/);
-    const bad = setup(() => ({ ...sampleProfile(TODAY), daily: { kind: 'invalid', reason: 'not valid JSON' } }));
+    const bad = setup(() => ({ ...sampleProfile(TODAY), daily: { kind: 'invalid', code: 'not-json', reason: 'not valid JSON' } }));
     expect(bad.panel()).toMatch(/can't be read: not valid JSON/);
   });
 });

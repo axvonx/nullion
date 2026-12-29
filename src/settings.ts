@@ -37,7 +37,7 @@ const SETTINGS_CODEC: Codec<Settings> = {
       [undefined, 'workers', 'frames'].includes(o.rooms) &&
       ['undefined', 'string'].includes(typeof o.music) &&
       ['undefined', 'number'].includes(typeof o.musicRest); // settings saved before 2026-12-27 don't have it
-    if (!ok) throw new InvalidRecord('debug settings are not the expected shape');
+    if (!ok) throw new InvalidRecord('shape', 'debug settings are not the expected shape');
     return { mode: o.mode, date: o.date, timer: o.timer, unlimited: o.unlimited, answerSet: o.answerSet, outsideTier: o.outsideTier, rooms: o.rooms ?? 'workers', music: o.music ?? 'day', musicRest: o.musicRest ?? 20 };
   },
 };

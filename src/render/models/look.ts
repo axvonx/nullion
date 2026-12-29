@@ -59,7 +59,7 @@ function free(object: Object3D): void {
 
 function canvas2d(w: number, h: number): CanvasRenderingContext2D {
   const g = Object.assign(document.createElement('canvas'), { width: w, height: h }).getContext('2d', { willReadFrequently: true });
-  if (!g) throw new Missing('models: no 2D canvas');
+  if (!g) throw new Missing('graphics', 'models: no 2D canvas');
   return g;
 }
 
@@ -82,8 +82,8 @@ export class ModelLook {
     const { w, h } = whole, canvas = document.createElement('canvas');
     // asked for here, because three.js would shout about a missing WebGL, which is no fault
     const context = canvas.getContext('webgl2', { alpha: true, antialias: false });
-    if (!context) throw new Missing('models: no WebGL');
-    if (context.isContextLost()) throw new Missing('models: the browser gave a WebGL context that was lost already');
+    if (!context) throw new Missing('graphics', 'models: no WebGL');
+    if (context.isContextLost()) throw new Missing('graphics', 'models: the browser gave a WebGL context that was lost already');
     this.gl = new WebGLRenderer({ canvas, context, alpha: true, antialias: false });
     this.gl.setClearColor(0, 0);
     this.pixels = canvas2d(w, h);

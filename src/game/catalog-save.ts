@@ -1,4 +1,4 @@
-import { InvalidRecord, type Codec } from '#src/storage';
+import { InvalidRecord, isObject, type Codec } from '#src/storage';
 
 /**
  * Card Catalog save, version 2 (docs/card-catalog.md): per (entry, layer) appearance, when it was first seen; plus
@@ -27,39 +27,38 @@ export interface CatalogSaveV2 {
 
 export class InvalidCatalogSave extends InvalidRecord {}
 
-const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
 const numOrNull = (x: unknown) => x === null || (typeof x === 'number' && Number.isFinite(x));
 
 export function parseV2(o: unknown): CatalogSaveV2 {
-  if (!isObj(o) || o.v !== 2) throw new InvalidCatalogSave(`not a version 2 save`);
-  if (!isObj(o.seen)) throw new InvalidCatalogSave(`"seen" is not an object`);
-  if (!Array.isArray(o.wet) || !o.wet.every((w) => typeof w === 'string')) throw new InvalidCatalogSave(`"wet" is not a list of strings`);
+  if (!isObject(o) || o.v !== 2) throw new InvalidCatalogSave('version', `not a version 2 save`);
+  if (!isObject(o.seen)) throw new InvalidCatalogSave('shape', `"seen" is not an object`);
+  if (!Array.isArray(o.wet) || !o.wet.every((w) => typeof w === 'string')) throw new InvalidCatalogSave('shape', `"wet" is not a list of strings`);
   const seen: CatalogSaveV2['seen'] = {};
   for (const [id, layers] of Object.entries(o.seen)) {
-    if (!isObj(layers)) throw new InvalidCatalogSave(`sightings of ${id} are not an object`);
+    if (!isObject(layers)) throw new InvalidCatalogSave('shape', `sightings of ${id} are not an object`);
     seen[id] = {};
     for (const [layer, st] of Object.entries(layers)) {
-      if (!isObj(st) || !numOrNull(st.at) || !numOrNull(st.puzzle) || (st.prompt !== undefined && typeof st.prompt !== 'string'))
-        throw new InvalidCatalogSave(`the stamp for ${id} in ${layer} is malformed`);
+      if (!isObject(st) || !numOrNull(st.at) || !numOrNull(st.puzzle) || (st.prompt !== undefined && typeof st.prompt !== 'string'))
+        throw new InvalidCatalogSave('shape', `the stamp for ${id} in ${layer} is malformed`);
       seen[id]![layer] = { at: st.at as number | null, puzzle: st.puzzle as number | null, ...(st.prompt !== undefined ? { prompt: st.prompt as string } : {}) };
     }
   }
   if (o.reached !== undefined && (!Array.isArray(o.reached) || !o.reached.every((w) => typeof w === 'string')))
-    throw new InvalidCatalogSave(`"reached" is not a list of strings`);
+    throw new InvalidCatalogSave('shape', `"reached" is not a list of strings`);
   return { v: 2, seen, wet: o.wet as string[], ...(o.reached ? { reached: o.reached as string[] } : {}) };
 }
 
 /** v1 kept only which layers were found and which entries were unread. Unread entries' stamps all start wet. */
 export function fromV1(o: unknown): CatalogSaveV2 {
-  if (!isObj(o) || !isObj(o.found)) throw new InvalidCatalogSave(`not a version 1 save`);
+  if (!isObject(o) || !isObject(o.found)) throw new InvalidCatalogSave('version', `not a version 1 save`);
   const unread = Array.isArray(o.unread) ? new Set(o.unread.filter((x): x is string => typeof x === 'string')) : new Set<string>();
   const seen: CatalogSaveV2['seen'] = {};
   const wet: string[] = [];
   for (const [id, layers] of Object.entries(o.found)) {
-    if (!Array.isArray(layers)) throw new InvalidCatalogSave(`v1 layers of ${id} are not a list`);
+    if (!Array.isArray(layers)) throw new InvalidCatalogSave('shape', `v1 layers of ${id} are not a list`);
     seen[id] = {};
     for (const l of layers) {
-      if (typeof l !== 'string') throw new InvalidCatalogSave(`v1 layer of ${id} is not a string`);
+      if (typeof l !== 'string') throw new InvalidCatalogSave('shape', `v1 layer of ${id} is not a string`);
       seen[id]![l] = { at: null, puzzle: null };
       if (unread.has(id)) wet.push(`${id}|${l}`);
     }

@@ -2,8 +2,8 @@ import { enforce } from '#src/core/enforce';
 import type { StackMode } from '#src/core/layers';
 import { rulesFor } from '#src/core/modes';
 import { TIER_IDS, isTierId, type TierId } from '#src/core/tiers';
-import { ANY, InvalidRecord, type Codec, type Store } from '#src/storage';
-import { InvalidSaveError, type Game } from './game';
+import { ANY, InvalidRecord, type Codec, type RecordFault, type Store, type Unreadable } from '#src/storage';
+import type { Game } from './game';
 import { recordRounds, roundsProblem, type RoundRecord } from './round-record';
 
 /**
@@ -49,23 +49,23 @@ const count = (x: unknown): x is number => typeof x === 'number' && Number.isInt
 /** The run log. Anything else is unreadable. */
 const RUNS_CODEC: Codec<RunsFile> = {
   decode(j) {
-    const bad = (why: string): never => {
-      throw new InvalidRecord(`the stored Endless run log was not readable: ${why}`);
+    const bad = (code: RecordFault, why: string): never => {
+      throw new InvalidRecord(code, `the stored Endless run log was not readable: ${why}`);
     };
-    if (typeof j !== 'object' || j === null) return bad('not an object');
+    if (typeof j !== 'object' || j === null) return bad('shape', 'not an object');
     const f = j as { v?: unknown; runs?: unknown };
-    if (f.v !== 1 || !Array.isArray(f.runs)) return bad('not a version-1 log');
+    if (f.v !== 1 || !Array.isArray(f.runs)) return bad('version', 'not a version-1 log');
     for (const r of f.runs as (Partial<RunResult> | null)[]) {
-      if (!r || typeof r.at !== 'number' || !Number.isInteger(r.s) || !count(r.d) || !count(r.m) || !count(r.h)) return bad('a bad run');
-      if (typeof r.t !== 'object' || r.t === null || Array.isArray(r.t)) return bad('a bad run');
-      if ('a' in r && r.a !== true) return bad('a bad run');
-      if ('j' in r && r.j !== true) return bad('a bad run');
-      for (const [k, n] of Object.entries(r.t)) if (!isTierId(k) || !count(n) || n === 0) return bad('a bad run');
+      if (!r || typeof r.at !== 'number' || !Number.isInteger(r.s) || !count(r.d) || !count(r.m) || !count(r.h)) return bad('shape', 'a bad run');
+      if (typeof r.t !== 'object' || r.t === null || Array.isArray(r.t)) return bad('shape', 'a bad run');
+      if ('a' in r && r.a !== true) return bad('shape', 'a bad run');
+      if ('j' in r && r.j !== true) return bad('shape', 'a bad run');
+      for (const [k, n] of Object.entries(r.t)) if (!isTierId(k) || !count(n) || n === 0) return bad('shape', 'a bad run');
       if (r.r !== undefined) {
         const why = roundsProblem(r.r);
-        if (why) return bad(why);
+        if (why) return bad('shape', why);
         const tally = tallyOf(r.r.map((x) => x.t));
-        if (tally.m !== r.m || TIER_IDS.some((id) => tally.t[id] !== r.t![id])) return bad('its rounds do not match its answers');
+        if (tally.m !== r.m || TIER_IDS.some((id) => tally.t[id] !== r.t![id])) return bad('contradiction', 'its rounds do not match its answers');
       }
     }
     return j as RunsFile;
@@ -104,7 +104,7 @@ function logRun(store: Store, game: Game, now: number): void {
   rec.write(file);
 }
 
-export type RunsLoad = { kind: 'none' } | { kind: 'runs'; runs: RunResult[] } | { kind: 'invalid'; reason: string };
+export type RunsLoad = { kind: 'none' } | { kind: 'runs'; runs: RunResult[] } | Unreadable;
 
 /** The log of finished runs, oldest first. One that is stored but malformed is quarantined and reported. */
 export function loadRuns(store: Store): RunsLoad {
@@ -129,12 +129,7 @@ export function canPersistRun(o: { mode: StackMode; unlimited: boolean; timer: b
 function restoring(game: Game): Codec<true> {
   return {
     decode(json) {
-      try {
-        game.restore(json);
-      } catch (e) {
-        if (e instanceof InvalidSaveError) throw new InvalidRecord(e.message);
-        throw e; // a real bug in restore(), not a bad save
-      }
+      game.restore(json); // an InvalidSaveError is an InvalidRecord; anything else is a bug
       return true;
     },
     encode: () => game.snapshot(),
@@ -185,7 +180,7 @@ export function savedRunPlan(store: Store): RunPlan | null {
   return r.kind === 'ok' ? r.value : null;
 }
 
-export type RunLoad = { kind: 'none' } | { kind: 'resumed' } | { kind: 'invalid'; reason: string };
+export type RunLoad = { kind: 'none' } | { kind: 'resumed' } | Unreadable;
 
 /** Restore the saved run into `game` (not started, built with `savedRunSeed`). */
 export function loadRun(store: Store, game: Game): RunLoad {
@@ -225,14 +220,14 @@ export function clearRun(store: Store): void {
   store.record('endless.run', ANY).remove();
 }
 
-export type BestLoad = { kind: 'none' } | { kind: 'best'; best: EndlessBest } | { kind: 'invalid'; reason: string };
+export type BestLoad = { kind: 'none' } | { kind: 'best'; best: EndlessBest } | Unreadable;
 
 const BEST_CODEC: Codec<EndlessBest> = {
   decode(j) {
     const b = j as Partial<EndlessBest> | null;
     if (b && typeof b.depth === 'number' && typeof b.rounds === 'number' && typeof b.at === 'number')
       return { depth: b.depth, rounds: b.rounds, at: b.at };
-    throw new InvalidRecord(`the stored Endless best was not a record: ${JSON.stringify(j).slice(0, 80)}`);
+    throw new InvalidRecord('shape', `the stored Endless best was not a record: ${JSON.stringify(j).slice(0, 80)}`);
   },
 };
 

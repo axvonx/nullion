@@ -1,7 +1,7 @@
 import { enforce } from '#src/core/enforce';
 import { MAX_DEPTH, PROMPTS_PER_DAY } from '#src/core/layers';
 import { TIERS, byTier, isTierId, type TierId } from '#src/core/tiers';
-import { InvalidRecord, type Codec, type Store } from '#src/storage';
+import { InvalidRecord, type Codec, type RecordFault, type Store, type Unreadable } from '#src/storage';
 import type { Game } from './game';
 import { recordRounds, roundsProblem, type RoundRecord } from './round-record';
 
@@ -43,29 +43,29 @@ export type StatsOutcome =
 /** The stats file. Anything else is unreadable (InvalidRecord: quarantined by the store, reported by the caller). */
 export const STATS_CODEC: Codec<StatsFile> = {
   decode(j) {
-    const bad = (why: string): never => {
-      throw new InvalidRecord(why);
+    const bad = (code: RecordFault, why: string): never => {
+      throw new InvalidRecord(code, why);
     };
-    if (typeof j !== 'object' || j === null) return bad('not an object');
+    if (typeof j !== 'object' || j === null) return bad('shape', 'not an object');
     const f = j as { v?: unknown; days?: unknown };
-    if (f.v !== 1) return bad(`unknown version ${String(f.v)}`);
-    if (typeof f.days !== 'object' || f.days === null || Array.isArray(f.days)) return bad('days missing');
+    if (f.v !== 1) return bad('version', `unknown version ${String(f.v)}`);
+    if (typeof f.days !== 'object' || f.days === null || Array.isArray(f.days)) return bad('shape', 'days missing');
     for (const [k, v] of Object.entries(f.days)) {
-      if (!/^\d+$/.test(k)) return bad(`bad puzzle number ${k}`);
+      if (!/^\d+$/.test(k)) return bad('shape', `bad puzzle number ${k}`);
       const r = v as Partial<DayResult> | null;
-      if (!r || typeof r.d !== 'number' || !Number.isInteger(r.d) || r.d < 0 || r.d > MAX_DEPTH) return bad(`#${k}: bad depth`);
-      if (!Array.isArray(r.t) || r.t.length !== PROMPTS_PER_DAY) return bad(`#${k}: wrong number of rounds`);
+      if (!r || typeof r.d !== 'number' || !Number.isInteger(r.d) || r.d < 0 || r.d > MAX_DEPTH) return bad('value', `#${k}: bad depth`);
+      if (!Array.isArray(r.t) || r.t.length !== PROMPTS_PER_DAY) return bad('shape', `#${k}: wrong number of rounds`);
       let sum = 0;
       for (const t of r.t) {
         if (t === null) continue;
-        if (!isTierId(t)) return bad(`#${k}: unknown tier`);
+        if (!isTierId(t)) return bad('value', `#${k}: unknown tier`);
         sum += TIERS[t as TierId].frames;
       }
-      if (sum !== r.d) return bad(`#${k}: depth does not match tiers`);
+      if (sum !== r.d) return bad('contradiction', `#${k}: depth does not match tiers`);
       if (r.r !== undefined) {
         const why = roundsProblem(r.r);
-        if (why) return bad(`#${k}: ${why}`);
-        if (r.r.length !== r.t.length || r.r.some((x, i) => (x.t ?? null) !== r.t![i])) return bad(`#${k}: rounds do not match tiers`);
+        if (why) return bad('shape', `#${k}: ${why}`);
+        if (r.r.length !== r.t.length || r.r.some((x, i) => (x.t ?? null) !== r.t![i])) return bad('contradiction', `#${k}: rounds do not match tiers`);
       }
     }
     return j as StatsFile;
@@ -132,7 +132,7 @@ export type StatsRead =
   | { kind: 'none' }
   | { kind: 'ok'; days: Record<string, DayResult>; stats: Stats }
   /** The stored record was unreadable (now quarantined); the caller reports it. */
-  | { kind: 'invalid'; reason: string };
+  | Unreadable;
 
 /** Read the per-day records and their aggregates without writing anything (the player menu's view). */
 export function readStats(store: Store, today: number): StatsRead {

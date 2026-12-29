@@ -1,3 +1,4 @@
+import { fetched } from '#src/data/fetched';
 import { unreachable } from '#src/core/enforce';
 import { makeBus, playSingularityBloom, playSingularityScore, renderScoreBed, type ScoreBed, type ScoreCues } from './singularity-score';
 import { StageMusic, type StageAt } from './stage-music';
@@ -1445,8 +1446,7 @@ export class SoundEngine {
     for (; this.waysAsked < this.waysWanted.length; this.waysAsked++) {
       const id = this.waysWanted[this.waysAsked]!;
       try {
-        const got = await fetch(WAY_SOUNDS[id]!.url);
-        if (!got.ok) throw new Error(`${got.status}`);
+        const got = await fetched(WAY_SOUNDS[id]!.url, id);
         this.ways.set(id, await reader.decodeAudioData(await got.arrayBuffer()));
       } catch (e) {
         // offline, or a browser that can't read it: that way down keeps the usual dive, crossing and landing sounds
@@ -1472,8 +1472,7 @@ export class SoundEngine {
     await Promise.all(
       (Object.keys(DRAWER_SOUNDS) as DrawerSound[]).map(async (name) => {
         try {
-          const got = await fetch(drawerUrl(name));
-          if (!got.ok) throw new Error(`${got.status}`);
+          const got = await fetched(drawerUrl(name), name);
           this.drawers.set(name, await reader.decodeAudioData(await got.arrayBuffer()));
         } catch (e) {
           this.drawersAsked = false; // offline: silent now, and asked for again when it is next opened
@@ -1554,8 +1553,7 @@ export class SoundEngine {
       this.actsWanted.delete(key);
       if (this.acts.has(key)) continue;
       try {
-        const got = await fetch(ACT_SOUNDS[key]!.url);
-        if (!got.ok) throw new Error(`${got.status}`);
+        const got = await fetched(ACT_SOUNDS[key]!.url, key);
         this.acts.set(key, await reader.decodeAudioData(await got.arrayBuffer()));
       } catch (e) {
         console.warn(`sound: no recording for what '${key}' does: ${String(e)}`); // offline: it acts without a sound, its mark still shows

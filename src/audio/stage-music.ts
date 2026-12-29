@@ -1,3 +1,4 @@
+import { fetched } from '#src/data/fetched';
 import made from '#src/audio/stage/audio-driver.json';
 import url from './stage/audio-driver.m4a?url&no-inline';
 import { laidOut, type Track } from './tracks';
@@ -94,8 +95,7 @@ export class StageMusic {
     if (this.asked || typeof OfflineAudioContext === 'undefined') return;
     this.asked = true;
     try {
-      const got = await fetch(this.url);
-      if (!got.ok) throw new Error(`${got.status}`);
+      const got = await fetched(this.url, 'its track');
       const { track } = this;
       // a tune with its rests is a minute and a half: at this rate it takes 23 MB, and its instruments have nothing above it
       const heard = await new OfflineAudioContext(2, 1, track ? 32000 : 44100).decodeAudioData(await got.arrayBuffer());

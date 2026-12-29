@@ -28,7 +28,7 @@ const DEBUG_LOG = import.meta.env.DEV || import.meta.env.VITE_DEBUG === '1';
 const TOGGLE: Codec<boolean> = {
   decode(j) {
     if (j === 0 || j === 1) return j === 1;
-    throw new InvalidRecord(`the quips toggle was ${JSON.stringify(j)}, not 0 or 1`);
+    throw new InvalidRecord('value', `the quips toggle was ${JSON.stringify(j)}, not 0 or 1`);
   },
   encode: (on) => (on ? 1 : 0),
 };
@@ -61,7 +61,7 @@ const RUN_CODEC: Codec<PersistedQuipRun> = {
     if (!r || r.v !== 2 || typeof r.runKey !== 'string' || typeof st !== 'object' || st === null || !Array.isArray(r.history) ||
       !isNum(r.prevHearts) || !isNum(r.prevDepth) || !(r.prevBestDepth === null || isNum(r.prevBestDepth)) ||
       lists.some((k) => st[k] !== undefined && !Array.isArray(st[k])))
-      throw new InvalidRecord('the saved quip state was not readable');
+      throw new InvalidRecord('shape', 'the saved quip state was not readable');
     return r as PersistedQuipRun;
   },
 };

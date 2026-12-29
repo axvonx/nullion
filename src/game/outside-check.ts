@@ -1,3 +1,4 @@
+import { fetched } from '#src/data/fetched';
 import { normalize, promptSubject } from '#src/core/match';
 
 /**
@@ -27,7 +28,7 @@ export interface WikiResponse {
 
 export type OutsideVerdict =
   | { kind: 'accept'; title: string; evidence: string }
-  | { kind: 'reject'; reason: string; title?: string };
+  | { kind: 'reject'; code: 'no-article' | 'disambiguation' | 'list' | 'other-title' | 'off-topic' | 'too-short'; reason: string; title?: string };
 
 /** The prompt's head noun and its plural ("codec", "codecs"); for "Name a computer bus or … standard": "standard". */
 export function headNouns(prompt: string): string[] {
@@ -73,12 +74,12 @@ const bare = (title: string) => title.replace(/\s*\([^)]*\)\s*$/, '');
 
 /** Judge one page against the guess and the prompt. */
 export function judgePage(guess: string, prompt: string, page: WikiPage, redirectedFrom?: string): OutsideVerdict {
-  if (page.missing) return { kind: 'reject', reason: 'no article' };
-  if (page.pageprops?.disambiguation !== undefined) return { kind: 'reject', reason: 'disambiguation page', title: page.title };
-  if (/^lists? of\b/i.test(page.title)) return { kind: 'reject', reason: 'a list article', title: page.title };
+  if (page.missing) return { kind: 'reject', code: 'no-article', reason: 'no article' };
+  if (page.pageprops?.disambiguation !== undefined) return { kind: 'reject', code: 'disambiguation', reason: 'disambiguation page', title: page.title };
+  if (/^lists? of\b/i.test(page.title)) return { kind: 'reject', code: 'list', reason: 'a list article', title: page.title };
   const g = normalize(guess);
   if (normalize(bare(page.title)) !== g && (!redirectedFrom || normalize(redirectedFrom) !== g)) {
-    return { kind: 'reject', reason: `article "${page.title}" is not the guess`, title: page.title };
+    return { kind: 'reject', code: 'other-title', reason: `article "${page.title}" is not the guess`, title: page.title };
   }
   const subject = promptSubject(prompt).toLowerCase();
   const first = page.extract ? firstSentence(page.extract) : '';
@@ -87,20 +88,20 @@ export function judgePage(guess: string, prompt: string, page: WikiPage, redirec
     const cat = page.categories?.find((c) => re.test(c.title));
     if (cat) return { kind: 'accept', title: bare(page.title), evidence: `in ${cat.title}` };
   }
-  return { kind: 'reject', reason: `article never calls it a "${subject}"`, title: page.title };
+  return { kind: 'reject', code: 'off-topic', reason: `article never calls it a "${subject}"`, title: page.title };
 }
 
 /** Judge an API response: the first page that passes wins; otherwise the most telling rejection. */
 export function judgeOutside(guess: string, prompt: string, res: WikiResponse): OutsideVerdict {
   const pages = res.query?.pages ?? [];
-  if (!pages.length) return { kind: 'reject', reason: 'no article' };
+  if (!pages.length) return { kind: 'reject', code: 'no-article', reason: 'no article' };
   const redirects = res.query?.redirects ?? [];
-  let worst: OutsideVerdict = { kind: 'reject', reason: 'no article' };
+  let worst: OutsideVerdict = { kind: 'reject', code: 'no-article', reason: 'no article' };
   for (const page of pages) {
     const from = redirects.find((r) => r.to === page.title)?.from;
     const v = judgePage(guess, prompt, page, from);
     if (v.kind === 'accept') return v;
-    if (worst.reason === 'no article') worst = v;
+    if (worst.code === 'no-article') worst = v;
   }
   return worst;
 }
@@ -135,16 +136,14 @@ export function searchUrl(guess: string, prompt: string): string {
  * "Opus (audio format)" for "opus"). A failed request is an error for the caller to show, never a quiet reject.
  */
 export async function checkOutside(guess: string, prompt: string, fetchJson: (url: string) => Promise<WikiResponse>): Promise<OutsideVerdict> {
-  if (normalize(guess).length < 2) return { kind: 'reject', reason: 'too short to look up' };
+  if (normalize(guess).length < 2) return { kind: 'reject', code: 'too-short', reason: 'too short to look up' };
   const exact = judgeOutside(guess, prompt, await fetchJson(exactUrl(guess)));
   if (exact.kind === 'accept') return exact;
   const search = judgeOutside(guess, prompt, await fetchJson(searchUrl(guess, prompt)));
-  return search.kind === 'accept' ? search : exact.reason === 'no article' ? search : exact;
+  return search.kind === 'accept' ? search : exact.code === 'no-article' ? search : exact;
 }
 
 /** The browser's fetch, as `checkOutside` wants it: a non-2xx answer throws. */
 export async function browserFetchJson(url: string): Promise<WikiResponse> {
-  const r = await fetch(url);
-  if (!r.ok) throw new Error(`Wikipedia answered ${r.status}`);
-  return (await r.json()) as WikiResponse;
+  return (await (await fetched(url, 'Wikipedia')).json()) as WikiResponse;
 }

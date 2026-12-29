@@ -4,7 +4,7 @@ import { MemStorage } from '#src/test-support/mem-storage';
 
 const NUM: Codec<number> = {
   decode(j) {
-    if (typeof j !== 'number') throw new InvalidRecord(`not a number: ${JSON.stringify(j)}`);
+    if (typeof j !== 'number') throw new InvalidRecord('shape', `not a number: ${JSON.stringify(j)}`);
     return j;
   },
 };
@@ -45,13 +45,13 @@ describe('storage: the one owner of saved data', () => {
     const s = openStore(mem, false);
     const seen: string[] = [];
     s.onProblem((p) => seen.push(p.reason));
-    expect(s.record('stats', NUM).read()).toEqual({ kind: 'invalid', reason: 'not a number: "seven"' });
+    expect(s.record('stats', NUM).read()).toEqual({ kind: 'invalid', code: 'shape', reason: 'not a number: "seven"' });
     expect(mem.getItem('nullion.stats')).toBeNull();
     expect(mem.getItem('nullion.quarantine.stats')).toBe('"seven"');
-    expect(s.problems()).toEqual([{ key: 'nullion.stats', reason: 'not a number: "seven"', quarantine: 'nullion.quarantine.stats', callerReports: false }]);
+    expect(s.problems()).toEqual([{ key: 'nullion.stats', code: 'shape', reason: 'not a number: "seven"', quarantine: 'nullion.quarantine.stats', callerReports: false }]);
     expect(seen).toHaveLength(1);
     mem.setItem('nullion.stats', '{');
-    expect(s.record('stats', NUM).read().kind).toBe('invalid'); // not JSON: the same path
+    expect(s.record('stats', NUM).read()).toMatchObject({ kind: 'invalid', code: 'not-json' }); // the same path
     expect(mem.getItem('nullion.quarantine.stats')).toBe('{'); // one slot: the latest
   });
 
@@ -79,7 +79,7 @@ describe('storage: the one owner of saved data', () => {
     const codec: Codec<P> = {
       decode(j) {
         const o = j as P;
-        if (typeof o.a !== 'number' || typeof o.b !== 'string') throw new InvalidRecord('bad prefs');
+        if (typeof o.a !== 'number' || typeof o.b !== 'string') throw new InvalidRecord('shape', 'bad prefs');
         return o;
       },
     };

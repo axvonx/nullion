@@ -73,7 +73,7 @@ type Pack = Readonly<Record<string, () => Made>>;
 const files = new Map<string, Promise<unknown>>();
 async function text(name: string): Promise<string> {
   const r = await fetch(`${import.meta.env.BASE_URL}models/${name}`);
-  if (!r.ok) throw new Missing(`models: ${name}: ${r.status}`);
+  if (!r.ok) throw new Missing('file', `models: ${name}: ${r.status}`);
   return r.text();
 }
 /**

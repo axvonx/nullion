@@ -21,7 +21,7 @@ export async function picture(name: string): Promise<HTMLImageElement> {
   try {
     await img.decode();
   } catch {
-    throw new Missing(`catalog: ${name} did not load`);
+    throw new Missing('file', `catalog: ${name} did not load`);
   }
   return img;
 }
@@ -36,7 +36,7 @@ export async function stuffFiles(): Promise<Grain> {
 export function renderer(canvas: HTMLCanvasElement): WebGLRenderer {
   // asked for here, because three.js would shout about a missing WebGL, which is no fault
   const context = canvas.getContext('webgl2', { alpha: true, antialias: true });
-  if (!context || context.isContextLost()) throw new Missing('catalog: no WebGL');
+  if (!context || context.isContextLost()) throw new Missing('graphics', 'catalog: no WebGL');
   const gl = new WebGLRenderer({ canvas, context, alpha: true, antialias: true });
   gl.autoClear = false;
   gl.setClearColor('#120b06', 1);

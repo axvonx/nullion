@@ -28,7 +28,7 @@ describe('saved prefs', () => {
   it('garbage is reported and reset, never silently kept or overwritten (store.ts swallowed it)', () => {
     const { value, problems } = load({ ...DEFAULT_PREFS, motion: 'sideways' });
     expect(value).toEqual(DEFAULT_PREFS);
-    expect(problems.map((p) => p.reason)).toEqual(['motion is "sideways", not one of system, full, reduced']);
+    expect(problems.map((p) => [p.code, p.reason])).toEqual([['value', 'motion is "sideways", not one of system, full, reduced']]);
     expect(problems[0]!.callerReports).toBe(false); // the app's notice tells the player
   });
 });

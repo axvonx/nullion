@@ -4,7 +4,7 @@ import { ANSWER_MS, ENDLESS_HEARTS, ENDLESS_HEART_REFILL_FRAMES, rulesFor } from
 import { Game, InvalidSaveError, READ_MS, hasAnswer } from './game';
 import type { AnswerSet } from '#src/core/answers';
 import { canPersistDaily, loadDaily, saveDaily } from './daily-save';
-import { browserBackend, openStore, type SaveStorage } from '#src/storage';
+import { browserBackend, openStore, type RecordFault, type SaveStorage } from '#src/storage';
 import { MemStorage } from '#src/test-support/mem-storage';
 
 const set = await bankTestSet();
@@ -547,33 +547,34 @@ describe('daily save and resume', () => {
       g.tick(READ_MS);
       return JSON.parse(JSON.stringify(g.snapshot())) as Record<string, any>;
     };
-    const cases: [string, (s: Record<string, any>) => unknown][] = [
-      ['wrong version', (s) => ({ ...s, v: 3 })],
-      ['other puzzle', (s) => ({ ...s, puzzle: 99 })],
-      ['missing rounds', (s) => ({ ...s, rounds: s.rounds.slice(1) })],
-      ['swapped question', (s) => ({ ...s, rounds: [{ ...s.rounds[1], q: 'nope' }, ...s.rounds.slice(1)] })],
-      ['unknown answer', (s) => { s.rounds[0].locked = { name: 'zzz', corrected: false, guess: 'zzz' }; return s; }],
-      ['bad deadline', (s) => ({ ...s, phase: { kind: 'answering', round: 0, until: 'soon' } })],
-      ['round out of range', (s) => ({ ...s, phase: { kind: 'between', round: 40 } })],
-      ['unknown phase', (s) => ({ ...s, phase: { kind: 'ready' } })],
-      ['earlier round has no outcome', (s) => ({ ...s, phase: { kind: 'reading', round: 3, until: 1 } })],
-      ['answered and timed out at once', (s) => {
+    const cases: [string, RecordFault, (s: Record<string, any>) => unknown][] = [
+      ['wrong version', 'version', (s) => ({ ...s, v: 3 })],
+      ['other puzzle', 'other-game', (s) => ({ ...s, puzzle: 99 })],
+      ['missing rounds', 'contradiction', (s) => ({ ...s, rounds: s.rounds.slice(1) })],
+      ['swapped question', 'contradiction', (s) => ({ ...s, rounds: [{ ...s.rounds[1], q: 'nope' }, ...s.rounds.slice(1)] })],
+      ['unknown answer (version 1 kept names only)', 'gone', (s) => { s.v = 1; s.rounds[0].locked = { name: 'zzz', corrected: false, guess: 'zzz' }; return s; }],
+      ['answer without a tier', 'shape', (s) => { s.rounds[0].locked = { name: 'zzz', corrected: false, guess: 'zzz' }; return s; }],
+      ['bad deadline', 'shape', (s) => ({ ...s, phase: { kind: 'answering', round: 0, until: 'soon' } })],
+      ['round out of range', 'contradiction', (s) => ({ ...s, phase: { kind: 'between', round: 40 } })],
+      ['unknown phase', 'value', (s) => ({ ...s, phase: { kind: 'ready' } })],
+      ['earlier round has no outcome', 'contradiction', (s) => ({ ...s, phase: { kind: 'reading', round: 3, until: 1 } })],
+      ['answered and timed out at once', 'contradiction', (s) => {
         const e = set.entries(s.rounds[0].q)[0]!;
         s.rounds[0].locked = { name: e.name, tier: e.tier, corrected: false, guess: e.name };
         s.rounds[0].timedOut = true;
         s.rounds[0].missed = true;
         return { ...s, phase: { kind: 'between', round: 0 } };
       }],
-      ['array', () => []],
-      ['null', () => null],
+      ['array', 'shape', () => []],
+      ['null', 'shape', () => null],
     ];
-    for (const [name, mut] of cases) {
+    for (const [name, code, mut] of cases) {
       it(name, () => {
         const store = new MemStorage();
         store.setItem(dailyKey(1), JSON.stringify(mut(good())));
         const g = fresh();
         const res = loadDaily(S(store), g);
-        expect(res.kind).toBe('invalid');
+        expect(res).toMatchObject({ kind: 'invalid', code });
         expect(g.phase.kind).toBe('ready'); // untouched, fresh
         expect(store.getItem(dailyKey(1))).toBeNull(); // the bad save is quarantined so it reports once
         expect(store.getItem('nullion.debug.quarantine.daily.1')).not.toBeNull();
@@ -583,7 +584,7 @@ describe('daily save and resume', () => {
       const store = new MemStorage();
       store.setItem(dailyKey(1), '{not json');
       const res = loadDaily(S(store), fresh());
-      expect(res).toMatchObject({ kind: 'invalid' });
+      expect(res).toMatchObject({ kind: 'invalid', code: 'not-json' });
     });
     it('restore throws InvalidSaveError directly', () => {
       expect(() => fresh().restore({ v: 1 })).toThrow(InvalidSaveError);

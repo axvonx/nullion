@@ -357,7 +357,7 @@ describe('the hand and the keys', () => {
 describe('where it cannot be drawn', () => {
   it('shows the flat cabinet when its pictures did not arrive', async () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
-    files.get = () => Promise.reject(new Missing('catalog: wood did not arrive'));
+    files.get = () => Promise.reject(new Missing('file', 'catalog: wood did not arrive'));
     await opened();
     expect(q('.ct')).toBeNull();
     expect(q('.cc-drawer-name')).not.toBeNull();

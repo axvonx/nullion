@@ -1,3 +1,4 @@
+import { fetched } from '#src/data/fetched';
 import { enforce } from '#src/core/enforce';
 import type { LayerId } from '#src/core/layers';
 import manifest from './rooms.json';
@@ -45,8 +46,7 @@ const kept = new Map<string, Promise<string>>();
 export const asking: RequestInit = {};
 
 async function get(name: string): Promise<string> {
-  const r = await fetch(new URL(BASE + name, document.baseURI), asking); // (in a worker: the address of the game's page, not of the worker's file)
-  if (!r.ok) throw new Error(`world: ${name}: ${r.status}`);
+  const r = await fetched(new URL(BASE + name, document.baseURI), `world: ${name}`, asking); // (in a worker: the address of the game's page, not of the worker's file)
   return progress.read(name, r);
 }
 /** A file's text; the shared ones stay in memory. One that failed to arrive is asked for again next time. */

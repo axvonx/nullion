@@ -8,6 +8,7 @@ import { TIER_IDS, isTierId, type TierId } from '#src/core/tiers';
 import { text } from '#src/text';
 import type { Question } from '#src/core/answers';
 import { rng } from '#src/math/hash';
+import { InvalidRecord, isObject, type RecordFault } from '#src/storage';
 
 export const READ_MS = 3000;
 
@@ -79,11 +80,8 @@ export interface GameSnapshot {
 }
 
 /** A save that cannot be restored (corrupt, wrong shape, or from different questions). Expected input failure, not a bug. */
-export class InvalidSaveError extends Error {
-  constructor(reason: string) {
-    super(reason);
-    this.name = 'InvalidSaveError';
-  }
+export class InvalidSaveError extends InvalidRecord {
+  override name = 'InvalidSaveError';
 }
 
 export interface GameOptions {
@@ -466,58 +464,57 @@ export class Game {
     enforce(this.phase.kind === 'ready', `restore() from ${this.phase.kind}`);
     enforce(this.savable, `a ${this.mode} game cannot be restored`);
     const pool = this.rules.promptSource === 'pool';
-    const bad = (why: string): never => {
-      throw new InvalidSaveError(why);
+    const bad = (code: RecordFault, why: string): never => {
+      throw new InvalidSaveError(code, why);
     };
-    const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
     const isStrs = (x: unknown): x is string[] => Array.isArray(x) && x.every((v) => typeof v === 'string');
-    if (!isObj(raw)) return bad('not an object');
-    if (raw.v !== 1 && raw.v !== 2) return bad(`unknown version ${String(raw.v)}`);
+    if (!isObject(raw)) return bad('shape', 'not an object');
+    if (raw.v !== 1 && raw.v !== 2) return bad('version', `unknown version ${String(raw.v)}`);
     const v1 = raw.v === 1;
-    if (raw.puzzle !== this.puzzle) return bad(`save is for puzzle ${String(raw.puzzle)}, not ${this.puzzle}`);
-    if ('jumped' in raw && (raw.jumped !== true || !pool)) return bad(`jumped must be true on a pooled run, got ${JSON.stringify(raw.jumped)}`);
+    if (raw.puzzle !== this.puzzle) return bad('other-game', `save is for puzzle ${String(raw.puzzle)}, not ${this.puzzle}`);
+    if ('jumped' in raw && (raw.jumped !== true || !pool)) return bad('shape', `jumped must be true on a pooled run, got ${JSON.stringify(raw.jumped)}`);
     let expected: Question[];
     if (pool) {
-      if (raw.mode !== this.mode) return bad(`save is a ${String(raw.mode)} run, not ${this.mode}`);
-      if (raw.seed !== this.seed) return bad(`save has seed ${String(raw.seed)}, this run ${this.seed}`);
-      if (!Array.isArray(raw.rounds) || raw.rounds.length < 1 || raw.rounds.length > 100_000) return bad('wrong number of rounds');
+      if (raw.mode !== this.mode) return bad('other-game', `save is a ${String(raw.mode)} run, not ${this.mode}`);
+      if (raw.seed !== this.seed) return bad('other-game', `save has seed ${String(raw.seed)}, this run ${this.seed}`);
+      if (!Array.isArray(raw.rounds) || raw.rounds.length < 1 || raw.rounds.length > 100_000) return bad('contradiction', 'wrong number of rounds');
       // The run's prompts are what it saved (the pool may have changed since); each must still be askable.
       const byId = new Map(this.set.questions.map((q) => [q.id, q]));
       expected = raw.rounds.map((sr: unknown, i: number) => {
-        const id = isObj(sr) ? sr.q : undefined;
-        return (typeof id === 'string' ? byId.get(id) : undefined) ?? bad(`round ${i} asks '${String(id)}', which is no longer in the pool`);
+        const id = isObject(sr) ? sr.q : undefined;
+        return (typeof id === 'string' ? byId.get(id) : undefined) ?? bad('gone', `round ${i} asks '${String(id)}', which is no longer in the pool`);
       });
     } else {
       expected = this.rounds.map((r) => r.question);
-      if (!Array.isArray(raw.rounds) || raw.rounds.length !== this.rounds.length) return bad('wrong number of rounds');
+      if (!Array.isArray(raw.rounds) || raw.rounds.length !== this.rounds.length) return bad('contradiction', 'wrong number of rounds');
     }
     const rounds: Round[] = [];
     let depth = 0;
     raw.rounds.forEach((sr: unknown, i: number) => {
       const mine = { question: expected[i]! };
-      if (!isObj(sr)) return bad(`round ${i} is not an object`);
-      if (sr.q !== mine.question.id) return bad(`round ${i} asks '${String(sr.q)}', the day's prompt is '${mine.question.id}'`);
+      if (!isObject(sr)) return bad('shape', `round ${i} is not an object`);
+      if (sr.q !== mine.question.id) return bad('contradiction', `round ${i} asks '${String(sr.q)}', the day's prompt is '${mine.question.id}'`);
       const qid = mine.question.id;
       const answer = (x: unknown, guess?: string): CategoryEntry => {
         if (v1) {
-          if (typeof x !== 'string') return bad(`round ${i}: an answer is not a name`);
-          return findAnswer(this.set, qid, x, guess) ?? bad(`round ${i}: unknown answer ${JSON.stringify(x)}`);
+          if (typeof x !== 'string') return bad('shape', `round ${i}: an answer is not a name`);
+          return findAnswer(this.set, qid, x, guess) ?? bad('gone', `round ${i}: unknown answer ${JSON.stringify(x)}`);
         }
-        if (!isObj(x) || typeof x.name !== 'string' || !isTierId(x.tier))
-          return bad(`round ${i}: malformed answer ${JSON.stringify(x)}`);
+        if (!isObject(x) || typeof x.name !== 'string' || !isTierId(x.tier))
+          return bad('shape', `round ${i}: malformed answer ${JSON.stringify(x)}`);
         return savedAnswer(this.set, qid, { name: x.name, tier: x.tier }, guess);
       };
-      if (!Array.isArray(sr.extra) || !isStrs(sr.rejected)) return bad(`round ${i}: extra/rejected must be lists`);
-      if (typeof sr.timedOut !== 'boolean') return bad(`round ${i}: timedOut must be a boolean`);
-      if (sr.missed !== undefined && typeof sr.missed !== 'boolean') return bad(`round ${i}: missed must be a boolean`);
+      if (!Array.isArray(sr.extra) || !isStrs(sr.rejected)) return bad('shape', `round ${i}: extra/rejected must be lists`);
+      if (typeof sr.timedOut !== 'boolean') return bad('shape', `round ${i}: timedOut must be a boolean`);
+      if (sr.missed !== undefined && typeof sr.missed !== 'boolean') return bad('shape', `round ${i}: missed must be a boolean`);
       const round: Round = { question: mine.question, extra: sr.extra.map((x) => answer(x)), rejected: [...sr.rejected] };
       // A timeout was saved as both flags (or, before `missed`, timedOut alone); a skip as missed alone.
       if (sr.timedOut) round.miss = 'timeout';
       else if (sr.missed) round.miss = 'skip';
-      if (round.miss && sr.locked !== undefined) return bad(`round ${i}: both answered and ${round.miss === 'timeout' ? 'timed out' : 'skipped'}`);
+      if (round.miss && sr.locked !== undefined) return bad('contradiction', `round ${i}: both answered and ${round.miss === 'timeout' ? 'timed out' : 'skipped'}`);
       if (sr.locked !== undefined) {
         const l = sr.locked;
-        if (!isObj(l) || typeof l.corrected !== 'boolean' || typeof l.guess !== 'string') return bad(`round ${i}: malformed locked answer`);
+        if (!isObject(l) || typeof l.corrected !== 'boolean' || typeof l.guess !== 'string') return bad('shape', `round ${i}: malformed locked answer`);
         const entry = answer(v1 ? l.name : l, l.guess);
         const pushed = this.rules.framesFor(entry.tier, depth);
         depth += pushed;
@@ -526,26 +523,26 @@ export class Game {
       rounds.push(round);
     });
     const sp = raw.phase;
-    if (!isObj(sp)) return bad('phase is not an object');
+    if (!isObject(sp)) return bad('shape', 'phase is not an object');
     let phase: Phase;
     const idx = (): number =>
       typeof sp.round === 'number' && Number.isInteger(sp.round) && sp.round >= 0 && sp.round < rounds.length
         ? sp.round
-        : bad(`phase round ${String(sp.round)} out of range`);
+        : bad('contradiction', `phase round ${String(sp.round)} out of range`);
     if (sp.kind === 'reading') {
-      if (typeof sp.until !== 'number' || !Number.isFinite(sp.until)) return bad('reading deadline is not a number');
+      if (typeof sp.until !== 'number' || !Number.isFinite(sp.until)) return bad('shape', 'reading deadline is not a number');
       phase = { kind: 'reading', round: idx(), until: sp.until };
     } else if (sp.kind === 'answering') {
-      if (typeof sp.until !== 'number' || !Number.isFinite(sp.until)) return bad('answer deadline is not a number');
+      if (typeof sp.until !== 'number' || !Number.isFinite(sp.until)) return bad('shape', 'answer deadline is not a number');
       phase = { kind: 'answering', round: idx(), until: sp.until };
     } else if (sp.kind === 'between') phase = { kind: 'between', round: idx() };
     else if (sp.kind === 'done') phase = { kind: 'done' };
-    else return bad(`unknown phase ${JSON.stringify(sp.kind)}`);
+    else return bad('value', `unknown phase ${JSON.stringify(sp.kind)}`);
     // Rounds before the current one are over: each has an answer or was missed.
     const upTo = phase.kind === 'done' ? rounds.length : phase.round;
-    for (let i = 0; i < upTo; i++) if (!rounds[i]!.locked && !rounds[i]!.miss) return bad(`round ${i} is over but has no outcome`);
+    for (let i = 0; i < upTo; i++) if (!rounds[i]!.locked && !rounds[i]!.miss) return bad('contradiction', `round ${i} is over but has no outcome`);
     if (phase.kind === 'between' && !rounds[phase.round]!.locked && !rounds[phase.round]!.miss)
-      return bad('round is over but has no outcome');
+      return bad('contradiction', 'round is over but has no outcome');
 
     // Rebuild the cooldown list from the saved prompts, so the next prompt follows on as it would have.
     if (pool) {

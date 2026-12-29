@@ -1,5 +1,5 @@
 import { normalize } from '#src/core/match';
-import { InvalidRecord, type Codec, type Store } from '#src/storage';
+import { InvalidRecord, type Codec, type Store, type Unreadable } from '#src/storage';
 
 /**
  * The missed-guesses log: every guess the bank rejected (typed, or submitted by the watchdog), kept on this device
@@ -29,7 +29,7 @@ export interface Miss {
   as?: string;
 }
 
-export type MissesLoad = { kind: 'ok'; misses: Miss[] } | { kind: 'invalid'; reason: string };
+export type MissesLoad = { kind: 'ok'; misses: Miss[] } | Unreadable;
 
 function isMiss(x: unknown): x is Miss {
   const m = x as Partial<Miss>;
@@ -40,7 +40,7 @@ function isMiss(x: unknown): x is Miss {
 const MISSES_CODEC: Codec<Miss[]> = {
   decode(j) {
     if (Array.isArray(j) && j.every(isMiss)) return j;
-    throw new InvalidRecord('the missed-guesses log was not readable and has been cleared');
+    throw new InvalidRecord('shape', 'the missed-guesses log was not readable and has been cleared');
   },
 };
 
