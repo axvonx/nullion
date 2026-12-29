@@ -34,7 +34,7 @@ try {
     const W = () => nullion.world(); const step = (now) => { const w = W();
       for (const p of w.places.values()) if (p.live?.apart && !p.live.counted) { const { line, id } = p.live, hear = line.onmessage; p.live.counted = true; line.onmessage = (e) => { if (e.data.is === 'shown') PICS.push([performance.now(), id, 0, e.data.shown.way ? 1 : 0, 0]); return hear.call(line, e); }; }
       const made = PICS.length;
-      o.push([now, w.at, w.falling ? 1 : 0, w.busy ? 1 : 0, made, w.rooms.size, performance.now(), w.waiting ? 1 : 0, w.times.at(-1) ?? 0, [...w.places.values()].find((p) => p.live && !p.live.warm)?.id ?? '']); requestAnimationFrame(step); }; requestAnimationFrame(step); window.MARKS = []; return 1; })()`);
+      o.push([now, w.at, w.falling ? 1 : 0, w.busy ? 1 : 0, made, w.rooms.size, performance.now(), w.goes === 'waiting' ? 1 : 0, w.times.at(-1) ?? 0, [...w.places.values()].find((p) => p.live && !p.live.warm)?.id ?? '']); requestAnimationFrame(step); }; requestAnimationFrame(step); window.MARKS = []; return 1; })()`);
   if (has('trace')) await send('Tracing.start', { transferMode: 'ReportEvents', traceConfig: { includedCategories: ['devtools.timeline', 'disabled-by-default-devtools.timeline', 'v8', 'disabled-by-default-v8.gc', 'gpu', 'disabled-by-default-v8.cpu_profiler', 'blink.user_timing', 'toplevel'], excludedCategories: ['*'] } });
   const mark = (n) => ev(`MARKS.push([performance.now(), ${JSON.stringify(n)}]), 1`);
   await click('/skip/i'); await wait(1500); await mark('start');

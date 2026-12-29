@@ -294,19 +294,21 @@ export class Dive implements Backdrop {
   private px = 1;
   private origin = { x: 0, y: 0 };
   private failures = 0;
-  private off: boolean;
+  /** What the world is shown with: living rooms, each in a worker or in a frame of the page, or `stills`, when no room will ever stand. */
+  private shownWith: 'workers' | 'frames' | 'stills';
   /** Why the still pictures took over, if they did (the debug build shows it). */
   private why = '';
   /** How many rooms this machine has shown it can hold; lowered when it takes one's graphics away. */
   private most = Infinity;
-  /** A room broke in its worker: this browser gets frames from then on. */
-  private framesOnly = false;
   /** Rooms whose graphics were taken away so far. */
   private lost = 0;
   /** Rooms further on whose files have been asked for. */
   private readonly sentFor = new Set<LayerId>();
-  /** A dive stands still until the next room is there: the moment to build it, reaction or not. */
-  private waiting = false;
+  /**
+   * `moving`: a reaction or a dive is playing, or the camera is on its way: rooms wait with their long steps until it is over, and the reveal has
+   * opened. `waiting`: a dive stands still until the next room is there: the moment to build it, reaction or not.
+   */
+  private goes: 'still' | 'moving' | 'waiting' = 'still';
   /** What Endless's finale asks of the hole in view. */
   private woken: HoleWake | undefined;
   /** The view's own slide down (Scene.setViewShift), and whether it is moving. */
@@ -322,8 +324,6 @@ export class Dive implements Backdrop {
   private wentOn = 0;
   /** The camera is on its way. */
   private falling = false;
-  /** A reaction or a dive is playing, or the camera is on its way: rooms wait with their long steps until it is over, and the reveal has opened. */
-  private moving = false;
   private movedAt = -Infinity;
   held = false;
   entering = false;
@@ -338,7 +338,7 @@ export class Dive implements Backdrop {
   private readonly stack: readonly Layer[];
 
   constructor(private readonly opts: DiveOptions) {
-    this.off = opts.stillOnly;
+    this.shownWith = opts.stillOnly ? 'stills' : opts.apart ? 'workers' : 'frames';
     if (opts.stillOnly) this.why = 'no 3D graphics here, or too slow before';
     this.stack = layersFor(opts.mode);
   }
@@ -359,7 +359,7 @@ export class Dive implements Backdrop {
 
   /** Still pictures are all this machine gets: no room will ever stand. */
   get stills(): boolean {
-    return this.off;
+    return this.shownWith === 'stills';
   }
 
   /** The camera is in another room than `id`, or on its way out of it. */
@@ -399,7 +399,7 @@ export class Dive implements Backdrop {
   /** The whole world gone: the scene draws something else from now on. */
   dispose() {
     this.opts.stage?.follow(null);
-    this.off = true;
+    this.shownWith = 'stills';
     this.clear();
   }
 
@@ -408,10 +408,10 @@ export class Dive implements Backdrop {
 
   /** How the rooms are doing, in a line (the debug build's inspector). */
   get health(): string {
-    if (this.off) return `stills: ${this.why}`;
+    if (this.stills) return `stills: ${this.why}`;
     const ready = [...this.places.values()].filter((p) => p.live?.warm).length;
     const lost = this.lost ? `, ${this.lost} lost` : '';
-    const where = this.framesOnly ? ', in frames: a worker broke' : this.opts.apart ? ', in workers' : ', in frames';
+    const where = this.shownWith === 'workers' ? ', in workers' : this.opts.apart ? ', in frames: a worker broke' : ', in frames';
     return `rooms ${ready}/${this.keep}${lost}${where}`;
   }
 
@@ -446,7 +446,7 @@ export class Dive implements Backdrop {
 
   /** What the next fall would otherwise stop for: the front one room gives way along, and the floor of the room it leaves. One a frame, at rest. */
   private prepare(W: number, H: number) {
-    if ((this.moving && !this.waiting) || this.at < 0) return;
+    if (this.goes === 'moving' || this.at < 0) return;
     if (front.w !== W || front.h !== H) {
       frontFor(W, H);
       return;
@@ -472,7 +472,7 @@ export class Dive implements Backdrop {
   /** Go on building while the world is covered and not drawn (the intro's black, Endless's last screen). Its music stops, unless it is still `heard` (the card catalog). */
   unseen(heard = false) {
     if (!heard) this.opts.stage?.follow(null);
-    this.moving = false; // as last drawn, it may have been in the middle of a fall
+    if (this.goes === 'moving') this.goes = 'still'; // as last drawn, it may have been in the middle of a fall
     this.tend();
     this.setPace();
   }
@@ -482,11 +482,11 @@ export class Dive implements Backdrop {
     // the stills a fall could pass through, on their way before it starts
     const here = Math.max(0, Math.floor(this.at));
     for (let i = here; i <= Math.min(here + Math.max(STILLS_AHEAD, this.reach), this.stack.length - 1); i++) this.place(i);
-    if (this.off || this.busy || !this.wide) return;
+    if (this.stills || this.busy || !this.wide) return;
     const want = this.wanted();
     this.takenAway();
     for (const p of this.places.values()) if (p.live?.failed) this.fail(p, p.live.failed);
-    if (this.off) return;
+    if (this.stills) return;
     const slow = [...this.rooms.values()].find((r) => r.weighed && r.cost > TOO_SLOW_MS);
     if (slow) return this.giveUp(`${slow.id} takes ${Math.round(slow.cost)} ms a picture`, true);
     // nothing is built or thrown away during a reaction or a fall, not even the room it ends in: its still picture is there, and the reveal covers the wait
@@ -502,8 +502,8 @@ export class Dive implements Backdrop {
     if (!next) return this.sendFor(want);
     const p = this.place(this.stack.findIndex((l) => l.id === next));
     const hooks: RoomHooks = { ...this.opts, quiet: () => this.quiet(), turn: () => (this.waitedFor ? WAITED_FOR_MS : undefined), timed: (way, spent) => this.onPicture?.(way, spent) };
-    const apart = this.framesOnly ? undefined : this.opts.apart;
-    const room = (p.live = apart ? apart(next, this.opts.day, this.framing, hooks) : new Room(next, this.opts.day, this.framing, hooks));
+    const { apart } = this.opts;
+    const room = (p.live = apart && this.shownWith === 'workers' ? apart(next, this.opts.day, this.framing, hooks) : new Room(next, this.opts.day, this.framing, hooks));
     room.framed = this.view / this.high;
     this.busy = true;
     room.open(() => ({ w: this.wide, h: this.high }))
@@ -526,12 +526,12 @@ export class Dive implements Backdrop {
 
   /** Nothing plays, and what a landing sets off (the reveal opening, its badges flying to the stack) is over; or a dive waits for the next room. */
   private get settled() {
-    return !this.held && (this.waiting || (!this.moving && performance.now() - this.movedAt >= LANDED_MS));
+    return !this.held && (this.goes === 'waiting' || (this.goes === 'still' && performance.now() - this.movedAt >= LANDED_MS));
   }
 
   /** The player can do nothing but wait for a room: a dive stands still for the next, or the game is not let go yet. */
   private get waitedFor(): boolean {
-    return this.waiting || this.opts.loading?.() === true;
+    return this.goes === 'waiting' || this.opts.loading?.() === true;
   }
 
   /** How rooms in workers go about their building now. */
@@ -554,7 +554,7 @@ export class Dive implements Backdrop {
   private async quiet() {
     this.worked += performance.now() - this.wentOn; // since the last one was let go: a wait in between counts too, which only makes it wait for a frame
     await this.opts.quiet();
-    while (!this.settled && !this.off) await new Promise((r) => setTimeout(r, 60));
+    while (!this.settled && !this.stills) await new Promise((r) => setTimeout(r, 60));
     // (A dive that waits for this room is watched standing still, and behind the loading screen nobody plays yet: the sooner it is built the better, and nothing waits for a frame.)
     // Some steps a frame at least, more only while the frame has room: a row of short steps would hold it up as one long one does.
     if (!this.waitedFor && this.worked >= this.share && performance.now() - this.frameAt > FRAME_MS && !document.hidden) {
@@ -593,8 +593,8 @@ export class Dive implements Backdrop {
     const broke = p.live !== undefined && 'apart' in p.live && p.live.failed !== undefined;
     p.live?.close();
     p.live = undefined;
-    if (broke && !this.framesOnly) {
-      this.framesOnly = true;
+    if (broke && this.shownWith === 'workers') {
+      this.shownWith = 'frames';
       console.warn(`world: ${p.id} broke in its worker: rooms are built in frames from here on`);
       return;
     }
@@ -603,8 +603,8 @@ export class Dive implements Backdrop {
 
   private giveUp(why: string, slow: boolean) {
     this.heardIn = undefined; // no room is coming back
-    if (this.off) return;
-    this.off = true;
+    if (this.stills) return;
+    this.shownWith = 'stills';
     this.why = why;
     for (const p of this.places.values()) {
       p.live?.close();
@@ -617,7 +617,7 @@ export class Dive implements Backdrop {
   async have(from: number, to: number): Promise<void> {
     const a = layerIndexAt(from, this.opts.mode);
     this.pinned = this.stack.slice(a, layerIndexAt(to, this.opts.mode) + 1).map((l) => l.id);
-    while (!this.off && !this.pinned.every((id) => this.places.get(id)?.live?.warm)) await new Promise((r) => setTimeout(r, 100));
+    while (!this.stills && !this.pinned.every((id) => this.places.get(id)?.live?.warm)) await new Promise((r) => setTimeout(r, 100));
   }
 
   /** Where the camera belongs at this depth: linear across each layer's frames so every dive descends strongly right onto the floor. */
@@ -667,7 +667,7 @@ export class Dive implements Backdrop {
     const { stack } = this;
     const a = this.at < 0 ? this.spot(0) : this.at;
     let to = goal;
-    if (patient && !this.off && !this.held && this.style === 'own') {
+    if (patient && !this.stills && !this.held && this.style === 'own') {
       // as far as the ways down can play: the dive rests in the last room that has none to the next, which is built meanwhile
       const here = Math.floor(a);
       const stop = stack.findIndex((_, i) => i >= here && i < Math.floor(this.spot(goal)) && !this.place(i + 1).room?.warm);
@@ -747,10 +747,9 @@ export class Dive implements Backdrop {
     this.paint(ctx, f, pic);
     this.wentOn = performance.now(); // the picture's own time is not building's
     this.share = buildingShare(this.wentOn - this.frameAt);
-    this.waiting = f.waiting === true && !this.falling;
-    this.moving = this.falling || f.busy === true || this.shift !== 0 || this.woken !== undefined;
-    for (const room of this.rooms.values()) room.sounds(room === this.facing && !this.moving && !f.frozen, f.reduced);
-    if (this.moving) this.movedAt = performance.now();
+    this.goes = f.waiting === true && !this.falling ? 'waiting' : this.falling || f.busy === true || this.shift !== 0 || this.woken !== undefined ? 'moving' : 'still';
+    for (const room of this.rooms.values()) room.sounds(room === this.facing && this.goes === 'still' && !f.frozen, f.reduced);
+    if (this.goes !== 'still') this.movedAt = performance.now();
     this.hearStage(f);
     this.prepare(f.W, f.H);
     this.tend();
@@ -951,7 +950,7 @@ export class Dive implements Backdrop {
       const pose = poseOf(old.id, q);
       this.restTop = top;
       this.restPose = pose;
-      if (old.room) old.room.waited = this.waiting;
+      if (old.room) old.room.waited = this.goes === 'waiting';
       old.room?.draw(w, h, pose, top, now, f.frozen, gap !== 0 || old.taken < 1 || this.sliding || this.woken !== undefined);
       // the living picture is a moment behind the lens: at rest it is exactly there
       this.topShown = gap === 0 && !this.sliding && old.room ? old.room.picTop : top;

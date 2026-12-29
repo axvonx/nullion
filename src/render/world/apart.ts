@@ -6,7 +6,7 @@ import { progress } from '#src/loading/progress';
 import type { HoleWake } from '#src/render/black-hole';
 import type { Cheer } from '#src/render/backdrop';
 import type { Framing } from './files';
-import { poseKey, STILL, type DayMusic, type Living, type Nudge, type Pace, type Pointed, type RoomHooks, type RoomWant, type Seen, type Spent, type Way } from './room';
+import { GraphicsLost, poseKey, STILL, type DayMusic, type Living, type Nudge, type Pace, type Pointed, type RoomHooks, type RoomWant, type Seen, type Spent, type Stands, type Way } from './room';
 
 /**
  * A room whose code runs in a worker, so that nothing it does can hold the game up: neither its building nor its drawing. The worker
@@ -98,10 +98,8 @@ function keep(into: HTMLCanvasElement, pic: ImageBitmap) {
 export class ApartRoom implements Living {
   /** Where it stands (Dive.health). */
   readonly apart = true;
-  ready = false;
-  warm = false;
+  private stands: Stands = 'new';
   failed: Error | undefined;
-  lost = false;
   readonly pic = document.createElement('canvas');
   picTop = 0;
   below: { pic: HTMLCanvasElement; top: number } | undefined;
@@ -118,9 +116,7 @@ export class ApartRoom implements Living {
   waited = false;
   framed = 1;
   stage: { x: number; y: number; key?: string } | undefined;
-  private picPose = poseKey(STILL);
-  private picWay = false;
-  private closed = false;
+  private shownAs = { pose: poseKey(STILL), way: false };
   /** Resolves when it is closed, or its worker is beyond answering. */
   private over!: () => void;
   private readonly shut = new Promise<void>((r) => (this.over = r));
@@ -128,11 +124,10 @@ export class ApartRoom implements Living {
   /** The worker has not yet begun on the last view it was asked for; the newest one since waits here, and older ones are forgotten. */
   private asked = false;
   private paced: Pace = 'steady';
-  private begun = false;
   private next: Look | undefined;
   private pointed: Pointed | undefined;
-  private live = false;
-  private reduced = false;
+  /** As it was last told to sound. */
+  private heard = { live: false, reduced: false };
   /** What to do when a moment is over, by its number. */
   private readonly moments = new Map<number, (() => void) | undefined>();
   private floors = new Map<number, () => void>();
@@ -145,12 +140,25 @@ export class ApartRoom implements Living {
     line.onerror = (e) => this.fail(`its worker broke: ${e.message}`, false);
   }
 
+  get ready(): boolean {
+    return this.stands === 'ready' || this.stands === 'warm';
+  }
+  get warm(): boolean {
+    return this.stands === 'warm';
+  }
+  private get closed(): boolean {
+    return this.stands === 'closed';
+  }
+  get lost(): boolean {
+    return this.failed instanceof GraphicsLost;
+  }
+
   async open(size: () => Size): Promise<void> {
     await Promise.race([this.hooks.source.fetch(this.id), this.shut]); // into the browser's cache, and the loading screen hears of it
     if (this.closed) return;
     this.size = size();
     const done = new Promise<void>((ok, no) => (this.opened = { ok, no }));
-    this.begun = true;
+    this.stands = 'building';
     this.say({ do: 'open', id: this.id, day: this.day, framing: this.framing, framed: this.framed, base: document.baseURI, heard: this.hooks.acts !== undefined, staged: this.hooks.stage !== undefined, music: this.hooks.music, size: this.size, pace: this.paced });
     // the shape of the picture may change while it is built
     const watch = setInterval(() => {
@@ -167,8 +175,7 @@ export class ApartRoom implements Living {
   close() {
     if (this.closed) return;
     this.say({ do: 'close' });
-    this.closed = true;
-    this.ready = this.warm = false;
+    this.stands = 'closed';
     this.over();
     for (const go of this.floors.values()) go();
     setTimeout(() => this.line.terminate(), LAST_WORDS_MS);
@@ -180,8 +187,7 @@ export class ApartRoom implements Living {
 
   private fail(why: string, lost: boolean) {
     if (this.closed || this.failed) return;
-    this.lost = lost;
-    this.failed = new Error(why);
+    this.failed = lost ? new GraphicsLost(why) : new Error(why);
     this.opened?.no(this.failed);
     for (const go of this.floors.values()) go();
   }
@@ -197,8 +203,7 @@ export class ApartRoom implements Living {
         const { pic, top, pose, way, gone, hole, seen, spent } = m.shown;
         keep(this.pic, pic);
         this.picTop = top;
-        this.picPose = pose;
-        this.picWay = way;
+        this.shownAs = { pose, way };
         this.hole = hole;
         this.seen = seen;
         if (way) this.gone = gone;
@@ -212,10 +217,10 @@ export class ApartRoom implements Living {
         if (this.next) this.look(this.next);
         return;
       case 'ready':
-        this.ready = true;
+        this.stands = 'ready';
         return;
       case 'warm':
-        this.warm = true;
+        this.stands = 'warm';
         return;
       case 'stage':
         this.stage = m.at;
@@ -259,7 +264,7 @@ export class ApartRoom implements Living {
   pace(p: Pace) {
     if (p === this.paced) return;
     this.paced = p;
-    if (this.begun) this.say({ do: 'pace', pace: p }); // else it opens with it
+    if (this.stands !== 'new') this.say({ do: 'pace', pace: p }); // else it opens with it
   }
 
   private look(look: Look) {
@@ -278,7 +283,7 @@ export class ApartRoom implements Living {
   }
 
   shows(top: number, n: Nudge = STILL): boolean {
-    return !this.picWay && this.picTop === top && this.picPose === poseKey(n);
+    return !this.shownAs.way && this.picTop === top && this.shownAs.pose === poseKey(n);
   }
 
   belowFrom(w: number, h: number): number | undefined {
@@ -304,9 +309,8 @@ export class ApartRoom implements Living {
 
   sounds(live: boolean, reduced: boolean) {
     // while it is stood in the room follows its critters frame by frame; else it only needs to know that this is over
-    if (!this.warm || this.failed || (!live && !this.live && reduced === this.reduced)) return;
-    this.live = live;
-    this.reduced = reduced;
+    if (!this.warm || this.failed || (!live && !this.heard.live && reduced === this.heard.reduced)) return;
+    this.heard = { live, reduced };
     this.say({ do: 'sounds', live, reduced });
   }
 

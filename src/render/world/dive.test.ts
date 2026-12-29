@@ -576,7 +576,7 @@ describe('building beside the game', () => {
   it('waits for no frame while the player waits for a room: a dive that stands still, or the loading screen', async () => {
     let loading = false;
     const d = new Dive({ mode: 'daily', day: 1, goal: () => 0, source: PACKED, quiet: async () => {}, stillOnly: true, loading: () => loading, onGiveUp: () => {} });
-    const inside = d as unknown as { quiet(): Promise<void>; waiting: boolean };
+    const inside = d as unknown as { quiet(): Promise<void>; goes: string };
     let clock = 60_000;
     let frames = 0;
     const now = vi.spyOn(performance, 'now').mockImplementation(() => clock);
@@ -592,9 +592,9 @@ describe('building beside the game', () => {
     };
     try {
       expect(await waited()).toBeGreaterThan(90);
-      inside.waiting = true;
+      inside.goes = 'waiting';
       expect(await waited()).toBe(0);
-      inside.waiting = false;
+      inside.goes = 'still';
       loading = true;
       expect(await waited()).toBe(0);
     } finally {
@@ -606,7 +606,7 @@ describe('building beside the game', () => {
   /** A room with a made-up picture: begun, ready after `later` looks, finished. */
   function room(log: string[], later = 2) {
     const r = new Room('application', 1, 'phone', { source: PACKED, quiet: async () => void log.push('rest') }) as unknown as {
-      win: unknown; ready: boolean; pic: HTMLCanvasElement; picTop: number;
+      win: unknown; stands: string; pic: HTMLCanvasElement; picTop: number;
       posed(h: number, n: unknown, top: number, f: () => unknown): unknown;
       opts(): object;
       unhurried(size: { w: number; h: number }, n: typeof STILL, top: number, way: undefined, into: HTMLCanvasElement): Promise<void>;
@@ -636,7 +636,7 @@ describe('building beside the game', () => {
   it('waits for the picture on the screen, and finishes them in the order they were begun', async () => {
     const log: string[] = [];
     const r = room(log);
-    r.ready = true;
+    r.stands = 'ready';
     r.draw(8, 8, STILL, 0, 0, false, false); // the first at once, the next begun
     r.draw(8, 8, STILL, 0, 5000, false, false);
     await r.unhurried({ w: 8, h: 8 }, STILL, 3, undefined, document.createElement('canvas'));

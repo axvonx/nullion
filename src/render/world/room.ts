@@ -272,20 +272,24 @@ export async function workOff(sums: Iterator<unknown>[], quiet: () => Promise<vo
   }
 }
 
+/**
+ * How far a room has come. `new`: nothing of it is begun. `ready`: drawn at least once. `warm`: nothing it can be asked for takes long any more.
+ * What has gone wrong with it is told by `failed`.
+ */
+export type Stands = 'new' | 'building' | 'ready' | 'warm' | 'closed';
+
+/** The browser took a room's graphics away: it could be built again. */
+export class GraphicsLost extends Error {}
+
 /** One finished layer's room: its page in a hidden frame, asked for a picture at the scene's own pixel size. */
 export class Room {
-  /** Drawn at least once. */
-  ready = false;
-  warm = false;
+  private stands: Stands = 'new';
   failed: Error | undefined;
-  /** It failed because the browser took its graphics away, and could be built again. */
-  lost = false;
   /** The room as last drawn, at the size asked for, and the row of the whole tall room at its top, in its pixels. */
   readonly pic = document.createElement('canvas');
   picTop = 0;
-  private picPose = poseKey(STILL);
-  /** The picture is of a way down into the room, not of the room. */
-  private picWay = false;
+  /** What the picture is of: the camera's pose (`poseKey`), and whether on a way down into the room, not of the room. */
+  shownAs = { pose: poseKey(STILL), way: false };
   /** The floor under the bottom view, drawn once: where a fall leaves the room. */
   below: { pic: HTMLCanvasElement; top: number } | undefined;
   /** The way down being taken into this room, and the share of a picture the room above has risen on it. */
@@ -314,7 +318,6 @@ export class Room {
   private drawnAt = -Infinity;
   /** The picture being made, and where it goes; `ms`: what beginning it took, if it says how fast the machine is. */
   private begun: { job: Begun; top: number; pose: string; way: boolean; ms?: number; w: number; h: number; hole: Room['hole']; into: HTMLCanvasElement; since: number } | undefined;
-  private closed = false;
   /** Resolves when it is closed: its frame is gone then, and whatever is waited for in there never comes. */
   private over!: () => void;
   private readonly shut = new Promise<void>((r) => (this.over = r));
@@ -330,10 +333,22 @@ export class Room {
     el.style.cssText = 'position:fixed;left:0;top:0;width:640px;height:400px;border:0;opacity:0;pointer-events:none;z-index:-1';
   }
 
+  get ready(): boolean {
+    return this.stands === 'ready' || this.stands === 'warm';
+  }
+  get warm(): boolean {
+    return this.stands === 'warm';
+  }
+  private get closed(): boolean {
+    return this.stands === 'closed';
+  }
+  get lost(): boolean {
+    return this.failed instanceof GraphicsLost;
+  }
+
   /** Give its memory back, its graphics at once: a browser keeps only so many (8 on Android), and would take a standing room's for the next. */
   close() {
-    this.closed = true;
-    this.ready = this.warm = false;
+    this.stands = 'closed';
     for (const g of this.graphics.splice(0)) g.getExtension('WEBGL_lose_context')?.loseContext();
     this.el.remove();
     this.over();
@@ -366,6 +381,7 @@ export class Room {
         resting--;
       }
     };
+    this.stands = 'building';
     await source.fetch(this.id);
     await quiet();
     if (this.closed) return;
@@ -437,7 +453,7 @@ export class Room {
     if (this.failed) throw this.failed;
     this.drawnAt = now();
     this.enter();
-    this.ready = true;
+    this.stands = 'ready';
     progress.step(this.id, 'light', 1);
     // its floor, and the one-off into it at several moments (more lamps, so every shader once more)
     const ways = [crossingInto(this.id)].flatMap((c) => (c ? WARM_AT.map((t) => c.pose(t).way) : []));
@@ -459,7 +475,7 @@ export class Room {
       if (this.closed) return;
       if (this.failed) throw this.failed;
     } while (!win.SP_T3.gather(this.hooks.turn?.() ?? GATHER_MS));
-    this.warm = true;
+    this.stands = 'warm';
     if (this.stage) this.hooks.stage?.want(this.stage.key);
     if (this.acts) this.hooks.acts?.want([...win.SP_PLAYER.S.out.map((e) => e.k), ...Object.values(win.SP_PLAYER.S.props)]);
   }
@@ -559,7 +575,7 @@ export class Room {
 
   /** Whether the picture is of the room itself from row `top` and camera pose `n`. */
   shows(top: number, n: Nudge = STILL): boolean {
-    return !this.picWay && this.picTop === top && this.picPose === poseKey(n);
+    return !this.shownAs.way && this.picTop === top && this.shownAs.pose === poseKey(n);
   }
 
   private get kind() {
@@ -572,8 +588,7 @@ export class Room {
     const real = P.getContext as (this: HTMLCanvasElement, ...a: unknown[]) => unknown;
     const lost = () => {
       if (this.closed) return;
-      this.lost = true;
-      this.failed ??= new Error(`world: ${this.id}: the browser took its graphics away`);
+      this.failed ??= new GraphicsLost(`world: ${this.id}: the browser took its graphics away`);
       this.over(); // if it was still being built: what it waits for may never come now
     };
     const { graphics } = this;
@@ -689,7 +704,7 @@ export class Room {
     const same = this.pic.width === w && this.pic.height === h;
     // a held world still gets the picture of where the camera came to rest
     const pose = poseKey(n);
-    const old = this.picTop !== top || this.picPose !== pose || this.picWay !== !!this.way;
+    const old = this.picTop !== top || this.shownAs.pose !== pose || this.shownAs.way !== !!this.way;
     const still = hold && this.through;
     this.standing = still;
     if (same && ((hold && !moving && !old && !still) || now - this.drawnAt < 1000 / this.rate(moving) - 1)) return;
@@ -705,20 +720,14 @@ export class Room {
     if (!same) {
       this.now(w, h, n, top, this.pic);
       this.picTop = top;
-      this.picPose = pose;
-      this.picWay = !!this.way;
+      this.shownAs = { pose, way: !!this.way };
       this.look(w, h, top);
-      this.weigh(clock() - t0, this.picWay);
+      this.weigh(clock() - t0, this.shownAs.way);
       return;
     }
     const way = !!this.way;
     const job = this.posed(h, n, top, () => layer.begin(this.kind, this.stoodAt, w, h, this.opts()));
     this.begun = { job, top, pose, way, ms: clock() - t0, w, h, hole: this.win!.SP_HOLE, into: this.pic, since: clock() };
-  }
-
-  /** What the picture is of: the camera's pose (`poseKey`), and whether on a way down. */
-  get shownAs(): { pose: string; way: boolean } {
-    return { pose: this.picPose, way: this.picWay };
   }
 
   /** Take the picture under way if it is there, without waiting for the next frame to ask; whether one is still to come. */
@@ -786,8 +795,7 @@ export class Room {
     if (b.w === w && b.h === h) {
       this.take(r, w, h, this.pic);
       this.picTop = b.top;
-      this.picPose = b.pose;
-      this.picWay = b.way;
+      this.shownAs = { pose: b.pose, way: b.way };
       this.hole = b.hole;
       if (b.way) this.gone = this.win!.SP_GONE ?? 0;
       this.look(w, h, b.top);

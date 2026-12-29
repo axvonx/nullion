@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { layersFor } from '#src/core/modes';
 import { Dive } from './dive';
 import { PACKED } from './files';
-import { Room } from './room';
+import { Room, type Stands } from './room';
 
 /** What a phone does to a page with many rooms: it takes graphics away. */
 const DAILY = layersFor('daily');
@@ -70,8 +70,8 @@ describe('a room that loses its graphics, or is closed, while it is being built'
       (f as HTMLElement).dispatchEvent(new Event('load'));
     });
     const d = new Dive({ mode: 'daily', day: 1, goal: () => 0, source: { ...PACKED, fetch: async () => {}, build: () => new Promise(() => {}) }, quiet: async () => {}, stillOnly: false, touch: true, onGiveUp: (why) => gaveUp.push(why) });
-    const inside = d as unknown as { framing: string; wide: number; busy: boolean; moving: boolean; movedAt: number; tend(): void; clear(): void; places: Map<string, { live: Room | undefined }> };
-    Object.assign(inside, { framing: 'phone', wide: 195, moving: false, movedAt: -1e6 });
+    const inside = d as unknown as { framing: string; wide: number; busy: boolean; movedAt: number; tend(): void; clear(): void; places: Map<string, { live: Room | undefined }> };
+    Object.assign(inside, { framing: 'phone', wide: 195, goes: 'still', movedAt: -1e6 });
     d.at = 0;
     const settle = () => new Promise((r) => setTimeout(r, 20));
     inside.tend();
@@ -112,13 +112,13 @@ describe("a room's sounds", () => {
     const acts = { want: () => void calls.push('want'), play: () => void calls.push('play'), level: () => void calls.push('level'), hush: () => void calls.push('hush') };
     const room = new Room('kernel', 1, 'phone', { source: PACKED, quiet: async () => {}, acts });
     const ticks: boolean[] = [];
-    const inside = room as unknown as { acts: object; win: object; warm: boolean; ready: boolean; failed: Error | undefined };
+    const inside = room as unknown as { acts: object; win: object; stands: Stands; failed: Error | undefined };
     inside.acts = { tick: (_now: number, live: boolean) => ticks.push(live) };
     inside.win = { performance, SP_PLAYER: { S: { out: [], props: {} }, L: {}, musician: () => null } };
-    inside.ready = true; // its first picture stands, its ways down are still being made
+    inside.stands = 'ready'; // its first picture stands, its ways down are still being made
     room.sounds(true, false);
     expect(ticks).toEqual([]);
-    inside.warm = true;
+    inside.stands = 'warm';
     room.sounds(true, false);
     expect(ticks).toEqual([true]);
     inside.failed = new Error('gone');
@@ -141,11 +141,11 @@ describe("a room whose critter plays the day's tune", () => {
     const few: boolean[] = [];
     const marks: string[] = [];
     let next: { key: string }[] = [];
-    const inside = room as unknown as { acts: object; win: object; warm: boolean; seen: object[]; standing: boolean; song(): number | undefined };
+    const inside = room as unknown as { acts: object; win: object; stands: Stands; seen: object[]; standing: boolean; song(): number | undefined };
     inside.acts = { tick: (_n: number, _l: boolean, of: () => { key: string }[], _p: unknown, f: boolean) => (few.push(f), (next = of())) };
     const S = { out: [{ k: STAR, at: 0 }], props: {} };
     inside.win = { performance: { now: () => now.wall * 1000 }, SP_SKETCH: { [STAR]: { secs: 10 } }, SP_PLAYER: { S, L: {}, musician: () => musician }, P3FX: { sound: (_: string, key: string) => marks.push(key) } };
-    inside.warm = true;
+    inside.stands = 'warm';
     inside.seen = [{ key: STAR, critter: true, x: 0, y: 0, w: 10, h: 10 }];
     return { room, inside, now, few, marks, next: () => next };
   }
