@@ -11,7 +11,7 @@ describe('what critters and props do, as recordings', () => {
     const there = [...HEARD].flatMap((id) => [...rooms[id]!.critters, ...rooms[id]!.props]);
     for (const key of Object.keys(ACT_SOUNDS)) {
       expect(there, key).toContain(key);
-      expect(existsSync(`src/audio/acts/${key}.flac`), key).toBe(true);
+      expect(existsSync(`src/audio/acts/${key}.m4a`), key).toBe(true);
     }
   });
 

@@ -15,7 +15,7 @@ describe('the ways down, as recordings', () => {
     const recorded = CROSSINGS.filter((c) => WAY_SOUNDS[c.id]);
     // A crossing's length changed? Its recording is timed to the picture: make it again (docs/sound.md, "The ways down").
     expect(Object.entries(WAY_SOUNDS).map(([id, w]) => [id, w.seconds, w.to])).toEqual(recorded.map((c) => [c.id, c.seconds, c.into]));
-    for (const id of Object.keys(WAY_SOUNDS)) expect(existsSync(`src/audio/ways/${id}.flac`), id).toBe(true);
+    for (const id of Object.keys(WAY_SOUNDS)) expect(existsSync(`src/audio/ways/${id}.m4a`), id).toBe(true);
   });
 });
 

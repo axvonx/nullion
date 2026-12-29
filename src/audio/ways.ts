@@ -18,12 +18,12 @@ export interface WaySound {
   to: LayerId;
 }
 
-const files = import.meta.glob<string>('./ways/*.flac', { query: '?url&no-inline', import: 'default', eager: true });
+const files = import.meta.glob<string>('./ways/*.m4a', { query: '?url&no-inline', import: 'default', eager: true });
 
 /** By the crossing's id. */
 export const WAY_SOUNDS: Readonly<Record<string, WaySound>> = Object.fromEntries(
   Object.entries(made).map(([id, w]) => {
-    const url = files[`./ways/${id}.flac`];
+    const url = files[`./ways/${id}.m4a`];
     enforce(url, `sound: the way '${id}' is listed without its recording`);
     return [id, { mid: w.mid, seconds: w.seconds, to: w.to as LayerId, url }];
   }),

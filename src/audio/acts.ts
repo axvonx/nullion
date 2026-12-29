@@ -19,12 +19,12 @@ export interface ActSound {
   rounds?: number;
 }
 
-const files = import.meta.glob<string>('./acts/*.flac', { query: '?url&no-inline', import: 'default', eager: true });
+const files = import.meta.glob<string>('./acts/*.m4a', { query: '?url&no-inline', import: 'default', eager: true });
 
 /** By the key of who acts (src/render/world/cast.json). */
 export const ACT_SOUNDS: Readonly<Record<string, ActSound>> = Object.fromEntries(
   Object.entries(made as unknown as Record<string, Omit<ActSound, 'url'>>).map(([key, a]) => {
-    const url = files[`./acts/${key}.flac`];
+    const url = files[`./acts/${key}.m4a`];
     enforce(url, `sound: the act '${key}' is listed without its recording`);
     enforce(a.parts.length > 0 && a.parts.every(([from, to]) => to > from), `sound: the act '${key}' has a stretch without a length`);
     return [key, { ...a, url }];

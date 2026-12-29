@@ -93,8 +93,10 @@ What critters and props do is marked by solid things in the room itself (`docs/r
 ## What critters and props do: finished recordings
 
 In the rooms named in `HEARD` (`src/render/world/acts.ts`; every room but Ring −2, where time has stopped: it stays silent, owner, 2026-12-26) an act has one recording on that act's own clock:
-`src/audio/acts/<key>.flac`, listed in `acts.json`, read by `src/audio/acts.ts`, played by `playAct` in `src/audio/sound.ts`.
+`src/audio/acts/<key>.m4a`, listed in `acts.json`, read by `src/audio/acts.ts`, played by `playAct` in `src/audio/sound.ts`.
 
+- **AAC, 128k** (owner, 2026-12-28; they were FLAC, 37 MB, now 21), as the ways down. The lossless masters are in `.lavish/sound3d/src/masters/`, outside git; `scripts/sound/ship.py`
+  makes the game's files from them. Every browser engine takes off the codec's padding, so the times in `acts.json` and `ways.json` hold.
 - **Who is heard:** `director`: at most `OFTEN.most` at once, each place given away about `gap` seconds after it falls quiet, whoever has waited longest first. An act that
   isn't chosen goes by silently, without a mark: a mark always means it is heard. Only the moment that sounds is taken, not the quiet before it.
 - **Rests** (owner, 2026-12-26, on the only key playing back to back: "give backoff settings so they don't always play"): one that was heard stays
@@ -116,7 +118,7 @@ a glitch (`playDrawerError`). A drawer that will not open is timed to its motion
 ## The ways down: finished recordings
 
 Every way down between rooms, the daily's nine and Endless's 24 (`src/render/world/crossings.ts`), is a finished recording
-(owner, 2026-12-25 and 26; the direction is in `docs/sound-direction.md`, "How loud"). Each is one mix, timed to its pictures and with its room's echo in it: `src/audio/ways/<id>.flac`, listed in `ways.json`, read by
+(owner, 2026-12-25 and 26; the direction is in `docs/sound-direction.md`, "How loud"). Each is one mix, timed to its pictures and with its room's echo in it: `src/audio/ways/<id>.m4a`, listed in `ways.json`, read by
 `src/audio/ways.ts`, played by `playWay` in `src/audio/sound.ts`.
 
 - **Lined up by the middle.** `Dive.plan` says when the way is half over and the recording's own middle (`mid`) is put

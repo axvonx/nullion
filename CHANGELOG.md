@@ -9,6 +9,7 @@ player-facing release notes, when they exist, live in `writing/`.
 ## Unreleased
 
 - Rarities have the Card Catalog's colors everywhere: the words over a find in the world and Settings' "Open catalog for" keys had others (Legendary was orange, now teal). (patch)
+- The sounds of critters, props and the ways down are AAC instead of FLAC: a little over half the download, with the same timing. (patch)
 
 ## 0.51.0-alpha — 2026-12-28
 
