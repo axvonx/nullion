@@ -51,6 +51,11 @@ describe('achievements are computed from records', () => {
     expect(c!.day).toBeUndefined();
   });
 
+  it('hands a definition its own goal, which it states once', () => {
+    const [a] = computeAchievements([def('a', 2, (r, goal) => countOverDays(r, goal, () => 1))], rec({ days }), new Set());
+    expect(a).toMatchObject({ earned: true, day: 11, progress: 2 });
+  });
+
   it('throws on a duplicate id or a bad goal', () => {
     expect(() => computeAchievements([def('a', 1, () => ({ value: 0 })), def('a', 1, () => ({ value: 0 }))], rec({}), new Set())).toThrow(/duplicate/);
     expect(() => computeAchievements([def('a', 0, () => ({ value: 0 }))], rec({}), new Set())).toThrow(/goal/);

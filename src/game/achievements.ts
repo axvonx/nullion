@@ -48,7 +48,8 @@ export interface AchievementDef {
   estimate: boolean;
   hidden?: boolean;
   goal: number;
-  progress(r: AchievementRecords): Progress;
+  /** How far along the records are. It is handed `goal`, so that a definition states it once. */
+  progress(r: AchievementRecords, goal: number): Progress;
 }
 
 export interface AchievementState {
@@ -69,7 +70,7 @@ export function computeAchievements(defs: readonly AchievementDef[], records: Ac
     enforce(!ids.has(def.id), `achievements: duplicate id ${def.id}`);
     ids.add(def.id);
     enforce(Number.isInteger(def.goal) && def.goal > 0, `achievements: ${def.id} has goal ${def.goal}`);
-    const p = def.progress(records);
+    const p = def.progress(records, def.goal);
     enforce(Number.isFinite(p.value) && p.value >= 0, `achievements: ${def.id} progress ${p.value}`);
     const earned = p.value >= def.goal;
     return {
