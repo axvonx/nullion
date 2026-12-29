@@ -3,6 +3,8 @@ import { BANK_LABEL, BANK_URL, VERSION_LABEL } from '../version';
 import { enforce } from '../core/enforce';
 import { prefs, type Prefs } from '../prefs';
 import { normalizeVolume, sound, type VolumeLevel } from '../audio/sound';
+import { MANUAL_RARITY_IDS } from '../data/manual-format';
+import { MANUAL_RARITIES } from '../game/manual';
 import { clearMisses, loadMisses, missesMarkdown } from '../game/misses';
 import { store } from '../storage';
 import { createModal } from './modal';
@@ -273,6 +275,49 @@ function buildSearchRow(): HTMLElement {
   return row;
 }
 
+/** Which rarities open the Card Catalog when found: a key each, any number of them pressed in. */
+function buildCatalogRow(): HTMLElement {
+  const row = document.createElement('div');
+  row.className = 'settings-row settings-catalog';
+  const info = document.createElement('div');
+  info.className = 'settings-info';
+  const title = document.createElement('div');
+  title.className = 'settings-name';
+  title.textContent = text('settings.catalog.title');
+  const desc = document.createElement('p');
+  desc.className = 'settings-desc';
+  info.append(title, desc);
+
+  const set = document.createElement('div');
+  set.className = 'ui-multi';
+  set.dataset.pref = 'catalogOpens';
+  set.setAttribute('role', 'group');
+  set.setAttribute('aria-label', text('settings.catalog.title'));
+  const keys = MANUAL_RARITY_IDS.map((id) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'multi-key';
+    b.dataset.value = id;
+    b.style.setProperty('--tone', MANUAL_RARITIES[id].color);
+    b.textContent = MANUAL_RARITIES[id].label;
+    b.addEventListener('click', () => {
+      const on = prefs.get().catalogOpens;
+      prefs.set({ catalogOpens: MANUAL_RARITY_IDS.filter((r) => on.includes(r) !== (r === id)) });
+    });
+    set.append(b);
+    return b;
+  });
+  const sync = () => {
+    const on = prefs.get().catalogOpens;
+    MANUAL_RARITY_IDS.forEach((id, i) => keys[i]!.setAttribute('aria-pressed', String(on.includes(id))));
+    desc.textContent = on.length ? text('settings.catalog.some') : text('settings.catalog.none');
+  };
+  sync();
+  prefs.subscribe(sync);
+  row.append(info, set);
+  return row;
+}
+
 /** Mount the Settings `⚙` icon key and its unified Windowed Modal; `open` opens it from elsewhere (the menu). */
 export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement): { open(): void } {
   const btn = document.createElement('button');
@@ -306,6 +351,7 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement): { open(): 
     buildVolumeRow(),
     buildSwitchRow(AUTOCORRECT_SWITCH),
     buildSwitchRow(MOTION_SWITCH),
+    buildCatalogRow(),
     buildSearchRow(),
   );
 

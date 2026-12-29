@@ -1,6 +1,6 @@
 # Settings
 
-The Settings menu: each switch's name, stops and hints, the volume, search engine and missed-guesses rows, and
+The Settings menu: each switch's name, stops and hints, the volume, Card Catalog, search engine and missed-guesses rows, and
 the bank version's tooltip. Error messages stay in code.
 
 ## settings.sound.title
@@ -170,6 +170,30 @@ max: 70
 status: draft
 
 Master chiptune & ambience level.
+
+## settings.catalog.title
+where: the name of the row of rarities in Settings
+when: Settings is open
+max: 24
+status: draft
+
+Open catalog for
+
+## settings.catalog.some
+where: under the row of rarities' name
+when: at least one rarity is chosen
+max: 70
+status: draft
+
+Finding one of these opens its page. The rest are just filed.
+
+## settings.catalog.none
+where: under the row of rarities' name
+when: no rarity is chosen
+max: 70
+status: draft
+
+Never opens by itself. Every find is still filed.
 
 ## settings.search.title
 where: the search engine row's name in Settings

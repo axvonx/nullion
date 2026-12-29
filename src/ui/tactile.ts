@@ -18,7 +18,7 @@ export function mountTactileChrome(root: HTMLElement = document.body): () => voi
   const onClick = (ev: MouseEvent) => {
     const target =
       ev.target instanceof Element
-        ? ev.target.closest<HTMLElement>('.ui-key, .ks-stop, .vol-bar, .mn-close, .mn-step')
+        ? ev.target.closest<HTMLElement>('.ui-key, .ks-stop, .vol-bar, .multi-key, .mn-close, .mn-step')
         : null;
     if (!target || target.matches(':disabled, [aria-disabled="true"]')) return;
 
