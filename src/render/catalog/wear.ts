@@ -1,3 +1,4 @@
+import type { Box } from '#src/math/box';
 import { BufferAttribute, BufferGeometry, Color, type MeshStandardMaterial, RepeatWrapping, Texture } from 'three';
 import { attribute, type Dice, type Pen2D, sheet } from './kit';
 import { rng } from '#src/math/hash';
@@ -230,7 +231,7 @@ export function scuff(g: Pen2D, w: number, h: number, seed: number, much = 1): v
 }
 
 /** Print that did not take everywhere: crumbs of bare paper over the letters. */
-export function misprint(g: Pen2D, x: number, y: number, w: number, h: number, px: number, seed: number, base = '#f8f1dd'): void {
+export function misprint(g: Pen2D, { x, y, w, h }: Box, px: number, seed: number, base = '#f8f1dd'): void {
   const roll = rng(seed + 77);
   g.save();
   g.fillStyle = base;

@@ -1,3 +1,4 @@
+import { mixBox, type Box } from '#src/math/box';
 import { unreachable } from '#src/core/enforce';
 import { buildAnswerSet, type AnswerSet, type Question } from '#src/core/answers';
 import { PROMPTS_PER_DAY } from '#src/core/layers';
@@ -62,18 +63,11 @@ const CORNER_FRAME_MS = 45;
 const TYPE_TOTAL_MS = 300;
 const TYPE_TICK_MS = 16;
 
-interface Box {
-  left: number;
-  top: number;
-  width: number;
-  height: number;
-}
-
 /** The world cursor's frame on screen (CSS px): centred, CURSOR_FRAC down; where the spotlight's corners start from. */
 function cursorBox(): Box {
   const w = toCss(window.innerWidth);
   const h = toCss(window.innerHeight);
-  return { left: Math.round(w / 2 - 30), top: Math.round(h * CURSOR_FRAC - 34), width: 60, height: 68 };
+  return { x: Math.round(w / 2 - 30), y: Math.round(h * CURSOR_FRAC - 34), w: 60, h: 68 };
 }
 
 /** Four corner brackets, the cursor's own (`.tut-corners i`), coloured by `--c`. */
@@ -87,19 +81,10 @@ function makeCorners(): HTMLElement {
 }
 
 function placeBox(el: HTMLElement, b: Box) {
-  el.style.left = `${Math.round(b.left)}px`;
-  el.style.top = `${Math.round(b.top)}px`;
-  el.style.width = `${Math.round(b.width)}px`;
-  el.style.height = `${Math.round(b.height)}px`;
-}
-
-function lerpBox(a: Box, b: Box, k: number): Box {
-  return {
-    left: a.left + (b.left - a.left) * k,
-    top: a.top + (b.top - a.top) * k,
-    width: a.width + (b.width - a.width) * k,
-    height: a.height + (b.height - a.height) * k,
-  };
+  el.style.left = `${Math.round(b.x)}px`;
+  el.style.top = `${Math.round(b.y)}px`;
+  el.style.width = `${Math.round(b.w)}px`;
+  el.style.height = `${Math.round(b.h)}px`;
 }
 
 let cachedSetPromise: Promise<AnswerSet> | undefined;
@@ -981,10 +966,10 @@ export class Tutorial {
     if (r.width <= 0 || r.height <= 0) return undefined;
     const pad = 6;
     return {
-      left: toCss(r.left) - pad,
-      top: toCss(r.top) - pad,
-      width: toCss(r.width) + pad * 2,
-      height: toCss(r.height) + pad * 2,
+      x: toCss(r.left) - pad,
+      y: toCss(r.top) - pad,
+      w: toCss(r.width) + pad * 2,
+      h: toCss(r.height) + pad * 2,
     };
   }
 
@@ -1027,7 +1012,7 @@ export class Tutorial {
         land();
         return;
       }
-      to.forEach((b, k) => b && placeBox(this.corners[k]!, lerpBox(from[k]!, b, f / CORNER_FRAMES)));
+      to.forEach((b, k) => b && placeBox(this.corners[k]!, mixBox(from[k]!, b, f / CORNER_FRAMES)));
       this.cornerTimer = window.setTimeout(step, CORNER_FRAME_MS);
     };
     to.forEach((b, k) => b && placeBox(this.corners[k]!, from[k]!));

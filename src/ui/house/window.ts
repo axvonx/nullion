@@ -1,3 +1,4 @@
+import type { Box } from '#src/math/box';
 import { blocks, sheet, type Block, type Pen } from './canvas';
 import type { RoomView } from './little';
 import { hashPair } from '#src/math/hash';
@@ -32,7 +33,7 @@ interface Size {
 }
 
 /** The part of a picture with the shape `a` (width to height), a little above its middle. */
-function cut(g: Pen, im: HTMLCanvasElement, a: number, x: number, y: number, w: number, h: number) {
+function cut(g: Pen, im: HTMLCanvasElement, a: number, { x, y, w, h }: Box) {
   const iw = Math.min(im.width, im.height * a);
   const ih = iw / a;
   g.drawImage(im, (im.width - iw) / 2, (im.height - ih) * 0.32, iw, ih, x, y, w, h);
@@ -80,7 +81,7 @@ function floors(rooms: readonly RoomView[], ground: number) {
     g.fillRect(x * 2 - 1, y * 2 - 1, o.rw * 2 + 2, o.rh * 2 + 2);
     if (picture) {
       g.imageSmoothingEnabled = true;
-      cut(g, picture, o.rw / o.rh, x * 2, y * 2, o.rw * 2, o.rh * 2);
+      cut(g, picture, o.rw / o.rh, { x: x * 2, y: y * 2, w: o.rw * 2, h: o.rh * 2 });
       g.imageSmoothingEnabled = false;
     }
     r(i % 2 ? sx + o.shaft - 1 : sx, y + o.rh - 8, 1, 8, '#ffd98a');
@@ -297,10 +298,10 @@ export class WindowHouse {
       // twice, the second time as light: a lit window from outside
       const a = g.globalAlpha;
       g.imageSmoothingEnabled = true;
-      cut(g, picture, 1.3, (MID - 12) * 2, (y + 1) * 2, 48, 38);
+      cut(g, picture, 1.3, { x: (MID - 12) * 2, y: (y + 1) * 2, w: 48, h: 38 });
       g.globalCompositeOperation = 'lighter';
       g.globalAlpha = a * 0.45;
-      cut(g, picture, 1.3, (MID - 12) * 2, (y + 1) * 2, 48, 38);
+      cut(g, picture, 1.3, { x: (MID - 12) * 2, y: (y + 1) * 2, w: 48, h: 38 });
       g.globalAlpha = a;
       g.globalCompositeOperation = 'source-over';
       g.imageSmoothingEnabled = false;

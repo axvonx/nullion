@@ -374,7 +374,7 @@ export class Panel {
         g.fillText(words, Math.cos(q) * (side ? 262 : 318), side ? 180 : Math.sin(q) * 322);
       });
       g.textBaseline = 'alphabetic';
-      misprint(g, -360, -230, 720, 500, 70, 5, LABEL);
+      misprint(g, { x: -360, y: -230, w: 720, h: 500 }, 70, 5, LABEL);
       g.fillStyle = BLUE;
       write(g, fileBy, 0, 312, 74, { centre: true, seed: 4 });
     }

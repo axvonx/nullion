@@ -1,3 +1,4 @@
+import type { Box } from '#src/math/box';
 import { type ActPlayer, type Actor, Acts, coming, HEARD } from './acts';
 import type { RoomReaction } from '#src/render/reaction-fx';
 import { enforce } from '#src/core/enforce';
@@ -66,7 +67,7 @@ export interface Way { name: string; t: number }
 interface Painted { canvas: HTMLCanvasElement; fx: HTMLCanvasElement | null }
 /** A picture under way. `part` finishes some of it once it is ready, and says whether nothing long is left for `finish`. */
 interface Begun { ready(): boolean; part(): boolean; finish(): Painted }
-interface Out { k: string; px?: { x: number; y: number; w: number; h: number }; spot?: string; asleep?: boolean; ev?: string | null }
+interface Out { k: string; px?: Box; spot?: string; asleep?: boolean; ev?: string | null }
 export interface RoomWindow extends Window {
   SP_READY?: boolean;
   SP_FULL_ON?: boolean;

@@ -1,3 +1,4 @@
+import type { Box } from '#src/math/box';
 import { enforce } from '#src/core/enforce';
 import type { TierId } from '#src/core/tiers';
 import { FONT } from './art-common';
@@ -48,7 +49,7 @@ export class ReactionPaint {
   private leakPending = false;
   private cascadeLeaked = false;
   /** Leaked prop copies, in batches: one per leak, and more, slowly, while a Memory leak is held by the reveal. */
-  private leaks: { start: number; rects: [number, number, number, number][] }[] = [];
+  private leaks: { start: number; rects: readonly Box[] }[] = [];
   private readonly leakShot = document.createElement('canvas');
   private leakShotW = 0;
   private leakShotH = 0;
@@ -108,7 +109,7 @@ export class ReactionPaint {
       const t = jiggleClock(now, f.jiggle);
       const reach = jiggleReach(f.jiggle);
       const rects = props.reactionTargets(Math.floor(f.reactionStart), jiggleProps(f.jiggle), W, H);
-      rects.forEach(([x, y, w, h], i) => {
+      rects.forEach(({ x, y, w, h }, i) => {
         const dx = Math.round(Math.sin(t / (45 * slow) + i * 1.7) * 2.4 * reach);
         const dy = Math.round(Math.cos(t / (53 * slow) + i * 2.3) * 1.6 * reach);
         if (dx || dy) ctx.drawImage(s.scratch, x, y, w, h, x + dx, y + dy, w, h);
@@ -140,7 +141,7 @@ export class ReactionPaint {
       // Held copies stop drifting and stay; released ones drift on and fade.
       const age = holdLeak ? Math.min(0.6, (now - b.start) / LEAK_MS) : (now - b.start) / LEAK_MS;
       ctx.globalAlpha = age < 0.6 ? 0.9 : 0.9 * (1 - (age - 0.6) / 0.4);
-      b.rects.forEach(([x, y, w, h], k) => {
+      b.rects.forEach(({ x, y, w, h }, k) => {
         const drift = (k % 3) * 2 + 5 + (reduced ? 0 : age * 18);
         ctx.drawImage(this.leakShot, x, y, w, h, Math.round(x - drift), Math.round(y + drift * 0.6), w, h);
       });

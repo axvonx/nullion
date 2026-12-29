@@ -3,7 +3,8 @@ import { describe, expect, it } from 'vitest';
 import type { TitleGlitchKind } from '#src/ui/title/title-logo';
 import type { ReactionBoxes } from './reaction-boxes';
 import type { Surface } from './surface';
-import { TitleGlitches, type KeepOut } from './title-glitches';
+import { GHOST, TitleGlitches } from './title-glitches';
+import type { Box } from '#src/math/box';
 
 /** A 2D context that only records where it paints. */
 function recorder() {
@@ -26,8 +27,8 @@ function recorder() {
 
 describe('TitleGlitches', () => {
   it("never paints a ghost, drip or hex tag inside a keep-out area (the cursor's bracket, the start card)", () => {
-    const card: KeepOut = { x: 70, y: 120, w: 180, h: 80 };
-    const mark: KeepOut = { x: 145, y: 85, w: 30, h: 34 };
+    const card: Box = { x: 70, y: 120, w: 180, h: 80 };
+    const mark: Box = { x: 145, y: 85, w: 30, h: 34 };
     const inside = (p: { x: number; y: number }) =>
       [card, mark].some((k) => p.x >= k.x && p.x < k.x + k.w && p.y >= k.y && p.y < k.y + k.h);
     const kinds: TitleGlitchKind[] = ['mini-ghosts', 'stack-echo', 'pixel-rain', 'hex-corrupt'];
@@ -45,4 +46,8 @@ describe('TitleGlitches', () => {
       }
     expect(painted).toBeGreaterThan(0);
   });
+});
+
+it('a ghost comes in over the first 15% of its life and fades over the rest', () => {
+  for (let p = 0; p < 1; p += 0.01) expect(GHOST.at(p).alpha).toBeCloseTo(p < 0.15 ? (p / 0.15) * 0.72 : 0.72 * (1 - (p - 0.15) / 0.85), 12);
 });

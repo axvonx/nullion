@@ -833,7 +833,7 @@ export class Opened {
         this.spare.clearRect(0, 0, STAGE.w, STAGE.h);
         this.spare.drawImage(live.canvas, 0, 0);
         live.clearRect(0, 0, STAGE.w, STAGE.h);
-        torn(live, this.spare.canvas, 0, 0, STAGE.w, STAGE.h, much, n, true);
+        torn(live, this.spare.canvas, { x: 0, y: 0, w: STAGE.w, h: STAGE.h }, { much, seed: n, live: true });
       }
     }
     this.liveOn.needsUpdate = true;

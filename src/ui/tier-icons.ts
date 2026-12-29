@@ -1,3 +1,4 @@
+import type { Box } from '#src/math/box';
 import { enforce } from '#src/core/enforce';
 import { type TierId } from '#src/core/tiers';
 import { BONE, CORAL, GRAY, NIGHT_4, TIER_INK } from '#src/palette';
@@ -156,7 +157,7 @@ function glyph(B: Buf, s: string, x: number, y: number, c: string) {
 
 // --- pieces shared between frames
 
-function sheen(B: Buf, s: number, x0: number, y0: number, w: number, h: number) {
+function sheen(B: Buf, s: number, { x: x0, y: y0, w, h }: Box) {
   for (let y = y0; y < y0 + h; y++)
     for (let x = x0; x < x0 + w; x++) {
       const d = x - x0 + (y - y0) * 0.6 - s;
@@ -298,7 +299,7 @@ const ANIMS: Record<IconId, Anim> = {
       B.px(23, 8, L(ink));
       B.rect(13, 22, 6, 3, DGREY);
       B.rect(9, 25, 14, 2, MGREY);
-      if (f < 12) sheen(B, f * 3 - 6, 4, 5, 24, 16);
+      if (f < 12) sheen(B, f * 3 - 6, { x: 4, y: 5, w: 24, h: 16 });
       if (f >= 12 && f < 15) {
         B.rect(26, 2, 1, 3, L(ink));
         B.rect(25, 3, 3, 1, L(ink));

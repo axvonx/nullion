@@ -1,3 +1,4 @@
+import type { Box } from '#src/math/box';
 import { RARITY_INK, YELLOW } from '#src/palette';
 import type { Rarity } from '#src/game/catalog';
 import { type Dice, type Pen2D, sheet } from './kit';
@@ -157,7 +158,7 @@ function tinted(src: Picture, colour: string): HTMLCanvasElement {
 }
 
 /** Draws a picture torn by `much` (0 whole, 1 in pieces): slices slip, colours part, tiles land in the wrong place. `live`: it changes each time, so its colours are left alone. */
-export function torn(g: Pen2D, src: Picture, x: number, y: number, w: number, h: number, much: number, seed: number, live = false): void {
+export function torn(g: Pen2D, src: Picture, { x, y, w, h }: Box, { much, seed, live = false }: { much: number; seed: number; live?: boolean }): void {
   const roll = rng(seed), { width: W, height: H } = src, k = w / W;
   g.imageSmoothingEnabled = false;
   if (!much) {

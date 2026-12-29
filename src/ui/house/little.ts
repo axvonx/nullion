@@ -1,3 +1,4 @@
+import type { Box } from '#src/math/box';
 import { blocks, sheet } from './canvas';
 import { hashPair } from '#src/math/hash';
 import { AMBER, NIGHT_1 } from '#src/palette';
@@ -14,7 +15,7 @@ export interface LittleHouse {
   readonly cx: number;
   readonly h: number;
   /** What is seen of each room's window, `x` from the middle; no height if it is up in the roof. */
-  readonly windows: readonly { x: number; y: number; w: number; h: number }[];
+  readonly windows: readonly Box[];
 }
 
 const OUTLINE = NIGHT_1;

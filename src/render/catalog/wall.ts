@@ -1,3 +1,4 @@
+import type { Box } from '#src/math/box';
 import {
   type DirectionalLight, FramebufferTexture, Group, Mesh, MeshBasicMaterial, type Object3D, OrthographicCamera, Path, PerspectiveCamera, Raycaster, Scene, ShadowMaterial, Shape, ShapeGeometry, Vector2, Vector3,
   type WebGLRenderer, type WebGLRenderTarget,
@@ -315,7 +316,7 @@ export class Wall {
     return [((q.x + 1) / 2) * this.cssW, ((1 - q.y) / 2) * this.cssH];
   }
   /** Where a control stands. */
-  rect(part: 'line' | 'dial' | 'latch' | 'turn' | 'drum'): { x: number; y: number; w: number; h: number } {
+  rect(part: 'line' | 'dial' | 'latch' | 'turn' | 'drum'): Box {
     const [a, b] = this.panel.corners(part).map((p) => {
       const q = p.project(this.eye);
       return [((q.x + 1) / 2) * this.cssW, ((1 - q.y) / 2) * this.cssH] as const;

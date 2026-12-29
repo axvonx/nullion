@@ -205,14 +205,14 @@ export class Fronts {
         g.drawImage(blank.canvas, 0, 0);
         if (img) {
           const k = Math.min(14, Math.max(3, LEAST / Math.max(img.width, img.height)), 560 / img.width, (H - foot - 24) / img.height), w = img.width * k, h = img.height * k;
-          torn(g, img, W / 2 - w / 2, (H - foot) / 2 - h / 2 + 6, w, h, much, n);
+          torn(g, img, { x: W / 2 - w / 2, y: (H - foot) / 2 - h / 2 + 6, w, h }, { much, seed: n });
         }
         g.textAlign = 'center';
         g.fillStyle = INK;
         g.font = `700 ${px}px ${SERIF}`;
         const wild = much > 0.3;
         lines.forEach((l, i) => g.fillText(wild ? garbled(l, much, roll) : l, W / 2 + (wild && roll() < 0.3 ? (roll() - 0.5) * 26 : 0), H - 24 - (lines.length - 1 - i) * 56));
-        misprint(g, 20, H - foot - 6, 590, foot, px, seed);
+        misprint(g, { x: 20, y: H - foot - 6, w: 590, h: foot }, px, seed);
         material.map!.needsUpdate = true;
       };
       const calm = f.kind === 'thing' && f.rarity === 'error' ? REST : 0;
@@ -242,7 +242,7 @@ export class Fronts {
       g.fillStyle = INK;
       g.font = `700 ${px}px ${SERIF}`;
       lines.forEach((l, i) => g.fillText(l, 344, (two ? 168 : 208) + i * px * 0.98));
-      misprint(g, 24, 70, 640, 220, px, seed, '#f6edd3');
+      misprint(g, { x: 24, y: 70, w: 640, h: 220 }, px, seed, '#f6edd3');
       g.fillStyle = BLUE;
       write(g, f.note, 344, 350, 92, { centre: true, max: 600, seed: seed + 2 });
       return { material: this.s.card(g.canvas), tear: () => undefined };

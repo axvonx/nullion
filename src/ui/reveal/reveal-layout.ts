@@ -10,7 +10,8 @@ import { clamp } from '#src/math/scalar';
  * Text that wouldn't fit between its neighbours steps its font size down rather than overlap.
  */
 
-export interface Box {
+/** From one height to another, down the screen. */
+export interface Span {
   top: number;
   bottom: number;
 }
@@ -73,10 +74,10 @@ export interface RevealText {
 }
 
 export interface RevealLayout {
-  name: Box;
-  mark: Box;
-  body: Box;
-  console: Box;
+  name: Span;
+  mark: Span;
+  body: Span;
+  console: Span;
   namePx: number;
   answerPx: number;
   linePx: number;
@@ -90,7 +91,7 @@ export function columnWidth(vw: number): number {
  * The reveal around a cursor mark (from cursor-geom, in CSS px). The name stays below the header chips (layer names
  * live in the world); the details stay above the console card.
  */
-export function revealLayout(vw: number, vh: number, mark: Box, t: RevealText): RevealLayout {
+export function revealLayout(vw: number, vh: number, mark: Span, t: RevealText): RevealLayout {
   const w = columnWidth(vw);
   const consoleBox = { top: vh - 16 - consoleBetweenHeight(vw), bottom: vh - 16 };
 
@@ -142,7 +143,7 @@ export interface LineRow {
 
 export interface LineLayout {
   /** The rope, from the round scores to its loose end above the tier's name. Undefined: no room for one. */
-  rope: Box | undefined;
+  rope: Span | undefined;
   /** From here down the rope is loose: nothing is tied to it. */
   looseFrom: number;
   /** The rarities the answer beat, commonest first, each a bead on the rope. */
@@ -178,4 +179,4 @@ export function lineLayout(tier: TierId, top: number, nameTop: number, rowsTop =
   return { rope, looseFrom: beaten.at(-1)!.y, beaten, named: gap >= LINE_GAP_MIN };
 }
 
-export const overlaps = (a: Box, b: Box) => a.top < b.bottom && b.top < a.bottom;
+export const overlaps = (a: Span, b: Span) => a.top < b.bottom && b.top < a.bottom;

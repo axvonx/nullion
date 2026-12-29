@@ -1,3 +1,4 @@
+import type { Box } from '#src/math/box';
 import { enforce } from '#src/core/enforce';
 import type { CursorForm } from '#src/render/cursor-geom';
 import { FORM_STYLE } from '#src/render/scene';
@@ -43,21 +44,14 @@ export interface IconState {
   morph: number | undefined;
 }
 
-export interface Rect {
-  x: number;
-  y: number;
-  w: number;
-  h: number;
-}
-
 export interface IconLayout {
   sprite: Sprite;
   sx: number;
   sy: number;
   /** Bracket arms in accent colour, and the black edge drawn under them. */
-  arms: Rect[];
-  edges: Rect[];
-  backing: Rect;
+  arms: Box[];
+  edges: Box[];
+  backing: Box;
   sparkles: { x: number; y: number }[];
   hat?: { rows: readonly string[]; x: number; y: number };
 }
@@ -79,8 +73,8 @@ export function iconLayout(s: IconState): IconLayout {
   // A short glyph (the underscore) sits at the bottom of the box, as in a text cell and in the scene.
   const sy = s.form === 'underscore' ? cy + RY - sprite.h - 1 : cy - Math.floor(sprite.h / 2);
 
-  const arms: Rect[] = [];
-  const edges: Rect[] = [];
+  const arms: Box[] = [];
+  const edges: Box[] = [];
   for (const [dx, dy] of [[-1, -1], [1, -1], [-1, 1], [1, 1]] as const) {
     // Corner pixel of the bracket; arms run inward from it.
     const px = dx < 0 ? cx - rx : cx + rx - 1;

@@ -1,3 +1,5 @@
+import { overlap, type Box } from '#src/math/box';
+import { timeline } from '#src/math/timeline';
 import { unreachable } from '#src/core/enforce';
 import { reducedMotion } from '#src/looks';
 import { drawMiniNullion, type TitleGlitchEvent } from '#src/ui/title/title-logo';
@@ -8,18 +10,11 @@ import type { Surface } from './surface';
 import { hashInt } from '#src/math/hash';
 import { AMBER, BLUE, CREAM, CYAN, MAGENTA, MINT, NIGHT_2, VIOLET, YELLOW } from '#src/palette';
 
-/** A screen area in scene px. */
-export interface KeepOut {
-  x: number;
-  y: number;
-  w: number;
-  h: number;
-}
-
-const hits = (a: KeepOut, b: KeepOut) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
 /** Mini "nullion" ghost boxes (27×5 at 1×, 54×10 at 2×, plus the outline) and hex tags (FONT, about 5×7 a glyph). */
-const ghostBox = (x: number, y: number, px: 1 | 2): KeepOut => ({ x, y, w: 28 * px + 1, h: 5 * px + 1 });
-const hexBox = (x: number, y: number, text: string): KeepOut => ({ x, y: y - 7, w: text.length * 5 + 1, h: 9 });
+const ghostBox = (x: number, y: number, px: 1 | 2): Box => ({ x, y, w: 28 * px + 1, h: 5 * px + 1 });
+const hexBox = (x: number, y: number, text: string): Box => ({ x, y: y - 7, w: text.length * 5 + 1, h: 9 });
+/** A ghost over its life, 0 to 1: it comes quickly and goes slowly. */
+export const GHOST = timeline({ alpha: 0 }).move({ alpha: 0.72 }, 0.15).move({ alpha: 0 }, 0.85);
 /** Tries at a free spot before an artifact is dropped. */
 const SPAWN_TRIES = 8;
 
@@ -48,15 +43,16 @@ export class TitleGlitches {
   }[] = [];
   private drips: { x: number; y: number; vy: number; color: string; start: number; dur: number }[] = [];
   private hex: { x: number; y: number; text: string; start: number; dur: number }[] = [];
-  private keepOut: KeepOut[] = [];
-  private isFree = (b: KeepOut) => !this.keepOut.some((k) => hits(b, k));
+  /** Areas in scene px that the things in the sky stay out of. */
+  private keepOut: Box[] = [];
+  private isFree = (b: Box) => !this.keepOut.some((k) => overlap(b, k));
 
   /**
    * Reflect a title-screen wordmark glitch into the live background sky: mini "nullion" ghosts,
    * drifting pixels, hex tags, localized palette drops, tears, voids, and prop shudders.
    * Returns true when the cursor should sway too (a stack echo).
    */
-  trigger(ev: TitleGlitchEvent, W: number, H: number, cursorY: number, keepOut: KeepOut[]): boolean {
+  trigger(ev: TitleGlitchEvent, W: number, H: number, cursorY: number, keepOut: Box[]): boolean {
     if (reducedMotion() || W === 0) return false;
     this.keepOut = keepOut;
     const now = performance.now();
@@ -194,7 +190,7 @@ export class TitleGlitches {
           // Jiggle a handful of background props in sympathy with the title.
           s.scratchCtx.drawImage(s.canvas, 0, 0);
           const rects = props.reactionTargets(tb.seed, 14, W, H);
-          rects.forEach(([x, y, w, h], i) => {
+          rects.forEach(({ x, y, w, h }, i) => {
             const dx = Math.round(Math.sin(now / 38 + i * 1.9) * 2.2);
             const dy = Math.round(Math.cos(now / 44 + i * 2.3) * 1.4);
             if (dx || dy) ctx.drawImage(s.scratch, x, y, w, h, x + dx, y + dy, w, h);
@@ -279,9 +275,8 @@ export class TitleGlitches {
       g.x += g.vx * dt;
       g.y += g.vy * dt;
       const p = (now - g.start) / g.dur;
-      const a = p < 0.15 ? (p / 0.15) * 0.72 : 0.72 * (1 - (p - 0.15) / 0.85);
       if (!this.isFree(ghostBox(g.x, g.y, g.pxSize))) continue;
-      drawMiniNullion(ctx, g.x, g.y, g.fill, g.outline, Math.max(0, a), g.pxSize, g.flipped);
+      drawMiniNullion(ctx, g.x, g.y, g.fill, g.outline, GHOST.at(p).alpha, g.pxSize, g.flipped);
     }
 
     // 3. Detached falling pixels (pixel-rain)

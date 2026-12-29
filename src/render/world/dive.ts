@@ -2,7 +2,7 @@ import { enforce } from '#src/core/enforce';
 import type { LayerId } from '#src/core/layers';
 import { layerIndexAt, layersFor, rulesFor } from '#src/core/modes';
 import type { Layer, StackMode } from '#src/core/layers';
-import type { Box } from '#src/render/reaction-boxes';
+import type { Box } from '#src/math/box';
 import type { Rarity } from '#src/game/catalog';
 import type { HoleSpot, HoleWake } from '#src/render/black-hole';
 import type { RoomReaction } from '#src/render/reaction-fx';
