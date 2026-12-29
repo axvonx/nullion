@@ -87,6 +87,7 @@ One delegated listener (`mountTactileChrome`) gives every press two behaviours:
 | **Volume** | 4-bar stepped hardware meter | `25%` · `50%` · `75%` · `100%` | Lit amber stair-steps (dims to `0.4` opacity when Sound = `MUTE`) | `prefs.volume`, `1..4` |
 | **Typo Correction** | 2-state popped-frame switch | `ASK` · `AUTO` | `sys` · `amber` | `prefs.autocorrect: 'confirm' \| 'auto'` |
 | **Motion** | 3-state popped-frame switch | `CALM` · `SYS` · `FULL` | `dim` · `sys` · `amber` | `prefs.motion: 'reduced' \| 'system' \| 'full'` |
+| **Open catalog for** | Seven toggle keys (`.ui-multi`, `.multi-key`), any number pressed | Common … Error (default: Legendary, Mythic, Error) | the rarity's colour | `prefs.catalogOpens` (rarity ids) |
 | **Search engine** | Native select | Google (default) · DuckDuckGo · Bing · Kagi | – | `prefs.searchEngine` (`src/search.ts`) |
 | **Missed Guesses** | Utility footer row | Count + `COPY` (`.ui-key--secondary`) + `CLEAR` (`.ui-key--quiet`) | Standard keys | `src/game/misses.ts` |
 | **Footer Strip** | Reserved slot + Build tag | `Data Export / Sync` (future) + `NULLION vX.Y.Z` | Quiet Silkscreen `9px` | `src/version.ts` |
@@ -146,7 +147,8 @@ Distinct from square `.ui-key--icon` buttons: a drawer of the catalog from the f
 A first sighting's photo flies to the live centre of the book: `Hud` gives the scene `scene.snapTarget` (the book's
 rect in scene coordinates) and handles `scene.onSnapLanded` (`Hud.onPropSnapLanded`). The book bounces on every catch.
 **Never interrupt a running watchdog:** while a prompt is being read or answered it only bounces; when idle (stowed
-reveal, end card, title, scroll) the Field Manual opens at the new entry.
+reveal, end card, title, scroll) the Field Manual opens at the new entry, if its rarity is one chosen in Settings
+(`prefs.catalogOpens`; owner, 2026-12-28: legendary and higher by default, so common finds don't flood the screen).
 
 ---
 

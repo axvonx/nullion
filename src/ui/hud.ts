@@ -29,13 +29,14 @@ import { LayerStack } from './layer-stack';
 import { manualIconSvg } from './manual-icon';
 import { Finder, isFinderKey } from './manual/finder';
 import { FieldManual } from './manual/manual';
-import { manualStore } from '../game/manual';
+import { manualEntryById, manualStore } from '../game/manual';
 import { sound } from '../audio/sound';
 import { bankChipsFor, bankHintFor, bankSourcesFor, bankSubtitleFor } from '../data/bank';
 import { PromptInfo, pixelIcon } from './prompt-info';
 import { missedAnswerUrl } from './issues';
 import { mountVisualViewport } from './viewport';
 import { enforce } from '../core/enforce';
+import { prefs } from '../prefs';
 import { wordmarkCanvas } from './wordmark';
 import { mountUiScale, toCss } from './ui-scale';
 import { recordMiss } from '../game/misses';
@@ -685,9 +686,12 @@ ${REVEAL_HTML}`;
    * - Always bounce the book icon (except under reduced motion).
    * - Never interrupt an active prompt clock (`reading` / `answering`).
    * - Never replace something that is open: the finder with what is typed in it, a page being read, a dialog.
+   * - Only for the rarities chosen in Settings (`prefs.catalogOpens`): common finds would open it again and again.
    * - When idle/exploring (stowed Reveal, End Card, Title, Scroll mode), open the Field Manual at the new entry.
    */
   private onPropSnapLanded(entryId: string) {
+    const entry = manualEntryById(entryId);
+    enforce(entry, `hud: a photo landed of ${entryId}, which has no page`);
     this.onPropCollect?.();
     const book = this.els.hudBook;
     if (book && !reducedMotion()) {
@@ -697,7 +701,7 @@ ${REVEAL_HTML}`;
     }
     const phase = this.game?.phase.kind;
     const timerActive = phase === 'reading' || phase === 'answering';
-    if (!timerActive && !this.hasOpenOverlay()) {
+    if (!timerActive && !this.hasOpenOverlay() && prefs.get().catalogOpens.includes(entry.rarity)) {
       this.openManual(entryId);
     }
   }

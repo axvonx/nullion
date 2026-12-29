@@ -328,9 +328,12 @@ describe('EndCard', () => {
     t.card.updateNextDay(T0);
     expect(t.q('[data-el="nextDay"]').textContent).toBe('Unwind the next stack at midnight.');
     const endless = new Game(SET, 1, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless' });
+    expect(t.q('[data-el="nextDay"]').hidden).toBe(false);
     t.card.reset(endless, undefined);
     t.card.updateNextDay(T0);
-    expect(t.q('[data-el="nextDay"]').textContent).toBe('Unwind the next stack at midnight.');
+    expect(t.q('[data-el="nextDay"]').hidden, 'Endless does not wait for midnight').toBe(true);
+    t.card.reset(game, undefined);
+    expect(t.q('[data-el="nextDay"]').hidden, 'back to the day').toBe(false);
   });
 });
 

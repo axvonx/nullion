@@ -10,13 +10,13 @@ import { Game, READ_MS } from '../game/game';
 import { mountDynamicQuips } from './dynamic-quips';
 import { storageKey } from '../keys';
 import { looks } from '../looks';
-import { prefs } from '../prefs';
+import { DEFAULT_PREFS, prefs } from '../prefs';
 import { registerSearchQueries } from '../data/bank';
 import type { HoleWake } from '../render/black-hole';
 import type { Scene } from '../render/scene';
 import { Hud } from './hud';
 import { sound } from '../audio/sound';
-import { manualStore } from '../game/manual';
+import { MANUAL_ENTRIES, manualStore, type ManualRarity } from '../game/manual';
 import { FieldManual } from './manual/manual';
 
 // The big house takes a quarter of a second to paint (src/ui/house/layout.test.ts paints it); here only that it is there counts.
@@ -167,9 +167,12 @@ function setup(opts: Partial<{ unlimited: boolean; autocorrect: 'confirm' | 'aut
   return { hud, scene, game, mount, $, step, toAnswering, submit, answerFor, revealUp, unwind, round, timeOut: () => step(ANSWER_MS + 10) };
 }
 
+/** A page of this rarity. */
+const ofRarity = (rarity: ManualRarity) => MANUAL_ENTRIES.find((e) => e.rarity === rarity)!.id;
+
 beforeEach(() => {
   looks.set({ motion: 'full' });
-  prefs.set({ autocorrect: 'confirm', sound: 'full', volume: 3, motion: 'system', searchEngine: 'google' });
+  prefs.set({ autocorrect: 'confirm', sound: 'full', volume: 3, motion: 'system', searchEngine: 'google', catalogOpens: DEFAULT_PREFS.catalogOpens });
 });
 
 describe('the menu', () => {
@@ -676,6 +679,18 @@ describe('typo correction', () => {
     expect(prefs.get().searchEngine).toBe('kagi');
     prefs.set({ searchEngine: 'google' });
 
+    // The rarities that open the Card Catalog: any number of them, none too
+    const pressed = () => [...h.mount.querySelectorAll<HTMLElement>('.multi-key[aria-pressed="true"]')].map((b) => b.dataset.value);
+    const rarity = (id: string) => h.$<HTMLButtonElement>(`.multi-key[data-value="${id}"]`);
+    expect(pressed()).toEqual(['legendary', 'mythic', 'error']);
+    const some = h.$('.settings-catalog .settings-desc').textContent;
+    rarity('rare').click();
+    rarity('mythic').click();
+    expect([pressed(), prefs.get().catalogOpens]).toEqual([['rare', 'legendary', 'error'], ['rare', 'legendary', 'error']]);
+    for (const id of ['rare', 'legendary', 'error']) rarity(id).click();
+    expect([pressed(), prefs.get().catalogOpens]).toEqual([[], []]);
+    expect(h.$('.settings-catalog .settings-desc').textContent).not.toBe(some);
+
     // 4-bar stepped hardware volume meter
     h.$<HTMLButtonElement>('.ui-vol-meter .vol-bar[data-lvl="4"]').click();
     expect(prefs.get().volume).toBe(4);
@@ -690,6 +705,24 @@ describe('typo correction', () => {
     expect(modal.hidden).toBe(false);
     modal.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true }));
     expect(modal.hidden).toBe(true);
+  });
+
+  it('opens the Card Catalog only at finds of the rarities chosen in Settings; the button bounces for all', () => {
+    const h = setup(), open = vi.spyOn(h.hud, 'openManual').mockImplementation(() => {});
+    h.toAnswering();
+    h.submit(h.answerFor());
+    const opened = () => (['common', 'uncommon', 'rare', 'epic', 'legendary', 'mythic', 'error'] as const).filter((r) => {
+      open.mockClear();
+      h.$('[data-el="hudBook"]').classList.remove('is-catching');
+      h.scene.onSnapLanded?.(ofRarity(r));
+      expect(h.$('[data-el="hudBook"]').classList.contains('is-catching')).toBe(true);
+      return open.mock.calls.length > 0;
+    });
+    expect(opened()).toEqual(['legendary', 'mythic', 'error']);
+    prefs.set({ catalogOpens: ['common', 'epic'] });
+    expect(opened()).toEqual(['common', 'epic']);
+    prefs.set({ catalogOpens: [] });
+    expect(opened()).toEqual([]);
   });
 
   it('decouples End Card from console data-form and wires top-left Book + Smart-Context prop snap + header ? Help key', () => {
@@ -709,15 +742,15 @@ describe('typo correction', () => {
     // Smart-Context prop snap: during active answering timer, catches quietly (never opens the Field Manual)
     h.toAnswering();
     const openSpy = vi.spyOn(h.hud, 'openManual').mockImplementation(() => {});
-    h.scene.onSnapLanded?.('test-entry');
+    h.scene.onSnapLanded?.(ofRarity('legendary'));
     expect(book.classList.contains('is-catching')).toBe(true);
     expect(openSpy).not.toHaveBeenCalled();
 
     // When idle/between rounds (stowed Reveal / End Card), landing opens the Field Manual straight at that entry
     h.submit(h.answerFor());
     expect(h.game.phase.kind).toBe('between');
-    h.scene.onSnapLanded?.('test-entry');
-    expect(openSpy).toHaveBeenCalledWith('test-entry');
+    h.scene.onSnapLanded?.(ofRarity('legendary'));
+    expect(openSpy).toHaveBeenCalledWith(ofRarity('legendary'));
     openSpy.mockRestore();
 
     // End Card marks `.console.has-result` regardless of landing layer form (gui / bios / raw)
@@ -1548,12 +1581,12 @@ describe('the finder over the game', () => {
     h.submit(h.answerFor());
     press('/', document.body);
     line().value = 'gol';
-    h.scene.onSnapLanded?.('crit-sentinel');
+    h.scene.onSnapLanded?.(ofRarity('legendary'));
     expect([isUp(), line().value]).toEqual([true, 'gol']);
     expect(open).not.toHaveBeenCalled();
     press('Escape');
-    h.scene.onSnapLanded?.('crit-sentinel');
-    expect(open).toHaveBeenCalledWith('crit-sentinel');
+    h.scene.onSnapLanded?.(ofRarity('legendary'));
+    expect(open).toHaveBeenCalledWith(ofRarity('legendary'));
   });
 
   // Bug (final review, 2026-12-26): the repeats of the Escape that closed it opened the game's menu, and those of an Enter sent the answer.

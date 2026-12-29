@@ -17,6 +17,14 @@ describe('saved prefs', () => {
     expect(problems).toEqual([]);
   });
 
+  it('keeps the rarities that open the catalog in their own order, none included, and refuses one there is not', () => {
+    expect(load({ catalogOpens: ['error', 'rare', 'error'] }).value.catalogOpens).toEqual(['rare', 'error']);
+    expect(load({ catalogOpens: [] }).value.catalogOpens).toEqual([]);
+    expect(load({ motion: 'full' }).value.catalogOpens).toEqual(['legendary', 'mythic', 'error']);
+    expect(load({ catalogOpens: ['shiny'] }).problems).toHaveLength(1);
+    expect(load({ catalogOpens: 'rare' }).problems).toHaveLength(1);
+  });
+
   it('garbage is reported and reset, never silently kept or overwritten (store.ts swallowed it)', () => {
     const { value, problems } = load({ ...DEFAULT_PREFS, motion: 'sideways' });
     expect(value).toEqual(DEFAULT_PREFS);
