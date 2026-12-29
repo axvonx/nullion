@@ -1,6 +1,7 @@
+import { unreachable } from '#src/core/enforce';
 import type { LayerId } from '#src/core/layers';
 import type { Rarity } from '#src/game/catalog';
-import type { Step } from '#src/loading/progress';
+import type { RoomStep } from '#src/loading/progress';
 import { progress } from '#src/loading/progress';
 import type { HoleWake } from '#src/render/black-hole';
 import type { Cheer } from '#src/render/scene';
@@ -64,7 +65,7 @@ export type Tell =
   | { is: 'cheered'; n: number }
   | { is: 'opened' }
   | { is: 'failed'; why: string; lost: boolean }
-  | { is: 'step'; step: Step; share: 0 | 1 }
+  | { is: 'step'; step: RoomStep; share: 0 | 1 }
   | { is: 'acts'; what: 'want'; keys: readonly string[] }
   | { is: 'acts'; what: 'play'; key: string; at: { wait: number; from: number; len: number; pan: number } }
   | { is: 'acts'; what: 'level'; gain: number }
@@ -241,7 +242,7 @@ export class ApartRoom implements Living {
       case 'failed':
         return this.fail(m.why, m.lost);
       case 'step':
-        return progress.step(this.id, m.step as 'build' | 'light', m.share);
+        return progress.step(this.id, m.step, m.share);
       case 'stage-wanted':
         return stage?.want(m.key);
       case 'acts':
@@ -249,6 +250,9 @@ export class ApartRoom implements Living {
         else if (m.what === 'play') acts?.play(m.key, m.at);
         else if (m.what === 'level') acts?.level(m.gain);
         else acts?.hush();
+        return;
+      default:
+        return unreachable(m, 'world: what a room tells');
     }
   }
 

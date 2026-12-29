@@ -1,4 +1,4 @@
-import { enforce } from '#src/core/enforce';
+import { enforce, unreachable } from '#src/core/enforce';
 import { MAX_DEPTH } from '#src/core/layers';
 import { layerAt, layersFor } from '#src/core/modes';
 import { TIERS, TIER_IDS, type TierId } from '#src/core/tiers';
@@ -266,6 +266,8 @@ export class PlayerMenu {
         return this.renderConsumables();
       case 'tapes':
         return this.renderTapes();
+      default:
+        return unreachable(tab, 'player menu: a tab');
     }
   }
 

@@ -1,3 +1,4 @@
+import { unreachable } from '#src/core/enforce';
 import type { StageAt } from '#src/audio/stage-music';
 import type { Ask, Tell } from './apart';
 import type { Pace, Room, RoomHooks } from './room';
@@ -180,6 +181,8 @@ export function host(o: {
         };
         return more();
       }
+      default:
+        return unreachable(ask, 'world: what a room is asked');
     }
   };
 }

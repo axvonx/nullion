@@ -1,3 +1,4 @@
+import { unreachable } from '#src/core/enforce';
 import { reducedMotion } from '#src/looks';
 import { CELL_H, CELL_W, GLYPHS, drawGlyph } from '#src/ui/wordmark';
 import { hashSin } from '#src/math/hash';
@@ -412,8 +413,18 @@ export class TitleLogo {
             ctx.restore();
             break;
           }
-          default:
+          // Drawn before or after the letters, or only in the sky.
+          case 'mirror-flip':
+          case 'mini-ghosts':
+          case 'npe':
+          case 'palette-drop':
+          case 'stack-echo':
+          case 'pixel-rain':
+          case 'null-zero':
+          case 'scan-dropout':
             break;
+          default:
+            unreachable(b.kind, 'title logo: a glitch');
         }
       }
 

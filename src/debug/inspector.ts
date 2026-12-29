@@ -1,4 +1,4 @@
-import { enforce } from '#src/core/enforce';
+import { enforce, unreachable } from '#src/core/enforce';
 import { sameShape, store } from '#src/storage';
 import {
   GROUPS,
@@ -192,6 +192,8 @@ export function mountInspector(reg: Registry, opts: InspectorOpts) {
       }
       case 'panel':
         break;
+      default:
+        unreachable(e, 'debug: an entry');
     }
     return box;
   }

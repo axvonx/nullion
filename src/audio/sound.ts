@@ -1,3 +1,4 @@
+import { unreachable } from '#src/core/enforce';
 import { makeBus, playSingularityBloom, playSingularityScore, renderScoreBed, type ScoreBed, type ScoreCues } from './singularity-score';
 import { StageMusic, type StageAt } from './stage-music';
 import type { Track } from './tracks';
@@ -865,9 +866,13 @@ export class SoundEngine {
       case 'underline-link':
         this.voice(ctx, { freq: N(4), toFreq: N(5), at: t, dur: 0.025, wave: 'triangle', gain: 0.06, pan });
         break;
-      default:
+      case 'race':
+      case 'pixel-rain':
+      case 'scan-dropout':
         this.noiseBurst(ctx, { at: t, dur: 0.02, type: 'highpass', filterHz: 3200, gain: 0.06, pan });
         break;
+      default:
+        unreachable(kind, 'sound: a title glitch');
     }
   }
 
@@ -1066,6 +1071,8 @@ export class SoundEngine {
         this.voice(ctx, { freq: N(11), at: t, dur: 0.22, wave: 'square', filterHz: 5000, gain: 0.06, crush: true, track: true });
         for (let i = 0; i < 10; i++) blip(N(i % 2 ? 14 : 7), t + 0.02 + i * 0.045, 0.035, 0.035, Math.cos((i / 10) * Math.PI * 2) * 0.7);
         break;
+      default:
+        unreachable(b.beat, 'sound: a beat of a tier name');
     }
   }
 
@@ -1284,6 +1291,8 @@ export class SoundEngine {
         this.voice(ctx, { freq: N4(2), at: hgAt + 0.06, dur: 0.05, wave: 'square', filterHz: 1000, gain: 0.18, reverb: 0, track: true });
         break;
       }
+      default:
+        unreachable(tier, 'sound: a tier');
     }
   }
 

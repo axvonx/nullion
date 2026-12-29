@@ -3,7 +3,7 @@ import { ENDLESS_LAYERS, type Layer, type LayerId, type StackMode } from '#src/c
 import { MODE_RULES, layerAt, layersFor, layerIndexAt, rulesFor } from '#src/core/modes';
 import { type TierId } from '#src/core/tiers';
 import { look, reducedMotion } from '#src/looks';
-import { enforce } from '#src/core/enforce';
+import { enforce, unreachable } from '#src/core/enforce';
 import { FONT } from './art-common';
 import { type Box, ReactionBoxes } from './reaction-boxes';
 import { entryForCast, catalogEntryById, catalogStore, type Rarity } from '#src/game/catalog';
@@ -1731,6 +1731,8 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
         break;
       case undefined:
         break;
+      default:
+        unreachable(active, 'scene: a reaction');
     }
 
     if (marked) this.drawMark(now, spr, x, y, layerId, reduced);

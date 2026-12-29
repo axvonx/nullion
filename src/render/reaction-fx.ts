@@ -1,3 +1,4 @@
+import { unreachable } from '#src/core/enforce';
 import type { TierId } from '#src/core/tiers';
 import { clamp01 } from '#src/math/scalar';
 
@@ -252,6 +253,8 @@ export function reactionFrame(tier: TierId, rel: number, sustained: boolean, red
     case 'off-by-one':
     case 'leak':
       break;
+    default:
+      unreachable(tier, 'reaction: a tier');
   }
   if (reduced) f.jiggle = 0;
   return f;

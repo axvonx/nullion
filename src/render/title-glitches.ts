@@ -1,3 +1,4 @@
+import { unreachable } from '#src/core/enforce';
 import { reducedMotion } from '#src/looks';
 import { drawMiniNullion, type TitleGlitchEvent } from '#src/ui/title/title-logo';
 import { FONT } from './art-common';
@@ -255,8 +256,20 @@ export class TitleGlitches {
           }
           break;
         }
-        default:
+        // Things in the sky (below), or only on the wordmark.
+        case 'mini-ghosts':
+        case 'hex-corrupt':
+        case 'stack-echo':
+        case 'pixel-rain':
+        case 'cursor-blink':
+        case 'null-zero':
+        case 'bit-shift':
+        case 'scan-dropout':
+        case 'binary-flash':
+        case 'underline-link':
           break;
+        default:
+          unreachable(tb.kind, 'title glitches: a glitch');
       }
     }
 

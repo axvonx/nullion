@@ -3,7 +3,9 @@
  * both so far, how long is left. No DOM. The game reports to `progress`; with no loading screen up nobody asks it.
  */
 import { clamp } from '#src/math/scalar';
-export type Step = 'game' | 'words' | 'files' | 'build' | 'light';
+/** What a room does once its files are here. */
+export type RoomStep = 'build' | 'light';
+export type Step = 'game' | 'words' | 'files' | RoomStep;
 
 /** Packed size (as sent) and unpacked size of every file under public/world, from the build (vite.config.ts). */
 declare const __WORLD_SIZES__: Record<string, [sent: number, whole: number]>;
@@ -62,7 +64,7 @@ export class Progress {
     this.pace = clamp(ms / USUAL.run, 0.7, 12);
   }
 
-  step(room: string, step: 'build' | 'light', share: 0 | 1) {
+  step(room: string, step: RoomStep, share: 0 | 1) {
     if (room !== this.room) return;
     if (share === 0) this.at[step] = this.clock();
     else {

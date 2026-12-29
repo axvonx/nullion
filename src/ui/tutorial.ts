@@ -1,3 +1,4 @@
+import { unreachable } from '#src/core/enforce';
 import { buildAnswerSet, type AnswerSet, type Question } from '#src/core/answers';
 import { PROMPTS_PER_DAY } from '#src/core/layers';
 import { isNonCanonical, type CategoryEntry } from '#src/core/match';
@@ -512,8 +513,16 @@ export class Tutorial {
       case 'ready':
         this.exit(this.launchedFromTitle && this.host.isTitleReady());
         break;
-      default:
+      // No button to press in these.
+      case 'idle':
+      case 'loading':
+      case 'intro':
+      case 'question':
+      case 'diving':
+      case 'reveal':
         break;
+      default:
+        unreachable(this.step, 'tutorial: a step');
     }
   }
 

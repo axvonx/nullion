@@ -70,15 +70,29 @@ describe('architecture', () => {
     expect(hits, 'use src/math (add to it if it lacks the kind you need)').toEqual([]);
   });
 
-  // Imports don't show browser globals, so the "game rules are free of DOM code" half of the
-  // boundary is a text check. daily-save.ts is the one storage adapter (missing localStorage is an
-  // expected condition there); everything else takes storage through it.
+  // A union of strings is checked where it is used, but a switch that forgets one of them compiles and does nothing (owner, 2026-12-28).
+  it('every switch says what happens to a case it does not know', () => {
+    const hits: string[] = [];
+    for (const f of readdirSync('src', { recursive: true, encoding: 'utf8' })) {
+      if (!f.endsWith('.ts') || f.endsWith('.test.ts')) continue;
+      const code = readFileSync(`src/${f}`, 'utf8');
+      for (const m of code.matchAll(/^( *)switch \(.*\{$/gm)) {
+        const end = code.indexOf(`\n${m[1]}}`, m.index);
+        if (!/\n *default:\s*(?:return )?unreachable\([^\n]*$/.test(code.slice(m.index, end))) hits.push(`src/${f}:${code.slice(0, m.index).split('\n').length}: ${m[0].trim()}`);
+      }
+    }
+    expect(hits, "end it with `default: unreachable(value, 'what it is')` (src/core/enforce.ts), and list the cases that do nothing").toEqual([]);
+  });
+
   // One stylesheet for the whole game grew to 3,190 lines before it was split by feature (2026-12-29).
   it('src/style.css only lists the stylesheets', () => {
     const rest = readFileSync('src/style.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').split('\n').filter((l) => l.trim() && !/^@import '\.\/ui\/[\w/-]+\.css';\s*$/.test(l));
     expect(rest, "write the rule in its feature's stylesheet (src/ui/)").toEqual([]);
   });
 
+  // Imports don't show browser globals, so the "game rules are free of DOM code" half of the
+  // boundary is a text check. daily-save.ts is the one storage adapter (missing localStorage is an
+  // expected condition there); everything else takes storage through it.
   it('src/core and src/game use no DOM or browser globals', () => {
     const DOM = /\b(document|window|localStorage|sessionStorage|HTMLElement|querySelector|addEventListener|requestAnimationFrame)\b/;
     const ADAPTERS = new Set(['src/game/daily-save.ts']);

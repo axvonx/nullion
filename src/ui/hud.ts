@@ -35,7 +35,7 @@ import { bankChipsFor, bankHintFor, bankSourcesFor, bankSubtitleFor } from '#src
 import { PromptInfo, pixelIcon } from './prompt-info';
 import { missedAnswerUrl } from './issues';
 import { mountVisualViewport } from './viewport';
-import { enforce } from '#src/core/enforce';
+import { enforce, unreachable } from '#src/core/enforce';
 import { prefs } from '#src/prefs';
 import { wordmarkCanvas } from './wordmark';
 import { mountUiScale, toCss } from './ui-scale';
@@ -1579,10 +1579,8 @@ ${REVEAL_HTML}`;
         else scene.react(t.id);
         return;
       }
-      default: {
-        const unknown: never = res;
-        throw new Error(`Hud: unhandled submit result ${JSON.stringify(unknown)}`);
-      }
+      default:
+        return unreachable(res, 'Hud: a submit result');
     }
   }
 

@@ -1,3 +1,4 @@
+import { unreachable } from '#src/core/enforce';
 import type { SoundKit } from './sound';
 import { sfxHz } from './tonal';
 
@@ -68,5 +69,6 @@ export function playIntroBeat(kit: SoundKit, t: number, beat: IntroBeat, i: numb
       k.voice({ freq: N(-14), at: t, dur: 1.4, wave: 'sawtooth', filterHz: 180, toFilterHz: 3200, gain: 0.22, attack: 0.49 });
       return k.noiseBurst({ at: t, dur: 0.5, type: 'highpass', filterHz: 7000, gain: 0.05, attack: 0.15 });
     case 'arrive': return chord([0, 2, 4, 7], t, 0.07, 1.1, 0.1);
+    default: return unreachable(beat, 'intro: a beat');
   }
 }
