@@ -57,7 +57,7 @@ status: draft
 ABORTED {sq} {frames}
 
 ## end-card.next.waiting
-where: the footer of the end card, until the countdown starts, and in games that do not count down
+where: the footer of the end card, until the countdown starts, and in days that do not count down (never in Endless)
 when: the day is over
 max: 60
 status: draft

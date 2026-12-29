@@ -355,6 +355,7 @@ export class EndCard {
     this.statsSource = statsSource;
     this.liveDaily = g.rules.persistsDaily && g.puzzle === puzzleNumber(new Date(this.host.clock()));
     this.nextDaySig = '';
+    this.els.nextDay.hidden = !g.rules.persistsDaily; // an Endless run waits for no midnight: the next one starts at once
     this.els.nextDay.textContent = text('end-card.next.waiting');
     this.hide();
     this.els.copy.textContent = shareLabel();
