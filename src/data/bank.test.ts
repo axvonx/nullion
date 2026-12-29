@@ -141,9 +141,9 @@ describe('bank file grammar', () => {
   const parse = (body: string, status = 'draft') => parseBankFile('t.md', head.replace('draft', status) + body);
 
   it('reads tiers, aliases, notes and the inbox', () => {
-    const c = parse('> Any lock.\n\n## Off-by-one\n- spinlock | spin lock\n  note: hi\n\n## Inbox\n- hemlock (suggested: heisenbug)\n- qspinlock\n');
+    const c = parse('> Any lock.\n\n## Bit Flip\n- spinlock | spin lock\n  note: hi\n\n## Inbox\n- hemlock (suggested: heisenbug)\n- qspinlock\n');
     expect(c.accepts).toBe('Any lock.');
-    expect(c.entries).toEqual([{ name: 'spinlock', aliases: ['spin lock'], tier: 'off-by-one', note: 'hi' }]);
+    expect(c.entries).toEqual([{ name: 'spinlock', aliases: ['spin lock'], tier: 'bitflip', note: 'hi' }]);
     expect(c.inbox).toEqual([{ name: 'hemlock', aliases: [], suggested: 'heisenbug' }, { name: 'qspinlock', aliases: [] }]);
   });
 
@@ -182,6 +182,7 @@ describe('bank file grammar', () => {
     expect(() => parse('## Off-by-one\n- a\nstray text\n')).toThrow(/t\.md:5: unexpected line/);
     expect(() => parse('## Inbox\n- a (suggested: common)\n')).toThrow(/unknown suggested tier/);
     expect(() => parse('## Off-by-one\n- a\n\n  note: x\n')).toThrow(/directly under/);
+    expect(() => parse('## Off-by-one\n- a\n  note: x\n')).toThrow(/only a Bit Flip or Works on my machine/);
     expect(() => parseBankFile('t.md', head.replace('os-systems', 'misc'))).toThrow(/unknown domain/);
   });
 

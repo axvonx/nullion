@@ -83,6 +83,13 @@ class Chips(unittest.TestCase):
         self.assertEqual(out, {})
         self.assertIn("reworded", skipped[0])
 
+    def test_ship_keeps_the_chips_of_categories_not_on_the_sheet(self):
+        """2026-12-28: ship rewrote the file from one sheet, so archiving a settled sheet would have emptied the game."""
+        live = {"a": {"in": [], "out": ["old"]}, "z": {"in": ["kept"], "out": []}}
+        got = CH.merged(live, {"a": {"in": [], "out": ["new"]}, "m": {"in": ["added"], "out": []}})
+        self.assertEqual(list(got), ["a", "m", "z"])
+        self.assertEqual((got["a"]["out"], got["z"]["in"]), (["new"], ["kept"]))
+
     def test_a_ticked_item_with_a_deep_answer_is_not_shipped(self):
         items = CH.parse_sheet("- [x] **1. Name a type of lock** · `lock`\n  - chips: ✓ seqlock counts")
         out, skipped = CH.ship_items(items, {"lock": bank()})

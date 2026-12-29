@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Ship the owner's ticked prompt subtitles: REVIEW-subtitles.md -> bank/subtitles.json (GitHub #6).
+"""Ship the owner's ticked prompt subtitles: a review sheet -> bank/subtitles.json (GitHub #6).
 
-Usage: python3 -I scripts/bank/ship-subtitles.py [<sheet>] [--dry-run]
+Usage: python3 -I scripts/bank/ship-subtitles.py <sheet> [--dry-run]
 
-The sheet (default: REVIEW-subtitles.md at the repo root) has one item per approved prompt:
+The sheet has one item per prompt (the first round's: design/subtitles/review-2026-12-07.md):
   - [x] **<n>. <prompt>: <subtitle>** · `<id>` · ...
       - owner: <text>          (optional: the owner's own wording replaces the drafted one)
 A ticked item ships; an unticked one does not (owner, 2026-12-14: "ship the ticked ones now, the rest as you tick").
-bank/subtitles.json is rewritten from the sheet each run, so unticking an item removes it.
+bank/subtitles.json is the source of truth (2026-12-28): a ticked item adds or replaces its category's subtitle, every
+other one stays. To remove a subtitle, edit bank/subtitles.json.
 
 An item is reported and not shipped when:
   - its prompt no longer matches the bank file's `# <prompt>` line (a reword landed after the subtitle was written:
@@ -60,7 +61,9 @@ def parse(sheet: str) -> list[dict]:
 def main() -> None:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry = "--dry-run" in sys.argv
-    sheet = pathlib.Path(args[0]) if args else ROOT / "REVIEW-subtitles.md"
+    if len(args) != 1:
+        raise SystemExit("name the sheet: ship-subtitles.py <sheet> [--dry-run]")
+    sheet = pathlib.Path(args[0])
     items = parse(sheet.read_text())
     if not items:
         raise SystemExit(f"{sheet}: no items parsed")
@@ -91,7 +94,9 @@ def main() -> None:
     for s in skipped:
         print(f"  not shipped: {s}")
     if not dry:
-        (ROOT / "bank" / "subtitles.json").write_text(json.dumps(dict(sorted(out.items())), indent=1, ensure_ascii=False) + "\n")
+        path = ROOT / "bank" / "subtitles.json"
+        live = json.loads(path.read_text())
+        path.write_text(json.dumps(dict(sorted({**live, **out}.items())), indent=1, ensure_ascii=False) + "\n")
         print("wrote bank/subtitles.json")
 
 

@@ -182,6 +182,7 @@ export function parseBankFile(path: string, text: string): BankCategory {
       const last = entries[entries.length - 1];
       enforce(section !== 'inbox' && last && !last.note, `${where}: a note must sit directly under a tiered answer, once`);
       enforce(lines[i - 1]?.startsWith('- '), `${where}: a note must sit directly under its answer`);
+      enforce(section === 'bitflip' || section === 'womm', `${where}: only a Bit Flip or Works on my machine answer shows a note`);
       last.note = l.replace(/^\s+note: /, '').trim();
     } else {
       enforce(false, `${where}: unexpected line "${l}" (expected "## <section>", "- <answer>" or an indented "note:")`);

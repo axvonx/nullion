@@ -29,7 +29,6 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - gprof (auto)
 - perf | perf_events | perf ftrace | Linux perf | Performance Counters for Linux | PCL | perf script (auto)
 - SystemTap | stap (auto)
-  note: The pre-eBPF kernel scripting tool everyone remembers from the DTrace vs. Linux era.
 - ptrace (auto)
 - perf trace (auto)
 - sotruss (auto)
@@ -232,7 +231,6 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - wakeup (auto)
 - javaflow (auto)
 - criticalstat (auto)
-  note: An eBPF/bcc tool that tracks long preemption-off and interrupt-disabled kernel sections.
 - fatrace (auto)
 - rtla hwnoise | hwnoise (auto)
 - System Trace Module | STM (auto)

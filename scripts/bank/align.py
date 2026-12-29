@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Align: does a category's definition match the text the player sees? (docs/category-card.md, Phase 0: read-only.)
 
-Usage: python3 -I scripts/bank/align.py <id>... | --all  [--subtitles REVIEW-subtitles.md] [--also probes.json]
+Usage: python3 -I scripts/bank/align.py <id>... | --all  [--subtitles <sheet>] [--also probes.json]
                                                           [--out design/align/<date>] [--jobs 8] [--force]
 
 Per approved category:
@@ -19,7 +19,7 @@ Per approved category:
      else: a judge flipped, or the two views disagree only partly). Exclusions carry their cost: how many reader
      families named the probe unprompted, and whether a player missed it.
 Writes <out>/<id>.json (resumable: an existing file is kept unless --force) and <out>/README.md, the categories ranked
-by misaligned, then gap. Nothing in bank/ is touched. The subtitle is today's draft in REVIEW-subtitles.md; a
+by misaligned, then gap. Nothing in bank/ is touched. The subtitle is the shipped one (bank/subtitles.json), or a draft sheet's with --subtitles; a
 category without one is judged on its prompt alone, as players see it now.
 """
 from __future__ import annotations
@@ -72,7 +72,7 @@ Guesses: {g}"""
 # ---- inputs -------------------------------------------------------------------------------------------------------
 
 def parse_subtitles(text: str, prompts: dict[str, str]) -> dict[str, str]:
-    """{id: subtitle} from a REVIEW-subtitles.md sheet: `- [ ] **N. <prompt>: <subtitle>** · `<id>``, or the item's
+    """{id: subtitle} from a subtitle review sheet: `- [ ] **N. <prompt>: <subtitle>** · `<id>``, or the item's
     `- owner: <text>` line when the owner wrote one. `(no subtitle)` items are left out (judged on the prompt alone)."""
     out = {}
     for m in re.finditer(r"^- \[[ x]\] \*\*\d+\. (.+?)\*\* · `([^`]+)`.*\n((?:  .*\n?)*)", text, re.M):
@@ -315,7 +315,7 @@ def main() -> None:
             return v
         return default
     out = pathlib.Path(opt("--out", str(REPO / "design" / "align" / datetime.date.today().isoformat())))
-    subs_path = pathlib.Path(opt("--subtitles", str(REPO / "REVIEW-subtitles.md")))
+    subs_arg = opt("--subtitles")
     also_path = opt("--also")
     also = json.loads(pathlib.Path(also_path).read_text()) if also_path else {}
     jobs = int(opt("--jobs", "8"))
@@ -336,9 +336,10 @@ def main() -> None:
     unknown = [i for i in ids if i not in approved]
     if not ids or unknown:
         raise SystemExit(f"name approved category ids or --all (not approved: {unknown})")
-    if not subs_path.exists():
-        raise SystemExit(f"no subtitle sheet at {subs_path} (pass --subtitles)")
-    subs = parse_subtitles(subs_path.read_text(), {c: p for c, (p, _) in approved.items()})
+    if subs_arg:
+        subs = parse_subtitles(pathlib.Path(subs_arg).read_text(), {c: p for c, (p, _) in approved.items()})
+    else:
+        subs = json.loads((REPO / "bank" / "subtitles.json").read_text())
     out.mkdir(parents=True, exist_ok=True)
     logs = out / "logs"
     logs.mkdir(exist_ok=True)

@@ -131,7 +131,6 @@ id: video-codec · domain: data-graphics-algorithms · status: approved
 - EVC | Essential Video Coding | MPEG-5 Part 1 | MPEG-5 EVC | MPEG-5 | ISO/IEC 23094-1 | MPEG-5 Essential Video Coding (auto)
 - Escape 130 | AV_CODEC_ID_ESCAPE130 (auto)
 - MDEC | PlayStation Motion Decoder | AV_CODEC_ID_MDEC (auto)
-  note: The original Sony PlayStation had a dedicated hardware chip, the MDEC (Motion Decoder), whose only job was decompressing the console's intra-frame, JPEG-like FMV video so cutscenes could play on a 33 MHz CPU.
 - AVC-Ultra (auto)
 - Alparysoft Lossless Video Codec (auto)
 - CineForm RAW (auto)

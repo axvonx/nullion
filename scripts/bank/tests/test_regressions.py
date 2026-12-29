@@ -55,7 +55,6 @@ id: {cid} · domain: test · status: approved
 
 ## Heisenbug
 - Echo-ish (auto)
-  note: a note line stays with its entry
 - Plain (auto)
 
 ## Bit Flip
@@ -676,6 +675,7 @@ class BankEdit(unittest.TestCase):
         b = self.bank()
         b.to_inbox("Plain", EV)
         self.assertIn("- Plain (suggested: heisenbug)", b.render())
+        b.find("Echo-ish", "tiers")[1].notes.append("  note: a story")
         with self.assertRaisesRegex(BE.BankEditError, "has a note"):  # the Inbox holds no notes: refuse, loudly
             b.to_inbox("Echo-ish", EV)
         b.remove("Echo-ish")
@@ -683,12 +683,16 @@ class BankEdit(unittest.TestCase):
 
     def test_a_note_lands_only_on_a_pick(self):
         """2026-12-07: a re-pick moved old picks to NPE with their notes (ZGC), and the reveal showed the stale note
-        on an NPE. A note outside the picks is never shown, so check() refuses a new one; one there before stays."""
+        on an NPE. A note outside the picks is never shown, so check() refuses one, and one may be dropped (2026-12-28,
+        when the last 72 went)."""
         t = BANK.format(cid="thing")
         p = pathlib.Path("thing.md")
         with self.assertRaisesRegex(BE.BankEditError, "never shown"):
             BE.check(t, t.replace("- Plain (auto)\n", "- Plain (auto)\n  note: a story\n", 1), p)
-        BE.check(t, t.replace("- Swift (auto)\n", "- Swift (auto)\n- Zed (auto)\n", 1), p)  # Echo-ish's old note stays
+        old = t.replace("- Plain (auto)\n", "- Plain\n  note: a story\n", 1)
+        with self.assertRaisesRegex(BE.BankEditError, "never shown"):  # not even one that was there before
+            BE.check(old, old.replace("- Swift (auto)\n", "- Swift (auto)\n- Zed (auto)\n", 1), p)
+        BE.check(old, old.replace("  note: a story\n", ""), p)  # it may go, from a confirmed line too
         noted = t.replace("- Flip\n", "- Flip\n  note: why it flips\n", 1)
         demote = noted.replace("## Bit Flip\n- Flip\n  note: why it flips\n", "## Bit Flip\n- Plain\n").replace(
             "- Plain (auto)\n", "- Flip (auto)\n  note: why it flips\n", 1)
@@ -803,8 +807,8 @@ class BankEdit(unittest.TestCase):
         with_comments = t.replace("## Off-by-one\n", "## Off-by-one\n<!-- lead -->\n").replace("- Swift (auto)\n", "- Swift (auto)\n<!-- after swift -->\n")
         self.assertEqual(self.bank(with_comments).render(), with_comments)  # the loader skips comments: keep them
         for bad in (t.replace("- Zeta (suggested: race)", "- Zeta (suggested: race)\n  note: inbox note"),
-                    t.replace("  note: a note line", "  not a note"),
-                    t.replace("  note: a note line stays with its entry", "  note: one\n  note: two")):
+                    t.replace("- Flip\n", "- Flip\n  not a note\n"),
+                    t.replace("- Flip\n", "- Flip\n  note: one\n  note: two\n")):
             with self.assertRaises(BE.BankEditError):
                 self.bank(bad)
 
@@ -2730,13 +2734,14 @@ class Casing(unittest.TestCase):
             sheet = ("- [x] `thing` · Echo-ish → **echo-ish**\n  - why not: a reader objected\n"
                      "- [ ] `thing` · Plain → **plain**\n- [x] `thing` · Alpha → **alpha** · confirmed line\n"
                      "- [ ] `thing` · Flip → **flip** · confirmed line\n")
+            sb.bank.write_text(sb.bank.read_text().replace("- Flip\n", "- Flip\n  note: a note line stays with its entry\n"))
             with mock.patch.object(CS, "REPO", sb.root):
                 done, stale = CS.apply(props, CS.ticks(sheet, props))
             text = sb.bank.read_text()
             for line in ("- swift (auto)", "- echo-ish (auto)", "- alpha | alpha-alias\n",  # unflagged; ticked; ticked confirmed
                          "- Plain (auto)", "- Flip\n"):  # flagged and unticked; a pick, unticked
                 self.assertIn(line, text)
-            self.assertIn("  note: a note line stays with its entry", text)
+            self.assertIn("- Flip\n  note: a note line stays with its entry", text)
             self.assertEqual(sorted(r["old"] for r in done["thing"]), ["Alpha", "Echo-ish", "Swift"])
             self.assertEqual(stale, ["thing: Gone is no longer a tiered answer"])  # said, and the exit code is 1
             self.assertEqual(sorted(r["old"] for r in props["thing"]["rows"]), ["Flip", "Gone", "Plain"])  # still open

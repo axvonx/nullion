@@ -22,7 +22,6 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Cheney's algorithm | Cheney copying (auto)
 - Concurrent Mark Sweep | CMS | iCMS (auto)
 - ZGC | Z Garbage Collector (auto)
-  note: Java's sub-millisecond colored-pointer collector — everyone's modern GC flex.
 - Mark-compact algorithm (auto)
 - Automatic Reference Counting | ARC (auto)
 - CPython reference counting with cycle collector | CPython refcount with cycle collector (auto)

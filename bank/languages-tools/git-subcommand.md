@@ -173,7 +173,6 @@ id: git-subcommand · domain: languages-tools · status: approved
 - url-parse | git-url-parse (auto)
 - fast-export | git-fast-export (auto)
 - stripspace | git-stripspace (auto)
-  note: Normalizes whitespace and strips comment lines from commit messages and patches.
 - scalar (auto)
 
 ## Bit Flip

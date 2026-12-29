@@ -1,5 +1,7 @@
 # Stray notes: answer notes the game no longer shows (2026-12-07)
 
+**Applied 2026-12-28:** all 72 notes dropped; a note outside the picks now fails at load.
+
 72 notes sit on answers outside Bit Flip and Works on my machine (format: `docs/review-sheets.md`). The game
 shows a bank note only on a pick's reveal (`TIERS[t].pick`), so these are dead text: most are the reveal lines of old
 picks that a repin or a Works on my machine re-pick moved down to Null pointer exception with their note (ZGC was

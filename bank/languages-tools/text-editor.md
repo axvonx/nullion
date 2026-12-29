@@ -38,7 +38,6 @@ id: text-editor · domain: languages-tools · status: approved
 - mcedit (auto)
 - TED Notepad (auto)
 - Helix | helix editor (auto)
-  note: A modal terminal editor in Rust with tree-sitter and language servers built in.
 - MS-DOS Editor | microsoft-edit | DOS Editor | MS-DOS EDIT | EDIT (MS-DOS) (auto)
 - Notepad2 (auto)
 - VSCodium (auto)
@@ -64,7 +63,6 @@ id: text-editor · domain: languages-tools · status: approved
 - Light Table (auto)
 - MarkEdit (auto)
 - Kakoune | kak (auto)
-  note: A modal editor that selects first and acts second, Vim's grammar inverted.
 - Notepad3 (auto)
 - Espresso (auto)
 - xi-editor (auto)
@@ -233,7 +231,6 @@ id: text-editor · domain: languages-tools · status: approved
 - Pulsar (auto)
 - VimR (auto)
 - SciTECO (auto)
-  note: A modern revival of TECO, the editor language Emacs began as macros for, built on Scintilla.
 - Roscoe (auto)
 - RPED (auto)
 - ttt-editor (auto)

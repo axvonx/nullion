@@ -34,7 +34,6 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - AH | arithmetic hierarchy | Arithmetical hierarchy | Kleene–Mostowski hierarchy | Kleene hierarchy (auto)
 - BPP | bounded-error probabilistic polynomial time | Bounded error probability in polynomial time | Bounded-error probabilistic polynomial (auto)
 - BQP | bounded-error quantum polynomial time | Bqp complexity (auto)
-  note: Bounded-error quantum polynomial time, where Shor's factoring algorithm lives.
 - EXP | EXPTIME | exponential time | EE (auto)
 - 2-EXP (auto)
 - P parallel NP (auto)
@@ -165,7 +164,6 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - AC^1 (auto)
 - coRP (auto)
 - P/poly | P with advice | nonuniform polynomial time | PSIZE (auto)
-  note: Polynomial time with a polynomial-size advice string per input length; it contains BPP.
 - AC^0[m] (auto)
 - ALogTime (auto)
 - AM ∩ coAM (auto)
@@ -225,7 +223,6 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - NL | NLOGSPACE | nondeterministic log space | NL-complete | Nondeterministic Logarithmic-space | NLSPACE (auto)
 - SC | Steve's class (auto)
 - A_0PP (auto)
-  note: A Complexity Zoo oddity from Vyalyi's work on QMA, later proved equal to PP by Kuperberg.
 - AM_EXP (auto)
 - FOLL (auto)
 - Few (auto)

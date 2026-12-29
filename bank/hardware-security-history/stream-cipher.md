@@ -15,7 +15,6 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - Lorenz cipher | SZ40 | SZ42 | Tunny | Lorenz SZ40 | Lorentz Cipher | Lorentz Cypher | Lorenz Machine | Lorentz Machine | Lorenz cypher | Lorenz SZ42 | Lorenz SZ40/42 | Schlusselzusatz 40 | Tunny cipher (auto)
-  note: The WWII German teleprinter Vernam cipher broken at Bletchley Park by Colossus.
 - Espresso (auto)
 
 ## Race condition
@@ -95,7 +94,6 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Py6 (auto)
 - MOSQUITO (auto)
 - Salsa20 | Salsa | Salsa20/5 | Salsa20/6 | Salsa20/7 | Salsa20/8 | Salsa20/12 | Salsa20/20 | Snuffle 2005 (auto)
-  note: Daniel J. Bernstein's ARX cipher — everyone's go-to pick right beside ChaCha20.
 - GEA-1 (auto)
 - GEA-2 (auto)
 - DECT Standard Cipher | DSC (auto)

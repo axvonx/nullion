@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { PromptInfo } from './prompt-info';
 
-/** The scope row's choice between chips and subtitle (no category ships chips until the owner ticks REVIEW-chips.md). */
+/** The scope row's choice between chips and subtitle (no category ships chips until the owner ticks its sheet). */
 function make() {
   const el = <K extends keyof HTMLElementTagNameMap>(t: K) => document.createElement(t);
   const els = { book: el('button'), area: el('div'), scope: el('p'), row: el('div'), chips: el('span'), sub: el('p'), badge: el('span') };

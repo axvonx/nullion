@@ -20,7 +20,6 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - Kruskal's algorithm | Kruskal | Kruskal's algorithm (with DSU) | mst_kruskal_with_dsu (auto)
 - bidirectional search | bidirectional BFS (auto)
 - Tarjan's strongly connected components algorithm | Tarjan's algorithm | Tarjan's strongly connected components | Tarjan | Tarjan's SCC | Tarjan strongly connected components algorithm (auto)
-  note: Everyone's favorite single-DFS strongly-connected-components flex.
 - Best-first search | Greedy best-first search | Pure heuristic search (auto)
 - DAG shortest paths (auto)
 

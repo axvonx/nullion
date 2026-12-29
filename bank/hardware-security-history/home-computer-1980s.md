@@ -279,7 +279,7 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Timex Computer 2048 | TC2048 (auto)
 - Timex Computer 2068 (auto)
 - Timex Computer 3256 | TC3256 (auto)
-- Tomy Tutor | Tutor (auto)
+- Tomy Tutor (auto)
 - VTech Laser 200 | Seltron 200 | TX8000 (auto)
 - Video Genie | EACA Video Genie (auto)
 - Epson HX-20 | HX 20 (auto)

@@ -82,9 +82,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Katana Engine | Koei Tecmo Game Library | KTGL (auto)
 - Felgo (auto)
 - Adventure Game Studio | AGS | Adventure Game Studio Engine (auto)
-  note: Chris Jones's free engine for point-and-click adventures, still in use by indie studios.
 - Twine | Twine (software) (auto)
-  note: Chris Klimas's open-source tool for branching hypertext fiction.
 - Moai (auto)
 - Horde3D (auto)
 - Spring | Spring RTS (auto)
@@ -213,7 +211,6 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Jedi Engine | Jedi (auto)
 - Kinetica | Kinetica (game engine) (auto)
 - Tinsel (auto)
-  note: Perfect Entertainment's engine behind the Discworld adventure games, now playable in ScummVM.
 - Ardor3D (auto)
 - Ceramic (auto)
 - Chrome Engine 6 (auto)

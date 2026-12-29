@@ -89,7 +89,6 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - MASH-2 (auto)
 - VSH (auto)
 - Whirlpool | wp512 | whrlpool | Whirlpool (hash function) | ISO/IEC 10118-3 | Whirlpool hash | Whirlpool-0 | Whirlpool-T (auto)
-  note: The 512-bit AES-derived hash everyone names to avoid saying SHA-256.
 - SHA3-224 (auto)
 - SHA3-384 (auto)
 - ECOH (auto)

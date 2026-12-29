@@ -41,12 +41,6 @@
    "whole SoCs"
   ]
  },
- "assistive-technology": {
-  "in": [],
-  "out": [
-   "keyboards and mice"
-  ]
- },
  "block-cipher": {
   "in": [],
   "out": [
@@ -70,9 +64,7 @@
   "in": [
    "nicknamed bugs count"
   ],
-  "out": [
-   "error messages"
-  ]
+  "out": []
  },
  "bug-tracker": {
   "in": [
@@ -137,7 +129,6 @@
  "classic-ai-program": {
   "in": [],
   "out": [
-   "bare techniques",
    "fictional AIs"
   ]
  },
@@ -376,9 +367,7 @@
   "in": [
    "pattern-language entries"
   ],
-  "out": [
-   "architectural styles"
-  ]
+  "out": []
  },
  "design-principle": {
   "in": [],
@@ -421,9 +410,7 @@
   "in": [
    "any language"
   ],
-  "out": [
-   "static site builders"
-  ]
+  "out": []
  },
  "domain-specific-language": {
   "in": [
@@ -476,8 +463,7 @@
    "radix variants count"
   ],
   "out": [
-   "the plain DFT",
-   "other transforms"
+   "the plain DFT"
   ]
  },
  "file-sharing": {
@@ -528,10 +514,7 @@
   "in": [
    "pathfinding counts"
   ],
-  "out": [
-   "general ML algorithms",
-   "specific games' AI"
-  ]
+  "out": []
  },
  "game-engine": {
   "in": [
@@ -566,9 +549,7 @@
   "in": [
    "any vendor"
   ],
-  "out": [
-   "card models"
-  ]
+  "out": []
  },
  "gradient-based-optimizer": {
   "in": [],
@@ -612,24 +593,19 @@
   "in": [
    "mechanical ones count"
   ],
-  "out": [
-   "codes"
-  ]
+  "out": []
  },
  "home-computer-1980s": {
   "in": [],
   "out": [
-   "game consoles",
-   "business PCs"
+   "game consoles"
   ]
  },
  "http-status-code": {
   "in": [
    "number or phrase"
   ],
-  "out": [
-   "unofficial codes"
-  ]
+  "out": []
  },
  "hypervisor": {
   "in": [
@@ -643,9 +619,7 @@
   "in": [
    "historical ones count"
   ],
-  "out": [
-   "text editors"
-  ]
+  "out": []
  },
  "ieee-802-standard": {
   "in": [
@@ -674,9 +648,7 @@
   "in": [
    "historical ones count"
   ],
-  "out": [
-   "specific chips"
-  ]
+  "out": []
  },
  "integer-sequence": {
   "in": [],
@@ -818,12 +790,6 @@
    "hacker groups"
   ]
  },
- "markup-language": {
-  "in": [],
-  "out": [
-   "data formats"
-  ]
- },
  "media-player": {
   "in": [],
   "out": [
@@ -858,7 +824,6 @@
  "microprocessor": {
   "in": [],
   "out": [
-   "multi-chip CPUs",
    "microcontrollers",
    "brands like Ryzen"
   ]
@@ -1001,8 +966,7 @@
    "red team tools count"
   ],
   "out": [
-   "Linux distros",
-   "hardware gadgets"
+   "Linux distros"
   ]
  },
  "physics-engine": {
@@ -1076,9 +1040,7 @@
   "in": [
    "zero-knowledge counts"
   ],
-  "out": [
-   "formal proof assistants"
-  ]
+  "out": []
  },
  "pseudorandom-number-generator": {
   "in": [],
@@ -1168,7 +1130,6 @@
    "lighting models count"
   ],
   "out": [
-   "texture mapping",
    "anti-aliasing methods"
   ]
  },
@@ -1194,8 +1155,7 @@
    "niche or regional"
   ],
   "out": [
-   "messaging apps",
-   "forums"
+   "messaging apps"
   ]
  },
  "socket-address-family": {
@@ -1213,7 +1173,6 @@
    "hardware-related crashes"
   ],
   "out": [
-   "service outages",
    "bug types"
   ]
  },
@@ -1232,7 +1191,6 @@
    "process metrics count"
   ],
   "out": [
-   "performance benchmarks",
    "business KPIs"
   ]
  },
@@ -1298,7 +1256,6 @@
  "string-matching-algorithm": {
   "in": [],
   "out": [
-   "fuzzy matching",
    "string sorting"
   ]
  },
@@ -1323,7 +1280,6 @@
    "microcontrollers count"
   ],
   "out": [
-   "bare CPU cores",
    "devices using the chip"
   ]
  },
@@ -1368,12 +1324,6 @@
    "mocking-only libraries"
   ]
  },
- "testing-technique": {
-  "in": [],
-  "out": [
-   "static analysis"
-  ]
- },
  "text-editor": {
   "in": [
    "historical ones count"
@@ -1405,8 +1355,7 @@
   "in": [],
   "out": [
    "time zone issues",
-   "DST bugs",
-   "clock drift"
+   "DST bugs"
   ]
  },
  "turing-award-winner": {
@@ -1431,15 +1380,13 @@
    "GNU and BSD tools"
   ],
   "out": [
-   "shell builtins",
    "package managers"
   ]
  },
  "unix-daemon": {
   "in": [],
   "out": [
-   "user applications",
-   "kernel threads"
+   "user applications"
   ]
  },
  "unix-shell": {
@@ -1533,8 +1480,7 @@
    "wiki engines"
   ],
   "out": [
-   "markup syntax",
-   "single-topic wikis"
+   "markup syntax"
   ]
  },
  "win32-api-function": {
@@ -1573,7 +1519,6 @@
  "x86-cpu-feature-flag": {
   "in": [],
   "out": [
-   "instruction mnemonics",
    "CPU models"
   ]
  },

@@ -3,6 +3,11 @@
 Tick an item to drop that chip, then tell Claude: it edits the category's chips on `REVIEW-chips.md` and ships them.
 Split out of that sheet on 2026-12-21, because the review surface could not read the two together.
 
+**Settled 2026-12-28.** The owner said yes to dropping items 1 to 7 and left the rest to Claude, which dropped a chip when it ruled
+out a whole kind the bank takes (five or more answers) or an answer players type: also 8-11, 13-20, 27, 30, 32, 43-46, 57, 58, 70 and
+71. The others stay: they warn off common wrong guesses and clash with a deep answer or two. Item 12 (Creative Commons) is on
+`REVIEW-prompts.md`.
+
 ## Clashes, shallowest answer first
 
 chips.py's check only catches a chip phrase that is itself an answer name; this pass had Sonnet read each ✗ chip against every accepted answer (`design/chips/clash.py`, results in `design/chips/clash-2026-12-14.json`). 89 chips, ranked by the shallowest answer they rule out, then by how many. Some are Sonnet stretching (Topcoder as a "single round"); the default fix is to drop the chip, but sometimes the bank is what is wrong (Creative Commons licences under software licence). Nothing here is applied. Tick = drop the chip; or write the fix after the line.

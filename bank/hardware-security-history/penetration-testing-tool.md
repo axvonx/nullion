@@ -2323,7 +2323,7 @@ id: penetration-testing-tool · domain: hardware-security-history · status: app
 - winfo (auto)
 - Yasca | Yet Another Source Code Analyzer (auto)
 - ZGrab 2 (auto)
-- China Chopper | Chopper (auto)
+- China Chopper (auto)
 - HCL AppScan | AppScan | IBM AppScan (auto)
 - L0phtCrack (auto)
 - SATAN | Security Administrator Tool for Analyzing Networks (auto)

@@ -8,7 +8,6 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Gouraud shading | gouraud | Smooth shading
 - cel shading | toon shading | cel
 - ray tracing | raytracing | Ray tracing (graphics) | Whitted ray tracing (auto)
-  note: The photorealistic rendering buzzword everyone reaches for first.
 
 ## Null pointer exception
 - Blinn-Phong | blinn phong shading | Blinn shading | Blinn-Phong reflection model | Blinn–Phong reflection model

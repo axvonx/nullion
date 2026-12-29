@@ -66,7 +66,7 @@ for (const [id, v] of Object.entries(HINTS)) {
 
 /**
  * Prompt subtitles (bank/subtitles.json, written by scripts/bank/ship-subtitles.py from the owner's ticks on
- * REVIEW-subtitles.md): one line of scope shown under the prompt from the start, so a player doesn't learn the scope by
+ * a review sheet): one line of scope shown under the prompt from the start, so a player doesn't learn the scope by
  * losing two guesses to the hint (GitHub #6). A category without one shows none.
  */
 const SUBTITLES = subtitlesJson as Record<string, string>;
@@ -85,7 +85,7 @@ export function subtitleIds(): readonly string[] {
 }
 
 /**
- * Prompt chips (bank/chips.json, written by `scripts/bank/chips.py ship` from the owner's ticks on REVIEW-chips.md):
+ * Prompt chips (bank/chips.json, written by `scripts/bank/chips.py ship` from the owner's ticks on a sheet):
  * the scope as at most four short rules, ✓ what counts and ✗ what doesn't, in one row under the prompt (owner,
  * 2026-12-14). A category with chips shows them in place of its subtitle; one without keeps the subtitle.
  */

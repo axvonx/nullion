@@ -34,7 +34,6 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - code motion | code movement (auto)
 - bypass slow division (auto)
 - peephole optimization | peephole optimisation (auto)
-  note: The classic sliding-window instruction tweak everyone recalls from compilers class.
 - induction variable elimination | Induction variable (auto)
 - return value optimization (auto)
 - Null check elimination (auto)

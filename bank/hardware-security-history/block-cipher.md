@@ -14,7 +14,6 @@ id: block-cipher · domain: hardware-security-history · status: approved
 - Blowfish | blowfish_common | blowfish_generic | Blowfish encryption algorithm (auto)
 - Triple DES | 3DES | TDEA | TDES | Triple Data Encryption Algorithm | Triple DEA | Triple Data Encryption Standard | 3DES-EDE (auto)
 - Twofish | twofish_common | twofish_generic | Twofish encryption algorithm (auto)
-  note: Bruce Schneier's AES finalist — the classic 'I know more than AES' pick.
 
 ## Race condition
 - XTEA | eXtended TEA (auto)
