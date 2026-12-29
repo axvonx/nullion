@@ -7,7 +7,7 @@ import { sound } from '#src/audio/sound';
 import { reducedMotion } from '#src/looks';
 import { NUDGE_MAX_X, pixelScale } from '#src/render/cursor-geom';
 import { text } from '#src/text';
-import { toCss, uiZoom } from '#src/ui/ui-scale';
+import { toCss, uiZoom } from '#src/pixel/ui-scale';
 import { panelTall, type Box } from './cells';
 import { ANSWER_AT, DIM_AT, NAME, ORDER, SHOTS, buttonTop, layoutFor, type Layout, type Shot, type ShotId, type Stage, type Words } from './film';
 

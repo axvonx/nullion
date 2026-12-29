@@ -24,9 +24,9 @@ import { missedAnswerUrl, suggestQuestionUrl } from '#src/ui/issues';
 import { playOnHover, tierIcon, tierIconSmall } from '#src/ui/tier-icons';
 import { createLayerBadge, flyBadges, flyLabel, type BadgeFlight } from '#src/ui/layer-stack';
 import { sound } from '#src/audio/sound';
-import { wordmarkCanvas } from '#src/ui/wordmark';
+import { wordmarkCanvas } from '#src/pixel/wordmark';
 import { endingRooms } from './ending-rooms';
-import { toCss } from '#src/ui/ui-scale';
+import { toCss } from '#src/pixel/ui-scale';
 import { clamp01 } from '#src/math/scalar';
 import { CREAM } from '#src/palette';
 

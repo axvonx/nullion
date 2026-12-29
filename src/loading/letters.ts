@@ -1,4 +1,4 @@
-import { CELL_H, CELL_W, GAP, GLYPHS, WORDMARK_FILL, WORDMARK_HIGHLIGHT, WORDMARK_OUTLINE, WORDMARK_SHADOW, drawGlyph } from '#src/ui/wordmark';
+import { CELL_H, CELL_W, GAP, GLYPHS, WORDMARK_FILL, WORDMARK_HIGHLIGHT, WORDMARK_OUTLINE, WORDMARK_SHADOW, drawGlyph } from '#src/pixel/wordmark';
 import { hashSin } from '#src/math/hash';
 import { AMBER, YELLOW } from '#src/palette';
 

@@ -4,7 +4,7 @@ import { Drum, ROUND, across, unroll } from '#src/game/drum';
 import type { Drawer } from '#src/game/cabinet-file';
 import { reducedMotion } from '#src/looks';
 import { text } from '#src/text';
-import { toCss } from '#src/ui/ui-scale';
+import { toCss } from '#src/pixel/ui-scale';
 import { isSecondFinger, whenLetGo } from './dom';
 
 /** CSS px from one notch to the next: a name is wider than it is high. */

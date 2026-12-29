@@ -32,7 +32,7 @@
 @import './ui/title/title-fit.css'; /* low screens */
 @import './ui/end-card/backtrace-fit.css'; /* phones and fingers */
 @import './ui/end-card/finds.css'; /* what the Card Catalog got */
-@import './ui/wordmark.css'; /* the pixel face, and the build under it */
+@import './pixel/wordmark.css'; /* the pixel face, and the build under it */
 @import './ui/end-card/summary.css'; /* the card on top of the card */
 @import './ui/end-card/hide.css'; /* hide and show */
 @import './ui/chrome/links.css'; /* a name that explains itself */

@@ -1,7 +1,7 @@
 import { AMBER, VIOLET } from '#src/palette';
 import { enforce } from '#src/core/enforce';
 import type { IntroBeat } from '#src/audio/intro-sounds';
-import { CELL_W, wordWidth } from '#src/ui/wordmark';
+import { CELL_W, wordWidth } from '#src/pixel/wordmark';
 import { DIM, INK, arrive, become, blend, caret, centred, corners, dot, faint, hop, lay, leave, mixBox, parting, panelLight, pour, put, puts, travel, type Box, type Ctx, type Letter , scatter } from './cells';
 import { easeOutQuart, heave, spring } from '#src/math/ease';
 import { clamp01, lerp, ramp, smoothstep } from '#src/math/scalar';

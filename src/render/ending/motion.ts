@@ -1,5 +1,5 @@
 import { enforce } from '#src/core/enforce';
-import { GLYPHS, CELL_W } from '#src/ui/wordmark';
+import { GLYPHS, CELL_W } from '#src/pixel/wordmark';
 import { easeInOutQuart } from '#src/math/ease';
 import { hashSin } from '#src/math/hash';
 

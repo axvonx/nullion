@@ -13,7 +13,7 @@ import type { Rarity } from '#src/game/catalog';
 import { DRAWER_SOUNDS, drawerUrl, RARITY_TUNE, type DrawerPlay, type DrawerSound } from './drawers';
 import { WAY_SOUNDS } from './ways';
 import { CASCADE, TEASE_AT, WOMM } from '#src/render/reaction-fx';
-import type { TitleGlitchKind } from '#src/ui/title/title-logo';
+import type { TitleGlitchKind } from '#src/render/title-glitches';
 
 /** The sample rate the finale score's bed renders at (see prepareSingularityScore). */
 const SCORE_BED_RATE = 22050;

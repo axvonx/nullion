@@ -1,4 +1,4 @@
-import { toCss } from './ui-scale';
+import { toCss } from '#src/pixel/ui-scale';
 
 /**
  * Tracks the visual viewport (soft keyboard inset & visible height) and exposes CSS custom properties on `:root`:

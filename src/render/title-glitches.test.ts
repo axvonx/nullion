@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { describe, expect, it } from 'vitest';
-import type { TitleGlitchKind } from '#src/ui/title/title-logo';
+import type { TitleGlitchKind } from './title-glitches';
 import type { ReactionBoxes } from './reaction-boxes';
 import type { Surface } from './surface';
 import { GHOST, TitleGlitches } from './title-glitches';

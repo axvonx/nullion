@@ -2,7 +2,7 @@ import { enforce } from '#src/core/enforce';
 import type { Game } from '#src/game/game';
 import { text } from '#src/text';
 import { pixelIcon } from './pixel-icon';
-import { wordmarkCanvas } from './wordmark';
+import { wordmarkCanvas } from '#src/pixel/wordmark';
 import './menu.css';
 import { CORAL } from '#src/palette';
 

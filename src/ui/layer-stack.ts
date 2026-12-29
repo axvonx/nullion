@@ -1,8 +1,9 @@
 import { type Layer, type LayerId, type StackMode } from '#src/core/layers';
 import { layerIndexAt, layersFor } from '#src/core/modes';
+import type { LayerTheme } from '#src/layers/types';
 import { LAYER_ART } from '#src/layers/index';
-import { GLYPH_H, GLYPH_W, SPACE_W, LETTERS, lineWidth } from '#src/render/pixel-letters';
-import { toCss } from './ui-scale';
+import { GLYPH_H, GLYPH_W, SPACE_W, LETTERS, lineWidth } from '#src/pixel/letters';
+import { toCss } from '#src/pixel/ui-scale';
 
 /** Each room's little picture (cut out of its still by scripts/world/thumbs.py). */
 const THUMBS = Object.fromEntries(
@@ -23,23 +24,6 @@ export const hasThumb = (id: LayerId) => THUMBS[id] !== undefined;
  * with a squash, seam sparks, and a micro-recoil on the stack above it. The layer the player is in also shows a
  * picture of its room, which folds shut when they leave it. The frame count hangs off the bottom as a small grey tab.
  */
-
-export type StackAnim = 'blink' | 'pulse' | 'tick' | 'scan' | 'beat' | 'none';
-
-export interface LayerTheme {
-  /** Primary signature color matched to the layer's world palette. */
-  accent: string;
-  /** Secondary highlight pixel color inside the 9×9 icon. */
-  hi: string;
-  /** Faint thematic fill tint behind the block. */
-  tint: string;
-  /** Subtle border/outline color when passed (active uses `accent`). */
-  border: string;
-  /** 9×9 pixel bitmap: '#' = accent, '+' = hi, '.' = dim ink, ' ' = empty. */
-  icon: readonly string[];
-  /** Subtle idle animation style for the icon / indicator. */
-  anim: StackAnim;
-}
 
 /** Maximum number of full-height blocks before older top layers compress into thin strata bars (Endless; all 10 Daily layers stay full). */
 const MAX_EXPANDED = 10;

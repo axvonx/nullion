@@ -158,7 +158,7 @@ Five font lanes, across the entire codebase:
 
 | Font | Token / Source | Strictly Owns | Rules & Fixes |
 |---|---|---|---|
-| **7×9 Pixel Wordmark** | `src/ui/wordmark.ts` | `nullion`, `#n`, `ENDLESS`, `ONE IN A / nullion` | Brand & climax moments only. |
+| **7×9 Pixel Wordmark** | `src/pixel/wordmark.ts` | `nullion`, `#n`, `ENDLESS`, `ONE IN A / nullion` | Brand & climax moments only. |
 | **5×7 Bitmap SVG** | `watermark.ts` → `layer-stack.ts`, `page.ts` | RHS stack layer names, Card Catalog Habitat chips | Short uppercase labels only; never prose. |
 | **Silkscreen** | `--display` | Buttons (`.ui-key`), switch thumbs, modal/section titles, tier names, reveal title, `.build-tag` | Never applied via a global `button {}`. `.build-tag` is `Silkscreen 9px`. |
 | **VT323** | `--body` | Prompts, inputs, feedback, rules, Settings descriptions, stats, tooltips, `.cc-end-sub` | **Readability floor:** `≥ 17px` for all body/tooltip copy (`VT323` has a small x-height). |

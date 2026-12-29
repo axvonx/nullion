@@ -1,6 +1,8 @@
 import { unreachable } from '#src/core/enforce';
 import { reducedMotion } from '#src/looks';
-import { CELL_H, CELL_W, GLYPHS, drawGlyph } from '#src/ui/wordmark';
+import { WORD, drawMiniNullion } from '#src/pixel/mini-nullion';
+import { CELL_H, CELL_W, GLYPHS, drawGlyph } from '#src/pixel/wordmark';
+import type { TitleGlitchEvent, TitleGlitchKind } from '#src/render/title-glitches';
 import { hashSin } from '#src/math/hash';
 import { AMBER, BLUE, CREAM, CYAN, MAGENTA, MINT, NIGHT_2, NIGHT_3, YELLOW } from '#src/palette';
 
@@ -19,48 +21,10 @@ const GAP = 2;
 const PAD_X = 7;
 const PAD_Y = 8;
 
-/** Compact 3×5 pixel glyphs for tiny background "nullion" ghost stamps in the Scene world. */
-const MINI_GLYPHS: Record<string, readonly string[]> = {
-  n: ['###', '# #', '# #', '# #', '# #'],
-  u: ['# #', '# #', '# #', '# #', '###'],
-  l: [' # ', ' # ', ' # ', ' # ', ' ##'],
-  i: [' # ', '   ', ' # ', ' # ', ' # '],
-  o: ['###', '# #', '# #', '# #', '###'],
-  '0': ['###', '# #', '###', '# #', '###'],
-  '1': [' # ', '## ', ' # ', ' # ', '###'],
-};
-
-const WORD = ['n', 'u', 'l', 'l', 'i', 'o', 'n'] as const;
 const HEX_POOL = ['0', '1', 'x', 'F', 'A', 'E', '3'] as const;
 
 export const LOGO_W = PAD_X * 2 + WORD.length * CELL_W + (WORD.length - 1) * GAP;
 export const LOGO_H = PAD_Y * 2 + CELL_H + 5; // extra room below for stack-echo and pixel-rain drips
-
-export type TitleGlitchKind =
-  | 'mirror-flip'
-  | 'bitflip'
-  | 'mini-ghosts'
-  | 'heisenbug'
-  | 'race'
-  | 'npe'
-  | 'hex-corrupt'
-  | 'palette-drop'
-  | 'stack-echo'
-  | 'pixel-rain'
-  | 'cursor-blink'
-  | 'null-zero'
-  | 'bit-shift'
-  | 'scan-dropout'
-  | 'binary-flash'
-  | 'underline-link';
-
-export interface TitleGlitchEvent {
-  kind: TitleGlitchKind;
-  dur: number;
-  seed: number;
-  /** Optional palette mode for palette-drop effects. */
-  palette?: 'cga4' | 'green' | 'gray' | 'onebit';
-}
 
 interface GlitchBurst extends TitleGlitchEvent {
   start: number;
@@ -108,49 +72,6 @@ const ALL_KINDS: readonly TitleGlitchKind[] = [
 const scatter = (n: number) => hashSin(n * 127.1 + 311.7);
 
 const DROP_PALETTES = ['cga4', 'green', 'gray', 'onebit'] as const;
-
-/**
- * Stamp a tiny pixel-art "nullion" directly onto a Scene canvas (in scene pixels).
- * `pxSize`: 1 = 27×5 tiny whisper, 2 = 54×10 medium ghost.
- */
-export function drawMiniNullion(
-  ctx: CanvasRenderingContext2D,
-  x: number,
-  y: number,
-  fill: string,
-  outline: string | undefined,
-  alpha: number,
-  pxSize = 1,
-  flipped = false,
-) {
-  ctx.save();
-  ctx.globalAlpha = alpha;
-  const ox = Math.round(x);
-  const oy = Math.round(y);
-  const step = 4 * pxSize;
-  for (let i = 0; i < WORD.length; i++) {
-    let ch: string = WORD[i]!;
-    if (flipped && ch === 'o') ch = '0';
-    else if (flipped && (ch === 'l' || ch === 'i')) ch = '1';
-    const g = MINI_GLYPHS[ch]!;
-    const gx = ox + i * step;
-    if (outline) {
-      ctx.fillStyle = outline;
-      for (let r = 0; r < 5; r++) {
-        for (let c = 0; c < 3; c++) {
-          if (g[r]![c] === '#') ctx.fillRect(gx + c * pxSize + 1, oy + r * pxSize + 1, pxSize, pxSize);
-        }
-      }
-    }
-    ctx.fillStyle = fill;
-    for (let r = 0; r < 5; r++) {
-      for (let c = 0; c < 3; c++) {
-        if (g[r]![c] === '#') ctx.fillRect(gx + c * pxSize, oy + r * pxSize, pxSize, pxSize);
-      }
-    }
-  }
-  ctx.restore();
-}
 
 export class TitleLogo {
   readonly canvas: HTMLCanvasElement;

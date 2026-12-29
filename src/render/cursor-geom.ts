@@ -1,4 +1,4 @@
-import { SPRITES, type Sprite } from './sprites';
+import { SPRITES, type Sprite } from '#src/pixel/sprites';
 
 /**
  * Where the player's cursor and its bracket mark sit on screen. Pure (no DOM), shared by the scene's drawing and

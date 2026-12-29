@@ -16,7 +16,7 @@ import type { EndCard } from '#src/ui/end-card/end-card';
 import type { LayerStack } from './layer-stack';
 import type { Reveal } from '#src/ui/reveal/reveal';
 import { playOnHover, playTierIcon, tierIcon } from './tier-icons';
-import { toCss } from './ui-scale';
+import { toCss } from '#src/pixel/ui-scale';
 
 export const TUTORIAL_CATEGORY_ID = 'programming-language';
 

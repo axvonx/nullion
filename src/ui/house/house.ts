@@ -5,7 +5,7 @@ import { sound } from '#src/audio/sound';
 import { reducedMotion } from '#src/looks';
 import { cursorRow, pixelScale } from '#src/render/cursor-geom';
 import { text } from '#src/text';
-import { toCss, uiZoom } from '#src/ui/ui-scale';
+import { toCss, uiZoom } from '#src/pixel/ui-scale';
 import { sheet, type Pen } from './canvas';
 import { lookFrom, middleOf, nearestRoom, panWithin, planFor, roomAt, roomX, roomY, type Look, type Plan } from './layout';
 import { amberEdge, littleFold, littleHeight, littleHouse, type LittleHouse } from './little';

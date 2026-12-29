@@ -5,9 +5,9 @@ import { coveredHeight, cursorRow, markExtentY, pixelScale, sceneGrid } from '#s
 import { reducedMotion } from '#src/looks';
 import { cornerOf, leanOf, pictureFor, type Picture } from '#src/render/world/picture';
 import type { LayerId } from '#src/core/layers';
-import { uiZoomFor } from '#src/ui/ui-scale';
+import { uiZoomFor } from '#src/pixel/ui-scale';
 import { titlePlace } from '#src/ui/title/title-place';
-import { WORDMARK_FILL, drawWord, wordWidth } from '#src/ui/wordmark';
+import { WORDMARK_FILL, drawWord, wordWidth } from '#src/pixel/wordmark';
 import { Drawing } from './drawing';
 import { Letters } from './letters';
 import { progress } from './progress';

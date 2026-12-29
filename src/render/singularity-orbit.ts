@@ -14,10 +14,10 @@
  */
 import { ENDLESS_LAYERS, type LayerId } from '#src/core/layers';
 import { LAYER_ART } from '#src/layers/index';
-import type { LayerTheme } from '#src/ui/layer-stack';
+import type { LayerTheme } from '#src/layers/types';
 import type { ScoreBed, ScoreCues } from '#src/audio/singularity-score';
 import { HOLE, type HoleSpot, type HoleWake, type OrbitPose } from './black-hole';
-import { GLYPH_H, GLYPH_W, SPACE_W, LETTERS, lineWidth } from './pixel-letters';
+import { GLYPH_H, GLYPH_W, SPACE_W, LETTERS, lineWidth } from '#src/pixel/letters';
 import { clamp01, lerp, softRamp } from '#src/math/scalar';
 import { cssOf, mixRgb, rgbOf } from '#src/math/color';
 

@@ -39,6 +39,20 @@ module.exports = {
       to: { path: '^src/(ui|render|debug|audio|layers)/|^src/main\\.ts$' },
     },
     {
+      name: 'world-does-not-know-the-ui',
+      comment: 'The UI is drawn over the world and drives it, never the other way round. What both draw with lives in src/pixel, what tells a layer in src/layers.',
+      severity: 'error',
+      from: { path: '^src/(render|audio|layers)/', pathNot: TEST },
+      to: { path: '^src/ui/' },
+    },
+    {
+      name: 'pixel-is-shared',
+      comment: 'src/pixel is what the UI and the world both draw with (letters, sprites, the page zoom), so it knows neither.',
+      severity: 'error',
+      from: { path: '^src/pixel/', pathNot: TEST },
+      to: { path: '^src/(?!pixel/|core/|math/|palette\\.ts$)' },
+    },
+    {
       name: 'prod-no-test-code',
       comment: 'Shipped code never imports tests or test support.',
       severity: 'error',

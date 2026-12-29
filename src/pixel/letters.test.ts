@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { layersFor } from '#src/core/modes';
-import { LETTERS } from './pixel-letters';
+import { LETTERS } from './letters';
 
 describe('the pixel face for layer names', () => {
   it('has a letter for everything in every layer name', () => {

@@ -86,7 +86,7 @@ describe('architecture', () => {
 
   // One stylesheet for the whole game grew to 3,190 lines before it was split by feature (2026-12-29).
   it('src/style.css only lists the stylesheets', () => {
-    const rest = readFileSync('src/style.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').split('\n').filter((l) => l.trim() && !/^@import '\.\/ui\/[\w/-]+\.css';\s*$/.test(l));
+    const rest = readFileSync('src/style.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').split('\n').filter((l) => l.trim() && !/^@import '\.\/(ui|pixel)\/[\w/-]+\.css';\s*$/.test(l));
     expect(rest, "write the rule in its feature's stylesheet (src/ui/)").toEqual([]);
   });
 

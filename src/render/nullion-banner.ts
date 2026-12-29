@@ -1,6 +1,6 @@
 import type { NullionBannerState } from './reaction-fx';
 import type { Surface } from './surface';
-import { CELL_H, CELL_W, layoutWord, wordWidth } from '#src/ui/wordmark';
+import { CELL_H, CELL_W, layoutWord, wordWidth } from '#src/pixel/wordmark';
 import { hashInt } from '#src/math/hash';
 import { CREAM, CYAN, MAGENTA, NIGHT_2, YELLOW } from '#src/palette';
 

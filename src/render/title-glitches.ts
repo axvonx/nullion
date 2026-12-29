@@ -2,7 +2,7 @@ import { overlap, type Box } from '#src/math/box';
 import { timeline } from '#src/math/timeline';
 import { unreachable } from '#src/core/enforce';
 import { reducedMotion } from '#src/looks';
-import { drawMiniNullion, type TitleGlitchEvent } from '#src/ui/title/title-logo';
+import { drawMiniNullion } from '#src/pixel/mini-nullion';
 import { FONT } from './art-common';
 import type { ReactionBoxes } from './reaction-boxes';
 import { quantizeRow, type PaletteMode } from './palettes';
@@ -13,6 +13,33 @@ import { AMBER, BLUE, CREAM, CYAN, MAGENTA, MINT, NIGHT_2, VIOLET, YELLOW } from
 /** Mini "nullion" ghost boxes (27×5 at 1×, 54×10 at 2×, plus the outline) and hex tags (FONT, about 5×7 a glyph). */
 const ghostBox = (x: number, y: number, px: 1 | 2): Box => ({ x, y, w: 28 * px + 1, h: 5 * px + 1 });
 const hexBox = (x: number, y: number, text: string): Box => ({ x, y: y - 7, w: text.length * 5 + 1, h: 9 });
+/** What can go wrong with the wordmark (src/ui/title/title-logo.ts), and with the sky behind it (below). */
+export type TitleGlitchKind =
+  | 'mirror-flip'
+  | 'bitflip'
+  | 'mini-ghosts'
+  | 'heisenbug'
+  | 'race'
+  | 'npe'
+  | 'hex-corrupt'
+  | 'palette-drop'
+  | 'stack-echo'
+  | 'pixel-rain'
+  | 'cursor-blink'
+  | 'null-zero'
+  | 'bit-shift'
+  | 'scan-dropout'
+  | 'binary-flash'
+  | 'underline-link';
+
+export interface TitleGlitchEvent {
+  kind: TitleGlitchKind;
+  dur: number;
+  seed: number;
+  /** Optional palette mode for palette-drop effects. */
+  palette?: 'cga4' | 'green' | 'gray' | 'onebit';
+}
+
 /** A ghost over its life, 0 to 1: it comes quickly and goes slowly. */
 export const GHOST = timeline({ alpha: 0 }).move({ alpha: 0.72 }, 0.15).move({ alpha: 0 }, 0.85);
 /** Tries at a free spot before an artifact is dropped. */

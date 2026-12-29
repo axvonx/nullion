@@ -3,7 +3,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import rooms from '#src/render/world/rooms.json';
 import { layersFor } from '#src/core/modes';
-import { layoutWord } from '#src/ui/wordmark';
+import { layoutWord } from '#src/pixel/wordmark';
 import { sceneGrid } from '#src/render/cursor-geom';
 import type { Framing } from '#src/render/world/files';
 import { cornerOf, DRAWN, drawnScale, leanOf, pictureFor } from '#src/render/world/picture';
