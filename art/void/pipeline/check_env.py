@@ -27,8 +27,8 @@ def check(env):
         return errs
     if card["id"] != env:
         errs.append(f"card id {card['id']} != {env}")
-    if not os.path.exists(os.path.join(ROOT, "..", "..", "src", "layers", f"{card['layer']}.ts")):
-        errs.append(f"layer {card['layer']}: no src/layers/{card['layer']}.ts")
+    if f"text('layers.{card['layer']}.blurb')" not in open(os.path.join(ROOT, "..", "..", "src", "layers", "meta.ts")).read():
+        errs.append(f"layer {card['layer']}: not in src/layers/meta.ts")
     for k in ("background",):
         if not HEX.match(card[k]):
             errs.append(f"{k}: not #rrggbb")

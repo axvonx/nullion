@@ -54,7 +54,7 @@ In-play animation, for orientation:
 | Where | Links to |
 |---|---|
 | "stack frames" in the end card's summary line | Call stack (Wikipedia) |
-| Each layer badge in the end card's stack (bitmaps, so the link carries the name for hover and screen readers) | that layer's article (`wiki` in `src/layers/<id>.ts`, all checked to exist) |
+| Each layer badge in the end card's stack (bitmaps, so the link carries the name for hover and screen readers) | that layer's article (`wiki` in `src/layers/meta.ts`, all checked to exist) |
 | Tier names: backtrace hover line, answer-sheet group heads, all-time stats rows, title "How to play" tier guide | Off-by-one error, Null pointer, Memory leak, Race condition, Heisenbug, Soft error (Bit Flip) |
 | Answers in the answer sheet, and the row's ↗ | a web search for the answer (engine chosen in Settings); `bank/links/` is scoring evidence only since 2026-11-29 |
 

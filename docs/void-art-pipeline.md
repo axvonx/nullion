@@ -184,8 +184,8 @@ Three sets were built, one per stack layer: `geode` (Bandgap), `engine` (Kernel)
    would live), rendered with `-- cast lantern` and again with `-- cast wip`; the creatures' emissive cores light
    the set.
 
-- **Gate:** `python3 blender/check_env.py <id>` prints `ok <id>`. It fails on missing card fields, a `layer` with no
-  `src/layers/<layer>.ts`, malformed hex, fog, key, glow or motes, fewer than 3 palette colours, a missing
+- **Gate:** `python3 blender/check_env.py <id>` prints `ok <id>`. It fails on missing card fields, a `layer` that
+  `src/layers/meta.ts` doesn't have, malformed hex, fog, key, glow or motes, fewer than 3 palette colours, a missing
   thumbnail sheet, colour key, set, optimised set, ref board or any of the three lantern shots, an optimised set over 6 MB, and a ref board outside 6–10 entries or with missing fields or files.
 
 ### 8. The viewer

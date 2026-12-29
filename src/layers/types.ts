@@ -6,13 +6,11 @@ import type { FormId } from '#src/ui/forms';
 import type { LayerTheme } from '#src/ui/layer-stack';
 
 /**
- * Everything the presentation side knows about one layer, in one object per layer (src/layers/<layer-id>.ts).
- * Game rules (order, names, thresholds, modes) stay in src/core/layers.ts; this is how a layer is told on
- * screen and how it sounds. Its room is in src/render/world/. The registry (src/layers/index.ts) is typed over every LayerId, so a layer without a module
- * is a compile error. Callers read `LAYER_ART[id].<field>` and never switch on a layer id.
+ * Everything the presentation side knows about one layer. Game rules (order, names, thresholds, modes) stay in src/core/layers.ts; this is
+ * how a layer is told on screen (meta.ts) and how it sounds (sound.ts). Its room is in src/render/world/. Callers read
+ * `LAYER_ART[id].<field>` (index.ts) and never switch on a layer id.
  */
-
-export interface LayerArt {
+export interface LayerMeta {
   /** The Daily layer this one belongs to: the Card Catalog files its things under it. */
   family: DailyLayerId;
   /** One line a non-systems player can read, shown as you enter the layer. */
@@ -29,5 +27,8 @@ export interface LayerArt {
   stackTheme: LayerTheme;
   /** Time stops here (SMM): nothing moves and nothing sounds. */
   frozenTime?: true;
+}
+
+export interface LayerArt extends LayerMeta {
   sound: SoundProfile;
 }

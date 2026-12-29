@@ -138,7 +138,7 @@ export interface NoiseBurstOpts {
 }
 
 /**
- * What a layer's sound recipes (src/layers/<layer>.ts) may play: the engine's voices, bound to the live audio
+ * What a layer's sound recipes (src/layers/sound.ts) may play: the engine's voices, bound to the live audio
  * context. A recipe schedules at `t` (the context's current time) and never touches the context itself.
  */
 export interface SoundKit {

@@ -78,7 +78,7 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 ## Where things live (read the doc before working in that area)
 
 - `docs/rooms.md`: the 3D rooms, the daily's and Endless's: living rooms and stills, the fall, packing (`scripts/world/`).
-- `docs/world.md`: layers (`src/layers/`, one `LayerArt` module each, adding a layer), render and HUD parts.
+- `docs/world.md`: layers (`src/layers/`: `meta.ts`, `sound.ts`, adding a layer), render and HUD parts.
 - `docs/debug.md`: the debug inspector: registry, entries, pins, the Now diff, adding a control or demo, shortcuts, phone layout.
 - `docs/gameplay-ui.md`: looks (`LOOK_SLOTS`), reduced motion, the end card, in-play animation (title, dives, tier reactions, reveal, RHS stack), Card Catalog UI and files, console forms, art and UI style pointers. Style guides: `docs/art-style.md`, `docs/ui-style.md`; Card Catalog: `docs/card-catalog.md` (+ `card-catalog-style.md`).
 - `docs/answer-bank.md`: the bank format, matching, outside answers, what counts as an answer, the rules every bank edit obeys, and the map of the bank docs: `docs/bank-harvest.md` (building and re-sourcing with `scripts/bank/pipeline.py`, sources, recall, misses, Inbox, proposing, vetting), `docs/bank-names.md` (aliases, short forms, casing, search queries), `docs/bank-scoring.md` (tier evidence, recency).
