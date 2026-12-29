@@ -11,13 +11,13 @@ import { searchUrl } from '#src/search';
 import { bankSearchQuery } from '#src/data/bank';
 import { text } from '#src/text';
 import type { Scene } from '#src/render/scene';
-import { $, framesLabel, renderGlitchLine, replay, setText, sqSep } from './dom';
-import type { LayerStack } from './layer-stack';
+import { $, framesLabel, renderGlitchLine, replay, setText, sqSep } from '#src/ui/dom';
+import type { LayerStack } from '#src/ui/layer-stack';
 import { lineLayout, revealLayout, type LineLayout } from './reveal-layout';
 import { RevealLine, SHADE } from './reveal-line';
-import { tierIconSmall } from './tier-icons';
+import { tierIconSmall } from '#src/ui/tier-icons';
 import { playTierName } from './tier-name-fx';
-import { toCss, uiZoom } from './ui-scale';
+import { toCss, uiZoom } from '#src/ui/ui-scale';
 
 /** The answer's name as a web search in a new tab: plain text until hovered (`.wiki-ref`). */
 function searchLink(name: string, query: string): HTMLAnchorElement {

@@ -1,4 +1,4 @@
-/* The line that hangs through the reveal (src/ui/reveal-line.ts). All of it is placed from the screen's middle, where the
+/* The line that hangs through the reveal (src/ui/reveal/reveal-line.ts). All of it is placed from the screen's middle, where the
    cursor is. */
 .rv-hang { position: absolute; inset: 0; pointer-events: none; text-shadow: none; }
 .rv-hang[hidden] { display: none; }

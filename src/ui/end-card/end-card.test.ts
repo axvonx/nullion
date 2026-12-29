@@ -407,7 +407,7 @@ describe('reference links on the end card', () => {
     const { TIERS, TIER_IDS } = await import('#src/core/tiers');
     const { LAYER_ART } = await import('#src/layers/index');
     const { STACK_ORDER } = await import('#src/core/layers');
-    const { refLink, setLineWithStackFrames, STACK_FRAME_WIKI } = await import('./dom');
+    const { refLink, setLineWithStackFrames, STACK_FRAME_WIKI } = await import('#src/ui/dom');
     for (const id of STACK_ORDER) expect(LAYER_ART[id].wiki).toMatch(/^https:\/\/en\.wikipedia\.org\/wiki\/[^?#\s]+$/);
     for (const id of TIER_IDS) expect(TIERS[id].wiki === null ? id : 'linked').toBe(id === 'womm' ? 'womm' : 'linked');
     const el = document.createElement('div');

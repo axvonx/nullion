@@ -15,7 +15,7 @@
 import type { Game } from '#src/game/game';
 import { reducedMotion } from '#src/looks';
 import type { Hud } from '#src/ui/hud';
-import type { VoidDoor } from '#src/ui/void-door';
+import type { VoidDoor } from '#src/ui/void/void-door';
 import { voidEntered } from './void-entered';
 
 type Where = 'card' | 'prompt';
@@ -34,7 +34,7 @@ const visible = (el: Element | null): el is HTMLElement => {
  * for working on the Void's screens without playing Endless to the bottom first.
  */
 export async function landInVoid(): Promise<void> {
-  const { VoidMenu } = await import('#src/ui/void-menu');
+  const { VoidMenu } = await import('#src/ui/void/void-menu');
   const fade = (el: HTMLElement, from: number, to: number) =>
     el.animate([{ opacity: from }, { opacity: to }], { duration: reducedMotion() ? 0 : 600, fill: 'forwards' }).finished;
   const menu = new VoidMenu({ reduced: reducedMotion, leave: () => void fade(menu.el, 1, 0).then(() => menu.destroy()) });
@@ -61,7 +61,7 @@ export function mountVoidDoor(o: { hud: Hud; game: () => Game }) {
   };
 
   const load = (): Promise<VoidDoor> =>
-    (loading ??= import('#src/ui/void-door').then(({ VoidDoor }) => {
+    (loading ??= import('#src/ui/void/void-door').then(({ VoidDoor }) => {
       door = new VoidDoor({
         px: () => sceneCanvas().getBoundingClientRect().width / sceneCanvas().width,
         anchor: consoleEl,
@@ -86,7 +86,7 @@ export function mountVoidDoor(o: { hud: Hud; game: () => Game }) {
     inVoid = true;
     at = null; // the door owns the hole until it lands (and takes it away); a fresh one shows on the way back
     if (from === 'prompt') o.game().jump();
-    const { VoidMenu } = await import('#src/ui/void-menu');
+    const { VoidMenu } = await import('#src/ui/void/void-menu');
     const menu = new VoidMenu({
       reduced: reducedMotion,
       leave: () => {

@@ -1,4 +1,4 @@
-/* The Nulland Void's landing menu (src/ui/void-menu.ts): lantern light (docs/void.md, "The look"). No panels: the
+/* The Nulland Void's landing menu (src/ui/void/void-menu.ts): lantern light (docs/void.md, "The look"). No panels: the
    words are light in the dark, sentence case, a warm core with the hole's violet at the glow's edge. The font is
    Cabin (void-font.css); --void-font tries another without a rebuild. */
 .void-menu { position: fixed; inset: 0; z-index: 61; background: #000; color: #fff1c8; overflow: hidden;

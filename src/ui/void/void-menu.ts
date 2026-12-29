@@ -14,7 +14,7 @@
  */
 import { enforce } from '#src/core/enforce';
 import atlasUrl from './void-menu/lantern.png?url';
-import atlas from '#src/ui/void-menu/lantern.json';
+import atlas from '#src/ui/void/void-menu/lantern.json';
 import './void-font.css';
 import './void-menu.css';
 import { BAYER01 } from '#src/math/noise';

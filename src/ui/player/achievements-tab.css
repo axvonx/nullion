@@ -1,4 +1,4 @@
-/* The Achievements tab (src/ui/achievements-tab.ts): sentence case, body font, the menu's own rules and keys. */
+/* The Achievements tab (src/ui/player/achievements-tab.ts): sentence case, body font, the menu's own rules and keys. */
 .pm-ach { position: relative; }
 .pm-ach-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 6px; }
 .pm-ach-count { font-size: 22px; }

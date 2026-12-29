@@ -1,11 +1,11 @@
 import { PROMPTS_PER_DAY } from '#src/core/layers';
 import { TIERS, type TierId } from '#src/core/tiers';
 import { computeStats, type DayResult } from '#src/game/stats';
-import type { Consumable, CosmeticItem, PlayerProfile, Tape } from '#src/ui/player-menu';
+import type { Consumable, CosmeticItem, PlayerProfile, Tape } from '#src/ui/player/player-menu';
 import type { RunResult } from '#src/game/endless-save';
 import { placeholderViews } from './achievement-placeholders';
-import type { HatId } from '#src/ui/player-icon';
-import { DEFAULT_BRACKET } from '#src/ui/player-icon';
+import type { HatId } from '#src/ui/player/player-icon';
+import { DEFAULT_BRACKET } from '#src/ui/player/player-icon';
 import { rng } from '#src/math/hash';
 import { YELLOW } from '#src/palette';
 

@@ -11,7 +11,7 @@ import type { Rarity } from '#src/game/catalog';
 import { DRAWER_SOUNDS, drawerUrl, RARITY_TUNE, type DrawerPlay, type DrawerSound } from './drawers';
 import { WAY_SOUNDS } from './ways';
 import { CASCADE, TEASE_AT, WOMM } from '#src/render/reaction-fx';
-import type { TitleGlitchKind } from '#src/ui/title-logo';
+import type { TitleGlitchKind } from '#src/ui/title/title-logo';
 
 /** The sample rate the finale score's bed renders at (see prepareSingularityScore). */
 const SCORE_BED_RATE = 22050;
@@ -989,7 +989,7 @@ export class SoundEngine {
   }
 
   /**
-   * The reveal's foley: one beat of its tier name's effect. src/ui/tier-name-fx.ts calls this when the beat happens,
+   * The reveal's foley: one beat of its tier name's effect. src/ui/reveal/tier-name-fx.ts calls this when the beat happens,
    * so sound and picture can't drift. Light and dry, under the tier reaction; only Bit Flip's comet whooshes (owner,
    * 2026-12-06, SFX lab round 8: "full but no whooshing except for bit flip").
    */

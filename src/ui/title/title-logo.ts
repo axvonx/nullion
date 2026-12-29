@@ -1,5 +1,5 @@
 import { reducedMotion } from '#src/looks';
-import { CELL_H, CELL_W, GLYPHS, drawGlyph } from './wordmark';
+import { CELL_H, CELL_W, GLYPHS, drawGlyph } from '#src/ui/wordmark';
 import { hashSin } from '#src/math/hash';
 import { AMBER, BLUE, CREAM, CYAN, MAGENTA, MINT, NIGHT_2, NIGHT_3, YELLOW } from '#src/palette';
 

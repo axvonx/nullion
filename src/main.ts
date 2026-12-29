@@ -28,7 +28,7 @@ import { MUSIC_PICKS, type MusicPick } from '#src/render/world/music';
 import { requestPersistentStorage, sameShape, store, type Problem } from './storage';
 import { sound } from '#src/audio/sound';
 import { startFavicon } from '#src/ui/favicon';
-import { rowsOf } from '#src/ui/end-card';
+import { rowsOf } from '#src/ui/end-card/end-card';
 import { Hud } from '#src/ui/hud';
 import { READ_MS } from '#src/game/game';
 import { loading } from '#src/loading/screen';

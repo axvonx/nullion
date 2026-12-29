@@ -115,7 +115,7 @@ describe("the run's foley (SFX lab round 8, owner 2026-12-06)", () => {
 describe('tier-name-fx.css', () => {
   it("never sets position on the name itself: .rv-name is placed absolutely above the cursor, and position: relative would lift it off screen", async () => {
     const { readFileSync } = await import('node:fs');
-    const css = readFileSync('src/ui/tier-name-fx.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+    const css = readFileSync('src/ui/reveal/tier-name-fx.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
     // Rules whose selector is only name classes (.nf-ob, .nf-womm.is-still, …): no descendant, no pseudo-element.
     const nameRules = [...css.matchAll(/([^{}]+)\{([^}]*)\}/g)].filter(([, sel]) =>
       sel!.split(',').some((s) => /^\s*(\.nf-[a-z]+)(\.[a-z-]+)*\s*$/.test(s) && !/\.nf-(l|w|word|chip|chip-t|neck|tear|puddle|check|seg)\b/.test(s)),

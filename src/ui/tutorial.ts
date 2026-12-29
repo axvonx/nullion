@@ -10,9 +10,9 @@ import { CURSOR_FRAC } from '#src/render/cursor-geom';
 import type { Scene } from '#src/render/scene';
 import { text } from '#src/text';
 import { refLink, replay, setSqText } from './dom';
-import type { EndCard } from './end-card';
+import type { EndCard } from '#src/ui/end-card/end-card';
 import type { LayerStack } from './layer-stack';
-import type { Reveal } from './reveal';
+import type { Reveal } from '#src/ui/reveal/reveal';
 import { playOnHover, playTierIcon, tierIcon } from './tier-icons';
 import { toCss } from './ui-scale';
 

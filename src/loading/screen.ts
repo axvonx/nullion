@@ -6,7 +6,7 @@ import { reducedMotion } from '#src/looks';
 import { cornerOf, leanOf, pictureFor, type Picture } from '#src/render/world/picture';
 import type { LayerId } from '#src/core/layers';
 import { uiZoomFor } from '#src/ui/ui-scale';
-import { titlePlace } from '#src/ui/title-place';
+import { titlePlace } from '#src/ui/title/title-place';
 import { WORDMARK_FILL, drawWord, wordWidth } from '#src/ui/wordmark';
 import { Drawing } from './drawing';
 import { Letters } from './letters';

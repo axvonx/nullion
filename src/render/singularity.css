@@ -49,7 +49,7 @@
 }
 
 /*
- * Endless's last screen (src/ui/end-card.ts, setEnding): the console is the whole screen and scrolls. First the words by
+ * Endless's last screen (src/ui/end-card/end-card.ts, setEnding): the console is the whole screen and scrolls. First the words by
  * themselves, painted by the picture behind, and a small arrow; further down the top bar comes in with the house on it,
  * and the run's card, which goes away under them, over the picture dimmed. Put away, it is the usual show key.
  */
@@ -174,7 +174,7 @@
 .result.is-bottom .result-share > .ui-key { width: 100%; margin: 0; }
 .result.is-bottom .endless-best { order: -1; margin: 0; text-shadow: 0 2px 0 #000, 0 0 14px #07060c; }
 
-/* The rooms of the stack, top-down, each with the answers given in it (src/ui/ending-rooms.ts). */
+/* The rooms of the stack, top-down, each with the answers given in it (src/ui/end-card/ending-rooms.ts). */
 .result.is-bottom .record { gap: 0; margin-top: 12px; }
 
 .er-room {

@@ -461,7 +461,7 @@ body {
 .sheet-more { margin-top: 4px; }
 
 /*
- * The tier-column answer sheet (look answerSheet: column, src/ui/end-card.ts tierColumnSheet): search on top, the
+ * The tier-column answer sheet (look answerSheet: column, src/ui/end-card/end-card.ts tierColumnSheet): search on top, the
  * tiers' cursor icons down the left (shallow at the top, rarest at the bottom), one tier's answers beside them.
  * The column and the search never scroll away: only the list does.
  */
@@ -1377,7 +1377,7 @@ html.kb-open .still .console.low { animation: none; }
   .rg-mark { width: 32px; height: 32px; }
   .rg-mark.side { left: 26px; }
 }
-/* Sizes and line heights match src/ui/reveal-layout.ts, which places these boxes. */
+/* Sizes and line heights match src/ui/reveal/reveal-layout.ts, which places these boxes. */
 .rv-answer { font-size: var(--answer-px); line-height: 1.15; color: var(--ink); overflow-wrap: anywhere; }
 .rv-answer:empty { display: none; }
 /* The reveal lets clicks through to the world (props), but its words take them, so they can be selected and copied
@@ -1392,7 +1392,7 @@ html.kb-open .still .console.low { animation: none; }
 .reveal[data-tier='race'] .rv-name { color: var(--t-race); }
 .reveal[data-tier='heisenbug'] .rv-name { color: var(--t-heisenbug); }
 .reveal[data-tier='bitflip'] .rv-name { color: var(--t-bitflip); }
-/* Each tier's name then acts out its bug: src/ui/tier-name-fx.ts and .css. */
+/* Each tier's name then acts out its bug: src/ui/reveal/tier-name-fx.ts and .css. */
 /* The watchdog's reveal is lower-key: smaller and quieter. */
 .reveal.low-key .rv-name { color: var(--fault); }
 .reveal.in .rv-name { animation: reveal-pop 260ms steps(4, end); transform-origin: 50% 100%; }

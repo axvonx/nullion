@@ -39,9 +39,9 @@ export function gameTokens(repo: string): string {
   const root = /^:root \{([\s\S]*?)^\}/m.exec(style);
   if (!root) throw new Error('review: no `:root { … }` block in src/style.css (the game tokens moved?)');
   const catalog = fs.readFileSync(path.join(repo, 'src/ui/catalog/shell.css'), 'utf8');
-  const mn = /^\.cc \{([\s\S]*?)^\}/m.exec(catalog);
-  if (!mn) throw new Error('review: no `.cc { … }` block in src/ui/catalog/shell.css (the Card Catalog palette moved?)');
-  const catalogVars = mn[1]!.split(/;\s*/).map((d) => d.trim()).filter((d) => d.startsWith('--'));
+  const block = /^\.cc \{([\s\S]*?)^\}/m.exec(catalog);
+  if (!block) throw new Error('review: no `.cc { … }` block in src/ui/catalog/shell.css (the Card Catalog palette moved?)');
+  const catalogVars = block[1]!.split(/;\s*/).map((d) => d.trim()).filter((d) => d.startsWith('--'));
   if (!catalogVars.some((d) => d.startsWith('--bond:'))) throw new Error('review: the Card Catalog palette has no --bond');
   return `:root {${root[1]}\n  ${catalogVars.join(';\n  ')};\n}\n`;
 }

@@ -1,5 +1,5 @@
 import { reducedMotion } from '#src/looks';
-import { drawMiniNullion, type TitleGlitchEvent } from '#src/ui/title-logo';
+import { drawMiniNullion, type TitleGlitchEvent } from '#src/ui/title/title-logo';
 import { FONT } from './art-common';
 import type { ReactionBoxes } from './reaction-boxes';
 import { quantizeRow, type PaletteMode } from './palettes';

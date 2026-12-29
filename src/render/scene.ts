@@ -19,7 +19,7 @@ import { get2d, type Surface } from './surface';
 import { TitleGlitches } from './title-glitches';
 import { CURSOR_FRAC, MARK_RX, MARK_RY, coveredHeight, cursorNudge, cursorSinkRows, markCenter, markExtentX, markExtentY, pixelScale, sceneGrid, type CursorForm } from './cursor-geom';
 import { type HoleSpot, type HoleWake, type OrbitWarp } from './black-hole';
-import type { TitleGlitchEvent } from '#src/ui/title-logo';
+import type { TitleGlitchEvent } from '#src/ui/title/title-logo';
 import { arrivalNotes, sound } from '#src/audio/sound';
 import { toCss } from '#src/ui/ui-scale';
 import { text } from '#src/text';

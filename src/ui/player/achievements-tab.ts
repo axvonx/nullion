@@ -4,7 +4,7 @@ import { TIERS, TIER_IDS, type TierId } from '#src/core/tiers';
 import type { AchievementGroup } from '#src/game/achievements';
 import { reducedMotion } from '#src/looks';
 import { text } from '#src/text';
-import { playTierIcon, stopTierIcon, tierIcon, tierIconSmall } from './tier-icons';
+import { playTierIcon, stopTierIcon, tierIcon, tierIconSmall } from '#src/ui/tier-icons';
 import './achievements-tab.css';
 import { shade } from '#src/math/color';
 import { AMBER, NIGHT_5, NIGHT_6, NIGHT_7, NIGHT_8, TIER_INK } from '#src/palette';

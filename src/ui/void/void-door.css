@@ -1,4 +1,4 @@
-/* The door to the Nulland Void (src/ui/void-door.ts). Its own layer over everything: the hole floats above the HUD. */
+/* The door to the Nulland Void (src/ui/void/void-door.ts). Its own layer over everything: the hole floats above the HUD. */
 .void-door { position: fixed; inset: 0; pointer-events: none; z-index: 60; }
 .void-door .void-hole, .void-door .void-hole-shadow { position: absolute; left: 0; top: 0; }
 .void-door-hit { position: absolute; pointer-events: auto; cursor: pointer; border: 0; padding: 0; background: none; border-radius: 50%; }

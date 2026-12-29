@@ -5,8 +5,8 @@ import { LAYER_ART } from '#src/layers/index';
 import { roomPicture } from '#src/render/ending/ending';
 import { text } from '#src/text';
 import type { RecordRow } from './end-card';
-import { setSqText } from './dom';
-import { playOnHover, tierIcon } from './tier-icons';
+import { setSqText } from '#src/ui/dom';
+import { playOnHover, tierIcon } from '#src/ui/tier-icons';
 
 /**
  * The backtrace of a run that reached the bottom: every room of the stack, top-down, with the answers given in it lying

@@ -4,7 +4,7 @@ import { LAYERS } from '#src/core/layers';
 import { TIERS, TIER_IDS, type TierId } from '#src/core/tiers';
 import { LAYER_ART } from '#src/layers/index';
 import { FORM_IDS, type FormId } from '#src/ui/forms';
-import { REVEAL_MS } from '#src/ui/reveal';
+import { REVEAL_MS } from '#src/ui/reveal/reveal';
 import { computeStats } from '#src/game/stats';
 import glitchMd from '#writing/debug/glitch.md?raw';
 import tableCheckMd from '#writing/debug/table-check.md?raw';

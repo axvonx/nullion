@@ -217,14 +217,14 @@ The door's hole canvas exists only while visible and is torn down before the fin
 
 **Built so far (the debug build only):** the door (2026-12-16) and the landing menu (2026-12-17). `src/render/void-hole.ts` is the hole (three.js; the
 only module that imports it, so three.js loads only when a hole first shows, in its own chunk; the release build
-carries none of it). `src/ui/void-door.ts` floats it and plays the door on the round 5 timings (reduced motion: a
-plain fade). `src/debug/void-door.ts` decides where it shows and lands on the Void's menu, `src/ui/void-menu.ts` (round 7 (1)):
+carries none of it). `src/ui/void/void-door.ts` floats it and plays the door on the round 5 timings (reduced motion: a
+plain fade). `src/debug/void-door.ts` decides where it shows and lands on the Void's menu, `src/ui/void/void-menu.ts` (round 7 (1)):
 lantern light, "Nothing is ticking.", the lantern flying in, walking, hopping, shaking its head at a line not built
 yet and now and then catching a gust; its last line summons the Landauer limit, asks once more, and the lantern
-launches away as the door gives the game back (round 7 (2)). The lantern is the atlas `src/ui/void-menu/lantern.png`
+launches away as the door gives the game back (round 7 (2)). The lantern is the atlas `src/ui/void/void-menu/lantern.png`
 and `lantern.json`, made by `art/void/pipeline/lantern/anim.py` (`MENU=1`) and `menupost.py`. Events → "Land in the
 Void" (or `?void=1`) opens the menu without the door; `--void-font` on `.void-menu` tries another font. The font is
-Cabin, bundled as a file (`src/ui/void-font.css`, `src/ui/void-menu/cabin-latin-400.woff2`, SIL OFL 1.1). The inspector's
+Cabin, bundled as a file (`src/ui/void/void-font.css`, `src/ui/void/void-menu/cabin-latin-400.woff2`, SIL OFL 1.1). The inspector's
 Events toggle "Been through the Void" sets the unlock
 (`void.entered`, `src/debug/void-entered.ts`). A jump marks the run (`Game.jump`: `jumped` in the run save, `j` in
 the run log). Fast travel shows only between rounds, when no clock runs: an Endless round's deadline is wall-clock and

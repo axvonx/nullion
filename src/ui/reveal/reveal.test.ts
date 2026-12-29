@@ -2,7 +2,7 @@
 import type { Shade } from '#src/render/scene';
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { Scene } from '#src/render/scene';
-import type { LayerStack } from './layer-stack';
+import type { LayerStack } from '#src/ui/layer-stack';
 import type { Game } from '#src/game/game';
 import { TIERS, TIER_IDS, type TierId } from '#src/core/tiers';
 import { REVEAL_HTML, Reveal, TIER_QUIPS } from './reveal';

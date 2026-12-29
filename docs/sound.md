@@ -53,7 +53,7 @@ are in `docs/sound-derivation.md`.
 
 ## The reveal's foley
 
-The reveal's tier name acts out its bug (`src/ui/tier-name-fx.ts`), and each thing that happens in it makes a light,
+The reveal's tier name acts out its bug (`src/ui/reveal/tier-name-fx.ts`), and each thing that happens in it makes a light,
 dry sound (`playNameBeat` in `src/audio/sound.ts`; owner, 2026-12-06, SFX lab round 8: "full but no whooshing except
 for bit flip"). The effect calls `beat` from the same timers as the picture, so the two can't drift.
 
@@ -189,7 +189,7 @@ the squeezebox walker in Application or the barrel organ in Userspace.
 - `src/audio/sound-key.test.ts` plays every game sound effect into a recorder and fails if a note starts off C major
   (beyond a chorus detune of 10 cents, the Race copy aside).
 - `src/audio/tonal.test.ts` checks the scale degrees and the snap to the nearest note.
-- `src/ui/tier-name-fx.test.ts` checks which beats each tier's run plays and when, and that reduced motion and a
+- `src/ui/reveal/tier-name-fx.test.ts` checks which beats each tier's run plays and when, and that reduced motion and a
   cancelled name are silent.
 - `src/audio/sound.test.ts` checks that an arrival is six of the layer's own sounds, none on a frozen layer, and that the next answer cuts it.
 

@@ -1,4 +1,4 @@
-/* Earning an achievement (src/ui/achievement-earned.ts): a toast under the dock, or a plate that flies to the cursor icon. */
+/* Earning an achievement (src/ui/player/achievement-earned.ts): a toast under the dock, or a plate that flies to the cursor icon. */
 .ach-toast {
   position: fixed; top: 64px; left: 16px; z-index: 60; display: flex; align-items: center; gap: 10px;
   padding: 8px 14px 8px 10px; max-width: min(360px, calc(100vw - 32px));

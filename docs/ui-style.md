@@ -168,7 +168,7 @@ Five font lanes, across the entire codebase:
 
 ## 9. Surface-Specific Contracts
 
-### 9.1 End Card (`src/ui/end-card.ts`)
+### 9.1 End Card (`src/ui/end-card/end-card.ts`)
 - **Always Debugger Chrome, never the layer's form:** the console gets `.has-result` when the card shows, and every
   `data-form` rule is scoped `.console:not(.has-result)[data-form='…']`.
 - **Stack shadows:** the panel is L2; `Share result` is a full-width L3 `.ui-key--primary`; the Endless hero is L4
@@ -203,9 +203,9 @@ Everything pinned in `docs/decisions.md` plugs cleanly into this architecture wi
 
 | Future Feature | Attachment Point | UI Pattern | Signature Animation |
 |---|---|---|---|
-| **Achievements** | The player menu's Achievements tab (`/proc/self`, opened from the player's cursor icon in the dock), no separate trophy key (owner, 2026-12-03) | Shelves of plates as tall as their rarity, faces the rarity icons, a rarity-stack tally and a detail pop-up (`src/ui/achievements-tab.ts`, `USER-PROFILE-PLAN.md`) | Unread count on the cursor icon and the tab; unopened plates rattle a gold padlock; earning one plays at the settled reveal or end card and flies into the cursor icon |
+| **Achievements** | The player menu's Achievements tab (`/proc/self`, opened from the player's cursor icon in the dock), no separate trophy key (owner, 2026-12-03) | Shelves of plates as tall as their rarity, faces the rarity icons, a rarity-stack tally and a detail pop-up (`src/ui/player/achievements-tab.ts`, `USER-PROFILE-PLAN.md`) | Unread count on the cursor icon and the tab; unopened plates rattle a gold padlock; earning one plays at the settled reveal or end card and flies into the cursor icon |
 | **Revives** | Consumables tab of the same menu | Plain-word counts | None yet |
-| **User Profile & Past Runs** | The player menu's You, History and Tapes tabs (debug prototype, `src/ui/player-menu.ts`, `USER-PROFILE-PLAN.md`) | Tabs in one Windowed Modal | A finished Endless run becomes a **pixel tape cartridge** (`pins/past-run-cards.md`) |
+| **User Profile & Past Runs** | The player menu's You, History and Tapes tabs (debug prototype, `src/ui/player/player-menu.ts`, `USER-PROFILE-PLAN.md`) | Tabs in one Windowed Modal | A finished Endless run becomes a **pixel tape cartridge** (`pins/past-run-cards.md`) |
 | **Account / JSON Export / Sync** | Bottom section of **Settings** modal + Profile badge | `.ui-key--secondary` buttons + `.ui-switch` sync toggle | Zero new chrome styles needed |
 | **Fast travel to the Void** | Superseded as a hero key (owner, 2026-12-16): a floating black hole beside the prompt (`docs/void.md`) | The Void has its own UI language | The door sequence |
 
@@ -213,6 +213,6 @@ Everything pinned in `docs/decisions.md` plugs cleanly into this architecture wi
 
 ## 11. Checks for a UI change
 
-- `src/ui/hud.test.ts` & `src/ui/end-card.test.ts`: assert End Card renders identically regardless of landing layer (`gui` / `bios` / `raw`); assert Settings modal opens/closes via `⚙`, `Escape`, and backdrop click, and updates `prefs` via the status switches; assert Smart-Context prop snap never opens the Card Catalog while `phase.kind === 'answering'`.
+- `src/ui/hud.test.ts` & `src/ui/end-card/end-card.test.ts`: assert End Card renders identically regardless of landing layer (`gui` / `bios` / `raw`); assert Settings modal opens/closes via `⚙`, `Escape`, and backdrop click, and updates `prefs` via the status switches; assert Smart-Context prop snap never opens the Card Catalog while `phase.kind === 'answering'`.
 - Reduced motion (`.still`): assert zero keycap translate animations, zero click-glitch animations, instant modal/switch state updates.
 - Visual check across `1280×800`, `2560×1440` (`--ui` zoom), and `390×844` / `360×740` phones.

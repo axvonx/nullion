@@ -28,7 +28,7 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 ## Commands
 
 - `npm run dev`: dev server with the 🐞 debug inspector (`src/debug/`, see `docs/debug.md`): ` opens it, / searches every control; tabs Now (changes from defaults, pins) · Run · World · Looks · Events (the demos) · Quips · Data. Every control is declared once in `entries.ts`.
-- `npm test`: vitest. Covers core rules, matching, data integrity, obvious-answer checks, the game loop, Card Catalog registry/store (`src/game/catalog.test.ts`), reaction timelines (`src/render/reaction-fx.test.ts`), reveal layout overlaps (`src/ui/reveal-layout.test.ts`), RHS layer stack (`src/ui/layer-stack.test.ts`), the HUD flow in happy-dom (`src/ui/hud.test.ts`), and the content pipeline's regression tests (`scripts/bank/tests`, stdlib unittest, run by `src/pipeline-scripts.test.ts`: a pipeline fix gets a test there).
+- `npm test`: vitest. Covers core rules, matching, data integrity, obvious-answer checks, the game loop, Card Catalog registry/store (`src/game/catalog.test.ts`), reaction timelines (`src/render/reaction-fx.test.ts`), reveal layout overlaps (`src/ui/reveal/reveal-layout.test.ts`), RHS layer stack (`src/ui/layer-stack.test.ts`), the HUD flow in happy-dom (`src/ui/hud.test.ts`), and the content pipeline's regression tests (`scripts/bank/tests`, stdlib unittest, run by `src/pipeline-scripts.test.ts`: a pipeline fix gets a test there).
 - `npm run typecheck`
 - `npm run build`: production build into `dist/`. The debug menu is stripped out.
 - `npm run build:debug`: same, with the debug menu, into `dist-debug/`.

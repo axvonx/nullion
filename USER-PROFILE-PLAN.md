@@ -7,8 +7,8 @@ Written 2026-11-29 to pick up later. It covers what's built, what the owner has 
 | Commit | What |
 |---|---|
 | `9dca28c` | Removed the first scaffold (badge, dossier, loadout). It's recoverable from `92577ff` but not worth recovering. |
-| `b3965db` | **Player icon** (`src/ui/player-icon.ts`): a copy of the scene cursor in its amber corner brackets, in the top-left dock beside the book. It copies the live cursor form (via `Scene.cursorLook()`) and replays the morph (white flash, bump, 6 sparkles, 240 ms). |
-| `e1739f8` | **Player menu** (`src/ui/player-menu.ts`), opened from the icon. It has six tabs: You, History, Achievements, Cursor, Consumables and Tapes. You and History read the real per-day stats (`readStats` in `src/game/stats.ts`) through a debug Real/Sample switch. The other four tabs show sample data from `src/debug/player-sample.ts`. Equipping a hat or a bracket colour updates the icon immediately (in memory only). Unseen achievements put a badge on the icon. |
+| `b3965db` | **Player icon** (`src/ui/player/player-icon.ts`): a copy of the scene cursor in its amber corner brackets, in the top-left dock beside the book. It copies the live cursor form (via `Scene.cursorLook()`) and replays the morph (white flash, bump, 6 sparkles, 240 ms). |
+| `e1739f8` | **Player menu** (`src/ui/player/player-menu.ts`), opened from the icon. It has six tabs: You, History, Achievements, Cursor, Consumables and Tapes. You and History read the real per-day stats (`readStats` in `src/game/stats.ts`) through a debug Real/Sample switch. The other four tabs show sample data from `src/debug/player-sample.ts`. Equipping a hat or a bracket colour updates the icon immediately (in memory only). Unseen achievements put a badge on the icon. |
 | `b092ccd` | Menu words moved to `writing/player.md`. The You headline is now the deepest layer reached ("29 days down" was ambiguous). |
 
 Mounted from `src/debug/menu.ts`. Production builds contain none of it.
@@ -58,10 +58,10 @@ The review page was `.lavish/achievements/achievements.html` (gitignored).
 - `src/game/achievements.ts`: definitions, `computeAchievements` over the records (daily days, the Endless run
   log, the Field Manual count) with progress helpers that also say when a goal was first met, and the one piece
   of saved state: which earned achievements have been opened (`nullion.achievements.opened`).
-- `src/ui/achievement-earned.ts` (+ `.css`): the earn animation, played by the debug build once the end card settles
+- `src/ui/player/achievement-earned.ts` (+ `.css`): the earn animation, played by the debug build once the end card settles
   (records only change when a day or run ends, so "queued during prompts" holds by construction); Events →
   Achievement earned demos each tier and five at once.
-- `src/ui/achievements-tab.ts` (+ `.css`): the tab. `src/ui/achievements-tab.test.ts` checks every plate's state
+- `src/ui/player/achievements-tab.ts` (+ `.css`): the tab. `src/ui/player/achievements-tab.test.ts` checks every plate's state
   and tier from fixture records.
 
 ## Achievement proposal (history: the 2026-11-29 draft)
