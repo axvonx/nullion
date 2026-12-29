@@ -2,7 +2,7 @@ import type * as Three from 'three';
 import type lookJson from './look.json';
 
 /**
- * The lamps and the outline of every picture of a critter or prop, live or still: look.ts draws with them, and scripts/world3d/look.mjs puts
+ * The lamps and the outline of every picture of a critter or prop, live or still: look.ts draws with them, and scripts/world/look.mjs puts
  * their text into the rooms' pages, where prop-stills.mjs takes the stills. So each stands alone: it is handed all it uses, and imports nothing.
  */
 type Look = typeof lookJson;

@@ -8,9 +8,9 @@ import type { LayerId } from '#src/core/layers';
 import { layerAt, layerIndexAt, layersFor, rulesFor } from '#src/core/modes';
 import { TIER_IDS, TIERS, type TierId } from '#src/core/tiers';
 import type { Game, Round } from '#src/game/game';
-import { manualStore } from '#src/game/manual';
-import { specimenPhoto } from '#src/ui/manual/plate';
-import { manualIconSvg } from './manual-icon';
+import { catalogStore } from '#src/game/catalog';
+import { specimenPhoto } from '#src/ui/catalog/plate';
+import { catalogIconSvg } from './catalog-icon';
 import { buildShareText, deliverShare, glyphLine, siteUrl } from '#src/game/share';
 import type { StatsOutcome } from '#src/game/stats';
 import { SHEET_COLUMN, answerSheet, openingTier, questionQuery, searchSheet, tierAnswers, tierCounts, type SheetGroup } from './answer-sheet';
@@ -65,8 +65,8 @@ function shareLabel(): string {
   return typeof navigator.share === 'function' ? text('end-card.share.share') : text('end-card.share.copy');
 }
 
-/** How many specimen photos the end card's Field Manual block shows. */
-const MANUAL_PHOTOS = 5;
+/** How many specimen photos the end card's Card Catalog block shows. */
+const CATALOG_PHOTOS = 5;
 
 /** The end card's markup: it sits inside the console panel and replaces the prompt when the game is done. */
 export const END_CARD_HTML = `
@@ -83,7 +83,7 @@ export const END_CARD_HTML = `
           <ol class="record" data-el="record"></ol>
           <div class="result-share" data-el="share"><button type="button" class="ui-key ui-key--primary share-big" data-el="copy"></button><div class="endless-best" data-el="endlessBest" hidden></div><button type="button" class="ui-key ui-key--endless endless-go" data-el="endlessBtn" hidden></button><button type="button" class="ui-key ui-key--secondary endless-back" data-el="endlessBack" hidden></button></div>
           <div class="stats" data-el="stats" hidden></div>
-          <div class="result-manual"><button type="button" class="fm-end" data-el="manualEndBtn"><span class="fm-end-top"><span class="fm-end-book" data-el="manualEndBook"><span class="hud-book-badge" data-el="manualEndBadge" hidden></span></span><span class="fm-end-text"><strong data-el="manualEndTitle">Card Catalog</strong><span class="fm-end-sub" data-el="manualEndSub"></span></span></span><span class="fm-end-photos" data-el="manualEndPhotos" hidden></span></button></div>
+          <div class="result-catalog"><button type="button" class="cc-end" data-el="catalogEndBtn"><span class="cc-end-top"><span class="cc-end-book" data-el="catalogEndBook"><span class="hud-catalog-badge" data-el="catalogEndBadge" hidden></span></span><span class="cc-end-text"><strong data-el="catalogEndTitle">Card Catalog</strong><span class="cc-end-sub" data-el="catalogEndSub"></span></span></span><span class="cc-end-photos" data-el="catalogEndPhotos" hidden></span></button></div>
           <div class="result-links" data-el="resultLinks"></div>
           <button type="button" class="ui-key ui-key--quiet eod-hide" data-el="eodHide" aria-label="Hide this card to look at the world behind it">hide ▾</button>
           <div class="build-tag" data-el="buildTag"><span class="build-wm" data-wm="nullion">nullion</span> v${VERSION} · ${BANK_LABEL}</div>
@@ -98,7 +98,7 @@ export interface EndCardHost {
   clock(): number;
   /** A visible message (a stats file that could not be read). */
   notify(message: string, kind: 'info' | 'error'): void;
-  openManual(): void;
+  openCatalog(): void;
   /** Endless's last screen: how far the top bar is in and how dark the picture is (0 to 1), and how far the card is above its place under the bar
    *  (in pixels; null where there are no words to scroll back to), or null when it is gone. */
   ending(at: { down: number; dim: number; above: number | null } | null): void;
@@ -198,7 +198,7 @@ function whiteOutFrom(el: HTMLElement) {
 
 /**
  * The end-of-day card: the day's backtrace (rows, answer sheets), the share text and button, the lifetime stats,
- * the Field Manual button and the next-puzzle countdown. Daily shows the plain backtrace; the strike modes show the
+ * the Card Catalog button and the next-puzzle countdown. Daily shows the plain backtrace; the strike modes show the
  * KERNEL PANIC headline and a capped glyph row (`ModeRules`). It owns the card's DOM; the HUD builds and shows it
  * with `show`, ticks `updateNextDay` and `reset`s it for a new game.
  */
@@ -214,11 +214,11 @@ const CARD_ELS = [
   'eodShow',
   'eodStack',
   'headline',
-  'manualEndBadge',
-  'manualEndBook',
-  'manualEndBtn',
-  'manualEndPhotos',
-  'manualEndSub',
+  'catalogEndBadge',
+  'catalogEndBook',
+  'catalogEndBtn',
+  'catalogEndPhotos',
+  'catalogEndSub',
   'nextDay',
   'puzzleNo',
   'record',
@@ -255,19 +255,19 @@ export class EndCard {
     this.els.nextDay.textContent = text('end-card.next.waiting');
     // The word "nullion" is always the title's pixel face; the puzzle number joins it in build().
     for (const w of el.querySelectorAll<HTMLElement>('[data-wm]')) w.replaceChildren(wordmarkCanvas(w.dataset.wm!, w.classList.contains('build-wm') ? 1 : 3));
-    // The Field Manual: the HUD's own book (and its unread badge), the logged count beside it, and still photos of
+    // The Card Catalog: the HUD's own book (and its unread badge), the logged count beside it, and still photos of
     // the most recently logged specimens under it.
-    this.els.manualEndBook.prepend(manualIconSvg(32));
-    this.els.manualEndBtn.addEventListener('click', () => host.openManual());
-    const syncManualBadges = () => {
-      const unread = manualStore.unreadCount();
-      const found = manualStore.foundCount();
-      setSqText(this.els.manualEndSub, found > 0 ? text('end-card.manual.found', { found }) : text('end-card.manual.none'));
-      this.els.manualEndBadge.textContent = String(unread);
-      this.els.manualEndBadge.hidden = unread === 0;
-      this.els.manualEndBtn.setAttribute('aria-label', unread > 0 ? `Card Catalog (${unread} new)` : 'Card Catalog');
-      const recent = manualStore.recentSightings(MANUAL_PHOTOS);
-      this.els.manualEndPhotos.replaceChildren(
+    this.els.catalogEndBook.prepend(catalogIconSvg(32));
+    this.els.catalogEndBtn.addEventListener('click', () => host.openCatalog());
+    const syncCatalogBadges = () => {
+      const unread = catalogStore.unreadCount();
+      const found = catalogStore.foundCount();
+      setSqText(this.els.catalogEndSub, found > 0 ? text('end-card.catalog.found', { found }) : text('end-card.catalog.none'));
+      this.els.catalogEndBadge.textContent = String(unread);
+      this.els.catalogEndBadge.hidden = unread === 0;
+      this.els.catalogEndBtn.setAttribute('aria-label', unread > 0 ? `Card Catalog (${unread} new)` : 'Card Catalog');
+      const recent = catalogStore.recentSightings(CATALOG_PHOTOS);
+      this.els.catalogEndPhotos.replaceChildren(
         ...recent.map(({ entryId, layer }) => {
           const frame = document.createElement('span');
           frame.className = 'fm-photo';
@@ -275,10 +275,10 @@ export class EndCard {
           return frame;
         }),
       );
-      this.els.manualEndPhotos.hidden = recent.length === 0;
+      this.els.catalogEndPhotos.hidden = recent.length === 0;
     };
-    syncManualBadges();
-    manualStore.subscribe(syncManualBadges);
+    syncCatalogBadges();
+    catalogStore.subscribe(syncCatalogBadges);
     this.els.eodHide.addEventListener('click', () => {
       const { endTop } = this.els;
       if (!this.ending || endTop.hidden) return this.stow(true);

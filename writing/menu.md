@@ -19,7 +19,7 @@ status: draft
 
 Restart
 
-## menu.manual
+## menu.catalog
 where: a small menu button that opens the Card Catalog, in the daily game
 when: the menu is open during the day
 max: 16

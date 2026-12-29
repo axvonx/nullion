@@ -12,7 +12,7 @@ import { rgbOf } from '#src/math/color';
  * triangle a frame. Where that can't be drawn (no WebGL 2, no float textures, graphics taken away) a picture of it stands in.
  */
 const BASE = `${import.meta.env.BASE_URL}ending/`;
-/** A room's square picture (scripts/world3d/ending.mjs). */
+/** A room's square picture (scripts/world/ending.mjs). */
 export const roomPicture = (id: LayerId, side: 1024 | 1536): string => `${BASE}${id}-${side}.webp`;
 
 /** The hole is the Landauer room: the rings are the ones above it. */

@@ -1,4 +1,4 @@
-/* Player icon in the top-left dock, beside .hud-book (docs/ui-style.md §7, §10). The canvas is larger than the
+/* Player icon in the top-left dock, beside .hud-catalog (docs/ui-style.md §7, §10). The canvas is larger than the
    button so the morph's bump and sparkles can spill past it without moving the dock. */
 .hud-player { padding: 0; cursor: pointer; }
 .hud-player-cv {

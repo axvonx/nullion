@@ -26,10 +26,10 @@ import { mountTactileChrome } from './tactile';
 import { TitleLogo } from './title-logo';
 import { titlePlace } from './title-place';
 import { LayerStack } from './layer-stack';
-import { manualIconSvg } from './manual-icon';
-import { Finder, isFinderKey } from '#src/ui/manual/finder';
-import { FieldManual } from '#src/ui/manual/manual';
-import { manualEntryById, manualStore } from '#src/game/manual';
+import { catalogIconSvg } from './catalog-icon';
+import { Finder, isFinderKey } from '#src/ui/catalog/finder';
+import { CardCatalog } from '#src/ui/catalog/card-catalog';
+import { catalogEntryById, catalogStore } from '#src/game/catalog';
 import { sound } from '#src/audio/sound';
 import { bankChipsFor, bankHintFor, bankSourcesFor, bankSubtitleFor } from '#src/data/bank';
 import { PromptInfo, pixelIcon } from './prompt-info';
@@ -139,8 +139,8 @@ const HUD_ELS = [
   'form',
   'hearts',
   'helpBtn',
-  'hudBook',
-  'hudBookBadge',
+  'hudCatalog',
+  'hudCatalogBadge',
   'notice',
   'noticeClose',
   'noticeText',
@@ -213,7 +213,7 @@ export class Hud {
   private readonly menu: GameMenu;
   private titleLogo: TitleLogo;
   private layerStack: LayerStack;
-  private manual: FieldManual;
+  private catalog: CardCatalog;
   private readonly finder: Finder;
   private titleOpen = false;
   /** The first-run intro, while its layer is up; and whether it still holds the title screen back. */
@@ -246,7 +246,7 @@ export class Hud {
     mount.innerHTML = `
       <canvas class="scene" aria-label="Your cursor descending through the software stack"></canvas>
       <header class="bar" data-el="bar">
-        <span class="bar-left float" data-el="barLeft"><button type="button" class="hud-book" data-el="hudBook" aria-label="Card Catalog"><span class="hud-book-badge" data-el="hudBookBadge" hidden></span></button><button type="button" class="ui-key ui-key--icon help-btn" data-el="helpBtn" aria-label="How to play" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">?</button></span>
+        <span class="bar-left float" data-el="barLeft"><button type="button" class="hud-catalog" data-el="hudCatalog" aria-label="Card Catalog"><span class="hud-catalog-badge" data-el="hudCatalogBadge" hidden></span></button><button type="button" class="ui-key ui-key--icon help-btn" data-el="helpBtn" aria-label="How to play" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">?</button></span>
         <span class="bar-mid"><span class="chip slots float" data-el="slots" aria-label="Round scores"></span><span class="chip hearts float" data-el="hearts" hidden></span></span>
       </header>
       <div class="notice" data-el="notice" role="alert" hidden><span data-el="noticeText"></span><button type="button" class="ui-key ui-key--icon notice-close" data-el="noticeClose" aria-label="Dismiss">×</button></div>
@@ -330,7 +330,7 @@ ${REVEAL_HTML}`;
       game: () => this.game,
       clock: () => this.clock(),
       notify: (message, kind) => this.notify(message, kind),
-      openManual: () => this.openManual(),
+      openCatalog: () => this.openCatalog(),
       endless: () => this.endless(),
       ending: (at) => {
         this.root.classList.toggle('end-up', at !== null);
@@ -375,22 +375,22 @@ ${REVEAL_HTML}`;
       notify: (message, kind) => this.notify(message, kind),
     });
     this.tableCheck = new TableCheck(mount, () => this.scene);
-    this.manual = new FieldManual(document.body); // above the HUD's stacking context (and the debug inspector)
-    this.finder = new Finder(document.body, { open: (entryId) => this.openManual(entryId) });
+    this.catalog = new CardCatalog(document.body); // above the HUD's stacking context (and the debug inspector)
+    this.finder = new Finder(document.body, { open: (entryId) => this.openCatalog(entryId) });
     window.addEventListener('keydown', (ev) => {
       if (this.root.isConnected && isFinderKey(ev) && this.find()) ev.preventDefault(); // else it is the browser's
     });
-    this.els.hudBook.prepend(manualIconSvg(32));
-    this.els.hudBook.addEventListener('click', () => this.openManual());
-    const syncManualBadges = () => {
-      const unread = manualStore.unreadCount();
-      this.els.hudBookBadge.textContent = String(unread);
-      this.els.hudBookBadge.hidden = unread === 0;
-      this.els.hudBook.classList.toggle('has-unread', unread > 0);
-      this.els.hudBook.setAttribute('aria-label', unread > 0 ? `Card Catalog (${unread} new)` : 'Card Catalog');
+    this.els.hudCatalog.prepend(catalogIconSvg(32));
+    this.els.hudCatalog.addEventListener('click', () => this.openCatalog());
+    const syncCatalogBadges = () => {
+      const unread = catalogStore.unreadCount();
+      this.els.hudCatalogBadge.textContent = String(unread);
+      this.els.hudCatalogBadge.hidden = unread === 0;
+      this.els.hudCatalog.classList.toggle('has-unread', unread > 0);
+      this.els.hudCatalog.setAttribute('aria-label', unread > 0 ? `Card Catalog (${unread} new)` : 'Card Catalog');
     };
-    syncManualBadges();
-    manualStore.subscribe(syncManualBadges);
+    syncCatalogBadges();
+    catalogStore.subscribe(syncCatalogBadges);
     this.els.titleTag.textContent = text('title.tag');
     this.els.titleStartText.textContent = text('title.start');
     setSqText(this.els.titleTiersHeading, text('title.tiers.heading'));
@@ -402,7 +402,7 @@ ${REVEAL_HTML}`;
       game: () => this.game,
       clock: () => this.clock(),
       busy: () => this.isBusy() || (this.house.isOpen && !(this.card.isShown && !this.card.isStowed)),
-      openManual: () => this.openManual(),
+      openCatalog: () => this.openCatalog(),
       openSettings: () => prefsMenu.open(),
       runActions: () => {
         const a = this.menuRunActions;
@@ -426,7 +426,7 @@ ${REVEAL_HTML}`;
       s.blur(); // its label stays up while it has the focus, and would hang over the house and the room after it
     });
     this.floatEls = [...mount.querySelectorAll<HTMLElement>('.float')];
-    mountTactileChrome(); // on document.body: the Field Manual mounts there, outside #app
+    mountTactileChrome(); // on document.body: the Card Catalog mounts there, outside #app
     // Lives as long as the page (one Hud per page), so its cleanup is never needed.
     // The zoom first: the viewport tracker converts its pixels with it (and its resize listener runs after).
     mountUiScale();
@@ -487,7 +487,7 @@ ${REVEAL_HTML}`;
   }
 
   private hasOpenOverlay(): boolean {
-    return this.menu.isOpen || this.manual.isOpen || this.finder.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
+    return this.menu.isOpen || this.catalog.isOpen || this.finder.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
   }
 
   /** Something has the keys to itself: a dialog, How to play or the intro. */
@@ -498,9 +498,9 @@ ${REVEAL_HTML}`;
   /** The loading screen is up, or about to be: main.ts says. */
   isLoading: () => boolean = () => false;
 
-  /** The cursor into the search of the Field Manual: its own line while it is open, else the finder over the game. False where neither can be had now. */
+  /** The cursor into the search of the Card Catalog: its own line while it is open, else the finder over the game. False where neither can be had now. */
   private find(): boolean {
-    if (this.manual.isOpen) return this.manual.find();
+    if (this.catalog.isOpen) return this.catalog.find();
     if ((this.isBusy() || (this.finalePlayed && !this.card.isShown) || this.isLoading()) && !this.finder.isOpen) return false;
     this.finder.show();
     return true;
@@ -564,7 +564,7 @@ ${REVEAL_HTML}`;
 
     // Smart-Context prop-snap loop (docs/ui-style.md §7.3): fly photos directly to the top-left Book icon.
     scene.snapTarget = () => {
-      const book = this.els.hudBook;
+      const book = this.els.hudCatalog;
       if (!book || this.canvas.width <= 0 || this.canvas.height <= 0) return null;
       const br = book.getBoundingClientRect();
       const cr = this.canvas.getBoundingClientRect();
@@ -594,7 +594,7 @@ ${REVEAL_HTML}`;
         if (!this.scrollMode || ev.target instanceof HTMLInputElement || ev.target instanceof HTMLSelectElement) return;
         // Panels scroll themselves, as does anything marked `data-own-scroll` (the debug menu and rail: production code
         // never names debug classes, which the deploy's leak check enforces).
-        if (ev.target instanceof Element && ev.target.closest('.panel, [data-own-scroll], .mn, .ui-modal-backdrop')) return;
+        if (ev.target instanceof Element && ev.target.closest('.panel, [data-own-scroll], .cc, .ui-modal-backdrop')) return;
         ev.preventDefault();
         const mult = ev.shiftKey ? 3 : 1;
         nudge((ev.deltaY / rulesFor(this.game?.mode ?? 'daily').scroll.wheelDivisor) * mult);
@@ -614,7 +614,7 @@ ${REVEAL_HTML}`;
         const target = ev.target;
         if (
           target instanceof Element &&
-          target.closest('.panel, [data-own-scroll], .mn, .ui-modal-backdrop, .layer-stack, .bar, input, select, button, a')
+          target.closest('.panel, [data-own-scroll], .cc, .ui-modal-backdrop, .layer-stack, .bar, input, select, button, a')
         ) {
           touchActive = false;
           return;
@@ -643,7 +643,7 @@ ${REVEAL_HTML}`;
     window.addEventListener('touchend', endTouchScroll, { passive: true });
     window.addEventListener('touchcancel', endTouchScroll, { passive: true });
     window.addEventListener('keydown', (ev) => {
-      if (!this.root.isConnected || this.manual.isOpen || this.finder.isOpen) return; // the Field Manual and its finder have the keys while they are open
+      if (!this.root.isConnected || this.catalog.isOpen || this.finder.isOpen) return; // the Card Catalog and its finder have the keys while they are open
       if (ev.key === 'Enter' && !ev.defaultPrevented && !ev.metaKey && !ev.ctrlKey && !ev.altKey && this.reveal.isOpen && !this.hasOpenOverlay() && !this.singularityTriggered && !this.singularity.isActive) {
         // Default Enter to "Unwind further" when nothing else is focused (e.g., after clicking the canvas/background).
         const active = document.activeElement;
@@ -687,13 +687,13 @@ ${REVEAL_HTML}`;
    * - Never interrupt an active prompt clock (`reading` / `answering`).
    * - Never replace something that is open: the finder with what is typed in it, a page being read, a dialog.
    * - Only for the rarities chosen in Settings (`prefs.catalogOpens`): common finds would open it again and again.
-   * - When idle/exploring (stowed Reveal, End Card, Title, Scroll mode), open the Field Manual at the new entry.
+   * - When idle/exploring (stowed Reveal, End Card, Title, Scroll mode), open the Card Catalog at the new entry.
    */
   private onPropSnapLanded(entryId: string) {
-    const entry = manualEntryById(entryId);
+    const entry = catalogEntryById(entryId);
     enforce(entry, `hud: a photo landed of ${entryId}, which has no page`);
     this.onPropCollect?.();
-    const book = this.els.hudBook;
+    const book = this.els.hudCatalog;
     if (book && !reducedMotion()) {
       book.classList.remove('is-catching');
       void book.offsetWidth;
@@ -702,7 +702,7 @@ ${REVEAL_HTML}`;
     const phase = this.game?.phase.kind;
     const timerActive = phase === 'reading' || phase === 'answering';
     if (!timerActive && !this.hasOpenOverlay() && prefs.get().catalogOpens.includes(entry.rarity)) {
-      this.openManual(entryId);
+      this.openCatalog(entryId);
     }
   }
 
@@ -1103,9 +1103,9 @@ ${REVEAL_HTML}`;
     };
   }
 
-  /** Whether the Field Manual's card catalog stands over all of the window. */
-  get manualHidesWorld(): boolean {
-    return this.manual.hidesAll;
+  /** Whether the Card Catalog's card catalog stands over all of the window. */
+  get catalogHidesWorld(): boolean {
+    return this.catalog.hidesAll;
   }
 
   /** Whether the world may take steps long enough to be seen: not while the intro's film runs. */
@@ -1681,8 +1681,8 @@ ${REVEAL_HTML}`;
 
   private demoPrompt = '';
 
-  /** Open the Field Manual (used by the title/end-of-day buttons and the debug inspector). */
-  openManual(entryId?: string) {
+  /** Open the Card Catalog (used by the title/end-of-day buttons and the debug inspector). */
+  openCatalog(entryId?: string) {
     this.finder.hide();
     // It opens at the drawer of the layer the player is at; on the title screen they are at none, so it opens where it was left.
     const g = this.game;
@@ -1690,9 +1690,9 @@ ${REVEAL_HTML}`;
     // On the way down the reveal has yet to unseal what the dive passes. Those the cursor has come to are in sight already; the rest stay the reveal's to tell.
     if (g && atLayer && !this.scrollMode && !this.demo && !this.tutorial.isActive) {
       const come = Math.min(layerIndexAt(this.scene!.displayDepth, g.mode), layerIndexAt(g.depth, g.mode));
-      for (const l of layersFor(g.mode).slice(0, come + 1)) manualStore.noteReached(l.id);
+      for (const l of layersFor(g.mode).slice(0, come + 1)) catalogStore.noteReached(l.id);
     }
-    this.manual.open(entryId, atLayer);
+    this.catalog.open(entryId, atLayer);
   }
 
   /** Show a prompt in the console without a running round, even in scroll mode. */

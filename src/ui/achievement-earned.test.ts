@@ -9,7 +9,7 @@ beforeAll(() => {
   HTMLCanvasElement.prototype.toDataURL = () => 'data:,';
 });
 
-const views = () => placeholderViews({ days: {}, runs: [], manualFound: 0 }, new Set()).map((a) => ({ ...a, earned: true, unread: true }));
+const views = () => placeholderViews({ days: {}, runs: [], catalogFound: 0 }, new Set()).map((a) => ({ ...a, earned: true, unread: true }));
 
 describe('earning achievements', () => {
   it('folds all but the three rarest into one "+n more" toast, shown first', () => {

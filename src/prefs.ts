@@ -1,6 +1,6 @@
 import { InvalidRecord, store, type Codec } from './storage';
 import { DEFAULT_SEARCH_ENGINE, engineOf, type SearchEngineId } from './search';
-import { MANUAL_RARITY_IDS, type ManualRarity } from '#src/data/manual-format';
+import { RARITY_IDS, type Rarity } from '#src/data/catalog-format';
 import type { SoundMode, VolumeLevel } from '#src/audio/sound';
 
 export type MotionPref = 'system' | 'full' | 'reduced';
@@ -18,7 +18,7 @@ export interface Prefs {
   /** Where answer links on the end card search (src/search.ts). An unknown stored value reads as the default. */
   searchEngine: SearchEngineId;
   /** The rarities whose finds open the Card Catalog at its page, commonest first. None: it never opens by itself. */
-  catalogOpens: readonly ManualRarity[];
+  catalogOpens: readonly Rarity[];
 }
 
 export const DEFAULT_PREFS: Prefs = { autocorrect: 'confirm', sound: 'full', volume: 3, motion: 'system', searchEngine: DEFAULT_SEARCH_ENGINE, catalogOpens: ['legendary', 'mythic', 'error'] };
@@ -30,10 +30,10 @@ function oneOf<T extends string>(field: string, v: unknown, allowed: readonly T[
 }
 
 /** Any number of the rarities, in their own order. */
-function raritiesOf(field: string, v: unknown): ManualRarity[] {
+function raritiesOf(field: string, v: unknown): Rarity[] {
   if (!Array.isArray(v)) throw new InvalidRecord(`${field} is ${JSON.stringify(v)}, not a list`);
-  const picked = new Set(v.map((r) => oneOf(field, r, MANUAL_RARITY_IDS)));
-  return MANUAL_RARITY_IDS.filter((r) => picked.has(r));
+  const picked = new Set(v.map((r) => oneOf(field, r, RARITY_IDS)));
+  return RARITY_IDS.filter((r) => picked.has(r));
 }
 
 /** Saved prefs, with the values older builds wrote read as their current names. */

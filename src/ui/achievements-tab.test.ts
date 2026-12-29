@@ -6,7 +6,7 @@ import type { RunResult } from '#src/game/endless-save';
 import { AchievementsTab } from './achievements-tab';
 
 /**
- * The Achievements tab from real records: a perfect day, an Endless run past the Landauer limit and 25 Field Manual
+ * The Achievements tab from real records: a perfect day, an Endless run past the Landauer limit and 25 Card Catalog
  * entries, computed by the achievement logic and drawn as the tab. Each plate's state and tier must follow.
  */
 
@@ -21,7 +21,7 @@ const LANDAUER_AT = Date.UTC(2026, 11, 1);
 const records: AchievementRecords = {
   days: { [String(PERFECT_DAY)]: { d: 91, t: Array(7).fill('bitflip') } },
   runs: [{ at: LANDAUER_AT, s: 7, d: 2500, t: { bitflip: 3 }, m: 1, h: 2 } satisfies RunResult],
-  manualFound: 25,
+  catalogFound: 25,
 };
 
 function setup(opened: Set<string>) {

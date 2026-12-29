@@ -20,7 +20,7 @@ export interface Plan {
   readonly px: number;
 }
 
-/** Taller than this, a screen gets the phone's house (the rooms change over at the same shape: render/world3d/picture.ts). */
+/** Taller than this, a screen gets the phone's house (the rooms change over at the same shape: render/world/picture.ts). */
 const UPRIGHT = 1.1;
 /** Never drawn finer than this many screen pixels, however small the window. */
 const LEAST = 1.5;

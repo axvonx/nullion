@@ -5,7 +5,7 @@ import { bankTestSet } from '#src/test-support/bank-set';
 import { Game } from '#src/game/game';
 import type { StatsOutcome } from '#src/game/stats';
 import { looks } from '#src/looks';
-import { manualStore } from '#src/game/manual';
+import { catalogStore } from '#src/game/catalog';
 import { END_CARD_HTML, EndCard, type RecordRow , type EndlessHook } from './end-card';
 
 /** The end card on its own: its rows, headline, stats and countdown, with a stand-in host. */
@@ -33,7 +33,7 @@ function setup(game?: Game, endless: EndlessHook | null = null) {
     game: () => game,
     clock: () => now,
     notify: (m) => notes.push(m),
-    openManual: () => undefined,
+    openCatalog: () => undefined,
     endless: () => endless,
     ending: () => undefined,
     atEnd: () => true,
@@ -46,20 +46,20 @@ const ROWS: RecordRow[] = [{ kind: 'answer', tier: 'race', name: 'mutex', pushed
 const stats = { played: 4, streak: 3, bestStreak: 5, avgDepth: 33, bestDepth: 61, tiers: Object.fromEntries(TIER_IDS.map((t, i) => [t, i])) } as never;
 
 describe('EndCard', () => {
-  it('the Field Manual block shows the book, its unread count and a photo per recently logged page', () => {
-    manualStore.reset();
+  it('the Card Catalog block shows the book, its unread count and a photo per recently logged page', () => {
+    catalogStore.reset();
     try {
       const t = setup();
-      expect(t.q('[data-el="manualEndPhotos"]').hidden).toBe(true);
-      expect(t.q('[data-el="manualEndBadge"]').hidden).toBe(true);
-      expect(t.q('[data-el="manualEndBook"] svg')).not.toBeNull();
-      manualStore.log('cerberus-kernel-entry', 'ring-2');
-      expect(t.q('[data-el="manualEndPhotos"]').hidden).toBe(false);
-      expect(t.q('[data-el="manualEndPhotos"]').querySelectorAll('.fm-photo canvas')).toHaveLength(1);
-      expect(t.q('[data-el="manualEndBadge"]').textContent).toBe('1');
-      expect(t.q('[data-el="manualEndBtn"]').getAttribute('aria-label')).toBe('Card Catalog (1 new)');
+      expect(t.q('[data-el="catalogEndPhotos"]').hidden).toBe(true);
+      expect(t.q('[data-el="catalogEndBadge"]').hidden).toBe(true);
+      expect(t.q('[data-el="catalogEndBook"] svg')).not.toBeNull();
+      catalogStore.log('cerberus-kernel-entry', 'ring-2');
+      expect(t.q('[data-el="catalogEndPhotos"]').hidden).toBe(false);
+      expect(t.q('[data-el="catalogEndPhotos"]').querySelectorAll('.fm-photo canvas')).toHaveLength(1);
+      expect(t.q('[data-el="catalogEndBadge"]').textContent).toBe('1');
+      expect(t.q('[data-el="catalogEndBtn"]').getAttribute('aria-label')).toBe('Card Catalog (1 new)');
     } finally {
-      manualStore.reset();
+      catalogStore.reset();
     }
   });
 
@@ -297,7 +297,7 @@ describe('EndCard', () => {
       game: () => undefined,
       clock: () => T0,
       notify: () => undefined,
-      openManual: () => undefined,
+      openCatalog: () => undefined,
       endless: () => null,
       ending: () => undefined,
       atEnd: () => true,

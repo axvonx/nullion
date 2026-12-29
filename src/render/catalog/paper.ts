@@ -1,5 +1,5 @@
 import { RARITY_INK, YELLOW } from '#src/palette';
-import type { ManualRarity } from '#src/game/manual';
+import type { Rarity } from '#src/game/catalog';
 import { type Dice, type Pen2D, sheet } from './kit';
 import { rng } from '#src/math/hash';
 
@@ -9,7 +9,7 @@ export const SERIF = '"TeX Gyre Termes"', TYPED = '"Courier Prime"', PIXEL = '"V
 export const INK = '#1c130a', RED = '#b0302a', BLUE = 'rgb(44,58,112)', LABEL = '#efe3c4';
 
 /** The letter each rarity has on its key. */
-export const LETTER: Readonly<Record<ManualRarity, string>> = { common: 'C', uncommon: 'U', rare: 'R', epic: 'E', legendary: 'L', mythic: 'M', error: '' };
+export const LETTER: Readonly<Record<Rarity, string>> = { common: 'C', uncommon: 'U', rare: 'R', epic: 'E', legendary: 'L', mythic: 'M', error: '' };
 export const SLABS = ['#12b5c4', '#e8246c', '#23242c'] as const;
 
 /** Fibres, a few specks, and edges browned by handling. */
@@ -106,7 +106,7 @@ export function mess(g: Pen2D, w: number, h: number, n: number): void {
 
 let scrap: HTMLCanvasElement | null = null;
 /** A rarity's key drawn flat, for paper. */
-export function badge(g: Pen2D, rarity: ManualRarity, x: number, y: number, h: number): void {
+export function badge(g: Pen2D, rarity: Rarity, x: number, y: number, h: number): void {
   g.save();
   g.translate(x, y);
   if (rarity === 'error') {

@@ -4,7 +4,7 @@ import { LAYER_ART } from '#src/layers/index';
 import { GLYPH_H, GLYPH_W, SPACE_W, LETTERS, lineWidth } from '#src/render/pixel-letters';
 import { toCss } from './ui-scale';
 
-/** Each room's little picture (cut out of its still by scripts/world3d/thumbs.py). */
+/** Each room's little picture (cut out of its still by scripts/world/thumbs.py). */
 const THUMBS = Object.fromEntries(
   Object.entries(import.meta.glob<string>('./layer-thumbs/*.webp', { eager: true, import: 'default', query: '?url&no-inline' })).map(([path, url]) => [
     path.slice('./layer-thumbs/'.length, -'.webp'.length),

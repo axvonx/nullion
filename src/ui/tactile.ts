@@ -10,7 +10,7 @@ let glitchSeq = 0;
 
 /**
  * Central tactile chrome delegation (docs/ui-style.md §4.2):
- * 1. Crisp chiptune micro-foley on every `.ui-key`, switch detent, volume bar, and the Field Manual's close key and card keys.
+ * 1. Crisp chiptune micro-foley on every `.ui-key`, switch detent, volume bar, and the Card Catalog's close key and card keys.
  * 2. Rare (~10%, 1.8 s cooldown, strictly off under reduced motion) 90–140 ms non-strobing glitch easter egg
  *    on `.ui-key` presses.
  */
@@ -18,7 +18,7 @@ export function mountTactileChrome(root: HTMLElement = document.body): () => voi
   const onClick = (ev: MouseEvent) => {
     const target =
       ev.target instanceof Element
-        ? ev.target.closest<HTMLElement>('.ui-key, .ks-stop, .vol-bar, .multi-key, .mn-close, .mn-step')
+        ? ev.target.closest<HTMLElement>('.ui-key, .ks-stop, .vol-bar, .multi-key, .cc-close, .cc-step')
         : null;
     if (!target || target.matches(':disabled, [aria-disabled="true"]')) return;
 

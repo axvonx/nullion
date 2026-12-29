@@ -59,7 +59,7 @@ Everything below was checked at a phone's size on a computer only.
 - **Three critters look different in the manual's stills and in the rooms:** the Bounce frog, the Step-and-repeat mushroom and the
   Callout turtle. Recommended: version 2 in the rooms and models, as you picked. Compare in `.lavish/fidelity/ideas/versions/`.
 - **Five plain emoji words still pay 8 frames:** doctor, boat, truck, mailbox, scooter. Unicode counts those emoji as used less than most.
-- **Some Field Manual pages name deeper layers** that the sealed drawers keep secret (Lock Ness mentions SMRAM). Fine, or reword?
+- **Some Card Catalog pages name deeper layers** that the sealed drawers keep secret (Lock Ness mentions SMRAM). Fine, or reword?
 - **The Void's hole** (debug only) sits over the share button on a phone. It needs a place of its own before it ships.
 - **`su` and `tp` → `.su` and `.tp`** (top-level-domain)? Two confirmed names only you can change; every other one has its dot.
 - **malware-type's Bit Flip, Warhol worm:** already live, but it was the pipeline's own pick. Confirm or swap.
@@ -77,7 +77,7 @@ Everything below was checked at a phone's size on a computer only.
 - `writing/VOICE.md` is yours to write: what the game sounds like.
 - `writing/*.md` is all drafts. Rewrite any string and mark it `status: owner`; agents never overwrite those. Newest: "Check your
   spelling" (`console.md`), the house's three screen-reader labels (`house.md`), the intro (`intro.md`), the Card Catalog and "Takes after" (`cabinet.md`).
-- `writing/manual/`: 597 of 620 pages are in an agent's words (`npm run writing:report -- --pages`), the Audio Driver's included.
+- `writing/catalog/`: 597 of 620 pages are in an agent's words (`npm run writing:report -- --pages`), the Audio Driver's included.
 - The quips on Bit Flip and Works on my machine picks were written from memory; skim for anything wrong.
 
 ## Waiting, no answer needed

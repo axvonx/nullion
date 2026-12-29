@@ -1,0 +1,311 @@
+import { text } from '#src/text';
+import { enforce } from '#src/core/enforce';
+import { STACK_ORDER, type LayerId } from '#src/core/layers';
+import { DEBUG } from '#src/keys';
+import type { CatalogEntry, Rarity } from '#src/data/catalog-format';
+import { CATALOG_ENTRIES, ROOM_CAST } from './catalog-registry';
+import { store as appStore, type Store } from '#src/storage';
+import { CATALOG_V1, CATALOG_V2, split, type CatalogSaveV2, type Stamp } from './catalog-save';
+
+/**
+ * Card Catalog ("MAN(7) · Card Catalog") — Volume I character & specimen registry + persistent discovery store.
+ *
+ * Each entry represents a named critter or prop of the 3D rooms.
+ * An entry has ONE rarity tier across all layers (its shown % is measured: src/game/rarity.ts), and one or more `sightings` ordered
+ * from highest (shallowest) to lowest (deepest) layer. Discovering an entry in any layer unlocks it; spotting it
+ * again in a different layer logs a new sighting and unlocks that layer's appearance in the profile dropdown.
+ *
+ * The entries are Markdown files, writing/catalog/<layer of first sighting>/<id>.md (grammar: src/data/catalog-format.ts, loading
+ * and world checks: catalog-registry.ts). This file holds the lookups and the persistent discovery store.
+ */
+
+export type { CatalogEntry, CatalogKind, Rarity, Sighting, CatalogStatus } from '#src/data/catalog-format';
+
+export interface RarityMeta {
+  id: Rarity;
+  label: string;
+}
+
+export const RARITIES: Record<Rarity, RarityMeta> = {
+  common: { id: 'common', label: 'Common' },
+  uncommon: { id: 'uncommon', label: 'Uncommon' },
+  rare: { id: 'rare', label: 'Rare' },
+  epic: { id: 'epic', label: 'Epic' },
+  legendary: { id: 'legendary', label: 'Legendary' },
+  mythic: { id: 'mythic', label: 'Mythic' },
+  error: { id: 'error', label: 'Error' },
+};
+
+export { CATALOG_ENTRIES };
+
+const LAYER_ORDER = new Map<LayerId, number>(STACK_ORDER.map((id, i) => [id, i]));
+export function layerRank(id: LayerId): number {
+  return LAYER_ORDER.get(id) ?? 999;
+}
+
+const BY_ID = new Map<string, CatalogEntry>(CATALOG_ENTRIES.map((e) => [e.id, e]));
+
+/** `<layer>/<cast key>` to its page. */
+const BY_CAST = new Map(CATALOG_ENTRIES.flatMap((e) => e.sightings.map((s) => [`${s.layer}/${s.castKey}`, e] as const)));
+
+export function catalogEntryById(id: string): CatalogEntry | undefined {
+  return BY_ID.get(id);
+}
+
+/**
+ * The page of a critter or prop in `room`'s 3D room, by its key there (src/render/world/cast.json). Undefined when it has no page;
+ * a key that is not in the room at all is a bug and throws.
+ */
+export function entryForCast(key: string, room: LayerId): CatalogEntry | undefined {
+  enforce(ROOM_CAST.get(room)?.has(key), `catalog: ${key} is not in the ${room} room (src/render/world/cast.json)`);
+  return BY_CAST.get(`${room}/${key}`);
+}
+
+// -----------------------------------------------------------------------------
+// Persistent discovery store (save v2, src/game/catalog-save.ts) + debug "Unlock all" overlay.
+
+export interface LogResult {
+  isNewEntry: boolean;
+  isNewLayer: boolean;
+}
+
+/** Where a sighting happens, supplied by the app (main.ts): today's puzzle and the prompt being answered, if any. */
+export interface SightingContext {
+  puzzle: number | null;
+  prompt?: string;
+}
+
+export interface CatalogStoreOptions {
+  now: () => number;
+  /** Production migrates the shared v1 key once; debug builds leave it alone (they never own a real player's save). */
+  migrateV1: boolean;
+}
+
+const wetKey = (entryId: string, layer: LayerId) => `${entryId}|${layer}`;
+
+export class CatalogStore {
+  private found = new Map<string, Map<LayerId, Stamp>>();
+  private wet = new Set<string>();
+  private reached = new Set<LayerId>();
+  /** What the save holds of pages and appearances there are no more (the 2D world's): neither shown nor counted, and written back as it was. */
+  private gone: Pick<CatalogSaveV2, 'seen' | 'wet'> = { seen: {}, wet: [] };
+  private debugUnlockAll = false;
+  private listeners = new Set<() => void>();
+  private context: () => SightingContext = () => ({ puzzle: null });
+  private loadNotice: string | undefined;
+
+  constructor(
+    private store: Store,
+    private opts: CatalogStoreOptions = { now: Date.now, migrateV1: false },
+  ) {
+    this.load();
+  }
+
+  /** Read v2 (or migrate v1). A corrupt save is quarantined and reported once via takeLoadNotice(); unavailable
+   *  storage is "no save". */
+  private load() {
+    let r = this.store.record('manual.v2', CATALOG_V2, { callerReports: true }).read();
+    let fromV1 = false;
+    if (r.kind === 'none' && this.opts.migrateV1) {
+      r = this.store.record('manual.v1', CATALOG_V1, { callerReports: true }).read();
+      fromV1 = r.kind === 'ok';
+    }
+    if (r.kind === 'none') return;
+    if (r.kind === 'invalid') {
+      this.loadNotice = text('notices.catalog.unreadable', { reason: r.reason });
+      return;
+    }
+    const { here, gone } = split(r.value, (id, layer) => BY_ID.get(id)?.sightings.some((x) => x.layer === layer) ?? false);
+    this.gone = gone;
+    for (const [id, layers] of Object.entries(here.seen)) this.found.set(id, new Map(Object.entries(layers) as [LayerId, Stamp][]));
+    // A page found only where it stands no more stays found: it is shown where it still stands.
+    for (const [id, layers] of Object.entries(gone.seen)) {
+      const entry = BY_ID.get(id), stamp = Object.values(layers)[0];
+      if (entry && stamp && !this.found.has(id)) this.found.set(id, new Map([[entry.sightings[0]!.layer, stamp]]));
+    }
+    for (const w of here.wet) this.wet.add(w);
+    for (const l of r.value.reached ?? []) if (LAYER_ORDER.has(l as LayerId)) this.reached.add(l as LayerId);
+    if (fromV1) {
+      this.save();
+      this.store.record('manual.v1', CATALOG_V1).remove();
+    }
+  }
+
+  private save() {
+    const { gone } = this, seen = { ...gone.seen };
+    for (const [id, layers] of this.found) seen[id] = { ...gone.seen[id], ...Object.fromEntries(layers) };
+    const obj: CatalogSaveV2 = {
+      v: 2,
+      seen,
+      wet: [...gone.wet, ...this.wet],
+      reached: [...this.reached],
+    };
+    this.store.record('manual.v2', CATALOG_V2).write(obj); // unavailable or full: this page still has it
+  }
+
+  /** The load problem to show the player, once. */
+  takeLoadNotice(): string | undefined {
+    const n = this.loadNotice;
+    this.loadNotice = undefined;
+    return n;
+  }
+
+  setContext(fn: () => SightingContext) {
+    this.context = fn;
+  }
+
+  private emit() {
+    for (const fn of this.listeners) fn();
+  }
+
+  subscribe(fn: () => void): () => void {
+    this.listeners.add(fn);
+    return () => this.listeners.delete(fn);
+  }
+
+  /** Record a sighting of `entryId` at `layer`. The first sighting of each appearance is stamped and starts wet. */
+  log(entryId: string, layer: LayerId): LogResult {
+    const entry = BY_ID.get(entryId);
+    enforce(entry, `catalog: log() of unknown entry ${entryId}`);
+    enforce(entry.sightings.some((s) => s.layer === layer), `catalog: ${entryId} has no appearance in ${layer}`);
+    let layers = this.found.get(entryId);
+    const isNewEntry = !layers || layers.size === 0;
+    if (!layers) {
+      layers = new Map();
+      this.found.set(entryId, layers);
+    }
+    const isNewLayer = !layers.has(layer);
+    this.noteReached(layer);
+    if (isNewLayer) {
+      const c = this.context();
+      layers.set(layer, { at: this.opts.now(), puzzle: c.puzzle, ...(c.prompt ? { prompt: c.prompt } : {}) });
+      this.wet.add(wetKey(entryId, layer));
+      this.save();
+      this.emit();
+    }
+    return { isNewEntry, isNewLayer };
+  }
+
+  /** The cursor reached `layer` (or something there was logged): its chapter unseals for good. */
+  noteReached(layer: LayerId) {
+    if (this.reached.has(layer)) return;
+    this.reached.add(layer);
+    this.save();
+    this.emit();
+  }
+
+  /** Whether `layer`'s chapter is unsealed. The first layer of every stack is where play starts. */
+  hasReached(layer: LayerId): boolean {
+    return this.debugUnlockAll || layer === 'application' || layer === 'internet' || this.reached.has(layer);
+  }
+
+  /** The stamp for an appearance's first sighting, if it has been seen. */
+  firstSeen(entryId: string, layer: LayerId): Stamp | undefined {
+    return this.found.get(entryId)?.get(layer);
+  }
+
+  /** A stamp logged but whose page has not been looked at yet. */
+  isWet(entryId: string, layer: LayerId): boolean {
+    return this.wet.has(wetKey(entryId, layer));
+  }
+
+  isFound(entryId: string): boolean {
+    if (this.debugUnlockAll) return BY_ID.has(entryId);
+    return (this.found.get(entryId)?.size ?? 0) > 0;
+  }
+
+  hasLayer(entryId: string, layer: LayerId): boolean {
+    if (this.debugUnlockAll) return BY_ID.get(entryId)?.sightings.some((s) => s.layer === layer) ?? false;
+    return this.found.get(entryId)?.has(layer) ?? false;
+  }
+
+  /** Discovered layers for `entryId`, ordered highest (shallowest) first. */
+  foundLayers(entryId: string): LayerId[] {
+    const entry = BY_ID.get(entryId);
+    if (!entry) return [];
+    if (this.debugUnlockAll) return entry.sightings.map((s) => s.layer);
+    const layers = this.found.get(entryId);
+    if (!layers) return [];
+    return entry.sightings.map((s) => s.layer).filter((l) => layers.has(l));
+  }
+
+  highestFoundLayer(entryId: string): LayerId | undefined {
+    const layers = this.foundLayers(entryId);
+    if (!layers.length) return undefined;
+    return layers.slice().sort((a, b) => layerRank(a) - layerRank(b))[0];
+  }
+
+  /** An entry with any wet stamp. */
+  isUnread(entryId: string): boolean {
+    for (const w of this.wet) if (w.startsWith(`${entryId}|`)) return true;
+    return false;
+  }
+
+  /** Viewing an entry's page dries all of its stamps. */
+  markRead(entryId: string) {
+    let changed = false;
+    for (const w of [...this.wet])
+      if (w.startsWith(`${entryId}|`)) {
+        this.wet.delete(w);
+        changed = true;
+      }
+    if (!changed) return;
+    this.save();
+    this.emit();
+  }
+
+  /** Up to `n` logged entries, newest first, each by its most recently logged appearance (stamps without a time,
+   *  from a v1 save, count as oldest). Under debug unlock-all, the registry's first `n` entries at their first layer. */
+  recentSightings(n: number): { entryId: string; layer: LayerId }[] {
+    if (this.debugUnlockAll) return CATALOG_ENTRIES.slice(0, n).map((e) => ({ entryId: e.id, layer: e.sightings[0]!.layer }));
+    const latest: { entryId: string; layer: LayerId; at: number }[] = [];
+    for (const [entryId, layers] of this.found) {
+      let best: { layer: LayerId; at: number } | undefined;
+      for (const [layer, stamp] of layers) {
+        const at = stamp.at ?? -Infinity;
+        if (!best || at > best.at) best = { layer, at };
+      }
+      if (best) latest.push({ entryId, ...best });
+    }
+    return latest
+      .sort((a, b) => b.at - a.at)
+      .slice(0, n)
+      .map(({ entryId, layer }) => ({ entryId, layer }));
+  }
+
+  /** Entries with any wet stamp. */
+  unreadCount(): number {
+    return new Set([...this.wet].map((w) => w.slice(0, w.indexOf('|')))).size;
+  }
+
+  foundCount(): number {
+    if (this.debugUnlockAll) return CATALOG_ENTRIES.length;
+    let n = 0;
+    for (const layers of this.found.values()) if (layers.size > 0) n++;
+    return n;
+  }
+
+  get isDebugUnlocked(): boolean {
+    return this.debugUnlockAll;
+  }
+
+  /** Debug-only: reveal all entries & layers without mutating the player's saved discoveries. */
+  setDebugUnlockAll(on: boolean) {
+    if (this.debugUnlockAll === on) return;
+    this.debugUnlockAll = on;
+    this.emit();
+  }
+
+  /** Clear all saved discoveries and stamps. */
+  reset() {
+    this.found.clear();
+    this.wet.clear();
+    this.reached.clear();
+    this.gone = { seen: {}, wet: [] };
+    this.debugUnlockAll = false;
+    this.save();
+    this.emit();
+  }
+}
+
+export const catalogStore = new CatalogStore(appStore, { now: () => Date.now(), migrateV1: !DEBUG });

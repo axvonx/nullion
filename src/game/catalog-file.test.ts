@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { STACK_ORDER, type LayerId } from '#src/core/layers';
 import { catalog, homes, type Asked, type Seeing } from './catalog-file';
-import { MANUAL_ENTRIES, manualEntryById, type ManualEntry } from './manual';
+import { CATALOG_ENTRIES, catalogEntryById, type CatalogEntry } from './catalog';
 
 const NOW = new Date(2026, 11, 28, 12).getTime(), DAY = 86_400_000;
-const many = MANUAL_ENTRIES.find((e) => homes(e).length >= 4)!, [first, second] = homes(many) as [LayerId, LayerId];
+const many = CATALOG_ENTRIES.find((e) => homes(e).length >= 4)!, [first, second] = homes(many) as [LayerId, LayerId];
 
 /** A player who found these, each in these layers, so many days ago. */
 function player(found: Record<string, { in: LayerId[]; ago?: number; wet?: LayerId[] }>, reached: readonly LayerId[] = STACK_ORDER): Seeing {
@@ -18,8 +18,8 @@ function player(found: Record<string, { in: LayerId[]; ago?: number; wet?: Layer
   };
 }
 const asked = (over: Partial<Asked> = {}): Asked => ({ how: 'layer', which: 'all', turned: false, query: '', ...over });
-const by = (how: Asked['how'], n: number) => MANUAL_ENTRIES.filter((e) => homes(e).length === 1 && (how !== 'rarity' || e.rarity === 'common')).slice(0, n);
-const everywhere = (list: readonly ManualEntry[]) => Object.fromEntries(list.map((e) => [e.id, { in: homes(e) }]));
+const by = (how: Asked['how'], n: number) => CATALOG_ENTRIES.filter((e) => homes(e).length === 1 && (how !== 'rarity' || e.rarity === 'common')).slice(0, n);
+const everywhere = (list: readonly CatalogEntry[]) => Object.fromEntries(list.map((e) => [e.id, { in: homes(e) }]));
 
 describe('the wall by layer', () => {
   it('gives a creature a drawer in every layer it lives in, a visitor in all but its first', () => {
@@ -53,7 +53,7 @@ describe('the wall filed otherwise', () => {
     for (const how of ['name', 'rarity', 'date'] as const) for (const turned of [false, true]) expect(catalog(asked({ how, turned }), s, NOW).at(-1)!.kind).toBe('unfound');
   });
   it('files by date, newest first, and what has no date last', () => {
-    const [a, b, c, d] = by('date', 4) as [ManualEntry, ManualEntry, ManualEntry, ManualEntry];
+    const [a, b, c, d] = by('date', 4) as [CatalogEntry, CatalogEntry, CatalogEntry, CatalogEntry];
     const s = player({ [a.id]: { in: homes(a), ago: 90 }, [b.id]: { in: homes(b), ago: 0 }, [c.id]: { in: homes(c), ago: 3 }, [d.id]: { in: homes(d) } });
     const ids = (turned: boolean) => catalog(asked({ how: 'date', which: 'found', turned }), s, NOW).map((x) => [x.id, x.slots.map((y) => y.entry.id)]);
     expect(ids(false)).toEqual([['today', [b.id]], ['week', [c.id]], ['earlier', [a.id, d.id]]]);
@@ -68,7 +68,7 @@ describe('what is left out', () => {
     expect(catalog(asked({ which: 'new' }), player({}), NOW).map((x) => x.kind)).toEqual(['nothing']);
   });
   it('finds one creature in each of its layers, and says when nothing is found', () => {
-    const e = manualEntryById(many.id)!, s = player({ [e.id]: { in: homes(e) } }), hit = catalog(asked({ query: e.name }), s, NOW);
+    const e = catalogEntryById(many.id)!, s = player({ [e.id]: { in: homes(e) } }), hit = catalog(asked({ query: e.name }), s, NOW);
     expect(hit).toHaveLength(1);
     if (new Set(hit[0]!.slots.map((x) => x.entry)).size === 1) expect(hit[0]!.slots.map((x) => x.layer)).toEqual(homes(e));
     expect(catalog(asked({ query: 'zzzzqqqq' }), s, NOW).map((x) => x.kind)).toEqual(['nothing']);

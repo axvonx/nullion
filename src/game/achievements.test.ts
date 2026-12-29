@@ -19,7 +19,7 @@ import type { DayResult } from './stats';
 
 const day = (d: number, t: (TierId | null)[]): DayResult => ({ d, t });
 const run = (at: number, d: number): RunResult => ({ at, s: 1, d, t: {}, m: 0, h: 3 });
-const rec = (o: Partial<AchievementRecords>): AchievementRecords => ({ days: {}, runs: [], manualFound: 0, ...o });
+const rec = (o: Partial<AchievementRecords>): AchievementRecords => ({ days: {}, runs: [], catalogFound: 0, ...o });
 const def = (id: string, goal: number, progress: AchievementDef['progress'], tier: TierId = 'npe'): AchievementDef => ({ id, group: 'answers', tier, estimate: true, goal, progress });
 
 describe('achievements are computed from records', () => {

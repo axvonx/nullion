@@ -1,5 +1,5 @@
-import type { Framing } from '#src/render/world3d/files';
-import { DRAWN, drawnScale, type Picture } from '#src/render/world3d/picture';
+import type { Framing } from '#src/render/world/files';
+import { DRAWN, drawnScale, type Picture } from '#src/render/world/picture';
 import { BAYER01 } from '#src/math/noise';
 
 /**

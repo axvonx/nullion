@@ -2,7 +2,7 @@ import {
   type BufferGeometry, CircleGeometry, ConeGeometry, CylinderGeometry, ExtrudeGeometry, Group, Mesh, MeshStandardMaterial, type Object3D, PlaneGeometry, Shape, SphereGeometry, type Texture,
   Vector3,
 } from 'three';
-import type { ManualRarity } from '#src/game/manual';
+import type { Rarity } from '#src/game/catalog';
 import { block, holder, type Pen2D, placed, sheet, texture, thing, weld } from './kit';
 import { badge, BLUE, fitted, LABEL, paper, RED, SERIF } from './paper';
 import { write } from './pen';
@@ -12,7 +12,7 @@ import { clamp } from '#src/math/scalar';
 
 /**
  * What stands round the wall: a beam with the line to type on, and the controls. Those have a panel at the right: a dial,
- * a latch, a switch and a drum. A phone has plain buttons in their place (ui/manual/bar.ts), and here only the beam.
+ * a latch, a switch and a drum. A phone has plain buttons in their place (ui/catalog/bar.ts), and here only the beam.
  */
 
 /** The dial's stops, in degrees from the top. */
@@ -33,7 +33,7 @@ const IDLE = '#4a3a26', SLOT = '#1b0f06';
 
 export interface Name {
   name: string;
-  rarity: ManualRarity | null;
+  rarity: Rarity | null;
   fresh: boolean;
 }
 

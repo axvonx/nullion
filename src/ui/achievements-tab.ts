@@ -188,7 +188,7 @@ const GROUP_NAME: Record<AchievementGroup, () => string> = {
   answers: () => text('player.achievements.group.answers'),
   'showing-up': () => text('player.achievements.group.showing-up'),
   endless: () => text('player.achievements.group.endless'),
-  'field-manual': () => text('player.achievements.group.field-manual'),
+  catalog: () => text('player.achievements.group.catalog'),
   secret: () => text('player.achievements.group.secret'),
 };
 

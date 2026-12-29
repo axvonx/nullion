@@ -8,12 +8,12 @@ import type { LayerTheme } from '#src/ui/layer-stack';
 /**
  * Everything the presentation side knows about one layer, in one object per layer (src/layers/<layer-id>.ts).
  * Game rules (order, names, thresholds, modes) stay in src/core/layers.ts; this is how a layer is told on
- * screen and how it sounds. Its room is in src/render/world3d/. The registry (src/layers/index.ts) is typed over every LayerId, so a layer without a module
+ * screen and how it sounds. Its room is in src/render/world/. The registry (src/layers/index.ts) is typed over every LayerId, so a layer without a module
  * is a compile error. Callers read `LAYER_ART[id].<field>` and never switch on a layer id.
  */
 
 export interface LayerArt {
-  /** The Daily layer this one belongs to: the Field Manual files its things under it. */
+  /** The Daily layer this one belongs to: the Card Catalog files its things under it. */
   family: DailyLayerId;
   /** One line a non-systems player can read, shown as you enter the layer. */
   blurb: string;

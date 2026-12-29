@@ -1,9 +1,9 @@
 import type { LayerId } from '#src/core/layers';
-import { pictureFor } from '#src/render/world3d/picture';
-import { StillRoom } from '#src/render/world3d/room';
+import { pictureFor } from '#src/render/world/picture';
+import { StillRoom } from '#src/render/world/room';
 import { sheet } from './canvas';
 
-/** How wide the rooms' stills are (scripts/world3d/stills.mjs). */
+/** How wide the rooms' stills are (scripts/world/stills.mjs). */
 const WIDE = { wide: 480, phone: 195 } as const;
 
 /** Pictures of rooms as this screen frames them, cut from their stills, each as its still arrives. */

@@ -28,13 +28,13 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 ## Commands
 
 - `npm run dev`: dev server with the 🐞 debug inspector (`src/debug/`, see `docs/debug.md`): ` opens it, / searches every control; tabs Now (changes from defaults, pins) · Run · World · Looks · Events (the demos) · Quips · Data. Every control is declared once in `entries.ts`.
-- `npm test`: vitest. Covers core rules, matching, data integrity, obvious-answer checks, the game loop, Field Manual registry/store (`src/game/manual.test.ts`), reaction timelines (`src/render/reaction-fx.test.ts`), reveal layout overlaps (`src/ui/reveal-layout.test.ts`), RHS layer stack (`src/ui/layer-stack.test.ts`), the HUD flow in happy-dom (`src/ui/hud.test.ts`), and the content pipeline's regression tests (`scripts/bank/tests`, stdlib unittest, run by `src/pipeline-scripts.test.ts`: a pipeline fix gets a test there).
+- `npm test`: vitest. Covers core rules, matching, data integrity, obvious-answer checks, the game loop, Card Catalog registry/store (`src/game/catalog.test.ts`), reaction timelines (`src/render/reaction-fx.test.ts`), reveal layout overlaps (`src/ui/reveal-layout.test.ts`), RHS layer stack (`src/ui/layer-stack.test.ts`), the HUD flow in happy-dom (`src/ui/hud.test.ts`), and the content pipeline's regression tests (`scripts/bank/tests`, stdlib unittest, run by `src/pipeline-scripts.test.ts`: a pipeline fix gets a test there).
 - `npm run typecheck`
 - `npm run build`: production build into `dist/`. The debug menu is stripped out.
 - `npm run build:debug`: same, with the debug menu, into `dist-debug/`.
 - `npm run hooks` (once per clone): installs `scripts/hooks/pre-push`, which refuses a push whose `bank/index.md` doesn't match the commit's own bank files (it checks the commit in a throwaway worktree, not your working tree).
 - `npm run review`: the review surface for the `REVIEW-*.md` sheets (`review/`, http://127.0.0.1:4871); it writes ticks and `owner:` lines into the sheets (`docs/review-sheets.md`).
-- Debug deep links: `?depth=N` opens scroll-only mode parked at depth N. `?look.<slot>=<value>` sets a look (saved like the menu does), e.g. `?look.cursor=block`. Both stacks are drawn as 3D rooms (`docs/world3d.md`).
+- Debug deep links: `?depth=N` opens scroll-only mode parked at depth N. `?look.<slot>=<value>` sets a look (saved like the menu does), e.g. `?look.cursor=block`. Both stacks are drawn as 3D rooms (`docs/rooms.md`).
 - More debug links: `?perf=1` times 120 scene frames and writes `PERF avg/p95/max` into the title and a box on the page (headless only schedules frames for screenshots, and virtual time freezes `performance.now()`, so measure over the DevTools protocol in real time).
 
 ## Locked design decisions
@@ -77,14 +77,14 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 
 ## Where things live (read the doc before working in that area)
 
-- `docs/world3d.md`: the 3D rooms, the daily's and Endless's: living rooms and stills, the fall, packing (`scripts/world3d/`).
+- `docs/rooms.md`: the 3D rooms, the daily's and Endless's: living rooms and stills, the fall, packing (`scripts/world/`).
 - `docs/world.md`: layers (`src/layers/`, one `LayerArt` module each, adding a layer), render and HUD parts.
 - `docs/debug.md`: the debug inspector: registry, entries, pins, the Now diff, adding a control or demo, shortcuts, phone layout.
-- `docs/gameplay-ui.md`: looks (`LOOK_SLOTS`), reduced motion, the end card, in-play animation (title, dives, tier reactions, reveal, RHS stack), Field Manual UI and files, console forms, art and UI style pointers. Style guides: `docs/art-style.md`, `docs/ui-style.md`; Field Manual: `docs/field-manual.md` (+ `field-manual-style.md`).
+- `docs/gameplay-ui.md`: looks (`LOOK_SLOTS`), reduced motion, the end card, in-play animation (title, dives, tier reactions, reveal, RHS stack), Card Catalog UI and files, console forms, art and UI style pointers. Style guides: `docs/art-style.md`, `docs/ui-style.md`; Card Catalog: `docs/card-catalog.md` (+ `card-catalog-style.md`).
 - `docs/answer-bank.md`: the bank format, matching, outside answers, what counts as an answer, the rules every bank edit obeys, and the map of the bank docs: `docs/bank-harvest.md` (building and re-sourcing with `scripts/bank/pipeline.py`, sources, recall, misses, Inbox, proposing, vetting), `docs/bank-names.md` (aliases, short forms, casing, search queries), `docs/bank-scoring.md` (tier evidence, recency).
 - `docs/archive/`: finished plans and settled items, history only.
 - `docs/modes.md`: stack modes (`src/core/modes.ts`) and Endless (hearts, frames, saved runs, end card). The original Endless design is archived in `docs/archive/endless-plan.md`.
-- `docs/persistence.md`: daily save, anti-cheese deadlines, Field Manual save.
+- `docs/persistence.md`: daily save, anti-cheese deadlines, Card Catalog save.
 - `docs/sound.md`: the sound language (the game is in C, the three kinds of trigger, what background noise is acceptable), then the engine: procedural Web Audio, the finale score, background silence, favicon. What each layer should sound like and why: `docs/sound-direction.md`. Real recordings and chip copies derived from them: `docs/sound-derivation.md`.
 - `docs/performance.md`: what makes the game stutter, how to measure it (`scripts/perf/`), rooms in workers.
 - `docs/devices.md`: phones (visual viewport, keyboard) and big screens (pixel and UI scale).
@@ -96,7 +96,7 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 - `docs/pins.md`: pins, the owner's "pin this" (`pins/<slug>.md`, one each: deferred work and watch-outs; a settled rule goes to its doc, a brainstorm to a design doc). The finishing commit deletes the pin and wakes what waits on it; `src/pins.test.ts` fails on a dangling `wake: pin:`.
 - `docs/art-process/`: the owner's "art process" for anything seen or heard (references, named takes, thumbnails, passes, checks, review, landed): the loop AP-0 to AP-11, the recurring critiques, agent briefs. The `art-process` skill loads it.
 - `docs/void.md`: the Nulland Void's spec (story, door, worlds, stroll, lines, look, tech, scope, open). `docs/void-art-pipeline.md`: how the Void's 3D characters and sets are made (personality card → thumbnails → procedural build → rig → textures → sets → viewer), with its lessons; scripts and cards snapshot in `art/void/`, the runnable copy in `.lavish/void-achievements/`. Cast settled on the WIP blend (2026-12-15).
-- `docs/decisions.md`: deferred decisions (don't lose these): world cull, hosting, other players' answers, achievements and True Endless, hearts and revives, Field Manual as a book, Settings, past runs, odd prompts (WIP).
+- `docs/decisions.md`: deferred decisions (don't lose these): world cull, hosting, other players' answers, achievements and True Endless, hearts and revives, Card Catalog as a book, Settings, past runs, odd prompts (WIP).
 
 ## Rules that bite without reading the docs
 

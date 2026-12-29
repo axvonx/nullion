@@ -1,5 +1,5 @@
 import type { TierId } from '#src/core/tiers';
-import type { ManualRarity } from '#src/game/manual';
+import type { Rarity } from '#src/game/catalog';
 
 /**
  * The colors more than one part of the game uses: the one table. The stylesheets have the same hues as variables (`--amber` and so on in
@@ -50,7 +50,7 @@ export const TIER_INK: Readonly<Record<TierId, string>> = {
 };
 
 /** Each rarity's color, as on its key in the Card Catalog, and the pale one of its light. */
-export const RARITY_INK: Readonly<Record<ManualRarity, { color: string; pale: string }>> = {
+export const RARITY_INK: Readonly<Record<Rarity, { color: string; pale: string }>> = {
   common: { color: '#8c96a3', pale: '#c3ced9' },
   uncommon: { color: '#3fae68', pale: '#9fe0b4' },
   rare: { color: '#9a5fd0', pale: '#d3b5ef' },
@@ -60,4 +60,4 @@ export const RARITY_INK: Readonly<Record<ManualRarity, { color: string; pale: st
   error: { color: '#1b1c22', pale: '#d9d4e4' },
 };
 /** A rarity's color on the game's dark: an Error's own is as good as black, so it takes the pale one. */
-export const rarityOnDark = (r: ManualRarity): string => (r === 'error' ? RARITY_INK.error.pale : RARITY_INK[r].color);
+export const rarityOnDark = (r: Rarity): string => (r === 'error' ? RARITY_INK.error.pale : RARITY_INK[r].color);

@@ -45,7 +45,7 @@ export const PLACEHOLDER_ACHIEVEMENTS: readonly PlaceholderAchievement[] = [
     goal: 1,
     progress: (r) => countOverRuns(r, 1, (run) => (run.d >= LANDAUER ? 1 : 0)),
   },
-  { id: 'p-notes', name: 'Magna aliqua', desc: 'Log 25 Field Manual entries.', group: 'field-manual', tier: 'leak', estimate: true, goal: 25, progress: (r) => ({ value: r.manualFound }) },
+  { id: 'p-notes', name: 'Magna aliqua', desc: 'Log 25 Card Catalog entries.', group: 'catalog', tier: 'leak', estimate: true, goal: 25, progress: (r) => ({ value: r.catalogFound }) },
   { id: 'p-clean', name: 'Ut enim', desc: 'A daily with no misses and a Bit Flip.', group: 'secret', tier: 'race', estimate: true, hidden: true, goal: 1, progress: (r) => anyDay(r, (d) => d.t.every((t) => t !== null) && d.t.includes('bitflip')) },
   { id: 'p-blank', name: 'Ad minim', desc: 'A daily where every round timed out.', group: 'secret', tier: 'womm', estimate: true, hidden: true, goal: 1, progress: (r) => anyDay(r, (d) => d.t.length > 0 && d.t.every((t) => t === null)) },
   { id: 'p-flipflop', name: 'Veniam', desc: 'Two Bit Flips in one daily.', group: 'secret', tier: 'bitflip', estimate: true, hidden: true, goal: 1, progress: (r) => anyDay(r, (d) => dayTier(d, 'bitflip') >= 2) },
@@ -78,7 +78,7 @@ export function placeholderViews(records: AchievementRecords, opened: ReadonlySe
 export function playEarnedDemo(which: TierId | 'five'): Promise<void> {
   const target = document.querySelector<HTMLElement>('.hud-player');
   enforce(target, 'achievement demo: no player icon in the dock');
-  const all = placeholderViews({ days: {}, runs: [], manualFound: 0 }, new Set()).map((a) => ({ ...a, earned: true, unread: true }));
+  const all = placeholderViews({ days: {}, runs: [], catalogFound: 0 }, new Set()).map((a) => ({ ...a, earned: true, unread: true }));
   const pick =
     which === 'five'
       ? (['off-by-one', 'npe', 'leak', 'race', 'bitflip'] as const).map((t) => all.find((a) => a.tier === t)!)

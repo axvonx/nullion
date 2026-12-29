@@ -23,7 +23,7 @@ import { BAYER01 } from '#src/math/noise';
 export const VOID_MENU_TEXT = {
   head: 'Nothing is ticking.',
   stroll: 'Keep strolling',
-  manual: 'The Card Catalog',
+  catalog: 'The Card Catalog',
   summon: 'Summon the Landauer limit',
   confirm: 'Summon it? Choose again to go back up.',
   notYet: 'Not built yet.',
@@ -46,10 +46,10 @@ const MOUTH_Y = nth(atlas.mouth, 1, 'mouth');
 const D = 2; // screen px per dither px (lantern light, docs/void.md)
 const PAL = ['#5a2e6e', '#dc716f', '#f18e7c', '#fca77a', '#fcc374', '#fde287', '#fff6d8'];
 
-interface Line { key: 'stroll' | 'manual' | 'summon'; built: boolean }
+interface Line { key: 'stroll' | 'catalog' | 'summon'; built: boolean }
 const LINES: Line[] = [
   { key: 'stroll', built: false },
-  { key: 'manual', built: false },
+  { key: 'catalog', built: false },
   { key: 'summon', built: true },
 ];
 

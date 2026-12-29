@@ -124,7 +124,7 @@ export function sampleProfile(today: number, opened: ReadonlySet<string> = sampl
     today,
     daily: { kind: 'ok', days, stats: computeStats(days, today) },
     endlessBest: { depth: 2500, rounds: 41, at: Date.UTC(2026, 10, 28) },
-    achievements: placeholderViews({ days, runs: sampleRuns(today), manualFound: 19 }, opened),
+    achievements: placeholderViews({ days, runs: sampleRuns(today), catalogFound: 19 }, opened),
     ...sampleExtras(today),
   };
 }

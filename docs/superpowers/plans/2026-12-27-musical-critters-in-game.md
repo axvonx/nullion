@@ -39,7 +39,7 @@ the game as the Audio Driver's room does; `StageMusic` plays the track; its plac
   `props3t-critters.js` (a walk by the music), `build.py`. Check over 730 days in node: who plays, never two, never none.
 - [x] **4. The game** `RoomHooks.music`, `Room.stage` with the player's key, `Dive.hearStage` (typing, reveal, first prompt), `StageMusic` for
   any track, `director` with one other voice during a phrase, `mount.ts`, `sound.ts`. Tests beside the Audio Driver's.
-- [x] **5. Debug and docs** settings for player, tune and rest, `?music=<player>-<tune>`; `docs/sound.md`, `docs/world3d.md`, `docs/debug.md`,
+- [x] **5. Debug and docs** settings for player, tune and rest, `?music=<player>-<tune>`; `docs/sound.md`, `docs/rooms.md`, `docs/debug.md`,
   `CHANGELOG.md` (minor).
 - [x] **6. Checks** level against the pilot's in an offline render; picture against sound in workers and frames; pictures of both critters in
   both shapes; whole test run, typecheck, both builds; fresh review; then a link for the owner.

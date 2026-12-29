@@ -3,10 +3,10 @@ import { LAYERS, MAX_DEPTH } from '#src/core/layers';
 import { layerAt } from '#src/core/modes';
 import { paceMeter } from './pace-meter';
 import { TIERS, TIER_IDS, type TierId } from '#src/core/tiers';
-import { manualStore } from '#src/game/manual';
+import { catalogStore } from '#src/game/catalog';
 import { LOOK_SLOTS, looks, type LookSlot } from '#src/looks';
 import { DEFAULT_SETTINGS, settings, type Settings } from '#src/settings';
-import { MUSIC_PICKS } from '#src/render/world3d/music';
+import { MUSIC_PICKS } from '#src/render/world/music';
 import { FORM_IDS, FORM_NAMES, type FormId } from '#src/ui/forms';
 import { BANK_LABEL, VERSION_LABEL } from '#src/version';
 import { FINISHES, GLITCH_LINES, TABLE_CHECK_ANIMS, type Demos, type FinishHow } from './demos';
@@ -192,14 +192,14 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
       default: 'auto',
     },
     {
-      id: 'world.manual',
+      id: 'world.catalog',
       group: 'World',
       label: 'Open Card Catalog',
       kind: 'action',
       keywords: 'book drawers cabinet critters entries',
       run: () => {
         ui.close();
-        h.hud.openManual();
+        h.hud.openCatalog();
       },
     },
     {
@@ -208,8 +208,8 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
       label: 'Card Catalog: unlock all',
       kind: 'toggle',
       keywords: 'book entries discoveries',
-      get: () => manualStore.isDebugUnlocked,
-      set: (v) => manualStore.setDebugUnlockAll(v),
+      get: () => catalogStore.isDebugUnlocked,
+      set: (v) => catalogStore.setDebugUnlockAll(v),
       default: false,
     },
   ];

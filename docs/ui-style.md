@@ -1,6 +1,6 @@
 # UI Style Guide & Design System (`docs/ui-style.md`)
 
-Settled 2026-11-27 with the owner. The rules live here; exact values live in the code each section names. Sibling to `docs/art-style.md` (world sprites) and `docs/field-manual.md` (the card cabinet). Every new UI surface, control, modal, or polish pass must follow this spec so new surfaces (Achievements, the player menu, Account/Export) don't drift.
+Settled 2026-11-27 with the owner. The rules live here; exact values live in the code each section names. Sibling to `docs/art-style.md` (world sprites) and `docs/card-catalog.md` (the card cabinet). Every new UI surface, control, modal, or polish pass must follow this spec so new surfaces (Achievements, the player menu, Account/Export) don't drift.
 
 ---
 
@@ -15,8 +15,8 @@ Nullion's UI already has a strong, original identity—quiet dark debugger chrom
 
 2. **World B · Diegetic Physical Objects (only two intentional exceptions).**
    - **Live Prompt Console (`data-form`):** Morphs through 8 computing idioms (`gui`, `repl`, `shell`, `serial`, `bios`, `hyper`, `smm`, `raw`) strictly while answering prompts.
-   - **Field Manual (`src/ui/manual/`):** A 3D oak and brass card catalog (`src/render/catalog/`), or a flat cabinet of cards without WebGL; bond paper pages (`#f1f0ec`), troff serif (`TeX Gyre Termes`), blue pencil (`Caveat`), rubber date stamps (`Courier Prime`).
-   - **Rule:** Nothing else breaks Debugger Chrome. Keep the Field Manual's styles strictly scoped inside `.mn`, its warm wood and brass on the cabinet and off the pages (owner, 2026-12-25; before that no yellows or ambers outside the plates), and keep `data-form` styles strictly scoped to active prompt play (never leaking into `.result`).
+   - **Card Catalog (`src/ui/catalog/`):** A 3D oak and brass card catalog (`src/render/catalog/`), or a flat cabinet of cards without WebGL; bond paper pages (`#f1f0ec`), troff serif (`TeX Gyre Termes`), blue pencil (`Caveat`), rubber date stamps (`Courier Prime`).
+   - **Rule:** Nothing else breaks Debugger Chrome. Keep the Card Catalog's styles strictly scoped inside `.cc`, its warm wood and brass on the cabinet and off the pages (owner, 2026-12-25; before that no yellows or ambers outside the plates), and keep `data-form` styles strictly scoped to active prompt play (never leaking into `.result`).
 
 ---
 
@@ -48,7 +48,7 @@ Nullion is a game about pushing stack frames. Instead of generic soft blurs or a
 ## 4. Button Primitives (Family C · Stacked Memory Frames)
 
 Every Debugger Chrome button is one of **4 core primitives + 1 hero slot** (`src/style.css`, "Debugger Chrome Button
-Primitives"). There is no global `button {}` style, so non-key buttons (`.bt-row`, `.fm-end`, the Field Manual's) inherit nothing.
+Primitives"). There is no global `button {}` style, so non-key buttons (`.bt-row`, `.cc-end`, the Card Catalog's) inherit nothing.
 
 ### 4.1 CSS primitives
 
@@ -109,7 +109,7 @@ It dims while Sound is `MUTE`.
 
 All system dialogs (**Settings**, **How to Play** mid-round, the debug player menu) share one centered, dimmed modal component (`src/ui/modal.ts`). No modal ever floats bare over `.title-foot` or clips at `800px` height.
 
-The shell is a dimmed `.ui-modal-backdrop` above the HUD and notices and below the Field Manual, holding a `.ui-modal` with a
+The shell is a dimmed `.ui-modal-backdrop` above the HUD and notices and below the Card Catalog, holding a `.ui-modal` with a
 titlebar (`.ui-modal-bar`, amber title, × key) and a body that scrolls. It carries the L2 shadow.
 
 **Behavioral contract:** Every modal closes on `Escape`, backdrop click, or `×`; saves the triggering element before opening and restores focus on close; never mutates active game timers.
@@ -128,26 +128,26 @@ Phone:    [≡|book|?|⚙][ · · · · · · · ][stack]
 
 Three islands (owner, 2026-12-27), so the right side of the screen has one thing on it:
 
-- **Left, the keys** (`barLeft`): menu (`src/ui/menu.ts`), Field Manual, Help and Settings on one plate, divided by
+- **Left, the keys** (`barLeft`): menu (`src/ui/menu.ts`), Card Catalog, Help and Settings on one plate, divided by
   hairlines. A new global control joins this plate; it never gets a place of its own.
 - **Middle, the day's scores** (`slots`), and Endless's hearts. The reveal's rope hangs from here.
 - **Right, the stack** (`src/ui/layer-stack.ts`), level with the bar, with the frame count in small grey words under it. Under
   385 px it starts below the bar.
 - **Retired from Header:** `.meta` (green LED + `#puzzle` chip) and standalone `.sound-btn` (Mute chip). Puzzle number continues to live on the End Card (`nullion #n`) and Share text; Mute lives inside Settings (`Sound: MUTE | SFX | FULL`).
-- **Title Screen cleanup:** Because the Standalone Book is always visible top-left, `.title-foot` has no Field Manual button. Title Screen stays focused on: Tagline → `UNWIND THE STACK ▾` → `How to play` → quiet build tag. The End Card keeps a Field Manual block (the HUD's book and badge, the VT323 logged count, specimen photos; `.fm-end`, owner 2026-12-14: no bar) so players discover what they logged after finishing.
+- **Title Screen cleanup:** Because the Standalone Book is always visible top-left, `.title-foot` has no Card Catalog button. Title Screen stays focused on: Tagline → `UNWIND THE STACK ▾` → `How to play` → quiet build tag. The End Card keeps a Card Catalog block (the HUD's book and badge, the VT323 logged count, specimen photos; `.cc-end`, owner 2026-12-14: no bar) so players discover what they logged after finishing.
 - **`?` Help Key:** Between the book and `⚙` on the keys' plate; opens the How-to-Play modal mid-round, so players can check tiers without losing their spot; at any other time it starts the interactive tutorial.
 
-### 7.2 The Card Catalog's button (`src/ui/manual-icon.ts`)
+### 7.2 The Card Catalog's button (`src/ui/catalog-icon.ts`)
 
 Distinct from square `.ui-key--icon` buttons: a drawer of the catalog from the front, a little way out, 16×16 pixels shown two to a pixel, with an amber unread badge
-(`.hud-book-badge`; the classes keep the name of the book it was until 2026-12-28). It lights with its key on hover and bounces (`.is-catching`) when a photo lands.
+(`.hud-catalog-badge`; the classes keep the name of the book it was until 2026-12-28). It lights with its key on hover and bounces (`.is-catching`) when a photo lands.
 
 ### 7.3 Smart-Context Prop-Snap Behavior
 
 A first sighting's photo flies to the live centre of the book: `Hud` gives the scene `scene.snapTarget` (the book's
 rect in scene coordinates) and handles `scene.onSnapLanded` (`Hud.onPropSnapLanded`). The book bounces on every catch.
 **Never interrupt a running watchdog:** while a prompt is being read or answered it only bounces; when idle (stowed
-reveal, end card, title, scroll) the Field Manual opens at the new entry, if its rarity is one chosen in Settings
+reveal, end card, title, scroll) the Card Catalog opens at the new entry, if its rarity is one chosen in Settings
 (`prefs.catalogOpens`; owner, 2026-12-28: legendary and higher by default, so common finds don't flood the screen).
 
 ---
@@ -159,10 +159,10 @@ Five font lanes, across the entire codebase:
 | Font | Token / Source | Strictly Owns | Rules & Fixes |
 |---|---|---|---|
 | **7×9 Pixel Wordmark** | `src/ui/wordmark.ts` | `nullion`, `#n`, `ENDLESS`, `ONE IN A / nullion` | Brand & climax moments only. |
-| **5×7 Bitmap SVG** | `watermark.ts` → `layer-stack.ts`, `page.ts` | RHS stack layer names, Field Manual Habitat chips | Short uppercase labels only; never prose. |
+| **5×7 Bitmap SVG** | `watermark.ts` → `layer-stack.ts`, `page.ts` | RHS stack layer names, Card Catalog Habitat chips | Short uppercase labels only; never prose. |
 | **Silkscreen** | `--display` | Buttons (`.ui-key`), switch thumbs, modal/section titles, tier names, reveal title, `.build-tag` | Never applied via a global `button {}`. `.build-tag` is `Silkscreen 9px`. |
-| **VT323** | `--body` | Prompts, inputs, feedback, rules, Settings descriptions, stats, tooltips, `.fm-end-sub` | **Readability floor:** `≥ 17px` for all body/tooltip copy (`VT323` has a small x-height). |
-| **Termes / Courier / Caveat** | `src/ui/manual/manual.css`, `shell.css` | Field Manual interior only | Never import or reference outside `.mn`. |
+| **VT323** | `--body` | Prompts, inputs, feedback, rules, Settings descriptions, stats, tooltips, `.cc-end-sub` | **Readability floor:** `≥ 17px` for all body/tooltip copy (`VT323` has a small x-height). |
+| **Termes / Courier / Caveat** | `src/ui/catalog/cabinet.css`, `shell.css` | Card Catalog interior only | Never import or reference outside `.cc`. |
 
 ---
 
@@ -172,7 +172,7 @@ Five font lanes, across the entire codebase:
 - **Always Debugger Chrome, never the layer's form:** the console gets `.has-result` when the card shows, and every
   `data-form` rule is scoped `.console:not(.has-result)[data-form='…']`.
 - **Stack shadows:** the panel is L2; `Share result` is a full-width L3 `.ui-key--primary`; the Endless hero is L4
-  `.ui-key--endless`; `hide ▾` and `+N more` are L1 `.ui-key--quiet`. The Field Manual block is unframed (`.fm-end`).
+  `.ui-key--endless`; `hide ▾` and `+N more` are L1 `.ui-key--quiet`. The Card Catalog block is unframed (`.cc-end`).
 
 ### 9.2 Notice toast (`.notice`)
 Debugger Chrome bezel, L1 stack shadow and an icon close key. It never overlaps the end card's wordmark.
@@ -192,7 +192,7 @@ The round history pages with `◀ ▶` `.ui-key--quiet` buttons around the shown
 - `box-shadow: inset 0 0 0 1px <accent>, 0 2px 0 #000, 0 4px 0 var(--stack-slice-2), 0 6px 0 #000`
 - Body font: `VT323 17px`, optional kicker: `Silkscreen 9px`.
 
-### 9.6 Field Manual Chrome Polish (`src/ui/manual/manual.css`)
+### 9.6 Card Catalog Chrome Polish (`src/ui/catalog/cabinet.css`)
 The colours shared are variables in `shell.css`: oak, brass, card and navy for the cabinet; bond, toner, slate, stamp red and blue pencil for the pages. A brass plate, a card key and the close key travel 2px down when pressed, in steps and not under reduced motion; the plate that is on is polished, the others dull. The focus ring is pale blue on oak (`--ring`) and blue pencil on paper.
 
 ---
@@ -213,6 +213,6 @@ Everything pinned in `docs/decisions.md` plugs cleanly into this architecture wi
 
 ## 11. Checks for a UI change
 
-- `src/ui/hud.test.ts` & `src/ui/end-card.test.ts`: assert End Card renders identically regardless of landing layer (`gui` / `bios` / `raw`); assert Settings modal opens/closes via `⚙`, `Escape`, and backdrop click, and updates `prefs` via the status switches; assert Smart-Context prop snap never opens the Field Manual while `phase.kind === 'answering'`.
+- `src/ui/hud.test.ts` & `src/ui/end-card.test.ts`: assert End Card renders identically regardless of landing layer (`gui` / `bios` / `raw`); assert Settings modal opens/closes via `⚙`, `Escape`, and backdrop click, and updates `prefs` via the status switches; assert Smart-Context prop snap never opens the Card Catalog while `phase.kind === 'answering'`.
 - Reduced motion (`.still`): assert zero keycap translate animations, zero click-glitch animations, instant modal/switch state updates.
 - Visual check across `1280×800`, `2560×1440` (`--ui` zoom), and `390×844` / `360×740` phones.

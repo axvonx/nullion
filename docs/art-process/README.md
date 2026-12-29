@@ -50,7 +50,7 @@ Each medium has a document that maps the loop onto its tools and keeps its own l
   recordings, chip copies, the harsh gate); the round 11 SFX lab showed directions, master references and per-prop
   options on one page.
 - The 3D rooms' places: what a layer's place is and isn't, and its palette, in [`docs/art-style.md`](../art-style.md),
-  are the constraints for AP-0; how rooms are made is in [`docs/world3d.md`](../world3d.md) and `design/fidelity/`.
+  are the constraints for AP-0; how rooms are made is in [`docs/rooms.md`](../rooms.md) and `design/fidelity/`.
 
 ## Running it with agents
 

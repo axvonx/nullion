@@ -1,6 +1,6 @@
 /**
  * The Landauer limit's black hole: the shape of its disk, and what the Endless finale (`singularity-orbit.ts`) and the
- * room it is in (`world3d/`) tell each other about it. The door to the Void (`void-hole.ts`) is the same disk again.
+ * room it is in (`world/`) tell each other about it. The door to the Void (`void-hole.ts`) is the same disk again.
  */
 
 import { rng } from '#src/math/hash';

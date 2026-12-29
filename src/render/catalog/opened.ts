@@ -4,7 +4,7 @@ import {
   Vector3,
 } from 'three';
 import type { LayerId } from '#src/core/layers';
-import type { ManualRarity } from '#src/game/manual';
+import type { Rarity } from '#src/game/catalog';
 import { loadModel, type Model, modelRoom } from '#src/render/models/files';
 import { ModelLook } from '#src/render/models/look';
 import { Missing } from '#src/render/models/missing';
@@ -40,7 +40,7 @@ export interface Page {
   also: string;
   /** What stands in the corner, or nothing. */
   corner: string;
-  rarity: ManualRarity | null;
+  rarity: Rarity | null;
   /** Pencilled after the rarity, or nothing. */
   rate: string;
   lead: string[];
@@ -62,7 +62,7 @@ export interface View {
   px: number;
   /** Device pixels to a px. */
   dense: number;
-  /** px at the upper right that the manual's × takes up, on a phone; elsewhere nothing reaches there. */
+  /** px at the upper right that the catalog's × takes up, on a phone; elsewhere nothing reaches there. */
   corner: number;
 }
 

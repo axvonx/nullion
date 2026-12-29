@@ -7,7 +7,7 @@ import { C_PENTATONIC, nearestInKey, sfxHz } from './tonal';
 import { LAYER_ART } from '#src/layers/index';
 import type { TierId } from '#src/core/tiers';
 import { ACT_SOUNDS } from './acts';
-import type { ManualRarity } from '#src/game/manual';
+import type { Rarity } from '#src/game/catalog';
 import { DRAWER_SOUNDS, drawerUrl, RARITY_TUNE, type DrawerPlay, type DrawerSound } from './drawers';
 import { WAY_SOUNDS } from './ways';
 import { CASCADE, TEASE_AT, WOMM } from '#src/render/reaction-fx';
@@ -874,7 +874,7 @@ export class SoundEngine {
   // -------------------------------------------------------------------------------------------
   // UI & Gameplay micro-SFX
 
-  /** Crisp chiptune keycap click for Debugger Chrome `.ui-key` & Field Manual buttons. */
+  /** Crisp chiptune keycap click for Debugger Chrome `.ui-key` & Card Catalog buttons. */
   uiClick() {
     const ctx = this.ensureCtx();
     if (!ctx) return;
@@ -1509,7 +1509,7 @@ export class SoundEngine {
   }
 
   /** A drawer has opened on something of this rarity. */
-  playRarity(rarity: ManualRarity) {
+  playRarity(rarity: Rarity) {
     const ctx = this.ensureCtx(), tune = RARITY_TUNE[rarity];
     if (!ctx) return;
     tune.forEach((d, i) => {
@@ -1589,7 +1589,7 @@ export class SoundEngine {
     return this.actsLevel;
   }
 
-  /** How loud each of those sounding now is (src/render/world3d/acts.ts, `stepBack`). */
+  /** How loud each of those sounding now is (src/render/world/acts.ts, `stepBack`). */
   levelActs(gain: number) {
     this.actsGain = gain;
     if (this.actsLevel) this.actsLevel.gain.setTargetAtTime(gain, this.actsLevel.context.currentTime, 0.05);

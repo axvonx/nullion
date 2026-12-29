@@ -9,7 +9,7 @@ import { puzzleNumber } from '#src/core/day';
 import { store } from '#src/storage';
 import { loadBest, loadRuns } from '#src/game/endless-save';
 import { loadOpened, saveOpened } from '#src/game/achievements';
-import { manualStore } from '#src/game/manual';
+import { catalogStore } from '#src/game/catalog';
 import { placeholderViews } from './achievement-placeholders';
 import { playEarned } from '#src/ui/achievement-earned';
 import { readStats } from '#src/game/stats';
@@ -148,7 +148,7 @@ function mountPlayerMenu(h: DebugHooks) {
       today,
       daily,
       achievements: placeholderViews(
-        { days: daily.kind === 'ok' ? daily.days : {}, runs: runs.kind === 'runs' ? runs.runs : [], manualFound: manualStore.foundCount() },
+        { days: daily.kind === 'ok' ? daily.days : {}, runs: runs.kind === 'runs' ? runs.runs : [], catalogFound: catalogStore.foundCount() },
         opened.kind === 'ok' ? opened.opened : new Set(),
       ),
       endlessBest: best.kind === 'best' ? best.best : null,

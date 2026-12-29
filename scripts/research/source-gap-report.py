@@ -20,7 +20,7 @@ CAUSES = {
     "recent": "the members are too new for the snapshots used",
     "commercial": "paid or closed products that package registries and code trees never list",
     "ecosystem": "another ecosystem, platform or registry than the ones harvested (npm, crates, Windows, mobile, blockchain...)",
-    "inside-article": "the members are named inside an article, a table or a manual page, with no page or entry of their own",
+    "inside-article": "the members are named inside an article, a table or a catalog page, with no page or entry of their own",
     "papers": "the members live in research papers, books or standards documents",
     "filed-elsewhere": "Wikipedia has them, under a category the plan does not read",
     "wrong-source": "a source used is the wrong, partial or stale copy of the right authority",

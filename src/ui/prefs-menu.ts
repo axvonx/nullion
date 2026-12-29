@@ -4,8 +4,8 @@ import { BANK_LABEL, BANK_URL, VERSION_LABEL } from '#src/version';
 import { enforce } from '#src/core/enforce';
 import { prefs, type Prefs } from '#src/prefs';
 import { normalizeVolume, sound, type VolumeLevel } from '#src/audio/sound';
-import { MANUAL_RARITY_IDS } from '#src/data/manual-format';
-import { MANUAL_RARITIES } from '#src/game/manual';
+import { RARITY_IDS } from '#src/data/catalog-format';
+import { RARITIES } from '#src/game/catalog';
 import { clearMisses, loadMisses, missesMarkdown } from '#src/game/misses';
 import { store } from '#src/storage';
 import { createModal } from './modal';
@@ -294,23 +294,23 @@ function buildCatalogRow(): HTMLElement {
   set.dataset.pref = 'catalogOpens';
   set.setAttribute('role', 'group');
   set.setAttribute('aria-label', text('settings.catalog.title'));
-  const keys = MANUAL_RARITY_IDS.map((id) => {
+  const keys = RARITY_IDS.map((id) => {
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'multi-key';
     b.dataset.value = id;
     b.style.setProperty('--tone', rarityOnDark(id));
-    b.textContent = MANUAL_RARITIES[id].label;
+    b.textContent = RARITIES[id].label;
     b.addEventListener('click', () => {
       const on = prefs.get().catalogOpens;
-      prefs.set({ catalogOpens: MANUAL_RARITY_IDS.filter((r) => on.includes(r) !== (r === id)) });
+      prefs.set({ catalogOpens: RARITY_IDS.filter((r) => on.includes(r) !== (r === id)) });
     });
     set.append(b);
     return b;
   });
   const sync = () => {
     const on = prefs.get().catalogOpens;
-    MANUAL_RARITY_IDS.forEach((id, i) => keys[i]!.setAttribute('aria-pressed', String(on.includes(id))));
+    RARITY_IDS.forEach((id, i) => keys[i]!.setAttribute('aria-pressed', String(on.includes(id))));
     desc.textContent = on.length ? text('settings.catalog.some') : text('settings.catalog.none');
   };
   sync();

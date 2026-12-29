@@ -128,9 +128,9 @@ session 2 (1)).
 **Arrivals** (round 4 (5)): every accepted answer brings a resident from the cast carrying the answer's name, its
 form set by the tier. Answers have no art of their own, so a summon brings a drawable resident, not the thing (design
 session 2 (1)). An answer that is already an entity brings that entity instead, with an arrival card in Volume III of
-the Field Manual. Residents land on the island where they were answered.
+the Card Catalog. Residents land on the island where they were answered.
 
-The Field Manual's Volume III (2026-12-03; built blank 2026-12-14, `docs/field-manual.md`, "Volumes") holds the Void's
+The Card Catalog's Volume III (2026-12-03; built blank 2026-12-14, `docs/card-catalog.md`, "Volumes") holds the Void's
 natives (full written pages: the falsy family, COWs, PID 0) and arrival cards (a slim card pointing to the upstairs
 page, collecting form stamps; a form's prose is one line for the whole realm). Its strip has one cell per region.
 
@@ -242,6 +242,6 @@ achievements session.
 
 ## Open
 
-- Where the alternative lore framings would show (copy, a region, an event, Field Manual prose) without competing
+- Where the alternative lore framings would show (copy, a region, an event, Card Catalog prose) without competing
   with the lead: decided when the stroll's lines are written (round 7 (5), `pins/void-lore-alternatives.md`).
 - The Full Stack and the Void's achievements: the achievements session (round 4 (12)).

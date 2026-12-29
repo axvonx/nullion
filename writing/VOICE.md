@@ -1,13 +1,13 @@
 # Voice
 
-Nullion’s house voice across UI chrome, reveals, tutorial, notices, and the Field Manual.
+Nullion’s house voice across UI chrome, reveals, tutorial, notices, and the Card Catalog.
 
 ## Who is talking
 
 Two complementary registers that share the same dry, understated sensibility:
 
 - **The Debugger (UI, prompts, reveals, tutorial, notices):** A calm, observant debugger sitting beside the player. It knows the machine from applications down to silicon, speaks in short active sentences, reports observable behavior rather than guessing intent, and occasionally lets a dry smirk through.
-- **The Archivist (Field Manual & layer blurbs):** Dry Unix man-page register — third person, present tense, checkable facts straight in *In real life*, deadpan humor in *Bugs*, puns welcome in names (see `docs/field-manual-style.md`).
+- **The Archivist (Card Catalog & layer blurbs):** Dry Unix man-page register — third person, present tense, checkable facts straight in *In real life*, deadpan humor in *Bugs*, puns welcome in names (see `docs/card-catalog-style.md`).
 
 ## What the game never says
 
@@ -32,7 +32,7 @@ Two complementary registers that share the same dry, understated sensibility:
 - Prefer active voice.
 - **Stack** for the daily puzzle (not "puzzle" or "game"); **run** for Endless.
 - **Midnight** (drop "local").
-- **Characters & props** and **log** for the Field Manual (not "folks" or "collect").
+- **Characters & props** and **log** for the Card Catalog (not "folks" or "collect").
 - Use `{sq}` for inline separators (CSS pixel square in UI, `▪` in plain text) instead of `·`.
 
 ## Dynamic quip boundaries
@@ -43,7 +43,7 @@ Keep adjacent dynamic categories distinct so prose pools never collapse into dup
 - `clock-rider` = chronic deliberation across rounds · `Watchdog Commit` = one-off timeout auto-submit of a valid buffer.
 - `brink` = the round you drop to 1 heart · `Clutch Mode` = one-off deep pull while already at 1 heart.
 - `Phoning a Friend` = unified tab-away + paste outside-help pool (suppresses `Dead-Air Huddle` on the same round).
-- `Priorities` = logging Field Manual props right after a timeout or heart loss.
+- `Priorities` = logging Card Catalog props right after a timeout or heart loss.
 - Round 0 is always clean neutral (no cross-session history bias in Daily or Endless).
 
 ## Examples to match

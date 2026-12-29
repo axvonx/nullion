@@ -34,12 +34,12 @@ screenshots of the old surfaces and the B × D hybrid prototypes, is in `.lavish
   hit, in every other category (drafts and retired too), so it says *unplayed*, *elsewhere* or *nowhere*. Scope
   reveals the `>` line, hidden at first for a cold read. Rejected guesses go to the desk's own log (`desk.misses`,
   Copy log gives the same Markdown as play's export), never play's: desk misses are coverage evidence, play misses
-  are how prompts read. Nothing on the desk touches the day, the save or the Field Manual. No bank edits from here:
+  are how prompts read. Nothing on the desk touches the day, the save or the Card Catalog. No bank edits from here:
   findings go to GitHub issues (label `blind-spot`).
 
 ## Use
 
-- **Open:** the 🐞 (bottom-right) or the `` ` `` key. **Search:** `/` (while the inspector is open and the Field Manual is not; otherwise it is the game's finder, `docs/gameplay-ui.md`); Enter runs (or flips) the first result; Esc
+- **Open:** the 🐞 (bottom-right) or the `` ` `` key. **Search:** `/` (while the inspector is open and the Card Catalog is not; otherwise it is the game's finder, `docs/gameplay-ui.md`); Enter runs (or flips) the first result; Esc
   clears, then closes. ← / → step the glitch demo while its reveal is open.
 - **Pins (◆ on a row):** one tap flips a toggle, steps a select, or reruns an action with its last args. They show
   in the inspector's pin row and on the Now tab; on desktop, closed, also as chips above the 🐞. Phones keep only
@@ -65,7 +65,7 @@ saved from the Now diff and loadable as links. They need small game entry points
 
 ## The 3D world's viewer (`?world=3d`)
 
-The daily's 3D world (`docs/world3d.md`) with a panel that plays each way down slowly.
+The daily's 3D world (`docs/rooms.md`) with a panel that plays each way down slowly.
 
 - Options: `&day3d=N` (which day's critters), `&load=N` (rooms down to depth N stand before it says it is loaded),
   `&dive=fall` (the usual fall everywhere), `&noviewer` (no panel). `&from=workshop` takes the rooms from the built pages in
@@ -73,9 +73,9 @@ The daily's 3D world (`docs/world3d.md`) with a panel that plays each way down s
   (`vite.config.ts`, `workshop`), so reload after rebuilding a room.
 - **A long dive as a player gets it:** Events → the tier's demo (Bit Flip) from the top of the stack; it waits for rooms that do not stand yet. In the panel, Far → *Six rooms at once*
   waits for all of them, and has no sound.
-- **One-offs:** the first of each pair in `src/render/world3d/crossings.ts` plays unless the panel picks another.
+- **One-offs:** the first of each pair in `src/render/world/crossings.ts` plays unless the panel picks another.
 - **The panel** at the bottom left picks a dive, plays it again (R) and slows it: 1, ½, ¼, ⅒, pause (P), one picture on
-  (.), hide (H). It drives one clock for the game and the rooms (`world3d-clock.ts`).
+  (.), hide (H). It drives one clock for the game and the rooms (`world-clock.ts`).
 - `design/fidelity/dive/`: `drive.mjs` plays and films real days, `film.sh` makes the film, `stall.mjs` lists every
   pause over 100 ms, `exact.mjs` films single dives picture by picture on that clock, so no film stutters (it says nothing about real speed;
   don't edit `src/` meanwhile, the dev server reloads; `PHONE=390x844` films an upright phone), `way.mjs` films one way

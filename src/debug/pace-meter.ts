@@ -1,4 +1,4 @@
-import type { Spent } from '#src/render/world3d/room';
+import type { Spent } from '#src/render/world/room';
 
 /**
  * Debug build only: how the last dive ran on this machine, for a phone nobody can profile. From when the cursor sets off until it lands, and for a while of

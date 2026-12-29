@@ -3,7 +3,7 @@ import {
   BoxGeometry, Color, DirectionalLight, DoubleSide, Mesh, MeshBasicMaterial, MeshPhysicalMaterial, MeshStandardMaterial, NeutralToneMapping, PCFShadowMap, PMREMGenerator, Scene, type Texture,
   Vector2, WebGLRenderer,
 } from 'three';
-import type { ManualRarity } from '#src/game/manual';
+import type { Rarity } from '#src/game/catalog';
 import { Missing } from '#src/render/models/missing';
 import { texture } from './kit';
 import { SLABS } from './paper';
@@ -123,7 +123,7 @@ export function stuff(grain: Grain) {
     knurl: metal('#b98f45', 0.55, 0.42, 1),
     lacquer: wear.on(new MeshStandardMaterial({ color: '#b9271f', roughness: 0.75, envMapIntensity: 0.4 }), { chip: '#e0c9a0', tile: 5 }),
     black: flat({ color: '#0d0705', roughness: 1, envMapIntensity: 0 }),
-    keys: Object.fromEntries((Object.keys(RARITY_INK) as ManualRarity[]).map((r) => [r, enamel(RARITY_INK[r].color)])) as Record<ManualRarity, MeshStandardMaterial>,
+    keys: Object.fromEntries((Object.keys(RARITY_INK) as Rarity[]).map((r) => [r, enamel(RARITY_INK[r].color)])) as Record<Rarity, MeshStandardMaterial>,
     slabs: SLABS.map(enamel),
     /** Paper with something on it. */
     card: (source: HTMLCanvasElement, o: { pixels?: boolean; clear?: boolean } = {}) => flat({ map: texture(source, { pixels: o.pixels }), transparent: o.clear ?? false }),

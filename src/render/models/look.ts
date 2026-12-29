@@ -7,7 +7,7 @@ import { lampsOf, outline } from './studio';
 import { softstep } from '#src/math/scalar';
 
 /**
- * Draws the packed models the way their stills were drawn (scripts/world3d/models.mjs, look.json): same lamps, same camera, one dark
+ * Draws the packed models the way their stills were drawn (scripts/world/models.mjs, look.json): same lamps, same camera, one dark
  * pixel of outline. The picture is wider than a still's, at the same units to a pixel and about the same middle, so that
  * a model has room to turn and its first picture still lies exactly on its still. The still's corner lies a multiple of 8 pixels in,
  * because see-through paint is a pattern of the picture's own pixels (4 x 4). Reached only by import(): it brings three.js.

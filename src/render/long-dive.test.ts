@@ -5,9 +5,9 @@ import type { StackMode } from '#src/core/layers';
 import { layerAt, layerIndexAt, layersFor, rulesFor } from '#src/core/modes';
 import type { TierId } from '#src/core/tiers';
 import { looks } from '#src/looks';
-import { CROSSINGS } from '#src/render/world3d/crossings';
-import { Dive } from '#src/render/world3d/dive';
-import { PACKED } from '#src/render/world3d/files';
+import { CROSSINGS } from '#src/render/world/crossings';
+import { Dive } from '#src/render/world/dive';
+import { PACKED } from '#src/render/world/files';
 import { Scene, diveLeadMs } from './scene';
 
 /** The game's own scene over the 3D world's camera, on a clock of the test's: rooms that stand, but draw nothing. */

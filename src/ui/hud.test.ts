@@ -16,8 +16,8 @@ import type { HoleWake } from '#src/render/black-hole';
 import type { Scene } from '#src/render/scene';
 import { Hud } from './hud';
 import { sound } from '#src/audio/sound';
-import { MANUAL_ENTRIES, manualStore, type ManualRarity } from '#src/game/manual';
-import { FieldManual } from '#src/ui/manual/manual';
+import { CATALOG_ENTRIES, catalogStore, type Rarity } from '#src/game/catalog';
+import { CardCatalog } from '#src/ui/catalog/card-catalog';
 
 // The big house takes a quarter of a second to paint (src/ui/house/layout.test.ts paints it); here only that it is there counts.
 vi.mock('#src/ui/house/painter', () => ({
@@ -168,7 +168,7 @@ function setup(opts: Partial<{ unlimited: boolean; autocorrect: 'confirm' | 'aut
 }
 
 /** A page of this rarity. */
-const ofRarity = (rarity: ManualRarity) => MANUAL_ENTRIES.find((e) => e.rarity === rarity)!.id;
+const ofRarity = (rarity: Rarity) => CATALOG_ENTRIES.find((e) => e.rarity === rarity)!.id;
 
 beforeEach(() => {
   looks.set({ motion: 'full' });
@@ -708,14 +708,14 @@ describe('typo correction', () => {
   });
 
   it('opens the Card Catalog only at finds of the rarities chosen in Settings; the button bounces for all', () => {
-    const h = setup(), open = vi.spyOn(h.hud, 'openManual').mockImplementation(() => {});
+    const h = setup(), open = vi.spyOn(h.hud, 'openCatalog').mockImplementation(() => {});
     h.toAnswering();
     h.submit(h.answerFor());
     const opened = () => (['common', 'uncommon', 'rare', 'epic', 'legendary', 'mythic', 'error'] as const).filter((r) => {
       open.mockClear();
-      h.$('[data-el="hudBook"]').classList.remove('is-catching');
+      h.$('[data-el="hudCatalog"]').classList.remove('is-catching');
       h.scene.onSnapLanded?.(ofRarity(r));
-      expect(h.$('[data-el="hudBook"]').classList.contains('is-catching')).toBe(true);
+      expect(h.$('[data-el="hudCatalog"]').classList.contains('is-catching')).toBe(true);
       return open.mock.calls.length > 0;
     });
     expect(opened()).toEqual(['legendary', 'mythic', 'error']);
@@ -727,8 +727,8 @@ describe('typo correction', () => {
 
   it('decouples End Card from console data-form and wires top-left Book + Smart-Context prop snap + header ? Help key', () => {
     const h = setup();
-    const book = h.$<HTMLButtonElement>('[data-el="hudBook"]');
-    expect(book.querySelector('svg.hud-book-svg')).not.toBeNull();
+    const book = h.$<HTMLButtonElement>('[data-el="hudCatalog"]');
+    expect(book.querySelector('svg.hud-catalog-svg')).not.toBeNull();
 
     // Header `?` opens the unified How-to-Play modal mid-game too
     const helpBtn = h.$<HTMLButtonElement>('[data-el="helpBtn"]');
@@ -739,14 +739,14 @@ describe('typo correction', () => {
     document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
     expect(howBackdrop.hidden).toBe(true);
 
-    // Smart-Context prop snap: during active answering timer, catches quietly (never opens the Field Manual)
+    // Smart-Context prop snap: during active answering timer, catches quietly (never opens the Card Catalog)
     h.toAnswering();
-    const openSpy = vi.spyOn(h.hud, 'openManual').mockImplementation(() => {});
+    const openSpy = vi.spyOn(h.hud, 'openCatalog').mockImplementation(() => {});
     h.scene.onSnapLanded?.(ofRarity('legendary'));
     expect(book.classList.contains('is-catching')).toBe(true);
     expect(openSpy).not.toHaveBeenCalled();
 
-    // When idle/between rounds (stowed Reveal / End Card), landing opens the Field Manual straight at that entry
+    // When idle/between rounds (stowed Reveal / End Card), landing opens the Card Catalog straight at that entry
     h.submit(h.answerFor());
     expect(h.game.phase.kind).toBe('between');
     h.scene.onSnapLanded?.(ofRarity('legendary'));
@@ -1482,7 +1482,7 @@ describe('the finder over the game', () => {
     on.dispatchEvent(e);
     return e;
   };
-  const line = () => document.querySelector<HTMLInputElement>('.mn-finder input')!, isUp = () => line().closest('[hidden]') === null;
+  const line = () => document.querySelector<HTMLInputElement>('.cc-finder input')!, isUp = () => line().closest('[hidden]') === null;
 
   it('opens from the answer box by Ctrl or ⌘ + K, and the half-typed answer, its cursor and the clock are left alone', () => {
     const h = setup();
@@ -1576,7 +1576,7 @@ describe('the finder over the game', () => {
 
   // Bug (final review, 2026-12-26): a photo that landed in the book closed the finder, with what was typed in it.
   it('is not replaced by a photo that lands in the book', () => {
-    const h = setup(), open = vi.spyOn(h.hud, 'openManual').mockImplementation(() => {});
+    const h = setup(), open = vi.spyOn(h.hud, 'openCatalog').mockImplementation(() => {});
     h.toAnswering();
     h.submit(h.answerFor());
     press('/', document.body);
@@ -1616,85 +1616,85 @@ describe('the finder over the game', () => {
     expect(taken()).toEqual([true, true, true]);
   });
 
-  it("puts the cursor in the Field Manual's own line when that is open, and is put away when it opens", async () => {
+  it("puts the cursor in the Card Catalog's own line when that is open, and is put away when it opens", async () => {
     const h = setup();
     press('/', document.body);
-    h.hud.openManual();
+    h.hud.openCatalog();
     expect(isUp()).toBe(false);
     await vi.dynamicImportSettled();
     expect(press('/').defaultPrevented).toBe(true);
     expect(isUp()).toBe(false);
-    expect(document.activeElement).toBe(document.querySelector('.mn-line input'));
-    document.querySelector<HTMLButtonElement>('.mn-close')!.click();
+    expect(document.activeElement).toBe(document.querySelector('.cc-line input'));
+    document.querySelector<HTMLButtonElement>('.cc-close')!.click();
   });
 });
 
-describe('the Field Manual opened during a dive', () => {
+describe('the Card Catalog opened during a dive', () => {
   afterEach(() => void vi.restoreAllMocks());
 
   // Bug (final review, 2026-12-26): the drawer of the layer the cursor was in said it was sealed.
   it('has the layer the cursor is in unsealed, and gives none away that it has yet to reach', () => {
-    manualStore.reset();
-    const h = setup(), open = vi.spyOn(FieldManual.prototype, 'open').mockImplementation(() => {});
+    catalogStore.reset();
+    const h = setup(), open = vi.spyOn(CardCatalog.prototype, 'open').mockImplementation(() => {});
     h.toAnswering();
     h.scene.diveTo = () => { h.scene.diving = true; }; // it lands when the test says so
     h.submit(h.answerFor('bitflip'));
     expect(h.game.depth).toBe(13); // OS userspace
     h.scene.displayDepth = 7;
-    h.hud.openManual();
+    h.hud.openCatalog();
     expect(open).toHaveBeenLastCalledWith(undefined, 'libraries');
-    expect((['runtime', 'libraries', 'userspace'] as const).map((l) => manualStore.hasReached(l))).toEqual([true, true, false]);
+    expect((['runtime', 'libraries', 'userspace'] as const).map((l) => catalogStore.hasReached(l))).toEqual([true, true, false]);
     h.scene.displayDepth = 30; // a spring that overshoots gives nothing away
-    h.hud.openManual();
-    expect((['userspace', 'kernel', 'drivers'] as const).map((l) => manualStore.hasReached(l))).toEqual([true, false, false]);
+    h.hud.openCatalog();
+    expect((['userspace', 'kernel', 'drivers'] as const).map((l) => catalogStore.hasReached(l))).toEqual([true, false, false]);
   });
 
   it('unseals nothing by scrolling', () => {
-    manualStore.reset();
+    catalogStore.reset();
     const h = setup();
-    vi.spyOn(FieldManual.prototype, 'open').mockImplementation(() => {});
+    vi.spyOn(CardCatalog.prototype, 'open').mockImplementation(() => {});
     h.hud.setScrollMode(true);
     h.scene.displayDepth = 40;
-    h.hud.openManual();
-    expect(manualStore.hasReached('runtime')).toBe(false);
+    h.hud.openCatalog();
+    expect(catalogStore.hasReached('runtime')).toBe(false);
   });
 });
 
 describe('UI focus, watchdog & quip telemetry regressions', () => {
-  it('moves focus into the Field Manual on open so Enter cannot unwind behind it, and guards watchdog focus behind it', () => {
+  it('moves focus into the Card Catalog on open so Enter cannot unwind behind it, and guards watchdog focus behind it', () => {
     const h = setup();
     h.toAnswering();
     h.submit(h.answerFor());
     expect(h.revealUp()).toBe(true);
     expect(document.activeElement?.classList.contains('rv-next')).toBe(true);
 
-    // Opening the manual moves focus off rvNext into the manual.
-    h.hud.openManual();
-    expect(document.activeElement?.closest('.mn')).toBeTruthy();
-    document.querySelector<HTMLButtonElement>('.mn-close')!.click();
+    // Opening the catalog moves focus off rvNext into the catalog.
+    h.hud.openCatalog();
+    expect(document.activeElement?.closest('.cc')).toBeTruthy();
+    document.querySelector<HTMLButtonElement>('.cc-close')!.click();
     expect(document.activeElement?.classList.contains('rv-next')).toBe(true);
 
-    // Start round 1, open the manual while answering, and let watchdog expire: focus must stay inside the manual.
+    // Start round 1, open the catalog while answering, and let watchdog expire: focus must stay inside the catalog.
     h.unwind();
     h.toAnswering();
-    h.hud.openManual();
-    expect(document.activeElement?.closest('.mn')).toBeTruthy();
+    h.hud.openCatalog();
+    expect(document.activeElement?.closest('.cc')).toBeTruthy();
     h.timeOut();
     expect(h.revealUp()).toBe(true);
-    expect(document.activeElement?.closest('.mn')).toBeTruthy();
-    document.querySelector<HTMLButtonElement>('.mn-close')!.click();
+    expect(document.activeElement?.closest('.cc')).toBeTruthy();
+    document.querySelector<HTMLButtonElement>('.cc-close')!.click();
   });
 
-  it('keeps the answer box out of the Field Manual, and gives it the focus when the manual closes', () => {
+  it('keeps the answer box out of the Card Catalog, and gives it the focus when the catalog closes', () => {
     const h = setup();
-    h.hud.openManual(); // while the prompt is read
+    h.hud.openCatalog(); // while the prompt is read
     h.toAnswering(); // the clock starts, and the box takes the focus
-    expect(document.activeElement?.closest('.mn')).toBeTruthy();
+    expect(document.activeElement?.closest('.cc')).toBeTruthy();
     window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', cancelable: true }));
     expect(document.activeElement).toBe(h.$('#guess'));
   });
 
-  it('does not scroll the stack with the keys while the Field Manual is open', () => {
+  it('does not scroll the stack with the keys while the Card Catalog is open', () => {
     const h = setup();
     h.hud.setScrollMode(true);
     const press = () => {
@@ -1703,9 +1703,9 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       return ev.defaultPrevented;
     };
     expect(press()).toBe(true);
-    h.hud.openManual();
+    h.hud.openCatalog();
     expect(press()).toBe(false);
-    document.querySelector<HTMLButtonElement>('.mn-close')!.click();
+    document.querySelector<HTMLButtonElement>('.cc-close')!.click();
     expect(press()).toBe(true);
   });
 
@@ -1880,8 +1880,8 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
     h.submit(h.answerFor());
     expect(h.revealUp()).toBe(true);
 
-    // Focus another control (Field Manual book button): Enter must NOT unwind.
-    const book = h.$<HTMLButtonElement>('[data-el="hudBook"]');
+    // Focus another control (Card Catalog book button): Enter must NOT unwind.
+    const book = h.$<HTMLButtonElement>('[data-el="hudCatalog"]');
     book.focus();
     expect(document.activeElement).toBe(book);
     window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', cancelable: true }));
@@ -1889,14 +1889,14 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
     expect(h.revealUp()).toBe(true);
     expect(h.round()).toBe(0);
 
-    // Open the Field Manual and blur focus: Enter must NOT unwind behind it.
-    h.hud.openManual();
+    // Open the Card Catalog and blur focus: Enter must NOT unwind behind it.
+    h.hud.openCatalog();
     (document.activeElement as HTMLElement | null)?.blur();
     window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', cancelable: true }));
     h.step();
     expect(h.revealUp()).toBe(true);
     expect(h.round()).toBe(0);
-    document.querySelector<HTMLButtonElement>('.mn-close')!.click();
+    document.querySelector<HTMLButtonElement>('.cc-close')!.click();
 
     // Deselect everything (simulate clicking the canvas/background -> document.body focused): Enter unwinds by default!
     (document.activeElement as HTMLElement | null)?.blur();
@@ -2044,7 +2044,7 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       settle();
       rooms().at(-1)!.click();
       settle();
-      expect(h.scene.visits).toEqual([fourth, g.depth]); // unseen: the manual and the echo of sounds go by where the player is
+      expect(h.scene.visits).toEqual([fourth, g.depth]); // unseen: the catalog and the echo of sounds go by where the player is
       expect(h.hud.worldShows).toBe(false);
       expect(h.hud.wandering).toBe(false);
       expect(card.matches('.folding, .stowed')).toBe(false);

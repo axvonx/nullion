@@ -21,7 +21,7 @@ export interface ActSound {
 
 const files = import.meta.glob<string>('./acts/*.flac', { query: '?url&no-inline', import: 'default', eager: true });
 
-/** By the key of who acts (src/render/world3d/cast.json). */
+/** By the key of who acts (src/render/world/cast.json). */
 export const ACT_SOUNDS: Readonly<Record<string, ActSound>> = Object.fromEntries(
   Object.entries(made as unknown as Record<string, Omit<ActSound, 'url'>>).map(([key, a]) => {
     const url = files[`./acts/${key}.flac`];

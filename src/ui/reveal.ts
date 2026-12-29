@@ -3,7 +3,7 @@ import { enforce } from '#src/core/enforce';
 import { layerAt, layerIndexAt, layersFor } from '#src/core/modes';
 import { TIERS, type TierId } from '#src/core/tiers';
 import type { Game, Round } from '#src/game/game';
-import { manualStore } from '#src/game/manual';
+import { catalogStore } from '#src/game/catalog';
 import { sound } from '#src/audio/sound';
 import { look, reducedMotion } from '#src/looks';
 import { prefs } from '#src/prefs';
@@ -78,7 +78,7 @@ export interface RevealHost {
   isScrollMode(): boolean;
   /** The game clock (ms). */
   clock(): number;
-  /** False while a modal or the Field Manual is open above the reveal, so reveal never steals focus behind it. */
+  /** False while a modal or the Card Catalog is open above the reveal, so reveal never steals focus behind it. */
   canFocus?: () => boolean;
   /** Optional reveal line override for a round (returns undefined to fall back to the default tier pool). */
   quipProvider?: (round: number, r: Round, kind: TierId | 'timeout') => string | undefined;
@@ -117,7 +117,7 @@ export class Reveal {
   private shownAt: number | undefined;
   /** What "Unwind further" does besides closing: the rail's demos set it; in play it advances the game. */
   private onUnwind: ((now: number) => void) | undefined;
-  /** The deepest layer whose arrival has been told (its Field Manual drawer unsealed). */
+  /** The deepest layer whose arrival has been told (its Card Catalog drawer unsealed). */
   private reachedIdx = 0;
   /** The open reveal's dive came into a layer the run had not reached before. */
   private newLayer = false;
@@ -391,14 +391,14 @@ export class Reveal {
     return { span: this.contentSpan(), shades };
   }
 
-  /** The dive that just landed passed these layers for the first time: their Field Manual drawers unseal. */
+  /** The dive that just landed passed these layers for the first time: their Card Catalog drawers unseal. */
   private noteReached(kind: TierId | 'timeout') {
     this.newLayer = false;
     const g = this.host.game();
     if (kind === 'timeout' || !g || this.host.isDemo() || this.host.isScrollMode()) return;
     const idx = layerIndexAt(g.depth, g.mode);
     if (idx <= this.reachedIdx) return;
-    for (const l of layersFor(g.mode).slice(this.reachedIdx + 1, idx + 1)) manualStore.noteReached(l.id);
+    for (const l of layersFor(g.mode).slice(this.reachedIdx + 1, idx + 1)) catalogStore.noteReached(l.id);
     this.reachedIdx = idx;
     this.newLayer = true;
   }

@@ -18,8 +18,8 @@ import type { DayResult } from './stats';
  * debug-only: src/debug/achievement-placeholders.ts).
  */
 
-export type AchievementGroup = 'descent' | 'answers' | 'showing-up' | 'endless' | 'field-manual' | 'secret';
-export const ACHIEVEMENT_GROUPS: readonly AchievementGroup[] = ['descent', 'answers', 'showing-up', 'endless', 'field-manual', 'secret'];
+export type AchievementGroup = 'descent' | 'answers' | 'showing-up' | 'endless' | 'catalog' | 'secret';
+export const ACHIEVEMENT_GROUPS: readonly AchievementGroup[] = ['descent', 'answers', 'showing-up', 'endless', 'catalog', 'secret'];
 
 /** Everything an achievement can be computed from. */
 export interface AchievementRecords {
@@ -27,8 +27,8 @@ export interface AchievementRecords {
   days: Record<string, DayResult>;
   /** Finished Endless runs, oldest first. */
   runs: readonly RunResult[];
-  /** Field Manual entries logged. */
-  manualFound: number;
+  /** Card Catalog entries logged. */
+  catalogFound: number;
 }
 
 /** Progress towards a goal, and when the goal was first met, if the records can say. */

@@ -1,8 +1,8 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { TIER_IDS } from '#src/core/tiers';
-import { MANUAL_RARITY_IDS } from '#src/data/manual-format';
-import { HUES, RARITY_INK, TIER_INK } from '#src/palette';
+import { RARITY_IDS } from '#src/data/catalog-format';
+import { HUES, RARITY_INK, TIER_INK } from './palette';
 
 describe('the palette', () => {
   const css = readFileSync('src/style.css', 'utf8');
@@ -17,7 +17,7 @@ describe('the palette', () => {
     for (const [id, hex] of Object.entries(HUES)) expect(value(`--${id}`), `--${id} in style.css`).toBe(hex);
     for (const id of TIER_IDS) expect(value(`--t-${id.replaceAll('-', '')}`), `the tier ${id} in style.css`).toBe(TIER_INK[id]);
     // Common has no line of its own in the flat catalog, and Error is inked out.
-    for (const id of MANUAL_RARITY_IDS) if (id !== 'common' && id !== 'error') expect(value(`--r-${id}`), `the rarity ${id} in style.css`).toBe(RARITY_INK[id].color);
+    for (const id of RARITY_IDS) if (id !== 'common' && id !== 'error') expect(value(`--r-${id}`), `the rarity ${id} in style.css`).toBe(RARITY_INK[id].color);
   });
 
   it('is used by name', () => {

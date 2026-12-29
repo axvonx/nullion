@@ -97,7 +97,7 @@ describe('architecture', () => {
   it('only src/storage.ts touches localStorage', () => {
     const NOT_YET_MIGRATED = new Set<string>();
     // gives a worker, which has no localStorage, one that forgets everything: the rooms' own page wants it there, and nothing is saved
-    const STAND_IN = 'src/render/world3d/apart-page.ts';
+    const STAND_IN = 'src/render/world/apart-page.ts';
     const hits: string[] = [];
     const stale: string[] = [];
     for (const f of readdirSync('src', { recursive: true, encoding: 'utf8' })) {

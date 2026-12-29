@@ -99,7 +99,7 @@ This page intentionally left blank.
 
 ## cabinet.page.logged
 where: the rubber stamp on a page in the Card Catalog, in place of the date
-when: it was logged before the manual noted dates
+when: it was logged before the catalog noted dates
 status: draft
 
 Logged
@@ -212,7 +212,7 @@ status: draft
 
 ## cabinet.close
 where: the × at the top of the Card Catalog, read out by a screen reader
-when: the manual is open
+when: the catalog is open
 status: draft
 
 Close the Card Catalog
@@ -272,7 +272,7 @@ status: draft
 Rarest
 
 ## cabinet.drawer.unfound
-where: the last drawer when the manual is filed A to Z or by rarity
+where: the last drawer when the catalog is filed A to Z or by rarity
 when: something visible has not been found
 max: 20
 status: draft
@@ -362,7 +362,7 @@ The next one
 
 ## cabinet.intro.tag
 where: the first card of the first drawer of the Card Catalog
-when: the manual is filed by layer
+when: the catalog is filed by layer
 status: draft
 
 intro
@@ -587,7 +587,7 @@ This month
 
 ## cabinet.date.earlier
 where: the label before a group of drawers in the Card Catalog, filed by date
-when: something was first logged before that, or before the manual noted dates
+when: something was first logged before that, or before the catalog noted dates
 max: 14
 status: draft
 
@@ -629,7 +629,7 @@ status: draft
 
 ## cabinet.label.unfound
 where: written on the label before the drawers of what was not found, in the Card Catalog
-when: the manual is not filed by layer
+when: the catalog is not filed by layer
 max: 22
 status: draft
 
@@ -676,7 +676,7 @@ start here
 
 ## cabinet.guide.hand
 where: written on the card of the first drawer in the Card Catalog
-when: the manual is filed by layer
+when: the catalog is filed by layer
 max: 20
 status: draft
 

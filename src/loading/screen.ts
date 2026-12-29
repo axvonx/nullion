@@ -3,7 +3,7 @@ import '@fontsource/vt323/400.css';
 import './loading.css';
 import { coveredHeight, cursorRow, markExtentY, pixelScale, sceneGrid } from '#src/render/cursor-geom';
 import { reducedMotion } from '#src/looks';
-import { cornerOf, leanOf, pictureFor, type Picture } from '#src/render/world3d/picture';
+import { cornerOf, leanOf, pictureFor, type Picture } from '#src/render/world/picture';
 import type { LayerId } from '#src/core/layers';
 import { uiZoomFor } from '#src/ui/ui-scale';
 import { titlePlace } from '#src/ui/title-place';

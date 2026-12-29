@@ -410,7 +410,7 @@ status: draft
 
 Endless
 
-## player.achievements.group.field-manual
+## player.achievements.group.catalog
 where: a shelf heading on the Achievements tab
 when: the tab is shown
 max: 16

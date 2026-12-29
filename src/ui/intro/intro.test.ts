@@ -98,7 +98,7 @@ describe('the first-run intro', () => {
     const h = setup();
     h.key('/');
     document.body.dispatchEvent(new KeyboardEvent('keydown', { key: 'k', ctrlKey: true, bubbles: true, cancelable: true }));
-    expect(h.$('.mn-finder').hidden).toBe(true);
+    expect(h.$('.cc-finder').hidden).toBe(true);
     h.key('Escape');
   });
 

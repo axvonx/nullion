@@ -11,7 +11,7 @@ for sid,s in re.findall(r'<section id="([^"]+)"[^>]*>(.*?)</section>',h,re.S):
         m=html.unescape((re.search(r'data-m="([^"]*)"',src) or [0,''])[1]); t=html.unescape(re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',a)))
         i=t.find('What it means'); C[sid].append(dict(k=g('k'),name=g('n'),means=m or t[i+14:i+330],shows=(html.unescape((re.search(r'data-t="([^"]*)"',src) or [0,''])[1]) or t[i+330:i+650])[:400]))
 P=collections.defaultdict(list); seen=set()
-for f in (R/'writing/manual').glob('*/*.md'):
+for f in (R/'writing/catalog').glob('*/*.md'):
     t=f.read_text(); kind=re.search(r'kind: (\w+)',t)[1]
     if kind=='critter': continue
     b=' '.join(l for l in t.split('\n') if l and not l.startswith(('id:','##','- ')))[:300]; at=collections.defaultdict(list)

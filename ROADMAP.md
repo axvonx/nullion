@@ -12,7 +12,7 @@ Last updated 2026-12-21. This file is the single place for what's next. Locked d
   lies past it, the Nulland Void (`docs/void.md`), is designed; True Endless, its old debug-only stand-in, is gone.
 - **Guesses outside the bank:** live judging is designed, not built (`docs/research/live-answer-judging.md`). The Wikipedia
   check stays debug-only (`src/game/outside-check.ts`).
-- **Field Manual (the Card Catalog): built.** 620 pages, one for each critter and prop of the 3D rooms; 23 approved, the rest in an agent's words.
+- **Card Catalog (the Card Catalog): built.** 620 pages, one for each critter and prop of the 3D rooms; 23 approved, the rest in an agent's words.
 - **Achievements:** the look is built in the debug build; the real list waits on `REVIEW-achievements.md`.
 
 What holds from milestone 1 whenever the bank grows:

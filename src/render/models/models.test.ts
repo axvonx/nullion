@@ -1,12 +1,12 @@
 import { readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import type { LayerId } from '#src/core/layers';
-import { ROOM_CAST } from '#src/game/manual-registry';
+import { ROOM_CAST } from '#src/game/catalog-registry';
 import castPlatesJson from './cast-plates.json';
 import look from './look.json';
 import manifestJson from './models.json';
 
-/** What scripts/world3d/models.mjs writes. */
+/** What scripts/world/models.mjs writes. */
 interface ModelManifest {
   shared: string;
   packs: Record<LayerId, string>;
@@ -42,7 +42,7 @@ describe('the packed models', () => {
     }
   });
 
-  it('knows how much room every model takes to turn, its still included (scripts/world3d/reach.mjs after models.mjs)', () => {
+  it('knows how much room every model takes to turn, its still included (scripts/world/reach.mjs after models.mjs)', () => {
     const { picture, canvas } = look;
     expect([(canvas.w - picture.w) % 16, (canvas.h - picture.h) % 16], 'the patterns of see-through paint fall as on the still').toEqual([0, 0]);
     for (const [k, m] of Object.entries(manifest.models)) {

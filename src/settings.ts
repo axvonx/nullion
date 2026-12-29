@@ -16,7 +16,7 @@ export interface Settings {
   outsideTier: 'off' | 'off-by-one' | 'race' | 'heisenbug';
   /** Where the 3D rooms are built and drawn (docs/performance.md): frames are what a browser without 3D graphics in workers gets. */
   rooms: 'workers' | 'frames';
-  /** Who plays the day's tune, and which (src/render/world3d/music.ts, MUSIC_PICKS). */
+  /** Who plays the day's tune, and which (src/render/world/music.ts, MUSIC_PICKS). */
   music: string;
   /** Seconds between its phrases. */
   musicRest: number;

@@ -2,7 +2,7 @@
 
 The game's words, one Markdown file per place text appears (`reveal.md`, `title.md`, `end-card.md`, `layers.md`,
 `notices.md`, `console.md`, `cabinet.md`, `settings.md`, `tiers.md`, `site.md` and more). Edit them by hand; the grammar is strict and errors name the file and line
-(`src/data/writing-format.ts`). The Field Manual's pages live in `writing/manual/`, with their own grammar.
+(`src/data/writing-format.ts`). The Card Catalog's pages live in `writing/catalog/`, with their own grammar.
 
 ```
 ## reveal.timeout.rejected

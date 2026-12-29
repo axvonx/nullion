@@ -10,7 +10,7 @@ import './desk.css';
  * Debug build only: the prompt desk. Pick any approved prompt (search or Random, drawn evenly) and type answers
  * with no clock; each is judged by the game's own answer set (desk-core.ts). Rejected guesses go to the desk's own
  * log (`desk.misses`), never play's: desk misses show what the bank lacks, play misses how prompts read, and mixing
- * them would blur both. Nothing here touches the day, the save or the Field Manual.
+ * them would blur both. Nothing here touches the day, the save or the Card Catalog.
  */
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string): HTMLElementTagNameMap[K] {

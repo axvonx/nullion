@@ -5,7 +5,7 @@ import '@fontsource/silkscreen/400.css';
 import '@fontsource/vt323/400.css';
 import './style.css';
 import { buildAnswerSet, growingAnswerSet, type AnswerSet, type AnswerSetSource } from '#src/core/answers';
-import { manualStore } from '#src/game/manual';
+import { catalogStore } from '#src/game/catalog';
 import { enforce } from '#src/core/enforce';
 import { formatLocalDate, parseLocalDate, puzzleNumber } from '#src/core/day';
 import { layerAt, rulesFor } from '#src/core/modes';
@@ -22,9 +22,9 @@ import { prefs } from './prefs';
 import type { LayerId, StackMode } from '#src/core/layers';
 import { ChunkLoadError } from '#src/data/chunk-load';
 import { savedRunPlan } from '#src/game/endless-save';
-import type { Dive } from '#src/render/world3d/dive';
-import { mountWorld } from '#src/render/world3d/mount';
-import { MUSIC_PICKS, type MusicPick } from '#src/render/world3d/music';
+import type { Dive } from '#src/render/world/dive';
+import { mountWorld } from '#src/render/world/mount';
+import { MUSIC_PICKS, type MusicPick } from '#src/render/world/music';
 import { requestPersistentStorage, sameShape, store, type Problem } from './storage';
 import { sound } from '#src/audio/sound';
 import { startFavicon } from '#src/ui/favicon';
@@ -139,7 +139,7 @@ async function boot() {
     }, rush);
   };
   const scene = new Scene(hud.canvasEl);
-  scene.collect = (entryId, layer) => manualStore.log(entryId, layer);
+  scene.collect = (entryId, layer) => catalogStore.log(entryId, layer);
   // The game in play and its saves (src/game/session.ts): one per (re)start, set by startDay().
   let session!: Session;
   let game!: Game;
@@ -153,7 +153,7 @@ async function boot() {
   const endlessParam = DEBUG ? new URLSearchParams(location.search).get('endless') : null;
   let endlessDebugMode: 'off' | 'endless' = endlessParam === '1' ? 'endless' : 'off';
 
-  // The 3D rooms (src/render/world3d/), one world per day and stack. A machine that could not carry them gets their still
+  // The 3D rooms (src/render/world/), one world per day and stack. A machine that could not carry them gets their still
   // pictures for a week or until the game's next version (which may be lighter), then another try. Debug: ?world=3d brings the dive viewer.
   const stillUntil = store.record('world.still', { decode: (json) => ({ game: '', ...sameShape({ until: 0 }).decode(json) }) });
   const worldParam = DEBUG ? new URLSearchParams(location.search).get('world') : null;
@@ -296,15 +296,15 @@ async function boot() {
       : undefined);
     hud.setScrollMode(s.mode === 'scroll');
     if (notice) hud.notify(notice.text, notice.kind);
-    // Field Manual stamps record the day and the prompt being answered; a save it couldn't read is reported once.
+    // Card Catalog stamps record the day and the prompt being answered; a save it couldn't read is reported once.
     const stampGame = game;
-    manualStore.setContext(() => {
+    catalogStore.setContext(() => {
       const ph = stampGame.phase;
       const round = 'round' in ph ? stampGame.rounds[ph.round] : undefined;
       return { puzzle: daySeed, ...(round ? { prompt: round.question.prompt } : {}) };
     });
-    const manualNotice = manualStore.takeLoadNotice();
-    if (manualNotice) hud.notify(manualNotice, 'error');
+    const catalogNotice = catalogStore.takeLoadNotice();
+    if (catalogNotice) hud.notify(catalogNotice, 'error');
     scene.setTarget(game.depth, true);
     if (teleport) {
       teleport = false;
@@ -390,7 +390,7 @@ async function boot() {
   }
   // Debug: ?perf=1 measures the scene's frame time and prints it into the page title (read by headless runs).
   if (DEBUG && new URLSearchParams(location.search).has('perf')) (await import('#src/debug/perf')).measureFrames(scene);
-  if (DEBUG && new URLSearchParams(location.search).get('world') === '3d') scene.backdrop = (await import('#src/debug/world3d')).mountWorld3d({ scene, game: () => game, day: puzzleNumber(new Date()), mode: endlessDebugMode === 'endless' ? 'endless' : 'daily' });
+  if (DEBUG && new URLSearchParams(location.search).get('world') === '3d') scene.backdrop = (await import('#src/debug/world')).mountWorld3d({ scene, game: () => game, day: puzzleNumber(new Date()), mode: endlessDebugMode === 'endless' ? 'endless' : 'daily' });
   scene.markStarted();
   if (playIntro) {
     sound.prepare(); // makes the page wait, so before the film's first picture
@@ -442,7 +442,7 @@ async function boot() {
     // behind the loading screen the old world stands still, and the new one is drawn twice (it takes its size from that), then only built
     if (world && (teleport ? now - enteredAt > WHITE_MS : loading.covers && (drawn.get(world.dive) ?? 0) >= 2)) {
       if (!teleport) world.dive.unseen();
-    } else if (hud.manualHidesWorld && !scene.diving) {
+    } else if (hud.catalogHidesWorld && !scene.diving) {
       scene.backdrop?.unseen(true); // its music goes on; a dive is let finish, for the round waits for it
     } else if (hud.worldShows) {
       scene.tick(now);

@@ -60,14 +60,14 @@ throwaway code: rebuild it to the repo's rules, do not copy it in.
   first, because the same key also appears elsewhere without a source); props and the 2D game's own critters (`props3t/<layer>.js`,
   `.critters.js`, `species/`); and props that are a sleeping critter (`props3t/<layer>.play.js`, built by the workshop's own asProp helper).
 - Nine placements (Kernel entry's species in three layers, the threadbot in two, the Drivers beetle) are defined indirectly, by shared code. The packer must resolve them.
-- Hung props (`fw-acpirelay`, `fw-dualbios`, `master-key`) are tiny on a long cable: use the crop and view table in `scripts/world3d/prop-stills.mjs`.
+- Hung props (`fw-acpirelay`, `fw-dualbios`, `master-key`) are tiny on a long cable: use the crop and view table in `scripts/world/prop-stills.mjs`.
 - Many props have no movement of their own. They turn, and otherwise stand still. That is right.
 
 ## The design
 
 ### 1. Models
 
-- A new packing script beside `scripts/world3d/pack.mjs` writes one hashed file per layer and a manifest from the same finished sources
+- A new packing script beside `scripts/world/pack.mjs` writes one hashed file per layer and a manifest from the same finished sources
   as the rooms. Code every layer shares goes in one shared file. Colours are the room's own ramps.
 - **Every key in `cast.json` is either in a pack or on a written list of stills-only keys, with the reason.** The script draws each one from four sides and
   fails if one is empty, throws, or is missing from both. It writes a contact sheet for a person to look at.
@@ -84,7 +84,7 @@ throwaway code: rebuild it to the repo's rules, do not copy it in.
 
 ### 2. A page
 
-- Same content and order as today's entry page (`docs/field-manual.md`, "An entry page"), including stamps, wet stamps, the habitat strip, See also,
+- Same content and order as today's entry page (`docs/card-catalog.md`, "An entry page"), including stamps, wet stamps, the habitat strip, See also,
   and one figure for each appearance. Choosing a figure shows the model of what stands in that layer.
 - It covers every layer the thing lives in, Daily and Endless. The habitat strip has a cell for each of the 34 layers (two rows on a phone). A layer not yet reached shows as sealed in both, with no silhouette.
 - In step one a computer shows the page as two leaves of paper over the dimmed game. The step-two cabinet frames those same leaves; the page is built once.
@@ -126,7 +126,7 @@ throwaway code: rebuild it to the repo's rules, do not copy it in.
 ### 7. One cabinet instead of three volumes
 
 - One drawer for each layer of `STACK_ORDER`, top to bottom. In a run it opens at the layer you are in; from the title, where you left it.
-- Chapter numbers and man tags do not change (`4`, `5a`, `LOCK-NESS(4)`), and each entry keeps its home, so nothing in `writing/manual/` is renamed.
+- Chapter numbers and man tags do not change (`4`, `5a`, `LOCK-NESS(4)`), and each entry keeps its home, so nothing in `writing/catalog/` is renamed.
 - The shelf, spines and I · II · III mark go. `intro(7)` becomes a card at the front of the first drawer.
 - **The Nulland Void:** under the last drawer sits one more, black, with a blank label, which does not open. It takes the blank third spine's place until the Void has pages.
 
@@ -134,7 +134,7 @@ throwaway code: rebuild it to the repo's rules, do not copy it in.
 
 1. **Finder key:** `/` when you are not typing, and Ctrl or ⌘ + K at any time, because the answer box has the keyboard during a prompt. Phones use the search line.
 2. **Palette:** oak and brass break today's "no yellows or ambers outside the plates" rule. I would change the rule to: warm wood and brass for the cabinet only; paper, ink,
-   stamps and pencil stay as they are. `docs/ui-style.md` and `docs/field-manual.md` change in the same commit.
+   stamps and pencil stay as they are. `docs/ui-style.md` and `docs/card-catalog.md` change in the same commit.
 3. **The binder goes** once step one covers everything it does. Until then the game keeps it; there is never a choice of two manuals for the player.
 4. **The black drawer** for the Void, as above.
 5. **Which way of filing it opens in:** always Layer. The way you last filed it is not remembered.

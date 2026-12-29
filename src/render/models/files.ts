@@ -6,7 +6,7 @@ import { arrives, brings, Missing } from './missing';
 import manifest from './models.json';
 
 /**
- * The models of the 3D rooms' critters and props, packed one file a layer (scripts/world3d/models.mjs writes them and
+ * The models of the 3D rooms' critters and props, packed one file a layer (scripts/world/models.mjs writes them and
  * models.json; public/models/). three.js comes with the first of them, and not before: nothing here may import it but by import().
  */
 
@@ -32,9 +32,9 @@ export interface Model {
   /** The moment of its still. */
   at: number;
   view: View;
-  /** How small it is drawn from its sides, and tilted, where it would not fit otherwise (scripts/world3d/reach.mjs). */
+  /** How small it is drawn from its sides, and tilted, where it would not fit otherwise (scripts/world/reach.mjs). */
   fit?: readonly [side: number, tilt: number];
-  /** Its tick can never move it: it doesn't look at the time (scripts/world3d/reach.mjs). */
+  /** Its tick can never move it: it doesn't look at the time (scripts/world/reach.mjs). */
   still?: boolean;
 }
 
@@ -42,7 +42,7 @@ interface Packed {
   layer: LayerId;
   secs: number;
   view: View;
-  /** The room it takes, in pixels about the middle of its picture (scripts/world3d/reach.mjs). */
+  /** The room it takes, in pixels about the middle of its picture (scripts/world/reach.mjs). */
   room: readonly [w: number, h: number, tilted: number];
   fit?: Model['fit'];
   still?: true;

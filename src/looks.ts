@@ -62,7 +62,7 @@ type LookState = { [S in LookSlot]: LookValue<S> };
 const defaults = Object.fromEntries(Object.entries(LOOK_SLOTS).map(([k, v]) => [k, v.default])) as LookState;
 
 /**
- * Bumped when look defaults change meaningfully (4: the card manual, mosaic reveal and entrance card looks retired), so saved choices from older builds don't
+ * Bumped when look defaults change meaningfully (4: the card catalog, mosaic reveal and entrance card looks retired), so saved choices from older builds don't
  * mask the new defaults. Old choices are dropped: they are debug preferences, not player data.
  *
  * Debug builds share localStorage with production (keys.ts), so the key carries the debug prefix, and the production

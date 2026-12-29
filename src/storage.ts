@@ -19,6 +19,7 @@ export const KEY_NAMES = [
   'endless.best',
   'endless.runs',
   'misses',
+  // The Card Catalog's. It was the Field Manual, and players' finds are saved under that name: renaming a key loses them.
   'manual.v2',
   'manual.v1', // legacy: read once by production to migrate (its key, nullion.manual.v1, predates the prefix)
   'manual.page', // legacy raw text (not JSON): only ever removed
@@ -31,7 +32,7 @@ export const KEY_NAMES = [
   'settings',
   'looks.4',
   'intro.seen', // the first-run intro has played (docs/intro.md)
-  'world.still', // this machine could not carry the 3D rooms: still pictures until that day (src/render/world3d/)
+  'world.still', // this machine could not carry the 3D rooms: still pictures until that day (src/render/world/)
   'void.entered', // the player has been through "Here goes Nothing" (docs/void.md); the debug build only, for now
   // Debug builds only (the inspector's own state).
   'view',
@@ -286,7 +287,7 @@ export function fixedLive<T extends object>(name: KeyName, defaults: T): Live<T>
 }
 
 /**
- * Ask the browser to keep this site's storage (saves, stats, the Field Manual) when it clears idle sites. Called once
+ * Ask the browser to keep this site's storage (saves, stats, the Card Catalog) when it clears idle sites. Called once
  * a day is finished, not at load: Firefox asks the player, and a prompt on first paint would be noise. A browser
  * without the API, or one that answers no, is an expected condition; the game plays the same either way.
  */

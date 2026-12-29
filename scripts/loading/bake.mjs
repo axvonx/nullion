@@ -18,7 +18,7 @@ const load = async (file) => {
 };
 const { ENDLESS_LAYERS } = await load('src/core/layers.ts');
 /** How large the drawings are, and where in them the middle of the view lies. */
-const { DRAWN } = await load('src/render/world3d/picture.ts');
+const { DRAWN } = await load('src/render/world/picture.ts');
 const only = process.argv.slice(2);
 const ROOMS = Object.fromEntries(ENDLESS_LAYERS.filter((l) => !only.length || only.includes(l.id)).map((l) => [l.id, `&endless=1&depth=${l.from}`]));
 for (const id of only) if (!ROOMS[id]) throw new Error(`no room ${id} in Endless`);
@@ -104,7 +104,7 @@ try {
     for (let id; (id = ids.shift()); ) console.log((await promisify(execFile)('python3', [path.join(import.meta.dirname, 'pack.py'), passes, out, id])).stdout.trim());
   };
   await Promise.all([packer(), packer(), packer(), packer()]);
-  const { stills } = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/render/world3d/rooms.json'), 'utf8'));
+  const { stills } = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/render/world/rooms.json'), 'utf8'));
   const FROM = path.join(ROOT, 'src/loading/drawn-from.json');
   const from = { ...JSON.parse(fs.readFileSync(FROM, 'utf8')), ...Object.fromEntries(Object.keys(ROOMS).map((id) => [id, stills[id]])) };
   fs.writeFileSync(FROM, JSON.stringify(Object.fromEntries(ENDLESS_LAYERS.filter((l) => from[l.id]).map((l) => [l.id, from[l.id]])), null, 2) + '\n');

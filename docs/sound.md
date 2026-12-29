@@ -88,11 +88,11 @@ pixel glyph for each pops out beside the cursor and floats up for about a second
 - **World sounds only.** The player's sounds and the game's answers already have their own big visuals.
 - **Always shown, sound on or off:** they are captions for players who can't hear.
 
-What critters and props do is marked by solid things in the room itself (`docs/world3d.md`, "Sound marks").
+What critters and props do is marked by solid things in the room itself (`docs/rooms.md`, "Sound marks").
 
 ## What critters and props do: finished recordings
 
-In the rooms named in `HEARD` (`src/render/world3d/acts.ts`; every room but Ring −2, where time has stopped: it stays silent, owner, 2026-12-26) an act has one recording on that act's own clock:
+In the rooms named in `HEARD` (`src/render/world/acts.ts`; every room but Ring −2, where time has stopped: it stays silent, owner, 2026-12-26) an act has one recording on that act's own clock:
 `src/audio/acts/<key>.flac`, listed in `acts.json`, read by `src/audio/acts.ts`, played by `playAct` in `src/audio/sound.ts`.
 
 - **Who is heard:** `director`: at most `OFTEN.most` at once, each place given away about `gap` seconds after it falls quiet, whoever has waited longest first. An act that
@@ -109,13 +109,13 @@ In the rooms named in `HEARD` (`src/render/world3d/acts.ts`; every room but Ring
 
 ## The card catalog: finished recordings
 
-The Field Manual's drawers, latch, dial, drum and paper (`src/audio/drawers.ts`, files in `public/catalog/sound/`, credits in `public/sound-credits.txt`, all CC0).
+The Card Catalog's drawers, latch, dial, drum and paper (`src/audio/drawers.ts`, files in `public/catalog/sound/`, credits in `public/sound-credits.txt`, all CC0).
 `sound.wantDrawers()` fetches them when the catalog is first opened; `playDrawer(name)` plays one. An opened drawer adds its rarity's few notes (`playRarity`), and an Error's
-a glitch (`playDrawerError`). A drawer that will not open is timed to its motion (`src/ui/manual/stuck-sound.ts`): a scrape and a rattle at each of three heaves, knocks as it shakes, and the slam as it hits. They follow the sound-effects switch, and are louder on a phone. The owner found them right by ear in the prototype (2026-12-28).
+a glitch (`playDrawerError`). A drawer that will not open is timed to its motion (`src/ui/catalog/stuck-sound.ts`): a scrape and a rattle at each of three heaves, knocks as it shakes, and the slam as it hits. They follow the sound-effects switch, and are louder on a phone. The owner found them right by ear in the prototype (2026-12-28).
 
 ## The ways down: finished recordings
 
-Every way down between rooms, the daily's nine and Endless's 24 (`src/render/world3d/crossings.ts`), is a finished recording
+Every way down between rooms, the daily's nine and Endless's 24 (`src/render/world/crossings.ts`), is a finished recording
 (owner, 2026-12-25 and 26; the direction is in `docs/sound-direction.md`, "How loud"). Each is one mix, timed to its pictures and with its room's echo in it: `src/audio/ways/<id>.flac`, listed in `ways.json`, read by
 `src/audio/ways.ts`, played by `playWay` in `src/audio/sound.ts`.
 
@@ -142,7 +142,7 @@ Every way down between rooms, the daily's nine and Endless's 24 (`src/render/wor
 
 One visitor plays music: the Audio Driver, in Drivers on about one day in sixteen (`visits` in `props3t/drivers.play.js`). It was the first track in the world
 (owner, 2026-12-26: "so it comes and goes directionally in the player's head phones as the layers pass and transitions happen").
-`Dive.hearStage` (`src/render/world3d/dive.ts`) says each frame where the stage is; `src/audio/stage-music.ts` plays it.
+`Dive.hearStage` (`src/render/world/dive.ts`) says each frame where the stage is; `src/audio/stage-music.ts` plays it.
 
 - **From where it stands.** Each speaker tower is a source of its own round the player's head (HRTF). A dive hears it from below, first only its kick
   through the floor, then in front where the stage stands, then overhead as it is left behind.
@@ -173,7 +173,7 @@ the squeezebox walker in Application or the barrel organ in Userspace.
 - **Debug:** World → "Who plays the day's tune" and "Rest between its phrases", or `?music=organ-daisy` (saved; `?music=day` ends it). The organ at once:
   `?depth=11&music=organ-daisy`.
 - **The files:** `src/audio/music/*.m4a` and `tracks.json`, written by `design/musical/src/game.mjs`. Only the day's own is fetched.
-- **Checks:** `src/render/world3d/music.test.ts`, `dive.test.ts`, `lost.test.ts`; in the running game `scripts/perf/tune.mjs`; the rooms over two years
+- **Checks:** `src/render/world/music.test.ts`, `dive.test.ts`, `lost.test.ts`; in the running game `scripts/perf/tune.mjs`; the rooms over two years
   `design/musical/src/check-rooms.mjs`.
 
 ## Background noise: what is acceptable
@@ -184,7 +184,7 @@ the squeezebox walker in Application or the barrel organ in Userspace.
 
 ## Checked in code
 
-- `src/audio/stage-music.test.ts` and `src/render/world3d/dive.test.ts` check the Audio Driver's music: its side, below before and above after, silent
+- `src/audio/stage-music.test.ts` and `src/render/world/dive.test.ts` check the Audio Driver's music: its side, below before and above after, silent
   from the next rooms at rest, back behind the prompt, whole bars in the loop.
 - `src/audio/sound-key.test.ts` plays every game sound effect into a recorder and fails if a note starts off C major
   (beyond a chorus detune of 10 cents, the Race copy aside).

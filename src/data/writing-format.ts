@@ -1,6 +1,6 @@
 /**
  * The writing catalog's file format: writing/<surface>.md, one file per place text appears. Like bank-format.ts and
- * manual-format.ts, the grammar is strict and every error names the file and line. (Erasable TypeScript only, no
+ * catalog-format.ts, the grammar is strict and every error names the file and line. (Erasable TypeScript only, no
  * imports: scripts/writing-report.mjs loads this file straight under Node.)
  *
  *   ## reveal.timeout.rejected

@@ -24,7 +24,7 @@ little to touch. A creature should be a drawer that you pull out, and that unfol
 3. **Chosen: 3D that is kept as pictures.** A drawer that stands still is drawn once, with lamps, shadows and wear, into
    a texture; a frame lays those side by side. Only what moves is drawn live. Looks the same, scrolls for little.
 
-**What stays.** `FieldManual`'s methods, the save and its place (`manual.spread`), search and what it may give away,
+**What stays.** `CardCatalog`'s methods, the save and its place (`manual.spread`), search and what it may give away,
 wet stamps and red dots, the finder, held keys, reduced motion. The flat cabinet stays for a browser without WebGL,
 with its tests.
 

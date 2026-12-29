@@ -175,7 +175,7 @@ body {
   pointer-events: none;
 }
 .bar .chip { position: static; padding: 2px 8px 3px; pointer-events: auto; }
-/* The keys share one plate, top left: menu, Field Manual, help, settings (docs/ui-style.md §7). */
+/* The keys share one plate, top left: menu, Card Catalog, help, settings (docs/ui-style.md §7). */
 .bar-left {
   --kw: 44px;
   --kh: 36px;
@@ -210,16 +210,16 @@ body {
 .bar .bar-left > *:focus-visible { outline: 2px solid var(--signal); outline-offset: -2px; }
 
 /* The Card Catalog's key: one of its drawers (docs/ui-style.md §7.2). */
-.hud-book { cursor: pointer; padding: 0; }
-.hud-book.is-catching { animation: hud-book-catch 340ms steps(4); }
-@keyframes hud-book-catch {
+.hud-catalog { cursor: pointer; padding: 0; }
+.hud-catalog.is-catching { animation: hud-catalog-catch 340ms steps(4); }
+@keyframes hud-catalog-catch {
   0%   { transform: scale(1); }
   35%  { transform: scale(1.22) rotate(-6deg); }
   70%  { transform: scale(0.92) rotate(3deg); }
   100% { transform: none; }
 }
-.hud-book-svg { display: block; width: 28px; height: 28px; image-rendering: pixelated; }
-.hud-book-badge {
+.hud-catalog-svg { display: block; width: 28px; height: 28px; image-rendering: pixelated; }
+.hud-catalog-badge {
   position: absolute;
   top: 1px;
   right: 1px;
@@ -236,8 +236,8 @@ body {
   border: 1px solid #000;
   box-shadow: 0 0 6px rgba(255, 176, 0, 0.7);
 }
-.hud-book-badge[hidden] { display: none; }
-.still .hud-book.is-catching { animation: none; }
+.hud-catalog-badge[hidden] { display: none; }
+.still .hud-catalog.is-catching { animation: none; }
 
 .help-btn { font-size: 13px; }
 /* The round score slots sit in the middle of the header: each played round is its tier's cursor icon. */
@@ -1179,7 +1179,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
   .bar { top: 8px; left: 4px; right: 4px; }
   .bar .chip { padding: 0 2px; }
   .bar-left { --kw: 30px; --kh: 32px; }
-  .hud-book-svg { width: 24px; height: 24px; } /* one and a half to a pixel: even on a phone's fine screen */
+  .hud-catalog-svg { width: 24px; height: 24px; } /* one and a half to a pixel: even on a phone's fine screen */
   .slots, .hearts { min-height: 32px; }
   .slots { font-size: 15px; gap: 0; }
   .slot.pending { min-width: 12px; }
@@ -1882,8 +1882,8 @@ html.kb-open .still .console.low { animation: none; }
   pointer-events: none;
 }
 
-/* Compact tutorial End Card: cut cleanly after the 1-row backtrace (no Share, stats, manual, links, hide, build tag) */
-.result.is-tutorial :is(.result-share, .next-day, .stats, .result-manual, .result-links, .eod-hide, .build-tag) {
+/* Compact tutorial End Card: cut cleanly after the 1-row backtrace (no Share, stats, catalog, links, hide, build tag) */
+.result.is-tutorial :is(.result-share, .next-day, .stats, .result-catalog, .result-links, .eod-hide, .build-tag) {
   display: none !important;
 }
 .result.is-tutorial .eod-summary {
@@ -2430,13 +2430,13 @@ html.kb-open .still .console.low { animation: none; }
 }
 
 /* ---------------------------------------------------------------------------------------------
- * Field Manual ("MAN(7) · Field Manual"): End Card discovery bar.
+ * Card Catalog ("MAN(7) · Card Catalog"): End Card discovery bar.
  */
-.result-manual {
+.result-catalog {
   margin-top: 18px;
 }
 /* No bar: the HUD's book with its unread badge, the logged count beside it, and specimen photos under it. */
-.fm-end {
+.cc-end {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -2449,9 +2449,9 @@ html.kb-open .still .console.low { animation: none; }
   border: 0;
   cursor: pointer;
 }
-.fm-end:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
-.fm-end-top { display: flex; align-items: center; gap: 12px; max-width: 100%; text-align: left; }
-.fm-end-book {
+.cc-end:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
+.cc-end-top { display: flex; align-items: center; gap: 12px; max-width: 100%; text-align: left; }
+.cc-end-book {
   position: relative;
   flex: none;
   display: grid;
@@ -2461,15 +2461,15 @@ html.kb-open .still .console.low { animation: none; }
   filter: drop-shadow(0 3px 0 #000);
   transition: transform 65ms steps(2), filter 65ms steps(2);
 }
-.fm-end:hover .fm-end-book { transform: translateY(-2px) rotate(-3deg); filter: drop-shadow(0 5px 0 #000); }
-.fm-end:active .fm-end-book { transform: translateY(2px); filter: drop-shadow(0 1px 0 #000); }
-.still .fm-end-book { transition: none; transform: none !important; }
-.fm-end-text {
+.cc-end:hover .cc-end-book { transform: translateY(-2px) rotate(-3deg); filter: drop-shadow(0 5px 0 #000); }
+.cc-end:active .cc-end-book { transform: translateY(2px); filter: drop-shadow(0 1px 0 #000); }
+.still .cc-end-book { transition: none; transform: none !important; }
+.cc-end-text {
   display: flex;
   flex-direction: column;
   min-width: 0;
 }
-.fm-end-text strong {
+.cc-end-text strong {
   font-family: var(--display);
   font-weight: normal;
   font-size: 11px;
@@ -2477,16 +2477,16 @@ html.kb-open .still .console.low { animation: none; }
   text-transform: uppercase;
   color: var(--signal);
 }
-.fm-end-sub {
+.cc-end-sub {
   font-family: var(--body);
   font-size: 18px;
   color: var(--dim);
   line-height: 1.15;
 }
-.fm-end:hover .fm-end-sub { color: var(--ink); }
+.cc-end:hover .cc-end-sub { color: var(--ink); }
 /* Specimen photos: still frames of the latest logged pages, each on a small print with a deeper bottom margin. */
-.fm-end-photos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
-.fm-end-photos[hidden] { display: none; }
+.cc-end-photos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.cc-end-photos[hidden] { display: none; }
 .fm-photo {
   display: grid;
   place-items: center;

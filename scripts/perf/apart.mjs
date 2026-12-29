@@ -2,7 +2,7 @@
 // way down into them; every room of Endless without a list (docs/performance.md). "Clearly" is a step of more than 48 of 255.
 import { writeFileSync } from 'node:fs';
 import { open } from './lib.mjs';
-import { crossingInto } from '../../src/render/world3d/crossings.ts';
+import { crossingInto } from '../../src/render/world/crossings.ts';
 
 const W = 206, H = 459;
 /** Run where the room is: its picture, as text. */

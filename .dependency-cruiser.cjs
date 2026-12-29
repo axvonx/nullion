@@ -31,10 +31,10 @@ module.exports = {
       severity: 'error',
       from: {
         path: '^src/game/',
-        // The Field Manual's entries are defined by the art: which critters, libraries and topic
+        // The Card Catalog's entries are defined by the art: which critters, libraries and topic
         // props exist, and each layer's family. Moving that data out of the art modules is a
         // possible future refactor, not drift.
-        pathNot: [TEST, '^src/game/manual\\.ts$', '^src/game/manual-registry\\.ts$'],
+        pathNot: [TEST, '^src/game/catalog\\.ts$', '^src/game/catalog-registry\\.ts$'],
       },
       to: { path: '^src/(ui|render|debug|audio|layers)/|^src/main\\.ts$' },
     },

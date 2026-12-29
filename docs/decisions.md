@@ -4,7 +4,7 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
 
 ## Deferred decisions (don't lose these)
 
-- **World cull (decided 2026-11-27, done 2026-11-27).** Every world prop should be a Field Manual entity. The naming-desk cull (163, `by: "cull"`) and the ART-STYLE slate (83, `by: "art"`, `scripts/naming-apply-art.py`) were removed from the code in the art pass, with replacement props bringing every layer back to at least 20 scatter types. Keep it that way: **don't lower the 20-type minimum**, and a prop that should go is replaced, not left as unnamed scenery. New props get a draft page from `scripts/manual-from-desk.py` once named in the desk. **Over since 2026-12-28 (owner):** the 2D world, its props and critters and the naming desk were taken out, and the 3D rooms' critters and props each have a page. All of it is in git at 4eee20071.
+- **World cull (decided 2026-11-27, done 2026-11-27).** Every world prop should be a Card Catalog entity. The naming-desk cull (163, `by: "cull"`) and the ART-STYLE slate (83, `by: "art"`, `scripts/naming-apply-art.py`) were removed from the code in the art pass, with replacement props bringing every layer back to at least 20 scatter types. Keep it that way: **don't lower the 20-type minimum**, and a prop that should go is replaced, not left as unnamed scenery. New props get a draft page from `scripts/manual-from-desk.py` once named in the desk. **Over since 2026-12-28 (owner):** the 2D world, its props and critters and the naming desk were taken out, and the 3D rooms' critters and props each have a page. All of it is in git at 4eee20071.
 - **Hosting (decided 2026-11-26): the site stays static on GitHub Pages.** Anything that needs shared state goes to a small separate API that the static site calls, for example a Cloudflare Worker with KV or D1. The site itself never moves to a server platform. That shared state means cross-player averages and percentiles, the rejected-guess counter, leaderboards, and account or Gist sync. Not built yet; `ROADMAP.md` has the player-data plan.
 
 - **Menu (owner, 2026-12-07; built, see `docs/gameplay-ui.md`):** the Nulland Void's menu (its headline
@@ -162,7 +162,7 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     are a filter over a snapshot of the entity. Other happenings: a page-in call (dozers leave with PAGED IN!),
     defrag (a settlement slides into tidy rows), backup night (everything doubles), the collector's census, a leap
     second. The event-day system (`docs/events.md`) could carry them.
-  - *Field Manual: three volumes (decided, owner, 2026-12-03; built 2026-12-14 with III blank, `docs/field-manual.md`, "Volumes"; superseded 2026-12-25 by one cabinet with a drawer a layer, a black drawer in III's place):* Daily,
+  - *Card Catalog: three volumes (decided, owner, 2026-12-03; built 2026-12-14 with III blank, `docs/card-catalog.md`, "Volumes"; superseded 2026-12-25 by one cabinet with a drawer a layer, a black drawer in III's place):* Daily,
     Endless and The Nulland Void, on a shelf. One registry underneath, and **every entry has one home volume**:
     Volume I holds anything that appears in a Daily layer (about 200 of today's 385 entries), Volume II only what
     lives in the 19 Endless-only layers (185), Volume III the Void's natives and arrival cards. This is the book's
@@ -195,7 +195,7 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     whole-site service worker behind a Settings toggle covers offline play, and its hard part is not serving a stale
     bank. What will not scale is every layer id living in `src/core/layers.ts` and being statically imported into
     `LAYER_ART`: move to an eager region manifest plus one lazily imported folder per region when regions multiply.
-- **Character bibles (pinned 2026-11-27, folded 2026-11-27):** settled designs are catalogued by `writing/manual/` (one page per entity) and `docs/art-style.md`; add a separate art directory only for things those can't hold (design sketches, turnarounds).
+- **Character bibles (pinned 2026-11-27, folded 2026-11-27):** settled designs are catalogued by `writing/catalog/` (one page per entity) and `docs/art-style.md`; add a separate art directory only for things those can't hold (design sketches, turnarounds).
 - **Endless tuned to the player (pinned 2026-12-06, deferred):** the owner's idea of an Endless that notices a
   systems person and stops serving round after round of theoretical CS. Deferred behind the 2-prompt choice (show
   two prompts, the player picks one; also deferred, owner 2026-12-06), which does the tuning in the open with
@@ -205,7 +205,7 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   the off-home 45%. If it comes back, read it across runs (the run log `nullion.endless.runs` would need each
   round's topic), never from one run.
 - **Hearts (decided 2026-11-27, Endless):** see Endless mode. **Revives (pinned 2026-11-27):** none yet; achievements should let players collect revives, and extra hearts may someday be offered by small easter eggs on screen.
-- **Field Manual as a book, and the header reorganized (pinned 2026-11-27, implemented 2026-11-27; spec in `docs/ui-style.md`):** the Field Manual lives as a persistent standalone top-left pixel book icon (`.hud-book`) with an amber unread counter badge; first-sighting prop snapshots fly to its live screen rect (`Scene.snapTarget`) and bounce it (`.is-catching`), catching quietly during active prompts and opening straight to the new entry when idle/stowed/on the End Card. Top-left LED + `#puzzle` chip and the standalone header mute button are retired; Settings `⚙` and `?` Help sit top-right beside `N stack frames`, leaving the top-left dock open for future Achievements & Profile icons.
+- **Card Catalog as a book, and the header reorganized (pinned 2026-11-27, implemented 2026-11-27; spec in `docs/ui-style.md`):** the Card Catalog lives as a persistent standalone top-left pixel book icon (`.hud-catalog`) with an amber unread counter badge; first-sighting prop snapshots fly to its live screen rect (`Scene.snapTarget`) and bounce it (`.is-catching`), catching quietly during active prompts and opening straight to the new entry when idle/stowed/on the End Card. Top-left LED + `#puzzle` chip and the standalone header mute button are retired; Settings `⚙` and `?` Help sit top-right beside `N stack frames`, leaving the top-left dock open for future Achievements & Profile icons.
 - **Settings panel and UI tactility (pinned 2026-11-27, implemented 2026-11-27; spec in `docs/ui-style.md`):** Settings (`src/ui/prefs-menu.ts`) and How to Play share one Windowed Dark Titlebar modal shell (`src/ui/modal.ts`). Settings uses Family C popped-frame status switches (`Sound: MUTE|SFX|FULL`, `Typo correction: ASK|AUTO`, `Motion: CALM|SYS|FULL`) and a 4-bar stepped hardware Volume meter (`25/50/75/100%`). All Debugger Chrome buttons use `.ui-key` stacked-memory-frame primitives (`--primary`, `--secondary`, `--quiet`, `--icon`, `--endless`) with central micro-foley and a rare (~10%) non-strobing per-click glitch easter egg (`src/ui/tactile.ts`). End Card is decoupled from console `data-form` (`.console.has-result`).
 - **Answer-key casing (pinned 2026-11-28):** consider using lowercase everywhere in answer keys except proper nouns, acronyms, and similar case-sensitive names (e.g. `pod` rather than `Pod`).
 - **Broader audience and the "whiplash" problem (scaffolded 2026-11-29, scheduler rules live 2026-12-03):** krillion's prompts are all
@@ -270,9 +270,9 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     game's look is integer pixels snapped to the layer palette.
   - Colours are palette roles (ink, base, light, shade, accent) that each layer's palette fills when the asset
     loads.
-  - The asset feeds the same `ent()` entity as code art, so placement, the library builder and the Field Manual
+  - The asset feeds the same `ent()` entity as code art, so placement, the library builder and the Card Catalog
     can't tell where a drawing came from.
-  - The prop's Field Manual page could become its record (`art: code` or `art: assets/<id>.png`).
+  - The prop's Card Catalog page could become its record (`art: code` or `art: assets/<id>.png`).
   - Build it with the first real hand-drawn prop as the pilot, not before: a pipeline with nothing in it is upkeep
     without benefit.
 - **Player-uploaded props (someday, pinned 2026-12-02 as a watch-out, not a plan).** Keep the Aseprite format above
@@ -292,7 +292,7 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     its existing props and the bank's topics (setting, what the place is for, prop ideas tied to real terms, size
     classes and palette roles, what the family pool already has, one signature prop with a story, code or Aseprite).
     The owner ticks ideas in `REVIEW-props.md`; the props themselves stay the record.
-  - **Draft Field Manual pages stay,** scatter props included, though the Endless edition's plan gives scatter props
+  - **Draft Card Catalog pages stay,** scatter props included, though the Endless edition's plan gives scatter props
     plates only.
 - **Quick decisions (owner, 2026-12-03, through a one-page sheet; all as Claude recommended).**
   - *Outside answers* (the Wikipedia check) stay debug-only until the false accepts are fixed (4 of 18 wrong guesses
@@ -327,9 +327,9 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   - **Endless only.** Daily keeps its ten x86 layers and one world per day for everyone.
   - **Don't build the variant mechanism until a second machine is being drawn** (a system with one member is upkeep
     without benefit). What already assumes x86 and will need a seam then: the crossing effects in `scene.ts` (syscall
-    tear, VM-exit mirror, SMI freeze, ME 1-bit), the Field Manual's drawer a layer, and `family`.
+    tear, VM-exit mirror, SMI freeze, ME 1-bit), the Card Catalog's drawer a layer, and `family`.
   - **No achievement keys on a layer id.** Achievements key on frames, tiers, hearts, zones and collection. The
-    Field Manual's per-layer chapters are exempt (they are collection). "The Full Stack" means reaching the bottom
+    Card Catalog's per-layer chapters are exempt (they are collection). "The Full Stack" means reaching the bottom
     of any machine.
   - **The kernel is split along one request, not by subsystem diagram:** the layers a blocking disk read or write
     passes through, in the order it meets them. Later option: the run seed picks the path (file, network, page

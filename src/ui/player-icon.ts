@@ -8,7 +8,7 @@ import { AMBER, CYAN, MAGENTA, YELLOW } from '#src/palette';
 
 /**
  * The player icon: a small copy of the scene's cursor and its corner-bracket mark, sitting in the top-left dock
- * beside the Field Manual book. It shows whatever form the scene's cursor has (so the arrow on the title and the
+ * beside the Card Catalog book. It shows whatever form the scene's cursor has (so the arrow on the title and the
  * day's last form on the end card), breathes with the mark, and replays the scene's morph (white flash, outward
  * bump, six sparkle pixels, 240 ms) when the cursor changes form. Low-time red and the glyph blink are not
  * copied: the icon is chrome, not a second cursor.
@@ -183,7 +183,7 @@ export function mountPlayerIcon(dock: HTMLElement, look: CursorLook): PlayerIcon
   canvas.className = 'hud-player-cv';
   canvas.setAttribute('aria-hidden', 'true');
   const badge = document.createElement('span');
-  badge.className = 'hud-book-badge hud-player-badge';
+  badge.className = 'hud-catalog-badge hud-player-badge';
   badge.hidden = true;
   btn.append(canvas, badge);
   dock.append(btn);

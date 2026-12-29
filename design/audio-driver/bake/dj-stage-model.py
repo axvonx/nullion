@@ -12,7 +12,7 @@ def plate(im):
     b=im.getchannel('A').getbbox(); c=im.crop(b); c.save(f'public/cast/{K}.webp',lossless=True,quality=100,method=6); pl[K]=[*c.size,b[0],b[1],AT]
     s=dict(sorted(pl.items())); open('src/render/models/cast-plates.json','w').write('{\n'+',\n'.join(f' "{k}": {json.dumps(v)}' for k,v in s.items())+'\n}\n'); return b
 def pack():
-    r=subprocess.run(['zsh','.lavish/fidelity/tools/props/slot.sh','node','scripts/world3d/models.mjs','--workshop','.lavish/fidelity','--sheet',S+'ck/models.png','drivers'],capture_output=True,text=True); return r.returncode,(r.stdout+r.stderr)[-900:]
+    r=subprocess.run(['zsh','.lavish/fidelity/tools/props/slot.sh','node','scripts/world/models.mjs','--workshop','.lavish/fidelity','--sheet',S+'ck/models.png','drivers'],capture_output=True,text=True); return r.returncode,(r.stdout+r.stderr)[-900:]
 if sys.argv[1]=='draw':
     plate(Image.open(P+K+'.png').convert('RGBA')); print(pack())
 else:
@@ -22,4 +22,4 @@ else:
     for j in range(ph):
         for i in range(pw):
             if q[i,j][:3]==(0x8a,0x93,0xa0): q[i,j]=(0,0,0,0)
-    c.save(P+K+'.png'); print('box',plate(c)); print(pack()); print(subprocess.run(['zsh','.lavish/fidelity/tools/props/slot.sh','node','scripts/world3d/reach.mjs','--workshop','.lavish/fidelity','drivers'],capture_output=True,text=True))
+    c.save(P+K+'.png'); print('box',plate(c)); print(pack()); print(subprocess.run(['zsh','.lavish/fidelity/tools/props/slot.sh','node','scripts/world/reach.mjs','--workshop','.lavish/fidelity','drivers'],capture_output=True,text=True))

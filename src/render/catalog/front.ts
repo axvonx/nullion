@@ -1,7 +1,7 @@
 import { BackSide, BoxGeometry, type BufferGeometry, CylinderGeometry, ExtrudeGeometry, Group, type Material, type Mesh, MeshStandardMaterial, type Object3D, PlaneGeometry, Shape, ShapeGeometry } from 'three';
 import { enforce } from '#src/core/enforce';
 import type { LayerId } from '#src/core/layers';
-import type { ManualRarity } from '#src/game/manual';
+import type { Rarity } from '#src/game/catalog';
 import { attribute, block, holder, type Pen2D, placed, sheet, texture, thing, weld } from './kit';
 import { badge, BLUE, fitted, garbled, INK, inTwo, LETTER, mess, paper, type Picture, PIXEL, SERIF, torn, TYPED } from './paper';
 import { write } from './pen';
@@ -30,11 +30,11 @@ export interface Figure {
 }
 
 export type Front =
-  | { kind: 'title'; id: string; name: string; note: string; rarity: ManualRarity | null; sealed: boolean }
+  | { kind: 'title'; id: string; name: string; note: string; rarity: Rarity | null; sealed: boolean }
   /** The one on how to read it all. */
   | { kind: 'guide'; id: string; key: string; name: string; note: string }
   /** `lit`: the layer this drawer stands for. */
-  | { kind: 'thing'; id: string; key: string; name: string; rarity: ManualRarity; figure: Figure; tabs: Tab[]; lit: LayerId; visitor: boolean; fresh: boolean }
+  | { kind: 'thing'; id: string; key: string; name: string; rarity: Rarity; figure: Figure; tabs: Tab[]; lit: LayerId; visitor: boolean; fresh: boolean }
   | { kind: 'locked'; id: string; key: string; tabs: Tab[]; lit: LayerId | null; visitor: boolean };
 
 /** What a drawer's own marks are drawn by: which drawer it is, and not what became of it, or its wood would change when it is read. */
@@ -140,7 +140,7 @@ export class Fronts {
   }
 
   /** Enamel in the rarity's colour with its letter; an Error's is three slabs that do not line up. */
-  key(id: string, rarity: ManualRarity | null, shape: BufferGeometry = ownWear(this.cap)): Key {
+  key(id: string, rarity: Rarity | null, shape: BufferGeometry = ownWear(this.cap)): Key {
     const group = new Group(), n = Math.floor(hashString(`${id}key`) * 900);
     if (rarity !== 'error') {
       group.add(thing(reseed(shape, n + 1), rarity ? this.s.keys[rarity] : this.s.trim), thing(this.mark, this.letter(rarity ? LETTER[rarity] : '?'), 0, 0.02, 0.495, false));

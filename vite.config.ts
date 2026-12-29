@@ -6,35 +6,35 @@ import { configDefaults, defineConfig, type Plugin } from 'vitest/config';
 import { parseWritingFile } from '#src/data/writing-format';
 
 const WRITING_DIR = resolve(import.meta.dirname, 'writing');
-const MANUAL_DIR = resolve(WRITING_DIR, 'manual');
-const MANUAL_MODULE = 'virtual:manual-files';
+const CATALOG_DIR = resolve(WRITING_DIR, 'catalog');
+const CATALOG_MODULE = 'virtual:catalog-files';
 
 /**
- * `virtual:manual-files`: the text of every writing/manual/<layer>/<id>.md, keyed by `writing/manual/<layer>/<id>.md`.
+ * `virtual:catalog-files`: the text of every writing/catalog/<layer>/<id>.md, keyed by `writing/catalog/<layer>/<id>.md`.
  */
-function manualFiles(): Plugin {
-  const resolved = `\0${MANUAL_MODULE}`;
+function catalogFiles(): Plugin {
+  const resolved = `\0${CATALOG_MODULE}`;
   return {
-    name: 'nullion-manual-files',
-    resolveId: (id) => (id === MANUAL_MODULE ? resolved : undefined),
+    name: 'nullion-catalog-files',
+    resolveId: (id) => (id === CATALOG_MODULE ? resolved : undefined),
     load(id) {
       if (id !== resolved) return undefined;
       const files: Record<string, string> = {};
-      for (const layer of readdirSync(MANUAL_DIR, { withFileTypes: true })) {
+      for (const layer of readdirSync(CATALOG_DIR, { withFileTypes: true })) {
         if (!layer.isDirectory()) continue;
-        for (const f of readdirSync(resolve(MANUAL_DIR, layer.name))) {
+        for (const f of readdirSync(resolve(CATALOG_DIR, layer.name))) {
           if (!f.endsWith('.md')) continue;
-          const abs = resolve(MANUAL_DIR, layer.name, f);
+          const abs = resolve(CATALOG_DIR, layer.name, f);
           this.addWatchFile(abs);
-          files[`writing/manual/${layer.name}/${f}`] = readFileSync(abs, 'utf8');
+          files[`writing/catalog/${layer.name}/${f}`] = readFileSync(abs, 'utf8');
         }
       }
       return `export default ${JSON.stringify(files)};`;
     },
     configureServer(server) {
-      server.watcher.add(MANUAL_DIR);
+      server.watcher.add(CATALOG_DIR);
       const reload = (file: string) => {
-        if (!file.startsWith(MANUAL_DIR)) return;
+        if (!file.startsWith(CATALOG_DIR)) return;
         const mod = server.moduleGraph.getModuleById(resolved);
         if (mod) server.moduleGraph.invalidateModule(mod);
         server.ws.send({ type: 'full-reload' });
@@ -49,8 +49,8 @@ const WRITING_MODULE = 'virtual:writing';
 const WRITING_GUIDES = new Set(['README.md', 'VOICE.md']);
 
 /**
- * `virtual:writing`: the text of every top-level writing/<surface>.md (not README.md / VOICE.md, not writing/manual/,
- * which `virtual:manual-files` carries), keyed by `writing/<surface>.md`. Drafts ship: this is
+ * `virtual:writing`: the text of every top-level writing/<surface>.md (not README.md / VOICE.md, not writing/catalog/,
+ * which `virtual:catalog-files` carries), keyed by `writing/<surface>.md`. Drafts ship: this is
  * the game's own text. Debug-only text stays in code, so nothing here is debug-only. `virtual:writing/loading` is
  * loading.md alone, for the loading screen, which is there before the rest.
  */
@@ -74,7 +74,7 @@ function writingFiles(): Plugin {
     configureServer(server) {
       server.watcher.add(WRITING_DIR);
       const reload = (file: string) => {
-        if (!file.startsWith(WRITING_DIR) || file.startsWith(MANUAL_DIR)) return;
+        if (!file.startsWith(WRITING_DIR) || file.startsWith(CATALOG_DIR)) return;
         for (const m of [resolved, loading]) {
           const mod = server.moduleGraph.getModuleById(m);
           if (mod) server.moduleGraph.invalidateModule(mod);
@@ -186,7 +186,7 @@ export default defineConfig({
   // The version lives in package.json only, the bank's in git; src/version.ts is where the code reads them.
   define: { __APP_VERSION__: JSON.stringify(pkg.version), __BANK_VERSION__: JSON.stringify(bankVersion()), __WORLD_SIZES__: JSON.stringify(worldSizes()) },
   worker: { format: 'es' },
-  plugins: [manualFiles(), writingFiles(), siteText(), workshop(), gameFiles()],
+  plugins: [catalogFiles(), writingFiles(), siteText(), workshop(), gameFiles()],
   // Worktrees under .claude/worktrees are whole checkouts: without this, every test runs once per worktree (and the
   // pipeline's obvious-list check, which wants exactly one verdict, fails).
   test: { environment: 'node', exclude: [...configDefaults.exclude, '.claude/**'] },

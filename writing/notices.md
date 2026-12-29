@@ -62,7 +62,7 @@ status: draft
 
 How to play could not load its answers ({reason}). Try again in a moment.
 
-## notices.manual.unreadable
+## notices.catalog.unreadable
 where: the dismissible notice bar at the top of the page (an error)
 when: the page loads and the saved Card Catalog is unreadable
 max: 140

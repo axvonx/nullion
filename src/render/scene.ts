@@ -6,7 +6,7 @@ import { look, reducedMotion } from '#src/looks';
 import { enforce } from '#src/core/enforce';
 import { FONT } from './art-common';
 import { type Box, ReactionBoxes } from './reaction-boxes';
-import { entryForCast, manualEntryById, manualStore, type ManualRarity } from '#src/game/manual';
+import { entryForCast, catalogEntryById, catalogStore, type Rarity } from '#src/game/catalog';
 import { quantizeRow, snapColor } from './palettes';
 import { LAYER_ART } from '#src/layers/index';
 import { SPRITES, drawSprite, type Sprite } from './sprites';
@@ -66,8 +66,8 @@ export function worldY(depth: number, mode: StackMode = 'daily'): number {
 /** The ground where there is no room to show: before the world is mounted, and for the frame in which it changes stacks. */
 const GROUND = '#07070b';
 
-/** A thing in view with a page in the Field Manual: where it is on screen, which entry and which layer it logs. */
-interface ManualTarget extends Box {
+/** A thing in view with a page in the Card Catalog: where it is on screen, which entry and which layer it logs. */
+interface CatalogTarget extends Box {
   entryId: string;
   layer: LayerId;
 }
@@ -81,7 +81,7 @@ export const FORM_STYLE: Record<CursorForm, { fill: string; outline: string; alp
   bit: { fill: '#ffffff', outline: '#000000', alpha: 1, blink: false },
 };
 
-/** Somebody or something of a backdrop's, in scene pixels: `key` names it in its room (src/render/world3d/cast.json). */
+/** Somebody or something of a backdrop's, in scene pixels: `key` names it in its room (src/render/world/cast.json). */
 export interface BackdropHit {
   key: string;
   /** Which one it is, of a species with several out. */
@@ -116,7 +116,7 @@ export interface Passage {
   depth(p: number): number;
 }
 
-/** Draws the whole world: the 3D rooms of the daily and Endless (src/render/world3d/). */
+/** Draws the whole world: the 3D rooms of the daily and Endless (src/render/world/). */
 export interface Backdrop {
   /** It is playing an entrance of its own. */
   readonly entering: boolean;
@@ -135,7 +135,7 @@ export interface Backdrop {
   /** What the pointer is on, marked in the room itself: brackets round it, or a sheen over it while it isn't logged here. */
   point(at: BackdropHit | undefined, logged: boolean): void;
   /** A moment of one of its things, played in the room itself; `done` once it is over (or another took its place). */
-  cheer(at: BackdropHit, what: Cheer, rarity: ManualRarity, done?: () => void): void;
+  cheer(at: BackdropHit, what: Cheer, rarity: Rarity, done?: () => void): void;
   /** Such a moment is playing. */
   readonly cheering: boolean;
   /** Whether the room in view acts this reaction out itself, so the flat version stays off. */
@@ -331,7 +331,7 @@ const TOAST_COOLDOWN_MS = 700;
 const ALREADY_SEEN_RED = '#ff5d73';
 
 export class Scene {
-  /** Log a clicked collectible in the Field Manual and say what was new. Set by main.ts: the scene draws the
+  /** Log a clicked collectible in the Card Catalog and say what was new. Set by main.ts: the scene draws the
    *  sighting (its toast and snapshot) but never writes game state itself. */
   collect: ((entryId: string, layer: LayerId) => { isNewEntry: boolean; isNewLayer: boolean }) | undefined;
   private ctx: CanvasRenderingContext2D;
@@ -358,13 +358,13 @@ export class Scene {
   private depth = 0;
   /** The camera's depth: follows the cursor with a slight lag, so a dive visibly leads. */
   private cam = 0;
-  /** The world behind everything (src/render/world3d/mount.ts); undefined until it is mounted. */
+  /** The world behind everything (src/render/world/mount.ts); undefined until it is mounted. */
   backdrop: Backdrop | undefined;
   /** The backdrop drew this frame's world (else the plain ground stands in for it). */
   private backdropOn = false;
   /** What the room should be acting out now. */
   private roomReaction: RoomReaction | undefined;
-  /** The hint slot already spent (see drawManualOverlay). */
+  /** The hint slot already spent (see drawCatalogOverlay). */
   private hinted = -1;
   /** No hint before this moment. */
   private hintFrom = 0;
@@ -467,7 +467,7 @@ export class Scene {
   private wommBound = false;
 
   private stackMode: StackMode = 'daily';
-  /** Pointer position in scene pixels for Field Manual hover & click discovery. */
+  /** Pointer position in scene pixels for Card Catalog hover & click discovery. */
   private hoverScene: { x: number; y: number } | undefined;
   /** The player's real mouse, in scene px (mouse pointers only; touch never nudges), for the cursor's lean. */
   private realPointer: { x: number; y: number } | undefined;
@@ -475,13 +475,13 @@ export class Scene {
   private nudge = { x: 0, y: 0 };
   /** The cursor's brackets as last drawn, in scene px. */
   private mark?: { cx: number; cy: number; rx: number; ry: number };
-  /** Floating in-world toasts when a player clicks & logs a Field Manual character. */
-  private manualToasts: { key: string; x: number; y: number; text: string; color: string; at: number; repeat?: boolean }[] = [];
+  /** Floating in-world toasts when a player clicks & logs a Card Catalog character. */
+  private catalogToasts: { key: string; x: number; y: number; text: string; color: string; at: number; repeat?: boolean }[] = [];
   /** Snapshots: the photo of a prop taken when it is first logged (a frozen copy of its pixels), and when. */
   private snaps: { entryId: string; x: number; y: number; w: number; h: number; img: HTMLCanvasElement; at: number }[] = [];
   /** Live screen-to-scene target for flying prop snapshots (wired by Hud to the top-left Book icon). */
   snapTarget: (() => { x: number; y: number } | null) | undefined;
-  /** Fired once when a first-sighting prop snapshot finishes flying into the Field Manual book. */
+  /** Fired once when a first-sighting prop snapshot finishes flying into the Card Catalog book. */
   onSnapLanded: ((entryId: string) => void) | undefined;
   /** When each (entry, layer) was last acknowledged this visit: repeats say "Already seen", spam is ignored. */
   private toastAckAt = new Map<string, number>();
@@ -497,10 +497,10 @@ export class Scene {
     this.canvas.style.willChange = 'transform';
     this.resize();
     window.addEventListener('resize', () => this.resize());
-    this.bindManualPointer();
+    this.bindCatalogPointer();
   }
 
-  private bindManualPointer() {
+  private bindCatalogPointer() {
     const toScene = (ev: PointerEvent): { x: number; y: number } | undefined => {
       if (this.W <= 0 || this.H <= 0) return undefined;
       const rect = this.canvas.getBoundingClientRect();
@@ -535,15 +535,15 @@ export class Scene {
       if (!hit) return;
       // Don't steal focus from the answer input while logging a background specimen!
       ev.preventDefault();
-      const entry = manualEntryById(hit.entryId);
-      enforce(entry, `collectible ${hit.entryId} has no Field Manual entry`); // its id came from a manual entry
+      const entry = catalogEntryById(hit.entryId);
+      enforce(entry, `collectible ${hit.entryId} has no Card Catalog entry`); // its id came from a catalog entry
       const key = `${hit.entryId}|${hit.layer}`;
       const now = performance.now();
       const last = this.toastAckAt.get(key);
       // Spam guard: a click on the same prop within the cooldown does nothing at all.
       if (last !== undefined && now - last < TOAST_COOLDOWN_MS) return;
       this.toastAckAt.set(key, now);
-      enforce(this.collect, 'Scene.collect is not wired (main.ts sets it to the Field Manual)');
+      enforce(this.collect, 'Scene.collect is not wired (main.ts sets it to the Card Catalog)');
       const res = this.collect(hit.entryId, hit.layer);
       const fresh = res.isNewEntry || res.isNewLayer;
       // Already logged here: a red, wobbling "Already seen" (no name: the hover pill names it), in place of any toast of
@@ -554,14 +554,14 @@ export class Scene {
         : res.isNewLayer
           ? text('world.toast.new-layer', { name: entry.name })
           : text('world.toast.already-seen');
-      this.manualToasts = this.manualToasts.filter((t) => t.key !== key);
+      this.catalogToasts = this.catalogToasts.filter((t) => t.key !== key);
       // In a 3D room the moment plays in the room: shutter, beam and photo card, a blink, or a shake of the head (owner, 2026-12-22).
       const inRoom = this.backdropOn && !reducedMotion() ? this.backdrop?.hit(pt.x, pt.y) : undefined;
       if (inRoom) {
         this.backdrop!.cheer(inRoom, res.isNewEntry ? 'found' : res.isNewLayer ? 'new-layer' : 'again', entry.rarity, fresh ? () => this.onSnapLanded?.(hit.entryId) : undefined);
         if (repeat) return;
       } else if (fresh) this.snapProp(hit, now); // a first sighting takes a snapshot: the prop's pixels as they are now, framed like a photo
-      this.manualToasts.push({
+      this.catalogToasts.push({
         key,
         x: hit.x + hit.w / 2,
         // Keep clear of the top HUD bar even at peak float lift (14 scene px).
@@ -576,25 +576,25 @@ export class Scene {
   }
 
   /** What the player would log by clicking here. */
-  private specimenAt(x: number, y: number): ManualTarget | undefined {
+  private specimenAt(x: number, y: number): CatalogTarget | undefined {
     const hit = this.vignette.on || !this.backdropOn ? undefined : this.backdrop?.hit(x, y);
     const found = hit && entryForCast(hit.key, hit.layer);
     return hit && found ? { x: hit.x, y: hit.y, w: hit.w, h: hit.h, entryId: found.id, layer: hit.layer } : undefined;
   }
 
   /**
-   * The Field Manual's marks in a 3D room are part of the room (owner, 2026-12-22: "rework critter-related UI into more
+   * The Card Catalog's marks in a 3D room are part of the room (owner, 2026-12-22: "rework critter-related UI into more
    * diegetic components"): brackets, sheen and the hint's glint are the backdrop's. The one flat thing left is a known
    * thing's name, on a small see-through pill.
    */
-  private roomMarks(hit: ManualTarget | undefined, now: number, pill: (cx: number, y: number, text: string, border: string, ink: string, ground: string) => void) {
+  private roomMarks(hit: CatalogTarget | undefined, now: number, pill: (cx: number, y: number, text: string, border: string, ink: string, ground: string) => void) {
     const world = this.backdrop!;
-    const logged = hit !== undefined && manualStore.hasLayer(hit.entryId, hit.layer);
+    const logged = hit !== undefined && catalogStore.hasLayer(hit.entryId, hit.layer);
     world.point(hit && world.hit(this.hoverScene!.x, this.hoverScene!.y), logged);
     if (hit) {
-      const entry = manualEntryById(hit.entryId);
-      enforce(entry, `${hit.entryId} has no Field Manual entry`);
-      if (manualStore.isFound(entry.id) && !world.cheering && !this.manualToasts.some((t) => t.key === `${entry.id}|${hit.layer}`)) {
+      const entry = catalogEntryById(hit.entryId);
+      enforce(entry, `${hit.entryId} has no Card Catalog entry`);
+      if (catalogStore.isFound(entry.id) && !world.cheering && !this.catalogToasts.some((t) => t.key === `${entry.id}|${hit.layer}`)) {
         pill(hit.x + hit.w / 2, hit.y > 18 ? hit.y - 15 : hit.y + hit.h + 5, entry.name, 'rgba(235, 230, 214, 0.3)', CREAM, 'rgba(12, 11, 18, 0.55)');
       }
       return;
@@ -604,10 +604,10 @@ export class Scene {
     if (this.vignette.on || this.dive || this.cursorWarp || this.viewShift) this.hintFrom = now + 4000; // the room has its own ending to play first
     if (now < this.hintFrom || this.rf.banner || slot === this.hinted || now % 7000 < 1000) return;
     this.hinted = slot;
-    if (hashInt(slot * 53 + 11) >= (manualStore.foundCount() < 3 ? 0.55 : 0.22)) return;
+    if (hashInt(slot * 53 + 11) >= (catalogStore.foundCount() < 3 ? 0.55 : 0.22)) return;
     const fresh = world.seen().filter((s) => {
       const e = entryForCast(s.key, s.layer);
-      return e && !manualStore.hasLayer(e.id, s.layer) && s.y > 28 && s.y + s.h < this.H - 46 && s.x > 16 && s.x + s.w < this.W - 16;
+      return e && !catalogStore.hasLayer(e.id, s.layer) && s.y > 28 && s.y + s.h < this.H - 46 && s.x > 16 && s.x + s.w < this.W - 16;
     });
     const pick = fresh[Math.floor(hashInt(slot * 97 + 7) * fresh.length)];
     if (pick) world.cheer(pick, 'hint', 'common');
@@ -1454,14 +1454,14 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
   /** How far Heisenbug's tint is in, 0..1. */
   private tint = 0;
 
-  /** Everything over the finished picture: banner, manual overlay, scanlines, tearing, crossing effects. */
+  /** Everything over the finished picture: banner, catalog overlay, scanlines, tearing, crossing effects. */
   private postProcess(f: Frame) {
     const { now, reduced, W, H, ctx, surf, layer } = f;
     // "ONE IN A / NULLION" dramatic buildup (Bit Flip climax & Works on my machine fake-out).
     if (this.rf.banner) drawNullionBanner(surf, now, this.rf.banner, reduced);
 
-    // Field Manual marks, pills and catch toasts.
-    this.drawManualOverlay(now, reduced);
+    // Card Catalog marks, pills and catch toasts.
+    this.drawCatalogOverlay(now, reduced);
 
     // Scanlines (softened in 1-bit Ring −3 so crisp white verticals don't zebra-stripe).
     const isOneBit = LAYER_ART[layer.id].palette === 'onebit';
@@ -1836,11 +1836,11 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
   }
 
   /**
-   * Field Manual in-world overlay (drawn post-quantization so rarity pills and hints stay crisp even in 1-bit Ring −3):
+   * Card Catalog in-world overlay (drawn post-quantization so rarity pills and hints stay crisp even in 1-bit Ring −3):
    * - What the pointer is on: the room's own marks (`roomMarks`), or under reduced motion a still reticle and pill.
    * - Short floating catch toasts after clicking a character.
    */
-  private drawManualOverlay(now: number, reduced: boolean) {
+  private drawCatalogOverlay(now: number, reduced: boolean) {
     const ctx = this.ctx;
     const W = this.W;
     const H = this.H;
@@ -1880,10 +1880,10 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     const hit = this.hoverScene ? this.specimenAt(this.hoverScene.x, this.hoverScene.y) : undefined;
     if (this.backdropOn && !reduced) this.roomMarks(hit, now, drawPill);
     else if (hit) {
-      const entry = manualEntryById(hit.entryId);
+      const entry = catalogEntryById(hit.entryId);
       if (entry) {
-        const found = manualStore.isFound(entry.id);
-        const hasLayer = manualStore.hasLayer(entry.id, hit.layer);
+        const found = catalogStore.isFound(entry.id);
+        const hasLayer = catalogStore.hasLayer(entry.id, hit.layer);
         // Crisp 3px pixel corner brackets around the hovered specimen
         const bx = Math.round(hit.x) - 2;
         const by = Math.round(hit.y) - 2;
@@ -1902,17 +1902,17 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
 
         // Seen here: its name in a quiet gray (hidden while its "Already seen" is up, so they never stack). Not seen
         // here: "???" (or, for an entry found in another layer, its name) flashing in the layer's own colours, letter by
-        // letter; no rarity, no "click". The measured rate lives in the Field Manual (docs/field-manual.md).
+        // letter; no rarity, no "click". The measured rate lives in the Card Catalog (docs/card-catalog.md).
         const pillY = by > 18 ? by - 13 : by + bh + 3;
         const key = `${entry.id}|${hit.layer}`;
         if (hasLayer) {
-          if (!this.manualToasts.some((t) => t.key === key)) drawPill(bx + bw / 2, pillY, entry.name, SEEN_GRAY_EDGE, SEEN_GRAY_TEXT);
+          if (!this.catalogToasts.some((t) => t.key === key)) drawPill(bx + bw / 2, pillY, entry.name, SEEN_GRAY_EDGE, SEEN_GRAY_TEXT);
         } else drawFlashPill(bx + bw / 2, pillY, found ? entry.name : '???', flash);
       }
     }
 
     // Snapshots of first sightings: a white flash inside closing shutter brackets, then the photo (white frame, dark
-    // edge) lifts off toward the top-left Field Manual book, shrinking as it lands. Reduced motion: brief photo fade.
+    // edge) lifts off toward the top-left Card Catalog book, shrinking as it lands. Reduced motion: brief photo fade.
     const snapDur = reduced ? 480 : SNAP_MS;
     const target = this.snapTarget?.() ?? { x: 10, y: 10 };
     for (let i = this.snaps.length - 1; i >= 0; i--) {
@@ -1957,11 +1957,11 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     }
 
     // Floating catch toasts
-    for (let i = this.manualToasts.length - 1; i >= 0; i--) {
-      const toast = this.manualToasts[i]!;
+    for (let i = this.catalogToasts.length - 1; i >= 0; i--) {
+      const toast = this.catalogToasts[i]!;
       const age = now - toast.at;
       if (age > 1600) {
-        this.manualToasts.splice(i, 1);
+        this.catalogToasts.splice(i, 1);
         continue;
       }
       const lift = reduced ? 0 : Math.round((age / 1600) * 14);

@@ -17,4 +17,4 @@ to be added alongside rather than replace it:
   reconstruction (what grows back is shaped by what was answered today).
 - **An afterlife for dead tech:** retired hardware and software live here; fits the reaped form (permanent residents).
 
-Open: where each would show (copy, a region, an event, Field Manual prose) without competing with the lead.
+Open: where each would show (copy, a region, an event, Card Catalog prose) without competing with the lead.

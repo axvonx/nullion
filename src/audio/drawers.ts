@@ -1,4 +1,4 @@
-import type { ManualRarity } from '#src/game/manual';
+import type { Rarity } from '#src/game/catalog';
 
 /**
  * What the card catalog sounds like (docs/sound.md): short, dry recordings of real drawers and catches, in public/catalog/sound. Each is
@@ -25,6 +25,6 @@ export interface DrawerPlay {
 }
 
 /** The rarer it is, the further its little tune climbs: degrees of C major from C5. Error has none. */
-export const RARITY_TUNE: Readonly<Record<ManualRarity, readonly number[]>> = {
+export const RARITY_TUNE: Readonly<Record<Rarity, readonly number[]>> = {
   common: [], uncommon: [0], rare: [0, 4], epic: [0, 2, 4], legendary: [0, 2, 4, 7], mythic: [0, 2, 4, 7, 9], error: [],
 };

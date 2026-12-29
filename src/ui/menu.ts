@@ -10,7 +10,7 @@ import { CORAL } from '#src/palette';
  * The menu (owner, 2026-12-07; docs/gameplay-ui.md): a ≡ icon key at the left of the top bar, or Esc, opens a
  * full-screen overlay with the clock and what this mode allows. It is never called "pause": the clock never stops
  * (deadlines are wall-clock, docs/persistence.md), so while a round is timed the menu shows the time left, big, in
- * the title face, with the watchdog bar under it. Daily: Resume, a grayed Restart (one stack a day), the Field Manual
+ * the title face, with the watchdog bar under it. Daily: Resume, a grayed Restart (one stack a day), the Card Catalog
  * and Settings. A pooled run (Endless): Resume, Restart run, Abort run, Back to today's stack; each ends the run, so
  * each asks for a second press. Esc belongs to whatever overlay is on top: it opens the menu only when nothing else is.
  */
@@ -29,9 +29,9 @@ export interface MenuHost {
   game(): Game | undefined;
   /** The game's wall clock (ms). */
   clock(): number;
-  /** Another overlay (a modal, the Field Manual, the tutorial) is open: Esc is its, and the menu stays shut. */
+  /** Another overlay (a modal, the Card Catalog, the tutorial) is open: Esc is its, and the menu stays shut. */
   busy(): boolean;
-  openManual(): void;
+  openCatalog(): void;
   openSettings(): void;
   runActions(): MenuRunActions;
 }
@@ -131,7 +131,7 @@ export class GameMenu {
     });
     mount.append(this.overlay);
 
-    // Capture on window: this runs before the modals' and the Field Manual's own Escape handlers, so it can see whether
+    // Capture on window: this runs before the modals' and the Card Catalog's own Escape handlers, so it can see whether
     // one of them is open (and leave the key to it) before they close and make the page look empty.
     window.addEventListener(
       'keydown',
@@ -239,9 +239,9 @@ export class GameMenu {
       const row = document.createElement('div');
       row.className = 'gm-row';
       row.append(
-        this.button(text('menu.manual'), 'ui-key--quiet', () => {
+        this.button(text('menu.catalog'), 'ui-key--quiet', () => {
           this.close();
-          this.host.openManual();
+          this.host.openCatalog();
         }),
         this.button(text('menu.settings'), 'ui-key--quiet', () => {
           this.close();

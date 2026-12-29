@@ -1,12 +1,12 @@
 import { STACK_ORDER, type LayerId } from '#src/core/layers';
 import { text } from '#src/text';
-import { MANUAL_ENTRIES, MANUAL_RARITIES, type ManualEntry, type ManualRarity } from './manual';
-import { layerName } from './manual-book';
-import { inOrder, letter, visible, type Seen } from './manual-file';
-import { layerFor, search } from './manual-search';
+import { CATALOG_ENTRIES, RARITIES, type CatalogEntry, type Rarity } from './catalog';
+import { layerName } from './catalog-layers';
+import { inOrder, letter, visible, type Seen } from './cabinet-file';
+import { layerFor, search } from './catalog-search';
 
 /**
- * How the card catalog files the Field Manual: a wall of drawers in rows, each section begun by a drawer with its name. By layer, a creature
+ * How the card catalog files the Card Catalog: a wall of drawers in rows, each section begun by a drawer with its name. By layer, a creature
  * has a drawer in every layer it lives in; any other way it has one. No DOM.
  */
 
@@ -22,7 +22,7 @@ export interface Seeing extends Seen {
 }
 
 export interface Slot {
-  entry: ManualEntry;
+  entry: CatalogEntry;
   /** The layer this drawer stands for; null when it stands for the creature wherever it lives. */
   layer: LayerId | null;
   /** The layer it is shown as it looks in, if it was found there. */
@@ -40,20 +40,20 @@ export interface Section {
   kind: How | 'unfound' | 'results' | 'nothing';
   /** The layer's chapter number; empty for another kind. */
   name: string;
-  rarity: ManualRarity | null;
+  rarity: Rarity | null;
   sealed: boolean;
   slots: Slot[];
 }
 
 /** The layers of the stack it lives in, from the top. */
-export const homes = (e: ManualEntry): LayerId[] => STACK_ORDER.filter((l) => e.sightings.some((s) => s.layer === l));
+export const homes = (e: CatalogEntry): LayerId[] => STACK_ORDER.filter((l) => e.sightings.some((s) => s.layer === l));
 
-function slot(e: ManualEntry, layer: LayerId | null, s: Seeing, look: LayerId | null = layer): Slot {
+function slot(e: CatalogEntry, layer: LayerId | null, s: Seeing, look: LayerId | null = layer): Slot {
   const met = layer ? s.hasLayer(e.id, layer) : s.isFound(e.id);
   return { entry: e, layer, look, visitor: layer !== null && layer !== homes(e)[0], met, fresh: met && (layer ? s.isWet(e.id, layer) : s.isUnread(e.id)) };
 }
 
-const RARITIES = Object.keys(MANUAL_RARITIES) as ManualRarity[];
+const RARITY_ORDER = Object.keys(RARITIES) as Rarity[];
 const DAY = 86_400_000;
 /** The spans of time it was first logged in, newest first. */
 const AGES = ['today', 'week', 'month', 'earlier'] as const;
@@ -65,7 +65,7 @@ function age(at: number | null, now: number): (typeof AGES)[number] {
 
 const section = (kind: Section['kind'], id: string, name: string, slots: Slot[], more: Partial<Section> = {}): Section => ({ id, kind, name, rarity: null, sealed: false, slots, ...more });
 
-function filed(how: How, s: Seeing, shown: readonly ManualEntry[], now: number): Section[] {
+function filed(how: How, s: Seeing, shown: readonly CatalogEntry[], now: number): Section[] {
   const usual = inOrder(s);
   if (how === 'layer')
     return STACK_ORDER.map((l) => {
@@ -74,10 +74,10 @@ function filed(how: How, s: Seeing, shown: readonly ManualEntry[], now: number):
       here.sort((a, b) => Number(b.met) - Number(a.met) || usual(a.entry, b.entry));
       return section('layer', l, layerName(l), here, { sealed });
     });
-  const all = [...shown].sort(usual), found = all.filter((e) => s.isFound(e.id)), rest = all.filter((e) => !s.isFound(e.id)), of = (list: ManualEntry[]) => list.map((e) => slot(e, null, s));
+  const all = [...shown].sort(usual), found = all.filter((e) => s.isFound(e.id)), rest = all.filter((e) => !s.isFound(e.id)), of = (list: CatalogEntry[]) => list.map((e) => slot(e, null, s));
   let out: Section[];
   if (how === 'name') out = [...new Set(found.map(letter))].sort().map((l) => section(how, l, l, of(found.filter((e) => letter(e) === l))));
-  else if (how === 'rarity') out = RARITIES.map((r) => section(how, r, MANUAL_RARITIES[r].label, of(found.filter((e) => e.rarity === r)), { rarity: r }));
+  else if (how === 'rarity') out = RARITY_ORDER.map((r) => section(how, r, RARITIES[r].label, of(found.filter((e) => e.rarity === r)), { rarity: r }));
   else {
     const at = new Map(found.map((e) => [e, s.firstLogged(e.id)])), names = { today: text('cabinet.date.today'), week: text('cabinet.date.week'), month: text('cabinet.date.month'), earlier: text('cabinet.date.earlier') };
     const newest = [...found].sort((a, b) => (at.get(b) ?? 0) - (at.get(a) ?? 0) || usual(a, b));
@@ -96,7 +96,7 @@ export interface Asked {
 }
 
 /** The sections of the wall, as asked. Never none: an empty wall says so. */
-export function catalog({ how, which, turned, query }: Asked, s: Seeing, now: number, entries: readonly ManualEntry[] = MANUAL_ENTRIES): Section[] {
+export function catalog({ how, which, turned, query }: Asked, s: Seeing, now: number, entries: readonly CatalogEntry[] = CATALOG_ENTRIES): Section[] {
   const keep = (x: Slot) => which === 'all' || (which === 'found' ? x.met : x.fresh);
   if (query.trim()) {
     const hits = search(query, s, entries), [only] = hits;
