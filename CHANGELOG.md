@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.51.0-alpha — 2026-12-28
+
 - Settings: "Open catalog for" chooses the rarities that open the Card Catalog when found, any number of them. Legendary, Mythic and Error by default; before, every new find opened it. (minor)
 - Endless: a finished run's card no longer says "Unwind the next stack at midnight.": the next run can start at once. (patch)
 
