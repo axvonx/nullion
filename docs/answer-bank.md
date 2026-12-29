@@ -44,7 +44,8 @@ A guess is tried in this order. Ambiguity is always rejected, never guessed. The
 3. **Short forms (2b):** a name without the prompt's noun or a generic one ("Lorenz" for "Lorenz cipher";
    `CategoryEntry.forms`), only when one entry shortens to it. A name of two or more words ending in a plural also
    answers to its singular; a one-word name keeps its plural. Generic nouns are `GENERIC_TAILS`; a category adds its
-   own with a `strip: method, solver` header line (`BankCategory.strip`).
+   own with a `strip: method, solver` header line (`BankCategory.strip`). A reword that moves the prompt's noun off its
+   end needs the old noun there, or "Dolphin emulator" stops matching ("Name an emulator of a computer, …", 2026-12-28).
 4. **Lead words (2d):** a name without the category's `lead: windows, windows nt` words (`BankCategory.lead`). Only a
    whole lead drops, fewer words win ("3.1" is Windows 3.1, not NT 3.1), and two entries in one round is a reject. A
    short form counts at any length with a digit, else at two letters or more, never a common two-letter word. Lead

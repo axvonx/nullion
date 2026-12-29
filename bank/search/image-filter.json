@@ -183,5 +183,11 @@
  "Ideal low-pass filter": "ideal low-pass filter frequency domain image",
  "Lanczos-2": "Lanczos-2 resampling filter image",
  "feConvolveMatrix": "SVG feConvolveMatrix filter primitive",
- "StackBlur": "StackBlur fast blur algorithm"
+ "StackBlur": "StackBlur fast blur algorithm",
+ "blur": "Blur image filter",
+ "grayscale": "Grayscale image filter",
+ "sharpen": "Sharpen image filter",
+ "brightness": "Brightness image filter",
+ "contrast": "Contrast image filter",
+ "invert": "Invert colors image filter"
 }

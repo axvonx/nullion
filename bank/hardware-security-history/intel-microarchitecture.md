@@ -1,6 +1,7 @@
-# Name an Intel microarchitecture
+# Name an Intel CPU microarchitecture (a design's codename, like Skylake)
 id: intel-microarchitecture · domain: hardware-security-history · status: approved
 > a named Intel CPU core microarchitecture (codename or family), past or present.
+strip: intel microarchitecture
 
 ## Off-by-one
 - Skylake | SKL | Skylake-X | Intel Skylake | Intel SKL (auto)

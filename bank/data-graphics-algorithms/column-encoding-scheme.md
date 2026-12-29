@@ -1,6 +1,7 @@
-# Name a column encoding scheme
+# Name a columnar data encoding (as used in Parquet or ORC)
 id: column-encoding-scheme · domain: data-graphics-algorithms · status: approved
 > Any named encoding scheme for column-store data, excluding general-purpose byte compressors.
+strip: encoding scheme, column encoding scheme
 
 ## Off-by-one
 - run-length encoding | RLE | Run Length Encoding / Bit-Packing Hybrid | Run-length coded | RLE Compression | Run-length | Run length coding | RL Encoding (auto)

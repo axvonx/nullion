@@ -730,5 +730,29 @@
  "Entropy filter": {
   "score": 0.6,
   "confidence": 0.7
+ },
+ "blur": {
+  "score": 5.91,
+  "confidence": 0.73
+ },
+ "grayscale": {
+  "score": 5.53,
+  "confidence": 0.68
+ },
+ "sharpen": {
+  "score": 4.7,
+  "confidence": 0.5
+ },
+ "brightness": {
+  "score": 4.49,
+  "confidence": 0.17
+ },
+ "contrast": {
+  "score": 4.53,
+  "confidence": 0.38
+ },
+ "invert": {
+  "score": 4.73,
+  "confidence": 0.54
  }
 }

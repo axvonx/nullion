@@ -15,6 +15,7 @@ Any named kind of software bug or defect that experts name in a real codebase, i
 - Named classes of software defect used in codebases, docs, textbooks or papers, including memorable folklore names such as heisenbug and moth.
 - Named bug families and vocabulary from the bug-taxonomy literature, such as Bohrbug and Mandelbug.
 - Named failure patterns of software or hardware defects that are themselves kinds, such as bit flip or torn write.
+- Security vulnerability classes and the attacks named after them: SQL injection, cross-site scripting, path traversal, clickjacking. (owner, 2026-12-28)
 - Typo (align 2026-12-09: A typo is a common, nameable kind of code defect players readily name.)
 
 ## Out
@@ -22,7 +23,7 @@ Any named kind of software bug or defect that experts name in a real codebase, i
 - Specific bug reports or individual incidents: the Ariane 5 failure, the Therac-25 incident, a particular CVE.
 - Error messages, exception names and error codes: NullPointerException, SIGSEGV, EFAULT, ENOMEM.
 - Programming languages, compilers, parsers, interpreters, assemblers, linkers and build systems.
-- Security vulnerability classes that are not defects by name: phishing, social engineering, XSS as a product name, SQL injection as a named attack.
+- Attacks on people rather than on code: phishing, social engineering.
 - Software engineering practices and process terms: technical debt, regression, flaky test, code smell.
 
 ## Examples
@@ -33,4 +34,5 @@ Any named kind of software bug or defect that experts name in a real codebase, i
 - heisenbug: heisenbug
 
 ## Rulings
+- 2026-12-28 · the security attacks stay in · by: owner (design/vet/prompts-recheck-2026-12-28.md)
 - 2026-12-09 · Typo is in · by: align (two Sonnet calls agreed) · owner may veto

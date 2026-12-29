@@ -1,6 +1,7 @@
-# Name an approximate nearest neighbor index
+# Name an approximate nearest neighbor search method or library (not a vector database)
 id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · status: approved
 > Any named index or algorithm for approximate nearest neighbor search over vectors, from papers or libraries.
+strip: index, neighbor index, nearest neighbor index, approximate nearest neighbor index
 
 ## Off-by-one
 - FAISS | Facebook AI Similarity Search | faiss library (auto)

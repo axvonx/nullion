@@ -1,8 +1,8 @@
 # Scope: Name a proof system
 id: proof-system · by: claude (draft: the owner may veto any line)
-subtitle: A formal logic calculus with inference rules, not a proof technique or crypto consensus
+subtitle: A formal logic calculus or a zero-knowledge proof system, not a proof technique or crypto consensus
 
-A named formal proof system or proof calculus used to establish theorems, in logic, mathematics, type theory, or computer-verified mathematics: the systems themselves, their named variants, and the named proof primitives or methods they are built on. Covers classical, intuitionistic, and substructural logics, as well as proof assistants and their kernels. Systems may be historical or current.
+A named formal proof system or proof calculus used to establish theorems, in logic, mathematics, type theory, or computer-verified mathematics: the systems themselves, their named variants, and the named proof primitives or methods they are built on. Covers classical, intuitionistic, and substructural logics, as well as proof assistants and their kernels. Systems may be historical or current. Interactive, succinct and zero-knowledge proof systems from cryptography count as much as the logics (owner, 2026-12-28).
 
 ## Sub-kinds
 - Hilbert-style calculi: Hilbert system, Frege system, and axiomatic systems such as Łukasiewicz's three-axiom calculus for propositional logic
@@ -14,6 +14,7 @@ A named formal proof system or proof calculus used to establish theorems, in log
 - Algebraic and computational proof methods: Gröbner basis proof certificates, Nullstellensatz certificates, and Positivstellensatz refutations
 - Proof-theoretic calculi for specific logics: Hoare logic, separation logic, and dynamic logic (KeY)
 - Frege-style and cut-free variants named in the literature, such as LK without cut and the cut-elimination-based systems of Gentzen
+- Cryptographic proof systems: zero-knowledge proof, zk-SNARK, STARK, Bulletproofs
 
 ## In
 - Named systems by their standard or project name, including historical ones (Frege's Begriffsschrift, Principia Mathematica's calculus).
@@ -21,6 +22,7 @@ A named formal proof system or proof calculus used to establish theorems, in log
 - Named proof techniques or certificates that are established systems in their own right (resolution, tableaux, Nullstellensatz certificates).
 - Abbreviated names used in the literature (LK, NK, NJ, LL, CIC, MLTT).
 - "Zero-knowledge proof", the kind of argument system players name first. (owner, 2026-12-27)
+- Named interactive, succinct or zero-knowledge proof systems, from a paper or a published implementation. (owner, 2026-12-28)
 
 ## Out
 - Individual proofs, theorems, or lemmas (Gödel's incompleteness proof, Cantor's diagonal argument).
@@ -38,3 +40,6 @@ A named formal proof system or proof calculus used to establish theorems, in log
 - leak: Frege's Begriffsschrift, SLD resolution, Calculus of Constructions, Agda, Hoare logic
 - race: analytic tableaux, Girard's LL, Nullstellensatz certificates, HOL Light, dynamic logic
 - heisenbug: Positivstellensatz refutations, Kleene's G3, Prawitz's natural deduction, Fitch-style deduction, Robinson resolution calculus
+
+## Rulings
+- 2026-12-28 · logics and zero-knowledge systems both count · by: owner (design/vet/prompts-recheck-2026-12-28.md)

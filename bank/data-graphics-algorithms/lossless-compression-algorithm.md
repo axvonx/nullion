@@ -9,7 +9,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - Burrows-Wheeler transform | bwt | block-sorting compression | Burrows-wheeler | BW transform | BWT transform | BSLDCA | Block-sorting Lossless Data Compression Algorithm (auto)
 - Lempel-Ziv (auto)
 - arithmetic coding | arithmetic compression | Arithmetic encoding | Arithmetic code (auto)
-- DEFLATE | zlib | RFC 1950 | SLZ | slz 1.4.0 | Flate | SLZ gzip | slz_gzip 1.3.1 -1 (auto)
+- DEFLATE | zlib | RFC 1950 | SLZ | slz 1.4.0 | Flate | SLZ gzip | slz_gzip 1.3.1 -1 | gzip | GNU zip | zip (auto)
 - LZ77 | Lempel-Ziv 77 | Lempel-Ziv compression (auto)
 - LZ4 | LZ4 (compression algorithm) | wlz4/wlz4hc 1.3.0 | LZ4 compression (auto)
 - Zstandard | zstd (auto)

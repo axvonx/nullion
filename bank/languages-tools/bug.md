@@ -1,6 +1,6 @@
 # Name a type of bug
 id: bug · domain: languages-tools · status: approved
-> Any named kind of software bug or defect.
+> Any named kind of software bug or defect, security vulnerabilities and the attacks named after them included.
 
 ## Off-by-one
 - off-by-one | off by one error | obo | fencepost error | OBOE

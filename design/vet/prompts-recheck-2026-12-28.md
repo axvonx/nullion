@@ -1,5 +1,9 @@
 # Prompts: the fixes that still matter (rechecked 2026-12-28)
 
+**Applied 2026-12-28** (owner: "yes to all"): items 1 to 19. Item 20 is open, in `REVIEW.md`. Five rewords drop or bury the noun
+players put after an answer ("Dolphin emulator"), so those prompts kept it in a `strip:` line, as did two whose old full noun
+changed.
+
 Rechecked from the 2026-12-05 vet of 222 prompts (`design/vet/2026-12-05/review.md`). Of its 42 open fixes, 19 still matter
 and are items 1 to 18 (item 7 covers two); 23 are closed, because today's chips or subtitle already say it, a later ruling went
 the other way, or the gain is too small. The recheck compared each fix with today's scope, chips and accepted answers; no

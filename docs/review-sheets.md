@@ -46,7 +46,7 @@ progress; change it when a round shows something works better.
 
 Settled 2026-12-28: `design/categories/round-4-2026-12-05.md` (its sections B and C are 64 proposals never built, and its
 "Rejected before" list feeds the next round), `design/subtitles/review-2026-12-07.md`, `design/chips/review-2026-12-14.md` and
-`clash-review-2026-12-14.md`, `design/vet/2026-12-05/review.md` (the prompt vet), `design/vet/stray-notes-review-2026-12-07.md`,
+`clash-review-2026-12-14.md`, `design/vet/2026-12-05/review.md` (the prompt vet) and its recheck `design/vet/prompts-recheck-2026-12-28.md`, `design/vet/stray-notes-review-2026-12-07.md`,
 `design/aliases/short-forms-review-2026-12-14.md`. Live chips and subtitles are `bank/chips.json` and `bank/subtitles.json`;
 a ship script only adds a sheet's ticked items to them.
 

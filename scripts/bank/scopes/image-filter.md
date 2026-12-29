@@ -17,11 +17,12 @@ A named image-processing operation, algorithm or effect that transforms pixels: 
 - Named algorithms and effects from the image-processing literature, textbooks and papers (Canny, Floyd-Steinberg, Lanczos) at any era.
 - Named variants that have their own name (unsharp mask, Atkinson dithering, Lanczos-3).
 - Filter products and libraries when that is how people say it (GIMP's "Gaussian Blur" as a toolkit feature, Photoshop's Liquify is out, see below; Instagram-style filters are out).
+- The plain filters of CSS and photo editors: blur, sharpen, grayscale, invert, brightness, contrast. (owner, 2026-12-28)
 - Named photo-style effects that are a whole algorithm: Kuwahara, oil paint, pixelate, posterise.
 
 ## Out
 - Individual API calls, function names and parameters (cv2.GaussianBlur, ImageFilter.BLUR, the `sigma` argument).
-- Generic words with no named algorithm behind them: blur, sharpen, grayscale, invert, brightness, contrast, glow, "drop shadow" on its own.
+- Generic words with no named algorithm behind them: glow, "drop shadow" on its own.
 - Image formats and codecs (JPEG, PNG, WebP, HEIF) and compression methods (DCT, wavelet compression).
 - Non-filter transforms: rotate, crop, flip, affine warp, perspective transform, Hough transform, Fourier transform as a whole.
 - Editor tools that are not per-pixel filters: Liquify, healing brush, clone stamp, content-aware fill, magic wand.
@@ -34,3 +35,6 @@ A named image-processing operation, algorithm or effect that transforms pixels: 
 - leak: Kuwahara, Bayer ordered dithering, bilateral filter, Perona-Malik diffusion, Butterworth filter
 - race: Atkinson dithering, Mitchell-Netravali, xBR, CLAHE, Laplacian of Gaussian
 - heisenbug: Jarvis-Judice-Ninke, Marr-Hildreth, non-local means, Roberts cross, hq2x
+
+## Rulings
+- 2026-12-28 · blur, grayscale, brightness, contrast, invert and sharpen are in · by: owner (design/vet/prompts-recheck-2026-12-28.md)

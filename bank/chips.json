@@ -424,6 +424,15 @@
   ],
   "out": []
  },
+ "elf-section": {
+  "in": [
+   "toolchain extensions"
+  ],
+  "out": [
+   "program headers",
+   "symbol names"
+  ]
+ },
  "elliptic-curve": {
   "in": [
    "deprecated curves count"
@@ -782,6 +791,12 @@
    "transaction isolation"
   ]
  },
+ "logging-library": {
+  "in": [],
+  "out": [
+   "monitoring services"
+  ]
+ },
  "malware-family": {
   "in": [
    "campaigns count"
@@ -789,6 +804,12 @@
   "out": [
    "hacker groups"
   ]
+ },
+ "map-software": {
+  "in": [
+   "libraries count"
+  ],
+  "out": []
  },
  "media-player": {
   "in": [],
@@ -1038,6 +1059,7 @@
  },
  "proof-system": {
   "in": [
+   "logics count",
    "zero-knowledge counts"
   ],
   "out": []
@@ -1253,6 +1275,12 @@
    "block cipher modes"
   ]
  },
+ "stream-processing-system": {
+  "in": [],
+  "out": [
+   "batch-only frameworks"
+  ]
+ },
  "string-matching-algorithm": {
   "in": [],
   "out": [
@@ -1281,6 +1309,12 @@
   ],
   "out": [
    "devices using the chip"
+  ]
+ },
+ "systemd-directive": {
+  "in": [],
+  "out": [
+   "systemctl commands"
   ]
  },
  "tcp-congestion-control-algorithm": {
@@ -1356,6 +1390,12 @@
   "out": [
    "time zone issues",
    "DST bugs"
+  ]
+ },
+ "top-level-domain": {
+  "in": [],
+  "out": [
+   "file extensions"
   ]
  },
  "turing-award-winner": {

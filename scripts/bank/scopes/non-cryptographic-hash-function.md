@@ -34,3 +34,6 @@ Any named function that maps arbitrary byte input to a fixed-size value without 
 - leak: Jenkins one-at-a-time, wyhash, Pearson hashing
 - race: CRC-32, FarmHash, HighwayHash
 - heisenbug: MeowHash, Fletcher-16, MurmurHash2
+
+## Rulings
+- 2026-12-28 · SipHash is out: a keyed function · by: owner (design/vet/prompts-recheck-2026-12-28.md)

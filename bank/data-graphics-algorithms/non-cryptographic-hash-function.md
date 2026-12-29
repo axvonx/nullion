@@ -30,7 +30,6 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 
 ## Race condition
 - CityHash | City | CityCrc (auto)
-- SipHash | halfsiphash (auto)
 - HighwayHash (auto)
 - wyhash | wyhash32 | wyhash_condom (auto)
 - SimHash (auto)

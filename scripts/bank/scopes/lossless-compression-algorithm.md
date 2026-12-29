@@ -21,13 +21,14 @@ A named algorithm, from any era or system, that compresses data so the original 
 ## In
 - Algorithms from any system or period, historical or current, including ones only published in papers.
 - Named combinations or pipelines that are themselves a named algorithm (DEFLATE, LZMA, Brotli).
-- Algorithms named by their own project name when that is how people say it (Brotli, Zstandard, Snappy).
+- Algorithms named by their own project name when that is how people say it (Brotli, Zstandard, Snappy, bzip2).
+- gzip and zip, as other names for DEFLATE, the method they use. (owner, 2026-12-28)
 
 ## Out
 - Lossy codecs and their parts: JPEG, MP3, AAC, quantisation, DCT, wavelet and vector quantisation.
 - Pre-processing filters that do not compress on their own: bare Burrows-Wheeler transform, move-to-front, delta filters, byte shuffling.
-- Programs named by their command: gzip, bzip2, xz, zstd, 7z, zip. Name the algorithm they implement instead.
-- Archive and container formats: tar, ZIP, .gz, .xz, 7z containers, gzip headers.
+- Programs named by their command (xz, zstd): name the algorithm they implement instead. 7z and rar: each is a format with several methods.
+- Archive and container formats: tar, .xz, 7z containers, gzip headers.
 - Differencing and patch tools: bsdiff, xdelta, rsync's delta algorithm.
 - Checksums, hashes and error-correcting codes: CRC, Adler-32, Reed-Solomon.
 - Encodings that do not shrink data: base64, UTF-8, Protocol Buffers varints.
@@ -39,3 +40,6 @@ A named algorithm, from any era or system, that compresses data so the original 
 - leak: arithmetic coding, LZMA, PPM, Tunstall coding, Re-Pair
 - race: ANS, Brotli, FLAC, Sequitur, PAQ
 - heisenbug: Monkey's Audio, JPEG-LS, LZ-End, ZPAQ, FFV1
+
+## Rulings
+- 2026-12-28 · gzip and zip are other names for DEFLATE; bzip2 is in; 7z and rar stay out · by: owner (design/vet/prompts-recheck-2026-12-28.md)

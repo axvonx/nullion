@@ -1,12 +1,18 @@
 # Name an image filter
 id: image-filter · domain: data-graphics-algorithms · status: approved
-> Any named convolution, edge-preserving or edge-detecting image filter from image processing literature.
+> Any named image filter or effect, from image processing literature, photo editors or CSS, plain ones such as blur and grayscale included.
 
 ## Off-by-one
 - sepia | sepia filter | sepia tone | sepia toning (auto)
 - motion blur | Motion blurring (auto)
 - pixelate (auto)
 - high-pass filter | high pass | HPF | low-cut filter | bass-cut filter | Hi pass filter (auto)
+- blur | blurring (auto)
+- grayscale | greyscale | gray scale | grey scale | desaturate | black and white (auto)
+- sharpen | sharpening (auto)
+- brightness | brighten (auto)
+- contrast (auto)
+- invert | inversion | invert colors | invert colours | color inversion | colour inversion | negative (auto)
 
 ## Works on my machine
 - Valencia

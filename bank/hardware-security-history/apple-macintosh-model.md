@@ -1,6 +1,7 @@
-# Name an Apple Macintosh model
+# Name a Mac model from any era (not an Apple II or Lisa)
 id: apple-macintosh-model · domain: hardware-security-history · status: approved
 > a specific named Apple Macintosh computer model (a product name, not a chip or OS).
+strip: model, macintosh model, apple macintosh model
 
 ## Off-by-one
 - iMac | Apple iMac | iMac 17-inch | iMac 17 | iMac 20-inch | iMac 20 | iMac 21.5-inch | iMac 21.5 | iMac 24-inch | iMac 24 | iMac 27-inch | iMac 27 | iMac 24-inch (M3) | iMac 24-inch (M4) (auto)

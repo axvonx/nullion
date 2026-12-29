@@ -18,8 +18,8 @@ off the days or runs a good player needs, roughly a week is Off-by-one, three we
 leak, a year Race condition, longer Heisenbug, and out of reach for most Bit Flip. The simulated players are guesses
 (`scripts/endless-sim.py`'s profiles), so all tiers stay `est.`. Works on my machine marks jokes, whatever their rate.
 
-**First release (owner, 2026-12-25: "yes, for now"): the daily and the Field Manual only.** Endless is closed, so its
-items keep their ticks and wait until it reopens. **In every Endless item:** a run that jumped by fast travel earns no
+**First release (owner, 2026-12-28): every ticked item, Endless included.** Endless is open again, so its seven ticked items (27 to
+32, and 49) join the daily and Field Manual ones; none needs new saved data. **In every Endless item:** a run that jumped by fast travel earns no
 depth achievement, and a run ended early from the menu doesn't count as finished.
 
 **Tier spread** of the 39 ticked items: Off-by-one 5 · Null pointer exception 6 · Memory leak 10 · Race condition 5 · Heisenbug 4 · Bit Flip 1 · Error 1 · Works on my machine 7.

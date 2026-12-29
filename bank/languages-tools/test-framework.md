@@ -48,6 +48,7 @@ id: test-framework · domain: languages-tools · status: approved
 - MOxUnit (auto)
 - PRUnit (auto)
 - Speclj (auto)
+- Selenium | Selenium WebDriver (auto)
 
 ## Memory leak
 - Hspec | hspec-core (auto)

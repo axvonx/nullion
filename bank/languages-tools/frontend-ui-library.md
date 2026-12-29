@@ -1,6 +1,7 @@
-# Name a front-end UI library
+# Name a web front-end library or framework
 id: frontend-ui-library · domain: languages-tools · status: approved
 > Any named JavaScript library or framework for building user interfaces in the browser, current or historical.
+strip: library, ui library, front-end ui library
 
 ## Off-by-one
 - React | React.js (auto)

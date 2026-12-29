@@ -29,3 +29,6 @@ A named symmetric cipher that encrypts data one bit or one byte at a time by com
 - leak: SEAL, MICKEY, SNOW 3G, Rabbit, SZ40
 - race: Sosemanuk, Helix
 - heisenbug: Pike, Phelix
+
+## Rulings
+- 2026-12-28 · the one-time pad is out: a method, not a named cipher · by: owner (design/vet/prompts-recheck-2026-12-28.md)

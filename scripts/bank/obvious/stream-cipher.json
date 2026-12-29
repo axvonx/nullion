@@ -2,7 +2,6 @@
   {"name": "RC4", "aliases": ["ARC4", "ARCFOUR"], "tier": "off-by-one"},
   {"name": "ChaCha20", "aliases": ["ChaCha"], "tier": "off-by-one"},
   {"name": "Salsa20", "aliases": ["Salsa"], "tier": "off-by-one"},
-  {"name": "One-time pad", "aliases": ["OTP", "Vernam cipher"], "tier": "off-by-one"},
   {"name": "A5/1", "aliases": ["A5-1"], "tier": "off-by-one"},
   {"name": "Trivium", "aliases": [], "tier": "off-by-one"},
   {"name": "Grain", "aliases": ["Grain-128", "Grain v1"], "tier": "off-by-one"},

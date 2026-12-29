@@ -1,4 +1,4 @@
-# Name a software failure
+# Name a famous computer bug or software failure
 id: software-failure · domain: everyday-computing · status: approved
 > A real, documented software or computer failure with its own name or story (Ariane 5, Therac-25, Knight Capital, the Pentium FDIV bug); bug types in general and service outages (the IT-outage category) are out.
 

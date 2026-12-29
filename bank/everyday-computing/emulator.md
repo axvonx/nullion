@@ -1,6 +1,7 @@
-# Name an emulator
+# Name an emulator of a computer, console or arcade machine
 id: emulator · domain: everyday-computing · status: approved
 > A hardware or game-console emulator that a major distribution packages or that has a Wikipedia article (MAME, Dolphin, bsnes, UAE, DOSBox); one-off hobby repositories, frontends and ROM managers are out.
+strip: emulator
 
 ## Off-by-one
 - DOSBox | DOSBox Emulator | DOSBox Staging | js-dos | JsDOSBox | jDosbox (auto)

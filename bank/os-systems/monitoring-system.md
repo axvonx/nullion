@@ -1,4 +1,4 @@
-# Name a monitoring system
+# Name a server or app monitoring system
 id: monitoring-system · domain: os-systems · status: approved
 > Any named software that collects metrics or checks the health of hosts or services and alerts on them, open-source or commercial.
 

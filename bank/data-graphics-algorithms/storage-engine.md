@@ -1,4 +1,4 @@
-# Name a storage engine
+# Name a database storage engine (like InnoDB)
 id: storage-engine · domain: data-graphics-algorithms · status: approved
 > Any named storage engine or embedded key-value storage backend, as a standalone project or a database's pluggable engine.
 

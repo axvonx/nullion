@@ -11,7 +11,6 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 
 ## Null pointer exception
 - ChaCha20 | ChaCha | chacha20poly1305 | ChaCha6 | ChaCha7 | ChaCha10 (auto)
-- one-time pad | OTP | Vernam cipher | Vernam cypher | One-time tape | One-time system | One time padding (auto)
 
 ## Memory leak
 - Lorenz cipher | SZ40 | SZ42 | Tunny | Lorenz SZ40 | Lorentz Cipher | Lorentz Cypher | Lorenz Machine | Lorentz Machine | Lorenz cypher | Lorenz SZ42 | Lorenz SZ40/42 | Schlusselzusatz 40 | Tunny cipher (auto)

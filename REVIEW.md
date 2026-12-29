@@ -8,9 +8,8 @@ before the 2026-12-28 trim, with every "veto any line" log, is `docs/archive/rev
 ## Review sheets, most important first
 
 1. **`REVIEW-picks.md`: 10 finished drafts.** Each one you approve is a new playable category.
-2. **`REVIEW-prompts.md`: 20 prompt fixes, 19 recommended.** Rechecked 2026-12-28 from the 42 open since 2026-12-05.
-3. **`REVIEW-achievements.md`: 49 achievements, 39 ticked.** The first 6 need you; names can wait. You chose the daily and
-   Field Manual ones for the first release while Endless was closed (2026-12-25). Endless is open again: include its items too?
+2. **`REVIEW-achievements.md`: 49 achievements, 39 ticked.** The first 6 need you; names can wait. The first release now takes
+   the ticked Endless items too (2026-12-28). Say "build the ticked achievements" when the ticks are right.
 
 ## Two drafts waiting on a pick
 
@@ -46,6 +45,8 @@ Everything below was checked at a phone's size on a computer only.
 
 ## Small decisions
 
+- **Do Creative Commons licenses count under "Name a software license"?** CC BY, CC0 and 18 more score, while the chip says
+  "✗ non-software licenses". Recommended: keep them and drop the chip. Or remove all but CC0, which is also used for software.
 - **Three critters look different in the manual's stills and in the rooms:** the Bounce frog, the Step-and-repeat mushroom and the
   Callout turtle. Recommended: version 2 in the rooms and models, as you picked. Compare in `.lavish/fidelity/ideas/versions/`.
 - **Five plain emoji words still pay 8 frames:** doctor, boat, truck, mailbox, scooter. Unicode counts those emoji as used less than most.

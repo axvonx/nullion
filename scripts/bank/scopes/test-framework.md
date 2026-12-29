@@ -17,6 +17,7 @@ A named program or library that defines and runs tests: it finds test cases, run
 - Any framework, runner or harness named by its project or by the kind its docs use, current or historical, for any language or platform.
 - Frameworks that ship their own discovery, execution and reporting, even when a language or OS bundles them.
 - Kernel and OS test harnesses that the project's own docs call a test framework.
+- Selenium, which players name as a test framework. (owner, 2026-12-28)
 - Frameworks whose main job is running tests, even if they also bundle a mock or assertion helper (cmocka, googletest).
 
 ## Out
@@ -25,7 +26,7 @@ A named program or library that defines and runs tests: it finds test cases, run
 - Test protocols and report formats: TAP, JUnit XML (the JUnit framework counts; its XML report does not).
 - Coverage, fuzzing and benchmarking tools: gcov, Istanbul, AFL, libFuzzer, Google Benchmark, JMH.
 - CI services and build tools: GitHub Actions, Jenkins, Maven Surefire, Gradle's test task, CTest, `make check`.
-- Browser drivers, not test frameworks: Selenium, Puppeteer.
+- Browser drivers, not test frameworks: Puppeteer.
 - Test calls, files and per-project suites: `assert`, `TEST_F`, `describe()`, `pytest.fixture`, `test_foo.py`, a project's own run-tests.sh.
 
 ## Examples
@@ -34,3 +35,6 @@ A named program or library that defines and runs tests: it finds test cases, run
 - leak: CUnit, CppUTest, Unity, cmocka, Greatest
 - race: KUnit, kselftest, ATF, Ginkgo, Criterion
 - heisenbug: DejaGnu, Sharness, Kyua, shunit2, ShellSpec
+
+## Rulings
+- 2026-12-28 · Selenium is in · by: owner (design/vet/prompts-recheck-2026-12-28.md)

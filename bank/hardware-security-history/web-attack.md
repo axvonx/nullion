@@ -1,6 +1,7 @@
-# Name a web attack
+# Name an attack on web applications
 id: web-attack · domain: hardware-security-history · status: approved
 > a named class or technique of attack against web applications or HTTP services.
+strip: web attack
 
 ## Off-by-one
 - cross-site request forgery | CSRF | XSRF | session riding | one-click attack | sea-surf | JSON CSRF | Cross-origin request forgery via JSON (auto)

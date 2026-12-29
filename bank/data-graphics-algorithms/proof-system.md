@@ -1,6 +1,6 @@
 # Name a proof system
 id: proof-system · domain: data-graphics-algorithms · status: approved
-> Any named interactive or succinct argument or zero-knowledge proof system from the literature or a published implementation.
+> Any named formal proof system or logic calculus, or any named interactive, succinct or zero-knowledge proof system, from the literature or a published implementation.
 
 ## Off-by-one
 - Natural deduction | Natural deduction calculus (auto)

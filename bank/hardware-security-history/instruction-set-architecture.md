@@ -1,6 +1,6 @@
 # Name an instruction set architecture
 id: instruction-set-architecture · domain: hardware-security-history · status: approved
-> a named processor instruction set architecture, past or present.
+> a named instruction set architecture, past or present, of a processor or of a virtual machine.
 
 ## Off-by-one
 - ARM | ARM32 | ARMv7 | ARM architecture | ARM architecture family | ARMv2 | ARMv3 | ARMv4 | ARM A32 | Advanced RISC Machine | Acorn RISC Machine | ARM family | ARM chips | Arm instruction set | ARM microprocessor | ARM processor | ARM chip | ARM instruction sets | ARM CPU (auto)
