@@ -188,6 +188,7 @@ export default defineConfig({
   worker: { format: 'es' },
   plugins: [catalogFiles(), writingFiles(), siteText(), workshop(), gameFiles()],
   // Worktrees under .claude/worktrees are whole checkouts: without this, every test runs once per worktree (and the
-  // pipeline's obvious-list check, which wants exactly one verdict, fails).
-  test: { environment: 'node', exclude: [...configDefaults.exclude, '.claude/**'] },
+  // pipeline's obvious-list check, which wants exactly one verdict, fails). .lavish is the workshop: git-ignored, and its
+  // finished rounds import files the game has since moved.
+  test: { environment: 'node', exclude: [...configDefaults.exclude, '.claude/**', '.lavish/**'] },
 });
