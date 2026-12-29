@@ -1,5 +1,6 @@
 import type { Framing } from '#src/render/world3d/files';
 import { DRAWN, drawnScale, type Picture } from '#src/render/world3d/picture';
+import { BAYER01 } from '#src/math/noise';
 
 /**
  * A room that draws itself: blueprint lines, then clay, then colour, then light, thing by thing. The pictures are taken
@@ -7,7 +8,6 @@ import { DRAWN, drawnScale, type Picture } from '#src/render/world3d/picture';
  * lies exactly on the finished room.
  */
 const BASE = `${import.meta.env.BASE_URL}loading/`;
-const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
 /** How long one step takes to cross one thing. */
 const WIPE_MS = [450, 320, 320, 320] as const;
 
@@ -218,7 +218,7 @@ export class Drawing {
       const x = i % w;
       const y = (i / w) | 0;
       const p = i * 4;
-      const by = BAYER[(y & 3) * 4 + (x & 3)]!;
+      const by = BAYER01[(y & 3) * 4 + (x & 3)]!;
       const up = 1 - (y - t.top) / t.high;
       const across = (x - t.left) / t.wide;
       const paper = x % 24 === 0 || y % 24 === 0 ? FOLD : PAPER;

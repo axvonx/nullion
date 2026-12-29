@@ -1,10 +1,9 @@
 import { enforce } from '#src/core/enforce';
 import type { IntroBeat } from '#src/audio/intro-sounds';
 import { CELL_W, wordWidth } from '#src/ui/wordmark';
-import {
-  AMBER, DIM, INK, VIOLET, arrive, become, blend, caret, centred, clamp, corners, dot, faint, hash, heave, hop, lay, leave, mix, mixBox, out, parting,
-  panelLight, pour, put, puts, seg, smooth, spring, travel, type Box, type Ctx, type Letter,
-} from './cells';
+import { AMBER, DIM, INK, VIOLET, arrive, become, blend, caret, centred, corners, dot, faint, hop, lay, leave, mixBox, parting, panelLight, pour, put, puts, travel, type Box, type Ctx, type Letter , scatter } from './cells';
+import { easeOutQuart, heave, spring } from '#src/math/ease';
+import { clamp01, lerp, ramp, smoothstep } from '#src/math/scalar';
 
 /**
  * The first-run intro's shots (docs/intro.md). This file only draws the intro's own layer: the black, the words, the
@@ -156,7 +155,7 @@ function codeAt(A: Layout, zoom: number, p: number) {
   const pre = CALL.length * 8 * s;
   const mid = wordWidth(NAME) * nm + 2 * pad;
   const post = REST.length * 8 * s;
-  const x0 = Math.round(A.W / 2 - mix(pre + mid / 2, (pre + mid + post) / 2, p));
+  const x0 = Math.round(A.W / 2 - lerp(pre + mid / 2, (pre + mid + post) / 2, p));
   const x = x0 + pre + pad;
   return {
     x0,
@@ -172,7 +171,7 @@ const PULL = 0.55;
 /** The pull-back at t: size runs on a ratio, with a small push in first. */
 function pulled(A: Layout, t: number) {
   const p = heave(t, PULL);
-  return codeAt(A, Math.exp(Math.log(A.zoom) * (1 - p)), clamp(p));
+  return codeAt(A, Math.exp(Math.log(A.zoom) * (1 - p)), clamp01(p));
 }
 
 /* the 7 lines */
@@ -253,8 +252,8 @@ export const SHOTS = {
       const { name, typed: place } = codeAt(A, A.zoom, 0);
       typed.forEach((at, i) => arrive(c, name[i]!, t - at));
       caret(c, (q) => hop([place(0), ...typed.map((_, i) => place(i + 1))], typed, q), t, typed.length ? 0 : t);
-      const gone = typed.length ? seg(t, typed[0]!, typed[0]! + 0.1) : 0;
-      faint(c, seg(t, 0.15, 0.4) * (1 - gone), () => puts(c, centred(f.words.hint, A.W / 2, A.codeY + A.name * A.zoom * 6, A.hint, DIM)));
+      const gone = typed.length ? ramp(typed[0]!, typed[0]! + 0.1, t) : 0;
+      faint(c, ramp(0.15, 0.4, t) * (1 - gone), () => puts(c, centred(f.words.hint, A.W / 2, A.codeY + A.name * A.zoom * 6, A.hint, DIM)));
     },
   },
   /** A small push in, then a fast pull back: it was a line of code all along. The caret runs to its end and waits. */
@@ -296,7 +295,7 @@ export const SHOTS = {
         shape(c, p(t));
       } else if (t >= 0.2) arrive(c, from, t - 0.2);
       const [below, next, beside] = [after(g.x0, y, A.code), after(g.x0, y + 24 * A.code, A.code), top.end(2)];
-      caret(c, (q) => (q < 0.2 ? travel(g.atEnd, below, q, 0.16, 0) : q < up + 0.07 ? mixBox(below, next, out((q - 0.2) / 0.1)) : travel(next, beside, q - up - 0.07, dur, 0.16)), t);
+      caret(c, (q) => (q < 0.2 ? travel(g.atEnd, below, q, 0.16, 0) : q < up + 0.07 ? mixBox(below, next, easeOutQuart((q - 0.2) / 0.1)) : travel(next, beside, q - up - 0.07, dur, 0.16)), t);
     },
   },
   /** The rest of the line types out after the 7. */
@@ -325,7 +324,7 @@ export const SHOTS = {
       copy.letters.forEach((L, i) => {
         const wrote = t - T[i]!;
         if (wrote > 0) become(c, L, low.letters[i]!, wrote);
-        else arrive(c, { ...L, x: L.x + dx * (i % 2 ? 1 : -0.6) }, t - 0.04 - hash(i, 12) * 0.16);
+        else arrive(c, { ...L, x: L.x + dx * (i % 2 ? 1 : -0.6) }, t - 0.04 - scatter(i, 12) * 0.16);
       });
       puts(c, top.letters, { dx: -dx * 0.4 });
       const [back, start] = [0.42, after(low.letters[0]!.x - 9 * A.line, y2, A.line)];
@@ -340,17 +339,17 @@ export const SHOTS = {
       const go = 0.36;
       const { n, low } = bothLines(f);
       const end = low.end(n);
-      const lit = seg(t, go - 0.06, go + 0.06);
-      parting(c, A.W, A.H, A.px, ...middle(at.mark), clamp((t - go) / 0.74), { box: around(A, at.mark, 2), k: lit }); // the cursor itself shows first
+      const lit = ramp(go - 0.06, go + 0.06, t);
+      parting(c, A.W, A.H, A.px, ...middle(at.mark), clamp01((t - go) / 0.74), { box: around(A, at.mark, 2), k: lit }); // the cursor itself shows first
       worldLines(f);
       if (lit >= 1) return;
       const where = (q: number): Box => {
         const r = travel(end, at.mark, q, 0.34, 0.5);
-        return clamp(q / 0.3) < 0.55 ? [r[0], r[1], end[2], end[3]] : r;
+        return clamp01(q / 0.3) < 0.55 ? [r[0], r[1], end[2], end[3]] : r;
       };
-      const hollow = seg(t, 0.16, 0.3);
+      const hollow = ramp(0.16, 0.3, t);
       faint(c, 1 - hollow, () => caret(c, where, t));
-      faint(c, hollow * (1 - lit), () => corners(c, seated(A, where(t), at.mark), mix(thick(A) / 3, thick(A), clamp(spring(t - 0.12, 2.6, 0.5)))));
+      faint(c, hollow * (1 - lit), () => corners(c, seated(A, where(t), at.mark), lerp(thick(A) / 3, thick(A), clamp01(spring(t - 0.12, 2.6, 0.5)))));
     },
   },
   /** The real prompt opens, the brackets stretch out to it, and a rare answer is typed in. */
@@ -372,16 +371,16 @@ export const SHOTS = {
     draw(f, t) {
       const { c, A, at } = f;
       worldLines(f);
-      faint(c, 1 - seg(t, 0.3, 0.42), () => corners(c, seated(A, travel(around(A, at.prompt), at.mark, t, 0.32, 0.1), at.mark), thick(A)));
-      const dim = smooth(seg(t, DIM_AT, 2.25));
+      faint(c, 1 - ramp(0.3, 0.42, t), () => corners(c, seated(A, travel(around(A, at.prompt), at.mark, t, 0.32, 0.1), at.mark), thick(A)));
+      const dim = smoothstep(ramp(DIM_AT, 2.25, t));
       if (!dim) return;
       const [x, y] = middle(at.mark);
-      const g = c.createRadialGradient(x, y, 0, x, y, Math.max(A.W, A.H) * mix(0.9, 0.12, dim));
+      const g = c.createRadialGradient(x, y, 0, x, y, Math.max(A.W, A.H) * lerp(0.9, 0.12, dim));
       g.addColorStop(0, `rgba(0,0,0,${dim ** 4})`);
       g.addColorStop(1, `rgba(0,0,0,${dim})`);
       c.fillStyle = g;
       c.fillRect(0, 0, A.W, A.H);
-      faint(c, seg(t, 2, 2.25), () => corners(c, at.mark, thick(A)));
+      faint(c, ramp(2, 2.25, t), () => corners(c, at.mark, thick(A)));
     },
   },
   /** Out of the black, the brackets close into the caret, which types the line and waits. */
@@ -394,8 +393,8 @@ export const SHOTS = {
       const T = spread(pairs.length, ...LASTLY);
       pairs.forEach(([L], i) => arrive(c, L, t - T[i]!));
       const where = (q: number) => (q < T[0]! ? travel(at.mark, places[0]!, q, 0.3, 0.3) : hop(places, T, q, 0.04));
-      const shut = seg(t, 0.04, 0.18);
-      faint(c, 1 - shut, () => corners(c, where(t), mix(thick(A), thick(A) / 3, shut)));
+      const shut = ramp(0.04, 0.18, t);
+      faint(c, 1 - shut, () => corners(c, where(t), lerp(thick(A), thick(A) / 3, shut)));
       faint(c, shut, () => caret(c, where, t, Math.max(0, t - T.at(-1)! - 0.1)));
     },
   },
@@ -407,7 +406,7 @@ export const SHOTS = {
       black(f);
       const { pairs, places } = lastLine(f);
       pairs.forEach(([a, b], i) => become(c, a, b, t - 0.04 - (i / pairs.length) * FLIP_SPAN));
-      faint(c, 1 - seg(t, 1.26, 1.51), () => caret(c, () => places.at(-1)!, t));
+      faint(c, 1 - ramp(1.26, 1.51, t), () => caret(c, () => places.at(-1)!, t));
     },
   },
   /** The button opens, the brackets close around it, and it waits for the player. */
@@ -420,7 +419,7 @@ export const SHOTS = {
       panelLight(c, at.button, t - 0.04);
       const near = around(A, at.buttonStack);
       const [x, y, w, h] = near;
-      faint(c, seg(t, 0.14, 0.24), () => corners(c, mixBox([x - w * 0.25, y - h * 0.5, w * 1.5, h * 2], near, spring(t - 0.14, 2.6, 0.15)), thick(A)));
+      faint(c, ramp(0.14, 0.24, t), () => corners(c, mixBox([x - w * 0.25, y - h * 0.5, w * 1.5, h * 2], near, spring(t - 0.14, 2.6, 0.15)), thick(A)));
     },
   },
   /** Light breaks out from the words and uncovers the real game, already on the day's first prompt. */
@@ -431,14 +430,14 @@ export const SHOTS = {
       parting(c, A.W, A.H, A.px, A.W / 2, A.lastY - 5 * A.last, t / 1.3);
       if (t < 0.2) {
         const [x, y, w, h] = at.button;
-        const tall = 1 - out(t / 0.2) * 0.96;
-        faint(c, 1 - seg(t, 0.1, 0.2), () => {
+        const tall = 1 - easeOutQuart(t / 0.2) * 0.96;
+        faint(c, 1 - ramp(0.1, 0.2, t), () => {
           c.fillStyle = blend(AMBER, '#ffffff', t / 0.1);
           dot(c, x, y + (h / 2) * (1 - tall), w, h * tall);
         });
       }
       if (t < 0.6) for (const [, L] of lastLine(f).pairs) leave(c, L, t - (Math.abs(L.x + 4 * L.s - A.W / 2) / A.W) * 0.25);
-      faint(c, 1 - seg(t, 0.6, 0.75), () => corners(c, seated(A, travel(around(A, at.buttonStack), at.mark, t - 0.05, 0.6, 0.25), at.mark), thick(A)));
+      faint(c, 1 - ramp(0.6, 0.75, t), () => corners(c, seated(A, travel(around(A, at.buttonStack), at.mark, t - 0.05, 0.6, 0.25), at.mark), thick(A)));
     },
   },
   /** Skipped: the dark opens on the title screen, without the words. */

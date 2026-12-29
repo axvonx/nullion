@@ -1,6 +1,7 @@
 import made from '#src/audio/stage/audio-driver.json';
 import url from './stage/audio-driver.m4a?url&no-inline';
 import { laidOut, type Track } from './tracks';
+import { clamp, clamp01, lerp } from '#src/math/scalar';
 
 /**
  * Music that comes from one place in the world: the Audio Driver's stage in Drivers (docs/sound.md, "Music from the
@@ -47,25 +48,23 @@ interface Levels {
   hallHere: number;
 }
 
-const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
-const mix = (a: number, b: number, k: number) => a + (b - a) * k;
 const mixHz = (a: number, b: number, k: number) => a * Math.pow(b / a, k);
 
 /** What the speakers do for a stage at `at`: gain, how bright it is, how much of the hall it brings, and where each speaker stands (unit vectors, y up, -z ahead). */
 export function stageMix(at: StageAt, phone = false, L: Levels = STAGE) {
-  const near = clamp(at.near);
-  const open = clamp(at.open);
-  const gain = mix(L.quiet, L.full, open) * near * near * (phone ? L.phone : 1);
+  const near = clamp01(at.near);
+  const open = clamp01(at.open);
+  const gain = lerp(L.quiet, L.full, open) * near * near * (phone ? L.phone : 1);
   // through a floor only the kick is left; in the room the prompt still comes first
   const room = mixHz(phone ? L.behindHzPhone : L.behindHz, L.openHz, open);
   const hz = mixHz(L.floorHz, room, near * near);
   const up = clamp(at.up, -1, 1) * 80 * (Math.PI / 180);
-  const apart = mix(L.close, L.front, near * open);
+  const apart = lerp(L.close, L.front, near * open);
   const [left, right] = ([-1, 1] as const).map((s) => {
     const a = (clamp(at.x, -1, 1) * 70 + s * apart) * (Math.PI / 180);
     return { x: Math.sin(a) * Math.cos(up), y: Math.sin(up), z: -Math.cos(a) * Math.cos(up) };
   }) as [Point, Point];
-  return { gain, hz, hall: gain * mix(L.hallFar, L.hallHere, near), left, right };
+  return { gain, hz, hall: gain * lerp(L.hallFar, L.hallHere, near), left, right };
 }
 interface Point { x: number; y: number; z: number }
 

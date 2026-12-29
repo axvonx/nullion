@@ -47,6 +47,29 @@ describe('architecture', () => {
     expect(hits, "write '#src/folder/module' (package.json, \"imports\")").toEqual([]);
   });
 
+  // Nine local copies of these were merged on 2026-12-05 and seven new ones were back within weeks, so a copy fails here.
+  it('sums, easings, hashes and dither tables live in src/math', () => {
+    const NAMED = /(?:\bfunction\s+|\bconst\s+)(?:clamp\w*|lerp|mix|smooth(?:step)?|smoother|easeI\w+|easeO\w+|ease|fnv\w*|hash|hash\d+|mulberry\w*|rng)\s*(?:\(|=\s*\([^)]*\)\s*(?::[^=]+)?=>|=\s*function)/;
+    const BODY = [
+      /=>\s*Math\.(?:min|max)\(\s*[\w.]+,\s*Math\.(?:min|max)\(\s*[\w.]+,\s*[\w.]+\s*\)\s*\)/, // a clamp by another name
+      /=>\s*(\w+)\s*\*\s*\1\s*\*\s*\(3\s*-\s*2\s*\*\s*\1\)/, // a smoothstep
+      /0x01000193|16777619|0x6d2b79f5|0x85ebca6b|374761393/i, // FNV, mulberry32, murmur, the pair hash
+      /\*\s*43758\.5453/, // the sine hash
+      /0,\s*8,\s*2,\s*10,\s*12,\s*4,\s*14,\s*6/, // the Bayer matrix
+    ];
+    const hits: string[] = [];
+    for (const f of readdirSync('src', { recursive: true, encoding: 'utf8' })) {
+      if (!f.endsWith('.ts') || f.endsWith('.test.ts') || f.startsWith('math/') || f.startsWith('test-support/')) continue;
+      readFileSync(`src/${f}`, 'utf8')
+        .split('\n')
+        .forEach((line, i) => {
+          if (/\bfract\(/.test(line)) return; // a shader's own, in GLSL
+          if (NAMED.test(line) || BODY.some((re) => re.test(line))) hits.push(`src/${f}:${i + 1}: ${line.trim()}`);
+        });
+    }
+    expect(hits, 'use src/math (add to it if it lacks the kind you need)').toEqual([]);
+  });
+
   // Imports don't show browser globals, so the "game rules are free of DOM code" half of the
   // boundary is a text check. daily-save.ts is the one storage adapter (missing localStorage is an
   // expected condition there); everything else takes storage through it.

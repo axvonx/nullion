@@ -16,6 +16,7 @@ import { button, make, outside } from './dom';
 import { fitIn, type LivePlate } from './live';
 import { plateCanvas } from './plate';
 import { stampDate } from './stamp';
+import { fnv1a } from '#src/math/hash';
 
 /** The most a silhouette and a figure's picture take, in CSS px. */
 const GHOST = [260, 190] as const, FIGURE = [58, 44] as const;
@@ -236,7 +237,7 @@ export class ManualPage {
       if (now - began < THUNK && !reducedMotion()) stamp.classList.add('is-thunk');
     }
     // As if by hand: a little off, always the same for the same stamp, and never off the page.
-    const off = (what: string, from: number, to: number) => from + hash01(`${e.id}|${layer}|${what}`) * (to - from);
+    const off = (what: string, from: number, to: number) => from + ((fnv1a(`${e.id}|${layer}|${what}`) % 1000) / 1000) * (to - from);
     stamp.style.setProperty('--x', `${Math.round(off('sx', -12, 12))}px`);
     stamp.style.setProperty('--r', `${off('sr', -8, -2.5).toFixed(1)}deg`);
     if (first.prompt) {
@@ -249,12 +250,3 @@ export class ManualPage {
   }
 }
 
-/** 0 to 1, always the same for a string. */
-function hash01(seed: string): number {
-  let h = 2166136261;
-  for (let i = 0; i < seed.length; i++) {
-    h ^= seed.charCodeAt(i);
-    h = Math.imul(h, 16777619);
-  }
-  return ((h >>> 0) % 1000) / 1000;
-}

@@ -9,14 +9,21 @@ module.exports = {
   forbidden: [
     {
       name: 'core-is-innermost',
-      comment: 'src/core holds the game rules everything else builds on; it imports only itself.',
+      comment: 'src/core holds the game rules everything else builds on; it imports only itself and src/math.',
       severity: 'error',
       from: { path: '^src/core/', pathNot: TEST },
       to: {
-        path: '^src/(?!core/)',
+        path: '^src/(?!core/|math/)',
         // modes.ts reads its mode names and blurbs from the writing files (src/text.ts is DOM-free).
         pathNot: '^src/text\\.ts$',
       },
+    },
+    {
+      name: 'math-imports-nothing',
+      comment: 'src/math is sums, free of the game: any folder may use it, so it uses none.',
+      severity: 'error',
+      from: { path: '^src/math/', pathNot: TEST },
+      to: { path: '^src/(?!math/)|node_modules' },
     },
     {
       name: 'game-no-presentation',

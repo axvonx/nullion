@@ -1,7 +1,9 @@
-import { clamp } from '#src/core/math';
 import type { TierId } from '#src/core/tiers';
 import type { ModeRules } from '#src/core/modes';
 import { text, variants } from '#src/text';
+import { clamp } from '#src/math/scalar';
+import { hashString } from '#src/math/hash';
+import { expMeanVar, stability, weibullRamp } from '#src/math/stats';
 
 export type QuipTier = TierId | 'timeout';
 export type QuipMode = ModeRules['quips'];
@@ -247,25 +249,7 @@ export const ONE_OFF_QUIPS: Record<string, readonly string[]> = {
   'phoning-a-friend': variants('quips.one-off.phoning-a-friend'),
 };
 
-// ---------------------------------------------------------------------------
-// Math Core
-// ---------------------------------------------------------------------------
-
-
-function seededFloat(seed: number, roundIdx: number, salt: string): number {
-  const s = `${seed}:${roundIdx}:${salt}`;
-  let h = 2166136261 >>> 0;
-  for (let i = 0; i < s.length; i++) {
-    h ^= s.charCodeAt(i);
-    h = Math.imul(h, 16777619) >>> 0;
-  }
-  h ^= h >>> 16;
-  h = Math.imul(h, 0x85ebca6b) >>> 0;
-  h ^= h >>> 13;
-  h = Math.imul(h, 0xc2b2ae35) >>> 0;
-  h ^= h >>> 16;
-  return (h >>> 0) / 4294967296;
-}
+const seededFloat = (seed: number, roundIdx: number, salt: string): number => hashString(`${seed}:${roundIdx}:${salt}`);
 
 function seededPick(items: readonly string[], seed: number, roundIdx: number, salt: string, used: Set<string>): string {
   const fresh = items.filter((x) => !used.has(x));
@@ -343,50 +327,12 @@ function curveParams(totalN: number): CurveParams {
   };
 }
 
-function weibullRamp(nObs: number, tau: number): number {
-  const r = nObs - 1;
-  if (r <= 0) return 0;
-  return 1 - Math.exp(-Math.pow(r / tau, 1.5));
-}
-
-function stability(sig: number, ref = 0.22): number {
-  const q = sig / ref;
-  return 1 / (1 + q * q);
-}
-
 function sigSlow(tr: DimTracker): number {
   return Math.sqrt(Math.max(0, tr.vSlow));
 }
 
 function eraLen(tr: DimTracker): number {
   return tr.history.length - tr.eraStart;
-}
-
-function expMeanVar(vals: readonly number[], alpha: number, outlierMask?: readonly boolean[]): [number, number] {
-  const m = vals.length;
-  if (m === 0) return [0.5, 0];
-  if (m === 1) return [vals[0]!, 0];
-  const decay = 1 - alpha;
-  let wSum = 0;
-  let uSum = 0;
-  const ws = new Array<number>(m);
-  for (let i = 0; i < m; i++) {
-    let w = Math.pow(decay, m - 1 - i);
-    if (outlierMask && outlierMask[i] && i < m - 1) w *= 0.5;
-    ws[i] = w;
-    wSum += w;
-    uSum += w * vals[i]!;
-  }
-  const mean = uSum / wSum;
-  let sumP2 = 0;
-  let vSum = 0;
-  for (let i = 0; i < m; i++) {
-    const p = ws[i]! / wSum;
-    sumP2 += p * p;
-    const d = vals[i]! - mean;
-    vSum += p * d * d;
-  }
-  return [mean, vSum / Math.max(1 - sumP2, 1e-4)];
 }
 
 function recomputeTracker(tr: DimTracker, totalN: number): void {
@@ -549,7 +495,7 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
     const extDp = clamp((state.depth.uSlow - 0.62) / 0.28, 0, 1);
     const extD = extSh >= extDp ? extSh : extDp;
     depthPole = extSh >= extDp ? 'shallow' : 'deep';
-    cDepthId = rampD * extD * stability(sigSlow(state.depth));
+    cDepthId = rampD * extD * stability(sigSlow(state.depth), 0.22);
 
     // Daily has 7 rounds: the ramp above rarely gets a strong player to "deep" in time. Three answered rounds in a row
     // at Memory leak or deeper (x >= 0.4) count as deep on their own.

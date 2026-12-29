@@ -7,6 +7,7 @@ import { brings, Missing } from '#src/render/models/missing';
 import { reducedMotion } from '#src/looks';
 import { isSecondFinger, whenLetGo } from './dom';
 import { castPlate, castUrl, scaleToFit } from './plate';
+import { clamp } from '#src/math/scalar';
 
 /**
  * Where a plate gets its models and what draws them; each rejects with Missing where there is none to be had. Both take a moment to make, in
@@ -39,7 +40,7 @@ const CHEAP = 12, REST = 8, LONGEST = 1000;
 const TWICE = 350, TAP = 6;
 
 /** As low and as high as it is seen from: a tilt further than this stops there. */
-const tilt = (pitch: number) => Math.min(size.tilt.to, Math.max(size.tilt.from, pitch));
+const tilt = (pitch: number) => clamp(pitch, size.tilt.from, size.tilt.to);
 
 const px = (n: number) => `${n}px`;
 

@@ -2,7 +2,7 @@ import { STACK_ORDER, type LayerId } from '#src/core/layers';
 import { text } from '#src/text';
 import { MANUAL_ENTRIES, MANUAL_RARITIES, type ManualEntry, type ManualRarity } from './manual';
 import { layerName } from './manual-book';
-import { fnv } from './rarity';
+import { fnv1a } from '#src/math/hash';
 
 /** The Field Manual filed into drawers: by layer, A to Z or rarity. No DOM. */
 
@@ -49,7 +49,7 @@ export function inOrder(s: Seen): (a: ManualEntry, b: ManualEntry) => number {
   return (a, b) => {
     const found = s.isFound(a.id);
     if (found !== s.isFound(b.id)) return found ? -1 : 1;
-    return found ? byName(a, b) : depth(a, s) - depth(b, s) || fnv(a.id) - fnv(b.id);
+    return found ? byName(a, b) : depth(a, s) - depth(b, s) || fnv1a(a.id) - fnv1a(b.id);
   };
 }
 

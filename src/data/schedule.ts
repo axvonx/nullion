@@ -1,6 +1,6 @@
 import { enforce } from '#src/core/enforce';
-import { rng } from '#src/core/day';
 import { PROMPTS_PER_DAY } from '#src/core/layers';
+import { rng } from '#src/math/hash';
 
 /**
  * The daily schedule: which categories each puzzle asks, in order. It lives in bank/schedule.md as one table

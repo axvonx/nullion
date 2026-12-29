@@ -1,7 +1,7 @@
-import { clamp, clamp01, smoothstep } from '#src/core/math';
 import { reducedMotion } from '#src/looks';
 import type { Scene } from '#src/render/scene';
 import { renderGlitchLine } from './dom';
+import { clamp, clamp01, smoothstep } from '#src/math/scalar';
 
 export type TableCheckAnim = 'squint' | 'ledger' | 'wiretap';
 export type TableCheckOutcome = 'accept' | 'reject';

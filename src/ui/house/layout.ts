@@ -1,5 +1,5 @@
 import { enforce } from '#src/core/enforce';
-import { clamp, ease, mix } from './noise';
+import { clamp, lerp, softstep } from '#src/math/scalar';
 
 /** What the house is made of, in its own drawn pixels ("art pixels"). A room is a small copy of the screen, so it keeps the screen's shape. */
 export interface Plan {
@@ -55,10 +55,10 @@ export interface Look {
 /** `at`: the room stood in. `pan`: the height looked at once outside, in art pixels from the first room's top. */
 export function lookFrom(p: Plan, W: number, H: number, at: number, pan: number, z: number): Look {
   const near = W / p.rw; // the room is as wide as the screen
-  const u = Math.exp(mix(Math.log(near), Math.log(p.px), ease(z)));
+  const u = Math.exp(lerp(Math.log(near), Math.log(p.px), softstep(z)));
   const inside = near === p.px ? 1 : (u - p.px) / (near - p.px);
-  const cx = mix(p.rw + p.shaft / 2, roomX(p, at) + p.rw / 2, inside);
-  const cy = mix(pan, roomY(p, at) + p.rh / 2, inside);
+  const cx = lerp(p.rw + p.shaft / 2, roomX(p, at) + p.rw / 2, inside);
+  const cy = lerp(pan, roomY(p, at) + p.rh / 2, inside);
   return { u, x: W / 2 - cx * u, y: H / 2 - cy * u };
 }
 

@@ -1,6 +1,7 @@
 import { blocks, sheet, type Block, type Pen } from './canvas';
 import type { RoomView } from './little';
-import { clamp, ease, hash, mix } from './noise';
+import { hashPair } from '#src/math/hash';
+import { clamp, clamp01, lerp, softstep } from '#src/math/scalar';
 
 /**
  * Endless's little house (owner, 2026-12-28: "One window"). At rest its one window shows the room you are in, over a
@@ -50,18 +51,18 @@ function floors(rooms: readonly RoomView[], ground: number) {
     for (let x = 0; x < w; x++) {
       if (y < grass) {
         const p = y % 6;
-        r(x, y, 1, 1, p === 0 ? '#5a3a28' : p === 1 ? '#a8764c' : hash(x >> 3, (y / 6) | 0) > 0.6 ? '#855a3a' : '#7a5134');
+        r(x, y, 1, 1, p === 0 ? '#5a3a28' : p === 1 ? '#a8764c' : hashPair(x >> 3, (y / 6) | 0) > 0.6 ? '#855a3a' : '#7a5134');
       } else {
         const v = (y + x * 0.4 + 3 * Math.sin(x / 9)) / 13;
         const b = Math.floor(v);
-        const u = hash(b, 9);
+        const u = hashPair(b, 9);
         r(x, y, 1, 1, v - b < 0.1 ? '#5a4a56' : u > 0.55 ? '#3a303a' : u > 0.3 ? '#332a34' : '#2b232e');
       }
     }
   if (grass < h)
     for (let x = 0; x < w; x++) {
-      const tall = hash(x, 5) > 0.6 ? 2 : 1;
-      r(x, grass - tall, 1, tall + 1, hash(x, 6) > 0.5 ? '#6f8a42' : '#4f6634');
+      const tall = hashPair(x, 5) > 0.6 ? 2 : 1;
+      r(x, grass - tall, 1, tall + 1, hashPair(x, 6) > 0.5 ? '#6f8a42' : '#4f6634');
     }
   const sx = o.hw - o.shaft / 2;
   r(sx, 0, o.shaft, h - 3, OUTLINE);
@@ -125,11 +126,11 @@ export class WindowHouse {
   }
   /** How far open, eased. */
   get openness() {
-    return ease(this.k);
+    return softstep(this.k);
   }
   private size(): Size {
     const k = this.openness;
-    const s = (a: number, b: number) => Math.round(mix(a, b, k));
+    const s = (a: number, b: number) => Math.round(lerp(a, b, k));
     return { k, hw: s(SHUT.hw, OPEN.hw), roof: s(SHUT.roof, OPEN.roof), body: s(SHUT.body - this.up, OPEN.body), rock: s(SHUT.rock, OPEN.rock) };
   }
   get height() {
@@ -181,7 +182,7 @@ export class WindowHouse {
   drag(dy: number) {
     this.held = true;
     this.y = clamp(this.y - dy, 0, this.most);
-    this.v = mix(this.v, -dy * 60, 0.5);
+    this.v = lerp(this.v, -dy * 60, 0.5);
   }
   release() {
     this.held = false;
@@ -189,7 +190,7 @@ export class WindowHouse {
 
   step(dt: number, here: number) {
     const s = dt * SPEED;
-    this.k = this.still() ? Number(this.opening) : clamp(this.k + (this.opening ? s : -s));
+    this.k = this.still() ? Number(this.opening) : clamp01(this.k + (this.opening ? s : -s));
     if (!this.held) {
       this.y += this.v * dt;
       this.v *= Math.exp(-dt * DRAG);
@@ -211,20 +212,20 @@ export class WindowHouse {
     const edge = lit ? AMBER : OUTLINE;
     const top = roof + 2;
     const foot = top + body;
-    const widest = Math.round(mix(20, OPEN.hw + 1, k));
+    const widest = Math.round(lerp(20, OPEN.hw + 1, k));
     for (let y = foot; y < foot + rock; y++) {
       const f = (y - foot) / rock;
-      const w = Math.max(1, Math.round(widest * Math.pow(1 - f, mix(0.42, 0.55, k)) + (hash(y >> 1, 3) - 0.5) * 3));
+      const w = Math.max(1, Math.round(widest * Math.pow(1 - f, lerp(0.42, 0.55, k)) + (hashPair(y >> 1, 3) - 0.5) * 3));
       r(MID - w - 1, y, w * 2 + 2, 1, edge);
       for (let x = -w; x < w; x++) {
-        const u = hash((x + 80) >> 1, (y + ((x + 80) % 5)) >> 2);
+        const u = hashPair((x + 80) >> 1, (y + ((x + 80) % 5)) >> 2);
         r(MID + x, y, 1, 1, x < -w + 2 ? '#6b5560' : x > w - 3 ? '#221a24' : u > 0.75 ? '#574550' : u < 0.25 ? '#2e2430' : '#40323d');
       }
     }
     if (k < 0.5)
       for (let x = -20; x < 20; x++) {
-        const tall = hash(x + 50, 5) > 0.6 ? 2 : 1;
-        r(MID + x, foot - tall + 1, 1, tall + 1, hash(x + 50, 6) > 0.5 ? '#6f8a42' : '#4f6634');
+        const tall = hashPair(x + 50, 5) > 0.6 ? 2 : 1;
+        r(MID + x, foot - tall + 1, 1, tall + 1, hashPair(x + 50, 6) > 0.5 ? '#6f8a42' : '#4f6634');
       }
     // the front
     r(MID - hw - 1, top - 2, hw * 2 + 2, body + 3, edge);
@@ -233,14 +234,14 @@ export class WindowHouse {
     r(MID - hw, top - 1, 1, body + 1, '#c79a62');
     r(MID + hw - 1, top - 1, 1, body + 1, '#5a3a28');
     // the roof: tiles while it is small, plain courses once it is wide
-    const eaves = hw + Math.round(mix(4, 2, k));
+    const eaves = hw + Math.round(lerp(4, 2, k));
     for (let y = 0; y < roof; y++) {
-      const w = Math.round(mix(2, eaves, y / roof));
+      const w = Math.round(lerp(2, eaves, y / roof));
       const row = (y / 3) | 0;
       r(MID - w - 1, y, w * 2 + 2, 1, edge);
       for (let x = -w; x < w; x++) {
         const along = x + 120 + (row % 2) * 2;
-        const u = hash(Math.floor(along / 4), row);
+        const u = hashPair(Math.floor(along / 4), row);
         r(
           MID + x, y, 1, 1,
           k > 0.5
@@ -327,7 +328,7 @@ export class WindowHouse {
     const x0 = (MID - hw + 1) * 2;
     const w = (hw - 1) * 4;
     const scrolled = Math.round(this.y * 2);
-    g.globalAlpha = clamp((k - 0.15) / 0.4);
+    g.globalAlpha = clamp01((k - 0.15) / 0.4);
     g.save();
     g.beginPath();
     g.rect(x0, top * 2, w, body * 2);
@@ -361,7 +362,7 @@ export class WindowHouse {
       if (up) g.fillRect(x0, top * 2 + i * 2, w, 2);
       if (down) g.fillRect(x0, foot * 2 - 2 - i * 2, w, 2);
     }
-    g.globalAlpha = clamp((k - 0.6) * 3);
+    g.globalAlpha = clamp01((k - 0.6) * 3);
     const bob = !this.still() && o.blink ? 1 : 0;
     const arrow = (Y: number, tip: (q: number) => number) => {
       r(MID - 8, Y, 16, 10, OUTLINE);

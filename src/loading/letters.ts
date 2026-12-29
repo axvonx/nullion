@@ -1,4 +1,5 @@
 import { CELL_H, CELL_W, GAP, GLYPHS, WORDMARK_FILL, WORDMARK_HIGHLIGHT, WORDMARK_OUTLINE, WORDMARK_SHADOW, drawGlyph } from '#src/ui/wordmark';
+import { hashSin } from '#src/math/hash';
 
 /**
  * The game's name coming down letter by letter while it loads, the last one when everything is there. Drawn in the
@@ -10,10 +11,7 @@ const FALL_MS = 420;
 const APART_MS = 200;
 const HURRY_MS = 85;
 
-const hash = (n: number) => {
-  const s = Math.sin(n * 127.1 + 311.7) * 43758.5453;
-  return s - Math.floor(s);
-};
+const scatter = (n: number) => hashSin(n * 127.1 + 311.7);
 
 export class Letters {
   readonly canvas = document.createElement('canvas');
@@ -66,7 +64,7 @@ export class Letters {
   private lands(i: number, x: number, y: number) {
     if (this.hit.has(i)) return;
     this.hit.add(i);
-    for (let k = 0; k < 7; k++) this.dust.push({ x: x + hash(i * 9 + k) * CELL_W, y: y + CELL_H, vx: (hash(k + i * 31) - 0.5) * 34, vy: -8 - hash(k * 7 + i) * 16, t: 1 });
+    for (let k = 0; k < 7; k++) this.dust.push({ x: x + scatter(i * 9 + k) * CELL_W, y: y + CELL_H, vx: (scatter(k + i * 31) - 0.5) * 34, vy: -8 - scatter(k * 7 + i) * 16, t: 1 });
   }
 
   private letter(i: number, t: number, x: number, y: number) {

@@ -1,9 +1,11 @@
 import { enforce } from '#src/core/enforce';
 import type { TierId } from '#src/core/tiers';
-import { FONT, hash } from './art-common';
+import { FONT } from './art-common';
 import type { ReactionBoxes } from './reaction-boxes';
 import { CASCADE, PAGE_FAULT, WOMM, jiggleClock, jiggleProps, jiggleReach, jiggleSlow } from './reaction-fx';
-import { BAYER16, get2d, type Surface } from './surface';
+import { get2d, type Surface } from './surface';
+import { hashInt } from '#src/math/hash';
+import { BAYER16 } from '#src/math/noise';
 
 /** The page-fault reaction's page size in scene pixels (a fixed grid). */
 const PAGE_W = 64;
@@ -155,7 +157,7 @@ export class ReactionPaint {
     const row = Math.floor(cursorY / PAGE_H);
     const ring: [number, number][] = [];
     for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) if (dx || dy) ring.push([col + dx, row + dy]);
-    ring.sort((a, b) => hash(seed + a[0] * 31 + a[1] * 17) - hash(seed + b[0] * 31 + b[1] * 17));
+    ring.sort((a, b) => hashInt(seed + a[0] * 31 + a[1] * 17) - hashInt(seed + b[0] * 31 + b[1] * 17));
     return ring.slice(0, PAGE_FAULT.pages);
   }
 

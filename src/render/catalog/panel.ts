@@ -3,11 +3,12 @@ import {
   Vector3,
 } from 'three';
 import type { ManualRarity } from '#src/game/manual';
-import { block, clamp, holder, type Pen2D, placed, sheet, texture, thing, weld } from './kit';
+import { block, holder, type Pen2D, placed, sheet, texture, thing, weld } from './kit';
 import { badge, BLUE, fitted, LABEL, paper, RED, SERIF } from './paper';
 import { write } from './pen';
 import type { Stuff } from './stuff';
 import { misprint, ownWear, scuff } from './wear';
+import { clamp } from '#src/math/scalar';
 
 /**
  * What stands round the wall: a beam with the line to type on, and the controls. Those have a panel at the right: a dial,

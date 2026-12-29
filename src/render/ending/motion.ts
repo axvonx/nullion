@@ -1,5 +1,7 @@
 import { enforce } from '#src/core/enforce';
 import { GLYPHS, CELL_W } from '#src/ui/wordmark';
+import { easeInOutQuart } from '#src/math/ease';
+import { hashSin } from '#src/math/hash';
 
 /** What moves on Endless's last screen, and when: numbers only, so tests can read them. Distances on the disc are in horizon radii. */
 
@@ -15,11 +17,10 @@ const TAU = Math.PI * 2;
 /** The words rest at the front, then go once round the back, over the hole, and come home. */
 export const REST_S = 9;
 export const LAP_S = 5.2;
-const lapEase = (u: number) => (u < 0.5 ? 8 * u ** 4 : 1 - (-2 * u + 2) ** 4 / 2);
 /** How far round the disc the words are (radians; 0, or a full turn, is the front). At 0 s they are at the back, halfway home. */
 export function wordsAt(t: number): number {
   const c = (t + LAP_S / 2) % (REST_S + LAP_S);
-  return (c < LAP_S ? -TAU * lapEase(c / LAP_S) : 0) + 0.05 * Math.sin(t * 0.7);
+  return (c < LAP_S ? -TAU * easeInOutQuart(c / LAP_S) : 0) + 0.05 * Math.sin(t * 0.7);
 }
 /** How fast they go (radians a second). The end of a lap is a full turn from its start and no jump. */
 export function wordsSpeed(t: number): number {
@@ -27,14 +28,12 @@ export function wordsSpeed(t: number): number {
   return (d - TAU * Math.round(d / TAU)) / 0.03;
 }
 
+const scatter = (n: number) => hashSin(n * 127.1);
+
 const FALL_S = 4.6;
 /** The share of that time a digit is in the air; the rest its rings of heat spread. */
 const IN_AIR = 0.56;
 const DISC_INNER = 3.5073;
-const rnd = (n: number) => {
-  const x = Math.sin(n * 127.1) * 43758.5453;
-  return x - Math.floor(x);
-};
 /** A lone 0 or 1 falls onto the disc now and then and is erased into rings of heat, as in the Landauer room. */
 export interface Fallen {
   /** x, y, size (hole radii), and which digit; -1: none in the air. */
@@ -44,11 +43,11 @@ export interface Fallen {
 }
 export function fallenAt(t: number): Fallen {
   const n = Math.floor(t / FALL_S), g = t / FALL_S - n;
-  const a = 0.35 + rnd(n) * 2.4, r = 6 + rnd(n + 9) * 2;
+  const a = 0.35 + scatter(n) * 2.4, r = 6 + scatter(n + 9) * 2;
   if (g < IN_AIR) {
     const u = g / IN_AIR, e = u * u * (0.35 + 0.65 * u);
     const to = [(r * Math.cos(a)) / 2.598, (-r * Math.sin(a) * 0.4067) / 2.598] as const;
-    const from = [(rnd(n + 4) - 0.5) * 7, 3.4 + rnd(n + 2)] as const;
+    const from = [(scatter(n + 4) - 0.5) * 7, 3.4 + scatter(n + 2)] as const;
     return {
       bit: [from[0] + (to[0] - from[0]) * u ** 1.4 + Math.sin(u * 3.1) * 0.35, from[1] + (to[1] - from[1]) * e, 0.2 * (1 - 0.72 * u * u), n % 2],
       burst: [0, 0, 0, 0],

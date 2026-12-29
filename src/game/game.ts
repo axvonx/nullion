@@ -1,5 +1,4 @@
 import type { AnswerSet } from '#src/core/answers';
-import { rng } from '#src/core/day';
 import { enforce } from '#src/core/enforce';
 import { PROMPTS_PER_DAY, type StackMode } from '#src/core/layers';
 import { rulesFor, type ModeRules } from '#src/core/modes';
@@ -8,6 +7,7 @@ import { isNonCanonical, normalize, type CategoryEntry } from '#src/core/match';
 import { TIER_IDS, isTierId, type TierId } from '#src/core/tiers';
 import { text } from '#src/text';
 import type { Question } from '#src/core/answers';
+import { rng } from '#src/math/hash';
 
 export const READ_MS = 3000;
 

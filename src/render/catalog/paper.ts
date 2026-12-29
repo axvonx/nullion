@@ -1,5 +1,6 @@
 import type { ManualRarity } from '#src/game/manual';
-import { dice, type Dice, type Pen2D, sheet } from './kit';
+import { type Dice, type Pen2D, sheet } from './kit';
+import { rng } from '#src/math/hash';
 
 /** What is printed in the catalog: its paper, its type, and how an Error comes apart. */
 
@@ -20,7 +21,7 @@ export const SLABS = ['#12b5c4', '#e8246c', '#23242c'] as const;
 
 /** Fibres, a few specks, and edges browned by handling. */
 export function paper(g: Pen2D, w: number, h: number, { base = '#f1ecdf', age = 0.5, seed = 3 } = {}): void {
-  const roll = dice(seed);
+  const roll = rng(seed);
   g.fillStyle = base;
   g.fillRect(0, 0, w, h);
   for (let i = 0; i < (w * h) / 700; i++) {
@@ -88,7 +89,7 @@ export function run(g: Pen2D, words: string, x: number, y: number, w: number, le
 
 /** Error has no letter: scraps of several, in the wrong colours and the wrong places, and squares that belong to nothing. */
 export function mess(g: Pen2D, w: number, h: number, n: number): void {
-  const roll = dice(n * 7919 + 3), unit = h / 16;
+  const roll = rng(n * 7919 + 3), unit = h / 16;
   g.clearRect(0, 0, w, h);
   g.textAlign = 'center';
   g.font = `${h * 1.05}px ${PIXEL}`;
@@ -164,7 +165,7 @@ function tinted(src: Picture, colour: string): HTMLCanvasElement {
 
 /** Draws a picture torn by `much` (0 whole, 1 in pieces): slices slip, colours part, tiles land in the wrong place. `live`: it changes each time, so its colours are left alone. */
 export function torn(g: Pen2D, src: Picture, x: number, y: number, w: number, h: number, much: number, seed: number, live = false): void {
-  const roll = dice(seed), { width: W, height: H } = src, k = w / W;
+  const roll = rng(seed), { width: W, height: H } = src, k = w / W;
   g.imageSmoothingEnabled = false;
   if (!much) {
     g.drawImage(src, x, y, w, h);

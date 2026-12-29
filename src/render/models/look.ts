@@ -4,6 +4,7 @@ import type { Model, View } from './files';
 import look from './look.json';
 import { Missing } from './missing';
 import { lampsOf, outline } from './studio';
+import { softstep } from '#src/math/scalar';
 
 /**
  * Draws the packed models the way their stills were drawn (scripts/world3d/models.mjs, look.json): same lamps, same camera, one dark
@@ -14,10 +15,7 @@ import { lampsOf, outline } from './studio';
 
 /** How far a model has to be turned from its front, or tilted from its still's height, before it is as small as it gets, in radians. */
 const EASE = 0.6;
-const eased = (angle: number): number => {
-  const off = Math.min(1, Math.abs(angle) / EASE);
-  return off * off * (3 - 2 * off);
-};
+const eased = (angle: number): number => softstep(Math.abs(angle) / EASE);
 /** How large a model is drawn, turned and tilted this far: smaller where it would not fit (Model.fit). */
 export function sizeAt(turned: number, tilted: number, [side, tilt]: readonly [side: number, tilt: number]): number {
   const round = Math.atan2(Math.sin(turned), Math.cos(turned));

@@ -2,11 +2,12 @@ import { BackSide, BoxGeometry, type BufferGeometry, CylinderGeometry, ExtrudeGe
 import { enforce } from '#src/core/enforce';
 import type { LayerId } from '#src/core/layers';
 import type { ManualRarity } from '#src/game/manual';
-import { attribute, block, chance, dice, holder, type Pen2D, placed, sheet, texture, thing, weld } from './kit';
+import { attribute, block, holder, type Pen2D, placed, sheet, texture, thing, weld } from './kit';
 import { badge, BLUE, fitted, garbled, INK, inTwo, mess, paper, type Picture, PIXEL, RARITY, SERIF, torn, TYPED } from './paper';
 import { write } from './pen';
 import type { Stuff } from './stuff';
 import { misprint, ownWear, reseed, scuff } from './wear';
+import { hashString, rng } from '#src/math/hash';
 
 /** The front of a drawer, and all that can be on one. */
 
@@ -109,7 +110,7 @@ export class Fronts {
     f.lineTo(0.34, -1);
     f.lineTo(-0.34, -1);
     this.flag = new ExtrudeGeometry(f, { depth: 0.04, bevelEnabled: false });
-    const roll = dice(12), blob = new Shape();
+    const roll = rng(12), blob = new Shape();
     for (let i = 0; i < 14; i++) {
       const a = (i / 14) * Math.PI * 2, r = 0.72 + roll() * 0.2;
       if (i) blob.lineTo(Math.cos(a) * r, Math.sin(a) * r);
@@ -140,7 +141,7 @@ export class Fronts {
 
   /** Enamel in the rarity's colour with its letter; an Error's is three slabs that do not line up. */
   key(id: string, rarity: ManualRarity | null, shape: BufferGeometry = ownWear(this.cap)): Key {
-    const group = new Group(), n = Math.floor(chance(`${id}key`) * 900);
+    const group = new Group(), n = Math.floor(hashString(`${id}key`) * 900);
     if (rarity !== 'error') {
       group.add(thing(reseed(shape, n + 1), rarity ? this.s.keys[rarity] : this.s.trim), thing(this.mark, this.letter(rarity ? RARITY[rarity].letter : '?'), 0, 0.02, 0.495, false));
       return { group, shift: null };
@@ -149,10 +150,10 @@ export class Fronts {
     group.add(...slabs, scraps);
     const shift = (moment: number, much: number) => {
       slabs.forEach((q, i) => {
-        q.position.x = (chance(`${n}s${i}${moment}`) - 0.5) * 0.62 * much;
-        q.position.z = (chance(`${n}z${i}${moment}`) - 0.5) * 0.3 * much;
+        q.position.x = (hashString(`${n}s${i}${moment}`) - 0.5) * 0.62 * much;
+        q.position.z = (hashString(`${n}z${i}${moment}`) - 0.5) * 0.3 * much;
       });
-      scraps.position.x = (chance(`${n}f${moment}`) - 0.5) * 0.3 * much;
+      scraps.position.x = (hashString(`${n}f${moment}`) - 0.5) * 0.3 * much;
     };
     shift(0, 1);
     return { group, shift };
@@ -190,7 +191,7 @@ export class Fronts {
   /** The card in a drawer's holder: picture and name. */
   card(f: Extract<Front, { kind: 'thing' | 'guide' }>, look: Figure | null = f.kind === 'thing' ? f.figure : null): Card {
     return this.kept(`${f.key}|${look?.id ?? ''}`, () => {
-      const W = 630, H = 497, g = sheet(W, H), blank = sheet(W, H), seed = 1 + Math.floor(chance(f.key) * 900), material = this.s.card(g.canvas);
+      const W = 630, H = 497, g = sheet(W, H), blank = sheet(W, H), seed = 1 + Math.floor(hashString(f.key) * 900), material = this.s.card(g.canvas);
       paper(blank, W, H, { base: '#f8f1dd', age: 0.45, seed });
       scuff(blank, W, H, seed);
       if (f.kind === 'guide') {
@@ -200,7 +201,7 @@ export class Fronts {
       const lines = inTwo(g, f.name, 590, 62), foot = lines.length * 58 + 14, px = Math.min(...lines.map((l) => fitted(g, l, 590, 62)));
       let img: Picture | null = null;
       const tear = (much: number, n: number) => {
-        const roll = dice(n);
+        const roll = rng(n);
         g.drawImage(blank.canvas, 0, 0);
         if (img) {
           const k = Math.min(14, Math.max(3, LEAST / Math.max(img.width, img.height)), 560 / img.width, (H - foot - 24) / img.height), w = img.width * k, h = img.height * k;
@@ -226,13 +227,13 @@ export class Fronts {
   }
   /** Puts an Error's card back as it lies. */
   calm(f: Extract<Front, { kind: 'thing' }>, card: Card): void {
-    card.tear(REST, 1 + Math.floor(chance(f.key) * 900));
+    card.tear(REST, 1 + Math.floor(hashString(f.key) * 900));
   }
 
   /** The label that begins a section. */
   title(f: Extract<Front, { kind: 'title' }>): Card {
     return this.kept(`title|${f.id}`, () => {
-      const g = sheet(688, 400), seed = Math.floor(chance(f.name) * 900);
+      const g = sheet(688, 400), seed = Math.floor(hashString(f.name) * 900);
       paper(g, 688, 400, { base: '#f6edd3', age: 0.6, seed: seed + 1 });
       scuff(g, 688, 400, seed);
       g.textAlign = 'center';
@@ -278,7 +279,7 @@ export class Fronts {
 
   /** What is on the front `f`, in a drawer whose own shapes these are. */
   dress(d: Drawer, f: Front | null, i: number): void {
-    const { s } = this, id = f ? soul(f) : `none${i}`, seed = Math.floor(chance(id) * 97), off = (k: string) => chance(id + k) - 0.5, { bits } = d;
+    const { s } = this, id = f ? soul(f) : `none${i}`, seed = Math.floor(hashString(id) * 97), off = (k: string) => hashString(id + k) - 0.5, { bits } = d;
     const pick = <T>(list: readonly T[]): T => list[seed % list.length]!;
     d.card = d.key = null;
     d.skew = f ? [off('a'), off('b'), off('c')] : [0, 0, 0];
@@ -300,7 +301,7 @@ export class Fronts {
     if (f.kind === 'locked') {
       d.front.material = pick(f.visitor ? s.redShut : s.shut);
       const x = off('x') * 0.22, y = off('y') * 0.22, plate = thing(d.shapes.plate, s.old, x, y, 0.38), hole = thing(this.keyhole, s.black, x, y, 0.45, false);
-      plate.rotation.z = chance(id) * 6;
+      plate.rotation.z = hashString(id) * 6;
       hole.rotation.z = off('z') * 0.3;
       bits.add(plate, hole);
     } else {
@@ -371,11 +372,11 @@ export class Drawer {
 
   dress(f: Front | null, i: number): void {
     const id = f?.id ?? `none${i}`;
-    reseed(this.shapes.rim, 1 + chance(`rim${i}`) * 900);
+    reseed(this.shapes.rim, 1 + hashString(`rim${i}`) * 900);
     if (id === this.id) return;
     this.id = id;
     this.bits.clear();
-    const n = 1 + chance(f ? soul(f) : id) * 900;
+    const n = 1 + hashString(f ? soul(f) : id) * 900;
     reseed(this.shapes.front, n);
     reseed(this.shapes.holder, n + 3);
     reseed(this.shapes.label, n + 5);

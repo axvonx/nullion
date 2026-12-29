@@ -27,6 +27,7 @@ import {
 } from 'three';
 import { enforce } from '#src/core/enforce';
 import { DISK, HOLE, diskPoint } from './black-hole';
+import { BAYER01 } from '#src/math/noise';
 
 /** Shadow radius in game pixels, floating beside the prompt or card, and once centred by the door (the finale's is 40). */
 export const R_REST = 8;
@@ -61,7 +62,6 @@ export function restState(t: number): HoleState {
   };
 }
 
-const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
 const POCKET = '#0c0a14';
 /** The finale's disk palette (singularity-orbit.ts, drawDisk), by heat = 1 − f. */
 const HOT = (heat: number): [number, number, number] =>
@@ -146,7 +146,7 @@ export class VoidHole {
     for (let y = 0; y < 8; y++)
       for (let x = 0; x < 40; x++) {
         const d = Math.hypot((x + 0.5 - 20) / 20, (y + 0.5 - 4) / 4);
-        if (d < 1 && (1 - d) * 1.4 > BAYER[(y & 3) * 4 + (x & 3)]!) s.fillRect(x, y, 1, 1);
+        if (d < 1 && (1 - d) * 1.4 > BAYER01[(y & 3) * 4 + (x & 3)]!) s.fillRect(x, y, 1, 1);
       }
     this.shadow.style.cssText = `position:absolute;left:0;top:0;width:${40 * px}px;height:${8 * px}px;image-rendering:pixelated;`;
   }
@@ -248,7 +248,7 @@ export class VoidHole {
       for (let x = 0; x < SIZE; x++) {
         const d = Math.hypot(x + 0.5 - c, (y + 0.5 - c) / 0.66);
         if (d > edge + R) continue;
-        const b = BAYER[(y & 3) * 4 + (x & 3)]!;
+        const b = BAYER01[(y & 3) * 4 + (x & 3)]!;
         const dark = d < solid ? 1 : 1 - (d - solid) / (edge - solid);
         if (dark > b) {
           g.fillStyle = POCKET;

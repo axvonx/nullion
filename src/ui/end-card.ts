@@ -2,7 +2,6 @@ import { BANK_LABEL, VERSION } from '#src/version';
 import { look, reducedMotion } from '#src/looks';
 import { text } from '#src/text';
 import { enforce } from '#src/core/enforce';
-import { clamp01 } from '#src/core/math';
 import { formatCountdown, msUntilNextDay, puzzleNumber } from '#src/core/day';
 import type { CategoryEntry } from '#src/core/match';
 import type { LayerId } from '#src/core/layers';
@@ -28,6 +27,7 @@ import { sound } from '#src/audio/sound';
 import { wordmarkCanvas } from './wordmark';
 import { endingRooms } from './ending-rooms';
 import { toCss } from './ui-scale';
+import { clamp01 } from '#src/math/scalar';
 
 /** How long the card takes to fold into its "show" bar (matches the CSS). */
 const FOLD_MS = 180;

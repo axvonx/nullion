@@ -16,6 +16,3 @@ export function get2d(c: HTMLCanvasElement): CanvasRenderingContext2D {
   enforce(ctx, '2D canvas unavailable');
   return ctx;
 }
-
-/** 4x4 Bayer ordered-dither thresholds, 0..15. */
-export const BAYER16 = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];

@@ -1,9 +1,10 @@
 import { enforce } from '#src/core/enforce';
 import { ENDLESS_LAYERS, type LayerId } from '#src/core/layers';
-import { clamp01 } from '#src/core/math';
 import { LAYER_ART } from '#src/layers/index';
 import { HOLE_SHARE, RING_SHARE, SLOTS, STEP_S, fallenAt, lettering, roomsAt, wordBand, wordsAt, wordsSpeed, type Fallen } from './motion';
 import { CORNERS, RAYS, SCREEN } from './shaders';
+import { clamp01 } from '#src/math/scalar';
+import { rgbOf } from '#src/math/color';
 
 /**
  * Endless's last screen, behind its card: the rooms of the whole stack come out of the Landauer hole as rings, for ever,
@@ -271,8 +272,7 @@ export class Ending {
     const accent = new Float32Array(SLOTS * 3), ready = new Float32Array(SLOTS);
     this.slots.forEach(({ room, came }, i) => {
       if (!came) return;
-      const hex = LAYER_ART[ROOMS[room]!.id].stackTheme.accent;
-      for (let j = 0; j < 3; j++) accent[i * 3 + j] = parseInt(hex.slice(1 + j * 2, 3 + j * 2), 16) / 255;
+      accent.set(rgbOf(LAYER_ART[ROOMS[room]!.id].stackTheme.accent).map((v) => v / 255), i * 3);
       ready[i] = this.still ? 1 : clamp01((now - came) / FADE_MS);
     });
     const { bit, burst }: Fallen = this.still ? { bit: [0, 0, 1, -1], burst: [0, 0, 0, 0] } : fallenAt(t);

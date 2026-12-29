@@ -1,6 +1,7 @@
 import { normalize, promptSubject } from '#src/core/match';
 import type { CategoryEntry } from '#src/core/match';
 import { TIER_IDS, type TierId } from '#src/core/tiers';
+import { fnv1a } from '#src/math/hash';
 
 /**
  * The end-of-day answer sheet for one prompt: every answer of the loaded set grouped by its own tier, deepest
@@ -20,16 +21,6 @@ export interface SheetGroup {
   all: CategoryEntry[];
 }
 
-/** FNV-1a, 32 bit: a stable string hash for the seeded pick. */
-function fnv(s: string): number {
-  let h = 0x811c9dc5;
-  for (let i = 0; i < s.length; i++) {
-    h ^= s.charCodeAt(i);
-    h = Math.imul(h, 0x01000193);
-  }
-  return h >>> 0;
-}
-
 const byName = (a: CategoryEntry, b: CategoryEntry) => a.name.localeCompare(b.name);
 
 /** Groups with at least one answer, in SHEET_TIER_ORDER. `own` is the player's answer, kept visible in its group. */
@@ -39,7 +30,7 @@ export function answerSheet(entries: readonly CategoryEntry[], puzzle: number, q
     const all = entries.filter((e) => e.tier === tier).sort(byName);
     if (all.length === 0) continue;
     const ownEntry = all.find((e) => e.name === own);
-    const pool = all.filter((e) => e !== ownEntry).sort((a, b) => fnv(`${puzzle}|${questionId}|${a.name}`) - fnv(`${puzzle}|${questionId}|${b.name}`));
+    const pool = all.filter((e) => e !== ownEntry).sort((a, b) => fnv1a(`${puzzle}|${questionId}|${a.name}`) - fnv1a(`${puzzle}|${questionId}|${b.name}`));
     const shown = [...(ownEntry ? [ownEntry] : []), ...pool.slice(0, SHEET_SHOWN - (ownEntry ? 1 : 0))].sort(byName);
     groups.push({ tier, total: all.length, shown, all });
   }

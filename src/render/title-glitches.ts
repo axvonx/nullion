@@ -1,9 +1,10 @@
 import { reducedMotion } from '#src/looks';
 import { drawMiniNullion, type TitleGlitchEvent } from '#src/ui/title-logo';
-import { FONT, hash } from './art-common';
+import { FONT } from './art-common';
 import type { ReactionBoxes } from './reaction-boxes';
 import { quantizeRow, type PaletteMode } from './palettes';
 import type { Surface } from './surface';
+import { hashInt } from '#src/math/hash';
 
 /** A screen area in scene px. */
 export interface KeepOut {
@@ -61,21 +62,21 @@ export class TitleGlitches {
     const cx = Math.round(W / 2);
 
     // Spawn small drifting "nullion" ghost clones in the sky for mini-ghosts, stack-echo, and occasionally bitflip.
-    if (ev.kind === 'mini-ghosts' || ev.kind === 'stack-echo' || (ev.kind === 'bitflip' && hash(ev.seed) > 0.45)) {
+    if (ev.kind === 'mini-ghosts' || ev.kind === 'stack-echo' || (ev.kind === 'bitflip' && hashInt(ev.seed) > 0.45)) {
       const count = ev.kind === 'mini-ghosts' ? 4 : 1;
       const fills = ['#ebe6d6', '#5fd3e0', '#ffb000', '#c58bff', '#8cff9c', '#ff6ad5'];
       for (let k = 0; k < count; k++) {
         const s = ev.seed + k * 29;
-        const pxSize: 1 | 2 = hash(s + 1) > 0.72 ? 2 : 1;
+        const pxSize: 1 | 2 = hashInt(s + 1) > 0.72 ? 2 : 1;
         const w = 28 * pxSize;
         // Scatter around the sky; a stack echo starts level with the cursor, just beside its bracket.
         let spot: { x: number; y: number } | undefined;
         for (let t = 0; t < SPAWN_TRIES && !spot; t++) {
           const st = s + t * 101;
-          let gx = Math.round(8 + hash(st + 2) * Math.max(8, W - w - 16));
-          let gy = Math.round(14 + hash(st + 3) * Math.max(12, H * 0.72));
+          let gx = Math.round(8 + hashInt(st + 2) * Math.max(8, W - w - 16));
+          let gy = Math.round(14 + hashInt(st + 3) * Math.max(12, H * 0.72));
           if (ev.kind === 'stack-echo') {
-            const side = (hash(st + 4) > 0.5 ? 1 : -1) * (t % 2 ? -1 : 1);
+            const side = (hashInt(st + 4) > 0.5 ? 1 : -1) * (t % 2 ? -1 : 1);
             gx = Math.max(6, Math.min(W - w - 6, cx + side * (Math.round(w / 2) + 22) - Math.round(w / 2)));
             gy = Math.max(12, cursorY - 26 + k * 14 + t * 6);
           }
@@ -86,14 +87,14 @@ export class TitleGlitches {
         this.ghosts.push({
           x: gx,
           y: gy,
-          vx: (hash(s + 5) - 0.5) * 14,
-          vy: 5 + hash(s + 6) * 12,
-          fill: fills[Math.floor(hash(s + 7) * fills.length)]!,
+          vx: (hashInt(s + 5) - 0.5) * 14,
+          vy: 5 + hashInt(s + 6) * 12,
+          fill: fills[Math.floor(hashInt(s + 7) * fills.length)]!,
           outline: '#0d0b12',
           pxSize,
-          flipped: ev.kind === 'bitflip' || hash(s + 8) > 0.55,
+          flipped: ev.kind === 'bitflip' || hashInt(s + 8) > 0.55,
           start: now,
-          dur: 1100 + hash(s + 9) * 900,
+          dur: 1100 + hashInt(s + 9) * 900,
         });
       }
       if (this.ghosts.length > 12) this.ghosts.splice(0, this.ghosts.length - 12);
@@ -103,16 +104,16 @@ export class TitleGlitches {
       const colors = ['#ebe6d6', '#5fd3e0', '#ffb000', '#ffffff'];
       for (let k = 0; k < 14; k++) {
         const s = ev.seed + k * 13;
-        const x = Math.round(cx + (hash(s + 1) - 0.5) * Math.min(W * 0.7, 160));
+        const x = Math.round(cx + (hashInt(s + 1) - 0.5) * Math.min(W * 0.7, 160));
         // A drip falls straight down: one in a keep-out area's column would fall onto it.
         if (!this.isFree({ x, y: 0, w: 3, h: H })) continue;
         this.drips.push({
           x,
-          y: Math.max(6, cursorY - 45 + Math.round(hash(s + 2) * 28)),
-          vy: 28 + hash(s + 3) * 36,
+          y: Math.max(6, cursorY - 45 + Math.round(hashInt(s + 2) * 28)),
+          vy: 28 + hashInt(s + 3) * 36,
           color: colors[k % colors.length]!,
           start: now,
-          dur: 700 + hash(s + 4) * 500,
+          dur: 700 + hashInt(s + 4) * 500,
         });
       }
       if (this.drips.length > 28) this.drips.splice(0, this.drips.length - 28);
@@ -122,11 +123,11 @@ export class TitleGlitches {
       const addrs = ['0x0000', '0x7F00', '0xDEAD', '0xNULL', '0xFF01', '0x0007', '0xCAFE'];
       for (let k = 0; k < 2; k++) {
         const s = ev.seed + k * 31;
-        const text = addrs[Math.floor(hash(s + 3) * addrs.length)]!;
+        const text = addrs[Math.floor(hashInt(s + 3) * addrs.length)]!;
         let spot: { x: number; y: number } | undefined;
         for (let t = 0; t < SPAWN_TRIES && !spot; t++) {
-          const x = Math.round(12 + hash(s + 1 + t * 101) * Math.max(10, W - 56));
-          const y = Math.round(18 + hash(s + 2 + t * 101) * Math.max(12, H * 0.7));
+          const x = Math.round(12 + hashInt(s + 1 + t * 101) * Math.max(10, W - 56));
+          const y = Math.round(18 + hashInt(s + 2 + t * 101) * Math.max(12, H * 0.7));
           if (this.isFree(hexBox(x, y, text))) spot = { x, y };
         }
         if (!spot) continue;
@@ -173,7 +174,7 @@ export class TitleGlitches {
           // Half-mirror shimmer across the vertical centerline of the live sky (left→right, then right→left).
           s.scratchCtx.drawImage(s.canvas, 0, 0);
           const mid = Math.floor(W / 2);
-          const firstLeft = hash(tb.seed + 4) > 0.5;
+          const firstLeft = hashInt(tb.seed + 4) > 0.5;
           const mirrorLeftToRight = p < 0.5 ? firstLeft : !firstLeft;
           ctx.save();
           ctx.globalAlpha = 0.34 * Math.sin(p * Math.PI);
@@ -202,8 +203,8 @@ export class TitleGlitches {
           // Horizontal scanline tear slices across the sky.
           s.scratchCtx.drawImage(s.canvas, 0, 0);
           for (let k = 0; k < 3; k++) {
-            const sy = Math.floor(hash(tb.seed + k * 7) * (H - 12));
-            const sh = 2 + Math.floor(hash(tb.seed + k * 7 + 1) * 7);
+            const sy = Math.floor(hashInt(tb.seed + k * 7) * (H - 12));
+            const sh = 2 + Math.floor(hashInt(tb.seed + k * 7 + 1) * 7);
             const dx = Math.round(Math.sin(p * Math.PI * 2 + k) * 9);
             ctx.drawImage(s.scratch, 0, sy, W, sh, dx, sy, W, sh);
           }
@@ -211,10 +212,10 @@ export class TitleGlitches {
         }
         case 'npe': {
           // A small pixel-aligned void rectangle opens in the sky.
-          const rw = Math.round(W * (0.12 + hash(tb.seed + 1) * 0.14));
-          const rh = Math.round(H * (0.08 + hash(tb.seed + 2) * 0.1));
-          const rx = Math.round(hash(tb.seed + 3) * Math.max(1, W - rw));
-          const ry = Math.round(hash(tb.seed + 4) * Math.max(1, H - rh));
+          const rw = Math.round(W * (0.12 + hashInt(tb.seed + 1) * 0.14));
+          const rh = Math.round(H * (0.08 + hashInt(tb.seed + 2) * 0.1));
+          const rx = Math.round(hashInt(tb.seed + 3) * Math.max(1, W - rw));
+          const ry = Math.round(hashInt(tb.seed + 4) * Math.max(1, H - rh));
           ctx.fillStyle = '#000000';
           ctx.fillRect(rx, ry, rw, rh);
           ctx.fillStyle = '#8fb7ff';
@@ -223,10 +224,10 @@ export class TitleGlitches {
         }
         case 'bitflip': {
           // Localized pixel-aligned inverted patch (clean single hold, never full-screen strobing).
-          const rw = Math.round(W * (0.14 + hash(tb.seed + 1) * 0.16));
-          const rh = Math.round(H * (0.08 + hash(tb.seed + 2) * 0.1));
-          const rx = Math.round(hash(tb.seed + 3) * Math.max(1, W - rw));
-          const ry = Math.round(hash(tb.seed + 4) * Math.max(1, H - rh));
+          const rw = Math.round(W * (0.14 + hashInt(tb.seed + 1) * 0.16));
+          const rh = Math.round(H * (0.08 + hashInt(tb.seed + 2) * 0.1));
+          const rx = Math.round(hashInt(tb.seed + 3) * Math.max(1, W - rw));
+          const ry = Math.round(hashInt(tb.seed + 4) * Math.max(1, H - rh));
           if (rw > 0 && rh > 0) {
             const img = ctx.getImageData(rx, ry, rw, rh);
             const d = img.data;
@@ -245,7 +246,7 @@ export class TitleGlitches {
           // Foreshadow deeper layers: a horizontal band of the sky drops color depth cleanly.
           const mode: PaletteMode = tb.palette ?? 'cga4';
           const bh = Math.round(H * 0.24);
-          const y0 = Math.max(0, Math.min(H - bh, Math.round(hash(tb.seed + 1) * (H - bh))));
+          const y0 = Math.max(0, Math.min(H - bh, Math.round(hashInt(tb.seed + 1) * (H - bh))));
           if (bh > 0) {
             const img = ctx.getImageData(0, y0, W, bh);
             for (let y = 0; y < bh; y++) quantizeRow(img.data, y * W * 4, W, y0 + y, mode, true);

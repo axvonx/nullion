@@ -17,6 +17,7 @@ import atlasUrl from './void-menu/lantern.png?url';
 import atlas from '#src/ui/void-menu/lantern.json';
 import './void-font.css';
 import './void-menu.css';
+import { BAYER01 } from '#src/math/noise';
 
 /** Debug text (debug-only words stay in code, docs/writing.md); moves to writing/ when the Void ships. */
 export const VOID_MENU_TEXT = {
@@ -44,7 +45,6 @@ const AY = nth(atlas.anchor, 1, 'anchor');
 const MOUTH_Y = nth(atlas.mouth, 1, 'mouth');
 const D = 2; // screen px per dither px (lantern light, docs/void.md)
 const PAL = ['#5a2e6e', '#dc716f', '#f18e7c', '#fca77a', '#fcc374', '#fde287', '#fff6d8'];
-const BAY = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((b) => (b + 0.5) / 16);
 
 interface Line { key: 'stroll' | 'manual' | 'summon'; built: boolean }
 const LINES: Line[] = [
@@ -283,7 +283,7 @@ export class VoidMenu {
         const heat = 1 - e.life / 1.6;
         const px = Math.round(e.x);
         const py = Math.round(e.y);
-        if (heat < nth(BAY, (py & 3) * 4 + (px & 3), 'dither cell') * 0.9) continue; // cooling embers wink out through the dither
+        if (heat < nth(BAYER01, (py & 3) * 4 + (px & 3), 'dither cell') * 0.9) continue; // cooling embers wink out through the dither
         g.fillStyle = nth(PAL, Math.max(1, Math.min(6, Math.round(1 + heat * 5))), 'colour');
         g.fillRect(px, py, 1, 1);
       }

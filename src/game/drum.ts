@@ -1,4 +1,5 @@
 import { enforce } from '#src/core/enforce';
+import { clamp } from '#src/math/scalar';
 
 /**
  * How a drum with notches turns under a hand: it follows the finger exactly, coasts when flung, decides at once where it
@@ -23,8 +24,6 @@ const LATE = 40;
 
 /** How round a drum looks: its radius for its length. */
 export const ROUND = 0.56;
-
-const clamp = (v: number, a: number, b: number) => Math.min(b, Math.max(a, v));
 
 /** Where on the screen a point of the drum lies, in px from the middle, `notches` on from there; at most at the rim. */
 export function across(notches: number, pitch: number, length: number): number {

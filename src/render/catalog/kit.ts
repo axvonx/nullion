@@ -3,36 +3,12 @@ import {
   NearestFilter, Path, Quaternion, Shape, SphereGeometry, SRGBColorSpace, Texture, Vector3,
 } from 'three';
 import { enforce } from '#src/core/enforce';
+import { rng } from '#src/math/hash';
 
 /** The shapes and small sums the card catalog is made of. Lengths are inches. Reached only by import(): it brings three.js. */
 
-export const clamp = (v: number, a = 0, b = 1): number => Math.min(b, Math.max(a, v));
-export const ease = (k: number): number => {
-  const c = clamp(k);
-  return c * c * (3 - 2 * c);
-};
-export const mix = (a: number, b: number, k: number): number => a + (b - a) * k;
-
-/** The same row of numbers, 0 to 1, for the same seed. */
+/** A row of numbers in [0, 1): `rng(seed)`. */
 export type Dice = () => number;
-export function dice(seed: number): Dice {
-  let s = seed | 0;
-  return () => {
-    s = (s + 0x6d2b79f5) | 0;
-    let t = Math.imul(s ^ (s >>> 15), 1 | s);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-/** 0 to 1, always the same for a string. */
-export function chance(s: string): number {
-  let h = 2166136261;
-  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
-  // stirred once more, or strings that differ only at their end come out alike
-  h = Math.imul(h ^ (h >>> 16), 0x85ebca6b);
-  h = Math.imul(h ^ (h >>> 13), 0xc2b2ae35);
-  return ((h ^ (h >>> 16)) >>> 0) / 4294967296;
-}
 
 export type Pen2D = CanvasRenderingContext2D;
 export function sheet(w: number, h: number, read = false): Pen2D {
@@ -60,7 +36,7 @@ export const attribute = (g: BufferGeometry, name: string): BufferAttribute => g
  */
 export function block(w: number, h: number, d: number, r = 0.08, grain: 'x' | 'y' | 'z' = 'x', seed = 1, tile = 9): BufferGeometry {
   const n = 5, g: BufferGeometry = new BoxGeometry(1, 1, 1, n, n, n).toNonIndexed(), p = attribute(g, 'position'), normal = attribute(g, 'normal'), uv = attribute(g, 'uv');
-  const roll = dice(seed), ou = roll(), ov = roll(), inner = [w / 2 - r, h / 2 - r, d / 2 - r], at = new Vector3(), out = new Vector3();
+  const roll = rng(seed), ou = roll(), ov = roll(), inner = [w / 2 - r, h / 2 - r, d / 2 - r], at = new Vector3(), out = new Vector3();
   const spread = (c: number) => (Math.abs(c) > 0.29 ? 1 : 0.4);
   for (let i = 0; i < p.count; i++) {
     at.fromBufferAttribute(p, i);

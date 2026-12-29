@@ -19,6 +19,7 @@ import './void-door.css';
 import { enforce } from '#src/core/enforce';
 import { HOLE } from '#src/render/black-hole';
 import { R_DOOR, R_REST, VoidHole, restState, type HoleState } from '#src/render/void-hole';
+import { softRamp } from '#src/math/scalar';
 
 export const DOOR_MS = {
   fly: 900,
@@ -44,11 +45,6 @@ export interface VoidDoorHost {
   backdrops(): HTMLElement[];
   reduced(): boolean;
 }
-
-const smooth = (a: number, b: number, x: number) => {
-  const t = Math.min(1, Math.max(0, (x - a) / (b - a)));
-  return t * t * (3 - 2 * t);
-};
 
 interface Orbit {
   el: HTMLElement;
@@ -181,38 +177,38 @@ export class VoidDoor {
         if (reduced) {
           gulp.style.inset = '0';
           gulp.style.borderRadius = '0';
-          gulp.style.opacity = String(smooth(0, REDUCED_MS.dark / 1000, t));
+          gulp.style.opacity = String(softRamp(0, REDUCED_MS.dark / 1000, t));
           if (t > REDUCED_MS.dark / 1000 && this.hole) this.hole.destroy(), (this.hole = null);
-          landing.style.opacity = String(smooth(REDUCED_MS.landFrom / 1000, REDUCED_MS.landTo / 1000, t));
+          landing.style.opacity = String(softRamp(REDUCED_MS.landFrom / 1000, REDUCED_MS.landTo / 1000, t));
           if (t >= REDUCED_MS.landTo / 1000) return this.finishOpen(resolve);
           this.raf = requestAnimationFrame(step);
           return;
         }
         // The hole: flies to the centre, grows, wakes and spins up; its rim's glow dies before the gulp.
-        const fly = smooth(0, DOOR_MS.fly / 1000, t);
+        const fly = softRamp(0, DOOR_MS.fly / 1000, t);
         const cx = from.x + (C.x - from.x) * fly;
         const cy = from.y + (C.y - from.y) * fly;
         const rest = restState(t);
         const st: HoleState = {
-          R: Math.round(R_REST + (R_DOOR - R_REST) * smooth(0.1, 1.2, t)),
-          spin: HOLE.idleSpin * (2.2 + 14 * smooth(0.2, 2.2, t)),
-          horizon: Math.min(1, rest.horizon + smooth(0, 0.8, t)),
-          glow: rest.glow * (1 - smooth(1.6, 2.5, t)),
+          R: Math.round(R_REST + (R_DOOR - R_REST) * softRamp(0.1, 1.2, t)),
+          spin: HOLE.idleSpin * (2.2 + 14 * softRamp(0.2, 2.2, t)),
+          horizon: Math.min(1, rest.horizon + softRamp(0, 0.8, t)),
+          glow: rest.glow * (1 - softRamp(1.6, 2.5, t)),
         };
         if (this.hole) {
           this.hole.draw(t, Math.max(0, dt), st);
           this.hole.place(cx, cy, null);
         }
         // The scene darkens behind the orbits (the finale's curve).
-        const dark = Math.min(1, 0.3 * smooth(0, 0.9, t) + 0.7 * smooth(1.0, 2.3, t));
+        const dark = Math.min(1, 0.3 * softRamp(0, 0.9, t) + 0.7 * softRamp(1.0, 2.3, t));
         for (const b of backdrops) b.style.filter = `brightness(${1 - dark})`;
         // The HUD: each panel lifts onto an orbit in the disk's plane and decays inward; one near the centre (the end
         // card) first lifts out onto a wide orbit.
         const Rcss = st.R * px;
         for (const o of orbits) {
           if (t < o.join) continue;
-          const lift = smooth(o.join, o.join + 0.35, t);
-          const decay = smooth(o.join + 0.2, o.swallow, t);
+          const lift = softRamp(o.join, o.join + 0.35, t);
+          const decay = softRamp(o.join + 0.2, o.swallow, t);
           const rOut = o.r0 + (Math.max(o.r0, 280) - o.r0) * lift;
           const r = rOut + (Rcss * 1.05 - rOut) * decay * decay;
           o.ang += Math.max(0, dt) * lift * 2.6 * Math.pow(Math.max(r, Rcss) / 300, -1.5);
@@ -222,19 +218,19 @@ export class VoidDoor {
           o.el.style.translate = `${x - o.home.x}px ${y - o.home.y}px`;
           o.el.style.rotate = `${Math.max(-0.45, Math.min(0.45, (a - o.a0) * 0.15)) * lift}rad`;
           o.el.style.scale = String((1 - 0.85 * decay) * (1 + 0.12 * Math.sin(a) * lift));
-          o.el.style.opacity = String(1 - smooth(o.swallow - 0.15, o.swallow, t));
+          o.el.style.opacity = String(1 - softRamp(o.swallow - 0.15, o.swallow, t));
           o.el.style.filter = `brightness(${1 - 0.5 * decay})`;
         }
         // The gulp.
         if (t > DOOR_MS.gulpFrom / 1000) {
-          const g = Rcss + Math.hypot(W, H) * Math.pow(smooth(DOOR_MS.gulpFrom / 1000, DOOR_MS.gulpTo / 1000, t), 3);
+          const g = Rcss + Math.hypot(W, H) * Math.pow(softRamp(DOOR_MS.gulpFrom / 1000, DOOR_MS.gulpTo / 1000, t), 3);
           Object.assign(gulp.style, { left: `${cx - g}px`, top: `${cy - g}px`, width: `${2 * g}px`, height: `${2 * g}px` });
         }
         if (t > DOOR_MS.gulpTo / 1000 + 0.1 && this.hole) {
           this.hole.destroy();
           this.hole = null;
         }
-        landing.style.opacity = String(smooth(DOOR_MS.landFrom / 1000, DOOR_MS.landTo / 1000, t));
+        landing.style.opacity = String(softRamp(DOOR_MS.landFrom / 1000, DOOR_MS.landTo / 1000, t));
         if (t >= DOOR_MS.landTo / 1000) return this.finishOpen(resolve);
         this.raf = requestAnimationFrame(step);
       };

@@ -1,4 +1,3 @@
-import { rng } from '#src/core/day';
 import { PROMPTS_PER_DAY } from '#src/core/layers';
 import { TIERS, type TierId } from '#src/core/tiers';
 import { computeStats, type DayResult } from '#src/game/stats';
@@ -7,6 +6,7 @@ import type { RunResult } from '#src/game/endless-save';
 import { placeholderViews } from './achievement-placeholders';
 import type { HatId } from '#src/ui/player-icon';
 import { DEFAULT_BRACKET } from '#src/ui/player-icon';
+import { rng } from '#src/math/hash';
 
 /**
  * Made-up profile content for the debug player menu. Cosmetics, consumables and tapes have no real system yet, so

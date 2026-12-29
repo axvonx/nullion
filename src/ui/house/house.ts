@@ -9,11 +9,12 @@ import { toCss, uiZoom } from '#src/ui/ui-scale';
 import { sheet, type Pen } from './canvas';
 import { lookFrom, middleOf, nearestRoom, panWithin, planFor, roomAt, roomX, roomY, type Look, type Plan } from './layout';
 import { amberEdge, littleFold, littleHeight, littleHouse, type LittleHouse } from './little';
-import { clamp, ease, mix, soft, weave } from './noise';
 import { paintAhead, type BigHouse } from './painter';
 import { Pictures } from './pictures';
 import { Plume } from './plume';
 import { SHEET, SHUT_FOLD, SHUT_HEIGHT, WindowHouse } from './window';
+import { weave } from '#src/math/noise';
+import { clamp, clamp01, lerp, softRamp, softstep } from '#src/math/scalar';
 
 /**
  * The way back up the stack once a run is over (owner, 2026-12-27/28): a little house hangs from the round panel;
@@ -285,7 +286,7 @@ export class House {
   /** The player scrolls up past the top (or down again, less than nothing), by so many of the page's pixels. */
   private let(by: number) {
     if (!this.run || this.out || this.above !== null || by === 0) return;
-    this.letTo = clamp(this.letTo + by / (2 * this.sizes(this.run).fold));
+    this.letTo = clamp01(this.letTo + by / (2 * this.sizes(this.run).fold));
     this.letBy = by;
     this.letSince = 0;
   }
@@ -349,7 +350,7 @@ export class House {
     this.letSince += dt;
     if (this.touching === undefined && !this.keyGrip?.lets && this.letSince > REST) this.letTo = this.letTo > (this.letBy > 0 ? 0.25 : 0.75) ? 1 : 0;
     const paged = covered && this.above !== null;
-    const to = paged ? clamp(this.above! / (2 * fold)) : this.out && !covered ? 1 : this.letTo;
+    const to = paged ? clamp01(this.above! / (2 * fold)) : this.out && !covered ? 1 : this.letTo;
     const step = dt / (paged ? 0.06 : FOLD);
     this.down = still || this.hung === 0 ? to : to > this.down ? Math.min(to, this.down + step) : Math.max(to, this.down - step);
     if (this.window) this.window.up = this.up(run);
@@ -562,7 +563,7 @@ export class House {
       g.x = e.clientX;
       g.y = e.clientY;
       this.pan -= dy;
-      this.v = mix(this.v, -dy * 60, 0.5);
+      this.v = lerp(this.v, -dy * 60, 0.5);
     });
     const up = (e: PointerEvent) => {
       if (!e.isPrimary) return;
@@ -758,7 +759,7 @@ export class House {
     const g = this.bigG;
     const { W, H } = this;
     const still = reducedMotion();
-    const k = ease(this.z);
+    const k = softstep(this.z);
     const look = this.look();
     const { u } = look;
     const near = this.here;
@@ -810,7 +811,7 @@ export class House {
       }
       g.imageSmoothingEnabled = false;
       const want = marked || i === near ? 0 : 0.34;
-      this.dim[i] = mix(this.dim[i] ?? want, want, still ? 1 : 0.14);
+      this.dim[i] = lerp(this.dim[i] ?? want, want, still ? 1 : 0.14);
       g.globalAlpha = this.dim[i]! * k;
       g.fillStyle = '#0a0812';
       g.fillRect(x, y, w, h);
@@ -907,7 +908,7 @@ export class House {
     const dy = Math.round(-(1 - this.drop) * (house.h + 12) + this.pull * 0.5) * 2 + 8;
     const at = (y: number) => Math.round(this.sway * (y + 8) * 0.09) * 2;
     this.keyAt(92, house.h * 2 + 10);
-    this.plate(112, house.h * 2 + 20, ease(this.z) * (1 - this.card));
+    this.plate(112, house.h * 2 + 20, softstep(this.z) * (1 - this.card));
     this.chains(house.h, 30, dy, at);
     // somebody is home: slow puffs, square ones
     for (let i = 0; i < 5; i++) {
@@ -949,8 +950,8 @@ export class House {
     const dy = Math.round(-(1 - this.drop) * (h + 12)) * 2 + 8;
     const at = (y: number) => Math.round(this.sway * (y + 8) * 0.09 * (1 - k)) * 2;
     this.keyAt(w.halfWidth * 4 + 24, h * 2 + 12);
-    this.plate(w.halfWidth * 4 + 32, h * 2 + 16, Math.max(ease(this.z) * (1 - this.card), k));
-    this.chains(h, Math.round(mix(15, 36, k)) * 2, dy, at);
+    this.plate(w.halfWidth * 4 + 32, h * 2 + 16, Math.max(softstep(this.z) * (1 - this.card), k));
+    this.chains(h, Math.round(lerp(15, 36, k)) * 2, dy, at);
     const p = this.overKey;
     w.paint({ at: this.at, here: this.here, hot, hover: p && w.isOpen ? w.roomAt(p.x, p.y) : undefined, blink: reducedMotion() || Math.sin(this.t * 5) > -0.2 });
     for (let y = 0; y < h; y++) g.drawImage(w.c, 0, y * 2, SHEET.w, 2, HANG_W / 2 - SHEET.w / 2 + at(y), HANG_TOP + dy + y * 2, SHEET.w, 2);
@@ -963,7 +964,7 @@ function darkCorners(w: number, h: number): HTMLCanvasElement {
   const im = g.createImageData(w, h);
   for (let y = 0, z = 0; y < h; y++)
     for (let x = 0; x < w; x++, z += 4) {
-      const a = soft(0.42, 1.02, Math.hypot((x / w - 0.5) * 1.25, (y / h - 0.5) * 1.35)) * 0.62;
+      const a = softRamp(0.42, 1.02, Math.hypot((x / w - 0.5) * 1.25, (y / h - 0.5) * 1.35)) * 0.62;
       im.data.set([10, 7, 16, (Math.floor(a * 14 + weave(x, y)) / 14) * 255], z);
     }
   g.putImageData(im, 0, 0);

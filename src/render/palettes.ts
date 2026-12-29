@@ -1,4 +1,5 @@
 import { enforce } from '#src/core/enforce';
+import { BAYER01 } from '#src/math/noise';
 
 /** Color depth drops (or shifts into physical/hardware false-color masks) as you descend. */
 export type PaletteMode =
@@ -51,7 +52,7 @@ const ABYSS: RGB[] = [[3, 4, 10], [16, 28, 64], [76, 168, 214], [230, 248, 255]]
 /** Mask-ROM rose for Microcode, between ME/MINIX amber and Microarchitecture blueprint (docs/art-style.md S5). */
 const ROSE: RGB[] = [[14, 4, 12], [78, 20, 64], [170, 64, 140], [250, 196, 236]];
 
-const BAYER4 = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16 - 0.5);
+const BAYER4 = BAYER01.map((v) => v - 0.5);
 
 function nearestIndex(pal: RGB[], r: number, g: number, b: number): number {
   let best = 0;

@@ -1,5 +1,5 @@
 import { blocks, sheet } from './canvas';
-import { hash } from './noise';
+import { hashPair } from '#src/math/hash';
 
 /** One room as the house shows it: its colour, and its picture once that has loaded. */
 export interface RoomView {
@@ -46,16 +46,16 @@ export function littleHouse(rooms: readonly RoomView[], ground: number, up = 0):
     const f = (y - grass) / (h - grass);
     const least = y < top + rows * step + 1 - up ? 14 : 0;
     const row = y + up; // its stones go with it
-    const w = Math.max(least, Math.round(20 * Math.pow(1 - f, 0.42) + (hash(row >> 1, 3) - 0.5) * 3));
+    const w = Math.max(least, Math.round(20 * Math.pow(1 - f, 0.42) + (hashPair(row >> 1, 3) - 0.5) * 3));
     r(cx - w - 1, y, w * 2 + 2, 1, OUTLINE);
     for (let x = -w; x < w; x++) {
-      const u = hash((x + 40) >> 1, (row + ((x + 40) % 5)) >> 2);
+      const u = hashPair((x + 40) >> 1, (row + ((x + 40) % 5)) >> 2);
       r(cx + x, y, 1, 1, x < -w + 2 ? '#6b5560' : x > w - 3 ? '#221a24' : u > 0.75 ? '#574550' : u < 0.25 ? '#2e2430' : '#40323d');
     }
   }
   for (let x = -20; x < 20; x++) {
-    const tall = hash(x + 50, 5) > 0.6 ? 2 : 1;
-    r(cx + x, grass - tall + 1, 1, tall + 1, hash(x + 50, 6) > 0.5 ? '#6f8a42' : '#4f6634');
+    const tall = hashPair(x + 50, 5) > 0.6 ? 2 : 1;
+    r(cx + x, grass - tall + 1, 1, tall + 1, hashPair(x + 50, 6) > 0.5 ? '#6f8a42' : '#4f6634');
   }
   r(cx - 21, grass, 1, 2, OUTLINE);
   r(cx + 20, grass, 1, 2, OUTLINE);
@@ -100,7 +100,7 @@ export function littleHouse(rooms: readonly RoomView[], ground: number, up = 0):
     r(cx - w - 1, 1 + y, w * 2 + 2, 1, OUTLINE);
     for (let x = -w; x < w; x++) {
       const along = x + 60 + (row % 2) * 2;
-      const u = hash(Math.floor(along / 4), row);
+      const u = hashPair(Math.floor(along / 4), row);
       r(cx + x, 1 + y, 1, 1, y % 3 === 2 ? '#4a2a2a' : along % 4 === 3 ? '#5e3834' : x < 0 ? (u > 0.6 ? '#b4704e' : '#9a5c44') : u > 0.6 ? '#86503e' : '#744236');
     }
     r(cx - w, 1 + y, 1, 1, '#e0b070');

@@ -1,5 +1,6 @@
 import { BufferAttribute, BufferGeometry, Color, type MeshStandardMaterial, RepeatWrapping, Texture } from 'three';
-import { attribute, dice, type Dice, type Pen2D, sheet } from './kit';
+import { attribute, type Dice, type Pen2D, sheet } from './kit';
+import { rng } from '#src/math/hash';
 
 /**
  * Wear in the game's own terms: flat angular chips and flecks with hard edges, like the paving and walls of its 3D rooms, not soft grain.
@@ -22,7 +23,7 @@ const grey = (v: number) => `rgb(${v},${v},${v})`;
 
 /** One tile of damage. Red: patches lighter and darker. Green: flecks (dark over a half, pale under it). Blue: how deep an edge is chipped. */
 function damage(): Texture {
-  const N = 1024, roll = dice(41), layers = [sheet(N, N, true), sheet(N, N, true), sheet(N, N, true)] as const, [patches, flecks, edges] = layers;
+  const N = 1024, roll = rng(41), layers = [sheet(N, N, true), sheet(N, N, true), sheet(N, N, true)] as const, [patches, flecks, edges] = layers;
   const round = (g: Pen2D, draw: () => void) => {
     for (const dx of [-N, 0, N])
       for (const dy of [-N, 0, N]) {
@@ -37,7 +38,7 @@ function damage(): Texture {
       const x = roll() * N, y = roll() * N, r = least + roll() ** 2 * (most - least), seed = Math.floor(roll() * 1e9), c = colour();
       round(g, () => {
         g.fillStyle = c;
-        chip(g, dice(seed), x, y, r);
+        chip(g, rng(seed), x, y, r);
       });
     }
   };
@@ -116,7 +117,7 @@ attribute vec4 dims; attribute float seed; varying vec4 vMine; varying vec3 vLoc
 float h1(float n){return fract(sin(n)*43758.5453);}`)
         .replace('#include <begin_vertex>', `#include <begin_vertex>
 { vec3 size=vec3(length(modelMatrix[0].xyz),length(modelMatrix[1].xyz),length(modelMatrix[2].xyz)); vLoc=position*size; vLn=normal; vDim=vec4(dims.xyz*size,dims.w);
-  float k=dims.w+seed; vMine=vec4(h1(k*1.31+.2)*7.,h1(k*2.17+.7)*7.,mix(.45,1.45,h1(k*3.7+.4)),h1(k*5.3+.9)); if(seed==0.) vMine=vec4(dims.w*.371,dims.w*.713,1.,0.); }
+  float k=dims.w+seed; vMine=vec4(h1(k*1.31+.2)*7.,h1(k*2.17+.7)*7.,lerp(.45, 1.45, h1(k*3.7+.4)),h1(k*5.3+.9)); if(seed==0.) vMine=vec4(dims.w*.371,dims.w*.713,1.,0.); }
 if(dims.x>0.){ float k=dot(sign(position),vec3(1.,2.,4.))+(dims.w+seed)*17.; float a=min(.045,.02*min(dims.x,dims.y)); transformed.xy+=(vec2(h1(k),h1(k+3.3))-.5)*2.*a; }`)
         .replace('#include <uv_vertex>', `#include <uv_vertex>
 if(seed!=0.){ vec2 su=vec2(h1(seed*7.1+.3),h1(seed*9.7+.6))*3.;
@@ -138,10 +139,10 @@ uniform sampler2D uGrunge; uniform vec3 uChip; varying vec3 vLoc; varying vec3 v
   if(n.z>=n.x&&n.z>=n.y){q=vLoc.xy; if(vDim.x>0.) d=min(e.x,e.y);} else if(n.y>=n.x){q=vLoc.xz; if(vDim.x>0.) d=min(e.x,e.z);} else {q=vLoc.zy; if(vDim.x>0.) d=min(e.z,e.y);}
   if(vMine.w>.5) q=q.yx; vec3 g=texture2D(uGrunge,q/${tile.toFixed(1)}+vMine.xy).rgb; gPatch=g.r-.5; float w=${deep.toFixed(2)}*vMine.z;
   diffuseColor.rgb*=1.+gPatch*.62; diffuseColor.rgb*=1.-.34*min(1.,w)*smoothstep(.55,.0,d);
-  diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*.5,step(.7,g.g)*min(1.,w*.7)*${fleck.toFixed(1)}); diffuseColor.rgb=mix(diffuseColor.rgb,uChip,step(.25,g.g)*step(g.g,.55)*min(1.,w*.42)*${fleck.toFixed(1)});
-  float t=(g.b-.22)*.42*w; if(d<9.){ float ring=step(d,t+.035)*step(.02,t); gChip=step(d,t); diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*.45,ring); diffuseColor.rgb=mix(diffuseColor.rgb,uChip*(.8+g.r*.4),gChip); } }`)
+  diffuseColor.rgb=lerp(diffuseColor.rgb, diffuseColor.rgb*.5, step(.7,g.g)*min(1.,w*.7)*${fleck.toFixed(1)}); diffuseColor.rgb=lerp(diffuseColor.rgb, uChip, step(.25,g.g)*step(g.g,.55)*min(1.,w*.42)*${fleck.toFixed(1)});
+  float t=(g.b-.22)*.42*w; if(d<9.){ float ring=step(d,t+.035)*step(.02,t); gChip=step(d,t); diffuseColor.rgb=lerp(diffuseColor.rgb, diffuseColor.rgb*.45, ring); diffuseColor.rgb=lerp(diffuseColor.rgb, uChip*(.8+g.r*.4), gChip); } }`)
         .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
-roughnessFactor=clamp(roughnessFactor+${dull.toFixed(2)}+gPatch*.5+gChip*.4,.05,1.);`)
+roughnessFactor=clamp(roughnessFactor+${dull.toFixed(2)}+gPatch*.5+gChip*.4, .05, 1.);`)
         .replace('#include <metalnessmap_fragment>', `#include <metalnessmap_fragment>
 metalnessFactor*=1.-gChip*.6;`);
     };
@@ -168,7 +169,7 @@ export function reseed(g: BufferGeometry, seed: number): BufferGeometry {
 
 /** Marks of handling on a sheet of paper, new for every seed: no two share a spot. */
 export function scuff(g: Pen2D, w: number, h: number, seed: number, much = 1): void {
-  const roll = dice(900 + (Math.floor(seed) + 1) * 31);
+  const roll = rng(900 + (Math.floor(seed) + 1) * 31);
   g.save();
   g.globalAlpha = Math.min(1, much);
   g.beginPath();
@@ -230,7 +231,7 @@ export function scuff(g: Pen2D, w: number, h: number, seed: number, much = 1): v
 
 /** Print that did not take everywhere: crumbs of bare paper over the letters. */
 export function misprint(g: Pen2D, x: number, y: number, w: number, h: number, px: number, seed: number, base = '#f8f1dd'): void {
-  const roll = dice(seed + 77);
+  const roll = rng(seed + 77);
   g.save();
   g.fillStyle = base;
   for (let i = 0; i < ((w * h) / (px * px)) * 5; i++) {

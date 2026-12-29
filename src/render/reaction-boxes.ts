@@ -1,4 +1,4 @@
-import { hash } from './art-common';
+import { hashInt } from '#src/math/hash';
 
 /** A screen-space box in scene pixels. */
 export interface Box {
@@ -25,7 +25,7 @@ export class ReactionBoxes {
     const out: [number, number, number, number][] = [];
     const { spots } = this;
     if (spots.length > 0) {
-      const order = Array.from({ length: spots.length }, (_, j) => j).sort((a, b) => hash(seed + a * 7) - hash(seed + b * 7));
+      const order = Array.from({ length: spots.length }, (_, j) => j).sort((a, b) => hashInt(seed + a * 7) - hashInt(seed + b * 7));
       for (const j of order.slice(0, n)) {
         const { x, y, w, h } = spots[j]!;
         if (x + w <= 0 || y + h <= 0 || x >= W || y >= H) continue;
@@ -34,8 +34,8 @@ export class ReactionBoxes {
       return out;
     }
     for (let k = 0; out.length < n && k < n * 4; k++) {
-      const x = Math.floor(hash(seed + k * 7) * (W - 24));
-      const y = Math.floor(hash(seed + k * 7 + 1) * (H - 20));
+      const x = Math.floor(hashInt(seed + k * 7) * (W - 24));
+      const y = Math.floor(hashInt(seed + k * 7 + 1) * (H - 20));
       if (x < 0 || y < 0 || x + 24 > W || y + 20 > H) continue;
       out.push([x, y, 24, 20]);
     }

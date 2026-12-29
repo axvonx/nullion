@@ -5,10 +5,11 @@ import {
 import { Baker, overPixels, Quad } from './bake';
 import { type Card, Drawer, FRONT, type Front, Fronts, HIGH, soul, WIDE } from './front';
 import { HEAVES, STILL, stuck, STUCK_SECS } from '#src/game/stuck';
-import { chance, clamp, mix } from './kit';
 import { type OpenedHooks, Opened, type Page, type View } from './opened';
 import { type Control, type Name, Panel, type Setting } from './panel';
 import { type Grain, lit, renderer, stuff } from './stuff';
+import { hashString } from '#src/math/hash';
+import { clamp, clamp01, lerp } from '#src/math/scalar';
 
 /**
  * The card catalog as it is drawn: a wall of drawers that scrolls between a beam and its controls, and the drawer that is open. It is told
@@ -619,7 +620,7 @@ export class Wall {
     let busy = false, k = 0;
     for (let c = 0; c < cols; c++) {
       const long = roll ? Math.ceil(v.rows) + 1 + roll.long + c * 2 : 0, u = roll ? this.rolled(roll, c, long) : 0, base = roll ? u : this.at, first = Math.floor(base);
-      const own = roll ? [...tiles.values()].filter((t) => t.col === c) : [], part = roll ? mix(roll.from % 1, this.at % 1, clamp(u / long)) : 0;
+      const own = roll ? [...tiles.values()].filter((t) => t.col === c) : [], part = roll ? lerp(roll.from % 1, this.at % 1, clamp01(u / long)) : 0;
       for (let j = 0; j < high; j++) {
         const r = first + j, p = places[k++]!;
         let i = r * cols + c, from = list, any = false;
@@ -630,7 +631,7 @@ export class Wall {
             any = true;
           } else if (r >= long) i = (Math.floor(this.at) + r - long) * cols + c;
           else {
-            i = Math.floor(chance(`${c},${r}`) * 1e4);
+            i = Math.floor(hashString(`${c},${r}`) * 1e4);
             any = true;
           }
         }
@@ -653,7 +654,7 @@ export class Wall {
         else p.out = want;
         if (tried) {
           const t = (this.last - tried.since) / 1000, pose = stuck(t, still), { much } = tried;
-          p.out = pose.out * much + tried.from * clamp(1 - t / HEAVES[0].at);
+          p.out = pose.out * much + tried.from * clamp01(1 - t / HEAVES[0].at);
           tilt = pose.turn * much;
           shake = pose.x * much;
         }
@@ -670,7 +671,7 @@ export class Wall {
         const key = gone ? `hole|${c}` : keyOf(f, i, c);
         let t = tiles.get(key);
         if (!any && !this.good(t)) wants.push({ near: Math.abs(y) + (t ? 40 : 0), key, f, i, col: c, hole: gone });
-        t ??= any && own.length ? own[Math.floor(chance(`${c}/${r}`) * own.length)] : tiles.get(`any|${c}`);
+        t ??= any && own.length ? own[Math.floor(hashString(`${c}/${r}`) * own.length)] : tiles.get(`any|${c}`);
         if (!t) {
           p.quad.hide();
           continue;
@@ -700,7 +701,7 @@ export class Wall {
 
   /** How many rows a column has rolled, with its ticks and its landing. */
   private rolled(roll: Roll, c: number, long: number): number {
-    const q = clamp((roll.t - c * 0.07) / roll.secs), e = q < 0.5 ? 4 * q * q * q : 1 - (-2 * q + 2) ** 3 / 2, u = long * e, row = Math.floor(u), pan = (c / Math.max(1, this.cols - 1) - 0.5) * 1.1;
+    const q = clamp01((roll.t - c * 0.07) / roll.secs), e = q < 0.5 ? 4 * q * q * q : 1 - (-2 * q + 2) ** 3 / 2, u = long * e, row = Math.floor(u), pan = (c / Math.max(1, this.cols - 1) - 0.5) * 1.1;
     if (row !== roll.ticks[c]) {
       if (roll.ticks[c] !== undefined && q < 0.97) this.o.sound('tick', { gain: 0.5 + 0.5 * (1 - Math.abs(q * 2 - 1)), pan, rate: 0.75 + c * 0.04, gap: 0.026 });
       roll.ticks[c] = row;
@@ -727,7 +728,7 @@ export class Wall {
     const n = ++this.fits;
     if (busy) this.fitLeft = 0;
     else if (!this.fitLeft) {
-      this.fitLeft = 5 + Math.floor(chance(`l${n}`) * 5);
+      this.fitLeft = 5 + Math.floor(hashString(`l${n}`) * 5);
       if (all.some((p) => p.i === this.over)) this.o.glitch(true);
     } else this.fitLeft--;
     all.forEach((p, i) => {
@@ -746,14 +747,14 @@ export class Wall {
       if (all.length > 2 && (n + i) % 2) return;
       p.fit = true;
       const d = this.raise(p);
-      d.card?.tear(0.35 + 0.65 * chance(`f${n}${i}`), n * 13 + i);
-      p.jx = chance(`x${n}${i}`) < 0.45 ? (chance(`y${n}${i}`) - 0.5) * 0.34 : 0;
-      p.jz = chance(`z${n}${i}`) < 0.4 ? 0.5 : 0;
+      d.card?.tear(0.35 + 0.65 * hashString(`f${n}${i}`), n * 13 + i);
+      p.jx = hashString(`x${n}${i}`) < 0.45 ? (hashString(`y${n}${i}`) - 0.5) * 0.34 : 0;
+      p.jz = hashString(`z${n}${i}`) < 0.4 ? 0.5 : 0;
       d.key?.shift?.(n, 1.5);
     });
     this.fronts.scramble(this.fitLeft ? n : null);
     this.wake(0);
-    wait(this.fitLeft ? 85 : 900 + chance(`r${n}`) * 2100);
+    wait(this.fitLeft ? 85 : 900 + hashString(`r${n}`) * 2100);
   }
 }
 

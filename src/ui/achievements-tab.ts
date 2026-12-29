@@ -6,6 +6,7 @@ import { reducedMotion } from '#src/looks';
 import { text } from '#src/text';
 import { playTierIcon, stopTierIcon, TIER_INK, tierIcon, tierIconSmall } from './tier-icons';
 import './achievements-tab.css';
+import { shade } from '#src/math/color';
 
 /**
  * The player menu's Achievements tab, as settled in the achievements design session (2026-12-03):
@@ -56,13 +57,6 @@ const el = <K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, txt?: s
 
 /** Tier rung, 1..7: the plate's height in memory-frame slices. */
 const rung = (t: TierId) => TIER_IDS.indexOf(t) + 1;
-
-/** Lighten (f > 1) or darken (f < 1) a #rrggbb colour. */
-function shade(hex: string, f: number): string {
-  const n = parseInt(hex.slice(1), 16);
-  const m = (c: number) => Math.max(0, Math.min(255, Math.round(f < 1 ? c * f : c + (255 - c) * (f - 1))));
-  return `rgb(${m(n >> 16)},${m((n >> 8) & 255)},${m(n & 255)})`;
-}
 
 // --- the plate: a canvas of stacked frames under a face; the icon and lock sit over the face as elements
 

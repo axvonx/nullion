@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { BANK_QUESTIONS } from '#src/data/bank';
-import { rng } from './day';
 import { ENDLESS_POOL, layerById } from './modes';
 import { drawPooled, poolFields, stretchAt } from './pool-draw';
+import { rng } from '#src/math/hash';
 
 /** 2,000 draws at a fixed depth with no cooldown: the draw's own distribution there (cached: the tests share them). */
 const samples = new Map<number, ReturnType<typeof drawPooled>[]>();

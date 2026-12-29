@@ -1,5 +1,6 @@
 import { reducedMotion } from '#src/looks';
 import { CELL_H, CELL_W, GLYPHS, drawGlyph } from './wordmark';
+import { hashSin } from '#src/math/hash';
 
 /**
  * Stylized monospace pixel-art "nullion" wordmark for the title screen.
@@ -102,12 +103,9 @@ const ALL_KINDS: readonly TitleGlitchKind[] = [
   'mirror-flip',
 ];
 
-const DROP_PALETTES = ['cga4', 'green', 'gray', 'onebit'] as const;
+const scatter = (n: number) => hashSin(n * 127.1 + 311.7);
 
-function hash(n: number): number {
-  const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
-  return x - Math.floor(x);
-}
+const DROP_PALETTES = ['cga4', 'green', 'gray', 'onebit'] as const;
 
 /**
  * Stamp a tiny pixel-art "nullion" directly onto a Scene canvas (in scene pixels).
@@ -219,7 +217,7 @@ export class TitleLogo {
     if (this.bag.length === 0) {
       this.bag = [...ALL_KINDS];
       for (let i = this.bag.length - 1; i > 0; i--) {
-        const j = Math.floor(hash(Math.floor(now * 0.31) + this.seq * 53 + i * 17) * (i + 1));
+        const j = Math.floor(scatter(Math.floor(now * 0.31) + this.seq * 53 + i * 17) * (i + 1));
         [this.bag[i], this.bag[j]] = [this.bag[j]!, this.bag[i]!];
       }
       if (this.bag[this.bag.length - 1] === this.lastKind) {
@@ -238,7 +236,7 @@ export class TitleLogo {
       kind === 'race' || kind === 'hex-corrupt' ? 3 : kind === 'pixel-rain' ? 4 : 2;
     const letters: number[] = [];
     for (let k = 0; k < count + 2 && letters.length < count; k++) {
-      const idx = Math.floor(hash(seed + k * 19) * WORD.length);
+      const idx = Math.floor(scatter(seed + k * 19) * WORD.length);
       if (!letters.includes(idx)) letters.push(idx);
     }
     const palette = kind === 'palette-drop' ? DROP_PALETTES[this.seq % DROP_PALETTES.length] : undefined;
@@ -256,7 +254,7 @@ export class TitleLogo {
       if (this.burst && now - this.burst.start >= this.burst.dur) {
         this.burst = undefined;
         // ~1 glitch per second (~550ms burst + 400–520ms clean breathing room).
-        this.nextBurstAt = now + 400 + hash(Math.floor(now) + this.seq * 29) * 120;
+        this.nextBurstAt = now + 400 + scatter(Math.floor(now) + this.seq * 29) * 120;
       }
       if (!this.burst && now >= this.nextBurstAt) {
         this.startBurst(this.pickKind(now), now);
@@ -289,8 +287,8 @@ export class TitleLogo {
     // 3. Pre-pass: Mini-ghosts (tiny shadow copies popping right off the wordmark edges)
     if (b && b.kind === 'mini-ghosts') {
       const a = Math.sin(p * Math.PI) * 0.75;
-      const dx = Math.round((hash(b.seed + 1) - 0.5) * 16);
-      drawMiniNullion(ctx, PAD_X + 6 + dx, 1, '#5fd3e0', '#000', a, 1, hash(b.seed + 2) > 0.5);
+      const dx = Math.round((scatter(b.seed + 1) - 0.5) * 16);
+      drawMiniNullion(ctx, PAD_X + 6 + dx, 1, '#5fd3e0', '#000', a, 1, scatter(b.seed + 2) > 0.5);
       drawMiniNullion(ctx, PAD_X + 20 - dx, PAD_Y + CELL_H + 1, '#ffb000', '#000', a * 0.85, 1, true);
     }
 
@@ -358,7 +356,7 @@ export class TitleLogo {
             break;
           }
           case 'hex-corrupt': {
-            const hexIdx = Math.floor(hash(b.seed + i * 13 + Math.floor(p * 3)) * HEX_POOL.length);
+            const hexIdx = Math.floor(scatter(b.seed + i * 13 + Math.floor(p * 3)) * HEX_POOL.length);
             ch = HEX_POOL[hexIdx % HEX_POOL.length]!;
             fill = '#7ee0a1';
             highlight = '#d6ffe6';
@@ -424,7 +422,7 @@ export class TitleLogo {
       if (hit && b && b.kind === 'pixel-rain') {
         const drop = Math.round(p * 7);
         for (let k = 0; k < 3; k++) {
-          const px = x + 1 + Math.floor(hash(b.seed + i * 11 + k * 7) * (CELL_W - 2));
+          const px = x + 1 + Math.floor(scatter(b.seed + i * 11 + k * 7) * (CELL_W - 2));
           const py = y + CELL_H - 1 + Math.max(0, drop - k * 2);
           if (py < LOGO_H) {
             ctx.fillStyle = '#000';
@@ -440,9 +438,9 @@ export class TitleLogo {
     if (b && b.kind === 'heisenbug') {
       this.scratchCtx.clearRect(0, 0, LOGO_W, LOGO_H);
       this.scratchCtx.drawImage(this.canvas, 0, 0);
-      const sy1 = PAD_Y + 1 + Math.floor(hash(b.seed + 1) * 4);
-      const sy2 = PAD_Y + 5 + Math.floor(hash(b.seed + 2) * 4);
-      const dx1 = hash(b.seed + 3) > 0.5 ? 3 : -3;
+      const sy1 = PAD_Y + 1 + Math.floor(scatter(b.seed + 1) * 4);
+      const sy2 = PAD_Y + 5 + Math.floor(scatter(b.seed + 2) * 4);
+      const dx1 = scatter(b.seed + 3) > 0.5 ? 3 : -3;
       ctx.clearRect(0, sy1, LOGO_W, 2);
       ctx.drawImage(this.scratch, 0, sy1, LOGO_W, 2, dx1, sy1, LOGO_W, 2);
       ctx.clearRect(0, sy2, LOGO_W, 2);
@@ -455,7 +453,7 @@ export class TitleLogo {
       this.scratchCtx.clearRect(0, 0, LOGO_W, LOGO_H);
       this.scratchCtx.drawImage(this.canvas, 0, 0);
       const midX = Math.floor(LOGO_W / 2);
-      const firstLeft = hash(b.seed + 4) > 0.5;
+      const firstLeft = scatter(b.seed + 4) > 0.5;
       const mirrorLeftToRight = p < 0.5 ? firstLeft : !firstLeft;
       ctx.clearRect(0, 0, LOGO_W, LOGO_H);
       if (mirrorLeftToRight) {
@@ -484,9 +482,9 @@ export class TitleLogo {
     if (b && b.kind === 'npe') {
       const i = b.letters[0] ?? 2;
       const bx = PAD_X + i * (CELL_W + GAP) - 1;
-      const by = PAD_Y + Math.floor(hash(b.seed + 5) * 4);
-      const bw = CELL_W + 6 + Math.floor(hash(b.seed + 6) * 8);
-      const bh = 4 + Math.floor(hash(b.seed + 7) * 4);
+      const by = PAD_Y + Math.floor(scatter(b.seed + 5) * 4);
+      const bw = CELL_W + 6 + Math.floor(scatter(b.seed + 6) * 8);
+      const bh = 4 + Math.floor(scatter(b.seed + 7) * 4);
       ctx.fillStyle = '#000000';
       ctx.fillRect(bx, by, bw, bh);
       ctx.fillStyle = '#8fb7ff';

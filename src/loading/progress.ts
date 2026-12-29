@@ -2,6 +2,7 @@
  * What the loading screen knows about a load: which files have arrived, how far the room is built, and from the pace of
  * both so far, how long is left. No DOM. The game reports to `progress`; with no loading screen up nobody asks it.
  */
+import { clamp } from '#src/math/scalar';
 export type Step = 'game' | 'words' | 'files' | 'build' | 'light';
 
 /** Packed size (as sent) and unpacked size of every file under public/world, from the build (vite.config.ts). */
@@ -12,8 +13,6 @@ const SIZES = __WORLD_SIZES__;
 const USUAL = { build: 215, light: 205, run: 55 };
 /** Bytes as sent of the day's words, and of the few an Endless run starts with. */
 const WORDS = { daily: 285e3, endless: 40e3 };
-
-const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 
 export class Progress {
   private room = '';

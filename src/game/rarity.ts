@@ -2,16 +2,6 @@ import type { ManualRarity } from './manual';
 
 /** The rarities of the Field Manual, in numbers (docs/field-manual.md). */
 
-/** FNV-1a, for hashing ids (the manual's order of things not found). */
-export function fnv(s: string): number {
-  let h = 0x811c9dc5;
-  for (let i = 0; i < s.length; i++) {
-    h ^= s.charCodeAt(i);
-    h = Math.imul(h, 0x01000193);
-  }
-  return h >>> 0;
-}
-
 /** The days RARITY_SHARE is measured over: four years of puzzles, fixed so the shown number never drifts. */
 export const RATE_WINDOW = 1461;
 

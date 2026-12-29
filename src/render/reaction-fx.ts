@@ -1,5 +1,5 @@
-import { clamp01 } from '#src/core/math';
 import type { TierId } from '#src/core/tiers';
+import { clamp01 } from '#src/math/scalar';
 
 /**
  * Each tier reaction's timeline, as pure functions of the time since it started: what the screen does (hang, jiggle,

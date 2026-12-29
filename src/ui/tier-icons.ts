@@ -1,6 +1,7 @@
 import { enforce } from '#src/core/enforce';
 import { TIER_INK, type TierId } from '#src/core/tiers';
 import { reducedMotion } from '#src/looks';
+import { shade } from '#src/math/color';
 
 /**
  * Rarity icons: each tier is its bug, acted out (the achievements design session, 2026-12-03).
@@ -112,12 +113,6 @@ class Buf {
   }
 }
 
-/** Lighten (f > 1) or darken (f < 1) a #rrggbb colour. */
-function shade(hex: string, f: number): string {
-  const n = parseInt(hex.slice(1), 16);
-  const m = (c: number) => Math.max(0, Math.min(255, Math.round(f < 1 ? c * f : c + (255 - c) * (f - 1))));
-  return `rgb(${m(n >> 16)},${m((n >> 8) & 255)},${m(n & 255)})`;
-}
 const L = (ink: string) => shade(ink, 1.5);
 const D = (ink: string) => shade(ink, 0.5);
 const DD = (ink: string) => shade(ink, 0.3);

@@ -13,6 +13,9 @@ import type { Drawing } from '#src/loading/drawing';
 export { pictureFor, type Picture } from './picture';
 import { cornerOf, leanOf, PIC_H, pictureFor, type Picture } from './picture';
 import { Room, STAGE_KEY, STILL, StillRoom, type Living, type Nudge, type Pace, type RoomHooks, type RoomWant } from './room';
+import { BAYER01 } from '#src/math/noise';
+import { clamp01, softstep } from '#src/math/scalar';
+import { hashSin } from '#src/math/hash';
 
 /**
  * A stack's world in 3D: one room per layer, and the camera going down through them (owner, 2026-12-24; Endless too, 2026-12-25).
@@ -110,7 +113,6 @@ const MOST_OF = 0.12;
 const PHONE_DARK = '#07070b';
 /** The shape of the upright stills' approved view, height to width (scripts/world3d/stills.mjs). */
 const STILL_TALL = 312 / 195;
-const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
 /** Rooms that stand at once: this one, those ahead, and as many behind as fit. Each costs memory, tens of MB (docs/performance.md). */
 const KEEP = { wide: 5, phone: 4 };
 /** Rooms kept ready ahead, however little the next answer could pass. */
@@ -157,8 +159,6 @@ const TUNE_AHEAD = 1.2;
 /** So near is a stage that goes on but can't be heard: StageMusic stops at 0.001. */
 const UNHEARD = 0.002;
 
-const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
-const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k); };
 
 /** How long after a landing no room is built: the reveal opens then, and half its frames were lost to it on a phone (2026-12-25). */
 const LANDED_MS = 1500;
@@ -374,7 +374,7 @@ export class Dive implements Backdrop {
     const local = this.at - i;
     const o = SINK[this.stack[i]!.id];
     const s = o?.topDown || o?.space ? 0 : 1;
-    return local <= 0.5 ? s * clamp01(local * 2) : s * (1 - smooth(local * 2 - 1));
+    return local <= 0.5 ? s * clamp01(local * 2) : s * (1 - softstep(local * 2 - 1));
   }
 
   /** Stand where the cursor is, at once. */
@@ -702,7 +702,7 @@ export class Dive implements Backdrop {
       let left = done(clamp01(p) * T) * sum;
       for (const [k, l] of legs.entries()) {
         const share = left / secs[k]!;
-        if (share <= 1) return l.from + (l.to - l.from) * (l.down ? smooth(share) : share);
+        if (share <= 1) return l.from + (l.to - l.from) * (l.down ? softstep(share) : share);
         left -= secs[k]!;
       }
       return end;
@@ -799,7 +799,7 @@ export class Dive implements Backdrop {
     const d = this.at - i;
     const falling = this.falling;
     // a dive hears it a whole room ahead and behind; a player at rest only in its own room, where it can be seen
-    const reach = d < 0 ? smooth((d + 1.1) / 1.1) : 1 - smooth((d - 0.5) / 0.9);
+    const reach = d < 0 ? softstep((d + 1.1) / 1.1) : 1 - softstep((d - 0.5) / 0.9);
     const here = d >= 0 && d <= 0.5;
     if (falling || here) this.near = reach;
     else this.near = this.near < 0.01 ? 0 : this.near * Math.exp(-f.dt * 2.5); // a fall ended in the next room: the last of it dies away
@@ -807,7 +807,7 @@ export class Dive implements Backdrop {
     if (falling) this.bloom = BLOOM_S;
     else if (here && !f.covered) this.bloom = Math.max(0, this.bloom - f.dt);
     // under the reveal it steps back, but not before the drop it landed on has been heard
-    const under = LANDED_OPEN * (1 - smooth((this.rested - 1.5) / 2.5));
+    const under = LANDED_OPEN * (1 - softstep((this.rested - 1.5) / 2.5));
     const want = falling ? 1 : f.covered ? under : this.pointedAtStage ? 1 : clamp01(this.bloom / BLOOM_FADE_S);
     const held = !falling && (f.covered || (this.opts.typing?.() ?? false));
     if (key) this.open += ((held ? 0 : 1) - this.open) * (1 - Math.exp(-f.dt * (held ? 5 : 2)));
@@ -915,7 +915,7 @@ export class Dive implements Backdrop {
       const local = this.at % 1;
       const perLayer = 2 * (local < 0.5 ? zoneOf(stack[here]!.id) : REACH);
       const rate = local >= 0.5 && crossing ? 0.5 / crossing.seconds : ((FALL.least + rows * FALL.more) / perLayer) * (local >= 0.5 ? BLEND_PACE : 1);
-      const most = rate * f.dt * Math.max(0.05, smooth(this.fell / GATHER));
+      const most = rate * f.dt * Math.max(0.05, softstep(this.fell / GATHER));
       const step = gap * (1 - Math.exp(-f.dt * 10));
       let to = this.at + Math.max(-most, Math.min(most, step));
       // out of the room each stretch has a pace of its own: a quick one doesn't carry over into the first frame of a slow one
@@ -933,7 +933,7 @@ export class Dive implements Backdrop {
     const px = (this.px = view / PIC_H);
     for (const room of this.rooms.values()) room.framed = view / h;
     const lean = (k: number) => leanOf(stack[k]?.id ?? stack[i]!.id);
-    const { x, y } = cornerOf(pic, f.W, f.H, lean(i) + (lean(i + 1) - lean(i)) * smooth(local * 2 - 1));
+    const { x, y } = cornerOf(pic, f.W, f.H, lean(i) + (lean(i + 1) - lean(i)) * softstep(local * 2 - 1));
     this.origin = { x, y };
     const now = performance.now();
     const old = this.place(i);
@@ -946,7 +946,7 @@ export class Dive implements Backdrop {
     if (!old.room) old.taken = 0;
     else if (t <= 0) old.taken = f.reduced ? 1 : Math.min(1, old.taken + f.dt / TAKE_OVER);
     if (t <= 0) {
-      const q = clamp01(local * 2) * smooth(old.taken);
+      const q = clamp01(local * 2) * softstep(old.taken);
       const top = -Math.round(this.shift);
       const pose = poseOf(old.id, q);
       this.restTop = top;
@@ -970,7 +970,7 @@ export class Dive implements Backdrop {
         room.draw(w, h, STILL, 0, now, f.frozen, true);
         room.way = undefined;
         // (a room that stood only now stays where its still was seen from)
-        const last = poseOf(old.id, smooth(old.taken));
+        const last = poseOf(old.id, softstep(old.taken));
         if (old.room && (!old.room.shows(0, last) || old.room.pic.width !== w || old.room.pic.height !== h)) old.room.draw(w, h, last, 0, now, false, true);
         // the old room rests on the one below: its floor ends where that one's top begins (in the picture as last drawn)
         const gone = Math.round((room.gone * h) / PIC_H);
@@ -1066,20 +1066,20 @@ export class Dive implements Backdrop {
     };
     const ma = mood(da);
     const mb = mood(db);
-    const turn = smooth(t / 0.7) * 0.75;
-    const back = (1 - smooth((t - 0.3) / 0.7)) * 0.75;
+    const turn = softstep(t / 0.7) * 0.75;
+    const back = (1 - softstep((t - 0.3) / 0.7)) * 0.75;
     const ga = ma.map((v, k) => 1 + (Math.min(2.2, Math.max(0.4, mb[k]! / v)) - 1) * turn);
     const gb = mb.map((v, k) => 1 + (Math.min(2.2, Math.max(0.4, ma[k]! / v)) - 1) * back);
     const front = frontFor(W, H);
     const soft = 0.75;
     const late = 0.5; // the new room's lit things (its sign, its lamps) come once the place around them is there, never as ghosts on the old floor
-    const p = smooth((t - 0.04) / 0.92) * (1 + soft + late);
+    const p = softstep((t - 0.04) / 0.92) * (1 + soft + late);
     for (let r = 0, i = 0; r < H; r++) {
       for (let c = 0; c < W; c++, i++) {
         const o = i * 4;
         const lit = clamp01((Math.max(db[o]!, db[o + 1]!, db[o + 2]!) - 70) / 110);
         const k = clamp01((p - front[i]! - late * lit) / soft);
-        const m = clamp01((k * k * (3 - 2 * k) * 1.42 - 0.21 - BAYER[(r & 3) * 4 + (c & 3)]!) * 2.4 + 0.5);
+        const m = clamp01((k * k * (3 - 2 * k) * 1.42 - 0.21 - BAYER01[(r & 3) * 4 + (c & 3)]!) * 2.4 + 0.5);
         for (let q = 0; q < 3; q++) {
           const va = da[o + q]! * ga[q]!;
           da[o + q] = va + (db[o + q]! * gb[q]! - va) * m;
@@ -1099,15 +1099,12 @@ function frontFor(w: number, h: number): Float32Array {
 
 /** When each pixel turns, 0 to 1: the bottom first, in slow swells instead of a straight line. */
 function uneven(W: number, H: number): Float32Array {
-  const lattice = (x: number, y: number, seed: number) => {
-    const s = Math.sin(x * 127.1 + y * 311.7 + seed * 74.7) * 43758.5453;
-    return s - Math.floor(s);
-  };
+  const lattice = (x: number, y: number, seed: number) => hashSin(x * 127.1 + y * 311.7 + seed * 74.7);
   const noise = (x: number, y: number, seed: number) => {
     const X = Math.floor(x);
     const Y = Math.floor(y);
-    const u = smooth(x - X);
-    const v = smooth(y - Y);
+    const u = softstep(x - X);
+    const v = softstep(y - Y);
     const top = lattice(X, Y, seed) * (1 - u) + lattice(X + 1, Y, seed) * u;
     const low = lattice(X, Y + 1, seed) * (1 - u) + lattice(X + 1, Y + 1, seed) * u;
     return top * (1 - v) + low * v;

@@ -1,6 +1,7 @@
 import letters from './letters.json';
-import { chance, dice, type Dice, type Pen2D } from './kit';
+import { type Dice, type Pen2D } from './kit';
 import { PIXEL } from './paper';
+import { hashString, rng } from '#src/math/hash';
 
 /**
  * The hand the catalog's notes are written in: the game's own pixel letters, copied out with a pen. It is written, not set: each letter is
@@ -35,7 +36,7 @@ interface Line {
 }
 
 function line(g: Pen2D, words: string, seed: number): Line {
-  const roll = dice(seed + Math.floor(chance(words) * 1e9)), wx = drift(roll, 170), wy = drift(roll, 210), base = drift(roll, 900), strokes: Point[][] = [], set: Line['set'] = [];
+  const roll = rng(seed + Math.floor(hashString(words) * 1e9)), wx = drift(roll, 170), wy = drift(roll, 210), base = drift(roll, 900), strokes: Point[][] = [], set: Line['set'] = [];
   let x = 0;
   for (const c of words) {
     if (c === ' ') {

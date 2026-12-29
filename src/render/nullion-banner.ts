@@ -1,7 +1,7 @@
-import { hash } from './art-common';
 import type { NullionBannerState } from './reaction-fx';
 import type { Surface } from './surface';
 import { CELL_H, CELL_W, layoutWord, wordWidth } from '#src/ui/wordmark';
+import { hashInt } from '#src/math/hash';
 
 /**
  * Reusable offscreen cache for the stepped ~12Hz banner frame so identical ticks (and the entire locked/frozen
@@ -78,12 +78,12 @@ export function drawNullionBanner(s: Surface, now: number, b: NullionBannerState
       if (!glitching) {
         rowShift.push(0);
       } else {
-        const h = hash(tick * 31 + seedBase + r * 17);
-        rowShift.push(h > 0.87 ? (hash(tick * 19 + r * 23) > 0.5 ? 1 : -1) * scale : 0);
+        const h = hashInt(tick * 31 + seedBase + r * 17);
+        rowShift.push(h > 0.87 ? (hashInt(tick * 19 + r * 23) > 0.5 ? 1 : -1) * scale : 0);
       }
     }
 
-    const chromaOff = glitching && hash(tick * 13 + seedBase) > 0.58 ? 1 : 0;
+    const chromaOff = glitching && hashInt(tick * 13 + seedBase) > 0.58 ? 1 : 0;
 
     // Collect the lit pixels first: the title's look is shadow, then a 1 font-pixel outline, then ink on top.
     interface Lit { px: number; py: number; fresh: boolean; pixH: number }
@@ -95,7 +95,7 @@ export function drawNullionBanner(s: Surface, now: number, b: NullionBannerState
         const sx = rowShift[r]!;
         for (let k = 0; k < CELL_W; k++) {
           if (row[k] !== '#') continue;
-          const pixH = hash(seedBase + ci * 41 + r * 11 + k * 7);
+          const pixH = hashInt(seedBase + ci * 41 + r * 11 + k * 7);
           if (pixH > progress) continue;
           if (b.dissolve > 0 && pixH < b.dissolve) continue;
 
@@ -103,8 +103,8 @@ export function drawNullionBanner(s: Surface, now: number, b: NullionBannerState
           let py = y0 + r * scale;
           if (b.dissolve > 0 && !reduced) {
             const drift = b.dissolve * 14;
-            px += Math.round((hash(seedBase + ci * 13 + k) - 0.5) * drift);
-            py -= Math.round(hash(seedBase + r * 19 + k) * drift);
+            px += Math.round((hashInt(seedBase + ci * 13 + k) - 0.5) * drift);
+            py -= Math.round(hashInt(seedBase + r * 19 + k) * drift);
           }
           lit.push({ px, py, fresh: progress < 1 && progress - pixH < 0.16, pixH });
         }
@@ -147,8 +147,8 @@ export function drawNullionBanner(s: Surface, now: number, b: NullionBannerState
   if (!reduced && (b.top > 0 || b.bottom > 0)) {
     const sparkCount = b.locked ? 18 : 12;
     for (let i = 0; i < sparkCount; i++) {
-      const h1s = hash(tick * 29 + i * 53 + 7);
-      const h2s = hash(tick * 43 + i * 71 + 11);
+      const h1s = hashInt(tick * 29 + i * 53 + 7);
+      const h2s = hashInt(tick * 43 + i * 71 + 11);
       const sx = Math.round(W * 0.1 + h1s * W * 0.8);
       const sy = Math.round(y1 - 14 + h2s * (totalH + 28));
       target.fillStyle = i % 3 === 0 ? '#ffffff' : i % 3 === 1 ? '#ffe25a' : '#5fd3e0';

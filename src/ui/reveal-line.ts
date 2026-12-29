@@ -1,10 +1,11 @@
 import { enforce } from '#src/core/enforce';
-import { clamp01 } from '#src/core/math';
 import { TIERS, TIER_INK, type TierId } from '#src/core/tiers';
 import { LINE_TAIL, type LineLayout, type LineRow } from './reveal-layout';
 import type { Shade } from '#src/render/scene';
 import { tierIconSmall } from './tier-icons';
 import './reveal-line.css';
+import { clamp01 } from '#src/math/scalar';
+import { cssOf, mixRgb, rgbOf, type Rgb } from '#src/math/color';
 
 /**
  * The hanging line (look `rarity: line`, the default): on a reveal a rope drops from the day's scores through the
@@ -26,12 +27,6 @@ export const SHADE = 0.86;
 /** On a narrow screen the rows drop the word their icon and colour already say. */
 const SHORT: Partial<Record<TierId, string>> = { npe: 'Null pointer', race: 'Race' };
 
-type Rgb = readonly [number, number, number];
-const rgb = (hex: string): Rgb => {
-  enforce(/^#[0-9a-f]{6}$/i.test(hex), `reveal line: ${hex} is not a #rrggbb colour`);
-  return [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)) as unknown as Rgb;
-};
-const mix = (a: Rgb, b: Rgb, t: number) => `rgb(${a.map((v, i) => Math.round(v + (b[i]! - v) * t)).join(',')})`;
 
 /** The four strands the end has come apart into: where each lies at its tip, how long it is, and its shade. */
 const STRANDS = [
@@ -48,7 +43,7 @@ const FRAY = Math.max(...STRANDS.map((s) => s.len));
  */
 function drawRope(ctx: CanvasRenderingContext2D, ink: Rgb, len: number, loose: number, swing: number, t: number) {
   const mid = (COLS - 1) / 2;
-  const shades = [mix(ink, [255, 255, 255], 0.35), mix(ink, [0, 0, 0], 0), mix(ink, [0, 0, 0], 0.42)] as const;
+  const shades = [cssOf(mixRgb(ink, [255, 255, 255], 0.35)), cssOf(mixRgb(ink, [0, 0, 0], 0)), cssOf(mixRgb(ink, [0, 0, 0], 0.42))] as const;
   const from = len - loose;
   const body = Math.max(0, len - FRAY);
   // The loose part bows to one side and is back under itself where it frays, so the strands fall straight down. Only
@@ -167,7 +162,7 @@ export class RevealLine {
     this.el.append(c);
     const ctx = c.getContext('2d');
     enforce(ctx, 'reveal line: no 2D context for the rope');
-    const ink = rgb(TIER_INK[tier]);
+    const ink = rgbOf(TIER_INK[tier]);
     // However long the rope is, only its last stretch swings: the rest is held straight by its own weight.
     const loose = Math.min(rows, Math.min(loosePx, LINE_TAIL * 2.5) / PX);
     if (still) {

@@ -1,4 +1,3 @@
-import { clamp } from '#src/core/math';
 import { reducedMotion } from '#src/looks';
 import { sound } from '#src/audio/sound';
 import { toCss, uiZoom } from '#src/ui/ui-scale';
@@ -6,6 +5,8 @@ import { ORBIT_PULL_MS, ORBIT_WAKE_MS, OrbitPull, orbitScoreBed, type OrbitStack
 import type { HoleSpot, HoleWake, OrbitWarp } from './black-hole';
 import { Ending } from '#src/render/ending/ending';
 import './singularity.css';
+import { clamp } from '#src/math/scalar';
+import { easeInOutCubic } from '#src/math/ease';
 
 /**
  * Start rendering the finale's score bed in the background, so the finale never waits on it. Call it
@@ -286,7 +287,7 @@ export class SingularityFinale {
     if (this.centring) {
       const c = this.centring;
       const k = clamp((now - c.from) / CENTRE_MS, 0, 1);
-      const ease = k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+      const ease = easeInOutCubic(k);
       this.opts?.viewShift?.(Math.round(c.shift * ease));
       if (k < 1) return;
       this.centring = null;

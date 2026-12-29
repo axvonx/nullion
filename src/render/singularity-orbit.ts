@@ -12,13 +12,14 @@
  * counter hides for the finale). The cursor, innermost, holds on longest and falls in last; then the hole swallows the
  * screen (Acts 2–4 take it from there).
  */
-import { clamp01, lerp } from '#src/core/math';
 import { ENDLESS_LAYERS, type LayerId } from '#src/core/layers';
 import { LAYER_ART } from '#src/layers/index';
 import type { LayerTheme } from '#src/ui/layer-stack';
 import type { ScoreBed, ScoreCues } from '#src/audio/singularity-score';
 import { HOLE, type HoleSpot, type HoleWake, type OrbitPose } from './black-hole';
 import { GLYPH_H, GLYPH_W, SPACE_W, LETTERS, lineWidth } from './pixel-letters';
+import { clamp01, lerp, softRamp } from '#src/math/scalar';
+import { cssOf, mixRgb, rgbOf } from '#src/math/color';
 
 /**
  * Act 1 for this look: the hole wakes (ORBIT_WAKE_MS: the horizon brightens and throbs, the disk warms; it only starts
@@ -69,11 +70,6 @@ const CARD_RINGS = 2;
 /** Rings that decay before the stack's (the clear stretch and the cards); the cursor's never decays, it falls at the end. */
 export const INNER_RINGS = ENTITY_RINGS + CARD_RINGS;
 
-const smooth = (a: number, b: number, x: number) => {
-  const t = clamp01((x - a) / (b - a));
-  return t * t * (3 - 2 * t);
-};
-
 /** When layer `i` (0 = top of the stack) pops off. The bottom goes first; the rest accelerate. */
 export function popAt(i: number, n: number): number {
   if (i === n - 1) return ORBIT_PHASES.landauerPop;
@@ -99,7 +95,7 @@ export const orbitU = (p: number) => clamp01(p) * U_END;
 function spinSpeed(ms: number): number {
   const W = ORBIT_WAKE_MS;
   const u = orbitU(Math.max(0, ms - W) / ORBIT_MAIN_MS);
-  return smooth(W * SPIN_FROM, W * 1.05, ms) * (0.9 + 9 * u * u);
+  return softRamp(W * SPIN_FROM, W * 1.05, ms) * (0.9 + 9 * u * u);
 }
 
 /** The extra spin's angle by ms: the integral of spinSpeed, so the disk speeds up smoothly and never lurches. */
@@ -263,12 +259,12 @@ export class OrbitPull {
   private orbit(j: number, u: number, R: number) {
     const base = this.r0 + j * this.gap;
     if (j === 0) {
-      const fall = smooth(ORBIT_PHASES.cursorFallFrom, ORBIT_PHASES.cursorFallTo, u);
+      const fall = softRamp(ORBIT_PHASES.cursorFallFrom, ORBIT_PHASES.cursorFallTo, u);
       return { r: lerp(base, R * 0.9, fall * fall), dec: fall };
     }
     const count = this.ringCount - 1;
     const k = j - 1;
-    const dec = smooth(swallowAt(k, count), swallowAt(k, count) + SWALLOW_DUR, u);
+    const dec = softRamp(swallowAt(k, count), swallowAt(k, count) + SWALLOW_DUR, u);
     return { r: lerp(base, R * 0.9, Math.pow(dec, 2.2)), dec };
   }
 
@@ -292,7 +288,7 @@ export class OrbitPull {
   private bodyPose(b: Body, u: number, t: number, fit: number) {
     const { hole } = this;
     const R = this.holeR();
-    const fly = smooth(b.join, b.join + JOIN_DUR, u);
+    const fly = softRamp(b.join, b.join + JOIN_DUR, u);
     const { r, dec } = this.orbit(b.ring, u, R);
     const tJoin = (b.join / U_END) * (ORBIT_MAIN_MS / 1000);
     const a = b.a0 - (t - tJoin) * this.omega(r);
@@ -300,7 +296,7 @@ export class OrbitPull {
     const ty = hole.y + r * Math.sin(a) * K;
     const tan = Math.atan2(Math.cos(a) * K, -Math.sin(a));
     const lift = Math.sin(fly * Math.PI) * -18 * this.px;
-    const near = 1 - smooth(R, R * 1.6, r);
+    const near = 1 - softRamp(R, R * 1.6, r);
     const dop = 0.55 + 0.45 * -Math.cos(a);
     const behind = Math.sin(a) < 0 && behindShadow(tx - hole.x, ty - hole.y, R * 1.05) ? fly : 0;
     return {
@@ -308,7 +304,7 @@ export class OrbitPull {
       y: lerp(b.y0, ty, fly) + lift,
       rot: wrap(tan) * fly,
       scale: lerp(1, fit * (1 + 0.5 * near), fly),
-      alpha: lerp(1, 0.5 + 0.5 * dop, fly) * (1 - smooth(0.7, 1, dec)) * (1 - behind),
+      alpha: lerp(1, 0.5 + 0.5 * dop, fly) * (1 - softRamp(0.7, 1, dec)) * (1 - behind),
       red: Math.max(near, dec * 0.6) * fly,
     };
   }
@@ -411,7 +407,7 @@ export class OrbitPull {
         for (let x = 0; x < row.length; x++) {
           const col = pal[row[x]!];
           if (!col) continue;
-          cx.fillStyle = /^#[0-9a-f]{6}$/i.test(col) ? mix(col, RED, red) : col;
+          cx.fillStyle = /^#[0-9a-f]{6}$/i.test(col) ? cssOf(mixRgb(rgbOf(col), rgbOf(RED), red)) : col;
           cx.fillRect(x, y, 1, 1);
         }
       });
@@ -420,7 +416,7 @@ export class OrbitPull {
       if (!rows) throw new Error(`singularity orbit: no bitmap glyph for ${JSON.stringify(ch)}`);
       c.width = GLYPH_W;
       c.height = GLYPH_H;
-      cx.fillStyle = mix(ring.theme.accent, RED, red);
+      cx.fillStyle = cssOf(mixRgb(rgbOf(ring.theme.accent), rgbOf(RED), red));
       for (let y = 0; y < GLYPH_H; y++) for (let x = 0; x < GLYPH_W; x++) if (rows[y]![x] === '1') cx.fillRect(x, y, 1, 1);
     }
     this.sprites.set(key, c);
@@ -485,13 +481,13 @@ export class OrbitPull {
     // The scene goes darker as the orbits fall in, only enough for the names to read: its hole is part of it, and stays hot.
     ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
     ctx.imageSmoothingEnabled = false;
-    ctx.fillStyle = `rgba(0,0,0,${(0.4 * smooth(0.45, 0.85, u)).toFixed(3)})`;
+    ctx.fillStyle = `rgba(0,0,0,${(0.4 * softRamp(0.45, 0.85, u)).toFixed(3)})`;
     ctx.fillRect(0, 0, vw, vh);
 
     // The wake: the horizon brightens slowly with an uneasy throb that settles as it finishes; a room's disk warms behind it.
     const throb = 0.62 + 0.38 * Math.pow(Math.sin((ms / 1000) * Math.PI * 0.75), 2);
-    const horizon = smooth(0, W * 0.9, ms) * lerp(throb, 1, smooth(W * 0.75, W, ms));
-    const lit = smooth(W * 0.25, W * 1.05, ms);
+    const horizon = softRamp(0, W * 0.9, ms) * lerp(throb, 1, softRamp(W * 0.75, W, ms));
+    const lit = softRamp(W * 0.25, W * 1.05, ms);
     const R = this.holeR();
     if (hole.by === 'room') this.s.wake({ spin: spinUp(ms), heat: Math.max(lit, horizon * 0.5), fall: clamp01((u - ORBIT_PHASES.entitiesJoin) / THINGS_FALL) });
     this.drawRings(ctx, 'back', u, t, R, bgScale);
@@ -510,7 +506,7 @@ export class OrbitPull {
     if (u > gulpFrom) {
       ctx.fillStyle = '#000';
       ctx.beginPath();
-      ctx.arc(hole.x, hole.y, R + Math.hypot(vw, vh) * Math.pow(smooth(gulpFrom, gulpTo, u), 3), 0, Math.PI * 2);
+      ctx.arc(hole.x, hole.y, R + Math.hypot(vw, vh) * Math.pow(softRamp(gulpFrom, gulpTo, u), 3), 0, Math.PI * 2);
       ctx.fill();
     }
   }
@@ -543,13 +539,13 @@ export class OrbitPull {
       if (!ring.popped) continue;
       const p0 = popAt(i, n);
       // The ring text takes over from the flying block as it lands (or fades in when there is no stack).
-      const arrive = smooth(p0 + FLY_DUR * 0.75, p0 + FLY_DUR, u);
+      const arrive = softRamp(p0 + FLY_DUR * 0.75, p0 + FLY_DUR, u);
       if (arrive <= 0) continue;
       const { r, dec } = this.orbit(this.stackRing(i), u, R);
       if (r < R * 1.05) continue;
-      const alphaBase = arrive * (1 - smooth(0.85, 1, dec));
+      const alphaBase = arrive * (1 - softRamp(0.85, 1, dec));
       if (alphaBase <= 0.01) continue;
-      const near = 1 - smooth(R, R * 1.6, r);
+      const near = 1 - softRamp(R, R * 1.6, r);
       const red = Math.max(near, dec * 0.6);
       // A 2× label that would overlap itself on a short orbit drops to 1×.
       const sc = lineWidth(ring.name) * ring.scale > 2 * Math.PI * r * 0.75 ? 1 : ring.scale;
@@ -587,7 +583,7 @@ export class OrbitPull {
       const f = ring.flyer;
       if (!f || !ring.from) return;
       const p0 = popAt(i, n);
-      const fly = smooth(p0, p0 + FLY_DUR, u);
+      const fly = softRamp(p0, p0 + FLY_DUR, u);
       if (fly >= 1) {
         f.remove();
         ring.flyer = null;
@@ -616,7 +612,7 @@ export class OrbitPull {
       const sc = lerp(1, endScale, fly);
       f.style.transformOrigin = '0 50%';
       f.style.transform = `translate(${dx.toFixed(1)}px, ${dy.toFixed(1)}px) rotate(${((rot * fly * 180) / Math.PI).toFixed(1)}deg) scale(${sc.toFixed(3)})`;
-      f.style.opacity = String(1 - smooth(0.8, 1, fly));
+      f.style.opacity = String(1 - softRamp(0.8, 1, fly));
     });
   }
 
@@ -644,9 +640,3 @@ function wrap(a: number): number {
   return Math.atan2(Math.sin(a), Math.cos(a));
 }
 
-function mix(a: string, b: string, t: number): string {
-  const p = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
-  const A = p(a);
-  const B = p(b);
-  return `rgb(${A.map((v, i) => Math.round(lerp(v, B[i]!, t))).join(',')})`;
-}

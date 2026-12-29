@@ -9,11 +9,13 @@ import { ModelLook } from '#src/render/models/look';
 import { Missing } from '#src/render/models/missing';
 import castPlates from '#src/render/models/cast-plates.json';
 import { CARD, type Figure, FRONT, type Front, type Fronts, type Key, need, plainTexture, soul, STAGE, type Tab } from './front';
-import { block, chance, clamp, ease, mix, type Pen2D, sheet, texture, thing } from './kit';
+import { block, type Pen2D, sheet, texture, thing } from './kit';
 import { badge, fitted, INK, inTwo, paper, type Picture, RARITY, RED, run, SERIF, torn, TYPED } from './paper';
 import { penWidth, write, writeLines } from './pen';
 import { picture, type Stuff } from './stuff';
 import { ownWear, reseed, scuff } from './wear';
+import { hashString } from '#src/math/hash';
+import { clamp01, lerp, softstep } from '#src/math/scalar';
 
 /**
  * A drawer that comes out of the wall, turns to the player and unfolds: the creature alive in its layer's room, and its page on the sides
@@ -340,7 +342,7 @@ export class Opened {
   }
 
   private fill(front: NonNullable<Opened['front']>, page: Page, view: View): void {
-    const { face, label, cap, s, fronts } = this, n = 1 + chance(soul(front)) * 900, wood = front.kind === 'thing' && front.visitor ? s.red : s.fronts;
+    const { face, label, cap, s, fronts } = this, n = 1 + hashString(soul(front)) * 900, wood = front.kind === 'thing' && front.visitor ? s.red : s.fronts;
     this.front = front;
     this.page = page;
     for (const g of [face, label, cap]) g.clear();
@@ -348,7 +350,7 @@ export class Opened {
     key.group.position.z = 0.72;
     label.add(thing(fronts.card_, fronts.card(front).material, 0, 0.68, 0.38, false), thing(reseed(this.shape.holder, n + 3), s.trim, 0, 0.68, 0.35));
     cap.add(key.group);
-    face.add(thing(reseed(this.shape.front, n), wood[Math.floor(chance(soul(front)) * 97) % wood.length]!), label, cap);
+    face.add(thing(reseed(this.shape.front, n), wood[Math.floor(hashString(soul(front)) * 97) % wood.length]!), label, cap);
     this.settle(view, true);
   }
 
@@ -465,7 +467,7 @@ export class Opened {
       g.closePath();
       g.clip();
       paper(g, W, 220, { base: on ? '#fff3c4' : tab.met ? '#dcc598' : '#a08660', age: 0.4, seed: i + 1 });
-      scuff(g, W, 220, i + chance(page.key) * 90);
+      scuff(g, W, 220, i + hashString(page.key) * 90);
       g.textAlign = 'center';
       g.textBaseline = 'middle';
       g.fillStyle = tab.met ? RED : '#4a3a26';
@@ -488,7 +490,7 @@ export class Opened {
       const mesh = new Mesh(new PlaneGeometry(w - 0.07, TAB_HIGH), m);
       mesh.castShadow = mesh.receiveShadow = true;
       mesh.userData.tab = tab.layer;
-      mesh.rotation.z = (chance(`${page.key}${tab.layer}tab`) - 0.5) * 0.012;
+      mesh.rotation.z = (hashString(`${page.key}${tab.layer}tab`) - 0.5) * 0.012;
       this.rack.add(mesh);
       this.tabs.push({ mesh, tab, x: x + w / 2, on });
       if (on) this.aim = x + w / 2;
@@ -504,7 +506,7 @@ export class Opened {
     const sheets = f.pages.map((_, i) => {
       const g = sheet(w * D, h * D);
       paper(g, g.canvas.width, g.canvas.height, { base: '#f4f0e4', age: 0.3, seed: 5 + i });
-      scuff(g, g.canvas.width, g.canvas.height, Math.floor(chance(page.key) * 90) + i, 0.8);
+      scuff(g, g.canvas.width, g.canvas.height, Math.floor(hashString(page.key) * 90) + i, 0.8);
       return g;
     });
     const W = sheets[0]!.canvas.width, H = sheets[0]!.canvas.height, x = U * 1.6, wide = W - x * 2, ink = '#26241f';
@@ -528,7 +530,7 @@ export class Opened {
       g.fillStyle = ink;
     }
     if (page.rarity) {
-      const word = page.rarity, seed = Math.floor(chance(`${page.key}h`) * 5), size = U * 1.75, from = U * 2.3, long = from + penWidth(g, word, size, seed);
+      const word = page.rarity, seed = Math.floor(hashString(`${page.key}h`) * 5), size = U * 1.75, from = U * 2.3, long = from + penWidth(g, word, size, seed);
       g.fillStyle = RARITY[word].pale;
       g.beginPath();
       for (const [px, py] of [[-0.3 * U, -1.15 * U], [long + 0.6 * U, -1.3 * U], [long + 0.5 * U, 0.45 * U], [-0.2 * U, 0.6 * U]] as const) g.lineTo(x + px, y + py);
@@ -634,7 +636,7 @@ export class Opened {
       if (y + U * 1.5 < H) {
         g.save();
         g.translate(x + wide - U * 5.6, y);
-        g.rotate(-0.08 + (chance(`${page.key}${page.layer}s`) - 0.5) * 0.05);
+        g.rotate(-0.08 + (hashString(`${page.key}${page.layer}s`) - 0.5) * 0.05);
         g.globalAlpha = stamp.wet ? 0.95 : 0.72;
         g.strokeStyle = g.fillStyle = stamp.wet ? '#c0271d' : '#b8352c';
         g.lineWidth = U * 0.14;
@@ -656,12 +658,12 @@ export class Opened {
   /** Puts every part where it is at `t`. */
   private pose(view: View): void {
     const f = this.plan!, { t, group, tray, side, face } = this, [FW, FH] = FRONT;
-    const out = ease(t / 0.36), go = ease((t - 0.26) / 0.5), un = ease((t - 0.42) / 0.58), m = (a: number, b: number) => mix(a, b, un);
+    const out = softstep(t / 0.36), go = softstep((t - 0.26) / 0.5), un = softstep((t - 0.42) / 0.58), m = (a: number, b: number) => lerp(a, b, un);
     const W = m(FW - 0.3, f.W), D = m(4.4, f.D), h = { l: m(FH - 0.4, f.l), r: m(FH - 0.4, f.r), b: m(FH - 0.4, f.b), f: m(FH, f.f) }, th = 0.22;
-    group.position.set(mix(this.from.x, 0, go), mix(this.from.y, f.y, go), mix(this.from.z + out * 5.4, f.z, go));
+    group.position.set(lerp(this.from.x, 0, go), lerp(this.from.y, f.y, go), lerp(this.from.z + out * 5.4, f.z, go));
     group.rotation.x = f.tilt * go;
-    group.scale.setScalar(mix(1, f.s, go));
-    tray.position.set(0, mix(-FH / 2, 0, go), mix(-D / 2, 0, go));
+    group.scale.setScalar(lerp(1, f.s, go));
+    tray.position.set(0, lerp(-FH / 2, 0, go), lerp(-D / 2, 0, go));
     this.floor.scale.set(W, th, D);
     this.floor.position.set(0, th / 2, 0);
     side.l.pivot.position.set(-W / 2, 0, 0);
@@ -697,18 +699,18 @@ export class Opened {
     this.lining.position.set(0, th + 0.02, 0);
 
     const { creature, blob } = this, model = this.page!.figure.model, room = model ? modelRoom(model).w : 120;
-    const tall = mix(3.8, Math.min(f.H, ((view.phone ? 0.8 : 0.86) * f.W * 120) / room), un);
+    const tall = lerp(3.8, Math.min(f.H, ((view.phone ? 0.8 : 0.86) * f.W * 120) / room), un);
     creature.visible = t > 0.02;
     creature.scale.set((tall * STAGE.w) / 120, (tall * STAGE.h) / 120, 1);
     creature.quaternion.copy(new Quaternion().setFromEuler(new Euler(group.rotation.x, 0, 0)).invert());
-    creature.position.set(0, th + mix(tall * 0.52, 2.4, un) + (this.hop < 0.32 ? Math.sin((this.hop / 0.32) * Math.PI) * 0.9 : 0), mix(0, 0.4, un));
+    creature.position.set(0, th + lerp(tall * 0.52, 2.4, un) + (this.hop < 0.32 ? Math.sin((this.hop / 0.32) * Math.PI) * 0.9 : 0), lerp(0, 0.4, un));
     blob.rotation.x = -Math.PI / 2;
     blob.position.set(0.5 * un, th + 0.05, 0.9 * un);
     blob.scale.set(tall * 1.15, tall * 0.95, 1);
 
     this.dim.visible = go > 0;
     this.dim.material.opacity = 0.62 * go;
-    const z = f.z + 8 * f.s, near = (view.far - z) / view.far, size = near * (view.phone ? 0.86 : 0.95) * mix(0.6, 1, ease((t - 0.9) / 0.1));
+    const z = f.z + 8 * f.s, near = (view.far - z) / view.far, size = near * (view.phone ? 0.86 : 0.95) * lerp(0.6, 1, softstep((t - 0.9) / 0.1));
     for (const [b, x] of [[this.buttons.prev, -4.3], [this.buttons.back, 0], [this.buttons.next, 4.3]] as const) {
       b.visible = t > 0.9;
       b.position.set(x * size, (-view.h / 2 + 1.35) * near, z);
@@ -719,7 +721,7 @@ export class Opened {
   }
 
   private placeTabs(t: number, high: number, W: number, un: number): void {
-    const any = this.tabs.length > 0, up = ease((t - 0.72) / 0.28);
+    const any = this.tabs.length > 0, up = softstep((t - 0.72) / 0.28);
     this.rack.visible = any && t > 0.5;
     this.hinge.visible = any && un > 0.05;
     this.hinge.scale.x = W + 0.3;
@@ -729,7 +731,7 @@ export class Opened {
       q.position.set((i ? 1 : -1) * (W / 2 - 0.45), high * 0.5, 0.04);
     });
     this.rack.position.set(0, high, 0);
-    for (const { mesh, tab, x, on } of this.tabs) mesh.position.set(x + (this.shake?.layer === tab.layer ? Math.sin(this.shake.t * 60) * 0.09 : 0), mix(-1.15, on ? 0.84 : 0.5, up), on ? -0.27 : -0.31);
+    for (const { mesh, tab, x, on } of this.tabs) mesh.position.set(x + (this.shake?.layer === tab.layer ? Math.sin(this.shake.t * 60) * 0.09 : 0), lerp(-1.15, on ? 0.84 : 0.5, up), on ? -0.27 : -0.31);
     this.rail.position.set(0, 0, -0.1);
     this.saddle.position.set(this.aimed, 0, -0.1);
   }
@@ -760,7 +762,7 @@ export class Opened {
     const passed = (at: number, f: () => void) => {
       if (was < at !== this.t < at) f();
     };
-    this.t = clamp(this.t + (this.way * dt) / (up ? (this.next === null && was >= 0.62 ? 0.95 : 1.15) : this.next ? 0.5 : 0.8));
+    this.t = clamp01(this.t + (this.way * dt) / (up ? (this.next === null && was >= 0.62 ? 0.95 : 1.15) : this.next ? 0.5 : 0.8));
     this.moves = true;
     if (this.next && !up && this.t <= 0.62) {
       const { front, page, from } = this.next;
@@ -825,7 +827,7 @@ export class Opened {
     this.dirty = false;
     this.looks.draw(m, m.view.yaw - this.yaw, m.view.pitch, this.seconds, live);
     if (error) {
-      const n = Math.floor(this.seconds * 11), much = chance(`b${Math.floor(n / 9)}`) < 0.45 && n % 9 < 6 ? 0.35 + 0.65 * chance(`a${n}`) : 0;
+      const n = Math.floor(this.seconds * 11), much = hashString(`b${Math.floor(n / 9)}`) < 0.45 && n % 9 < 6 ? 0.35 + 0.65 * hashString(`a${n}`) : 0;
       if (much) {
         this.spare.clearRect(0, 0, STAGE.w, STAGE.h);
         this.spare.drawImage(live.canvas, 0, 0);

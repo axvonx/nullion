@@ -1,5 +1,9 @@
 import { enforce } from '#src/core/enforce';
 import { CELL_H, CELL_W, GLYPHS, WORDMARK_FILL, wordWidth } from '#src/ui/wordmark';
+import { cssOf, mixRgb, rgbOf } from '#src/math/color';
+import { easeOutQuart, heave, spring } from '#src/math/ease';
+import { hashSin } from '#src/math/hash';
+import { clamp01, lerp, ramp } from '#src/math/scalar';
 
 /**
  * How the intro moves (docs/intro.md): text as cells (the fonts' own pixels), and the Beam style, where letters are
@@ -15,44 +19,12 @@ export const VIOLET = '#c58bff';
 export type Box = readonly [x: number, y: number, w: number, h: number];
 export type Ctx = CanvasRenderingContext2D;
 
-/* ---------- time ---------- */
-export const clamp = (x: number) => Math.max(0, Math.min(1, x));
-/** How far `t` is from a to b, 0..1. */
-export const seg = (t: number, a: number, b: number) => clamp((t - a) / (b - a));
-export const mix = (a: number, b: number, k: number) => a + (b - a) * k;
-export const mixBox = (a: Box, b: Box, k: number): Box => [mix(a[0], b[0], k), mix(a[1], b[1], k), mix(a[2], b[2], k), mix(a[3], b[3], k)];
-export const smooth = (t: number) => t * t * (3 - 2 * t);
-export const out = (t: number) => 1 - (1 - clamp(t)) ** 4;
-
-/** Released toward 1: overshoots a little and settles. `hz`: how quick; `ring`: 0 dead to 1 bouncy. */
-export function spring(t: number, hz = 4, ring = 0.45): number {
-  if (t <= 0) return 0;
-  const z = 1 - 0.75 * ring;
-  const w = hz * 2 * Math.PI;
-  const d = w * Math.sqrt(1 - z * z);
-  return 1 - Math.exp(-z * w * t) * (Math.cos(d * t) + ((z * w) / d) * Math.sin(d * t));
-}
-
-/** 0..1 with a small pull-back first, then a springy arrival, over `dur` seconds: a move is prepared. */
-export function heave(t: number, dur: number): number {
-  const p = t / dur;
-  if (p <= 0) return 0;
-  if (p < 0.2) return -0.05 * smooth(p / 0.2);
-  return mix(-0.05, 1, spring((p - 0.2) * dur, 1.35 / dur, 0.35));
-}
-
+export const mixBox = (a: Box, b: Box, k: number): Box => [lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k), lerp(a[3], b[3], k)];
 /** A repeatable random number, 0..1. */
-export function hash(a: number, b = 0): number {
-  const s = Math.sin(a * 127.1 + b * 311.7 + 7.3) * 43758.5453;
-  return s - Math.floor(s);
-}
+export const scatter = (a: number, b = 0): number => hashSin(a * 127.1 + b * 311.7 + 7.3);
 
 /* ---------- colour ---------- */
-const rgb = (hex: string) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
-export function blend(a: string, b: string, k: number): string {
-  const [A, B, t] = [rgb(a), rgb(b), clamp(k)];
-  return `rgb(${A.map((v, i) => Math.round(mix(v, B[i]!, t))).join(',')})`;
-}
+export const blend = (a: string, b: string, k: number): string => cssOf(mixRgb(rgbOf(a), rgbOf(b), clamp01(k)));
 /** Struck white, then amber, then its own colour. */
 function cooling(col: string, age: number): string {
   const h = Math.exp(-age / 0.13);
@@ -176,8 +148,8 @@ export function arrive(c: Ctx, L: Letter, age: number) {
 export function leave(c: Ctx, L: Letter, age: number) {
   if (age <= 0) return put(c, L);
   if (age > 0.2) return;
-  const tall = 1 - out(age / 0.09);
-  put(c, L, { tall: Math.max(0.05, tall), wide: 1 - seg(age, 0.08, 0.2) ** 2, col: blend(L.col, '#ffffff', seg(age, 0, 0.07)) });
+  const tall = 1 - easeOutQuart(age / 0.09);
+  put(c, L, { tall: Math.max(0.05, tall), wide: 1 - ramp(0.08, 0.2, age) ** 2, col: blend(L.col, '#ffffff', ramp(0, 0.07, age)) });
 }
 export function become(c: Ctx, from: Letter, to: Letter, age: number) {
   if (age < 0.15) leave(c, from, age);
@@ -210,12 +182,12 @@ export function pour(A: Letter, B: Letter, bow = 0.08): (c: Ctx, p: number) => v
   const to = grainsOf(B);
   const from = matched(grainsOf(A), to);
   return (c, p) => {
-    const m = (1 - Math.abs(1 - 2 * clamp(p))) * bow;
+    const m = (1 - Math.abs(1 - 2 * clamp01(p))) * bow;
     to.forEach((b, i) => {
       const a = from[i]!;
       const [dx, dy] = [b[0] - a[0], b[1] - a[1]];
       c.fillStyle = p >= 1 ? b[3] : blend(a[3], b[3], p);
-      dot(c, a[0] + dx * p - dy * m, a[1] + dy * p + dx * m, mix(a[2], b[2], clamp(p)));
+      dot(c, a[0] + dx * p - dy * m, a[1] + dy * p + dx * m, lerp(a[2], b[2], clamp01(p)));
     });
   };
 }
@@ -224,7 +196,7 @@ export function pour(A: Letter, B: Letter, bow = 0.08): (c: Ctx, p: number) => v
 /** From box a to b in `dur` seconds along a bowed path. */
 export function travel(a: Box, b: Box, t: number, dur: number, bow = 0.12): Box {
   const p = heave(t, dur);
-  const m = 4 * clamp(p) * (1 - clamp(p)) * bow;
+  const m = 4 * clamp01(p) * (1 - clamp01(p)) * bow;
   const r = mixBox(a, b, p);
   return [r[0] + (b[1] - a[1]) * m, r[1] - (b[0] - a[0]) * m, Math.max(1, r[2]), Math.max(1, r[3])];
 }
@@ -232,7 +204,7 @@ export function travel(a: Box, b: Box, t: number, dur: number, bow = 0.12): Box 
 export function hop(boxes: readonly Box[], times: readonly number[], t: number, dur = 0.07): Box {
   let k = 0;
   while (k < times.length && t >= times[k]!) k++;
-  return k === 0 ? boxes[0]! : mixBox(boxes[k - 1]!, boxes[k]!, out((t - times[k - 1]!) / dur));
+  return k === 0 ? boxes[0]! : mixBox(boxes[k - 1]!, boxes[k]!, easeOutQuart((t - times[k - 1]!) / dur));
 }
 /** The caret at `where(t)` with the light trail it leaves. `idle`: seconds it has waited; it blinks while waiting. */
 export function caret(c: Ctx, where: (t: number) => Box, t: number, idle = 0) {
@@ -274,7 +246,7 @@ export const panelTall = (age: number) => (age <= 0 ? 0 : age > 1 ? 1 : Math.max
 export function panelLight(c: Ctx, [x, y, w, h]: Box, age: number) {
   if (age <= 0 || age > 1) return;
   const mid = y + h / 2;
-  const run = out(age / 0.12);
+  const run = easeOutQuart(age / 0.12);
   const tall = panelTall(age);
   const hot = Math.exp(-Math.max(0, age - 0.1) / 0.1);
   const line = Math.max(2, h * 0.03);
@@ -295,9 +267,9 @@ export function panelLight(c: Ctx, [x, y, w, h]: Box, age: number) {
  */
 export function parting(c: Ctx, W: number, H: number, px: number, cx: number, cy: number, t: number, hole?: { box: Box; k: number }) {
   if (t >= 1) return;
-  const run = out(t / 0.28);
+  const run = easeOutQuart(t / 0.28);
   const gap = spring(t - 0.24, 1.25, 0.1) * Math.max(cy, H - cy) * 1.04;
-  const hot = 1 - seg(t, 0.3, 0.85);
+  const hot = 1 - ramp(0.3, 0.85, t);
   const line = Math.max(2, px * 1.4);
   const L = cx - run * cx;
   const w = run * W;
@@ -327,7 +299,7 @@ export function parting(c: Ctx, W: number, H: number, px: number, cx: number, cy
       });
     }
   }
-  faint(c, 0.2 * hot * seg(t, 0.24, 0.3), () => {
+  faint(c, 0.2 * hot * ramp(0.24, 0.3, t), () => {
     c.fillStyle = '#fff6dc';
     c.fillRect(0, cy - gap, W, gap * 2);
   });

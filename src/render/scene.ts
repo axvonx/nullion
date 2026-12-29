@@ -1,10 +1,9 @@
-import { easeOutBack, easeOutCubic } from '#src/core/math';
 import { ENDLESS_LAYERS, type Layer, type LayerId, type StackMode } from '#src/core/layers';
 import { MODE_RULES, layerAt, layersFor, layerIndexAt, rulesFor } from '#src/core/modes';
 import { TIER_INK, type TierId } from '#src/core/tiers';
 import { look, reducedMotion } from '#src/looks';
 import { enforce } from '#src/core/enforce';
-import { FONT, hash } from './art-common';
+import { FONT } from './art-common';
 import { type Box, ReactionBoxes } from './reaction-boxes';
 import { MANUAL_RARITIES, entryForCast, manualEntryById, manualStore, type ManualRarity } from '#src/game/manual';
 import { quantizeRow, snapColor } from './palettes';
@@ -15,7 +14,7 @@ import { LEAD_MS, bufferBlock, NO_REACTION, REACTION_MS, WOMM, FLICKER_FLOOR_MS,
 import { drawNullionBanner } from './nullion-banner';
 import { ReactionPaint } from './reaction-paint';
 import { tintPicture } from './tint';
-import { BAYER16, get2d, type Surface } from './surface';
+import { get2d, type Surface } from './surface';
 import { TitleGlitches } from './title-glitches';
 import { CURSOR_FRAC, MARK_RX, MARK_RY, coveredHeight, cursorNudge, cursorSinkRows, markCenter, markExtentX, markExtentY, pixelScale, sceneGrid, type CursorForm } from './cursor-geom';
 import { type HoleSpot, type HoleWake, type OrbitWarp } from './black-hole';
@@ -24,6 +23,9 @@ import { arrivalNotes, sound } from '#src/audio/sound';
 import { toCss } from '#src/ui/ui-scale';
 import { text } from '#src/text';
 import { SoundCues } from './sound-cues';
+import { easeOutBack, easeOutCubic } from '#src/math/ease';
+import { hashInt } from '#src/math/hash';
+import { BAYER16 } from '#src/math/noise';
 
 export { pixelScale } from './cursor-geom';
 
@@ -319,7 +321,7 @@ function unseenColors(layer: LayerId, now: number): (i: number) => string {
   const t = LAYER_ART[layer].stackTheme;
   const set = [t.accent, t.hi, t.border, '#ffffff'];
   const step = Math.floor(now / 140);
-  return (i) => set[Math.floor(hash(step * 31 + i * 7 + 5) * set.length)]!;
+  return (i) => set[Math.floor(hashInt(step * 31 + i * 7 + 5) * set.length)]!;
 }
 
 /** Clicks on the same prop closer together than this are ignored (no toast pile-up). */
@@ -602,12 +604,12 @@ export class Scene {
     if (this.vignette.on || this.dive || this.cursorWarp || this.viewShift) this.hintFrom = now + 4000; // the room has its own ending to play first
     if (now < this.hintFrom || this.rf.banner || slot === this.hinted || now % 7000 < 1000) return;
     this.hinted = slot;
-    if (hash(slot * 53 + 11) >= (manualStore.foundCount() < 3 ? 0.55 : 0.22)) return;
+    if (hashInt(slot * 53 + 11) >= (manualStore.foundCount() < 3 ? 0.55 : 0.22)) return;
     const fresh = world.seen().filter((s) => {
       const e = entryForCast(s.key, s.layer);
       return e && !manualStore.hasLayer(e.id, s.layer) && s.y > 28 && s.y + s.h < this.H - 46 && s.x > 16 && s.x + s.w < this.W - 16;
     });
-    const pick = fresh[Math.floor(hash(slot * 97 + 7) * fresh.length)];
+    const pick = fresh[Math.floor(hashInt(slot * 97 + 7) * fresh.length)];
     if (pick) world.cheer(pick, 'hint', 'common');
   }
 
@@ -1100,8 +1102,8 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     const cx = Math.round(this.W / 2);
     for (let i = 0; i < 5; i++) {
       this.bubbles.push({
-        x: cx + Math.round((hash(i * 17 + 3) - 0.5) * 14),
-        y: this.cursorY + Math.round(hash(i * 23 + 7) * 10),
+        x: cx + Math.round((hashInt(i * 17 + 3) - 0.5) * 14),
+        y: this.cursorY + Math.round(hashInt(i * 23 + 7) * 10),
         age: i * 0.08,
       });
     }
@@ -1547,12 +1549,12 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     for (let i = 0; i < count; i++) {
       const left = i % 2 === 0;
       const sx = left
-        ? Math.round(4 + hash(i * 31 + 3) * (margin - 8))
-        : Math.round(W - margin + 4 + hash(i * 31 + 3) * (margin - 8));
-      const len = Math.round((8 + hash(i * 17 + 7) * 18) * env);
-      const speed = 160 + hash(i * 23 + 11) * 180;
-      const sy = Math.round((((hash(i * 41) * H - (now / 1000) * speed) % (H + len)) + (H + len)) % (H + len) - len);
-      ctx.globalAlpha = (0.28 + hash(i * 13) * 0.35) * env;
+        ? Math.round(4 + hashInt(i * 31 + 3) * (margin - 8))
+        : Math.round(W - margin + 4 + hashInt(i * 31 + 3) * (margin - 8));
+      const len = Math.round((8 + hashInt(i * 17 + 7) * 18) * env);
+      const speed = 160 + hashInt(i * 23 + 11) * 180;
+      const sy = Math.round((((hashInt(i * 41) * H - (now / 1000) * speed) % (H + len)) + (H + len)) % (H + len) - len);
+      ctx.globalAlpha = (0.28 + hashInt(i * 13) * 0.35) * env;
       ctx.fillRect(sx, sy, 1, len);
     }
     ctx.restore();
@@ -1975,7 +1977,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
 
 /** Bit value at art time t: re-rolled every 150 ms, so it holds for a varying 150–600 ms between flips. */
 function bitAt(t: number): 0 | 1 {
-  return hash(Math.floor(t / 0.15) * 7 + 3) > 0.5 ? 1 : 0;
+  return hashInt(Math.floor(t / 0.15) * 7 + 3) > 0.5 ? 1 : 0;
 }
 
 function makeScanlinePattern(ctx: CanvasRenderingContext2D, color: string): CanvasPattern | null {
