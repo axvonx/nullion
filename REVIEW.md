@@ -11,6 +11,15 @@ before the 2026-12-28 trim, with every "veto any line" log, is `docs/archive/rev
 2. **`REVIEW-achievements.md`: 49 achievements, 39 ticked.** The first 6 need you; names can wait. The first release now takes
    the ticked Endless items too (2026-12-28). Say "build the ticked achievements" when the ticks are right.
 
+## A server for player data, and beta (2026-12-28)
+
+Six questions on `.lavish/player-data/index.html`; the facts are in `docs/research/player-data-server.md`. Claude's picks:
+
+- **The crowd on the end card:** everyone's cursor on the layer where they stopped, out of four drafts.
+- **Where it runs:** Cloudflare instead of Vercel, sending each finished day by default with an off switch.
+- **Beta:** from the first shared number a player sees; scoring changes then wait for the next puzzle.
+- **The rule in CLAUDE.md** against a backend before playtests: rewrite it, or plan only?
+
 ## Two drafts waiting on a pick
 
 - **hardware-flaw needs its Bit Flip.** Recommended: the **Cyrix coma bug** (a 1997 loop any program could run froze Cyrix 6x86
