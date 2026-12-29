@@ -1,0 +1,91 @@
+/*
+ * Draft (look `rarity: gauge`): the depth gauge at the screen's left edge, mirroring the RHS layer stack. Rungs run
+ * shallow to deep, 40 px apart; the bracket drops to the answer's rung (further and longer the rarer), then it lights.
+ */
+.rv-gauge {
+  position: absolute;
+  left: calc(20px + env(safe-area-inset-left));
+  top: 50%;
+  translate: 0 -50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 12px 10px 14px;
+  /* Its own panel, like the RHS stack's badges: it sits outside the vignette's dark core, over the busy world. */
+  background: rgba(16, 14, 24, 0.94);
+  border: 1px solid #000;
+  box-shadow: inset 0 0 0 1px rgba(235, 230, 214, 0.18), 2px 2px 0 rgba(0, 0, 0, 0.55);
+  --rung: 40px;
+  --drop: calc(380ms + var(--to-ms, 0ms));
+}
+.rv-gauge[hidden] { display: none; }
+.rg-end { font-family: var(--display); font-size: 10px; letter-spacing: 1px; color: rgba(235, 230, 214, 0.7); padding-left: 2px; }
+.rg-rail { position: relative; width: 84px; height: calc(var(--rung) * 6); }
+/* The rail itself: a dotted line the rungs hang on. */
+.rg-rail::before {
+  content: '';
+  position: absolute;
+  left: 15px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: repeating-linear-gradient(rgba(235, 230, 214, 0.28) 0 2px, transparent 2px 6px);
+}
+.rg-notch {
+  position: absolute;
+  left: 0;
+  top: calc(var(--i) * var(--rung) + 4px);
+  width: 32px;
+  height: 32px;
+  opacity: 0.6;
+  filter: grayscale(1) brightness(1.15);
+}
+.rg-notch.side { left: 40px; }
+.rg-notch img { display: block; width: 32px; height: 32px; image-rendering: pixelated; }
+.rg-notch.hit { animation: rg-light 1ms linear var(--drop) both; }
+@keyframes rg-light { to { opacity: 1; filter: none; } }
+/* The bracket: corner ticks like the cursor's, in the answer's tier colour. */
+.rg-mark {
+  position: absolute;
+  left: -4px;
+  top: calc(var(--to) * var(--rung));
+  width: 40px;
+  height: 40px;
+  --c: var(--ink);
+  background:
+    linear-gradient(var(--c) 0 0) 0 0 / 10px 3px, linear-gradient(var(--c) 0 0) 0 0 / 3px 10px,
+    linear-gradient(var(--c) 0 0) 100% 0 / 10px 3px, linear-gradient(var(--c) 0 0) 100% 0 / 3px 10px,
+    linear-gradient(var(--c) 0 0) 0 100% / 10px 3px, linear-gradient(var(--c) 0 0) 0 100% / 3px 10px,
+    linear-gradient(var(--c) 0 0) 100% 100% / 10px 3px, linear-gradient(var(--c) 0 0) 100% 100% / 3px 10px;
+  background-repeat: no-repeat;
+  filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.9));
+  animation: rg-drop var(--drop) cubic-bezier(0.55, 0, 0.75, 0.4) both;
+}
+.rg-mark.side { left: 36px; }
+@keyframes rg-drop {
+  0% { top: calc(var(--rung) * -1.2); opacity: 0; }
+  12% { opacity: 1; }
+  88% { top: calc(var(--to) * var(--rung) + 4px); }
+  100% { top: calc(var(--to) * var(--rung)); }
+}
+.rv-gauge[data-tier='off-by-one'] .rg-mark { --c: var(--t-offbyone); }
+.rv-gauge[data-tier='womm'] .rg-mark { --c: var(--t-womm); }
+.rv-gauge[data-tier='npe'] .rg-mark { --c: var(--t-npe); }
+.rv-gauge[data-tier='leak'] .rg-mark { --c: var(--t-leak); }
+.rv-gauge[data-tier='race'] .rg-mark { --c: var(--t-race); }
+.rv-gauge[data-tier='heisenbug'] .rg-mark { --c: var(--t-heisenbug); }
+.rv-gauge[data-tier='bitflip'] .rg-mark { --c: var(--t-bitflip); }
+.rv-gauge[data-tier='bitflip'] .rg-notch.hit img { filter: drop-shadow(0 0 4px rgba(255, 226, 90, 0.7)); }
+.still .rg-mark, .still .rg-notch.hit { animation-duration: 1ms; animation-delay: 0ms; }
+.reveal.stowed .rv-gauge { opacity: 0; transition: opacity 180ms steps(4, end); }
+.reveal.in .rv-gauge .rg-end, .reveal.in .rg-rail::before { animation: fade-in 260ms linear; }
+@media (max-width: 720px) {
+  .rv-gauge { left: calc(8px + env(safe-area-inset-left)); --rung: 30px; gap: 6px; }
+  .rg-notch, .rg-notch img { width: 24px; height: 24px; }
+  .rg-rail { width: 60px; }
+  .rg-rail::before { left: 11px; }
+  .rg-notch.side { left: 30px; }
+  .rg-mark { width: 32px; height: 32px; }
+  .rg-mark.side { left: 26px; }
+}

@@ -33,11 +33,11 @@ function writeAtomic(file: string, text: string) {
   fs.renameSync(tmp, file);
 }
 
-/** The `:root` block of src/style.css and the Card Catalog's palette (`.cc` in shell.css), as one `:root` rule. */
+/** The `:root` block of src/ui/chrome/tokens.css and the Card Catalog's palette (`.cc` in shell.css), as one `:root` rule. */
 export function gameTokens(repo: string): string {
-  const style = fs.readFileSync(path.join(repo, 'src/style.css'), 'utf8');
+  const style = fs.readFileSync(path.join(repo, 'src/ui/chrome/tokens.css'), 'utf8');
   const root = /^:root \{([\s\S]*?)^\}/m.exec(style);
-  if (!root) throw new Error('review: no `:root { … }` block in src/style.css (the game tokens moved?)');
+  if (!root) throw new Error('review: no `:root { … }` block in src/ui/chrome/tokens.css (the game tokens moved?)');
   const catalog = fs.readFileSync(path.join(repo, 'src/ui/catalog/shell.css'), 'utf8');
   const block = /^\.cc \{([\s\S]*?)^\}/m.exec(catalog);
   if (!block) throw new Error('review: no `.cc { … }` block in src/ui/catalog/shell.css (the Card Catalog palette moved?)');

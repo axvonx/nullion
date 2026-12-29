@@ -1,0 +1,52 @@
+/* How-to-Play content inside the unified Windowed Modal (.ui-modal-body) — used mid-game without pausing */
+.title-how-title {
+  font-family: var(--display);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--signal);
+}
+.title-rules {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 20px;
+  line-height: 1.24;
+}
+.title-rules li {
+  position: relative;
+  padding-left: 16px;
+}
+.title-rules li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 0.52em;
+  width: 5px;
+  height: 5px;
+  background: var(--signal);
+  box-shadow: 1px 1px 0 #000;
+}
+.title-how-sub { margin: 14px 0 8px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.title-tiers { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.title-tiers li {
+  display: grid;
+  grid-template-columns: 24px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  font-size: 19px;
+}
+.title-tiers .tt-name { font-family: var(--display); font-size: 11px; }
+.title-tiers .tt-frames { color: var(--dim); white-space: nowrap; }
+.title-how-note {
+  margin: 14px 0 0;
+  padding: 8px 10px;
+  font-size: 17px;
+  line-height: 1.2;
+  color: var(--dim);
+  background: rgba(255, 255, 255, 0.035);
+  border-left: 2px solid var(--signal);
+}

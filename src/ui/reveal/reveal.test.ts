@@ -6,6 +6,7 @@ import type { LayerStack } from '#src/ui/layer-stack';
 import type { Game } from '#src/game/game';
 import { TIERS, TIER_IDS, type TierId } from '#src/core/tiers';
 import { REVEAL_HTML, Reveal, TIER_QUIPS } from './reveal';
+import { gameCss } from '#src/test-support/stylesheets';
 import { looks } from '#src/looks';
 
 /** The reveal controller on its own: a stand-in scene, no game, the console's two buttons stubbed in. */
@@ -99,13 +100,12 @@ describe('Reveal', () => {
   });
 
   it('a hidden hide button keeps its room (the vignette core is sized to the reveal with it), beating .ui-key[hidden]', async () => {
-    const { readFileSync } = await import('node:fs');
-    const css = readFileSync('src/style.css', 'utf8');
+    const css = gameCss();
     const rule = /\.rv-hide\[hidden\]\s*\{([^}]*)\}/.exec(css);
     expect(rule, '.rv-hide[hidden] rule').not.toBeNull();
     expect(rule![1]).toMatch(/display:\s*inline-flex/);
     expect(rule![1]).toMatch(/visibility:\s*hidden/);
-    // Same specificity as .ui-key[hidden] { display: none }, so it must come later in the file.
+    // Same specificity as .ui-key[hidden] { display: none }, so it must come later (src/style.css).
     expect(css.indexOf('.rv-hide[hidden]')).toBeGreaterThan(css.indexOf('.ui-key[hidden]'));
   });
 

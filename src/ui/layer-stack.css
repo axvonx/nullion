@@ -1,0 +1,445 @@
+/* ---------------------------------------------------------------------------------------------
+ * RHS top-down application stack: builds layer by layer under the score chips, color-matched
+ * to each layer's palette, with minimal faint thematic outlines, 9×9 pixel icons, and a
+ * bottom-up fly-in + crunch impact when descending into a new layer.
+ */
+.layer-stack {
+  --ls-side: 16px;
+  --ls-top: 14px;
+  position: fixed;
+  z-index: 1;
+  top: var(--ls-top);
+  right: var(--ls-side);
+  width: 184px;
+  pointer-events: none;
+  animation-duration: 7.8s;
+  animation-delay: -3s;
+}
+.layer-stack[hidden] { display: none; }
+#app.on-title .layer-stack,
+#app:has(.result:not([hidden])) .layer-stack { display: none; }
+
+.ls-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* The frame count under the stack: small, grey, on nothing. */
+.ls-depth {
+  margin: 5px 10px 0 0;
+  text-align: right;
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.1;
+  color: #b9b3c4;
+  white-space: nowrap;
+  text-shadow: 2px 2px 0 #000, -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 0 2px 0 #000, 0 -2px 0 #000, 2px 0 0 #000, -2px 0 0 #000;
+  pointer-events: none;
+}
+.ls-depth:empty { display: none; }
+
+.ls-depth-flyer {
+  position: fixed;
+  z-index: 20;
+  margin: 0;
+  pointer-events: none;
+  text-align: center;
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.1;
+  color: var(--signal);
+  white-space: nowrap;
+  text-shadow: 2px 2px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
+  will-change: transform;
+}
+.headline.ls-crunch { animation: ls-crunch 240ms steps(4) 1; }
+.still .headline.ls-crunch { animation: none; }
+
+.ls-block {
+  position: relative;
+  background: rgba(14, 12, 20, 0.9);
+  border: 1px solid #000;
+  box-shadow:
+    inset 0 0 0 1px var(--ls-border),
+    inset 0 0 12px var(--ls-tint),
+    2px 2px 0 rgba(0, 0, 0, 0.45);
+  transition: box-shadow 220ms ease, height 220ms ease;
+  transform-origin: center top;
+  pointer-events: auto;
+}
+
+/* Faint thematic corner ticks on each block's outer edge. */
+.ls-block::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-left: 2px solid var(--ls-accent);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+/* Major boundary seam (syscall, VM exit, SMI, ME) sits right above the crossed layer. */
+.ls-block[data-boundary] {
+  margin-top: 4px;
+}
+.ls-block[data-boundary]::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -4px;
+  height: 1px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--ls-accent) 0 4px,
+    transparent 4px 7px
+  );
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.ls-inner {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 8px 4px 8px;
+  min-height: 24px;
+  color: var(--ls-accent);
+}
+
+.ls-icon {
+  flex: none;
+  display: block;
+  image-rendering: pixelated;
+}
+
+.ls-bitmap {
+  flex: none;
+  display: block;
+  width: calc(var(--w) * var(--ls-px, 2) * 1px);
+  height: calc(var(--h) * var(--ls-px, 2) * 1px);
+  max-width: none;
+  image-rendering: pixelated;
+  color: var(--ink);
+}
+.ls-bitmap.is-long { --ls-px: 1; }
+
+/* The room the player is in, in a picture over its badge; it folds shut as they leave. */
+.ls-pic {
+  position: relative;
+  height: 0;
+  margin: 0 2px;
+  overflow: hidden;
+  transition: height 280ms steps(8);
+}
+.ls-pic i {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--ls-pic, 74px);
+  background: center / cover;
+  image-rendering: pixelated;
+}
+.ls-block.is-current .ls-pic { height: var(--ls-pic, 74px); margin-top: 2px; }
+.layer-stack.is-folded .ls-pic { height: 0; margin-top: 0; transition: none; }
+.ls-block.is-strata .ls-pic, .ls-block.ls-ghost .ls-pic { display: none; }
+.still .ls-pic { transition: none; }
+
+/* Passed layers above recede quietly so the bottommost current layer owns the highlight. */
+.ls-block.is-passed .ls-inner {
+  opacity: 0.62;
+  transition: opacity 200ms ease;
+}
+.ls-block.is-passed:hover .ls-inner {
+  opacity: 0.95;
+}
+
+/* Current (bottommost) layer highlight. */
+.ls-block.is-current {
+  opacity: 1;
+  background: rgba(16, 14, 24, 0.94);
+  box-shadow:
+    inset 0 0 0 1px var(--ls-accent),
+    inset 0 0 16px var(--ls-tint),
+    0 0 8px var(--ls-tint),
+    3px 3px 0 rgba(0, 0, 0, 0.55);
+}
+.ls-block.is-current::before {
+  opacity: 1;
+}
+.ls-block.is-current .ls-bitmap {
+  color: #fff;
+  filter: drop-shadow(1px 1px 0 #000);
+}
+
+/* Deep Endless mode compression: oldest layers collapse into slim color-matched strata bars. */
+.ls-block.is-strata {
+  opacity: 0.65;
+  height: 5px;
+  overflow: hidden;
+}
+.ls-block.is-strata .ls-inner {
+  display: none;
+}
+.ls-block.is-strata::before {
+  border-left-width: 4px;
+  opacity: 0.9;
+}
+
+/* Fly-in from below + crunch impact into the underside of the existing stack. */
+.ls-block.ls-enter {
+  animation: ls-slam 440ms cubic-bezier(0.22, 1, 0.36, 1) var(--ls-delay, 0ms) both;
+}
+@keyframes ls-slam {
+  0% {
+    opacity: 0;
+    transform: translateY(150px) scaleY(1.12);
+  }
+  42% {
+    opacity: 1;
+    transform: translateY(-3px) scaleY(0.82);
+  }
+  62% {
+    transform: translateY(1px) scaleY(1.06);
+  }
+  80% {
+    transform: translateY(-1px) scaleY(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+/* Micro-recoil on the blocks directly above when a new block crunches into them. */
+.ls-block.ls-bump {
+  animation: ls-bump 210ms steps(4) 1;
+}
+@keyframes ls-bump {
+  0% { transform: translateY(0); }
+  25% { transform: translateY(-3px) scaleY(0.94); }
+  65% { transform: translateY(1px); }
+  100% { transform: translateY(0); }
+}
+.ls-block.ls-bump-soft {
+  animation: ls-bump-soft 190ms steps(3) 1;
+}
+@keyframes ls-bump-soft {
+  0% { transform: translateY(0); }
+  35% { transform: translateY(-1px); }
+  100% { transform: translateY(0); }
+}
+
+/* Single-pixel impact sparks popping left and right along the top seam on crunch. */
+.ls-sparks {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -2px;
+  height: 0;
+  pointer-events: none;
+}
+.ls-spark {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: var(--ls-accent);
+  box-shadow: 0 0 2px var(--ls-accent);
+}
+.ls-spark-0 { left: 10%; animation: ls-sp-l1 340ms steps(5) forwards; }
+.ls-spark-1 { left: 28%; animation: ls-sp-l2 360ms steps(5) forwards; }
+.ls-spark-2 { right: 28%; animation: ls-sp-r2 360ms steps(5) forwards; }
+.ls-spark-3 { right: 10%; animation: ls-sp-r1 340ms steps(5) forwards; }
+@keyframes ls-sp-l1 {
+  0% { opacity: 1; transform: translate(0, 0); }
+  100% { opacity: 0; transform: translate(-12px, -6px); }
+}
+@keyframes ls-sp-l2 {
+  0% { opacity: 1; transform: translate(0, 0); }
+  100% { opacity: 0; transform: translate(-7px, 5px); }
+}
+@keyframes ls-sp-r1 {
+  0% { opacity: 1; transform: translate(0, 0); }
+  100% { opacity: 0; transform: translate(12px, -6px); }
+}
+@keyframes ls-sp-r2 {
+  0% { opacity: 1; transform: translate(0, 0); }
+  100% { opacity: 0; transform: translate(7px, 5px); }
+}
+
+/* Subtle per-layer icon micro-animations (active layer plays at full cadence; passed layers stay calm). */
+.ls-block.is-current .ls-anim-blink .ls-hi { animation: ls-blink 1.8s steps(1) infinite; }
+.ls-block.is-current .ls-anim-pulse .ls-hi { animation: ls-pulse 2.2s ease-in-out infinite; }
+.ls-block.is-current .ls-anim-tick { animation: ls-tick 3.2s steps(4) infinite; }
+.ls-block.is-current .ls-anim-scan .ls-hi { animation: ls-scan 1.4s steps(3) infinite; }
+.ls-block.is-current .ls-anim-beat .ls-hi { animation: ls-beat 1.5s steps(3) infinite; }
+
+@keyframes ls-pip-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+@keyframes ls-blink {
+  0%, 60% { opacity: 1; }
+  61%, 85% { opacity: 0.25; }
+  86%, 100% { opacity: 1; }
+}
+@keyframes ls-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+@keyframes ls-tick {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(90deg); }
+}
+@keyframes ls-scan {
+  0% { opacity: 0.35; }
+  50% { opacity: 1; }
+  100% { opacity: 0.55; }
+}
+@keyframes ls-beat {
+  0%, 70%, 100% { opacity: 0.45; }
+  18% { opacity: 1; }
+  36% { opacity: 0.7; }
+}
+
+/* Reduced motion: disable all stack motion, sparks, and icon animations. */
+.still .layer-stack,
+.still .ls-block,
+.still .ls-icon,
+.still .ls-icon .ls-hi,
+.still .ls-pip {
+  animation: none !important;
+}
+
+/* Plain-English layer tooltip popping to the left of each RHS stack block (auto on entrance, or on hover/click). */
+.ls-block { cursor: pointer; }
+.ls-block:focus-visible { outline: 1px solid var(--ls-accent); outline-offset: 1px; }
+.ls-tip {
+  position: absolute;
+  right: calc(100% + 8px);
+  top: 50%;
+  transform: translate(4px, -50%);
+  width: max-content;
+  max-width: min(230px, calc(calc(100vw / var(--ui, 1)) - 220px));
+  padding: 5px 9px 6px;
+  background: rgba(14, 12, 20, 0.97);
+  border: 2px solid #000;
+  box-shadow: inset 0 0 0 1px var(--ls-accent), 0 2px 0 #000, 0 4px 0 var(--stack-slice-2), 0 6px 0 #000;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 180ms ease, transform 180ms ease, visibility 180ms ease;
+  z-index: 4;
+}
+.ls-tip-name {
+  display: block;
+  font-family: var(--display);
+  font-size: 9px;
+  letter-spacing: 0.05em;
+  color: var(--ls-accent);
+  margin-bottom: 2px;
+}
+.ls-tip-desc {
+  display: block;
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.12;
+  color: var(--ink);
+}
+.ls-block:is(:hover, :focus-visible, .is-tip-auto, .is-tip-pinned) .ls-tip {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(0, -50%);
+}
+.still .ls-tip { transition: none; }
+
+/* A layer's badge by itself: the end card's stack, and what flies there. */
+.ls-badge {
+  position: relative;
+  display: inline-flex;
+  background: rgba(16, 14, 24, 0.94);
+  border: 1px solid #000;
+  box-shadow:
+    inset 0 0 0 1px var(--ls-accent),
+    inset 0 0 14px var(--ls-tint),
+    2px 2px 0 rgba(0, 0, 0, 0.55);
+  text-shadow: none;
+}
+.ls-badge::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-left: 2px solid var(--ls-accent);
+  pointer-events: none;
+}
+.ls-badge .ls-bitmap {
+  color: #fff;
+  filter: drop-shadow(1px 1px 0 #000);
+}
+.ls-badge-gone {
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+.ls-flyer {
+  position: fixed;
+  z-index: 20;
+  margin: 0;
+  overflow: hidden;
+  contain: layout style;
+  pointer-events: none;
+  transition:
+    transform 760ms cubic-bezier(0.22, 1, 0.36, 1),
+    width 760ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+.still .ls-flyer { transition: none; }
+
+/* The crunch where a flown badge lands on the end card. */
+@keyframes ls-crunch {
+  0% { transform: scaleY(0.84) translateY(-2px); }
+  50% { transform: scaleY(1.05) translateY(1px); }
+  100% { transform: scaleY(1) translateY(0); }
+}
+
+/* Phones: the same stack, smaller. */
+@media (max-width: 760px) {
+  .layer-stack { --ls-pic: 44px; --ls-side: 4px; width: 137px; }
+  .layer-stack .ls-inner { padding: 3px 5px 3px 6px; gap: 5px; min-height: 20px; }
+  .layer-stack .ls-icon { width: 13.5px; height: 13.5px; }
+  .layer-stack .ls-bitmap:not(.is-long) { --ls-px: 1.5; }
+  .layer-stack .ls-depth { margin-right: 6px; font-size: 13px; }
+  /* Beside its badge it would lie over the keys: it hangs under it. */
+  .layer-stack .ls-tip { right: 0; top: calc(100% + 24px); max-width: 200px; transform: translate(0, 4px); }
+  .layer-stack .ls-block:is(:hover, :focus-visible, .is-tip-auto, .is-tip-pinned) .ls-tip { transform: none; }
+}
+@media (max-width: 760px) and (min-width: 386px) {
+  .layer-stack { --ls-top: 8px; }
+}
+/* The narrowest: the keys and the scores fill the top row by themselves, and the stack starts under them. */
+@media (max-width: 385px) {
+  .layer-stack { --ls-top: 48px; }
+}
+/* A narrow phone's result starts high: from the fifth layer on, the picture makes way for it. */
+@media (max-width: 385px) {
+  #app.unwinding .ls-block.is-current:nth-child(n + 5) .ls-pic { height: 0; margin-top: 0; }
+}
+/* At 320 px the rope's names and frames take the whole width: the stack is its icons meanwhile. */
+@media (max-width: 340px) {
+  #app.unwinding .layer-stack { width: auto; }
+  #app.unwinding .layer-stack :is(.ls-pic, .ls-bitmap) { display: none; }
+}
+/* On a phone the stack shares its height with the reveal's name and answer, and Endless's is long: only the newest
+   four keep their names then, a dozen more are stripes, and what is above those is left out. */
+@media (max-width: 760px) {
+  /* A new layer's explanation waits for a tap: by itself it would lie over the room (owner, 2026-12-28). */
+  .layer-stack .ls-block.is-tip-auto:not(.is-tip-pinned) .ls-tip { display: none; }
+  :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5 of :not(.is-plucked)) { height: 3px; margin-top: 0; overflow: hidden; opacity: 0.65; }
+  :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5 of :not(.is-plucked)) :is(.ls-inner, .ls-pic) { display: none; }
+  :is(.layer-stack[data-mode='endless'], #app.unwinding .layer-stack) .ls-block:nth-last-child(n + 5 of :not(.is-plucked))::after { display: none; }
+  .layer-stack .ls-block:nth-last-child(n + 17 of :not(.is-plucked)) { display: none; }
+}

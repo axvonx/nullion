@@ -1,0 +1,15 @@
+/* Short landscape viewports (e.g. phone landscape 844×390): scale title logo & tighten CTA so nothing clips. */
+@media (max-height: 480px) {
+  .title-logo {
+    width: min(620px, calc(calc(100vw / var(--ui, 1)) - 20px), max(180px, calc((calc(100dvh / var(--ui, 1)) - var(--logo-bottom) - 12px) * 2.5)));
+  }
+  .title-foot {
+    gap: 6px;
+    padding: 8px 14px 9px;
+  }
+  .title-tag { font-size: 18px; }
+  .title-start { min-height: 38px; padding: 7px 18px; }
+  .title-how-btn { padding: 3px 10px; font-size: 16px; }
+  .ls-inner { padding: 2px 6px; min-height: 18px; }
+  .layer-stack { --ls-pic: 44px; }
+}

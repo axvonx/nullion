@@ -15,7 +15,7 @@ export interface Box {
   bottom: number;
 }
 
-/** Glyph advance estimates (em), on the generous side, and the line heights set in style.css. */
+/** Glyph advance estimates (em), on the generous side, and the line heights set in words.css. */
 export const DISPLAY_ADVANCE = 0.72;
 export const BODY_ADVANCE = 0.46;
 export const NAME_LINE = 1.05;
@@ -31,7 +31,7 @@ export const MARK_GAP = 8;
 export const BAND_GAP = 6;
 /** The header chips' bottom edge. */
 export const CHIPS_BOTTOM = 44;
-/** Side margins of the text columns (style.css). */
+/** Side margins of the text columns (words.css). */
 export const SIDE = 16;
 
 /** Height the console card can take while a reveal is up (prompt line replaced by the button), by viewport width. */

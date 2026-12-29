@@ -1,0 +1,132 @@
+/*
+ * The day's backtrace: one row per round, #0 the most recent. A row shows its frames and its tier's cursor icon;
+ * hover, keyboard focus or a tap opens it in place (same height, no shift) to the tier, the answer and a larger
+ * icon. The last column holds the dropdown arrow, which opens the prompt's answer sheet under the row.
+ */
+.record { list-style: none; margin: 0 0 6px; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.bt-head { position: relative; }
+.bt-row {
+  display: grid;
+  grid-template-columns: 3ch 40px minmax(0, 1fr) 46px;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  height: 36px;
+  padding: 0 8px;
+  font: inherit;
+  font-size: 18px;
+  text-align: left;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.bt-n { color: var(--dim); }
+.bt-icon { display: flex; align-items: center; }
+.bt-icon .tier-icon { display: block; width: 32px; height: 32px; image-rendering: pixelated; }
+.bt-mid { display: grid; min-width: 0; }
+.bt-q, .bt-detail { grid-area: 1 / 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bt-detail { visibility: hidden; font-size: 15px; letter-spacing: -0.01em; }
+.bt-ans { color: var(--ink); }
+.bt-more { width: 46px; }
+.bt-row.no-prompt .bt-detail { visibility: visible; }
+/* A small link-out icon on the collapsed row: what the question means in computing. */
+.bt-ref {
+  position: absolute; top: 0; right: 22px; width: 22px; height: 36px; display: flex; align-items: center; justify-content: center;
+  font-size: 14px; color: var(--dim); text-decoration: none; border: 1px solid transparent;
+}
+.bt-ref:is(:hover, :focus-visible) { color: var(--ink); border-color: var(--rule); }
+/* The dropdown arrow sits over the row's last slot; its tap target is the full row height. */
+.bt-sheet-btn {
+  position: absolute; top: 0; right: 0; width: 22px; height: 36px; padding: 0;
+  font: inherit; font-size: 14px; color: var(--dim); background: transparent; border: 1px solid transparent; cursor: pointer;
+}
+.bt-sheet-btn:is(:hover, :focus-visible) { color: var(--ink); border-color: var(--rule); }
+.bt-sheet-btn[aria-expanded='true'] { color: var(--ink); transform: scaleY(-1); }
+.bt-sheet { margin: 2px 0 6px 4ch; padding: 6px 8px; max-height: min(calc(50dvh / var(--ui, 1)), 360px); overflow-y: auto; border-left: 2px solid var(--rule); font-size: 17px; line-height: 1.2; }
+.bt-sheet[hidden] { display: none; }
+.sheet-group + .sheet-group { margin-top: 8px; }
+.sheet-a { color: inherit; text-decoration: none; }
+.sheet-a:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 3px; color: var(--ink); }
+.sheet-head { color: var(--dim); margin-bottom: 2px; }
+.sheet-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 14px; }
+.sheet-list li { overflow-wrap: anywhere; }
+.sheet-note { color: var(--dim); font-size: 15px; }
+.sheet-more { margin-top: 4px; }
+
+/*
+ * The tier-column answer sheet (look answerSheet: column, src/ui/end-card/end-card.ts tierColumnSheet): search on top, the
+ * tiers' cursor icons down the left (shallow at the top, rarest at the bottom), one tier's answers beside them.
+ * The column and the search never scroll away: only the list does.
+ */
+.bt-sheet:has(> .ts) { max-height: none; overflow: visible; }
+.ts-search {
+  display: block; width: 100%; box-sizing: border-box; margin: 0 0 6px;
+  background: transparent; color: var(--ink); font-family: var(--body); font-size: 17px;
+  border: 0; border-bottom: 2px solid var(--rule); padding: 2px 2px; outline: none;
+}
+.ts-search::placeholder { color: var(--dim); }
+.ts-search:focus { border-bottom-color: var(--signal); }
+.ts-body { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; }
+.ts-col { display: flex; flex-direction: column; gap: 2px; }
+.ts-tab {
+  position: relative; display: flex; align-items: center; gap: 4px; padding: 1px 4px 1px 2px; margin: 0; cursor: pointer;
+  background: transparent; border: 2px solid transparent; color: var(--dim); font-family: var(--body);
+}
+.ts-tab .tier-icon { display: block; width: 32px; height: 32px; image-rendering: pixelated; }
+.ts-n { min-width: 3ch; text-align: left; font-family: var(--body); font-size: 17px; line-height: 1; color: var(--dim); }
+.ts-tab:is(:hover, :focus-visible) { border-color: var(--rule-hi); outline: none; }
+.ts-tab[aria-selected='true'] { border-color: currentColor; background: rgba(255, 255, 255, 0.06); }
+.ts-tab[aria-selected='true'] .ts-n { color: currentColor; }
+.ts-tab.is-empty { opacity: 0.3; }
+.ts-tab.is-empty:is(:hover, :focus-visible) { opacity: 0.6; }
+.ts.is-searching .ts-tab:not(.is-empty) .ts-n { color: var(--ink); }
+.ts-pane { min-width: 0; max-height: 240px; overflow-y: auto; }
+.sheet-a.is-own { text-decoration: underline; text-underline-offset: 3px; color: var(--ink); }
+.sheet-you { color: var(--dim); }
+.ts-head { color: var(--dim); margin-bottom: 4px; }
+.ts-list { gap: 2px 14px; }
+.ts-group + .ts-group { margin-top: 6px; }
+.ts-group-head { color: var(--dim); }
+/* A tier named in a heading, tooltip or line leads with its 16px icon. */
+:is(.ts-tip, .ts-head, .ts-group-head, .pm-rarest) > .tier-icon { margin-right: 6px; vertical-align: -3px; }
+.ts-empty { color: var(--dim); margin: 0; }
+.ts-empty[hidden] { display: none; }
+
+/* The tab's name, overlaid beside it in a box drawn after that tier's bug. */
+.ts-tip {
+  --ink-t: var(--ink);
+  position: absolute; z-index: 3; transform: translateY(-50%); pointer-events: none; white-space: nowrap;
+  padding: 1px 8px; font-family: var(--body); font-size: 17px; line-height: 1.2;
+  background: #0c0b10; color: var(--ink-t); border: 2px solid var(--ink-t);
+}
+.ts-tip[hidden] { display: none; }
+.ts-tip::before, .ts-tip::after { content: ''; position: absolute; pointer-events: none; }
+/* Off-by-one: landed one cell off, its dashed ghost where it should have been. */
+.ts-tip[data-tier='off-by-one'] { --ink-t: var(--t-offbyone); border-color: #fff; color: #fff; }
+.ts-tip[data-tier='off-by-one']::before { inset: -2px; transform: translate(-5px, -4px); border: 2px dashed var(--t-offbyone); }
+/* Works on my machine: a heavy-bottomed, self-satisfied box. */
+.ts-tip[data-tier='womm'] { --ink-t: var(--t-womm); border-width: 2px 2px 5px; }
+/* Null pointer: jammed into the corner, 0x0. */
+.ts-tip[data-tier='npe'] { --ink-t: var(--t-npe); border-width: 2px 0 0 2px; padding-right: 30px; }
+.ts-tip[data-tier='npe']::after { content: '0x0'; right: 4px; bottom: 0; font-size: 12px; color: var(--t-npe); }
+/* Memory leak: copies trailing behind that never got freed. */
+.ts-tip[data-tier='leak'] { --ink-t: var(--t-leak); box-shadow: -5px -4px 0 -1px rgba(95, 211, 224, 0.4), -10px -8px 0 -2px rgba(95, 211, 224, 0.18); }
+/* Race condition: twin boxes fighting over one spot. */
+.ts-tip[data-tier='race'] { --ink-t: var(--t-race); border-color: #fff; }
+.ts-tip[data-tier='race']::before { inset: -2px; transform: translate(-6px, -3px); border: 2px solid var(--t-race); z-index: -1; }
+/* Heisenbug: half there, every other pixel missing. */
+.ts-tip[data-tier='heisenbug'] { --ink-t: var(--t-heisenbug); border-style: dotted; }
+/* Bit Flip: inverted. */
+.ts-tip[data-tier='bitflip'] { --ink-t: var(--t-bitflip); background: var(--t-bitflip); color: #000; border-color: #000; outline: 2px solid var(--t-bitflip); }
+.bt-row:is(:focus-visible, [aria-expanded='true']) { background: rgba(255, 255, 255, 0.07); border-color: var(--rule); }
+.bt-row:is(:focus-visible, [aria-expanded='true']) .bt-q { visibility: hidden; }
+.bt-row:is(:focus-visible, [aria-expanded='true']) .bt-detail { visibility: visible; }
+.bt-row.no-prompt .bt-q { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .bt-row:hover { background: rgba(255, 255, 255, 0.07); border-color: var(--rule); }
+  .bt-row:hover .bt-q { visibility: hidden; }
+  .bt-row:hover .bt-detail { visibility: visible; }
+}
+.bt-row.timeout .bt-q, .bt-row.timeout .bt-detail, .bt-row.timeout .bt-ans { color: var(--dim); }
+.bt-tier { font-family: var(--display); font-size: 12px; letter-spacing: 0.04em; }

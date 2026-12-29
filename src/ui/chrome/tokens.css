@@ -1,0 +1,72 @@
+/*
+ * Chrome reads as a debugger attached to the scene: dark bezel, amber phosphor for signal, small floating panels.
+ * The scene itself owns all the color; the chrome stays quiet so the color-depth drop is the thing you notice.
+ */
+:root {
+  /* The shared hues: src/palette.ts, name for name */
+  --amber: #ffb000;
+  --yellow: #ffe25a;
+  --orange: #ff9f43;
+  --coral: #ff5f7a;
+  --magenta: #ff6ad5;
+  --violet: #c58bff;
+  --blue: #8fb7ff;
+  --cyan: #5fd3e0;
+  --mint: #7ee0a1;
+  --cream: #ebe6d6;
+  --bone: #c9c4b4;
+  --gray: #8b8598;
+  --night-1: #08070b;
+  --night-2: #0d0b12;
+  --night-3: #131118;
+  --night-4: #14111a;
+  --night-5: #1a1722;
+  --night-6: #1e1a29;
+  --night-7: #242030;
+  --night-8: #39334a;
+  --night-9: #4f4861;
+
+  /* Surfaces & edges (docs/ui-style.md §2) */
+  --bezel: #1d1a24;
+  --panel: var(--night-3);
+  --panel-fill: rgba(16, 14, 22, 0.96);
+  --titlebar: #1d1a26;
+  --titlebar-hi: #3f3950;
+  --rule: #34303f;
+  --rule-hi: var(--night-9);
+  --ink: var(--cream);
+  --dim: var(--gray);
+
+  /* Semantic signals */
+  --signal: var(--amber);
+  --signal-hi: #ffc433;
+  --signal-slice-1: #c98300;
+  --signal-slice-2: #6e4600;
+  --fault: var(--coral);
+  --ok: var(--mint);
+  --sys: var(--blue);
+
+  /* Stack-frame shadow slices (neutral dark chrome) */
+  --stack-slice-1: var(--night-8);
+  --stack-slice-2: var(--night-7);
+  --stack-ink: #000000;
+
+  --t-offbyone: var(--bone);
+  --t-womm: var(--orange);
+  --t-npe: var(--blue);
+  --t-leak: var(--cyan);
+  --t-race: var(--violet);
+  --t-heisenbug: var(--magenta);
+  --t-bitflip: var(--yellow);
+
+  /* The rarities' inks: RARITY_INK in src/palette.ts */
+  --r-uncommon: #3fae68;
+  --r-rare: #9a5fd0;
+  --r-epic: #3f8fd8;
+  --r-legendary: #1fae9d;
+  --r-mythic: #e0527f;
+
+  --display: 'Silkscreen', monospace;
+  --body: 'VT323', ui-monospace, monospace;
+  color-scheme: dark;
+}

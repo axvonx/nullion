@@ -1,0 +1,62 @@
+/* Reduced motion: everything floats still; content changes crossfade instead of moving. */
+.still .float, .still .float.settle, .still .console.low, .still .console.reject, .still .console.bark {
+  animation: none; translate: none !important; transform: none;
+}
+.still .console.morph { animation: fade 200ms ease-out; }
+.still .console.bark { animation: bark-still 480ms ease-out; }
+@keyframes fade { from { opacity: 0.2; } to { opacity: 1; } }
+@keyframes bark-still { from { box-shadow: inset 0 0 0 2px var(--fault), 0 0 0 3px var(--fault); } }
+.still .settle-in { animation: fade 200ms ease-out; }
+.still .caret, .still .watchdog-fill, .still .watchdog-fill::after { animation: none; }
+.still .watchdog-fill::after { display: none; }
+.still .watchdog-fill.low { animation: none; }
+
+@media (max-width: 760px) {
+  body { font-size: 18px; }
+  .console { max-height: calc(var(--vvh, calc(100dvh / var(--ui, 1))) * 0.5); }
+  /* Phones: keys, scores and stack share the top row. */
+  .bar { top: 8px; left: 4px; right: 4px; }
+  .bar .chip { padding: 0 2px; }
+  .bar-left { --kw: 30px; --kh: 32px; }
+  .hud-catalog-svg { width: 24px; height: 24px; } /* one and a half to a pixel: even on a phone's fine screen */
+  .slots, .hearts { min-height: 32px; }
+  .slots { font-size: 15px; gap: 0; }
+  .slot.pending { min-width: 12px; }
+  .hearts { gap: 3px; padding: 0 4px; }
+  .slot.heart .ram-svg { width: 21px; height: 14px; }
+}
+/* Endless on a phone: the hearts stay on that row and the history goes under them, clear of the stack on the right. */
+@media (max-width: 640px) {
+  .bar-mid:has(.hearts:not([hidden])) { position: static; transform: none; }
+  .bar-mid .hearts { margin-left: 6px; }
+  .bar-mid:has(.hearts:not([hidden])) .slots { position: absolute; left: 0; top: 46px; }
+  .history-pager { gap: 1px; }
+}
+/* Between the keys and the stack there is just room for seven icons, a little left of the middle. */
+@media (min-width: 386px) and (max-width: 402px) {
+  .bar-mid { left: calc(50% - 5px); }
+}
+@media (max-width: 385px) {
+  .bar-left { --kw: 28px; }
+}
+@media (max-width: 355px) {
+  .bar-mid:not(:has(.hearts:not([hidden]))) { position: static; transform: none; margin-left: 4px; }
+  .history-range { display: none; }
+}
+@media (max-width: 480px) {
+  .console { bottom: calc(max(10px, env(safe-area-inset-bottom, 0px)) + var(--kb, 0px)); width: calc(calc(100vw / var(--ui, 1)) - 20px); padding: 0 10px 8px; }
+}
+/* Soft keyboard open (Android/iOS): keep the prompt console lifted above the keyboard and tall enough for the
+   question + input line without bobbing under the player's thumb. */
+html.kb-open .console {
+  bottom: calc(8px + var(--kb, 0px));
+  max-height: calc(var(--vvh, calc(100dvh / var(--ui, 1))) - 56px);
+  animation: none;
+  translate: none !important;
+}
+@media (max-width: 480px) {
+  html.kb-open .console { max-height: calc(var(--vvh, calc(100dvh / var(--ui, 1))) - 84px); }
+}
+/* Low watchdog time matters most while typing: keep the alarm, drop only the bob. */
+html.kb-open .console.low { animation: alarm-ring 900ms steps(2, end) infinite; }
+html.kb-open .still .console.low { animation: none; }

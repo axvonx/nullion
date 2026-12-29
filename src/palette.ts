@@ -3,7 +3,7 @@ import type { Rarity } from '#src/game/catalog';
 
 /**
  * The colors more than one part of the game uses: the one table. The stylesheets have the same hues as variables (`--amber` and so on in
- * style.css), src/palette.test.ts keeps the two alike and fails on a hue written out by hand anywhere else.
+ * ui/chrome/tokens.css), src/palette.test.ts keeps the two alike and fails on a hue written out by hand anywhere else.
  *
  * A color only one drawing uses stays in that drawing. Black and white need no name. Sums on colors are in src/math/color.ts; what a
  * layer's picture is snapped to is src/render/palettes.ts.

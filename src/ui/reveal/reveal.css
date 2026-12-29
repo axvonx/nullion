@@ -1,0 +1,64 @@
+/*
+ * Tier reveal: after a dive lands, the rarity front and centre. The tier's name sits just above the cursor and the
+ * details just below, so the mascot, mid-reaction, is framed between them (--cy and --gap come from the HUD).
+ * No panel: the scene dims its own middle (a vignette under the cursor), so the text reads while the edges keep
+ * showing the reaction. The way on ("Unwind further") is in the console card, in the entry box's place.
+ */
+.reveal {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  --name-bottom: calc(66vh / var(--ui, 1));
+  --body-top: calc(42vh / var(--ui, 1));
+  --name-px: 40px;
+  --answer-px: 26px;
+  --line-px: 20px;
+  text-align: center;
+  pointer-events: none;
+  text-shadow: 2px 2px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
+}
+.reveal[hidden] { display: none; }
+/* The cursor's bracket (--mark-*, set by reveal.ts) is a hole in the reveal: effects pass behind the cursor. */
+.reveal[style*='--mark-w'] {
+  mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  mask-size: 100% 100%, var(--mark-w) var(--mark-h);
+  mask-position: 0 0, var(--mark-x) var(--mark-y);
+  mask-repeat: no-repeat;
+  mask-composite: exclude;
+}
+.rv-name, .rv-body { position: absolute; left: 16px; right: 16px; margin: 0 auto; max-width: 640px; }
+.rv-name {
+  bottom: var(--name-bottom);
+  font-family: var(--display);
+  font-size: var(--name-px);
+  line-height: 1.05;
+  overflow-wrap: anywhere;
+}
+.rv-body { top: var(--body-top); }
+/* Tiny 7-pip pixel rarity ladder on the reveal (gives non-CS players an instant sense of rarity with zero noise). */
+.rv-pips {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+.rv-pips[hidden] { display: none; }
+/* The rarity icon hangs left of the ladder, out of flow, so the reveal layout (reveal-layout.ts) is unchanged. */
+.rv-pips { position: relative; }
+.rv-icon { position: absolute; right: calc(50% + 37px); top: 50%; translate: 0 -50%; width: 16px; height: 16px; }
+.rv-pip {
+  display: block;
+  width: 6px;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(0, 0, 0, 0.85);
+}
+.reveal[data-tier='off-by-one'] .rv-pip.on { background: var(--t-offbyone); }
+.reveal[data-tier='womm'] .rv-pip.on { background: var(--t-womm); box-shadow: 2px 0 0 rgba(255, 159, 67, 0.45); }
+.reveal[data-tier='npe'] .rv-pip.on { background: var(--t-npe); }
+.reveal[data-tier='leak'] .rv-pip.on { background: var(--t-leak); }
+.reveal[data-tier='race'] .rv-pip.on { background: var(--t-race); }
+.reveal[data-tier='heisenbug'] .rv-pip.on { background: var(--t-heisenbug); }
+.reveal[data-tier='bitflip'] .rv-pip.on { background: var(--t-bitflip); box-shadow: 0 0 4px rgba(255, 226, 90, 0.6); }
+.rv-pips.is-womm .rv-pip:nth-child(2) { background: rgba(255, 159, 67, 0.22); transform: translateY(-1px); }

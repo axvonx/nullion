@@ -1,0 +1,17 @@
+/* Touch / narrow phones: keep EOD backtrace answers readable and give ↗ / ▾ comfortable separate tap targets. */
+@media (max-width: 640px), (pointer: coarse) {
+  .bt-row {
+    height: auto; min-height: 44px; padding: 4px 6px; gap: 0 6px;
+    grid-template-columns: 3ch 34px minmax(0, 1fr) 82px;
+  }
+  .bt-more { width: 82px; }
+  .bt-q, .bt-detail { white-space: normal; line-height: 1.12; }
+  .bt-sheet-btn, .bt-ref { height: 100%; font-size: 17px; }
+  .bt-sheet-btn { right: 0; width: 38px; }
+  .bt-ref { right: 42px; width: 38px; }
+}
+@media (max-width: 420px) {
+  .stats-dist li { grid-template-columns: 16px 9em minmax(32px, 1fr) 1.8em; gap: 6px; }
+  .stats-grid dd { font-size: 26px; } .stats-grid dt { font-size: 13px; }
+  .sd-name { font-size: 9px; }
+}

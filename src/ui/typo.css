@@ -1,0 +1,6 @@
+/* Typo correction (ask first): the corrected text is underlined and briefly lit until submitted or edited. */
+.prompt-line input.corrected { text-decoration: underline wavy var(--signal); text-underline-offset: 4px; animation: corrected 700ms steps(3) 1; }
+@keyframes corrected { from { background: rgba(255, 176, 0, 0.35); } to { background: transparent; } }
+.still .prompt-line input.corrected { animation: none; }
+.feedback.hint { color: var(--signal); }
+.console:not(.has-result)[data-form='gui'] .feedback.hint { color: #7a4a00; }

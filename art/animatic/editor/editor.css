@@ -1,5 +1,5 @@
 @font-face { font-family: VT323; src: url(%%FONT%%) format('woff2'); }
-/* Colours are the game's debugger chrome (src/style.css). */
+/* Colours are the game's debugger chrome (src/ui/chrome/tokens.css). */
 :root { --bg:#0b0a0f; --panel:#131118; --raise:#1d1a26; --rule:#34303f; --rule-hi:#4f4861; --ink:#ebe6d6; --dim:#a49eb0; --signal:#ffb000; --sys:#8fb7ff; color-scheme:dark; }
 * { box-sizing:border-box; margin:0; }
 [hidden] { display:none !important; }

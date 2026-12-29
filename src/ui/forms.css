@@ -1,0 +1,100 @@
+/* ---------------------------------------------------------------------------------------------
+ * Console forms: the card takes the idiom of the cursor's layer (data-form, set by the HUD).
+ * Strictly scoped to active prompt play (`:not(.has-result)`) so End Card always stays in World A Debugger Chrome.
+ */
+.titlebar, .ok-btn, .bracket, .bios-footer { display: none; }
+.console:not(.has-result)[data-form] { --form-dim: var(--dim); }
+
+/* Application: a pixel GUI dialog. */
+.console:not(.has-result)[data-form='gui'] {
+  background: #d4d0c8;
+  color: #16141c;
+  box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #808080, 4px 4px 0 rgba(0, 0, 0, 0.55);
+}
+.console:not(.has-result)[data-form='gui'] .titlebar {
+  display: flex; justify-content: flex-end; align-items: center;
+  margin: 0 -12px; padding: 3px 4px; background: #1d3f8f; color: #fff;
+}
+.console:not(.has-result)[data-form='gui'] .close {
+  font-family: var(--display); font-size: 9px; color: #16141c; background: #d4d0c8; width: 16px; height: 14px;
+  display: grid; place-items: center; box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #404040;
+}
+.console:not(.has-result)[data-form='gui'] .watchdog { background: #808080; margin: 0 -12px 6px; }
+.console:not(.has-result)[data-form='gui'] .caret { display: none; }
+.console:not(.has-result)[data-form='gui'] .plain { color: #16141c; }
+.console:not(.has-result)[data-form='gui'] .prompt-line { border: 0; gap: 6px; }
+.console:not(.has-result)[data-form='gui'] .prompt-line input {
+  background: #fff; color: #16141c; padding: 2px 6px; box-shadow: inset 1px 1px 0 #808080, inset -1px -1px 0 #fff;
+}
+.console:not(.has-result)[data-form='gui'] .prompt-line input::placeholder { color: #6b6878; }
+.console:not(.has-result)[data-form='gui'] .ok-btn {
+  display: block; font-family: var(--display); font-size: 11px; border: 0; cursor: pointer;
+  background: #d4d0c8; color: #16141c; padding: 6px 12px;
+  box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #404040, 0 0 0 1px #000;
+}
+.console:not(.has-result)[data-form='gui'] .feedback { color: #4a4656; }
+.console:not(.has-result)[data-form='gui'] .feedback.fault { color: #b0102e; }
+.console:not(.has-result)[data-form='gui'] .feedback.ok { color: #0b6e35; }
+.console:not(.has-result)[data-form='gui'] .tier { background: #16141c; padding: 1px 4px; }
+
+/* Runtime, Libraries: a REPL. */
+.console:not(.has-result)[data-form='repl'] .plain { color: #f5d76e; }
+.console:not(.has-result)[data-form='repl'] .caret { color: #7ec8e3; }
+
+/* OS userspace: a shell. */
+.console:not(.has-result)[data-form='shell'] { background: rgba(4, 10, 6, 0.96); }
+.console:not(.has-result)[data-form='shell'] .plain { color: var(--ok); }
+.console:not(.has-result)[data-form='shell'] .caret { color: var(--ink); }
+
+/* Kernel, Drivers: a serial console. */
+.console:not(.has-result)[data-form='serial'] { background: rgba(12, 9, 4, 0.96); }
+.console:not(.has-result)[data-form='serial'] .caret { color: #8a7344; }
+.console:not(.has-result)[data-form='serial'] .plain { color: var(--signal); }
+
+/* Firmware: a BIOS setup field, in BIOS blue and gray. */
+.console:not(.has-result)[data-form='bios'] {
+  background: #0000aa; color: #aaaaaa;
+  border: 2px solid #000; box-shadow: inset 0 0 0 3px #0000aa, inset 0 0 0 4px #aaaaaa, inset 0 0 0 6px #0000aa, inset 0 0 0 7px #aaaaaa, 4px 4px 0 rgba(0, 0, 0, 0.55);
+  padding: 6px 16px 12px;
+}
+.console:not(.has-result)[data-form='bios'] .watchdog { margin: 0 0 6px; background: #000055; }
+.console:not(.has-result)[data-form='bios'] .plain { color: #ffffff; text-align: center; }
+.console:not(.has-result)[data-form='bios'] .prompt-line { border: 0; }
+.console:not(.has-result)[data-form='bios'] .caret, .console:not(.has-result)[data-form='bios'] .bracket { display: inline; color: #ffffff; animation: none; }
+.console:not(.has-result)[data-form='bios'] .prompt-line input { background: #aaaaaa; color: #0000aa; padding: 1px 6px; }
+.console:not(.has-result)[data-form='bios'] .prompt-line input::placeholder { color: #3a3a8a; }
+.console:not(.has-result)[data-form='bios'] .bios-footer { display: block; color: #aaaaaa; font-size: 16px; margin-top: 6px; }
+.console:not(.has-result)[data-form='bios'] .bios-footer b { color: #ffffff; font-weight: normal; }
+.console:not(.has-result)[data-form='bios'] .feedback { color: #ffffff; }
+.console:not(.has-result)[data-form='bios'] .feedback.fault { color: #ff5555; }
+.console:not(.has-result)[data-form='bios'] .feedback.ok { color: #55ff55; }
+.console:not(.has-result)[data-form='bios'] .tier { background: #000; padding: 0 4px; }
+
+/* Ring −1: a hypervisor log. */
+.console:not(.has-result)[data-form='hyper'] { background: rgba(2, 14, 6, 0.97); box-shadow: inset 0 0 0 1px #1ea046, 4px 4px 0 rgba(0, 0, 0, 0.55); }
+.console:not(.has-result)[data-form='hyper'] .plain { color: #8cff9c; }
+.console:not(.has-result)[data-form='hyper'] .caret { color: #3fae5e; }
+
+/* Ring −2: a frozen SMM dump. Nothing blinks here. */
+.console:not(.has-result)[data-form='smm'] { background: rgba(12, 12, 12, 0.97); box-shadow: inset 0 0 0 1px #828282, 4px 4px 0 rgba(0, 0, 0, 0.55); }
+.console:not(.has-result)[data-form='smm'] .plain { color: #f0f0f0; }
+.console:not(.has-result)[data-form='smm'] .caret { color: #9a9a9a; }
+.console:not(.has-result)[data-form='smm'] .caret, .console:not(.has-result)[data-form='smm'] .watchdog-fill { animation: none; }
+.console:not(.has-result)[data-form='smm'] .watchdog-fill { background: #bebebe; }
+
+/* Ring −3: raw entry, stripped to essentials. */
+.console:not(.has-result)[data-form='raw'] { background: #000; box-shadow: inset 0 0 0 1px #e8eeff, 4px 4px 0 rgba(0, 0, 0, 0.55); }
+.console:not(.has-result)[data-form='raw'] .plain { color: #e8eeff; margin-top: 4px; }
+.console:not(.has-result)[data-form='raw'] .caret { color: #e8eeff; }
+.console:not(.has-result)[data-form='raw'] .prompt-line { border-bottom-color: #e8eeff; }
+.console:not(.has-result)[data-form='raw'] .watchdog-fill { background: #e8eeff; }
+
+/* Debug demos show the prompt even in scroll mode. */
+.demo.scroll-mode .plain, .demo.scroll-mode .feedback,
+.demo.scroll-mode .prompt-line, .demo.scroll-mode .watchdog { display: block; }
+.demo.scroll-mode .prompt-line { display: flex; }
+.demo.scroll-mode .scroll-hint { display: none; }
+.demo.scroll-mode .console { width: min(520px, calc(calc(100vw / var(--ui, 1)) - 32px)); padding-top: 0; }
+#app.scroll-mode:not(.demo) .console:not(.has-result)[data-form] :is(.titlebar, .bios-footer) { display: none; }
+.demo.scroll-mode .console:not(.has-result)[data-form='gui'] .titlebar { display: flex; }
+.demo.scroll-mode .console:not(.has-result)[data-form='bios'] .bios-footer { display: block; }

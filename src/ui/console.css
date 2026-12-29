@@ -1,0 +1,78 @@
+.console {
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  bottom: calc(16px + var(--kb, 0px));
+  width: min(520px, calc(calc(100vw / var(--ui, 1)) - 32px));
+  max-height: calc(var(--vvh, calc(100dvh / var(--ui, 1))) * 0.55 - 16px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 12px 9px;
+}
+/* Outer outline never collides with per-form box-shadows (BIOS / Hyper / Raw; docs/ui-style.md §9.3). */
+.console.low {
+  outline: 2px solid var(--fault);
+  outline-offset: 2px;
+  animation: alarm-ring 900ms steps(2, end) infinite, bob 7s ease-in-out infinite;
+}
+@keyframes alarm-ring { 50% { outline-color: transparent; } }
+
+.watchdog { height: 3px; background: #000; margin: 0 -12px 6px; overflow: hidden; }
+.watchdog-fill {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  transform-origin: left;
+  background: var(--signal);
+}
+.watchdog-fill::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 35%;
+  background: linear-gradient(90deg, transparent, #ffd36b, transparent);
+  animation: sheen 3.2s linear infinite;
+  will-change: transform;
+}
+.watchdog-fill.low { background: var(--fault); animation: pulse 600ms ease-in-out infinite; }
+.watchdog-fill.low::after { display: none; }
+@keyframes sheen { from { transform: translateX(-100%); } to { transform: translateX(385%); } }
+@keyframes pulse { 50% { opacity: 0.55; } }
+.wd-secs { flex: none; color: var(--fault); font-size: 18px; }
+.wd-secs:empty { display: none; }
+
+.plain { font-family: var(--body); font-size: clamp(24px, calc(4vw / var(--ui, 1)), 32px); color: var(--signal); margin-top: 2px; min-height: 1.15em; overflow-wrap: anywhere; }
+
+.prompt-line { display: flex; align-items: center; gap: 6px; margin-top: 6px; border-bottom: 2px solid var(--rule); }
+.prompt-line:focus-within { border-bottom-color: var(--signal); }
+.caret { color: var(--signal); animation: caret 1.06s steps(1) infinite; }
+@keyframes caret { 50% { opacity: 0.35; } }
+.prompt-line input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: 0;
+  color: var(--ink);
+  font: inherit;
+  font-size: 23px;
+  padding: 3px 0;
+  outline: none;
+}
+.prompt-line input:disabled { opacity: 0.45; }
+.console.reading .prompt-line {
+  background: rgba(255, 255, 255, 0.05);
+  border-bottom-color: var(--rule);
+  opacity: 0.65;
+}
+.console.reading .caret { color: var(--dim); animation: none; }
+.console.reading .prompt-line input:disabled { opacity: 1; color: var(--dim); }
+.console.reading .prompt-line input::placeholder { color: var(--dim); }
+.console.reading:not(.has-result)[data-form='gui'] .prompt-line { background: transparent; opacity: 0.72; }
+.console.reading:not(.has-result)[data-form='gui'] .prompt-line input { background: #bcb8b0; }
+.console.reading:not(.has-result)[data-form='gui'] .ok-btn { opacity: 0.5; pointer-events: none; }
+.console.reading:not(.has-result)[data-form='bios'] .prompt-line input { background: #7777aa; color: #000077; }
+
+.feedback { display: block; min-height: 1.15em; margin-top: 4px; color: var(--dim); font-size: 17px; }
+.feedback.fault { color: var(--fault); }
+.feedback.ok { color: var(--ok); }
+.fb-hint { color: var(--dim); }

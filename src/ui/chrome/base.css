@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+button, a, input, [role='button'] { touch-action: manipulation; }
+
+html, body { margin: 0; height: 100%; overflow: hidden; }
+
+body {
+  background: #000;
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 19px;
+  line-height: 1.12;
+}
+
+/* #app fills the viewport so the whole-screen shake (a translate on it) carries the scene and every panel. */
+#app { position: fixed; inset: 0; }

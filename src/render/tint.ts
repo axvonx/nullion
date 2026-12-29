@@ -1,6 +1,6 @@
 import { clamp01 } from '#src/math/scalar';
 
-/** Heisenbug's tint, as CSS writes it (style.css, `#app.tint`, still gives the panels theirs that way). */
+/** Heisenbug's tint, as CSS writes it (ui/chrome/tier-screen.css, `#app.tint`, still gives the panels theirs that way). */
 const SEPIA = 0.4;
 const HUE = (250 * Math.PI) / 180;
 const SATURATE = 1.3;

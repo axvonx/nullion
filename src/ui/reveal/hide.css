@@ -1,0 +1,72 @@
+/*
+ * Hide / show the reveal (play only). "hide" sits under the reveal's text once it has settled; hidden, the reveal
+ * folds down toward the console and a short "show" bar, as wide as "Unwind further", waits just above it.
+ */
+.rv-hide {
+  display: inline-flex;
+  width: min(180px, calc(calc(50vw / var(--ui, 1)) - 16px));
+  margin: 14px auto 4px;
+  text-shadow: none;
+  pointer-events: auto;
+  animation: fade-in 200ms linear;
+}
+/* A hidden hide button keeps its room, so the reveal (and the vignette core sized to it) doesn't grow when it appears. */
+.rv-hide[hidden] { display: inline-flex; visibility: hidden; pointer-events: none; animation: none; }
+.rv-show[hidden] { display: none; }
+.reveal.stowed { pointer-events: none; }
+.reveal.stowed .rv-name, .reveal.stowed .rv-body {
+  opacity: 0;
+  transform: translateY(calc(30vh / var(--ui, 1))) scale(0.2);
+  transition: opacity 180ms steps(4, end), transform 180ms steps(4, end);
+}
+.reveal.stowed .rv-hide { pointer-events: none; }
+.reveal.back .rv-name, .reveal.back .rv-body { animation: reveal-back 280ms steps(6, end); }
+@keyframes reveal-back {
+  0% { opacity: 0; transform: translateY(calc(30vh / var(--ui, 1))) scale(0.2); }
+  70% { opacity: 1; transform: translateY(-6px) scale(1.04); }
+  100% { opacity: 1; transform: none; }
+}
+.still .reveal.stowed .rv-name, .still .reveal.stowed .rv-body { transform: none; transition: opacity 150ms linear; }
+.still .reveal.back .rv-name, .still .reveal.back .rv-body { animation: fade-in 200ms linear; }
+#app.unwinding .prompt-line { position: relative; }
+#app.unwinding .prompt-line .rv-show {
+  display: inline-flex;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(100% + 14px);
+  min-height: 26px;
+  height: 26px;
+  padding: 0 12px;
+  margin-bottom: 0;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  animation: fade-in 160ms linear;
+}
+#app.unwinding .prompt-line .rv-show[hidden] { display: none; }
+
+/* Tier icons: the cursor in each tier's reaction pose, pixel-scaled. */
+.tier-icon { image-rendering: pixelated; vertical-align: middle; flex: none; }
+.tier .tier-icon { margin-right: 4px; vertical-align: -4px; }
+.record li .tier-icon { margin-right: 6px; vertical-align: -3px; }
+.glyphs { display: flex; flex-wrap: wrap; gap: 2px; }
+
+/*
+ * Bit Flip holds the whole screen inverted while its reveal is up. The reveal's text inverts itself back, over one
+ * dark backing from the name's top to the hide button (--content-*, set by reveal.ts) so it reads as normal over the
+ * inverted world; the cursor's cut-out (the reveal's mask) shows the flipped cursor through it.
+ */
+#app.flip .rv-name, #app.flip .rv-body { filter: invert(1); }
+#app.flip .reveal::before {
+  content: '';
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  max-width: 660px;
+  margin: 0 auto;
+  top: calc(var(--content-top) - 8px);
+  height: calc(var(--content-h) + 16px);
+  filter: invert(1);
+  background: rgba(0, 0, 0, 0.88);
+  box-shadow: 0 0 0 2px #000;
+}

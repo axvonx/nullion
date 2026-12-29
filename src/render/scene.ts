@@ -245,7 +245,7 @@ const CROSS_MS: Record<CrossFx, number> = { tear: 380, mirror: 650, freeze: 420,
 
 
 const VIGNETTE_MS = 260;
-/** Heisenbug's tint comes and goes in this many seconds, as the panels' does (style.css). */
+/** Heisenbug's tint comes and goes in this many seconds, as the panels' does (ui/chrome/tier-screen.css). */
 const TINT_S = 0.26;
 /** Scene px of solid core kept beyond the reveal's content (its text shadows and the hide button's edge). */
 const SPAN_PAD = 4;

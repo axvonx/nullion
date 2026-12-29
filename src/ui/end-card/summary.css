@@ -1,0 +1,61 @@
+/* The end card's summary card: the wordmark, the frame count and the stack as it stood on the right, in its own box. */
+.eod-summary { margin: 0 0 16px; padding: 16px 14px 14px; border: 1px solid var(--rule); background: rgba(255, 255, 255, 0.045); box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.4); text-align: center; }
+.eod-stack { list-style: none; margin: 0 auto; padding: 0; width: min(250px, 100%); display: flex; flex-direction: column; gap: 3px; text-align: left; }
+.eod-stack.wide { width: calc(100% - 40px); display: grid; grid-auto-flow: column; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(var(--eod-rows), auto); gap: 3px 36px; }
+.eod-stack .ls-badge { display: flex; width: 100%; }
+.eod-stack .ls-badge .ls-inner { padding: 5px 8px; min-height: 26px; }
+.eod-stack .ls-badge.is-passed .ls-inner { opacity: 0.5; }
+/* The layer reached: lifted, outlined and breathing a soft glow, with a pointer at each side. Slow and smooth
+   (never a blink); still under reduced motion. */
+.eod-stack .ls-badge.is-current {
+  position: relative;
+  z-index: 1;
+  transform: scale(1.04);
+  box-shadow: inset 0 0 0 2px var(--ls-accent), inset 0 0 12px var(--ls-tint), 0 0 8px var(--ls-tint), 2px 2px 0 rgba(0, 0, 0, 0.55);
+}
+.eod-stack .ls-badge.is-current::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 20px var(--ls-tint), 0 0 22px var(--ls-tint);
+  opacity: 0;
+  animation: eod-reached 2.6s ease-in-out infinite;
+  will-change: opacity;
+}
+.eod-stack li.is-current { position: relative; }
+.eod-stack li.is-current::before, .eod-stack li.is-current::after {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 11px;
+  color: var(--ls-accent, var(--signal));
+  text-shadow: 0 0 6px var(--ls-tint, transparent);
+  pointer-events: none;
+  transition: opacity 120ms ease;
+}
+/* Keep the pointers hidden until the last flying badge has landed in place. */
+.eod-stack.is-flying li.is-current::before,
+.eod-stack.is-flying li.is-current::after,
+.eod-stack li.is-current:has(.ls-badge-gone)::before,
+.eod-stack li.is-current:has(.ls-badge-gone)::after {
+  opacity: 0;
+  animation: none;
+}
+.eod-stack li.is-current::before { content: '▶'; left: -16px; animation: eod-pointer-l 2.6s ease-in-out infinite; }
+.eod-stack li.is-current::after { content: '◀'; right: -16px; animation: eod-pointer-r 2.6s ease-in-out infinite; }
+@keyframes eod-reached {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
+}
+@keyframes eod-pointer-l {
+  0%, 100% { transform: translate(0, -50%); }
+  50% { transform: translate(3px, -50%); }
+}
+@keyframes eod-pointer-r {
+  0%, 100% { transform: translate(0, -50%); }
+  50% { transform: translate(-3px, -50%); }
+}
+.still .eod-stack .ls-badge.is-current, .still .eod-stack li.is-current::before, .still .eod-stack li.is-current::after { animation: none; }
+.ls-badge.ls-crunch { animation: ls-crunch 240ms steps(4) 1; }
+.still .ls-badge.ls-crunch { animation: none; }

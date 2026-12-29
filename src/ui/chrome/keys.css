@@ -1,0 +1,200 @@
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+/* The answer box keeps its own focus cue (the amber rule) and also gets a visible ring for keyboard users. */
+.prompt-line:has(input:focus-visible) { outline: 2px solid var(--ink); outline-offset: 3px; }
+.prompt-line input:focus-visible { outline: none; }
+
+/* ---------------------------------------------------------------------------------------------
+ * Debugger Chrome Button Primitives — Family C: Stacked Memory Frames (docs/ui-style.md §4)
+ */
+.ui-key {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-family: var(--display);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 2px solid #000;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 65ms steps(2), box-shadow 65ms steps(2), background-color 80ms, color 80ms;
+}
+.ui-key[hidden] { display: none; }
+.ui-key:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.ui-key:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: inset 0 2px 0 rgba(0, 0, 0, 0.55) !important;
+}
+
+/* 1. Primary CTA — 2 rich amber stack slices; fans open on hover, crunches flat on press */
+.ui-key--primary {
+  font-size: 13px;
+  min-height: 46px;
+  padding: 9px 20px;
+  color: var(--night-4);
+  background: var(--signal);
+  margin-bottom: 10px;
+  box-shadow:
+    0 3px 0 0 #000,
+    0 5px 0 0 var(--signal-slice-1),
+    0 7px 0 0 #000,
+    0 9px 0 0 var(--signal-slice-2),
+    0 11px 0 0 #000;
+}
+.ui-key--primary:hover:not(:disabled) {
+  background: var(--signal-hi);
+  transform: translateY(-2px);
+  box-shadow:
+    0 4px 0 0 #000,
+    0 7px 0 0 #d99100,
+    0 9px 0 0 #000,
+    0 12px 0 0 #7a4f00,
+    0 14px 0 0 #000;
+}
+.ui-key--primary:active:not(:disabled) {
+  transform: translateY(8px);
+  box-shadow: 0 2px 0 0 #000;
+}
+
+/* 2. Secondary — dark debugger plate with 1 slate stack slice */
+.ui-key--secondary {
+  font-size: 11px;
+  min-height: 36px;
+  padding: 6px 14px;
+  color: var(--ink);
+  background: var(--night-6);
+  margin-bottom: 6px;
+  box-shadow:
+    inset 0 0 0 1px var(--rule-hi),
+    0 2px 0 0 #000,
+    0 4px 0 0 var(--stack-slice-1),
+    0 6px 0 0 #000;
+}
+.ui-key--secondary:hover:not(:disabled) {
+  color: var(--signal);
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 0 0 1px var(--signal),
+    0 3px 0 0 #000,
+    0 6px 0 0 #8f6314,
+    0 8px 0 0 #000;
+}
+.ui-key--secondary:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: inset 0 0 0 1px var(--signal), 0 1px 0 0 #000;
+}
+
+/* 3. Quiet Utility — low-noise hide / +N more / clear / pager step */
+.ui-key--quiet {
+  font-size: 10px;
+  min-height: 26px;
+  padding: 4px 12px;
+  color: var(--dim);
+  background: #14121b;
+  border: 1px solid var(--rule-hi);
+  margin-bottom: 4px;
+  box-shadow: 0 2px 0 #000, 0 3px 0 var(--rule), 0 5px 0 #000;
+}
+.ui-key--quiet:hover:not(:disabled) { color: var(--ink); border-color: var(--ink); transform: translateY(-1px); }
+.ui-key--quiet:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 #000; }
+
+/* 4. Icon Key — Settings ⚙, Help ?, Modal Close ×, future Achievements & Profile */
+.ui-key--icon {
+  width: 34px;
+  height: 32px;
+  padding: 0;
+  color: var(--ink);
+  background: var(--night-6);
+  margin-bottom: 5px;
+  box-shadow:
+    inset 0 0 0 1px var(--rule-hi),
+    0 2px 0 0 #000,
+    0 4px 0 0 var(--stack-slice-1),
+    0 6px 0 0 #000;
+}
+.ui-key--icon:hover:not(:disabled),
+.ui-key--icon[aria-expanded='true'] {
+  color: var(--signal);
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 0 0 1px var(--signal),
+    0 3px 0 0 #000,
+    0 6px 0 0 #8f6314,
+    0 8px 0 0 #000;
+}
+.ui-key--icon:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: inset 0 0 0 1px var(--signal), 0 1px 0 0 #000;
+}
+
+/* 5. Special Hero Slot — Exaggerated 3-slice plunging emerald stack for "ENTER ENDLESS ▾" */
+.ui-key--endless {
+  width: 100%;
+  min-height: 46px;
+  padding: 8px 16px;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  color: #d8ffe4;
+  background: #0e1a12;
+  border: 2px solid #4ee08a;
+  text-shadow: 0 0 6px rgba(78, 224, 138, 0.55);
+  margin-bottom: 14px;
+  box-shadow:
+    inset 0 0 12px rgba(78, 224, 138, 0.18),
+    0 3px 0 0 #000,
+    0 5px 0 0 #2aa85e,
+    0 7px 0 0 #000,
+    0 9px 0 0 #17693a,
+    0 11px 0 0 #000,
+    0 13px 0 0 #0c3d22,
+    0 15px 0 0 #000,
+    0 0 16px rgba(61, 220, 132, 0.42);
+}
+.ui-key--endless:hover:not(:disabled) {
+  background: #12261a;
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 0 16px rgba(78, 224, 138, 0.28),
+    0 4px 0 0 #000,
+    0 7px 0 0 #3ad67b,
+    0 9px 0 0 #000,
+    0 12px 0 0 #1d8248,
+    0 14px 0 0 #000,
+    0 17px 0 0 #0f4c2a,
+    0 19px 0 0 #000,
+    0 0 22px rgba(78, 224, 138, 0.55);
+}
+.ui-key--endless:active:not(:disabled) {
+  transform: translateY(11px);
+  box-shadow: inset 0 0 16px rgba(78, 224, 138, 0.35), 0 2px 0 0 #000, 0 0 12px rgba(78, 224, 138, 0.5);
+}
+
+/* Reduced motion: zero translate travel; crisp color/border response only */
+.still .ui-key,
+.still .ui-key:hover,
+.still .ui-key:active {
+  transition: none;
+  transform: none;
+}
+
+/* Per-click glitch easter eggs (130ms max, stepped, strictly off under .still; docs/ui-style.md §4.2) */
+.ui-key.ui-gl-chroma { text-shadow: -2px 0 var(--cyan), 2px 0 var(--magenta); }
+.ui-key.ui-gl-shear { animation: ui-gl-shear 120ms steps(2, end) 1; }
+.ui-key.ui-gl-invert { animation: ui-gl-invert 90ms steps(1, end) 1; }
+.ui-key.ui-gl-scan::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  pointer-events: none;
+  background: rgba(255, 255, 255, 0.75);
+  animation: ui-gl-scan 120ms steps(4, end) 1;
+}
+@keyframes ui-gl-shear { 0% { transform: translateX(2px); } 50% { transform: translateX(-2px); } 100% { transform: none; } }
+@keyframes ui-gl-invert { 0%, 60% { filter: invert(1); } 61%, 100% { filter: none; } }
+@keyframes ui-gl-scan { 0% { top: 0; } 100% { top: calc(100% - 2px); } }
+.still .ui-key:is(.ui-gl-chroma, .ui-gl-shear, .ui-gl-invert, .ui-gl-scan) { animation: none; filter: none; text-shadow: none; }

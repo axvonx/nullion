@@ -1,0 +1,8 @@
+.tier { font-family: var(--display); font-size: 11px; }
+.tier-off-by-one, [data-tier='off-by-one'] { color: var(--t-offbyone); }
+.tier-womm, [data-tier='womm'] { color: var(--t-womm); }
+.tier-npe, [data-tier='npe'] { color: var(--t-npe); }
+.tier-leak, [data-tier='leak'] { color: var(--t-leak); }
+.tier-race, [data-tier='race'] { color: var(--t-race); }
+.tier-heisenbug, [data-tier='heisenbug'] { color: var(--t-heisenbug); }
+.tier-bitflip, [data-tier='bitflip'] { color: var(--t-bitflip); }

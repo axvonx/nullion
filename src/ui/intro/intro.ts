@@ -59,7 +59,7 @@ const LETTER_S = 0.11;
 const TYPED_TAIL_S = 0.27;
 /** The light has opened enough to read the prompt: its clock starts here, seconds into `start`. */
 const PLAY_AT_S = 0.75;
-/** CSS px the Ready button's slices reach below its face, fanned out under the mouse (`.ui-key--primary` in style.css). */
+/** CSS px the Ready button's slices reach below its face, fanned out under the mouse (`.ui-key--primary` in ui/chrome/keys.css). */
 export const SLICES = 12;
 /** Frames the world draws behind the black before the film starts, so its first (slow) one isn't seen. */
 const WARM_FRAMES = 8;

@@ -1,0 +1,61 @@
+/* The scene is the world; everything else floats in it. */
+.scene {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 0;
+  display: block;
+  image-rendering: pixelated;
+  background: #000;
+}
+
+/*
+ * Floating Debugger Chrome panels & chips (docs/ui-style.md §3):
+ * near-opaque obsidian fill, hard 2px black edge, 1px inner rule, and stepped downward stack-frame slices.
+ */
+.panel, .chip {
+  position: fixed;
+  z-index: 1;
+  background: var(--panel-fill);
+  border: 2px solid #000;
+}
+.panel {
+  box-shadow:
+    inset 0 0 0 1px var(--rule),
+    0 3px 0 0 #000,
+    0 6px 0 0 var(--stack-slice-1),
+    0 8px 0 0 #000;
+}
+.chip {
+  box-shadow:
+    inset 0 0 0 1px var(--rule),
+    0 2px 0 0 #000,
+    0 4px 0 0 var(--stack-slice-2),
+    0 6px 0 0 #000;
+}
+
+/*
+ * Floating: every panel bobs gently (each on its own phase) and lags with the scene's speed (--lag, set by the HUD).
+ * `translate` carries the lag and `transform` the bob, so they compose. All of it stops under .still (reduced motion).
+ */
+.float {
+  animation: bob 7s ease-in-out infinite;
+}
+.bar-left { animation-duration: 8.5s; animation-delay: -2s; }
+@keyframes bob {
+  0%, 100% { transform: translate(0, 0); }
+  30% { transform: translate(1px, -3px); }
+  65% { transform: translate(-1px, 2px); }
+}
+
+/* Settle: a panel whose content changed dips and lands. */
+.console.settle { animation: settle 420ms cubic-bezier(.2,1.6,.4,1), bob 7s ease-in-out 420ms infinite; }
+@keyframes settle {
+  0% { transform: translate(0, 6px); }
+  100% { transform: translate(0, 0); }
+}
+.settle-in { animation: settle-in 260ms ease-out; }
+@keyframes settle-in {
+  0% { opacity: 0; transform: translate(0, 3px); }
+  100% { opacity: 1; transform: none; }
+}

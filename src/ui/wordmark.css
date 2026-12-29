@@ -1,0 +1,16 @@
+/* The build's version at the foot of Title, Settings & End Card (Silkscreen 9px; docs/ui-style.md §8). */
+.build-tag {
+  margin-top: 10px;
+  text-align: center;
+  font-family: var(--display);
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+.build-tag .build-wm { margin-right: 4px; }
+.build-tag .wordmark-cv { opacity: 0.85; }
+.title-build { margin-top: 6px; }
+
+/* The title's pixel face wherever the word "nullion" (or a number beside it) shows up: crisp, never smoothed. */
+.wordmark-cv { image-rendering: pixelated; display: inline-block; vertical-align: middle; max-width: 100%; height: auto; }

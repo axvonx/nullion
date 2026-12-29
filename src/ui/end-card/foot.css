@@ -1,0 +1,87 @@
+/* Lifetime stats on the end card: a centred heading over two boxed blocks, sized to be read at a glance. */
+.stats { margin: 22px 0 6px; padding-top: 18px; border-top: 2px solid var(--rule); }
+.stats[hidden] { display: none; }
+.stats-head { margin: 0 0 12px; font-family: var(--display); font-weight: normal; font-size: 16px; letter-spacing: 0.1em; text-transform: uppercase; text-align: center; color: var(--signal); }
+.stats-block { margin: 0 0 12px; padding: 12px 12px 10px; border: 1px solid var(--rule); background: rgba(255, 255, 255, 0.04); }
+.stats-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin: 0; text-align: center; }
+.stats-grid dd { margin: 0; font-size: 32px; color: var(--ink); line-height: 1; }
+.stats-grid dt { margin-top: 4px; font-size: 15px; color: var(--dim); line-height: 1.1; }
+.stats-dist { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; }
+.stats-dist li { display: grid; grid-template-columns: 16px 12.5em 1fr 2.4em; align-items: center; gap: 10px; }
+.sd-name { font-family: var(--display); font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sd-bar { height: 10px; background: rgba(255, 255, 255, 0.07); }
+.sd-bar i { display: block; height: 100%; background: currentColor; }
+.sd-n { text-align: right; font-size: 20px; color: var(--ink); }
+.stats-warn { margin: 6px 0 0; font-size: 17px; color: var(--fault, var(--coral)); }
+/* The share button is the card's main action: big, full width, with the next-stack countdown right under it. */
+.result-share { margin: 20px 0 0; text-align: center; }
+.share-big { display: flex; width: 100%; min-height: 54px; font-size: 16px; letter-spacing: 0.1em; }
+/* Endless from the end card (docs/ui-style.md §4.1 L4 Exaggerated Hero + glitch/pop/white-out). */
+.endless-go {
+  position: relative; overflow: visible;
+  display: flex; width: 100%; margin-top: 14px;
+  animation: endless-glitch 4.2s steps(1, end) infinite;
+}
+.endless-go[hidden] { display: none; }
+.endless-go::before {
+  content: attr(data-text); position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  color: #9cf0b0; opacity: 0; pointer-events: none; animation: endless-slice 4.2s steps(1, end) infinite;
+}
+/* The occasional scanline: one pass every other glitch cycle, mostly off. */
+.endless-go::after {
+  content: ''; position: absolute; left: 0; right: 0; height: 3px; top: -4px; pointer-events: none; opacity: 0;
+  background: rgba(216, 255, 228, 0.55); box-shadow: 0 0 6px rgba(78, 224, 138, 0.8);
+  animation: endless-scan 8.4s steps(1, end) infinite;
+}
+/* Mostly still; around 4% of the cycle the label splits colour and a slice shifts, twice, a beat apart. */
+@keyframes endless-glitch {
+  0%, 91%, 93.5%, 96%, 100% { text-shadow: 0 0 6px rgba(78, 224, 138, 0.55); }
+  92% { text-shadow: -2px 0 #ff5d73, 2px 0 var(--cyan); }
+  95% { text-shadow: 2px 0 #9cf0b0, -1px 0 var(--cyan); }
+}
+@keyframes endless-slice {
+  0%, 91.5%, 93%, 100% { opacity: 0; clip-path: none; transform: none; }
+  92% { opacity: 0.85; clip-path: inset(38% 0 40% 0); transform: translateX(-4px); }
+}
+@keyframes endless-scan {
+  0%, 44%, 50%, 100% { opacity: 0; top: -4px; }
+  45% { opacity: 1; top: 10%; }
+  46% { opacity: 1; top: 35%; }
+  47% { opacity: 1; top: 60%; }
+  48% { opacity: 0.8; top: 85%; }
+}
+/* A hover pop: one square pixel flying off the button's edge and fading in steps. */
+.endless-pop {
+  position: absolute; width: 4px; height: 4px; pointer-events: none; image-rendering: pixelated;
+  background: var(--pop, #4ee08a); box-shadow: 0 0 4px var(--pop, #4ee08a);
+  animation: endless-pop 520ms steps(5, end) forwards;
+}
+@keyframes endless-pop {
+  0% { transform: translate(0, 0) scale(1); opacity: 1; }
+  60% { opacity: 1; }
+  100% { transform: translate(var(--dx), var(--dy)) scale(0.5); opacity: 0; }
+}
+.endless-go.lit { animation: endless-white 650ms steps(8, end) forwards; color: #120f1c; }
+.endless-go.lit::before, .endless-go.lit::after { display: none; }
+@keyframes endless-white {
+  0% { background: #1b1630; color: var(--ink); }
+  100% { background: #fff; color: #fff; border-color: #fff; box-shadow: 0 0 24px 6px rgba(255, 255, 255, 0.7); }
+}
+.endless-whiteout {
+  position: fixed; inset: 0; z-index: 55; background: #fff; pointer-events: none; /* over Endless's last screen too */
+  transform-origin: 0 0; will-change: transform;
+  transition: transform 420ms cubic-bezier(0.5, 0, 0.75, 0);
+}
+.endless-whiteout.full { transform: none !important; }
+.still .endless-go, .still .endless-go::before, .still .endless-go::after, .still .endless-go.lit { animation: none; }
+.still .endless-pop { display: none; }
+.endless-best { margin-top: 10px; font-size: 20px; color: var(--ink); }
+.endless-back { display: flex; width: min(320px, 100%); margin: 12px auto 6px; }
+.endless-back[hidden] { display: none; }
+.endless-best.is-new { color: var(--signal); }
+/* The backtrace's heading, in the stats heading's face; the countdown sits under it in the small caps it used to wear. */
+.eod-h { margin: 6px 0 4px; font-family: var(--display); font-size: 16px; letter-spacing: 0.1em; text-transform: uppercase; text-align: center; color: var(--signal); }
+.next-day { margin: 0 0 8px; font-family: var(--display); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; text-align: center; color: var(--dim); }
+.result-links { margin-top: 14px; font-size: 17px; color: var(--dim); text-align: center; }
+.issue-link { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.issue-link:hover { color: var(--signal); }

@@ -1,0 +1,51 @@
+/* Sizes and line heights match src/ui/reveal/reveal-layout.ts, which places these boxes. */
+.rv-answer { font-size: var(--answer-px); line-height: 1.15; color: var(--ink); overflow-wrap: anywhere; }
+.rv-answer:empty { display: none; }
+/* The reveal lets clicks through to the world (props), but its words take them, so they can be selected and copied
+   and the answer's search link (.wiki-ref) clicked (owner, 2026-12-14). Folded away, they let clicks through again. */
+.rv-answer, .rv-line { pointer-events: auto; user-select: text; }
+.reveal.stowed :is(.rv-answer, .rv-line) { pointer-events: none; }
+.rv-line { margin-top: 2px; font-size: var(--line-px); line-height: 1.15; color: #cfcbd8; }
+.reveal[data-tier='off-by-one'] .rv-name { color: var(--t-offbyone); }
+.reveal[data-tier='womm'] .rv-name { color: var(--t-womm); }
+.reveal[data-tier='npe'] .rv-name { color: var(--t-npe); }
+.reveal[data-tier='leak'] .rv-name { color: var(--t-leak); }
+.reveal[data-tier='race'] .rv-name { color: var(--t-race); }
+.reveal[data-tier='heisenbug'] .rv-name { color: var(--t-heisenbug); }
+.reveal[data-tier='bitflip'] .rv-name { color: var(--t-bitflip); }
+/* Each tier's name then acts out its bug: src/ui/reveal/tier-name-fx.ts and .css. */
+/* The watchdog's reveal is lower-key: smaller and quieter. */
+.reveal.low-key .rv-name { color: var(--fault); }
+.reveal.in .rv-name { animation: reveal-pop 260ms steps(4, end); transform-origin: 50% 100%; }
+.reveal.in .rv-body { animation: fade-in 260ms linear; }
+.reveal.out { opacity: 0; transition: opacity 200ms linear; }
+@keyframes reveal-pop {
+  0% { opacity: 0; transform: scale(0.85); }
+  100% { opacity: 1; transform: none; }
+}
+/* Reduced motion: a static reveal that only fades in and out. */
+.still .reveal.in .rv-name, .still .reveal.in .rv-body { animation: fade-in 250ms linear; }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* "Unwind further": while the reveal is up, the whole console collapses into just this stacked CTA key. */
+.rv-next { display: none; }
+#app.unwinding .console {
+  width: min(360px, calc(calc(100vw / var(--ui, 1)) - 32px));
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  opacity: 1;
+  filter: none;
+  overflow: visible;
+}
+#app.unwinding .console > :not(.prompt-line) { display: none; }
+#app.unwinding .prompt-line > :not(.rv-next):not(.rv-show) { display: none; }
+#app.unwinding .prompt-line,
+#app.unwinding.scroll-mode .prompt-line { display: flex; margin-top: 0; border-bottom: 0; outline: 0; }
+#app.unwinding .prompt-line .rv-next {
+  display: inline-flex;
+  flex: 1;
+  min-height: 48px;
+  font-size: 14px;
+}

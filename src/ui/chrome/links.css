@@ -1,0 +1,3 @@
+/* Names that explain themselves: a link to their reference page, looking like the text it replaces until hovered. */
+.wiki-ref { color: inherit; text-decoration: none; cursor: help; }
+.wiki-ref:hover, .wiki-ref:focus-visible { text-decoration: underline dotted; text-underline-offset: 3px; outline: none; }

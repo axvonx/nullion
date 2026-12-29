@@ -1,5 +1,4 @@
 // @vitest-environment happy-dom
-import { readFileSync } from 'node:fs';
 import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { PROMPTS_PER_DAY } from '#src/core/layers';
 import { TIERS, TIER_IDS } from '#src/core/tiers';
@@ -10,6 +9,7 @@ import { bankTestSet } from '#src/test-support/bank-set';
 import { Hud } from '#src/ui/hud';
 import { TUTORIAL_QUESTION, loadTutorialAnswerSet } from '#src/ui/tutorial';
 import { NAME, ORDER, SHOTS, layoutFor, rowsOf } from './film';
+import { gameCss } from '#src/test-support/stylesheets';
 import { INTRO_ANSWER, SLICES, introWords } from './intro';
 
 const SET = await bankTestSet();
@@ -261,7 +261,7 @@ describe('the first-run intro', () => {
 
 describe('the intro’s film', () => {
   it('allows for all of the Ready button’s slices, so the brackets never touch them', () => {
-    const css = readFileSync('src/style.css', 'utf8');
+    const css = gameCss();
     const reach = ['.ui-key--primary {', '.ui-key--primary:hover:not(:disabled) {'].map((sel) => {
       const at = css.indexOf(`\n${sel}`);
       expect(at, sel).toBeGreaterThan(0);

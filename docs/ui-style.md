@@ -22,7 +22,7 @@ Nullion's UI already has a strong, original identity—quiet dark debugger chrom
 
 ## 2. Core Tokens
 
-All Debugger Chrome surfaces draw from the token block on `:root` at the top of `src/style.css`: surfaces and edges
+All Debugger Chrome surfaces draw from the token block on `:root` in `src/ui/chrome/tokens.css`: surfaces and edges
 (`--bezel`, `--panel-fill`, `--rule`, `--ink`, `--dim`), semantic signals (`--signal` amber, `--fault`, `--ok`, `--sys`),
 stack-shadow slices (`--stack-slice-1`, `--stack-slice-2`), one colour per tier (`--t-*`) and the two chrome fonts
 (`--display`, `--body`). Use a token, never a literal copy of its value.
@@ -47,7 +47,7 @@ Nullion is a game about pushing stack frames. Instead of generic soft blurs or a
 
 ## 4. Button Primitives (Family C · Stacked Memory Frames)
 
-Every Debugger Chrome button is one of **4 core primitives + 1 hero slot** (`src/style.css`, "Debugger Chrome Button
+Every Debugger Chrome button is one of **4 core primitives + 1 hero slot** (`src/ui/chrome/keys.css`, "Debugger Chrome Button
 Primitives"). There is no global `button {}` style, so non-key buttons (`.bt-row`, `.cc-end`, the Card Catalog's) inherit nothing.
 
 ### 4.1 CSS primitives

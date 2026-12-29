@@ -1,0 +1,31 @@
+/*
+ * Hide / show the end card, like the reveal's: hidden, the card folds down into a slim "show" bar (as wide as the card)
+ * and the world behind it can be looked at and clicked; showing pops the card back up.
+ */
+.eod-hide {
+  display: flex;
+  width: min(180px, 100%);
+  margin: 18px auto 4px;
+}
+/* A flat key: no stacked slice under it, pressed or not. */
+.eod-hide, .eod-hide:active:not(:disabled) { box-shadow: none; }
+.eod-show {
+  display: flex;
+  width: 100%;
+  min-height: 36px;
+  padding: 6px 16px;
+  margin-top: 0;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  animation: fade-in 160ms linear;
+}
+.eod-show[hidden] { display: none; }
+.result.folding .eod-body { animation: eod-fold 180ms steps(4, end) forwards; pointer-events: none; }
+@keyframes eod-fold {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: translateY(calc(30vh / var(--ui, 1))) scale(0.2); }
+}
+.result.stowed .eod-body { display: none; }
+.eod-body.back { animation: reveal-back 280ms steps(6, end); }
+.still .result.folding .eod-body { animation: none; opacity: 0; }
+.still .eod-body.back { animation: fade-in 200ms linear; }
