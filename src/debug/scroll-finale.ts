@@ -1,5 +1,5 @@
-import { rulesFor } from '../core/modes';
-import { sameShape, store } from '../storage';
+import { rulesFor } from '#src/core/modes';
+import { sameShape, store } from '#src/storage';
 
 /**
  * Debug build only: scrolling to the bottom of Endless in scroll-only mode plays the Singularity finale, the same way

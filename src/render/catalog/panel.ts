@@ -2,7 +2,7 @@ import {
   type BufferGeometry, CircleGeometry, ConeGeometry, CylinderGeometry, ExtrudeGeometry, Group, Mesh, MeshStandardMaterial, type Object3D, PlaneGeometry, Shape, SphereGeometry, type Texture,
   Vector3,
 } from 'three';
-import type { ManualRarity } from '../../game/manual';
+import type { ManualRarity } from '#src/game/manual';
 import { block, clamp, holder, type Pen2D, placed, sheet, texture, thing, weld } from './kit';
 import { badge, BLUE, fitted, LABEL, paper, RED, SERIF } from './paper';
 import { write } from './pen';

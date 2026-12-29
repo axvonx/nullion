@@ -1,12 +1,12 @@
-import type { LayerId, StackMode } from '../core/layers';
-import { layersFor } from '../core/modes';
-import { enforce } from '../core/enforce';
-import type { Game } from '../game/game';
-import type { Scene } from '../render/scene';
-import { Dive } from '../render/world3d/dive';
-import type { RoomSource } from '../render/world3d/files';
-import { crossingInto } from '../render/world3d/crossings';
-import { mountWorld } from '../render/world3d/mount';
+import type { LayerId, StackMode } from '#src/core/layers';
+import { layersFor } from '#src/core/modes';
+import { enforce } from '#src/core/enforce';
+import type { Game } from '#src/game/game';
+import type { Scene } from '#src/render/scene';
+import { Dive } from '#src/render/world3d/dive';
+import type { RoomSource } from '#src/render/world3d/files';
+import { crossingInto } from '#src/render/world3d/crossings';
+import { mountWorld } from '#src/render/world3d/mount';
 import { clock } from './world3d-clock';
 import { mountViewer } from './world3d-viewer';
 

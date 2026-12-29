@@ -1,7 +1,7 @@
 import { existsSync } from 'node:fs';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { LAYERS } from '../core/layers';
-import { CROSSINGS, crossingInto } from '../render/world3d/crossings';
+import { LAYERS } from '#src/core/layers';
+import { CROSSINGS, crossingInto } from '#src/render/world3d/crossings';
 import { SoundEngine } from './sound';
 import { WAY_SOUNDS } from './ways';
 

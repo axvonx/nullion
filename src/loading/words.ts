@@ -1,5 +1,5 @@
 import LOADING from 'virtual:writing/loading';
-import { textOf } from '../text-of';
+import { textOf } from '#src/text-of';
 
 /** The loading screen's words, and only those: the whole catalog comes with the game. */
 const { text } = textOf(LOADING);

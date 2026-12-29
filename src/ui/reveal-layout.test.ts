@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { LAYERS } from '../core/layers';
-import { TIERS, TIER_IDS } from '../core/tiers';
-import { LAYER_ART } from '../layers';
-import { cursorRow, cursorSinkRows, markExtentY, pixelScale } from '../render/cursor-geom';
+import { LAYERS } from '#src/core/layers';
+import { TIERS, TIER_IDS } from '#src/core/tiers';
+import { LAYER_ART } from '#src/layers/index';
+import { cursorRow, cursorSinkRows, markExtentY, pixelScale } from '#src/render/cursor-geom';
 import { CHIPS_BOTTOM, LINE_TAIL_MIN, NAME_LINE, ONE_LINE_FLOOR, lineLayout, overlaps, revealLayout } from './reveal-layout';
 
 // Mirror the HUD's copy without importing it (it builds DOM): the longest lines it can show.

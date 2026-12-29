@@ -1,7 +1,7 @@
 import { readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import type { LayerId } from '../../core/layers';
-import { ROOM_CAST } from '../../game/manual-registry';
+import type { LayerId } from '#src/core/layers';
+import { ROOM_CAST } from '#src/game/manual-registry';
 import castPlatesJson from './cast-plates.json';
 import look from './look.json';
 import manifestJson from './models.json';

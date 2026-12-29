@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { layersFor } from '../../core/modes';
+import { layersFor } from '#src/core/modes';
 import { Dive } from './dive';
 import { PACKED } from './files';
 import { Room } from './room';

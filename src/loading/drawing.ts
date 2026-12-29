@@ -1,5 +1,5 @@
-import type { Framing } from '../render/world3d/files';
-import { DRAWN, drawnScale, type Picture } from '../render/world3d/picture';
+import type { Framing } from '#src/render/world3d/files';
+import { DRAWN, drawnScale, type Picture } from '#src/render/world3d/picture';
 
 /**
  * A room that draws itself: blueprint lines, then clay, then colour, then light, thing by thing. The pictures are taken

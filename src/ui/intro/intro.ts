@@ -1,13 +1,13 @@
 import './intro.css';
-import { enforce } from '../../core/enforce';
-import { PROMPTS_PER_DAY } from '../../core/layers';
-import { TIERS, TIER_IDS, type TierId } from '../../core/tiers';
-import type { IntroBeat } from '../../audio/intro-sounds';
-import { sound } from '../../audio/sound';
-import { reducedMotion } from '../../looks';
-import { NUDGE_MAX_X, pixelScale } from '../../render/cursor-geom';
-import { text } from '../../text';
-import { toCss, uiZoom } from '../ui-scale';
+import { enforce } from '#src/core/enforce';
+import { PROMPTS_PER_DAY } from '#src/core/layers';
+import { TIERS, TIER_IDS, type TierId } from '#src/core/tiers';
+import type { IntroBeat } from '#src/audio/intro-sounds';
+import { sound } from '#src/audio/sound';
+import { reducedMotion } from '#src/looks';
+import { NUDGE_MAX_X, pixelScale } from '#src/render/cursor-geom';
+import { text } from '#src/text';
+import { toCss, uiZoom } from '#src/ui/ui-scale';
 import { panelTall, type Box } from './cells';
 import { ANSWER_AT, DIM_AT, NAME, ORDER, SHOTS, buttonTop, layoutFor, type Layout, type Shot, type ShotId, type Stage, type Words } from './film';
 

@@ -1,8 +1,8 @@
-import { enforce } from '../../core/enforce';
-import { MANUAL_RARITIES, type ManualEntry, type ManualSighting } from '../../game/manual';
-import { reducedMotion } from '../../looks';
-import { text } from '../../text';
-import { manualIconSvg } from '../manual-icon';
+import { enforce } from '#src/core/enforce';
+import { MANUAL_RARITIES, type ManualEntry, type ManualSighting } from '#src/game/manual';
+import { reducedMotion } from '#src/looks';
+import { text } from '#src/text';
+import { manualIconSvg } from '#src/ui/manual-icon';
 import { button, isSecondFinger, make, whenLetGo } from './dom';
 import { fitIn, type LivePlate } from './live';
 

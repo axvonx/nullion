@@ -1,6 +1,6 @@
-import { tuneOf, type Tune } from '../../game/music';
-import type { StackMode } from '../../core/layers';
-import { PLAYERS, REST, trackOf, type Player, type Track } from '../../audio/tracks';
+import { tuneOf, type Tune } from '#src/game/music';
+import type { StackMode } from '#src/core/layers';
+import { PLAYERS, REST, trackOf, type Player, type Track } from '#src/audio/tracks';
 import type { DayMusic } from './room';
 
 /** What to play instead of the day's own (debug). */

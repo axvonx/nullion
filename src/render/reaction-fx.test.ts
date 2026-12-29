@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { TIER_IDS } from '../core/tiers';
+import { TIER_IDS } from '#src/core/tiers';
 import { bufferBlock, CASCADE, LANDING_GRACE_MS, NULLION_BANNER, PAGE_FAULT, PAGE_FAULT_MS, REACTION_MS, pageCovers, LEAD_MS, WOMM, reactionAlive, reactionFrame, roomReaction } from './reaction-fx';
 
 const timeline = (tier: (typeof TIER_IDS)[number], sustained: boolean, reduced: boolean, until = 6000) => {

@@ -1,6 +1,6 @@
 /** Layer `bytecode`: Parsed syntax trees and virtual instructions before execution. */
 import { runtime } from './runtime';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const bytecode: LayerArt = {

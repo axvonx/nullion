@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { layersFor } from '../core/modes';
+import { layersFor } from '#src/core/modes';
 import { LETTERS } from './pixel-letters';
 
 describe('the pixel face for layer names', () => {

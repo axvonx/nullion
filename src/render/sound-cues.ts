@@ -1,4 +1,4 @@
-import { enforce } from '../core/enforce';
+import { enforce } from '#src/core/enforce';
 
 /**
  * Sound cues (docs/sound.md, "Seeing sound"): the flourish that greets you in a new layer is seen as well as heard. A

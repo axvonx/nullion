@@ -1,5 +1,5 @@
-import { rng } from '../core/day';
-import type { StackMode } from '../core/layers';
+import { rng } from '#src/core/day';
+import type { StackMode } from '#src/core/layers';
 
 /**
  * Which days have a critter that plays a tune, and which tune (docs/sound.md, "Critters that play"). Who plays it depends on who is

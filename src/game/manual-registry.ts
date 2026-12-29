@@ -1,8 +1,8 @@
 import manualFiles from 'virtual:manual-files';
-import { enforce } from '../core/enforce';
-import type { LayerId } from '../core/layers';
-import { MANUAL_RARITY_IDS, manualPathParts, parseManualFile, type ManualEntry } from '../data/manual-format';
-import cast from '../render/world3d/cast.json';
+import { enforce } from '#src/core/enforce';
+import type { LayerId } from '#src/core/layers';
+import { MANUAL_RARITY_IDS, manualPathParts, parseManualFile, type ManualEntry } from '#src/data/manual-format';
+import cast from '#src/render/world3d/cast.json';
 
 /**
  * Loads the Field Manual from writing/manual/<layer>/<id>.md (grammar: src/data/manual-format.ts) and checks it against the

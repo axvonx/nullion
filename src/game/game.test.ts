@@ -1,11 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { bankTestSet } from '../test-support/bank-set';
-import { ANSWER_MS, ENDLESS_HEARTS, ENDLESS_HEART_REFILL_FRAMES, rulesFor } from '../core/modes';
+import { bankTestSet } from '#src/test-support/bank-set';
+import { ANSWER_MS, ENDLESS_HEARTS, ENDLESS_HEART_REFILL_FRAMES, rulesFor } from '#src/core/modes';
 import { Game, InvalidSaveError, READ_MS, hasAnswer } from './game';
-import type { AnswerSet } from '../core/answers';
+import type { AnswerSet } from '#src/core/answers';
 import { canPersistDaily, loadDaily, saveDaily } from './daily-save';
-import { browserBackend, openStore, type SaveStorage } from '../storage';
-import { MemStorage } from '../test-support/mem-storage';
+import { browserBackend, openStore, type SaveStorage } from '#src/storage';
+import { MemStorage } from '#src/test-support/mem-storage';
 
 const set = await bankTestSet();
 

@@ -1,4 +1,4 @@
-import made from './stage/audio-driver.json';
+import made from '#src/audio/stage/audio-driver.json';
 import url from './stage/audio-driver.m4a?url&no-inline';
 import { laidOut, type Track } from './tracks';
 

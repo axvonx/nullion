@@ -1,16 +1,16 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { STACK_ORDER, type LayerId } from '../../core/layers';
-import { sound } from '../../audio/sound';
-import { homes } from '../../game/catalog-file';
-import { MANUAL_ENTRIES, manualStore } from '../../game/manual';
-import { SLAM, STILL } from '../../game/stuck';
-import { DEFAULT_PREFS, prefs } from '../../prefs';
-import type { Front } from '../../render/catalog/front';
-import type { Page } from '../../render/catalog/opened';
-import { Missing } from '../../render/models/missing';
-import { store } from '../../storage';
-import { text } from '../../text';
+import { STACK_ORDER, type LayerId } from '#src/core/layers';
+import { sound } from '#src/audio/sound';
+import { homes } from '#src/game/catalog-file';
+import { MANUAL_ENTRIES, manualStore } from '#src/game/manual';
+import { SLAM, STILL } from '#src/game/stuck';
+import { DEFAULT_PREFS, prefs } from '#src/prefs';
+import type { Front } from '#src/render/catalog/front';
+import type { Page } from '#src/render/catalog/opened';
+import { Missing } from '#src/render/models/missing';
+import { store } from '#src/storage';
+import { text } from '#src/text';
 import { PLACE } from './place';
 
 /** The wall without its pictures: what it was told, and hooks that answer at once. */
@@ -22,7 +22,7 @@ interface FakeWall {
   out: number;
   disposed: boolean;
 }
-vi.mock('../../render/catalog/wall', () => ({
+vi.mock('#src/render/catalog/wall', () => ({
   Wall: class {
     list: Front[] = []; strained: number[] = []; out = -1; picked = -1; over = -1; cols = 5; at = 0; goal = 0; rowPx = 100; rolling = false; calm = false; disposed = false; view = {}; hub = [0, 0];
     panel = { invite() {}, twist() {}, drop: () => 0 };
@@ -49,7 +49,7 @@ const narrow = vi.hoisted(() => ({ on: false }));
 /** What the pointer is over. */
 const aim = vi.hoisted(() => ({ at: { at: 'nothing' } as object }));
 const files = vi.hoisted(() => ({ get: () => Promise.resolve({}) as Promise<unknown> }));
-vi.mock('../../render/catalog/stuff', () => ({ stuffFiles: () => files.get() }));
+vi.mock('#src/render/catalog/stuff', () => ({ stuffFiles: () => files.get() }));
 
 const { FieldManual } = await import('./manual');
 

@@ -1,10 +1,10 @@
-import { sound } from '../../audio/sound';
-import { enforce } from '../../core/enforce';
-import { STACK_ORDER, type LayerId } from '../../core/layers';
-import { manualEntryById, manualStore, type ManualEntry } from '../../game/manual';
-import { homeLayer } from '../../game/manual-book';
-import { drawers, type Drawer, type Filing } from '../../game/manual-file';
-import { text } from '../../text';
+import { sound } from '#src/audio/sound';
+import { enforce } from '#src/core/enforce';
+import { STACK_ORDER, type LayerId } from '#src/core/layers';
+import { manualEntryById, manualStore, type ManualEntry } from '#src/game/manual';
+import { homeLayer } from '#src/game/manual-book';
+import { drawers, type Drawer, type Filing } from '#src/game/manual-file';
+import { text } from '#src/text';
 import { INTRO } from './card';
 import { make, Switch } from './dom';
 import { DrawerView, type Order } from './drawer';

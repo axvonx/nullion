@@ -1,4 +1,4 @@
-import { enforce } from '../core/enforce';
+import { enforce } from '#src/core/enforce';
 
 export interface ModalOptions {
   id: string;

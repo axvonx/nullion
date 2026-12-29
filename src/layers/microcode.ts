@@ -1,5 +1,5 @@
 /** Layer `microcode`: the core's own firmware, the ROM sequences behind complex instructions and the patches to them. */
-import { text } from '../text';
+import { text } from '#src/text';
 import { drivers } from './drivers';
 import type { LayerArt } from './types';
 import { uarch } from './uarch';

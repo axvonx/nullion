@@ -1,7 +1,7 @@
-import type { LayerId } from '../../core/layers';
-import { manualStore, type ManualEntry } from '../../game/manual';
-import { unread } from '../../game/manual-file';
-import { text } from '../../text';
+import type { LayerId } from '#src/core/layers';
+import { manualStore, type ManualEntry } from '#src/game/manual';
+import { unread } from '#src/game/manual-file';
+import { text } from '#src/text';
 import { button, make, searchBox } from './dom';
 import { Results } from './results';
 

@@ -1,23 +1,23 @@
 // @vitest-environment happy-dom
 import { readdirSync, readFileSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { STACK_ORDER, type LayerId } from '../../core/layers';
-import { MANUAL_ENTRIES, manualEntryById, manualStore } from '../../game/manual';
-import { homeLayer, layerName } from '../../game/manual-book';
-import { drawers, unread } from '../../game/manual-file';
-import { ROOM_CAST } from '../../game/manual-registry';
-import { DEFAULT_PREFS, prefs } from '../../prefs';
-import castPlates from '../../render/models/cast-plates.json';
-import { store } from '../../storage';
-import { listeningOnWindow } from '../../test-support/window-listeners';
+import { STACK_ORDER, type LayerId } from '#src/core/layers';
+import { MANUAL_ENTRIES, manualEntryById, manualStore } from '#src/game/manual';
+import { homeLayer, layerName } from '#src/game/manual-book';
+import { drawers, unread } from '#src/game/manual-file';
+import { ROOM_CAST } from '#src/game/manual-registry';
+import { DEFAULT_PREFS, prefs } from '#src/prefs';
+import castPlates from '#src/render/models/cast-plates.json';
+import { store } from '#src/storage';
+import { listeningOnWindow } from '#src/test-support/window-listeners';
 import { LivePlate } from './live';
 import { FieldManual } from './manual';
 import { PLACE } from './place';
 
 // No model arrives unless a test has one: what a page and a card do is the same, and nothing is fetched.
 const models = vi.hoisted(() => ({ one: null as unknown }));
-vi.mock('../../render/models/files', async (real) => ({ ...(await real<typeof import('../../render/models/files')>()), loadModel: () => (models.one ? Promise.resolve(models.one) : new Promise(() => undefined)) }));
-vi.mock('../../render/models/look', () => ({ ModelLook: class { lost = false; dispose() {} draw() {} } }));
+vi.mock('#src/render/models/files', async (real) => ({ ...(await real<typeof import('#src/render/models/files')>()), loadModel: () => (models.one ? Promise.resolve(models.one) : new Promise(() => undefined)) }));
+vi.mock('#src/render/models/look', () => ({ ModelLook: class { lost = false; dispose() {} draw() {} } }));
 
 const q = <T extends HTMLElement = HTMLElement>(sel: string) => document.querySelector<T>(sel)!, qa = (sel: string) => [...document.querySelectorAll<HTMLElement>(sel)];
 const place = () => store.record('manual.spread', PLACE);

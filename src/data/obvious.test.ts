@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildAnswerSet } from '../core/answers';
+import { buildAnswerSet } from '#src/core/answers';
 import { BANK_INDEX, BANK_QUESTIONS, categoryTerms, loadBankCategory, loadBankTerms } from './bank';
 
 /**

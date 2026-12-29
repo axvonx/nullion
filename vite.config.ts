@@ -3,7 +3,7 @@ import { createReadStream, existsSync, readdirSync, readFileSync } from 'node:fs
 import { extname, resolve, sep } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { configDefaults, defineConfig, type Plugin } from 'vitest/config';
-import { parseWritingFile } from './src/data/writing-format';
+import { parseWritingFile } from '#src/data/writing-format';
 
 const WRITING_DIR = resolve(import.meta.dirname, 'writing');
 const MANUAL_DIR = resolve(WRITING_DIR, 'manual');

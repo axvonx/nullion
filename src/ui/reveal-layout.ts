@@ -1,5 +1,5 @@
-import { clamp } from '../core/math';
-import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
+import { clamp } from '#src/core/math';
+import { TIERS, TIER_IDS, type TierId } from '#src/core/tiers';
 
 /**
  * Layout of the tier reveal, as pure maths (CSS pixels, no DOM), so it can be unit-tested

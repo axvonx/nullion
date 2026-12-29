@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { openStore } from '../storage';
-import { MemStorage } from '../test-support/mem-storage';
+import { openStore } from '#src/storage';
+import { MemStorage } from '#src/test-support/mem-storage';
 import { MAX_MISSES, clearMisses, loadMisses, missesMarkdown, recordMiss } from './misses';
 
 describe('missed-guesses log', () => {

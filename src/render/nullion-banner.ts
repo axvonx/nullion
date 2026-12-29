@@ -1,7 +1,7 @@
 import { hash } from './art-common';
 import type { NullionBannerState } from './reaction-fx';
 import type { Surface } from './surface';
-import { CELL_H, CELL_W, layoutWord, wordWidth } from '../ui/wordmark';
+import { CELL_H, CELL_W, layoutWord, wordWidth } from '#src/ui/wordmark';
 
 /**
  * Reusable offscreen cache for the stepped ~12Hz banner frame so identical ticks (and the entire locked/frozen

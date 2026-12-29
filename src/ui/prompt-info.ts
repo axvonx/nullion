@@ -1,6 +1,6 @@
-import { enforce } from '../core/enforce';
-import type { AnswerSource, PromptChips } from '../data/bank';
-import { text } from '../text';
+import { enforce } from '#src/core/enforce';
+import type { AnswerSource, PromptChips } from '#src/data/bank';
+import { text } from '#src/text';
 import './prompt-info.css';
 
 /**

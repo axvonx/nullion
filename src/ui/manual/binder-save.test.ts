@@ -1,18 +1,18 @@
 // @vitest-environment happy-dom
 import { describe, expect, it, vi } from 'vitest';
-import { ManualStore, manualEntryById } from '../../game/manual';
-import { layerName } from '../../game/manual-book';
-import { drawers } from '../../game/manual-file';
-import { MANUAL_V2 } from '../../game/manual-save';
-import { openStore } from '../../storage';
-import { MemStorage } from '../../test-support/mem-storage';
-import BINDER from './fixtures/binder-save.json';
+import { ManualStore, manualEntryById } from '#src/game/manual';
+import { layerName } from '#src/game/manual-book';
+import { drawers } from '#src/game/manual-file';
+import { MANUAL_V2 } from '#src/game/manual-save';
+import { openStore } from '#src/storage';
+import { MemStorage } from '#src/test-support/mem-storage';
+import BINDER from '#src/ui/manual/fixtures/binder-save.json';
 
 // The fixture was made by the binder itself, the day it was replaced (2026-12-25): what it listed with every third entry logged and every layer
 // reached, and the save it left. It cannot be made again. The pages of the 2D world's critters and props were taken out on 2026-12-28: the save
 // still has them, and they are neither shown nor counted.
-vi.mock('../../render/models/files', async (real) => ({ ...(await real<typeof import('../../render/models/files')>()), loadModel: () => new Promise(() => undefined) }));
-vi.mock('../../render/models/look', () => ({ ModelLook: class { lost = false; dispose() {} draw() {} } }));
+vi.mock('#src/render/models/files', async (real) => ({ ...(await real<typeof import('#src/render/models/files')>()), loadModel: () => new Promise(() => undefined) }));
+vi.mock('#src/render/models/look', () => ({ ModelLook: class { lost = false; dispose() {} draw() {} } }));
 
 const stays = (id: string) => manualEntryById(id) !== undefined;
 const seen = MANUAL_V2.decode((BINDER.save as Record<string, unknown>)['nullion.debug.manual.v2']).seen;
@@ -39,7 +39,7 @@ describe('a save made with the binder', () => {
     vi.resetModules(); // the store reads the save as it is imported
     localStorage.setItem(V2, JSON.stringify(saved[V2]));
     localStorage.setItem(SPREAD, JSON.stringify(saved[SPREAD]));
-    const { FieldManual } = await import('./manual'), { manualStore: loaded } = await import('../../game/manual');
+    const { FieldManual } = await import('./manual'), { manualStore: loaded } = await import('#src/game/manual');
     const m = new FieldManual(document.body);
     m.open();
     await vi.dynamicImportSettled();

@@ -1,9 +1,9 @@
-import type { AnswerSet, AnswerSetSource, Question } from '../core/answers';
-import { enforce } from '../core/enforce';
-import { CategoryIndex, isNonCanonical, normalize } from '../core/match';
-import { TIERS, type TierId } from '../core/tiers';
-import { BANK_INDEX, bankAcceptsFor, loadBankCategory } from '../data/bank';
-import type { Status } from '../data/bank-format';
+import type { AnswerSet, AnswerSetSource, Question } from '#src/core/answers';
+import { enforce } from '#src/core/enforce';
+import { CategoryIndex, isNonCanonical, normalize } from '#src/core/match';
+import { TIERS, type TierId } from '#src/core/tiers';
+import { BANK_INDEX, bankAcceptsFor, loadBankCategory } from '#src/data/bank';
+import type { Status } from '#src/data/bank-format';
 
 /**
  * Debug build only: the prompt desk's logic, DOM-free (the view is desk.ts). A guess is judged by the game's own

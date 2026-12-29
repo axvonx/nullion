@@ -1,4 +1,4 @@
-import { didNotLoad } from '../../data/chunk-load';
+import { didNotLoad } from '#src/data/chunk-load';
 
 /** What the Field Manual and its finder share as layers over the whole game: the focus, a press beside them, and files that come late. */
 

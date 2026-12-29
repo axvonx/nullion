@@ -1,7 +1,7 @@
 import { statSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { inPhrase, laidOut, MADE, REST, trackOf, type Player, type TrackId } from './tracks';
-import type { Tune } from '../game/music';
+import type { Tune } from '#src/game/music';
 
 const IDS = Object.keys(MADE) as TrackId[];
 const track = (id: TrackId, rest?: number) => trackOf(...(id.split('-') as [Player, Tune]), rest);

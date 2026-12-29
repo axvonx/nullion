@@ -1,6 +1,6 @@
-import { enforce } from '../../core/enforce';
-import type { IntroBeat } from '../../audio/intro-sounds';
-import { CELL_W, wordWidth } from '../wordmark';
+import { enforce } from '#src/core/enforce';
+import type { IntroBeat } from '#src/audio/intro-sounds';
+import { CELL_W, wordWidth } from '#src/ui/wordmark';
 import {
   AMBER, DIM, INK, VIOLET, arrive, become, blend, caret, centred, clamp, corners, dot, faint, hash, heave, hop, lay, leave, mix, mixBox, out, parting,
   panelLight, pour, put, puts, seg, smooth, spring, travel, type Box, type Ctx, type Letter,

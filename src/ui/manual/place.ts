@@ -1,6 +1,6 @@
-import { STACK_ORDER, type LayerId } from '../../core/layers';
-import { chapterNo } from '../../game/manual-book';
-import { InvalidRecord, store, type Codec } from '../../storage';
+import { STACK_ORDER, type LayerId } from '#src/core/layers';
+import { chapterNo } from '#src/game/manual-book';
+import { InvalidRecord, store, type Codec } from '#src/storage';
 
 /** Where the Field Manual was left: the layer whose drawer was open last, and the page that lay open on it. */
 export interface Place {

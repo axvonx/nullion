@@ -1,18 +1,18 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { STACK_ORDER, type LayerId } from '../../core/layers';
-import { MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '../../game/manual';
-import { layerName } from '../../game/manual-book';
-import { unread } from '../../game/manual-file';
-import { search } from '../../game/manual-search';
-import { DEFAULT_PREFS, prefs } from '../../prefs';
-import { store } from '../../storage';
+import { STACK_ORDER, type LayerId } from '#src/core/layers';
+import { MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '#src/game/manual';
+import { layerName } from '#src/game/manual-book';
+import { unread } from '#src/game/manual-file';
+import { search } from '#src/game/manual-search';
+import { DEFAULT_PREFS, prefs } from '#src/prefs';
+import { store } from '#src/storage';
 import { FieldManual } from './manual';
 import { PLACE } from './place';
 
 // The search line at the head of the manual, in the real manual and with its real pages. No model arrives.
-vi.mock('../../render/models/files', async (real) => ({ ...(await real<typeof import('../../render/models/files')>()), loadModel: () => new Promise(() => undefined) }));
-vi.mock('../../render/models/look', () => ({ ModelLook: class { lost = false; dispose() {} draw() {} } }));
+vi.mock('#src/render/models/files', async (real) => ({ ...(await real<typeof import('#src/render/models/files')>()), loadModel: () => new Promise(() => undefined) }));
+vi.mock('#src/render/models/look', () => ({ ModelLook: class { lost = false; dispose() {} draw() {} } }));
 
 const q = <T extends HTMLElement = HTMLElement>(sel: string) => document.querySelector<T>(sel)!, qa = (sel: string) => [...document.querySelectorAll<HTMLElement>(sel)];
 const isUp = (sel: string) => q(sel) !== null && !q(sel).closest('[hidden]');

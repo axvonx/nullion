@@ -1,5 +1,5 @@
-import { enforce } from './core/enforce';
-import { fillVars, parseWriting, type WritingString } from './data/writing-format';
+import { enforce } from '#src/core/enforce';
+import { fillVars, parseWriting, type WritingString } from '#src/data/writing-format';
 
 export type TextVars = Record<string, string | number>;
 

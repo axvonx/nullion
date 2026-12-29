@@ -3,6 +3,13 @@
   "private": true,
   "version": "0.51.0-alpha",
   "type": "module",
+  "imports": {
+    "#src/*.json": "./src/*.json",
+    "#src/*.css": "./src/*.css",
+    "#src/*": "./src/*.ts",
+    "#bank/*": "./bank/*",
+    "#writing/*": "./writing/*"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

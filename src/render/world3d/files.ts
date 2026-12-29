@@ -1,7 +1,7 @@
-import { enforce } from '../../core/enforce';
-import type { LayerId } from '../../core/layers';
+import { enforce } from '#src/core/enforce';
+import type { LayerId } from '#src/core/layers';
 import manifest from './rooms.json';
-import { progress } from '../../loading/progress';
+import { progress } from '#src/loading/progress';
 
 /**
  * The rooms' packed files (scripts/world3d/pack.mjs writes them and rooms.json; public/world/). A room is one module in

@@ -1,5 +1,5 @@
-import { normalize } from '../core/match';
-import type { TierId } from '../core/tiers';
+import { normalize } from '#src/core/match';
+import type { TierId } from '#src/core/tiers';
 import type { BankEntry } from './bank-format';
 
 /**

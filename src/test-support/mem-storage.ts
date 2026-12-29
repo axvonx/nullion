@@ -1,4 +1,4 @@
-import type { SaveStorage } from '../storage';
+import type { SaveStorage } from '#src/storage';
 
 /** A Map-backed stand-in for localStorage. `full` makes every write throw the browser's quota error. */
 export class MemStorage implements SaveStorage {

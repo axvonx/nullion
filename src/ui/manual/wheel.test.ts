@@ -1,8 +1,8 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { across as onCurve } from '../../game/drum';
-import type { Drawer } from '../../game/manual-file';
-import { DEFAULT_PREFS, prefs } from '../../prefs';
+import { across as onCurve } from '#src/game/drum';
+import type { Drawer } from '#src/game/manual-file';
+import { DEFAULT_PREFS, prefs } from '#src/prefs';
 import { Wheel } from './wheel';
 
 const drawer = (i: number, o: Partial<Drawer> = {}): Drawer => ({ id: `d${i}`, name: `Drawer ${i + 1}`, sealed: false, unread: false, entries: [], ...o });

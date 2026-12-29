@@ -1,6 +1,6 @@
-import { enforce } from '../core/enforce';
-import { TIER_INK, type TierId } from '../core/tiers';
-import { reducedMotion } from '../looks';
+import { enforce } from '#src/core/enforce';
+import { TIER_INK, type TierId } from '#src/core/tiers';
+import { reducedMotion } from '#src/looks';
 
 /**
  * Rarity icons: each tier is its bug, acted out (the achievements design session, 2026-12-03).

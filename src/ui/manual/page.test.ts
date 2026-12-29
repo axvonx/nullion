@@ -1,11 +1,11 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { sound } from '../../audio/sound';
-import { type LayerId } from '../../core/layers';
-import { MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '../../game/manual';
-import { layerName } from '../../game/manual-book';
-import { inOrder } from '../../game/manual-file';
-import { DEFAULT_PREFS, prefs } from '../../prefs';
+import { sound } from '#src/audio/sound';
+import { type LayerId } from '#src/core/layers';
+import { MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '#src/game/manual';
+import { layerName } from '#src/game/manual-book';
+import { inOrder } from '#src/game/manual-file';
+import { DEFAULT_PREFS, prefs } from '#src/prefs';
 import type { LivePlate } from './live';
 import { ManualPage } from './page';
 

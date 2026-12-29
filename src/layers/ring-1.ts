@@ -1,5 +1,5 @@
 /** Layer `ring-1`: The hypervisor, running whole operating systems as guests. */
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const ringMinus1: LayerArt = {

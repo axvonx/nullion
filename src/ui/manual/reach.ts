@@ -1,6 +1,6 @@
-import { enforce } from '../../core/enforce';
-import { DAILY_LAYERS, ENDLESS_LAYERS, type Layer } from '../../core/layers';
-import { text } from '../../text';
+import { enforce } from '#src/core/enforce';
+import { DAILY_LAYERS, ENDLESS_LAYERS, type Layer } from '#src/core/layers';
+import { text } from '#src/text';
 
 /** What a sealed drawer says of how to open it. */
 export function howToReach(layer: string): string {

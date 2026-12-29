@@ -1,6 +1,6 @@
 /** Layer `internet`: Autonomous systems, BGP routes and undersea fiber above your machine. */
 import { application } from './application';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const internet: LayerArt = {

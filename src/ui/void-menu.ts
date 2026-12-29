@@ -12,9 +12,9 @@
  *
  * Canvas at 2 screen px per dither px; the words are DOM, so they stay sharp and selectable by screen readers.
  */
-import { enforce } from '../core/enforce';
+import { enforce } from '#src/core/enforce';
 import atlasUrl from './void-menu/lantern.png?url';
-import atlas from './void-menu/lantern.json';
+import atlas from '#src/ui/void-menu/lantern.json';
 import './void-font.css';
 import './void-menu.css';
 

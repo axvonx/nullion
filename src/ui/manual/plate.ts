@@ -1,7 +1,7 @@
-import { enforce } from '../../core/enforce';
-import type { LayerId } from '../../core/layers';
-import { manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
-import castPlates from '../../render/models/cast-plates.json';
+import { enforce } from '#src/core/enforce';
+import type { LayerId } from '#src/core/layers';
+import { manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '#src/game/manual';
+import castPlates from '#src/render/models/cast-plates.json';
 
 /** The Field Manual's pictures of what lives in the stack: the 3D rooms' stills. */
 

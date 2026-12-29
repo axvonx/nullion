@@ -1,5 +1,5 @@
-import { enforce } from '../core/enforce';
-import { ENDLESS_LAYERS, LAYERS, type LayerId } from '../core/layers';
+import { enforce } from '#src/core/enforce';
+import { ENDLESS_LAYERS, LAYERS, type LayerId } from '#src/core/layers';
 import type { ManualEntry } from './manual';
 
 /**

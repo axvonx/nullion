@@ -5,7 +5,7 @@ import '@fontsource/caveat/400.css';
 import '@fontsource/courier-prime/400.css';
 import 'virtual:game-tokens.css';
 import './review.css';
-import { playOnHover, tierIcon } from '../src/ui/tier-icons';
+import { playOnHover, tierIcon } from '#src/ui/tier-icons';
 import { parsePicks, type Edit, type Field, type Item, type Owner, type Sheet } from './sheet';
 
 interface SheetInfo { name: string; title: string; items: number; needs: number }

@@ -1,5 +1,5 @@
 /** Layer `kernel-sched`: the scheduler, where the reader sleeps until the disk answers and another task runs. */
-import { text } from '../text';
+import { text } from '#src/text';
 import { kernel } from './kernel';
 import type { LayerArt } from './types';
 

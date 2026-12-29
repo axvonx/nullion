@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { enforce } from '../core/enforce';
+import { enforce } from '#src/core/enforce';
 import { RARITY_SHARE, RATE_WINDOW } from './rarity';
 
 /** What the 3D rooms draw from: their critters, and today's own of each Daily layer, which play.js adds. */

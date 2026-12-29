@@ -1,5 +1,5 @@
-import { enforce } from '../core/enforce';
-import made from './acts/acts.json';
+import { enforce } from '#src/core/enforce';
+import made from '#src/audio/acts/acts.json';
 
 /**
  * The recorded sounds of what critters and props do in the daily's 3D rooms (docs/sound.md, "What critters and props

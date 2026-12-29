@@ -2,7 +2,7 @@
  * Layer `kernel-mm`: memory management, where the read finds (or misses) the page cache. Endless's successor to
  * Daily's Kernel, whose looks and sounds it shares.
  */
-import { text } from '../text';
+import { text } from '#src/text';
 import { kernel } from './kernel';
 import type { LayerArt } from './types';
 

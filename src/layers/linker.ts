@@ -1,6 +1,6 @@
 /** Layer `linker`: The dynamic linker resolving symbols and wiring shared objects together. */
 import { libraries } from './libraries';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const linker: LayerArt = {

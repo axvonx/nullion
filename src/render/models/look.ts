@@ -1,5 +1,5 @@
 import { AmbientLight, Box3, DirectionalLight, Group, InstancedMesh, type Material, Mesh, type Object3D, OrthographicCamera, Plane, Scene, Texture, Vector3, WebGLRenderer } from 'three';
-import { enforce } from '../../core/enforce';
+import { enforce } from '#src/core/enforce';
 import type { Model, View } from './files';
 import look from './look.json';
 import { Missing } from './missing';

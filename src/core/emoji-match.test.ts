@@ -1,7 +1,7 @@
 import { beforeAll, describe, expect, it } from 'vitest';
 import { buildAnswerSet, type AnswerSet } from './answers';
 import { CategoryIndex, normalize } from './match';
-import { BANK_QUESTIONS, loadBankTerms, withBankStrip } from '../data/bank';
+import { BANK_QUESTIONS, loadBankTerms, withBankStrip } from '#src/data/bank';
 
 const entry = (name: string, ...aliases: string[]) => ({ name, tier: 'npe' as const, keys: [name, ...aliases].map(normalize), forms: [name, ...aliases] });
 

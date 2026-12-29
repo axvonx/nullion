@@ -12,11 +12,11 @@
  * counter hides for the finale). The cursor, innermost, holds on longest and falls in last; then the hole swallows the
  * screen (Acts 2–4 take it from there).
  */
-import { clamp01, lerp } from '../core/math';
-import { ENDLESS_LAYERS, type LayerId } from '../core/layers';
-import { LAYER_ART } from '../layers';
-import type { LayerTheme } from '../ui/layer-stack';
-import type { ScoreBed, ScoreCues } from '../audio/singularity-score';
+import { clamp01, lerp } from '#src/core/math';
+import { ENDLESS_LAYERS, type LayerId } from '#src/core/layers';
+import { LAYER_ART } from '#src/layers/index';
+import type { LayerTheme } from '#src/ui/layer-stack';
+import type { ScoreBed, ScoreCues } from '#src/audio/singularity-score';
 import { HOLE, type HoleSpot, type HoleWake, type OrbitPose } from './black-hole';
 import { GLYPH_H, GLYPH_W, SPACE_W, LETTERS, lineWidth } from './pixel-letters';
 

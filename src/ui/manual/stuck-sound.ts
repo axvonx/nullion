@@ -1,5 +1,5 @@
-import { sound } from '../../audio/sound';
-import { AGAIN, HEAVES, KNOCKS, SLAM, STILL } from '../../game/stuck';
+import { sound } from '#src/audio/sound';
+import { AGAIN, HEAVES, KNOCKS, SLAM, STILL } from '#src/game/stuck';
 
 /** Two bursts of the locked closet's rattle, cut where it is quiet, and how loud each heave's is. */
 const RATTLES = [{ from: 0.035, dur: 0.17 }, { from: 0.37, dur: 0.09 }] as const, EFFORT = [0.5, 0.7, 0.9] as const;

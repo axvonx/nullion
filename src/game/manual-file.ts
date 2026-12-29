@@ -1,5 +1,5 @@
-import { STACK_ORDER, type LayerId } from '../core/layers';
-import { text } from '../text';
+import { STACK_ORDER, type LayerId } from '#src/core/layers';
+import { text } from '#src/text';
 import { MANUAL_ENTRIES, MANUAL_RARITIES, type ManualEntry, type ManualRarity } from './manual';
 import { layerName } from './manual-book';
 import { fnv } from './rarity';

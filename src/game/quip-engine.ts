@@ -1,7 +1,7 @@
-import { clamp } from '../core/math';
-import type { TierId } from '../core/tiers';
-import type { ModeRules } from '../core/modes';
-import { text, variants } from '../text';
+import { clamp } from '#src/core/math';
+import type { TierId } from '#src/core/tiers';
+import type { ModeRules } from '#src/core/modes';
+import { text, variants } from '#src/text';
 
 export type QuipTier = TierId | 'timeout';
 export type QuipMode = ModeRules['quips'];

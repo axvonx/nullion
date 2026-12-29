@@ -1,6 +1,6 @@
-import { buildAnswerSet, type AnswerSet, type Question, type Term } from '../core/answers';
-import { BANK_QUESTIONS, loadBankTerms, withBankStrip } from '../data/bank';
-import { enforce } from '../core/enforce';
+import { buildAnswerSet, type AnswerSet, type Question, type Term } from '#src/core/answers';
+import { BANK_QUESTIONS, loadBankTerms, withBankStrip } from '#src/data/bank';
+import { enforce } from '#src/core/enforce';
 
 /**
  * Tests play the real answer bank, never a hand-written stand-in: these approved categories, loaded from bank/

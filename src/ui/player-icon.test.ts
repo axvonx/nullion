@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { CursorForm } from '../render/cursor-geom';
+import type { CursorForm } from '#src/render/cursor-geom';
 import { HATS, iconLayout, ICON_H, ICON_W, type HatId } from './player-icon';
 
 const FORMS: CursorForm[] = ['arrow', 'ibeam', 'block', 'underscore', 'bioscell', 'bit'];

@@ -1,5 +1,5 @@
-import type { NameBeat } from '../audio/sound';
-import type { TierId } from '../core/tiers';
+import type { NameBeat } from '#src/audio/sound';
+import type { TierId } from '#src/core/tiers';
 import './tier-name-fx.css';
 
 /**

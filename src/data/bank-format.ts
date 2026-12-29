@@ -1,5 +1,5 @@
-import { enforce } from '../core/enforce';
-import { TIERS, TIER_IDS, isTierId, type TierId } from '../core/tiers';
+import { enforce } from '#src/core/enforce';
+import { TIERS, TIER_IDS, isTierId, type TierId } from '#src/core/tiers';
 
 /**
  * The answer bank's file format: one Markdown file per category, bank/<domain>/<id>.md (bank/reports/ holds
@@ -31,7 +31,7 @@ import { TIERS, TIER_IDS, isTierId, type TierId } from '../core/tiers';
  * Bit Flip answer; Works on my machine is optional: the clever picks, as many as are equally good.
  */
 
-import { DOMAINS, type Domain } from '../core/topics';
+import { DOMAINS, type Domain } from '#src/core/topics';
 export { DOMAINS, type Domain };
 export const STATUSES = ['draft', 'approved', 'retired'] as const;
 export type Status = (typeof STATUSES)[number];

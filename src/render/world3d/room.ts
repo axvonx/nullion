@@ -1,16 +1,16 @@
 import { type ActPlayer, type Actor, Acts, coming, HEARD } from './acts';
-import type { RoomReaction } from '../reaction-fx';
-import { enforce } from '../../core/enforce';
-import type { LayerId } from '../../core/layers';
-import type { ManualRarity } from '../../game/manual';
-import type { HoleWake } from '../black-hole';
-import type { Cheer } from '../scene';
+import type { RoomReaction } from '#src/render/reaction-fx';
+import { enforce } from '#src/core/enforce';
+import type { LayerId } from '#src/core/layers';
+import type { ManualRarity } from '#src/game/manual';
+import type { HoleWake } from '#src/render/black-hole';
+import type { Cheer } from '#src/render/scene';
 import { crossingInto } from './crossings';
 import { still, type Framing, type RoomSource } from './files';
-import type { StageAt } from '../../audio/stage-music';
-import { inPhrase, type Turn } from '../../audio/tracks';
+import type { StageAt } from '#src/audio/stage-music';
+import { inPhrase, type Turn } from '#src/audio/tracks';
 import { PIC_H, PIC_W } from './picture';
-import { progress } from '../../loading/progress';
+import { progress } from '#src/loading/progress';
 
 /** Rows a still picture shows above the approved view: the ceiling a fall comes in through. The rest is floor. */
 export const STILL_TOP = 124;

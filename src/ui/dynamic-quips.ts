@@ -1,11 +1,11 @@
 // The live quip controller: binds the pure quip engine (src/game/quip-engine.ts) to the HUD, the DOM
 // and saved state (src/storage.ts). The engine decides which line to say; this file watches the game and shows it.
-import { clamp } from '../core/math';
-import { isSignificantFuzzyMatch } from '../core/match';
-import { layerAt, layerIndexAt, layersFor } from '../core/modes';
-import { InvalidRecord, store, type Codec } from '../storage';
-import { loadBest } from '../game/endless-save';
-import { hasAnswer, type Game, type Round } from '../game/game';
+import { clamp } from '#src/core/math';
+import { isSignificantFuzzyMatch } from '#src/core/match';
+import { layerAt, layerIndexAt, layersFor } from '#src/core/modes';
+import { InvalidRecord, store, type Codec } from '#src/storage';
+import { loadBest } from '#src/game/endless-save';
+import { hasAnswer, type Game, type Round } from '#src/game/game';
 import {
   createRunState,
   deserializeRunState,
@@ -16,7 +16,7 @@ import {
   type QuipRunState,
   type QuipTier,
   type SerializedQuipRunState,
-} from '../game/quip-engine';
+} from '#src/game/quip-engine';
 import type { Hud } from './hud';
 
 // ---------------------------------------------------------------------------

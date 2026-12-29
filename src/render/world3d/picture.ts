@@ -1,4 +1,4 @@
-import type { LayerId } from '../../core/layers';
+import type { LayerId } from '#src/core/layers';
 import type { Framing } from './files';
 
 /** Drawn pixels of the approved pictures (three/kit.js). */

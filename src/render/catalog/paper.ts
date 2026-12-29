@@ -1,4 +1,4 @@
-import type { ManualRarity } from '../../game/manual';
+import type { ManualRarity } from '#src/game/manual';
 import { dice, type Dice, type Pen2D, sheet } from './kit';
 
 /** What is printed in the catalog: its paper, its type, and how an Error comes apart. */

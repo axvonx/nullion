@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { STACK_ORDER, type LayerId } from '../core/layers';
+import { STACK_ORDER, type LayerId } from '#src/core/layers';
 import { MANUAL_ENTRIES } from './manual';
 import { homeLayer } from './manual-book';
 import { drawers, type Seen } from './manual-file';

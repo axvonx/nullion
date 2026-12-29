@@ -1,5 +1,5 @@
-import { normalize } from '../core/match';
-import { InvalidRecord, type Codec, type Store } from '../storage';
+import { normalize } from '#src/core/match';
+import { InvalidRecord, type Codec, type Store } from '#src/storage';
 
 /**
  * The missed-guesses log: every guess the bank rejected (typed, or submitted by the watchdog), kept on this device

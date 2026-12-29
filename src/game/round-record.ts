@@ -1,4 +1,4 @@
-import { isTierId, type TierId } from '../core/tiers';
+import { isTierId, type TierId } from '#src/core/tiers';
 import type { Round } from './game';
 
 /**

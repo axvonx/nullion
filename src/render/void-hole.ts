@@ -25,7 +25,7 @@ import {
   SphereGeometry,
   WebGLRenderer,
 } from 'three';
-import { enforce } from '../core/enforce';
+import { enforce } from '#src/core/enforce';
 import { DISK, HOLE, diskPoint } from './black-hole';
 
 /** Shadow radius in game pixels, floating beside the prompt or card, and once centred by the door (the finale's is 40). */

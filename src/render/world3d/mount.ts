@@ -1,8 +1,8 @@
-import type { StackMode } from '../../core/layers';
-import { layersFor } from '../../core/modes';
-import { sound } from '../../audio/sound';
-import { loading } from '../../loading/screen';
-import type { Scene } from '../scene';
+import type { StackMode } from '#src/core/layers';
+import { layersFor } from '#src/core/modes';
+import { sound } from '#src/audio/sound';
+import { loading } from '#src/loading/screen';
+import type { Scene } from '#src/render/scene';
 import { canStandApart, roomApart } from './apart';
 import address from './apart-worker?worker&url';
 import { crossingInto } from './crossings';

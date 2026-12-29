@@ -2,7 +2,7 @@ import {
   type BufferAttribute, BoxGeometry, BufferGeometry, Euler, ExtrudeGeometry, Float32BufferAttribute, LinearFilter, type Material, Matrix4, Mesh, MirroredRepeatWrapping,
   NearestFilter, Path, Quaternion, Shape, SphereGeometry, SRGBColorSpace, Texture, Vector3,
 } from 'three';
-import { enforce } from '../../core/enforce';
+import { enforce } from '#src/core/enforce';
 
 /** The shapes and small sums the card catalog is made of. Lengths are inches. Reached only by import(): it brings three.js. */
 

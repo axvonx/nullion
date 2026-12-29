@@ -2,16 +2,16 @@ import { makeBus, playSingularityBloom, playSingularityScore, renderScoreBed, ty
 import { StageMusic, type StageAt } from './stage-music';
 import type { Track } from './tracks';
 import { playIntroBeat, type IntroBeat } from './intro-sounds';
-import type { LayerId } from '../core/layers';
+import type { LayerId } from '#src/core/layers';
 import { C_PENTATONIC, nearestInKey, sfxHz } from './tonal';
-import { LAYER_ART } from '../layers';
-import type { TierId } from '../core/tiers';
+import { LAYER_ART } from '#src/layers/index';
+import type { TierId } from '#src/core/tiers';
 import { ACT_SOUNDS } from './acts';
-import type { ManualRarity } from '../game/manual';
+import type { ManualRarity } from '#src/game/manual';
 import { DRAWER_SOUNDS, drawerUrl, RARITY_TUNE, type DrawerPlay, type DrawerSound } from './drawers';
 import { WAY_SOUNDS } from './ways';
-import { CASCADE, TEASE_AT, WOMM } from '../render/reaction-fx';
-import type { TitleGlitchKind } from '../ui/title-logo';
+import { CASCADE, TEASE_AT, WOMM } from '#src/render/reaction-fx';
+import type { TitleGlitchKind } from '#src/ui/title-logo';
 
 /** The sample rate the finale score's bed renders at (see prepareSingularityScore). */
 const SCORE_BED_RATE = 22050;

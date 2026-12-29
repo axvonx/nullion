@@ -1,11 +1,11 @@
 import './house.css';
-import { enforce } from '../../core/enforce';
-import type { LayerId } from '../../core/layers';
-import { sound } from '../../audio/sound';
-import { reducedMotion } from '../../looks';
-import { cursorRow, pixelScale } from '../../render/cursor-geom';
-import { text } from '../../text';
-import { toCss, uiZoom } from '../ui-scale';
+import { enforce } from '#src/core/enforce';
+import type { LayerId } from '#src/core/layers';
+import { sound } from '#src/audio/sound';
+import { reducedMotion } from '#src/looks';
+import { cursorRow, pixelScale } from '#src/render/cursor-geom';
+import { text } from '#src/text';
+import { toCss, uiZoom } from '#src/ui/ui-scale';
 import { sheet, type Pen } from './canvas';
 import { lookFrom, middleOf, nearestRoom, panWithin, planFor, roomAt, roomX, roomY, type Look, type Plan } from './layout';
 import { amberEdge, littleFold, littleHeight, littleHouse, type LittleHouse } from './little';

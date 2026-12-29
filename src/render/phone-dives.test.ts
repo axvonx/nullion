@@ -1,15 +1,15 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
-import { sound } from '../audio/sound';
-import { loading } from '../loading/screen';
-import type { StackMode } from '../core/layers';
-import { layerIndexAt, layersFor, rulesFor } from '../core/modes';
-import type { TierId } from '../core/tiers';
-import { looks } from '../looks';
-import { crossingInto } from './world3d/crossings';
-import { Dive, WAITED_FOR_MS } from './world3d/dive';
-import { PACKED } from './world3d/files';
-import { mountWorld } from './world3d/mount';
+import { sound } from '#src/audio/sound';
+import { loading } from '#src/loading/screen';
+import type { StackMode } from '#src/core/layers';
+import { layerIndexAt, layersFor, rulesFor } from '#src/core/modes';
+import type { TierId } from '#src/core/tiers';
+import { looks } from '#src/looks';
+import { crossingInto } from '#src/render/world3d/crossings';
+import { Dive, WAITED_FOR_MS } from '#src/render/world3d/dive';
+import { PACKED } from '#src/render/world3d/files';
+import { mountWorld } from '#src/render/world3d/mount';
 import { ROOM_WAIT_MS, Scene, diveLeadMs } from './scene';
 
 /**
@@ -24,8 +24,8 @@ const machine = vi.hoisted(() => ({ ms: 0, broken: false as boolean, up: new Set
   own: 0, due: 0, busy: 0, frames: [] as ((t: number) => void)[] }));
 /** The longest steps rooms were built in until 0.41.0, on a computer slowed four times. */
 const WHOLE_MS = 400;
-vi.mock('./world3d/room', async (importReal) => {
-  const real = await importReal<typeof import('./world3d/room')>();
+vi.mock('#src/render/world3d/room', async (importReal) => {
+  const real = await importReal<typeof import('#src/render/world3d/room')>();
   class SlowRoom {
     ready = false; warm = false; failed: Error | undefined; lost = false; pic = document.createElement('canvas'); picTop = 0; below: undefined;
     way: { name: string; t: number } | undefined; gone = 0; hole: undefined; wake: undefined; cost = 0; weighed = false; used = performance.now(); waited = false; seen = []; want = {}; through = false; framed = 1; cheering = false;

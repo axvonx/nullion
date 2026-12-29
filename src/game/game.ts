@@ -1,13 +1,13 @@
-import type { AnswerSet } from '../core/answers';
-import { rng } from '../core/day';
-import { enforce } from '../core/enforce';
-import { PROMPTS_PER_DAY, type StackMode } from '../core/layers';
-import { rulesFor, type ModeRules } from '../core/modes';
-import { drawPooled, poolFields } from '../core/pool-draw';
-import { isNonCanonical, normalize, type CategoryEntry } from '../core/match';
-import { TIER_IDS, isTierId, type TierId } from '../core/tiers';
-import { text } from '../text';
-import type { Question } from '../core/answers';
+import type { AnswerSet } from '#src/core/answers';
+import { rng } from '#src/core/day';
+import { enforce } from '#src/core/enforce';
+import { PROMPTS_PER_DAY, type StackMode } from '#src/core/layers';
+import { rulesFor, type ModeRules } from '#src/core/modes';
+import { drawPooled, poolFields } from '#src/core/pool-draw';
+import { isNonCanonical, normalize, type CategoryEntry } from '#src/core/match';
+import { TIER_IDS, isTierId, type TierId } from '#src/core/tiers';
+import { text } from '#src/text';
+import type { Question } from '#src/core/answers';
 
 export const READ_MS = 3000;
 

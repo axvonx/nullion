@@ -1,5 +1,5 @@
 /** Layer `drivers`: The translators between the operating system and the hardware. */
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 import { userspace } from './userspace';
 

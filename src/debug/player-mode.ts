@@ -1,4 +1,4 @@
-import { sameShape, store } from '../storage';
+import { sameShape, store } from '#src/storage';
 
 /**
  * Debug build only: "player mode" for set pieces like the Singularity finale. While it runs, every piece of debug UI

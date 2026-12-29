@@ -1,10 +1,10 @@
 import './manual.css';
-import type { LayerId } from '../../core/layers';
-import { manualStore, type ManualEntry } from '../../game/manual';
-import { layerName } from '../../game/manual-book';
-import { sealedCount } from '../../game/manual-file';
-import { layerFor, search } from '../../game/manual-search';
-import { text } from '../../text';
+import type { LayerId } from '#src/core/layers';
+import { manualStore, type ManualEntry } from '#src/game/manual';
+import { layerName } from '#src/game/manual-book';
+import { sealedCount } from '#src/game/manual-file';
+import { layerFor, search } from '#src/game/manual-search';
+import { text } from '#src/text';
 import { isPlainEnter, make } from './dom';
 import { figureOf, stillPicture } from './plate';
 

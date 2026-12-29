@@ -1,4 +1,4 @@
-import { clamp01 } from '../core/math';
+import { clamp01 } from '#src/core/math';
 
 /** Heisenbug's tint, as CSS writes it (style.css, `#app.tint`, still gives the panels theirs that way). */
 const SEPIA = 0.4;

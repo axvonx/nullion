@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import type { CategoryEntry } from '../core/match';
-import type { TierId } from '../core/tiers';
+import type { CategoryEntry } from '#src/core/match';
+import type { TierId } from '#src/core/tiers';
 import { SHEET_COLUMN, SHEET_SHOWN, SHEET_TIER_ORDER, answerSheet, openingTier, promptSubject, questionQuery, searchSheet, tierAnswers, tierCounts } from './answer-sheet';
 
 const mk = (tier: TierId, n: number): CategoryEntry[] => Array.from({ length: n }, (_, i) => ({ name: `${tier}-${i}`, tier, keys: [`${tier}-${i}`] }));

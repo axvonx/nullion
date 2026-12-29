@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { BANK, BANK_LABEL, VERSION } from '../version';
+import { BANK, BANK_LABEL, VERSION } from '#src/version';
 import { missedAnswerUrl } from './issues';
 
 describe('missed-answer report', () => {

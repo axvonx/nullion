@@ -1,4 +1,4 @@
-import { enforce } from '../core/enforce';
+import { enforce } from '#src/core/enforce';
 
 /** 'X' = outline, '.' = fill, ' ' = transparent. Hotspot is the top-left pixel unless noted. */
 export interface Sprite {

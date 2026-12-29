@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { DEFAULT_PREFS, PREFS_CODEC } from './prefs';
 import { openStore } from './storage';
-import { MemStorage } from './test-support/mem-storage';
+import { MemStorage } from '#src/test-support/mem-storage';
 
 describe('saved prefs', () => {
   const load = (saved: unknown) => {

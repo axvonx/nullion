@@ -1,9 +1,9 @@
-import { TIERS } from '../core/tiers';
-import { anyDay, bestStreak, computeAchievements, countOverDays, countOverRuns, dayTier, type AchievementDef, type AchievementRecords } from '../game/achievements';
-import { enforce } from '../core/enforce';
-import type { TierId } from '../core/tiers';
-import { playEarned } from '../ui/achievement-earned';
-import type { AchievementView } from '../ui/achievements-tab';
+import { TIERS } from '#src/core/tiers';
+import { anyDay, bestStreak, computeAchievements, countOverDays, countOverRuns, dayTier, type AchievementDef, type AchievementRecords } from '#src/game/achievements';
+import { enforce } from '#src/core/enforce';
+import type { TierId } from '#src/core/tiers';
+import { playEarned } from '#src/ui/achievement-earned';
+import type { AchievementView } from '#src/ui/achievements-tab';
 
 /**
  * Placeholder achievements for testing the system in the debug build (owner, 2026-12-03: "NONE for today, just do

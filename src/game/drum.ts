@@ -1,4 +1,4 @@
-import { enforce } from '../core/enforce';
+import { enforce } from '#src/core/enforce';
 
 /**
  * How a drum with notches turns under a hand: it follows the finger exactly, coasts when flung, decides at once where it

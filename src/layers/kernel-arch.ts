@@ -1,6 +1,6 @@
 /** Layer `kernel-arch`: Interrupt controllers, spinlocks, RCU and raw hardware bridges. */
 import { kernel } from './kernel';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const kernelArch: LayerArt = {

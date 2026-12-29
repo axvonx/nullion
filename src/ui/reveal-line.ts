@@ -1,8 +1,8 @@
-import { enforce } from '../core/enforce';
-import { clamp01 } from '../core/math';
-import { TIERS, TIER_INK, type TierId } from '../core/tiers';
+import { enforce } from '#src/core/enforce';
+import { clamp01 } from '#src/core/math';
+import { TIERS, TIER_INK, type TierId } from '#src/core/tiers';
 import { LINE_TAIL, type LineLayout, type LineRow } from './reveal-layout';
-import type { Shade } from '../render/scene';
+import type { Shade } from '#src/render/scene';
 import { tierIconSmall } from './tier-icons';
 import './reveal-line.css';
 

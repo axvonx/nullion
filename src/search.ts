@@ -1,4 +1,4 @@
-import { enforce } from './core/enforce';
+import { enforce } from '#src/core/enforce';
 
 /**
  * Search links: an answer on the end card's answer sheet opens a web search for its query (bank/search/<id>.json),

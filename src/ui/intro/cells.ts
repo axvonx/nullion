@@ -1,5 +1,5 @@
-import { enforce } from '../../core/enforce';
-import { CELL_H, CELL_W, GLYPHS, WORDMARK_FILL, wordWidth } from '../wordmark';
+import { enforce } from '#src/core/enforce';
+import { CELL_H, CELL_W, GLYPHS, WORDMARK_FILL, wordWidth } from '#src/ui/wordmark';
 
 /**
  * How the intro moves (docs/intro.md): text as cells (the fonts' own pixels), and the Beam style, where letters are

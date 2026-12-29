@@ -1,4 +1,4 @@
-import { InvalidRecord, type Codec } from '../storage';
+import { InvalidRecord, type Codec } from '#src/storage';
 
 /**
  * Field Manual save, version 2 (docs/field-manual.md): per (entry, layer) appearance, when it was first seen; plus

@@ -1,4 +1,4 @@
-import { STACK_ORDER, LAYERS, type LayerId } from '../core/layers';
+import { STACK_ORDER, LAYERS, type LayerId } from '#src/core/layers';
 import type { ManualEntry, ManualSighting } from './manual';
 
 /**

@@ -1,5 +1,5 @@
-import { reducedMotion } from '../looks';
-import { sound } from '../audio/sound';
+import { reducedMotion } from '#src/looks';
+import { sound } from '#src/audio/sound';
 
 const GLITCH_CLASSES = ['ui-gl-chroma', 'ui-gl-shear', 'ui-gl-invert', 'ui-gl-scan'] as const;
 const GLITCH_CHANCE = 0.1;

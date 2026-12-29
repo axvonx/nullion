@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { DAILY_LAYERS, ENDLESS_LAYERS } from '../core/layers';
+import { DAILY_LAYERS, ENDLESS_LAYERS } from '#src/core/layers';
 import {
   CURATED_PAIRS,
   DIM_QUIPS,

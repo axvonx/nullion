@@ -1,4 +1,4 @@
-import { sameShape, store } from '../storage';
+import { sameShape, store } from '#src/storage';
 
 /**
  * Whether the player has been through "Here goes Nothing" (docs/void.md): it unlocks the fast-travel hole beside the

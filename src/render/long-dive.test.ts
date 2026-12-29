@@ -1,13 +1,13 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
-import { sound } from '../audio/sound';
-import type { StackMode } from '../core/layers';
-import { layerAt, layerIndexAt, layersFor, rulesFor } from '../core/modes';
-import type { TierId } from '../core/tiers';
-import { looks } from '../looks';
-import { CROSSINGS } from './world3d/crossings';
-import { Dive } from './world3d/dive';
-import { PACKED } from './world3d/files';
+import { sound } from '#src/audio/sound';
+import type { StackMode } from '#src/core/layers';
+import { layerAt, layerIndexAt, layersFor, rulesFor } from '#src/core/modes';
+import type { TierId } from '#src/core/tiers';
+import { looks } from '#src/looks';
+import { CROSSINGS } from '#src/render/world3d/crossings';
+import { Dive } from '#src/render/world3d/dive';
+import { PACKED } from '#src/render/world3d/files';
 import { Scene, diveLeadMs } from './scene';
 
 /** The game's own scene over the 3D world's camera, on a clock of the test's: rooms that stand, but draw nothing. */

@@ -1,11 +1,11 @@
 // @vitest-environment happy-dom
 import { existsSync, readFileSync } from 'node:fs';
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { StackMode } from '../../core/layers';
-import { layerIndexAt, layersFor, rulesFor } from '../../core/modes';
-import type { TierId } from '../../core/tiers';
-import { stageMix, TUNE, type StageAt } from '../../audio/stage-music';
-import type { Passage } from '../scene';
+import type { StackMode } from '#src/core/layers';
+import { layerIndexAt, layersFor, rulesFor } from '#src/core/modes';
+import type { TierId } from '#src/core/tiers';
+import { stageMix, TUNE, type StageAt } from '#src/audio/stage-music';
+import type { Passage } from '#src/render/scene';
 import { CROSSINGS, crossingInto } from './crossings';
 import { buildingShare, Dive, pictureFor, poseOf } from './dive';
 import { moduleOf, PACKED } from './files';

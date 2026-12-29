@@ -1,6 +1,6 @@
-import { manualStore } from '../../game/manual';
-import { reducedMotion } from '../../looks';
-import { text } from '../../text';
+import { manualStore } from '#src/game/manual';
+import { reducedMotion } from '#src/looks';
+import { text } from '#src/text';
 import { isPlainEnter, make, searchBox } from './dom';
 import { closeBeside, FocusHold, Parts } from './overlay';
 import type { Results } from './results';

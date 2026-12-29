@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { formatLocalDate, puzzleNumber, EPOCH } from '../core/day';
+import { formatLocalDate, puzzleNumber, EPOCH } from '#src/core/day';
 import { parseIndex } from './bank-format';
 import {
   CLUSTER_GAP, CURATION, FIRST_CLASS, HARD_MIN, MAX_HARD, MAX_PER_DOMAIN, MIN_DAYS_AHEAD, OPENER_MAX, SCHEDULE_DAYS_AHEAD, extendSchedule, scheduleDaysAhead,

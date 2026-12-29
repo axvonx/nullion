@@ -1,6 +1,6 @@
-import { normalize, promptSubject } from '../core/match';
-import type { CategoryEntry } from '../core/match';
-import { TIER_IDS, type TierId } from '../core/tiers';
+import { normalize, promptSubject } from '#src/core/match';
+import type { CategoryEntry } from '#src/core/match';
+import { TIER_IDS, type TierId } from '#src/core/tiers';
 
 /**
  * The end-of-day answer sheet for one prompt: every answer of the loaded set grouped by its own tier, deepest

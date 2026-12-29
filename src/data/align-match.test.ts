@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { buildAnswerSet } from '../core/answers';
+import { buildAnswerSet } from '#src/core/answers';
 import { BANK_QUESTIONS, loadBankTerms, withBankStrip } from './bank';
 
 /**

@@ -1,4 +1,4 @@
-import { text } from '../text';
+import { text } from '#src/text';
 import { enforce } from './enforce';
 import { TIERS, type TierId } from './tiers';
 import type { PoolRules } from './pool-draw';

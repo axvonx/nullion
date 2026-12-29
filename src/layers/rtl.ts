@@ -1,5 +1,5 @@
 /** Layer `rtl`: NAND gates, flip-flops and the clock tree pulsing in lockstep. */
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 import { uarch } from './uarch';
 

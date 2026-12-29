@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { STACK_ORDER } from '../core/layers';
-import { TIER_IDS } from '../core/tiers';
+import { STACK_ORDER } from '#src/core/layers';
+import { TIER_IDS } from '#src/core/tiers';
 import { C_MAJOR, C_PENTATONIC, pitchClass } from './tonal';
 import { SoundEngine, type FmVoiceOpts, type VoiceOpts } from './sound';
 

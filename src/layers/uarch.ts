@@ -1,6 +1,6 @@
 /** Layer `uarch`: Out-of-order μops, branch predictors and L1/L2/L3 cache banks. */
 import { drivers } from './drivers';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const uarch: LayerArt = {

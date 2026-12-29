@@ -1,6 +1,6 @@
-import { enforce } from '../core/enforce';
-import { byTier, type TierId } from '../core/tiers';
-import { InvalidRecord, type Codec, type Store } from '../storage';
+import { enforce } from '#src/core/enforce';
+import { byTier, type TierId } from '#src/core/tiers';
+import { InvalidRecord, type Codec, type Store } from '#src/storage';
 import type { RunResult } from './endless-save';
 import type { DayResult } from './stats';
 

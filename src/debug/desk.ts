@@ -1,8 +1,8 @@
-import type { AnswerSetSource, Question } from '../core/answers';
-import { enforce } from '../core/enforce';
-import { TIERS } from '../core/tiers';
-import { clearMisses, loadMisses, missesMarkdown, recordMiss } from '../game/misses';
-import { store } from '../storage';
+import type { AnswerSetSource, Question } from '#src/core/answers';
+import { enforce } from '#src/core/enforce';
+import { TIERS } from '#src/core/tiers';
+import { clearMisses, loadMisses, missesMarkdown, recordMiss } from '#src/game/misses';
+import { store } from '#src/storage';
 import { Desk, type Verdict } from './desk-core';
 import './desk.css';
 

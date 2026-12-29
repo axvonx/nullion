@@ -1,33 +1,33 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
-import { buildAnswerSet } from '../core/answers';
-import { PROMPTS_PER_DAY } from '../core/layers';
-import { ANSWER_MS, layerIndexAt, layersFor } from '../core/modes';
-import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
-import { bankTestSet, bankTestTerms, TEST_QUESTIONS } from '../test-support/bank-set';
-import { bankChipsFor, bankHintFor, bankSourcesFor, bankSubtitleFor } from '../data/bank';
-import { Game, READ_MS } from '../game/game';
+import { buildAnswerSet } from '#src/core/answers';
+import { PROMPTS_PER_DAY } from '#src/core/layers';
+import { ANSWER_MS, layerIndexAt, layersFor } from '#src/core/modes';
+import { TIERS, TIER_IDS, type TierId } from '#src/core/tiers';
+import { bankTestSet, bankTestTerms, TEST_QUESTIONS } from '#src/test-support/bank-set';
+import { bankChipsFor, bankHintFor, bankSourcesFor, bankSubtitleFor } from '#src/data/bank';
+import { Game, READ_MS } from '#src/game/game';
 import { mountDynamicQuips } from './dynamic-quips';
-import { storageKey } from '../keys';
-import { looks } from '../looks';
-import { DEFAULT_PREFS, prefs } from '../prefs';
-import { registerSearchQueries } from '../data/bank';
-import type { HoleWake } from '../render/black-hole';
-import type { Scene } from '../render/scene';
+import { storageKey } from '#src/keys';
+import { looks } from '#src/looks';
+import { DEFAULT_PREFS, prefs } from '#src/prefs';
+import { registerSearchQueries } from '#src/data/bank';
+import type { HoleWake } from '#src/render/black-hole';
+import type { Scene } from '#src/render/scene';
 import { Hud } from './hud';
-import { sound } from '../audio/sound';
-import { MANUAL_ENTRIES, manualStore, type ManualRarity } from '../game/manual';
-import { FieldManual } from './manual/manual';
+import { sound } from '#src/audio/sound';
+import { MANUAL_ENTRIES, manualStore, type ManualRarity } from '#src/game/manual';
+import { FieldManual } from '#src/ui/manual/manual';
 
 // The big house takes a quarter of a second to paint (src/ui/house/layout.test.ts paints it); here only that it is there counts.
-vi.mock('./house/painter', () => ({
+vi.mock('#src/ui/house/painter', () => ({
   paintAhead: (_plan: unknown, _tints: unknown, _ground: unknown, then: (h: unknown) => void) => {
     then({ c: document.createElement('canvas'), w: 640, h: 1400, x0: 80, y0: 528, ridge: 288, smoke: { x: 480, y: 270 }, scale: 1 });
     return () => undefined;
   },
 }));
 
-vi.mock('./house/pictures', () => ({ Pictures: class { count = 0; all = true; at() {} gather() { return false; } } })); // (nothing serves the rooms' stills here)
+vi.mock('#src/ui/house/pictures', () => ({ Pictures: class { count = 0; all = true; at() {} gather() { return false; } } })); // (nothing serves the rooms' stills here)
 
 /**
  * The HUD's flow against the real Game and answer set, with a recording stand-in for the canvas scene:

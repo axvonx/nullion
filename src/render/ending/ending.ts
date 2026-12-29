@@ -1,7 +1,7 @@
-import { enforce } from '../../core/enforce';
-import { ENDLESS_LAYERS, type LayerId } from '../../core/layers';
-import { clamp01 } from '../../core/math';
-import { LAYER_ART } from '../../layers';
+import { enforce } from '#src/core/enforce';
+import { ENDLESS_LAYERS, type LayerId } from '#src/core/layers';
+import { clamp01 } from '#src/core/math';
+import { LAYER_ART } from '#src/layers/index';
 import { HOLE_SHARE, RING_SHARE, SLOTS, STEP_S, fallenAt, lettering, roomsAt, wordBand, wordsAt, wordsSpeed, type Fallen } from './motion';
 import { CORNERS, RAYS, SCREEN } from './shaders';
 

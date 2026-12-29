@@ -1,5 +1,5 @@
 /** Layer `firmware`: Code built into the hardware that starts the machine. */
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const firmware: LayerArt = {

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { STACK_ORDER, type LayerId } from '../core/layers';
-import { openStore } from '../storage';
+import { STACK_ORDER, type LayerId } from '#src/core/layers';
+import { openStore } from '#src/storage';
 import { MANUAL_ENTRIES, ManualStore, type ManualEntry } from './manual';
 import { homeLayer } from './manual-book';
 import { drawers, order, sealedCount, unread, visible, type Seen } from './manual-file';

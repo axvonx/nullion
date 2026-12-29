@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { bankTestSet } from '../test-support/bank-set';
+import { bankTestSet } from '#src/test-support/bank-set';
 import { Game, READ_MS } from './game';
-import { openStore } from '../storage';
-import { MemStorage } from '../test-support/mem-storage';
-import { growingAnswerSet, type AnswerSet } from '../core/answers';
-import { layerAt } from '../core/modes';
-import { fetchQuestion } from '../data/bank';
-import { TEST_QUESTIONS } from '../test-support/bank-set';
+import { openStore } from '#src/storage';
+import { MemStorage } from '#src/test-support/mem-storage';
+import { growingAnswerSet, type AnswerSet } from '#src/core/answers';
+import { layerAt } from '#src/core/modes';
+import { fetchQuestion } from '#src/data/bank';
+import { TEST_QUESTIONS } from '#src/test-support/bank-set';
 import { canPersistRun, hasRun, loadBest, loadRun, loadRuns, saveRun, savedRunPlan, savedRunSeed } from './endless-save';
 
 const set = await bankTestSet();

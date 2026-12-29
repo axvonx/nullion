@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
-import { STACK_ORDER } from '../core/layers';
-import { TIER_IDS } from '../core/tiers';
-import { LAYER_ART } from '../layers';
+import { STACK_ORDER } from '#src/core/layers';
+import { TIER_IDS } from '#src/core/tiers';
+import { LAYER_ART } from '#src/layers/index';
 import { SoundEngine, arrivalNotes, encodeWav, normalizeVolume } from './sound';
 
 function makeMockAudioContext() {

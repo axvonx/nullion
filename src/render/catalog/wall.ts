@@ -4,7 +4,7 @@ import {
 } from 'three';
 import { Baker, overPixels, Quad } from './bake';
 import { type Card, Drawer, FRONT, type Front, Fronts, HIGH, soul, WIDE } from './front';
-import { HEAVES, STILL, stuck, STUCK_SECS } from '../../game/stuck';
+import { HEAVES, STILL, stuck, STUCK_SECS } from '#src/game/stuck';
 import { chance, clamp, mix } from './kit';
 import { type OpenedHooks, Opened, type Page, type View } from './opened';
 import { type Control, type Name, Panel, type Setting } from './panel';

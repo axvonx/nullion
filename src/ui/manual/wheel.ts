@@ -1,10 +1,10 @@
 import './manual.css';
-import { enforce } from '../../core/enforce';
-import { Drum, ROUND, across, unroll } from '../../game/drum';
-import type { Drawer } from '../../game/manual-file';
-import { reducedMotion } from '../../looks';
-import { text } from '../../text';
-import { toCss } from '../ui-scale';
+import { enforce } from '#src/core/enforce';
+import { Drum, ROUND, across, unroll } from '#src/game/drum';
+import type { Drawer } from '#src/game/manual-file';
+import { reducedMotion } from '#src/looks';
+import { text } from '#src/text';
+import { toCss } from '#src/ui/ui-scale';
 import { isSecondFinger, whenLetGo } from './dom';
 
 /** CSS px from one notch to the next: a name is wider than it is high. */

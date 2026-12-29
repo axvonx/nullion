@@ -1,12 +1,12 @@
 // @vitest-environment happy-dom
-import type { Shade } from '../render/scene';
+import type { Shade } from '#src/render/scene';
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { Scene } from '../render/scene';
+import type { Scene } from '#src/render/scene';
 import type { LayerStack } from './layer-stack';
-import type { Game } from '../game/game';
-import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
+import type { Game } from '#src/game/game';
+import { TIERS, TIER_IDS, type TierId } from '#src/core/tiers';
 import { REVEAL_HTML, Reveal, TIER_QUIPS } from './reveal';
-import { looks } from '../looks';
+import { looks } from '#src/looks';
 
 /** The reveal controller on its own: a stand-in scene, no game, the console's two buttons stubbed in. */
 

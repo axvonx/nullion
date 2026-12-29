@@ -1,6 +1,6 @@
-import type { StackMode } from '../core/layers';
-import { rulesFor } from '../core/modes';
-import { TIER_IDS, TIERS, type TierId } from '../core/tiers';
+import type { StackMode } from '#src/core/layers';
+import { rulesFor } from '#src/core/modes';
+import { TIER_IDS, TIERS, type TierId } from '#src/core/tiers';
 
 /** The glyph for a round that ended without an answer. */
 export const MISS_GLYPH = '⬛';

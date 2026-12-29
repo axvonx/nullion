@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { InvalidRecord } from '../../storage';
+import { InvalidRecord } from '#src/storage';
 import { PLACE } from './place';
 
 const NONE = { layer: null, entry: null };

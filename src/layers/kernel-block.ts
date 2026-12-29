@@ -1,5 +1,5 @@
 /** Layer `kernel-block`: the block layer, where a page-cache miss becomes bios queued for the disk. */
-import { text } from '../text';
+import { text } from '#src/text';
 import { kernel } from './kernel';
 import { kernelEntry } from './kernel-entry';
 import type { LayerArt } from './types';

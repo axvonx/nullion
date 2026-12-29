@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 import { describe, expect, it, vi } from 'vitest';
-import { STACK_ORDER, ENDLESS_LAYERS, LAYERS } from '../core/layers';
-import { LAYER_ART } from '../layers';
+import { STACK_ORDER, ENDLESS_LAYERS, LAYERS } from '#src/core/layers';
+import { LAYER_ART } from '#src/layers/index';
 import { LayerStack, createLayerBadge, hasThumb } from './layer-stack';
 
 describe('LayerStack', () => {

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { openStore } from '../storage';
-import { bankTestSet } from '../test-support/bank-set';
-import { MemStorage } from '../test-support/mem-storage';
+import { openStore } from '#src/storage';
+import { bankTestSet } from '#src/test-support/bank-set';
+import { MemStorage } from '#src/test-support/mem-storage';
 import { READ_MS, type Game } from './game';
 import { Session, type SessionConfig } from './session';
 

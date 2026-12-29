@@ -1,4 +1,4 @@
-import { enforce } from './core/enforce';
+import { enforce } from '#src/core/enforce';
 
 /**
  * What build this is. The one source is package.json's `version` (semver; a pre-release tag is the stage, e.g.

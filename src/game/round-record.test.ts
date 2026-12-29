@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { bankTestSet } from '../test-support/bank-set';
-import { MemStorage } from '../test-support/mem-storage';
-import { openStore } from '../storage';
+import { bankTestSet } from '#src/test-support/bank-set';
+import { MemStorage } from '#src/test-support/mem-storage';
+import { openStore } from '#src/storage';
 import { loadRuns, saveRun } from './endless-save';
 import { Game, READ_MS } from './game';
 import { finishDaily, readStats } from './stats';

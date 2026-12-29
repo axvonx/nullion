@@ -1,4 +1,4 @@
-import { type LayerId } from '../core/layers';
+import { type LayerId } from '#src/core/layers';
 import { MANUAL_ENTRIES, type ManualEntry } from './manual';
 import { homeLayer, layerAliases } from './manual-book';
 import { inOrder, visible, type Seen } from './manual-file';

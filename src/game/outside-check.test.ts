@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { bankTestSet } from '../test-support/bank-set';
+import { bankTestSet } from '#src/test-support/bank-set';
 import { Game, READ_MS } from './game';
 import { checkOutside, exactUrl, firstSentence, headNouns, judgeOutside, subjectPatterns, type WikiResponse } from './outside-check';
 

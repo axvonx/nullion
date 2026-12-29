@@ -4,35 +4,35 @@ import { BANK, VERSION } from './version';
 import '@fontsource/silkscreen/400.css';
 import '@fontsource/vt323/400.css';
 import './style.css';
-import { buildAnswerSet, growingAnswerSet, type AnswerSet, type AnswerSetSource } from './core/answers';
-import { manualStore } from './game/manual';
-import { enforce } from './core/enforce';
-import { formatLocalDate, parseLocalDate, puzzleNumber } from './core/day';
-import { layerAt, rulesFor } from './core/modes';
-import { BANK_QUESTIONS, fetchQuestion, loadBankTerms, scheduledQuestions, withBankStrip } from './data/bank';
-import { Game } from './game/game';
-import { mountDynamicQuips } from './ui/dynamic-quips';
-import { Session } from './game/session';
+import { buildAnswerSet, growingAnswerSet, type AnswerSet, type AnswerSetSource } from '#src/core/answers';
+import { manualStore } from '#src/game/manual';
+import { enforce } from '#src/core/enforce';
+import { formatLocalDate, parseLocalDate, puzzleNumber } from '#src/core/day';
+import { layerAt, rulesFor } from '#src/core/modes';
+import { BANK_QUESTIONS, fetchQuestion, loadBankTerms, scheduledQuestions, withBankStrip } from '#src/data/bank';
+import { Game } from '#src/game/game';
+import { mountDynamicQuips } from '#src/ui/dynamic-quips';
+import { Session } from '#src/game/session';
 import { LOOK_SLOTS, looks, type LookSlot } from './looks';
-import { Scene } from './render/scene';
-import { prepareSingularityScore } from './render/singularity';
-import { ENDLESS_SINGULARITY_DEPTH } from './core/modes';
+import { Scene } from '#src/render/scene';
+import { prepareSingularityScore } from '#src/render/singularity';
+import { ENDLESS_SINGULARITY_DEPTH } from '#src/core/modes';
 import { DEFAULT_SETTINGS, settings, type Settings } from './settings';
 import { prefs } from './prefs';
-import type { LayerId, StackMode } from './core/layers';
-import { ChunkLoadError } from './data/chunk-load';
-import { savedRunPlan } from './game/endless-save';
-import type { Dive } from './render/world3d/dive';
-import { mountWorld } from './render/world3d/mount';
-import { MUSIC_PICKS, type MusicPick } from './render/world3d/music';
+import type { LayerId, StackMode } from '#src/core/layers';
+import { ChunkLoadError } from '#src/data/chunk-load';
+import { savedRunPlan } from '#src/game/endless-save';
+import type { Dive } from '#src/render/world3d/dive';
+import { mountWorld } from '#src/render/world3d/mount';
+import { MUSIC_PICKS, type MusicPick } from '#src/render/world3d/music';
 import { requestPersistentStorage, sameShape, store, type Problem } from './storage';
-import { sound } from './audio/sound';
-import { startFavicon } from './ui/favicon';
-import { rowsOf } from './ui/end-card';
-import { Hud } from './ui/hud';
-import { READ_MS } from './game/game';
-import { loading } from './loading/screen';
-import { progress } from './loading/progress';
+import { sound } from '#src/audio/sound';
+import { startFavicon } from '#src/ui/favicon';
+import { rowsOf } from '#src/ui/end-card';
+import { Hud } from '#src/ui/hud';
+import { READ_MS } from '#src/game/game';
+import { loading } from '#src/loading/screen';
+import { progress } from '#src/loading/progress';
 
 /**
  * Dev server and `npm run build:debug` include the 🐞 menu; `npm run build` strips it. Kept as a local constant
@@ -389,8 +389,8 @@ async function boot() {
     }
   }
   // Debug: ?perf=1 measures the scene's frame time and prints it into the page title (read by headless runs).
-  if (DEBUG && new URLSearchParams(location.search).has('perf')) (await import('./debug/perf')).measureFrames(scene);
-  if (DEBUG && new URLSearchParams(location.search).get('world') === '3d') scene.backdrop = (await import('./debug/world3d')).mountWorld3d({ scene, game: () => game, day: puzzleNumber(new Date()), mode: endlessDebugMode === 'endless' ? 'endless' : 'daily' });
+  if (DEBUG && new URLSearchParams(location.search).has('perf')) (await import('#src/debug/perf')).measureFrames(scene);
+  if (DEBUG && new URLSearchParams(location.search).get('world') === '3d') scene.backdrop = (await import('#src/debug/world3d')).mountWorld3d({ scene, game: () => game, day: puzzleNumber(new Date()), mode: endlessDebugMode === 'endless' ? 'endless' : 'daily' });
   scene.markStarted();
   if (playIntro) {
     sound.prepare(); // makes the page wait, so before the film's first picture
@@ -510,8 +510,8 @@ async function boot() {
       }
     };
     settings.subscribe(() => restart());
-    (await import('./debug/void-door')).mountVoidDoor({ hud, game: () => game });
-    const { mountDebugMenu } = await import('./debug/menu');
+    (await import('#src/debug/void-door')).mountVoidDoor({ hud, game: () => game });
+    const { mountDebugMenu } = await import('#src/debug/menu');
     mountDebugMenu({
       scene,
       hud,

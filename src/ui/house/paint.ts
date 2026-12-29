@@ -1,4 +1,4 @@
-import { enforce } from '../../core/enforce';
+import { enforce } from '#src/core/enforce';
 import { roomX, roomY, type Plan } from './layout';
 import { blend, clamp, fbm, hash, mix, rgb, soft, times, vn, weave, type Rgb } from './noise';
 

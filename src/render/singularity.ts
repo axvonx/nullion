@@ -1,10 +1,10 @@
-import { clamp } from '../core/math';
-import { reducedMotion } from '../looks';
-import { sound } from '../audio/sound';
-import { toCss, uiZoom } from '../ui/ui-scale';
+import { clamp } from '#src/core/math';
+import { reducedMotion } from '#src/looks';
+import { sound } from '#src/audio/sound';
+import { toCss, uiZoom } from '#src/ui/ui-scale';
 import { ORBIT_PULL_MS, ORBIT_WAKE_MS, OrbitPull, orbitScoreBed, type OrbitStack } from './singularity-orbit';
 import type { HoleSpot, HoleWake, OrbitWarp } from './black-hole';
-import { Ending } from './ending/ending';
+import { Ending } from '#src/render/ending/ending';
 import './singularity.css';
 
 /**

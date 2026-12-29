@@ -2,8 +2,8 @@ import {
   BoxGeometry, Color, DirectionalLight, DoubleSide, Mesh, MeshBasicMaterial, MeshPhysicalMaterial, MeshStandardMaterial, NeutralToneMapping, PCFShadowMap, PMREMGenerator, Scene, type Texture,
   Vector2, WebGLRenderer,
 } from 'three';
-import type { ManualRarity } from '../../game/manual';
-import { Missing } from '../models/missing';
+import type { ManualRarity } from '#src/game/manual';
+import { Missing } from '#src/render/models/missing';
 import { texture } from './kit';
 import { RARITY, SLABS } from './paper';
 import { Wear, type Worn } from './wear';

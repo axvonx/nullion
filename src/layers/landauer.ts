@@ -1,6 +1,6 @@
 /** Layer `landauer`: The thermodynamic floor of computation: kT ln 2 per erased bit. */
 import { ringMinus3 } from './ring-3';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const landauer: LayerArt = {

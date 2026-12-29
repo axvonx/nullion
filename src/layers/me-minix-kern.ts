@@ -1,7 +1,7 @@
 /** Layer `me-minix-kern`: The message-passing microkernel deep inside the management core. */
 import { kernel } from './kernel';
 import { meMinixUser } from './me-minix-user';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const meMinixKern: LayerArt = {

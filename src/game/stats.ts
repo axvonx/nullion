@@ -1,7 +1,7 @@
-import { enforce } from '../core/enforce';
-import { MAX_DEPTH, PROMPTS_PER_DAY } from '../core/layers';
-import { TIERS, byTier, isTierId, type TierId } from '../core/tiers';
-import { InvalidRecord, type Codec, type Store } from '../storage';
+import { enforce } from '#src/core/enforce';
+import { MAX_DEPTH, PROMPTS_PER_DAY } from '#src/core/layers';
+import { TIERS, byTier, isTierId, type TierId } from '#src/core/tiers';
+import { InvalidRecord, type Codec, type Store } from '#src/storage';
 import type { Game } from './game';
 import { recordRounds, roundsProblem, type RoundRecord } from './round-record';
 

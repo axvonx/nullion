@@ -1,6 +1,6 @@
 /** Layer `cmos`: FinFET transistors, doped wells and stacked copper metal interconnects. */
 import { firmware } from './firmware';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const cmos: LayerArt = {

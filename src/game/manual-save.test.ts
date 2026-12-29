@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { openStore } from '../storage';
+import { openStore } from '#src/storage';
 import { MANUAL_ENTRIES, ManualStore } from './manual';
 import { drawers, unread } from './manual-file';
 

@@ -1,6 +1,6 @@
 import type { Object3D } from 'three';
-import { enforce } from '../../core/enforce';
-import type { LayerId } from '../../core/layers';
+import { enforce } from '#src/core/enforce';
+import type { LayerId } from '#src/core/layers';
 import castPlates from './cast-plates.json';
 import { arrives, brings, Missing } from './missing';
 import manifest from './models.json';

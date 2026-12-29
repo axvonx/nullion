@@ -1,10 +1,10 @@
-import { enforce } from '../../core/enforce';
-import { DEBUG } from '../../keys';
-import { hasModel, loadModel, modelRoom, type Model, type Room } from '../../render/models/files';
-import size from '../../render/models/look.json';
-import type { ModelLook } from '../../render/models/look';
-import { brings, Missing } from '../../render/models/missing';
-import { reducedMotion } from '../../looks';
+import { enforce } from '#src/core/enforce';
+import { DEBUG } from '#src/keys';
+import { hasModel, loadModel, modelRoom, type Model, type Room } from '#src/render/models/files';
+import size from '#src/render/models/look.json';
+import type { ModelLook } from '#src/render/models/look';
+import { brings, Missing } from '#src/render/models/missing';
+import { reducedMotion } from '#src/looks';
 import { isSecondFinger, whenLetGo } from './dom';
 import { castPlate, castUrl, scaleToFit } from './plate';
 
@@ -19,7 +19,7 @@ export interface LiveDeps {
 const PACKED: LiveDeps = {
   load: loadModel,
   look: async (shown) => {
-    const [{ ModelLook }] = await Promise.all([brings(import('../../render/models/look'), 'what draws them'), shown]);
+    const [{ ModelLook }] = await Promise.all([brings(import('#src/render/models/look'), 'what draws them'), shown]);
     return new ModelLook();
   },
 };

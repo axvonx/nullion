@@ -1,9 +1,9 @@
-import type { SoundProfile } from '../audio/sound';
-import type { DailyLayerId } from '../core/layers';
-import type { CursorForm } from '../render/cursor-geom';
-import type { PaletteMode } from '../render/palettes';
-import type { FormId } from '../ui/forms';
-import type { LayerTheme } from '../ui/layer-stack';
+import type { SoundProfile } from '#src/audio/sound';
+import type { DailyLayerId } from '#src/core/layers';
+import type { CursorForm } from '#src/render/cursor-geom';
+import type { PaletteMode } from '#src/render/palettes';
+import type { FormId } from '#src/ui/forms';
+import type { LayerTheme } from '#src/ui/layer-stack';
 
 /**
  * Everything the presentation side knows about one layer, in one object per layer (src/layers/<layer-id>.ts).

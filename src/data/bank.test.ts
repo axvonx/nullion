@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { buildAnswerSet } from '../core/answers';
-import { TIERS } from '../core/tiers';
+import { buildAnswerSet } from '#src/core/answers';
+import { TIERS } from '#src/core/tiers';
 import { HINT_TIERS, deepAnswersNamed, safeHint } from './hint';
-import { normalize } from '../core/match';
-import HINTS_JSON_RAW from '../../bank/hints.json';
+import { normalize } from '#src/core/match';
+import HINTS_JSON_RAW from '#bank/hints.json';
 import { BANK_INDEX, BANK_QUESTIONS, bankChipsFor, bankHintFor, bankSubtitleFor, chipIds, hintIds, subtitleIds, loadBankCategory, loadBankTerms, loadSources, parseSources } from './bank';
 import { formatBankFile, parseBankFile, type BankCategory } from './bank-format';
 
@@ -84,9 +84,9 @@ describe('reference links (bank/links, the pipeline\'s links stage)', () => {
 
 describe('answer phrasings never land on the wrong answer (src/core/match.ts)', () => {
   it('a plural, "the X" or "X <prompt noun>" of an approved answer is that answer, or rejected, unless it is another answer\'s own name', async () => {
-    const { promptSubject, normalize, phrasings } = await import('../core/match');
+    const { promptSubject, normalize, phrasings } = await import('#src/core/match');
     const { categoryTerms } = await import('./bank');
-    const { buildAnswerSet } = await import('../core/answers');
+    const { buildAnswerSet } = await import('#src/core/answers');
     const wrong: string[] = [];
     let tried = 0;
     let landed = 0;

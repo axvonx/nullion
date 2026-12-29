@@ -1,5 +1,5 @@
 /** Layer `ring-2`: System Management Mode, which can pause everything above it. */
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const ringMinus2: LayerArt = {

@@ -1,5 +1,5 @@
-import type { LayerId } from '../../core/layers';
-import { ACT_SOUNDS, type ActSound } from '../../audio/acts';
+import type { LayerId } from '#src/core/layers';
+import { ACT_SOUNDS, type ActSound } from '#src/audio/acts';
 
 /** Rooms whose critters and props are heard: a room joins once its sounds are made and the owner has heard them. */
 export const HEARD: ReadonlySet<LayerId> = new Set<LayerId>(['application', 'runtime', 'libraries', 'userspace', 'kernel', 'drivers', 'firmware', 'ring-1', 'ring-3', 'internet', 'browser', 'bytecode', 'jit', 'linker', 'kernel-entry', 'kernel-vfs', 'kernel-mm', 'kernel-block', 'kernel-sched', 'kernel-arch', 'bus-fabric', 'vmm', 'ept', 'smram', 'me-minix-user', 'me-minix-kern', 'microcode', 'uarch', 'rtl', 'cmos', 'litho', 'bandgap', 'landauer']);

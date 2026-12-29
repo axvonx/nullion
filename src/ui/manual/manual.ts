@@ -1,11 +1,11 @@
 import './shell.css';
-import { enforce } from '../../core/enforce';
-import type { LayerId } from '../../core/layers';
-import { manualEntryById, manualStore } from '../../game/manual';
-import { reducedMotion } from '../../looks';
-import { ANY, store } from '../../storage';
-import { text } from '../../text';
-import { Missing } from '../../render/models/missing';
+import { enforce } from '#src/core/enforce';
+import type { LayerId } from '#src/core/layers';
+import { manualEntryById, manualStore } from '#src/game/manual';
+import { reducedMotion } from '#src/looks';
+import { ANY, store } from '#src/storage';
+import { text } from '#src/text';
+import { Missing } from '#src/render/models/missing';
 import { button, make } from './dom';
 import { closeBeside, FocusHold, Parts } from './overlay';
 

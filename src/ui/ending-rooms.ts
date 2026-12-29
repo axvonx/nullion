@@ -1,9 +1,9 @@
-import { enforce } from '../core/enforce';
-import { layerIndexAt, layersFor } from '../core/modes';
-import { TIERS } from '../core/tiers';
-import { LAYER_ART } from '../layers';
-import { roomPicture } from '../render/ending/ending';
-import { text } from '../text';
+import { enforce } from '#src/core/enforce';
+import { layerIndexAt, layersFor } from '#src/core/modes';
+import { TIERS } from '#src/core/tiers';
+import { LAYER_ART } from '#src/layers/index';
+import { roomPicture } from '#src/render/ending/ending';
+import { text } from '#src/text';
 import type { RecordRow } from './end-card';
 import { setSqText } from './dom';
 import { playOnHover, tierIcon } from './tier-icons';

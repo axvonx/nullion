@@ -1,4 +1,4 @@
-import { enforce } from '../core/enforce';
+import { enforce } from '#src/core/enforce';
 
 /** A 5×7 pixel face for layer names: the stack's badges (ui/layer-stack.ts) and their rings in the finale. */
 

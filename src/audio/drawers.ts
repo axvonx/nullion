@@ -1,4 +1,4 @@
-import type { ManualRarity } from '../game/manual';
+import type { ManualRarity } from '#src/game/manual';
 
 /**
  * What the card catalog sounds like (docs/sound.md): short, dry recordings of real drawers and catches, in public/catalog/sound. Each is

@@ -1,5 +1,5 @@
-import type { Tune } from '../game/music';
-import made from './music/tracks.json';
+import type { Tune } from '#src/game/music';
+import made from '#src/audio/music/tracks.json';
 
 /** Who can play the day's tune (docs/sound.md, "Critters that play"), by their keys in the rooms. */
 export const PLAYERS = { squeeze: 'squeezebox-internet', organ: 'barrel-organ-me-minix-user' } as const;

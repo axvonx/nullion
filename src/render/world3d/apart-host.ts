@@ -1,4 +1,4 @@
-import type { StageAt } from '../../audio/stage-music';
+import type { StageAt } from '#src/audio/stage-music';
 import type { Ask, Tell } from './apart';
 import type { Pace, Room, RoomHooks } from './room';
 

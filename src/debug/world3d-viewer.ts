@@ -1,9 +1,9 @@
-import type { Scene } from '../render/scene';
-import type { TierId } from '../core/tiers';
+import type { Scene } from '#src/render/scene';
+import type { TierId } from '#src/core/tiers';
 import { clock } from './world3d-clock';
-import type { StackMode } from '../core/layers';
-import { layersFor } from '../core/modes';
-import { crossingInto } from '../render/world3d/crossings';
+import type { StackMode } from '#src/core/layers';
+import { layersFor } from '#src/core/modes';
+import { crossingInto } from '#src/render/world3d/crossings';
 
 interface Dive {
   name: string;

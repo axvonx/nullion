@@ -2,12 +2,12 @@ import {
   BoxGeometry, ClampToEdgeWrapping, CylinderGeometry, Euler, ExtrudeGeometry, Group, Matrix4, Mesh, MeshBasicMaterial, MeshStandardMaterial, type Object3D, PlaneGeometry, Quaternion, Shape, type Texture,
   Vector3,
 } from 'three';
-import type { LayerId } from '../../core/layers';
-import type { ManualRarity } from '../../game/manual';
-import { loadModel, type Model, modelRoom } from '../models/files';
-import { ModelLook } from '../models/look';
-import { Missing } from '../models/missing';
-import castPlates from '../models/cast-plates.json';
+import type { LayerId } from '#src/core/layers';
+import type { ManualRarity } from '#src/game/manual';
+import { loadModel, type Model, modelRoom } from '#src/render/models/files';
+import { ModelLook } from '#src/render/models/look';
+import { Missing } from '#src/render/models/missing';
+import castPlates from '#src/render/models/cast-plates.json';
 import { CARD, type Figure, FRONT, type Front, type Fronts, type Key, need, plainTexture, soul, STAGE, type Tab } from './front';
 import { block, chance, clamp, ease, mix, type Pen2D, sheet, texture, thing } from './kit';
 import { badge, fitted, INK, inTwo, paper, type Picture, RARITY, RED, run, SERIF, torn, TYPED } from './paper';

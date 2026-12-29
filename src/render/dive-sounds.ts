@@ -1,5 +1,5 @@
-import type { LayerId } from '../core/layers';
-import type { TierId } from '../core/tiers';
+import type { LayerId } from '#src/core/layers';
+import type { TierId } from '#src/core/tiers';
 import type { PassageCrossing } from './scene';
 
 /** What plays them (src/audio/sound.ts). */

@@ -1,4 +1,4 @@
-import type { Scene } from '../render/scene';
+import type { Scene } from '#src/render/scene';
 
 /**
  * Debug build only (?perf=1): times the scene's whole per-frame work (art, quantize, effects) by running it

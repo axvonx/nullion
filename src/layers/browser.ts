@@ -1,6 +1,6 @@
 /** Layer `browser`: The DOM tree, CSS layout engine and GPU compositor framing your apps. */
 import { application } from './application';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const browser: LayerArt = {

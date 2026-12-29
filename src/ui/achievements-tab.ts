@@ -1,9 +1,9 @@
-import { enforce } from '../core/enforce';
-import { EPOCH, formatLocalDate } from '../core/day';
-import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
-import type { AchievementGroup } from '../game/achievements';
-import { reducedMotion } from '../looks';
-import { text } from '../text';
+import { enforce } from '#src/core/enforce';
+import { EPOCH, formatLocalDate } from '#src/core/day';
+import { TIERS, TIER_IDS, type TierId } from '#src/core/tiers';
+import type { AchievementGroup } from '#src/game/achievements';
+import { reducedMotion } from '#src/looks';
+import { text } from '#src/text';
 import { playTierIcon, stopTierIcon, TIER_INK, tierIcon, tierIconSmall } from './tier-icons';
 import './achievements-tab.css';
 

@@ -1,9 +1,9 @@
-import type { AnswerSet } from '../core/answers';
-import { enforce } from '../core/enforce';
-import type { StackMode } from '../core/layers';
-import { rulesFor } from '../core/modes';
-import type { Store } from '../storage';
-import { text } from '../text';
+import type { AnswerSet } from '#src/core/answers';
+import { enforce } from '#src/core/enforce';
+import type { StackMode } from '#src/core/layers';
+import { rulesFor } from '#src/core/modes';
+import type { Store } from '#src/storage';
+import { text } from '#src/text';
 import { canPersistDaily, clearDaily, loadDaily, saveDaily } from './daily-save';
 import { canPersistRun, clearRun, hasRun, loadBest, loadRun, loadRuns, newRunSeed, savedRunSeed, saveRun } from './endless-save';
 import { Game } from './game';

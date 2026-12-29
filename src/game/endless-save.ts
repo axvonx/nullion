@@ -1,8 +1,8 @@
-import { enforce } from '../core/enforce';
-import type { StackMode } from '../core/layers';
-import { rulesFor } from '../core/modes';
-import { TIER_IDS, isTierId, type TierId } from '../core/tiers';
-import { ANY, InvalidRecord, type Codec, type Store } from '../storage';
+import { enforce } from '#src/core/enforce';
+import type { StackMode } from '#src/core/layers';
+import { rulesFor } from '#src/core/modes';
+import { TIER_IDS, isTierId, type TierId } from '#src/core/tiers';
+import { ANY, InvalidRecord, type Codec, type Store } from '#src/storage';
 import { InvalidSaveError, type Game } from './game';
 import { recordRounds, roundsProblem, type RoundRecord } from './round-record';
 

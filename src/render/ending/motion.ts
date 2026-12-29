@@ -1,5 +1,5 @@
-import { enforce } from '../../core/enforce';
-import { GLYPHS, CELL_W } from '../../ui/wordmark';
+import { enforce } from '#src/core/enforce';
+import { GLYPHS, CELL_W } from '#src/ui/wordmark';
 
 /** What moves on Endless's last screen, and when: numbers only, so tests can read them. Distances on the disc are in horizon radii. */
 

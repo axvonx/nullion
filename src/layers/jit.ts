@@ -1,6 +1,6 @@
 /** Layer `jit`: Just-in-time compilers forging hot loops into native machine code. */
 import { runtime } from './runtime';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const jit: LayerArt = {

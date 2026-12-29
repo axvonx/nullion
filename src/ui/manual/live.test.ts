@@ -1,12 +1,12 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { Model } from '../../render/models/files';
-import size from '../../render/models/look.json';
-import type { ModelLook } from '../../render/models/look';
-import { DEFAULT_PREFS, prefs } from '../../prefs';
-import { Missing } from '../../render/models/missing';
-import castPlates from '../../render/models/cast-plates.json';
-import { listeningOnWindow } from '../../test-support/window-listeners';
+import type { Model } from '#src/render/models/files';
+import size from '#src/render/models/look.json';
+import type { ModelLook } from '#src/render/models/look';
+import { DEFAULT_PREFS, prefs } from '#src/prefs';
+import { Missing } from '#src/render/models/missing';
+import castPlates from '#src/render/models/cast-plates.json';
+import { listeningOnWindow } from '#src/test-support/window-listeners';
 import { LivePlate } from './live';
 
 const A = 'ant-libraries', B = 'angler-browser';
@@ -153,12 +153,12 @@ describe('a plate that comes alive', () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined), thrown = vi.fn();
     vi.stubGlobal('reportError', thrown);
     vi.stubGlobal('fetch', () => Promise.resolve(new Response('', { status: 503 })));
-    vi.doMock('../../render/models/look', () => {
+    vi.doMock('#src/render/models/look', () => {
       throw new Error('a bug as it starts');
     });
     new LivePlate().show(A, 'an ant');
     await vi.waitFor(() => expect(thrown).toHaveBeenCalledOnce());
-    vi.doUnmock('../../render/models/look');
+    vi.doUnmock('#src/render/models/look');
     expect(String((thrown.mock.calls[0]![0] as Error).cause)).toContain('a bug as it starts'); // vitest's own error is around it
     expect(warn.mock.calls.join()).not.toContain('what draws them');
   });

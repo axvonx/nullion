@@ -1,5 +1,5 @@
 /** Layer `ring-3`: The Intel Management Engine, a hidden computer inside your computer. */
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const ringMinus3: LayerArt = {

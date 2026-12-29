@@ -1,6 +1,6 @@
 /** Layer `vmm`: Virtual device models pretending to be disks, NICs and consoles. */
 import { ringMinus1 } from './ring-1';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const vmm: LayerArt = {

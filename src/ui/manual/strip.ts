@@ -1,4 +1,4 @@
-import { text } from '../../text';
+import { text } from '#src/text';
 import { isSecondFinger, make, whenLetGo } from './dom';
 import { buzz } from './wheel';
 

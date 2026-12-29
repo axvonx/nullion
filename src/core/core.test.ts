@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { STACK_ORDER, ENDLESS_LAYERS, ENDLESS_MAX_DEPTH, LAYERS, MAX_DEPTH, type LayerId } from './layers';
 import { layerAt } from './modes';
-import { LAYER_ART } from '../layers';
-import { snapColor } from '../render/palettes';
+import { LAYER_ART } from '#src/layers/index';
+import { snapColor } from '#src/render/palettes';
 import { TIERS } from './tiers';
 import { CategoryIndex, isNonCanonical, isSignificantFuzzyMatch, normalize } from './match';
-import { bankTestSet } from '../test-support/bank-set';
+import { bankTestSet } from '#src/test-support/bank-set';
 import { buildAnswerSet } from './answers';
-import { BANK_QUESTIONS, loadBankTerms, withBankStrip } from '../data/bank';
+import { BANK_QUESTIONS, loadBankTerms, withBankStrip } from '#src/data/bank';
 import { puzzleNumber, parseLocalDate, msUntilNextDay, formatCountdown } from './day';
 
 /** The real answer bank's test categories (src/test-support/bank-set.ts). */

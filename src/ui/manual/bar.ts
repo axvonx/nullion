@@ -1,6 +1,6 @@
 import './bar.css';
-import type { Section } from '../../game/catalog-file';
-import { text } from '../../text';
+import type { Section } from '#src/game/catalog-file';
+import { text } from '#src/text';
 import { button, make, Switch } from './dom';
 
 /**

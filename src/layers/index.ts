@@ -1,4 +1,4 @@
-import type { LayerId } from '../core/layers';
+import type { LayerId } from '#src/core/layers';
 import type { LayerArt } from './types';
 import { internet } from './internet';
 import { browser } from './browser';

@@ -1,5 +1,5 @@
 /** Layer `runtime`: The engine that runs your code and tidies up its memory. */
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const runtime: LayerArt = {

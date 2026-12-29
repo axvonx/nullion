@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 import { beforeAll, describe, expect, it } from 'vitest';
-import { sampleDays, sampleProfile } from '../debug/player-sample';
-import { computeStats } from '../game/stats';
+import { sampleDays, sampleProfile } from '#src/debug/player-sample';
+import { computeStats } from '#src/game/stats';
 import { DEFAULT_BRACKET, type Cosmetics } from './player-icon';
 import { PlayerMenu, rarestTier, type PlayerProfile } from './player-menu';
 

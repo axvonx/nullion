@@ -1,6 +1,6 @@
 /** Layer `ept`: Two-dimensional nested page tables and IOMMU quarantine gates. */
 import { ringMinus1 } from './ring-1';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const ept: LayerArt = {

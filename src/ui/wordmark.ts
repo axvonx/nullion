@@ -1,4 +1,4 @@
-import { enforce } from '../core/enforce';
+import { enforce } from '#src/core/enforce';
 
 /**
  * The "nullion" pixel face: uniform 7×9 monospace glyphs, a 1 px dark outline and a 2 px drop shadow. The title screen

@@ -1,4 +1,4 @@
-import { reducedMotion } from '../looks';
+import { reducedMotion } from '#src/looks';
 
 /**
  * Animated transparent pixel-art "0" favicon: a crisp hollow monospace zero (no slash, no box background)

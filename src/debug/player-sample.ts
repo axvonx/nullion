@@ -1,12 +1,12 @@
-import { rng } from '../core/day';
-import { PROMPTS_PER_DAY } from '../core/layers';
-import { TIERS, type TierId } from '../core/tiers';
-import { computeStats, type DayResult } from '../game/stats';
-import type { Consumable, CosmeticItem, PlayerProfile, Tape } from '../ui/player-menu';
-import type { RunResult } from '../game/endless-save';
+import { rng } from '#src/core/day';
+import { PROMPTS_PER_DAY } from '#src/core/layers';
+import { TIERS, type TierId } from '#src/core/tiers';
+import { computeStats, type DayResult } from '#src/game/stats';
+import type { Consumable, CosmeticItem, PlayerProfile, Tape } from '#src/ui/player-menu';
+import type { RunResult } from '#src/game/endless-save';
 import { placeholderViews } from './achievement-placeholders';
-import type { HatId } from '../ui/player-icon';
-import { DEFAULT_BRACKET } from '../ui/player-icon';
+import type { HatId } from '#src/ui/player-icon';
+import { DEFAULT_BRACKET } from '#src/ui/player-icon';
 
 /**
  * Made-up profile content for the debug player menu. Cosmetics, consumables and tapes have no real system yet, so

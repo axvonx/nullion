@@ -1,4 +1,4 @@
-import { text } from '../../text';
+import { text } from '#src/text';
 
 /** The Field Manual's own way to make elements. */
 

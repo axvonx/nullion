@@ -1,4 +1,4 @@
-import { STACK_ORDER, type LayerId } from '../core/layers';
+import { STACK_ORDER, type LayerId } from '#src/core/layers';
 
 /**
  * The Field Manual's file format: writing/manual/<layer of the first sighting>/<entry id>.md, one file per entry. Like

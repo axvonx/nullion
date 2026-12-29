@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { TIER_IDS, TIER_INK } from '../core/tiers';
+import { TIER_IDS, TIER_INK } from '#src/core/tiers';
 
 describe('tier colours', () => {
   it("style.css's --t-* variables are core/tiers.ts's TIER_INK", () => {

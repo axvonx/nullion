@@ -1,11 +1,11 @@
 // @vitest-environment happy-dom
 import { beforeAll, describe, expect, it, vi } from 'vitest';
-import { TIER_IDS, TIERS } from '../core/tiers';
-import { bankTestSet } from '../test-support/bank-set';
-import { Game } from '../game/game';
-import type { StatsOutcome } from '../game/stats';
-import { looks } from '../looks';
-import { manualStore } from '../game/manual';
+import { TIER_IDS, TIERS } from '#src/core/tiers';
+import { bankTestSet } from '#src/test-support/bank-set';
+import { Game } from '#src/game/game';
+import type { StatsOutcome } from '#src/game/stats';
+import { looks } from '#src/looks';
+import { manualStore } from '#src/game/manual';
 import { END_CARD_HTML, EndCard, type RecordRow , type EndlessHook } from './end-card';
 
 /** The end card on its own: its rows, headline, stats and countdown, with a stand-in host. */
@@ -404,9 +404,9 @@ describe('build tag', () => {
 
 describe('reference links on the end card', () => {
   it('"stack frames", every stack layer and every tier name with an article link out; Works on my machine has none', async () => {
-    const { TIERS, TIER_IDS } = await import('../core/tiers');
-    const { LAYER_ART } = await import('../layers');
-    const { STACK_ORDER } = await import('../core/layers');
+    const { TIERS, TIER_IDS } = await import('#src/core/tiers');
+    const { LAYER_ART } = await import('#src/layers/index');
+    const { STACK_ORDER } = await import('#src/core/layers');
     const { refLink, setLineWithStackFrames, STACK_FRAME_WIKI } = await import('./dom');
     for (const id of STACK_ORDER) expect(LAYER_ART[id].wiki).toMatch(/^https:\/\/en\.wikipedia\.org\/wiki\/[^?#\s]+$/);
     for (const id of TIER_IDS) expect(TIERS[id].wiki === null ? id : 'linked').toBe(id === 'womm' ? 'womm' : 'linked');

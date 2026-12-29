@@ -1,7 +1,7 @@
 import { BackSide, BoxGeometry, type BufferGeometry, CylinderGeometry, ExtrudeGeometry, Group, type Material, type Mesh, MeshStandardMaterial, type Object3D, PlaneGeometry, Shape, ShapeGeometry } from 'three';
-import { enforce } from '../../core/enforce';
-import type { LayerId } from '../../core/layers';
-import type { ManualRarity } from '../../game/manual';
+import { enforce } from '#src/core/enforce';
+import type { LayerId } from '#src/core/layers';
+import type { ManualRarity } from '#src/game/manual';
 import { attribute, block, chance, dice, holder, type Pen2D, placed, sheet, texture, thing, weld } from './kit';
 import { badge, BLUE, fitted, garbled, INK, inTwo, mess, paper, type Picture, PIXEL, RARITY, SERIF, torn, TYPED } from './paper';
 import { write } from './pen';

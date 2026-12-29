@@ -1,14 +1,14 @@
-import type { Question } from '../core/answers';
-import { enforce } from '../core/enforce';
-import { LAYERS } from '../core/layers';
-import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
-import { LAYER_ART } from '../layers';
-import { FORM_IDS, type FormId } from '../ui/forms';
-import { REVEAL_MS } from '../ui/reveal';
-import { computeStats } from '../game/stats';
-import glitchMd from '../../writing/debug/glitch.md?raw';
-import tableCheckMd from '../../writing/debug/table-check.md?raw';
-import type { TableCheckAnim } from '../ui/table-check';
+import type { Question } from '#src/core/answers';
+import { enforce } from '#src/core/enforce';
+import { LAYERS } from '#src/core/layers';
+import { TIERS, TIER_IDS, type TierId } from '#src/core/tiers';
+import { LAYER_ART } from '#src/layers/index';
+import { FORM_IDS, type FormId } from '#src/ui/forms';
+import { REVEAL_MS } from '#src/ui/reveal';
+import { computeStats } from '#src/game/stats';
+import glitchMd from '#writing/debug/glitch.md?raw';
+import tableCheckMd from '#writing/debug/table-check.md?raw';
+import type { TableCheckAnim } from '#src/ui/table-check';
 import type { DebugHooks } from './menu';
 
 /**

@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { ChunkLoadError } from './data/chunk-load';
+import { ChunkLoadError } from '#src/data/chunk-load';
 import { installFatalHandlers, renderFatal } from './fatal';
 
 describe('fatal errors reach the page', () => {

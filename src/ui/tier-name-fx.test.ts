@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import type { NameBeat } from '../audio/sound';
-import type { TierId } from '../core/tiers';
+import type { NameBeat } from '#src/audio/sound';
+import type { TierId } from '#src/core/tiers';
 import { playTierName } from './tier-name-fx';
 
 describe('playTierName', () => {

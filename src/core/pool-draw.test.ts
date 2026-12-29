@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { BANK_QUESTIONS } from '../data/bank';
+import { BANK_QUESTIONS } from '#src/data/bank';
 import { rng } from './day';
 import { ENDLESS_POOL, layerById } from './modes';
 import { drawPooled, poolFields, stretchAt } from './pool-draw';

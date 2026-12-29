@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { InvalidRecord, openStore, type Codec } from './storage';
-import { MemStorage } from './test-support/mem-storage';
+import { MemStorage } from '#src/test-support/mem-storage';
 
 const NUM: Codec<number> = {
   decode(j) {

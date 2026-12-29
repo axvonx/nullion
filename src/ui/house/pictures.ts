@@ -1,6 +1,6 @@
-import type { LayerId } from '../../core/layers';
-import { pictureFor } from '../../render/world3d/picture';
-import { StillRoom } from '../../render/world3d/room';
+import type { LayerId } from '#src/core/layers';
+import { pictureFor } from '#src/render/world3d/picture';
+import { StillRoom } from '#src/render/world3d/room';
 import { sheet } from './canvas';
 
 /** How wide the rooms' stills are (scripts/world3d/stills.mjs). */

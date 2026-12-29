@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { LayerId } from '../core/layers';
+import type { LayerId } from '#src/core/layers';
 import { DiveSounds } from './dive-sounds';
 import type { PassageCrossing } from './scene';
 

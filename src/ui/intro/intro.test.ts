@@ -1,14 +1,14 @@
 // @vitest-environment happy-dom
 import { readFileSync } from 'node:fs';
 import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
-import { PROMPTS_PER_DAY } from '../../core/layers';
-import { TIERS, TIER_IDS } from '../../core/tiers';
-import { Game, READ_MS } from '../../game/game';
-import { looks } from '../../looks';
-import type { Scene } from '../../render/scene';
-import { bankTestSet } from '../../test-support/bank-set';
-import { Hud } from '../hud';
-import { TUTORIAL_QUESTION, loadTutorialAnswerSet } from '../tutorial';
+import { PROMPTS_PER_DAY } from '#src/core/layers';
+import { TIERS, TIER_IDS } from '#src/core/tiers';
+import { Game, READ_MS } from '#src/game/game';
+import { looks } from '#src/looks';
+import type { Scene } from '#src/render/scene';
+import { bankTestSet } from '#src/test-support/bank-set';
+import { Hud } from '#src/ui/hud';
+import { TUTORIAL_QUESTION, loadTutorialAnswerSet } from '#src/ui/tutorial';
 import { NAME, ORDER, SHOTS, layoutFor, rowsOf } from './film';
 import { INTRO_ANSWER, SLICES, introWords } from './intro';
 

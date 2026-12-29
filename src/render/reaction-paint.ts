@@ -1,5 +1,5 @@
-import { enforce } from '../core/enforce';
-import type { TierId } from '../core/tiers';
+import { enforce } from '#src/core/enforce';
+import type { TierId } from '#src/core/tiers';
 import { FONT, hash } from './art-common';
 import type { ReactionBoxes } from './reaction-boxes';
 import { CASCADE, PAGE_FAULT, WOMM, jiggleClock, jiggleProps, jiggleReach, jiggleSlow } from './reaction-fx';

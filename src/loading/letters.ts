@@ -1,4 +1,4 @@
-import { CELL_H, CELL_W, GAP, GLYPHS, WORDMARK_FILL, WORDMARK_HIGHLIGHT, WORDMARK_OUTLINE, WORDMARK_SHADOW, drawGlyph } from '../ui/wordmark';
+import { CELL_H, CELL_W, GAP, GLYPHS, WORDMARK_FILL, WORDMARK_HIGHLIGHT, WORDMARK_OUTLINE, WORDMARK_SHADOW, drawGlyph } from '#src/ui/wordmark';
 
 /**
  * The game's name coming down letter by letter while it loads, the last one when everything is there. Drawn in the

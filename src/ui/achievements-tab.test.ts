@@ -1,8 +1,8 @@
 // @vitest-environment happy-dom
 import { beforeAll, describe, expect, it } from 'vitest';
-import { PLACEHOLDER_ACHIEVEMENTS, placeholderViews } from '../debug/achievement-placeholders';
-import type { AchievementRecords } from '../game/achievements';
-import type { RunResult } from '../game/endless-save';
+import { PLACEHOLDER_ACHIEVEMENTS, placeholderViews } from '#src/debug/achievement-placeholders';
+import type { AchievementRecords } from '#src/game/achievements';
+import type { RunResult } from '#src/game/endless-save';
 import { AchievementsTab } from './achievements-tab';
 
 /**

@@ -1,4 +1,4 @@
-import { didNotLoad } from '../../data/chunk-load';
+import { didNotLoad } from '#src/data/chunk-load';
 
 /** A model cannot be shown, and nothing is wrong with the game: a file did not arrive, or the browser has no WebGL. The still stays. Any other error is a bug. */
 export class Missing extends Error {}

@@ -1,7 +1,7 @@
-import { enforce } from '../core/enforce';
-import type { StackMode } from '../core/layers';
-import { rulesFor } from '../core/modes';
-import { ANY, InvalidRecord, type Codec, type Store } from '../storage';
+import { enforce } from '#src/core/enforce';
+import type { StackMode } from '#src/core/layers';
+import { rulesFor } from '#src/core/modes';
+import { ANY, InvalidRecord, type Codec, type Store } from '#src/storage';
 import { Game, InvalidSaveError } from './game';
 
 

@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { ManualFormatError, formatManualEntry, type ManualEntry } from '../data/manual-format';
+import { ManualFormatError, formatManualEntry, type ManualEntry } from '#src/data/manual-format';
 import { ROOM_CAST, compareEntries, loadManualEntries, validateManualEntries, type RoomCast } from './manual-registry';
 import { styleProblems } from './manual-style';
 import manualFiles from 'virtual:manual-files';
-import { ENDLESS_LAYERS, LAYERS } from '../core/layers';
+import { ENDLESS_LAYERS, LAYERS } from '#src/core/layers';
 import { entryForCast } from './manual';
 
 /**

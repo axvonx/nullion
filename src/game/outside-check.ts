@@ -1,4 +1,4 @@
-import { normalize, promptSubject } from '../core/match';
+import { normalize, promptSubject } from '#src/core/match';
 
 /**
  * Outside answers (debug prototype): a guess the bank doesn't know is looked up on Wikipedia, and counts when the

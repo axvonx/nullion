@@ -1,4 +1,4 @@
-import { enforce } from '../core/enforce';
+import { enforce } from '#src/core/enforce';
 
 /** Color depth drops (or shifts into physical/hardware false-color masks) as you descend. */
 export type PaletteMode =

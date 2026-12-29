@@ -1,24 +1,24 @@
 import { TIER_BLURBS } from './tier-blurbs';
-import { jiggleClock, jiggleReach, jiggleSlow } from '../render/reaction-fx';
-import { VERSION_LABEL } from '../version';
-import { PROMPTS_PER_DAY, byLayer } from '../core/layers';
-import { layerAt, layerIndexAt, layersFor, rulesFor } from '../core/modes';
-import { TIER_IDS, TIERS, type TierId } from '../core/tiers';
-import { ANSWER_MS } from '../core/modes';
-import { READ_MS, type Game, type Round, type SubmitResult } from '../game/game';
-import type { Stats, StatsOutcome } from '../game/stats';
-import { look, reducedMotion } from '../looks';
-import type { Scene } from '../render/scene';
+import { jiggleClock, jiggleReach, jiggleSlow } from '#src/render/reaction-fx';
+import { VERSION_LABEL } from '#src/version';
+import { PROMPTS_PER_DAY, byLayer } from '#src/core/layers';
+import { layerAt, layerIndexAt, layersFor, rulesFor } from '#src/core/modes';
+import { TIER_IDS, TIERS, type TierId } from '#src/core/tiers';
+import { ANSWER_MS } from '#src/core/modes';
+import { READ_MS, type Game, type Round, type SubmitResult } from '#src/game/game';
+import type { Stats, StatsOutcome } from '#src/game/stats';
+import { look, reducedMotion } from '#src/looks';
+import type { Scene } from '#src/render/scene';
 import { FORMS, type FormId } from './forms';
-import { LAYER_ART } from '../layers';
+import { LAYER_ART } from '#src/layers/index';
 import { playOnHover, tierIcon, tierIconSmall } from './tier-icons';
-import { text, variants } from '../text';
+import { text, variants } from '#src/text';
 import { $, elementsOf, framesLabel, refLink, replay, setSqText, setText, sqSep } from './dom';
 import { END_CARD_HTML, EndCard, rowsOf, type RecordRow , type EndlessHook } from './end-card';
 import { REVEAL_HTML, REVEAL_MS, Reveal } from './reveal';
 import { TableCheck, type TableCheckOpts } from './table-check';
 import { TUTORIAL_QUESTION, Tutorial } from './tutorial';
-import { Intro } from './intro/intro';
+import { Intro } from '#src/ui/intro/intro';
 import { mountPrefsMenu } from './prefs-menu';
 import { GameMenu, type MenuRunActions } from './menu';
 import { createModal, type ModalHandle } from './modal';
@@ -27,23 +27,23 @@ import { TitleLogo } from './title-logo';
 import { titlePlace } from './title-place';
 import { LayerStack } from './layer-stack';
 import { manualIconSvg } from './manual-icon';
-import { Finder, isFinderKey } from './manual/finder';
-import { FieldManual } from './manual/manual';
-import { manualEntryById, manualStore } from '../game/manual';
-import { sound } from '../audio/sound';
-import { bankChipsFor, bankHintFor, bankSourcesFor, bankSubtitleFor } from '../data/bank';
+import { Finder, isFinderKey } from '#src/ui/manual/finder';
+import { FieldManual } from '#src/ui/manual/manual';
+import { manualEntryById, manualStore } from '#src/game/manual';
+import { sound } from '#src/audio/sound';
+import { bankChipsFor, bankHintFor, bankSourcesFor, bankSubtitleFor } from '#src/data/bank';
 import { PromptInfo, pixelIcon } from './prompt-info';
 import { missedAnswerUrl } from './issues';
 import { mountVisualViewport } from './viewport';
-import { enforce } from '../core/enforce';
-import { prefs } from '../prefs';
+import { enforce } from '#src/core/enforce';
+import { prefs } from '#src/prefs';
 import { wordmarkCanvas } from './wordmark';
 import { mountUiScale, toCss } from './ui-scale';
-import { recordMiss } from '../game/misses';
-import { House, type HouseRun, type RoomView } from './house/house';
-import { InvalidRecord, store, type Codec } from '../storage';
-import { pixelScale } from '../render/cursor-geom';
-import { prepareSingularityScore, SingularityFinale } from '../render/singularity';
+import { recordMiss } from '#src/game/misses';
+import { House, type HouseRun, type RoomView } from '#src/ui/house/house';
+import { InvalidRecord, store, type Codec } from '#src/storage';
+import { pixelScale } from '#src/render/cursor-geom';
+import { prepareSingularityScore, SingularityFinale } from '#src/render/singularity';
 
 /** The answer being typed, kept across a reload of the same round (`k` is the round's draftScope). */
 interface Draft {
@@ -1490,7 +1490,7 @@ ${REVEAL_HTML}`;
     requestAnimationFrame(() => fb.append(pending));
     const log = ((window as unknown as { nullionOutside?: object[] }).nullionOutside ??= []);
     // Loaded on first use: only the debug build's outside-answers setting gets here, so production never fetches it.
-    import('../game/outside-check').then(({ checkOutside, browserFetchJson }) => checkOutside(guess, prompt, browserFetchJson)).then(
+    import('#src/game/outside-check').then(({ checkOutside, browserFetchJson }) => checkOutside(guess, prompt, browserFetchJson)).then(
       (v) => {
         pending.remove();
         log.push({ prompt, guess, ...v });

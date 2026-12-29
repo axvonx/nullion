@@ -6,7 +6,7 @@
  * Pages, so a page from before it (an open or restored tab, or the browser's ten-minute copy of index.html) asks for
  * file names that are gone. Reloading gets the new page, so that is done instead of showing the error.
  */
-import { didNotLoad } from './data/chunk-load';
+import { didNotLoad } from '#src/data/chunk-load';
 
 const RELOADED_AT = 'nullion.reloaded-at';
 /** A load that fails again this soon after a reload wasn't fixed by it. */

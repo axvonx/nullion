@@ -1,8 +1,8 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { buildAnswerSet, growingAnswerSet, type AnswerSetSource } from '../core/answers';
-import { BANK_QUESTIONS, fetchQuestion, loadBankTerms, withBankStrip } from '../data/bank';
+import { buildAnswerSet, growingAnswerSet, type AnswerSetSource } from '#src/core/answers';
+import { BANK_QUESTIONS, fetchQuestion, loadBankTerms, withBankStrip } from '#src/data/bank';
 import { Desk } from './desk-core';
 
 /** The game's own bank source, as main.ts builds it. */

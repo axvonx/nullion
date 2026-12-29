@@ -1,6 +1,6 @@
 /** Layer `smram`: Locked hardware-shielded memory invisible to the OS and hypervisor. */
 import { ringMinus2 } from './ring-2';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const smram: LayerArt = {

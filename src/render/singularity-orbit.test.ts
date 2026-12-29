@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { describe, expect, it, vi } from 'vitest';
-import { ENDLESS_LAYERS } from '../core/layers';
+import { ENDLESS_LAYERS } from '#src/core/layers';
 import type { HoleSpot, HoleWake } from './black-hole';
 import { INNER_RINGS, ORBIT_MAIN_MS, ORBIT_PHASES, ORBIT_PULL_MS, ORBIT_WAKE_MS, OrbitPull, cardJoinAt, entityJoinAt, orbitU, popAt, swallowAt } from './singularity-orbit';
 

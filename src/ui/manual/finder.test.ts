@@ -1,8 +1,8 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { STACK_ORDER } from '../../core/layers';
-import { MANUAL_ENTRIES, manualStore } from '../../game/manual';
-import { search } from '../../game/manual-search';
+import { STACK_ORDER } from '#src/core/layers';
+import { MANUAL_ENTRIES, manualStore } from '#src/game/manual';
+import { search } from '#src/game/manual-search';
 import { Finder, isFinderKey } from './finder';
 
 const q = <T extends HTMLElement = HTMLElement>(sel: string) => document.querySelector<T>(sel)!, hits = () => [...document.querySelectorAll<HTMLElement>('.mn-hit')];

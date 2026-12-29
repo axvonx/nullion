@@ -1,6 +1,6 @@
 /** Layer `kernel-entry`: The syscall gate, seccomp checks and VFS facade into Ring 0. */
 import { kernel } from './kernel';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const kernelEntry: LayerArt = {

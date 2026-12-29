@@ -1,8 +1,8 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { buildAnswerSet } from '../core/answers';
-import { CategoryIndex, normalize, typoBudget } from '../core/match';
+import { buildAnswerSet } from '#src/core/answers';
+import { CategoryIndex, normalize, typoBudget } from '#src/core/match';
 import { BANK_QUESTIONS, loadBankTerms, withBankStrip } from './bank';
 
 /**

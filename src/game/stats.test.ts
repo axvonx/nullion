@@ -1,15 +1,15 @@
 import { describe, expect, it } from 'vitest';
-import { PROMPTS_PER_DAY } from '../core/layers';
-import { TIER_IDS } from '../core/tiers';
-import { bankTestSet } from '../test-support/bank-set';
-import { DEBUG_KEY_PREFIX, storageKey } from '../keys';
+import { PROMPTS_PER_DAY } from '#src/core/layers';
+import { TIER_IDS } from '#src/core/tiers';
+import { bankTestSet } from '#src/test-support/bank-set';
+import { DEBUG_KEY_PREFIX, storageKey } from '#src/keys';
 import { canPersistDaily } from './daily-save';
-import { openStore, type SaveStorage } from '../storage';
-import { MemStorage } from '../test-support/mem-storage';
+import { openStore, type SaveStorage } from '#src/storage';
+import { MemStorage } from '#src/test-support/mem-storage';
 import { READ_MS, Game } from './game';
 import { buildShareText, deliverShare, glyphLine, siteUrl } from './share';
 import { computeStats, finishDaily, readStats, type DayResult } from './stats';
-import { TIERS } from '../core/tiers';
+import { TIERS } from '#src/core/tiers';
 
 const set = await bankTestSet();
 

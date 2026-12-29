@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { WritingFormatError, parseWritingFile, placeholdersOf } from './data/writing-format';
+import { WritingFormatError, parseWritingFile, placeholdersOf } from '#src/data/writing-format';
 import { text, variants, writingCatalog } from './text';
 
 const SRC = join(import.meta.dirname);

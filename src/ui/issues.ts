@@ -1,4 +1,4 @@
-import { BUILD_LINE, REPO_URL } from '../version';
+import { BUILD_LINE, REPO_URL } from '#src/version';
 
 /**
  * Prefilled GitHub Issue links for missed-answer reports and question suggestions.

@@ -31,6 +31,22 @@ describe('architecture', () => {
     expect(violations, 'fix the import, or add a reasoned exception in .dependency-cruiser.cjs').toEqual([]);
   }, 60_000);
 
+  // A path from the project's root says where a module lives and survives a move; `../` does neither (owner, 2026-12-28).
+  // `./` stays for a module's own folder, which moves as one. Assets, import.meta.glob and new URL need real paths.
+  it("imports outside a module's own folder start with #src/", () => {
+    const UP = /(?:\bfrom\s+|\bimport\s+|\bimport\(\s*|\bvi\.(?:mock|doMock|doUnmock|importActual)(?:<[^(]*>)?\(\s*)['"]\.\.\/[^'"]*['"]/;
+    const hits: string[] = [];
+    for (const f of readdirSync('src', { recursive: true, encoding: 'utf8' })) {
+      if (!f.endsWith('.ts')) continue;
+      readFileSync(`src/${f}`, 'utf8')
+        .split('\n')
+        .forEach((line, i) => {
+          if (UP.test(line)) hits.push(`src/${f}:${i + 1}: ${line.trim()}`);
+        });
+    }
+    expect(hits, "write '#src/folder/module' (package.json, \"imports\")").toEqual([]);
+  });
+
   // Imports don't show browser globals, so the "game rules are free of DOM code" half of the
   // boundary is a text check. daily-save.ts is the one storage adapter (missing localStorage is an
   // expected condition there); everything else takes storage through it.

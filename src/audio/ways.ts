@@ -1,6 +1,6 @@
-import { enforce } from '../core/enforce';
-import type { LayerId } from '../core/layers';
-import made from './ways/ways.json';
+import { enforce } from '#src/core/enforce';
+import type { LayerId } from '#src/core/layers';
+import made from '#src/audio/ways/ways.json';
 
 /**
  * The recorded sounds of the ways down, all of the daily's and some of Endless's (docs/sound.md, "The ways down"): one finished recording each, made to

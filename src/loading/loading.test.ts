@@ -1,12 +1,12 @@
 // @vitest-environment happy-dom
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import rooms from '../render/world3d/rooms.json';
-import { layersFor } from '../core/modes';
-import { layoutWord } from '../ui/wordmark';
-import { sceneGrid } from '../render/cursor-geom';
-import type { Framing } from '../render/world3d/files';
-import { cornerOf, DRAWN, drawnScale, leanOf, pictureFor } from '../render/world3d/picture';
+import rooms from '#src/render/world3d/rooms.json';
+import { layersFor } from '#src/core/modes';
+import { layoutWord } from '#src/ui/wordmark';
+import { sceneGrid } from '#src/render/cursor-geom';
+import type { Framing } from '#src/render/world3d/files';
+import { cornerOf, DRAWN, drawnScale, leanOf, pictureFor } from '#src/render/world3d/picture';
 import from from './drawn-from.json';
 import { Drawing } from './drawing';
 import { Letters } from './letters';

@@ -1,4 +1,4 @@
-import type { LayerId } from '../../core/layers';
+import type { LayerId } from '#src/core/layers';
 
 /**
  * Ways down made for one room (owner, 2026-12-24: going down rather than zooming in). A dive plays the one into every room it

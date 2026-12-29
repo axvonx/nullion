@@ -1,5 +1,5 @@
 /** Layer `application`: The apps you click, tap and type into. */
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const application: LayerArt = {

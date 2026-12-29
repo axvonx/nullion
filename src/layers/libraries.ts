@@ -1,6 +1,6 @@
 /** Layer `libraries`: Shared code every program leans on. */
 import { runtime } from './runtime';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const libraries: LayerArt = {

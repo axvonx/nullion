@@ -1,7 +1,7 @@
-import { type Layer, type LayerId, type StackMode } from '../core/layers';
-import { layerIndexAt, layersFor } from '../core/modes';
-import { LAYER_ART } from '../layers';
-import { GLYPH_H, GLYPH_W, SPACE_W, LETTERS, lineWidth } from '../render/pixel-letters';
+import { type Layer, type LayerId, type StackMode } from '#src/core/layers';
+import { layerIndexAt, layersFor } from '#src/core/modes';
+import { LAYER_ART } from '#src/layers/index';
+import { GLYPH_H, GLYPH_W, SPACE_W, LETTERS, lineWidth } from '#src/render/pixel-letters';
 import { toCss } from './ui-scale';
 
 /** Each room's little picture (cut out of its still by scripts/world3d/thumbs.py). */

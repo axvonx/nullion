@@ -1,12 +1,12 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { STACK_ORDER, type LayerId } from '../../core/layers';
-import { MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '../../game/manual';
-import { drawers, inOrder, letter, order, type Drawer } from '../../game/manual-file';
-import { DEFAULT_PREFS, prefs } from '../../prefs';
-import { sound } from '../../audio/sound';
-import { STUCK_SECS } from '../../game/stuck';
-import { text } from '../../text';
+import { STACK_ORDER, type LayerId } from '#src/core/layers';
+import { MANUAL_ENTRIES, manualEntryById, manualStore, type ManualEntry } from '#src/game/manual';
+import { drawers, inOrder, letter, order, type Drawer } from '#src/game/manual-file';
+import { DEFAULT_PREFS, prefs } from '#src/prefs';
+import { sound } from '#src/audio/sound';
+import { STUCK_SECS } from '#src/game/stuck';
+import { text } from '#src/text';
 import { DrawerView } from './drawer';
 import type { LivePlate } from './live';
 

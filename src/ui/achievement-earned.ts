@@ -1,7 +1,7 @@
-import { enforce } from '../core/enforce';
-import { TIERS, TIER_IDS } from '../core/tiers';
-import { reducedMotion } from '../looks';
-import { text } from '../text';
+import { enforce } from '#src/core/enforce';
+import { TIERS, TIER_IDS } from '#src/core/tiers';
+import { reducedMotion } from '#src/looks';
+import { text } from '#src/text';
 import { plate, type AchievementView } from './achievements-tab';
 import { playTierIcon, TIER_INK, tierIconSmall } from './tier-icons';
 import './achievement-earned.css';

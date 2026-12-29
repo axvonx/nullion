@@ -1,4 +1,4 @@
-import { enforce } from '../../core/enforce';
+import { enforce } from '#src/core/enforce';
 import { clamp, ease, mix } from './noise';
 
 /** What the house is made of, in its own drawn pixels ("art pixels"). A room is a small copy of the screen, so it keeps the screen's shape. */

@@ -1,5 +1,5 @@
-import type { TierId } from '../core/tiers';
-import { text } from '../text';
+import type { TierId } from '#src/core/tiers';
+import { text } from '#src/text';
 
 /** Each tier's one-line description (writing/tiers.md), shown as its tooltip in How to play's tier guide. */
 export const TIER_BLURBS: Record<TierId, string> = {

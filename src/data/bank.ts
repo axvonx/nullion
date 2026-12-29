@@ -1,15 +1,15 @@
-import { enforce } from '../core/enforce';
+import { enforce } from '#src/core/enforce';
 import { parseBankFile, parseIndex, type BankCategory, type IndexRow } from './bank-format';
-import type { Fetched, Question, Term } from '../core/answers';
-import type { Topic } from '../core/topics';
-import indexText from '../../bank/index.md?raw';
-import scheduleText from '../../bank/schedule.md?raw';
-import entryText from '../../bank/entry.md?raw';
-import clustersText from '../../bank/clusters.md?raw';
+import type { Fetched, Question, Term } from '#src/core/answers';
+import type { Topic } from '#src/core/topics';
+import indexText from '#bank/index.md?raw';
+import scheduleText from '#bank/schedule.md?raw';
+import entryText from '#bank/entry.md?raw';
+import clustersText from '#bank/clusters.md?raw';
 import { parseClusters, parseEntry, parseSchedule } from './schedule';
-import hintsJson from '../../bank/hints.json';
-import subtitlesJson from '../../bank/subtitles.json';
-import chipsJson from '../../bank/chips.json';
+import hintsJson from '#bank/hints.json';
+import subtitlesJson from '#bank/subtitles.json';
+import chipsJson from '#bank/chips.json';
 import { safeHint } from './hint';
 import { loadChunk } from './chunk-load';
 

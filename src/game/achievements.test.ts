@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { TierId } from '../core/tiers';
+import type { TierId } from '#src/core/tiers';
 import {
   anyDay,
   bestStreak,
@@ -12,8 +12,8 @@ import {
   type AchievementDef,
   type AchievementRecords,
 } from './achievements';
-import { openStore } from '../storage';
-import { MemStorage } from '../test-support/mem-storage';
+import { openStore } from '#src/storage';
+import { MemStorage } from '#src/test-support/mem-storage';
 import type { RunResult } from './endless-save';
 import type { DayResult } from './stats';
 

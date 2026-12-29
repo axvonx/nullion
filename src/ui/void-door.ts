@@ -16,9 +16,9 @@
  */
 import './void-font.css';
 import './void-door.css';
-import { enforce } from '../core/enforce';
-import { HOLE } from '../render/black-hole';
-import { R_DOOR, R_REST, VoidHole, restState, type HoleState } from '../render/void-hole';
+import { enforce } from '#src/core/enforce';
+import { HOLE } from '#src/render/black-hole';
+import { R_DOOR, R_REST, VoidHole, restState, type HoleState } from '#src/render/void-hole';
 
 export const DOOR_MS = {
   fly: 900,

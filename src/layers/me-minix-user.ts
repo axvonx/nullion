@@ -1,5 +1,5 @@
 /** Layer `me-minix-user`: A tiny hidden MINIX 3 userspace running even when your PC is off. */
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 import { userspace } from './userspace';
 

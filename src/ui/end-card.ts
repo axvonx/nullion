@@ -1,30 +1,30 @@
-import { BANK_LABEL, VERSION } from '../version';
-import { look, reducedMotion } from '../looks';
-import { text } from '../text';
-import { enforce } from '../core/enforce';
-import { clamp01 } from '../core/math';
-import { formatCountdown, msUntilNextDay, puzzleNumber } from '../core/day';
-import type { CategoryEntry } from '../core/match';
-import type { LayerId } from '../core/layers';
-import { layerAt, layerIndexAt, layersFor, rulesFor } from '../core/modes';
-import { TIER_IDS, TIERS, type TierId } from '../core/tiers';
-import type { Game, Round } from '../game/game';
-import { manualStore } from '../game/manual';
-import { specimenPhoto } from './manual/plate';
+import { BANK_LABEL, VERSION } from '#src/version';
+import { look, reducedMotion } from '#src/looks';
+import { text } from '#src/text';
+import { enforce } from '#src/core/enforce';
+import { clamp01 } from '#src/core/math';
+import { formatCountdown, msUntilNextDay, puzzleNumber } from '#src/core/day';
+import type { CategoryEntry } from '#src/core/match';
+import type { LayerId } from '#src/core/layers';
+import { layerAt, layerIndexAt, layersFor, rulesFor } from '#src/core/modes';
+import { TIER_IDS, TIERS, type TierId } from '#src/core/tiers';
+import type { Game, Round } from '#src/game/game';
+import { manualStore } from '#src/game/manual';
+import { specimenPhoto } from '#src/ui/manual/plate';
 import { manualIconSvg } from './manual-icon';
-import { buildShareText, deliverShare, glyphLine, siteUrl } from '../game/share';
-import type { StatsOutcome } from '../game/stats';
+import { buildShareText, deliverShare, glyphLine, siteUrl } from '#src/game/share';
+import type { StatsOutcome } from '#src/game/stats';
 import { SHEET_COLUMN, answerSheet, openingTier, questionQuery, searchSheet, tierAnswers, tierCounts, type SheetGroup } from './answer-sheet';
-import { prefs } from '../prefs';
-import { searchUrl } from '../search';
+import { prefs } from '#src/prefs';
+import { searchUrl } from '#src/search';
 import { elementsOf, framesLabel, refLink, replay, setLineWithStackFrames, setSqText, sqSep } from './dom';
-import { LAYER_ART } from '../layers';
-import { bankSearchQuery, bankSourcesFor } from '../data/bank';
+import { LAYER_ART } from '#src/layers/index';
+import { bankSearchQuery, bankSourcesFor } from '#src/data/bank';
 import { sourcesBadge } from './prompt-info';
 import { missedAnswerUrl, suggestQuestionUrl } from './issues';
 import { playOnHover, tierIcon, tierIconSmall } from './tier-icons';
 import { createLayerBadge, flyBadges, flyLabel, type BadgeFlight } from './layer-stack';
-import { sound } from '../audio/sound';
+import { sound } from '#src/audio/sound';
 import { wordmarkCanvas } from './wordmark';
 import { endingRooms } from './ending-rooms';
 import { toCss } from './ui-scale';
@@ -432,7 +432,7 @@ export class EndCard {
     rows: RecordRow[],
     depth: number,
     puzzle: number,
-    opts?: { tutorial?: boolean; bottom?: boolean; stackDepth?: number; answerSet?: import('../core/answers').AnswerSet; still?: boolean },
+    opts?: { tutorial?: boolean; bottom?: boolean; stackDepth?: number; answerSet?: import('#src/core/answers').AnswerSet; still?: boolean },
   ) {
     const tutorial = Boolean(opts?.tutorial);
     const bottom = Boolean(opts?.bottom);
@@ -496,7 +496,7 @@ export class EndCard {
     rows: RecordRow[],
     depth: number,
     puzzle: number,
-    opts?: { tutorial?: boolean; bottom?: boolean; stackDepth?: number; answerSet?: import('../core/answers').AnswerSet },
+    opts?: { tutorial?: boolean; bottom?: boolean; stackDepth?: number; answerSet?: import('#src/core/answers').AnswerSet },
   ) {
     const ol = this.els.record;
     const answerSet = opts?.answerSet ?? this.host.game()?.set;
@@ -742,7 +742,7 @@ export class EndCard {
     i: number,
     r: RecordRow,
     puzzle: number,
-    overrideSet?: import('../core/answers').AnswerSet,
+    overrideSet?: import('#src/core/answers').AnswerSet,
   ): { toggle: HTMLButtonElement; panel: HTMLElement } | undefined {
     const set = overrideSet ?? this.host.game()?.set;
     if (!set || !r.question) return undefined;

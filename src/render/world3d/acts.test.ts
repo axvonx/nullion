@@ -1,6 +1,6 @@
 import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { ACT_SOUNDS } from '../../audio/acts';
+import { ACT_SOUNDS } from '#src/audio/acts';
 import { Acts, coming, director, HEARD, type Often, stepBack } from './acts';
 import cast from './cast.json';
 

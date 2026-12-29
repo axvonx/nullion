@@ -1,9 +1,9 @@
-import type { LayerId } from '../../core/layers';
-import type { ManualRarity } from '../../game/manual';
-import type { Step } from '../../loading/progress';
-import { progress } from '../../loading/progress';
-import type { HoleWake } from '../black-hole';
-import type { Cheer } from '../scene';
+import type { LayerId } from '#src/core/layers';
+import type { ManualRarity } from '#src/game/manual';
+import type { Step } from '#src/loading/progress';
+import { progress } from '#src/loading/progress';
+import type { HoleWake } from '#src/render/black-hole';
+import type { Cheer } from '#src/render/scene';
 import type { Framing } from './files';
 import { poseKey, STILL, type DayMusic, type Living, type Nudge, type Pace, type Pointed, type RoomHooks, type RoomWant, type Seen, type Spent, type Way } from './room';
 

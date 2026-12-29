@@ -1,4 +1,4 @@
-import { reducedMotion } from '../looks';
+import { reducedMotion } from '#src/looks';
 import { CELL_H, CELL_W, GLYPHS, drawGlyph } from './wordmark';
 
 /**

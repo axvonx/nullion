@@ -1,4 +1,4 @@
-import { enforce } from '../core/enforce';
+import { enforce } from '#src/core/enforce';
 
 /** What a post-pass draws into: the scene canvas with a same-size scratch canvas for copy-and-displace effects. */
 export interface Surface {

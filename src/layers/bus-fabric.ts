@@ -1,6 +1,6 @@
 /** Layer `bus-fabric`: PCIe lanes, DMA rings and memory-mapped I/O crisscrossing the board. */
 import { drivers } from './drivers';
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const busFabric: LayerArt = {

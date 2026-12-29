@@ -1,14 +1,14 @@
-import { text } from '../text';
-import { BANK_LABEL, BANK_URL, VERSION_LABEL } from '../version';
-import { enforce } from '../core/enforce';
-import { prefs, type Prefs } from '../prefs';
-import { normalizeVolume, sound, type VolumeLevel } from '../audio/sound';
-import { MANUAL_RARITY_IDS } from '../data/manual-format';
-import { MANUAL_RARITIES } from '../game/manual';
-import { clearMisses, loadMisses, missesMarkdown } from '../game/misses';
-import { store } from '../storage';
+import { text } from '#src/text';
+import { BANK_LABEL, BANK_URL, VERSION_LABEL } from '#src/version';
+import { enforce } from '#src/core/enforce';
+import { prefs, type Prefs } from '#src/prefs';
+import { normalizeVolume, sound, type VolumeLevel } from '#src/audio/sound';
+import { MANUAL_RARITY_IDS } from '#src/data/manual-format';
+import { MANUAL_RARITIES } from '#src/game/manual';
+import { clearMisses, loadMisses, missesMarkdown } from '#src/game/misses';
+import { store } from '#src/storage';
 import { createModal } from './modal';
-import { SEARCH_ENGINES, SEARCH_ENGINE_IDS, engineOf } from '../search';
+import { SEARCH_ENGINES, SEARCH_ENGINE_IDS, engineOf } from '#src/search';
 import { pixelIcon } from './pixel-icon';
 
 /**

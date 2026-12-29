@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { quantizeRow, type PaletteMode } from './palettes';
-import { quantizeRow as referenceRow } from '../test-support/palettes-reference';
+import { quantizeRow as referenceRow } from '#src/test-support/palettes-reference';
 
 /**
  * The shipped quantizer is all table lookups on whole-pixel words (it runs on every pixel of every frame below the

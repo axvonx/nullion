@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { openStore } from '../storage';
+import { openStore } from '#src/storage';
 import { MANUAL_ENTRIES, ManualStore, entryForCast } from './manual';
-import type { LayerId } from '../core/layers';
+import type { LayerId } from '#src/core/layers';
 import { ROOM_CAST } from './manual-registry';
 
 describe('Field Manual registry & store', () => {

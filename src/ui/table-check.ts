@@ -1,6 +1,6 @@
-import { clamp, clamp01, smoothstep } from '../core/math';
-import { reducedMotion } from '../looks';
-import type { Scene } from '../render/scene';
+import { clamp, clamp01, smoothstep } from '#src/core/math';
+import { reducedMotion } from '#src/looks';
+import type { Scene } from '#src/render/scene';
 import { renderGlitchLine } from './dom';
 
 export type TableCheckAnim = 'squint' | 'ledger' | 'wiretap';

@@ -1,5 +1,5 @@
-import { enforce } from '../core/enforce';
-import { sameShape, store } from '../storage';
+import { enforce } from '#src/core/enforce';
+import { sameShape, store } from '#src/storage';
 
 /**
  * The debug registry: every debug control, demo and readout is declared here once, as data. The inspector

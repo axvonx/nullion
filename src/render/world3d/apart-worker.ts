@@ -1,6 +1,6 @@
 // The worker of one room (apart.ts). First the page it takes itself to be in, then the room.
 import './apart-page';
-import { progress } from '../../loading/progress';
+import { progress } from '#src/loading/progress';
 import type { Ask, Tell } from './apart';
 import { host } from './apart-host';
 import { asking, packedBy, type Run } from './files';

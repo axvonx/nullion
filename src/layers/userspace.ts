@@ -1,5 +1,5 @@
 /** Layer `userspace`: The operating system’s own programs and services. */
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 
 export const userspace: LayerArt = {

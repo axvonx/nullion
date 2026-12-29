@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { LAYERS, STACK_ORDER } from '../core/layers';
+import { LAYERS, STACK_ORDER } from '#src/core/layers';
 import { MANUAL_ENTRIES } from './manual';
 import { chapterNo, homeLayer, oldName } from './manual-book';
 

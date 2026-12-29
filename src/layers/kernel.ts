@@ -1,5 +1,5 @@
 /** Layer `kernel`: The core of the operating system, in charge of everything above. */
-import { text } from '../text';
+import { text } from '#src/text';
 import type { LayerArt } from './types';
 import { userspace } from './userspace';
 

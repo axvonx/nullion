@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { inPhrase, PLAYERS } from '../../audio/tracks';
-import { tuneOf } from '../../game/music';
+import { inPhrase, PLAYERS } from '#src/audio/tracks';
+import { tuneOf } from '#src/game/music';
 import { MUSIC_PICKS, musicFor, waiting, type MusicPick } from './music';
 import cast from './cast.json';
 import rooms from './rooms.json';

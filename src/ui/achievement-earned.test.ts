@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { beforeAll, describe, expect, it } from 'vitest';
-import { placeholderViews } from '../debug/achievement-placeholders';
+import { placeholderViews } from '#src/debug/achievement-placeholders';
 import { playEarned } from './achievement-earned';
 
 beforeAll(() => {

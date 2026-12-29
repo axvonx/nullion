@@ -1,6 +1,6 @@
-import { loading } from './loading/screen';
-import { progress } from './loading/progress';
-import { ChunkLoadError } from './data/chunk-load';
+import { loading } from '#src/loading/screen';
+import { progress } from '#src/loading/progress';
+import { ChunkLoadError } from '#src/data/chunk-load';
 import { renderFatal } from './fatal';
 import { store } from './storage';
 

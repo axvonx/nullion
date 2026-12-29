@@ -1,5 +1,5 @@
 /** Layer `kernel-vfs`: one read() meets the virtual file system, which finds the file and hands it to its filesystem. */
-import { text } from '../text';
+import { text } from '#src/text';
 import { kernel } from './kernel';
 import { kernelEntry } from './kernel-entry';
 import type { LayerArt } from './types';

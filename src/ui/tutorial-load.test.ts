@@ -3,8 +3,8 @@ import { beforeAll, describe, expect, it, vi } from 'vitest';
 
 /** "How to play" loads the programming-language category over the network: a failure there is expected, never silent. */
 const fail = vi.hoisted(() => ({ times: 0, calls: 0 }));
-vi.mock('../data/bank', async (orig) => {
-  const real = await orig<typeof import('../data/bank')>();
+vi.mock('#src/data/bank', async (orig) => {
+  const real = await orig<typeof import('#src/data/bank')>();
   return {
     ...real,
     loadBankCategory: (id: string) => {

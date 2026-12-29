@@ -1,10 +1,10 @@
-import { text } from '../text';
-import { enforce } from '../core/enforce';
-import { STACK_ORDER, type LayerId } from '../core/layers';
-import { DEBUG } from '../keys';
-import type { ManualEntry, ManualRarity } from '../data/manual-format';
+import { text } from '#src/text';
+import { enforce } from '#src/core/enforce';
+import { STACK_ORDER, type LayerId } from '#src/core/layers';
+import { DEBUG } from '#src/keys';
+import type { ManualEntry, ManualRarity } from '#src/data/manual-format';
 import { MANUAL_ENTRIES, ROOM_CAST } from './manual-registry';
-import { store as appStore, type Store } from '../storage';
+import { store as appStore, type Store } from '#src/storage';
 import { MANUAL_V1, MANUAL_V2, split, type ManualSaveV2, type Stamp } from './manual-save';
 
 /**
@@ -19,7 +19,7 @@ import { MANUAL_V1, MANUAL_V2, split, type ManualSaveV2, type Stamp } from './ma
  * and world checks: manual-registry.ts). This file holds the lookups and the persistent discovery store.
  */
 
-export type { ManualEntry, ManualKind, ManualRarity, ManualSighting, ManualStatus } from '../data/manual-format';
+export type { ManualEntry, ManualKind, ManualRarity, ManualSighting, ManualStatus } from '#src/data/manual-format';
 
 export interface RarityMeta {
   id: ManualRarity;
