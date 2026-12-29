@@ -4,7 +4,7 @@ import type { Rarity } from '#src/game/catalog';
 import type { RoomStep } from '#src/loading/progress';
 import { progress } from '#src/loading/progress';
 import type { HoleWake } from '#src/render/black-hole';
-import type { Cheer } from '#src/render/scene';
+import type { Cheer } from '#src/render/backdrop';
 import type { Framing } from './files';
 import { poseKey, STILL, type DayMusic, type Living, type Nudge, type Pace, type Pointed, type RoomHooks, type RoomWant, type Seen, type Spent, type Way } from './room';
 

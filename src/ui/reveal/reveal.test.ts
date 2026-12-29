@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-import type { Shade } from '#src/render/scene';
+import type { Shade } from '#src/render/reveal-buffer';
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { Scene } from '#src/render/scene';
 import type { LayerStack } from '#src/ui/layer-stack';

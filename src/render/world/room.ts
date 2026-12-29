@@ -5,7 +5,7 @@ import { enforce } from '#src/core/enforce';
 import type { LayerId } from '#src/core/layers';
 import type { Rarity } from '#src/game/catalog';
 import type { HoleWake } from '#src/render/black-hole';
-import type { Cheer } from '#src/render/scene';
+import type { Cheer } from '#src/render/backdrop';
 import { crossingInto } from './crossings';
 import { still, type Framing, type RoomSource } from './files';
 import type { StageAt } from '#src/audio/stage-music';

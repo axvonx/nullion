@@ -2,7 +2,7 @@ import type { AnswerSounds } from '#src/audio/answer-sounds';
 import type { WaySounds } from '#src/audio/way-sounds';
 import type { LayerId } from '#src/core/layers';
 import type { TierId } from '#src/core/tiers';
-import type { PassageCrossing } from './scene';
+import type { PassageCrossing } from './backdrop';
 
 /** What plays them (src/audio/sound.ts). */
 export interface DiveVoice {

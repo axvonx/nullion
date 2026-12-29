@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { LayerId } from '#src/core/layers';
 import { DiveSounds } from './dive-sounds';
-import type { PassageCrossing } from './scene';
+import type { PassageCrossing } from './backdrop';
 
 /** Four rooms down: each change begins, is half over and ends (ms). */
 const at = (into: LayerId, id: string | undefined, begins: number, ends: number): PassageCrossing => ({ into, id, begins, mid: (begins + ends) / 2, ends });

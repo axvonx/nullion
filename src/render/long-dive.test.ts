@@ -8,7 +8,8 @@ import { looks } from '#src/looks';
 import { CROSSINGS } from '#src/render/world/crossings';
 import { Dive } from '#src/render/world/dive';
 import { PACKED } from '#src/render/world/files';
-import { Scene, diveLeadMs } from './scene';
+import { diveLeadMs } from './descent';
+import { Scene } from './scene';
 
 /** The game's own scene over the 3D world's camera, on a clock of the test's: rooms that stand, but draw nothing. */
 const recorded = new Set(['ledge', 'stair', 'floors', 'shaft', 'train', 'pins', 'rings', 'clocks', 'ice', 'parcels', 'window', 'harness']);

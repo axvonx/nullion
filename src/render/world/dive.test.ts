@@ -5,7 +5,7 @@ import type { StackMode } from '#src/core/layers';
 import { layerIndexAt, layersFor, rulesFor } from '#src/core/modes';
 import type { TierId } from '#src/core/tiers';
 import { stageMix, TUNE, type StageAt } from '#src/audio/stage-music';
-import type { Passage } from '#src/render/scene';
+import type { Passage } from '#src/render/backdrop';
 import { CROSSINGS, crossingInto } from './crossings';
 import { buildingShare, Dive, pictureFor, poseOf } from './dive';
 import { moduleOf, PACKED } from './files';

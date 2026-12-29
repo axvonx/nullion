@@ -10,7 +10,8 @@ import { crossingInto } from '#src/render/world/crossings';
 import { Dive, WAITED_FOR_MS } from '#src/render/world/dive';
 import { PACKED } from '#src/render/world/files';
 import { mountWorld } from '#src/render/world/mount';
-import { ROOM_WAIT_MS, Scene, diveLeadMs } from './scene';
+import { ROOM_WAIT_MS, diveLeadMs } from './descent';
+import { Scene } from './scene';
 
 /**
  * Long dives where rooms are slow to build and few fit in memory: the real scene and the real camera, with rooms that only

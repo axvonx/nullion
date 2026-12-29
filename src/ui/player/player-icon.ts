@@ -1,7 +1,7 @@
 import type { Box } from '#src/math/box';
 import { enforce } from '#src/core/enforce';
 import type { CursorForm } from '#src/render/cursor-geom';
-import { FORM_STYLE } from '#src/render/scene';
+import { FORM_STYLE } from '#src/render/cursor-paint';
 import { SPRITES, type Sprite } from '#src/pixel/sprites';
 import { reducedMotion } from '#src/looks';
 import './player-icon.css';

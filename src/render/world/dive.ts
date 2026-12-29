@@ -6,7 +6,7 @@ import type { Box } from '#src/math/box';
 import type { Rarity } from '#src/game/catalog';
 import type { HoleSpot, HoleWake } from '#src/render/black-hole';
 import type { RoomReaction } from '#src/render/reaction-fx';
-import type { Backdrop, BackdropHit, Cheer, Passage } from '#src/render/scene';
+import type { Backdrop, BackdropHit, Cheer, Passage } from '#src/render/backdrop';
 import { crossingInto, type Crossing } from './crossings';
 import type { Framing } from './files';
 import type { Drawing } from '#src/loading/drawing';

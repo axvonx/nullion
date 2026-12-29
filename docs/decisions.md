@@ -326,7 +326,7 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     Landauer limit at the bottom.
   - **Endless only.** Daily keeps its ten x86 layers and one world per day for everyone.
   - **Don't build the variant mechanism until a second machine is being drawn** (a system with one member is upkeep
-    without benefit). What already assumes x86 and will need a seam then: the crossing effects in `scene.ts` (syscall
+    without benefit). What already assumes x86 and will need a seam then: the crossing effects in `crossing-fx.ts` (syscall
     tear, VM-exit mirror, SMI freeze, ME 1-bit), the Card Catalog's drawer a layer, and `family`.
   - **No achievement keys on a layer id.** Achievements key on frames, tiers, hearts, zones and collection. The
     Card Catalog's per-layer chapters are exempt (they are collection). "The Full Stack" means reaching the bottom

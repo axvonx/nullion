@@ -2,7 +2,7 @@ import { enforce } from '#src/core/enforce';
 import { TIERS, type TierId } from '#src/core/tiers';
 import { TIER_INK } from '#src/palette';
 import { LINE_TAIL, type LineLayout, type LineRow } from './reveal-layout';
-import type { Shade } from '#src/render/scene';
+import type { Shade } from '#src/render/reveal-buffer';
 import { tierIconSmall } from '#src/ui/tier-icons';
 import './reveal-line.css';
 import { clamp01 } from '#src/math/scalar';

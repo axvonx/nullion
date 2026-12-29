@@ -1,273 +1,42 @@
-import { AMBER, CORAL, CREAM, TIER_INK, rarityOnDark } from '#src/palette';
-import { ENDLESS_LAYERS, type Layer, type LayerId, type StackMode } from '#src/core/layers';
-import { MODE_RULES, layerAt, layersFor, layerIndexAt, rulesFor } from '#src/core/modes';
-import { type TierId } from '#src/core/tiers';
-import { look, reducedMotion } from '#src/looks';
-import { enforce, unreachable } from '#src/core/enforce';
-import { FONT } from './art-common';
-import { ReactionBoxes } from './reaction-boxes';
-import type { Box } from '#src/math/box';
-import { entryForCast, catalogEntryById, catalogStore, type Rarity } from '#src/game/catalog';
-import { quantizeRow, snapColor } from './palettes';
-import { LAYER_ART } from '#src/layers/index';
-import { SPRITES, drawSprite, type Sprite } from '#src/pixel/sprites';
-import { DiveSounds } from './dive-sounds';
-import { LEAD_MS, bufferBlock, NO_REACTION, REACTION_MS, WOMM, FLICKER_FLOOR_MS, LANDING_GRACE_MS, reactionAlive, reactionFrame, roomReaction, type ReactionFrame, type RoomReaction } from './reaction-fx';
-import { drawNullionBanner } from './nullion-banner';
-import { ReactionPaint } from './reaction-paint';
-import { tintPicture } from './tint';
-import { get2d, type Surface } from './surface';
-import { TitleGlitches } from './title-glitches';
-import { CURSOR_FRAC, MARK_RX, MARK_RY, coveredHeight, cursorNudge, cursorSinkRows, markCenter, markExtentX, markExtentY, pixelScale, sceneGrid, type CursorForm } from './cursor-geom';
-import { type HoleSpot, type HoleWake, type OrbitWarp } from './black-hole';
-import type { TitleGlitchEvent } from './title-glitches';
 import { arrivalNotes } from '#src/audio/layer-sound';
 import { sound } from '#src/audio/sound';
-import { toCss } from '#src/pixel/ui-scale';
-import { text } from '#src/text';
-import { SoundCues } from './sound-cues';
-import { easeOutBack, easeOutCubic } from '#src/math/ease';
+import { enforce } from '#src/core/enforce';
+import type { Layer, LayerId, StackMode } from '#src/core/layers';
+import { layerAt, layerIndexAt, layersFor } from '#src/core/modes';
+import type { TierId } from '#src/core/tiers';
+import { LAYER_ART } from '#src/layers/index';
+import { look, reducedMotion } from '#src/looks';
 import { hashInt } from '#src/math/hash';
-import { BAYER16 } from '#src/math/noise';
-
-export { pixelScale } from './cursor-geom';
-
-const TOP_PAD = 40;
-/**
- * Visual height decoupled from frame span: each layer gets a base height plus a little per frame, so a 3-frame
- * layer still reads as a place and a 105-frame Endless layer doesn't drag on.
- */
-const LAYER_BASE_H = 160;
-
-function buildLayerY(mode: StackMode): number[] {
-  const stack = layersFor(mode);
-  const perFrame = rulesFor(mode).layerPerFrameH;
-  const ys = [TOP_PAD];
-  for (let i = 1; i < stack.length; i++) {
-    const span = stack[i]!.from - stack[i - 1]!.from;
-    enforce(span > 0, 'layer thresholds must strictly increase');
-    ys.push(Math.round(ys[i - 1]! + LAYER_BASE_H + span * perFrame));
-  }
-  return ys;
-}
-
-const LAYER_Y_BY_MODE = Object.fromEntries(
-  (Object.keys(MODE_RULES) as StackMode[]).map((m) => [m, buildLayerY(m)]),
-) as Record<StackMode, number[]>;
-/** World y of a depth in frames: piecewise linear through the layer thresholds. Dives, camera and deep links all use it. */
-export function worldY(depth: number, mode: StackMode = 'daily'): number {
-  const stack = layersFor(mode);
-  const ys = LAYER_Y_BY_MODE[mode];
-  const i = layerIndexAt(Math.max(0, depth), mode);
-  const l = stack[i]!;
-  if (i === stack.length - 1) return ys[i]! + (depth - l.from) * rulesFor(mode).lastLayerPxPerFrame;
-  const span = stack[i + 1]!.from - l.from;
-  return ys[i]! + ((depth - l.from) / span) * (ys[i + 1]! - ys[i]!);
-}
+import { SPRITES } from '#src/pixel/sprites';
+import { toCss } from '#src/pixel/ui-scale';
+import { FONT } from './art-common';
+import type { Backdrop } from './backdrop';
+import type { HoleSpot, HoleWake, OrbitWarp } from './black-hole';
+import { CatalogMarks, type MarkedStage } from './catalog-marks';
+import { CrossingFx } from './crossing-fx';
+import { CURSOR_FRAC, MARK_RX, MARK_RY, coveredHeight, cursorSinkRows, markCenter, markExtentX, markExtentY, pixelScale, sceneGrid, type CursorForm } from './cursor-geom';
+import { CursorPaint, formFor, type CursorFrame, type CursorReaction } from './cursor-paint';
+import { Descent, type Dive, type DiveStop } from './descent';
+import { drawNullionBanner } from './nullion-banner';
+import { snapColor } from './palettes';
+import { ReactionBoxes } from './reaction-boxes';
+import { LANDING_GRACE_MS, NO_REACTION, REACTION_MS, reactionAlive, reactionFrame, roomReaction, type ReactionFrame, type RoomReaction } from './reaction-fx';
+import { ReactionPaint } from './reaction-paint';
+import { RevealBuffer, type VignetteOptions } from './reveal-buffer';
+import { SoundCues } from './sound-cues';
+import { get2d, type Surface } from './surface';
+import { tintPicture } from './tint';
+import { TitleGlitches, type TitleGlitchEvent } from './title-glitches';
+import { worldY } from './world-y';
 
 /** The ground where there is no room to show: before the world is mounted, and for the frame in which it changes stacks. */
 const GROUND = '#07070b';
-
-/** A thing in view with a page in the Card Catalog: where it is on screen, which entry and which layer it logs. */
-interface CatalogTarget extends Box {
-  entryId: string;
-  layer: LayerId;
-}
-
-export const FORM_STYLE: Record<CursorForm, { fill: string; outline: string; alpha: number; blink: boolean }> = {
-  arrow: { fill: '#ffffff', outline: '#000000', alpha: 1, blink: false },
-  ibeam: { fill: '#ffffff', outline: '#ffffff', alpha: 1, blink: false },
-  block: { fill: '#e8e4d8', outline: '#000000', alpha: 1, blink: true },
-  underscore: { fill: '#ffffff', outline: '#000000', alpha: 1, blink: true },
-  bioscell: { fill: '#ffffff', outline: '#0000aa', alpha: 1, blink: true },
-  bit: { fill: '#ffffff', outline: '#000000', alpha: 1, blink: false },
-};
-
-/** Somebody or something of a backdrop's, in scene pixels: `key` names it in its room (src/render/world/cast.json). */
-export interface BackdropHit {
-  key: string;
-  /** Which one it is, of a species with several out. */
-  nth?: number;
-  layer: LayerId;
-  x: number;
-  y: number;
-  w: number;
-  h: number;
-}
-
-/** A first sighting, a known thing new to this layer, one logged here before, and the now-and-then hint at one that isn't. */
-export type Cheer = 'found' | 'new-layer' | 'again' | 'hint';
-/** One change of rooms in a dive: when it begins, is half over (the next layer is entered) and ends, in ms from the dive's start. */
-export interface PassageCrossing {
-  readonly into: LayerId;
-  /** The way down made for that room; undefined for the usual fall. */
-  readonly id: string | undefined;
-  readonly begins: number;
-  readonly mid: number;
-  readonly ends: number;
-}
-/** A dive as the backdrop's camera takes it, worked out before it starts: the one clock of the cursor, the room, the landing and the reveal. */
-export interface Passage {
-  /** How long it takes. */
-  readonly ms: number;
-  /** The depth it ends at: short of the one asked for where the dive must wait for a room. */
-  readonly to: number;
-  /** Every change of rooms on the way, in order. */
-  readonly crossings: readonly PassageCrossing[];
-  /** The depth the camera is at, `p` of the way through (0 to 1): a layer's first frame once its room is the one in view. */
-  depth(p: number): number;
-}
-
-/** Draws the whole world: the 3D rooms of the daily and Endless (src/render/world/). */
-export interface Backdrop {
-  /** It is playing an entrance of its own. */
-  readonly entering: boolean;
-  /** At rest, with a picture of where it stands (not one from the way there). */
-  readonly arrived: boolean;
-  /** Work out a dive to a depth, `least` ms long or longer unless a way down sets its length. */
-  plan(to: number, least: number): Passage;
-  /** The same for a dive that can wait: only as far as every room on the way stands, or nothing if not even the next one does. */
-  plan(to: number, least: number, patient: boolean): Passage | undefined;
-  /** Where its props and critters stand in the picture, in scene pixels: what a tier reaction acts on. */
-  things(): readonly Box[];
-  /** What is at a point of the canvas, if anything. */
-  hit(sx: number, sy: number): BackdropHit | undefined;
-  /** Everybody and everything in view. */
-  seen(): readonly BackdropHit[];
-  /** What the pointer is on, marked in the room itself: brackets round it, or a sheen over it while it isn't logged here. */
-  point(at: BackdropHit | undefined, logged: boolean): void;
-  /** A moment of one of its things, played in the room itself; `done` once it is over (or another took its place). */
-  cheer(at: BackdropHit, what: Cheer, rarity: Rarity, done?: () => void): void;
-  /** Such a moment is playing. */
-  readonly cheering: boolean;
-  /** Whether the room in view acts this reaction out itself, so the flat version stays off. */
-  acts(what: RoomReaction | undefined): boolean;
-  /** Where the black hole of the room in view is, in scene pixels; undefined where there is none. */
-  hole(): HoleSpot | undefined;
-  /** How far the camera has sunk into the current room (0 at top, 1 at floor; eases back to 0 across a crossing). */
-  sink?(): number;
-  /** Endless's finale has the room's hole (undefined: no longer). */
-  wake(w: HoleWake | undefined): void;
-  /** How its rooms are doing, in a line, for the debug build. */
-  readonly health?: string;
-  /** Called with what each picture of its took, for one that says so (debug: the pace meter). */
-  onPicture?: ((way: boolean, spent: { draw: number; chip: number; back: number }) => void) | undefined;
-  /** Stand where the cursor is, at once. */
-  park(): void;
-  /** No long steps now, whatever the world itself thinks of the moment (the intro is playing over it). */
-  held: boolean;
-  /** A frame in which it is covered and not drawn: it may still get its rooms ready. */
-  unseen(heard?: boolean): void;
-  /** Paint the world for this frame over the whole canvas. False: it is another stack's world, so there is nothing to show yet. `busy`: a reaction or a dive is playing, so a long step would show. `waiting`: a dive stands still until the next room is there. `shift`: the view slid down by so many pixels (setViewShift). */
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; waiting?: boolean; covered?: boolean; shift?: number }): boolean;
-}
+/** Heisenbug's tint comes and goes in this many seconds, as the panels' does (ui/chrome/tier-screen.css). */
+const TINT_S = 0.26;
 
 interface Reaction {
   tier: TierId;
   start: number;
-}
-
-/** How long a dive of `frames` takes: bigger tiers dive farther, faster and for longer. */
-export function diveMs(frames: number, fast = false): number {
-  return fast ? 260 + 120 * Math.sqrt(frames) : 650 + 330 * Math.sqrt(frames);
-}
-
-/**
- * A dive through several layers waits this long at most, in the layer it has reached, for the 3D room of the next one to be
- * built; then it goes on by the usual falls. A phone builds a room in some seconds and holds only a few at once.
- * 14 s: the owner, 2026-12-26 ("up to 14 I'd say"). It was 8 until 0.41.0; rooms are built in short turns since, and a wait starts with more left to build.
- */
-export const ROOM_WAIT_MS = 14_000;
-
-/** A stop on a dive sequence (the end-of-day replay). */
-export interface DiveStop {
-  depth: number;
-  tier: TierId;
-  label: string;
-}
-
-interface Dive {
-  from: number;
-  to: number;
-  start: number;
-  dur: number;
-  /** Tier reaction to fire on landing. */
-  react?: TierId;
-  /** Runs once when the dive lands: the demos' tier reveal. */
-  onLand?: () => void;
-  /** Set on the first frame the cursor moves (a Works-on-my-machine dive waits out its hang first). */
-  moving?: boolean;
-  /** The backdrop's camera sets this dive's length and pace. */
-  way?: Passage;
-  /** The shortest it takes, whatever sets its length. */
-  least?: number;
-  /** It may wait for rooms on the way. */
-  patient?: boolean;
-  /** Since when it waits for one. */
-  waits?: number | undefined;
-  /** What is heard of it on the way, once it moves. */
-  sounds?: DiveSounds;
-  pop?: { text: string; tier: TierId };
-}
-
-type CrossFx = 'tear' | 'mirror' | 'freeze' | 'onebit';
-const CROSS_FX: Record<string, CrossFx> = {
-  syscall: 'tear',
-  'VM exit': 'mirror',
-  SMI: 'freeze',
-  ME: 'onebit',
-  // Endless-only boundaries.
-  render: 'tear',
-  parse: 'tear',
-  compile: 'tear',
-  dlopen: 'tear',
-  vfs_read: 'tear',
-  filemap_read: 'tear',
-  submit_bio: 'tear',
-  'schedule()': 'tear',
-  IRQ: 'tear',
-  DMA: 'tear',
-  ACPI: 'tear',
-  IPC: 'tear',
-  M1: 'tear',
-  '13.5nm': 'tear',
-  '1.1eV': 'tear',
-  virtio: 'mirror',
-  EPT: 'mirror',
-  TSEG: 'freeze',
-  AMT: 'onebit',
-  HECI: 'onebit',
-  MSROM: 'onebit',
-  'μop': 'onebit',
-  posedge: 'onebit',
-  'kT ln 2': 'onebit',
-};
-for (const l of ENDLESS_LAYERS) if (l.boundary) enforce(CROSS_FX[l.boundary], `no crossing effect for boundary '${l.boundary}'`);
-const CROSS_MS: Record<CrossFx, number> = { tear: 380, mirror: 650, freeze: 420, onebit: 520 };
-
-
-const VIGNETTE_MS = 260;
-/** Heisenbug's tint comes and goes in this many seconds, as the panels' does (ui/chrome/tier-screen.css). */
-const TINT_S = 0.26;
-/** Scene px of solid core kept beyond the reveal's content (its text shadows and the hide button's edge). */
-const SPAN_PAD = 4;
-
-/** A soft patch of the reveal's dither: `strength` of the pixels are black inside the box, none `feather` px away from it. */
-export interface Shade {
-  left: number;
-  right: number;
-  top: number;
-  bottom: number;
-  feather: number;
-  strength: number;
-}
-
-/** How dark a shade is at a point: 0 none, 1 all black. */
-function shadeAt(s: Shade, x: number, y: number): number {
-  const dx = Math.max(0, s.left - x, x - s.right) / s.feather;
-  const dy = Math.max(0, s.top - y, y - s.bottom) / s.feather;
-  const t = Math.min(1, Math.hypot(dx, dy));
-  return s.strength * (1 - t * t * (3 - 2 * t));
 }
 
 /**
@@ -283,11 +52,6 @@ export interface ScreenFx {
   hang: boolean;
   /** Bit Flip (and Heisenbug's tease): inverted colours; under reduced motion a slow, non-flashing tint instead. */
   flip: 'none' | 'invert' | 'tint';
-}
-
-/** How long a tier's notable part plays before its dive starts. */
-export function diveLeadMs(tier: TierId): number {
-  return LEAD_MS[tier];
 }
 
 /** One frame's shared facts, handed to the draw phases. */
@@ -309,28 +73,6 @@ interface Frame {
   /** The tier whose reaction is acting. */
   act: TierId | undefined;
 }
-
-/** Seen props: their hover pill's quiet gray. */
-const SEEN_GRAY_TEXT = '#8b8799';
-const SEEN_GRAY_EDGE = '#4a4656';
-/** How long a first sighting's snapshot plays (flash, then the photo flying off). */
-const SNAP_MS = 1100;
-
-/**
- * Colours for an unseen prop's pill: its layer's own stack colours (accent, highlight, border) plus white, each letter
- * (and the outline, i = 99) changing colour every 140 ms on its own, deterministically from the clock.
- */
-function unseenColors(layer: LayerId, now: number): (i: number) => string {
-  const t = LAYER_ART[layer].stackTheme;
-  const set = [t.accent, t.hi, t.border, '#ffffff'];
-  const step = Math.floor(now / 140);
-  return (i) => set[Math.floor(hashInt(step * 31 + i * 7 + 5) * set.length)]!;
-}
-
-/** Clicks on the same prop closer together than this are ignored (no toast pile-up). */
-const TOAST_COOLDOWN_MS = 700;
-/** "Already seen": the fault red the console uses for a rejected guess. */
-const ALREADY_SEEN_RED = '#ff5d73';
 
 export class Scene {
   /** Log a clicked collectible in the Card Catalog and say what was new. Set by main.ts: the scene draws the
@@ -355,154 +97,107 @@ export class Scene {
     return this.cursorY + this.cursorSink;
   }
 
-  private target = 0;
-  /** The cursor's depth. */
-  private depth = 0;
-  /** The camera's depth: follows the cursor with a slight lag, so a dive visibly leads. */
-  private cam = 0;
   /** The world behind everything (src/render/world/mount.ts); undefined until it is mounted. */
   backdrop: Backdrop | undefined;
   /** The backdrop drew this frame's world (else the plain ground stands in for it). */
   private backdropOn = false;
+  /** The backdrop, if this frame shows its world. */
+  private get world(): Backdrop | undefined {
+    return this.backdropOn ? this.backdrop : undefined;
+  }
   /** What the room should be acting out now. */
   private roomReaction: RoomReaction | undefined;
-  /** The hint slot already spent (see drawCatalogOverlay). */
-  private hinted = -1;
-  /** No hint before this moment. */
-  private hintFrom = 0;
-  private dive: Dive | undefined;
-  private queue: Dive[] = [];
-  private queueAt = 0;
-  private onQueueDone: (() => void) | undefined;
-  private pops: { text: string; tier: TierId; start: number }[] = [];
-  private cross: { fx: CrossFx; start: number } | undefined;
-  private freezeShot: HTMLCanvasElement;
-  readonly fx: ScreenFx = { jiggle: 0, freeze: false, hang: false, flip: 'none' };
+
+  private readonly descent: Descent;
+  private readonly cursor = new CursorPaint();
+  private readonly crossing: CrossingFx;
+  private readonly reveal: RevealBuffer;
+  private readonly marks: CatalogMarks;
   /** The reactions that act on props and the screen: page faults, jiggle, leaked copies. */
   private readonly paint = new ReactionPaint();
   /** The title wordmark's glitches reflected into the live sky. */
   private readonly titleGlitches = new TitleGlitches();
+  /** Where each world sound came from (docs/sound.md, "Seeing sound"). */
+  private readonly soundCues = new SoundCues();
+  /** Where the things in view stand, for the reactions that act on them. */
+  private readonly boxes = new ReactionBoxes();
+
+  readonly fx: ScreenFx = { jiggle: 0, freeze: false, hang: false, flip: 'none' };
   /** While the tier reveal is open the reaction holds or loops instead of ending (see setHold). */
   private held = false;
   /** This frame's reaction timeline (see reaction-fx.ts). */
   private rf: ReactionFrame = NO_REACTION;
-  private lastLayer = 0;
   private reaction: Reaction | undefined;
   /** When the last dive carrying a reaction landed (reactionAlive's grace for the reveal to hold it). */
   private reactionLandedAt = -Infinity;
-  private tearUntil = 0;
-  private tearStrength = 0;
+  /** The layer the last frame was in, by its place in the stack. */
+  private lastLayer = 0;
   private artTime = 0;
   private timeScale = 1;
   private lastNow = 0;
-  private trail: { x: number; y: number }[] = [];
+  private lastDrawAt = -Infinity;
   private cursorLead = 0;
-  private swayAmp = 0;
-  private swayPhase = 0;
-  private bubbles: { x: number; y: number; age: number }[] = [];
-  private vignette = { on: false, at: -Infinity };
-  private vignetteCfg = {
-    span: null as { top: number; bottom: number } | null,
-    shades: [] as Shade[],
-    maxBlock: 8,
-    cxFrac: 0.5,
-    cyFrac: null as number | null,
-    blob: false,
-    blobAlpha: 0,
-    blobCx: 0.5,
-    blobHalfW: 0.1,
-    blobHalfH: 0.13,
-  };
   private cursorHidden = false;
   /** Set while the Endless finale has the cursor in orbit (see setCursorWarp). */
   private cursorWarp: OrbitWarp | null = null;
   /** Scene px the view is slid down by (the Endless finale centring the hole); 0 otherwise. */
   private viewShift = 0;
-  /**
-   * The frame as the reveal opened. The black region (the core and the darker half of its feather) samples this,
-   * not the live frame, so nothing moving behind the reveal (a held jiggle, critters, ambience) flickers through it.
-   * Cleared when the reveal closes, retaken on the next one.
-   */
-  private revealStill: Uint8ClampedArray | undefined;
-  /** The still shows the room itself, not the way there. */
-  private revealStillArrived = false;
-  /** Outside the black region the reveal shows the world refreshed at most every FLICKER_FLOOR_MS, never per frame. */
-  private revealLive: Uint8ClampedArray | undefined;
-  private revealLiveAt = -Infinity;
-  /** Cached settled reveal backdrop (W × H, lazily allocated) so 60/120Hz frames blit 1 image instead of re-running getImageData. */
-  private revealCache: HTMLCanvasElement;
-  private revealCacheCtx: CanvasRenderingContext2D;
-  private revealCacheValid = false;
-  private revealQuantizedThisFrame = false;
-  private lastDrawAt = -Infinity;
-  /** Where each world sound came from (docs/sound.md, "Seeing sound"). */
-  private soundCues = new SoundCues();
   /** The new layer the last dive landed in, until its arrival plays (`arrive`). */
   private pendingArrival: LayerId | null = null;
-
-  /**
-   * Back in the world after a reveal (its "Unwind further"): if the last dive landed in a new layer, play that
-   * layer's arrival flourish, heard and seen as cues from the cursor (docs/sound.md). At landing the reveal covers
-   * the world and the tier reaction has the sound, so it waits for this.
-   */
-  arrive() {
-    const id = this.pendingArrival;
-    this.pendingArrival = null;
-    if (!id) return;
-    sound.game.arrival(id);
-    this.soundCues.addArrival(arrivalNotes(id), this.W / 2, this.cursorAtY, performance.now());
-  }
-
-  /** Where the things in view stand, for the reactions that act on them. */
-  private readonly boxes = new ReactionBoxes();
-  /** Cursor morph flash when crossing into a layer with a different cursor form. */
-  private lastForm: CursorForm | undefined;
-  private morphStart = -Infinity;
-  /** Brief vertical landing thud after a big dive (>= 5 frames). */
-  private landThudStart = -Infinity;
-  private landThudMag = 0;
-  /** Rejected-guess fault flash + nudge on the cursor. */
-  private rejectStart = -Infinity;
-  /** Watchdog low-time state: tightens the cursor brackets and shifts them to fault-red. */
-  private lowTime = false;
-  /** Works on my machine's forced scroll is rigid: the camera sticks to the cursor until the reaction is let go. */
-  private wommBound = false;
-
   private stackMode: StackMode = 'daily';
-  /** Pointer position in scene pixels for Card Catalog hover & click discovery. */
-  private hoverScene: { x: number; y: number } | undefined;
   /** The player's real mouse, in scene px (mouse pointers only; touch never nudges), for the cursor's lean. */
   private realPointer: { x: number; y: number } | undefined;
-  /** The cursor's current lean toward the real mouse (scene px, eased; see cursorNudge). */
-  private nudge = { x: 0, y: 0 };
-  /** The cursor's brackets as last drawn, in scene px. */
-  private mark?: { cx: number; cy: number; rx: number; ry: number };
-  /** Floating in-world toasts when a player clicks & logs a Card Catalog character. */
-  private catalogToasts: { key: string; x: number; y: number; text: string; color: string; at: number; repeat?: boolean }[] = [];
-  /** Snapshots: the photo of a prop taken when it is first logged (a frozen copy of its pixels), and when. */
-  private snaps: { entryId: string; x: number; y: number; w: number; h: number; img: HTMLCanvasElement; at: number }[] = [];
   /** Live screen-to-scene target for flying prop snapshots (wired by Hud to the top-left Book icon). */
   snapTarget: (() => { x: number; y: number } | null) | undefined;
   /** Fired once when a first-sighting prop snapshot finishes flying into the Card Catalog book. */
   onSnapLanded: ((entryId: string) => void) | undefined;
-  /** When each (entry, layer) was last acknowledged this visit: repeats say "Already seen", spam is ignored. */
-  private toastAckAt = new Map<string, number>();
 
   constructor(private canvas: HTMLCanvasElement) {
     this.ctx = get2d(canvas);
     this.scratch = document.createElement('canvas');
     this.scratchCtx = get2d(this.scratch);
-    this.freezeShot = document.createElement('canvas');
-    this.revealCache = document.createElement('canvas');
-    this.revealCacheCtx = get2d(this.revealCache);
+    this.crossing = new CrossingFx();
+    this.reveal = new RevealBuffer();
+    this.descent = new Descent(this.shaft());
+    this.marks = new CatalogMarks(this.marked());
     // Its own compositor layer: it is painted anew every frame.
     this.canvas.style.willChange = 'transform';
     this.resize();
     window.addEventListener('resize', () => this.resize());
-    this.bindCatalogPointer();
+    this.bindPointer();
   }
 
-  private bindCatalogPointer() {
+  /** The scene as the descent sees it. */
+  private shaft(): ConstructorParameters<typeof Descent>[0] {
+    const scene = this;
+    return {
+      get mode() { return scene.stackMode; },
+      get world() { return scene.world; },
+      landed: (d, now) => this.landed(d, now),
+    };
+  }
+
+  /** The scene as the Card Catalog's marks see it. */
+  private marked(): MarkedStage {
+    const scene = this;
+    return {
+      canvas: this.canvas,
+      get W() { return scene.W; },
+      get H() { return scene.H; },
+      get world() { return scene.world; },
+      get covered() { return scene.reveal.on; },
+      get away() { return scene.descent.dive !== undefined || scene.cursorWarp !== null || scene.viewShift !== 0; },
+      get banner() { return scene.rf.banner !== null; },
+      collect: (id, layer) => {
+        enforce(this.collect, 'Scene.collect is not wired (main.ts sets it to the Card Catalog)');
+        return this.collect(id, layer);
+      },
+      snapTarget: () => this.snapTarget?.() ?? null,
+      snapLanded: (id) => this.onSnapLanded?.(id),
+    };
+  }
+
+  private bindPointer() {
     const toScene = (ev: PointerEvent): { x: number; y: number } | undefined => {
       if (this.W <= 0 || this.H <= 0) return undefined;
       const rect = this.canvas.getBoundingClientRect();
@@ -521,111 +216,31 @@ export class Scene {
     });
     this.canvas.addEventListener('pointermove', (ev) => {
       const pt = toScene(ev);
-      this.hoverScene = pt;
-      const hit = pt ? this.specimenAt(pt.x, pt.y) : undefined;
-      this.canvas.style.cursor = hit ? 'pointer' : '';
+      this.marks.hover = pt;
+      this.canvas.style.cursor = pt && this.marks.specimenAt(pt) ? 'pointer' : '';
     });
     this.canvas.addEventListener('pointerleave', () => {
-      this.hoverScene = undefined;
+      this.marks.hover = undefined;
       this.canvas.style.cursor = '';
     });
     this.canvas.addEventListener('pointerdown', (ev) => {
-      if (ev.button !== 0) return;
-      const pt = toScene(ev);
-      if (!pt) return;
-      const hit = this.specimenAt(pt.x, pt.y);
-      if (!hit) return;
+      const pt = ev.button === 0 ? toScene(ev) : undefined;
       // Don't steal focus from the answer input while logging a background specimen!
-      ev.preventDefault();
-      const entry = catalogEntryById(hit.entryId);
-      enforce(entry, `collectible ${hit.entryId} has no Card Catalog entry`); // its id came from a catalog entry
-      const key = `${hit.entryId}|${hit.layer}`;
-      const now = performance.now();
-      const last = this.toastAckAt.get(key);
-      // Spam guard: a click on the same prop within the cooldown does nothing at all.
-      if (last !== undefined && now - last < TOAST_COOLDOWN_MS) return;
-      this.toastAckAt.set(key, now);
-      enforce(this.collect, 'Scene.collect is not wired (main.ts sets it to the Card Catalog)');
-      const res = this.collect(hit.entryId, hit.layer);
-      const fresh = res.isNewEntry || res.isNewLayer;
-      // Already logged here: a red, wobbling "Already seen" (no name: the hover pill names it), in place of any toast of
-      // this prop still on screen rather than one more on top.
-      const repeat = !fresh;
-      const msg = res.isNewEntry
-        ? text('world.toast.new-entry', { name: entry.name })
-        : res.isNewLayer
-          ? text('world.toast.new-layer', { name: entry.name })
-          : text('world.toast.already-seen');
-      this.catalogToasts = this.catalogToasts.filter((t) => t.key !== key);
-      // In a 3D room the moment plays in the room: shutter, beam and photo card, a blink, or a shake of the head (owner, 2026-12-22).
-      const inRoom = this.backdropOn && !reducedMotion() ? this.backdrop?.hit(pt.x, pt.y) : undefined;
-      if (inRoom) {
-        this.backdrop!.cheer(inRoom, res.isNewEntry ? 'found' : res.isNewLayer ? 'new-layer' : 'again', entry.rarity, fresh ? () => this.onSnapLanded?.(hit.entryId) : undefined);
-        if (repeat) return;
-      } else if (fresh) this.snapProp(hit, now); // a first sighting takes a snapshot: the prop's pixels as they are now, framed like a photo
-      this.catalogToasts.push({
-        key,
-        x: hit.x + hit.w / 2,
-        // Keep clear of the top HUD bar even at peak float lift (14 scene px).
-        y: Math.max(36, hit.y - 4),
-        text: msg,
-        color: fresh ? rarityOnDark(entry.rarity) : repeat ? ALREADY_SEEN_RED : '#cfcbd8',
-        at: now,
-        repeat,
-      });
-      if (res.isNewEntry || res.isNewLayer) sound.game.suggest(hit.layer);
+      if (pt && this.marks.click(pt)) ev.preventDefault();
     });
-  }
-
-  /** What the player would log by clicking here. */
-  private specimenAt(x: number, y: number): CatalogTarget | undefined {
-    const hit = this.vignette.on || !this.backdropOn ? undefined : this.backdrop?.hit(x, y);
-    const found = hit && entryForCast(hit.key, hit.layer);
-    return hit && found ? { x: hit.x, y: hit.y, w: hit.w, h: hit.h, entryId: found.id, layer: hit.layer } : undefined;
   }
 
   /**
-   * The Card Catalog's marks in a 3D room are part of the room (owner, 2026-12-22: "rework critter-related UI into more
-   * diegetic components"): brackets, sheen and the hint's glint are the backdrop's. The one flat thing left is a known
-   * thing's name, on a small see-through pill.
+   * Back in the world after a reveal (its "Unwind further"): if the last dive landed in a new layer, play that
+   * layer's arrival flourish, heard and seen as cues from the cursor (docs/sound.md). At landing the reveal covers
+   * the world and the tier reaction has the sound, so it waits for this.
    */
-  private roomMarks(hit: CatalogTarget | undefined, now: number, pill: (cx: number, y: number, text: string, border: string, ink: string, ground: string) => void) {
-    const world = this.backdrop!;
-    const logged = hit !== undefined && catalogStore.hasLayer(hit.entryId, hit.layer);
-    world.point(hit && world.hit(this.hoverScene!.x, this.hoverScene!.y), logged);
-    if (hit) {
-      const entry = catalogEntryById(hit.entryId);
-      enforce(entry, `${hit.entryId} has no Card Catalog entry`);
-      if (catalogStore.isFound(entry.id) && !world.cheering && !this.catalogToasts.some((t) => t.key === `${entry.id}|${hit.layer}`)) {
-        pill(hit.x + hit.w / 2, hit.y > 18 ? hit.y - 15 : hit.y + hit.h + 5, entry.name, 'rgba(235, 230, 214, 0.3)', CREAM, 'rgba(12, 11, 18, 0.55)');
-      }
-      return;
-    }
-    // Now and then a hint: a sheen and a glint on something not logged here yet, less often once the player knows.
-    const slot = Math.floor(now / 7000);
-    if (this.vignette.on || this.dive || this.cursorWarp || this.viewShift) this.hintFrom = now + 4000; // the room has its own ending to play first
-    if (now < this.hintFrom || this.rf.banner || slot === this.hinted || now % 7000 < 1000) return;
-    this.hinted = slot;
-    if (hashInt(slot * 53 + 11) >= (catalogStore.foundCount() < 3 ? 0.55 : 0.22)) return;
-    const fresh = world.seen().filter((s) => {
-      const e = entryForCast(s.key, s.layer);
-      return e && !catalogStore.hasLayer(e.id, s.layer) && s.y > 28 && s.y + s.h < this.H - 46 && s.x > 16 && s.x + s.w < this.W - 16;
-    });
-    const pick = fresh[Math.floor(hashInt(slot * 97 + 7) * fresh.length)];
-    if (pick) world.cheer(pick, 'hint', 'common');
-  }
-
-  /** Copy a prop's pixels off the frame for its snapshot (see the catch-toast pass in drawOverlays). */
-  private snapProp(hit: { entryId: string; x: number; y: number; w: number; h: number }, now: number) {
-    const x = Math.max(0, Math.round(hit.x));
-    const y = Math.max(0, Math.round(hit.y));
-    const w = Math.max(1, Math.min(this.W - x, Math.round(hit.w)));
-    const h = Math.max(1, Math.min(this.H - y, Math.round(hit.h)));
-    const img = document.createElement('canvas');
-    img.width = w;
-    img.height = h;
-    get2d(img).drawImage(this.canvas, x, y, w, h, 0, 0, w, h);
-    this.snaps = [...this.snaps.slice(-3), { entryId: hit.entryId, x, y, w, h, img, at: now }];
+  arrive() {
+    const id = this.pendingArrival;
+    this.pendingArrival = null;
+    if (!id) return;
+    sound.game.arrival(id);
+    this.soundCues.addArrival(arrivalNotes(id), this.W / 2, this.cursorAtY, performance.now());
   }
 
   private started = false;
@@ -650,16 +265,8 @@ export class Scene {
       c.width = this.W;
       c.height = this.H;
     }
-    // freezeShot is sized when its effect runs.
-    if (this.freezeShot.width > 0 || this.freezeShot.height > 0) {
-      this.freezeShot.width = 0;
-      this.freezeShot.height = 0;
-    }
-    this.revealCacheValid = false;
-    if (this.revealCache.width > 0 || this.revealCache.height > 0) {
-      this.revealCache.width = 0;
-      this.revealCache.height = 0;
-    }
+    this.crossing.resize();
+    this.reveal.resize();
     this.scanlinePat = null;
     this.scanlineOneBitPat = null;
     // Exact integer scale; the overshoot (under one scene pixel) hangs off the right and bottom edges.
@@ -676,78 +283,26 @@ export class Scene {
     if (this.stackMode === mode) return;
     this.stackMode = mode;
     this.lastLayer = 0;
-    this.lastForm = undefined;
+    this.cursor.forgetForm();
   }
 
   get mode(): StackMode {
     return this.stackMode;
   }
 
+
+
   /**
    * The tier reveal's dim: a soft radial vignette over the middle of the screen, under the cursor. It eases in and
    * out over VIGNETTE_MS; under reduced motion it is a static dim that simply appears and goes.
    */
-  setVignette(
-    on: boolean,
-    opts?: {
-      maxBlock?: number;
-      cyFrac?: number;
-      blob?: boolean;
-      blobAlpha?: number;
-      blobCx?: number;
-      blobHalfW?: number;
-      blobHalfH?: number;
-      /** Content the dark core must cover, top and bottom in screen px (the tier reveal's text and buttons). */
-      span?: { top: number; bottom: number };
-      /** More of the same dither behind things that lie beyond the core (the hanging line's names), in screen px. */
-      shades?: readonly Shade[];
-    },
-  ) {
-    if (on) {
-      const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-      const next = {
-        span: opts?.span ? { top: Math.floor(opts.span.top / scale) - SPAN_PAD, bottom: Math.ceil(opts.span.bottom / scale) + SPAN_PAD } : null,
-        shades: (opts?.shades ?? []).map((s) => ({ ...s, left: (s.left - this.canvas.getBoundingClientRect().left) / scale, right: (s.right - this.canvas.getBoundingClientRect().left) / scale, top: s.top / scale, bottom: s.bottom / scale, feather: s.feather / scale })),
-        maxBlock: opts?.maxBlock ?? 8,
-        cxFrac: 0.5,
-        cyFrac: opts?.cyFrac ?? null,
-        blob: opts?.blob ?? false,
-        blobAlpha: opts?.blobAlpha ?? 1,
-        blobCx: opts?.blobCx ?? 0.5,
-        blobHalfW: opts?.blobHalfW ?? 0.1,
-        blobHalfH: opts?.blobHalfH ?? 0.13,
-      };
-      if (this.vignette.on) {
-        this.vignetteCfg = next;
-        this.revealCacheValid = false;
-        return;
-      }
-      this.vignetteCfg = next;
-      this.revealStill = undefined; // retaken on the reveal's first frame
-      this.revealStillArrived = false;
-      this.revealLive = undefined;
-      this.revealCacheValid = false;
-    } else if (!this.vignette.on) {
-      return;
-    } else {
-      this.revealCacheValid = false;
-      if (this.revealCache.width > 0 || this.revealCache.height > 0) {
-        this.revealCache.width = 0;
-        this.revealCache.height = 0;
-      }
-    }
-    const now = performance.now();
-    // Reversing mid-fade starts from where the fade got to.
-    const k = Math.max(0, Math.min(1, (now - this.vignette.at) / VIGNETTE_MS));
-    this.vignette = { on, at: now - (1 - k) * VIGNETTE_MS };
+  setVignette(on: boolean, opts?: VignetteOptions) {
+    this.reveal.set(on, this.canvas.getBoundingClientRect().left, opts);
   }
 
   /** Update Dottybase's single moving & morphing shadow blob (center X, half-extents, and overall alpha). */
   setVignetteBlob(blobAlpha: number, blobCx: number, blobHalfW: number, blobHalfH: number) {
-    this.vignetteCfg.blobAlpha = blobAlpha;
-    this.vignetteCfg.blobCx = blobCx;
-    this.vignetteCfg.blobHalfW = blobHalfW;
-    this.vignetteCfg.blobHalfH = blobHalfH;
+    this.reveal.setBlob(blobAlpha, blobCx, blobHalfW, blobHalfH);
   }
 
   /**
@@ -801,17 +356,12 @@ export class Scene {
     if (on) return;
     const now = performance.now();
     this.paint.release(now);
-    this.wommBound = false;
+    this.descent.loosen();
     const r = this.reaction;
     if (r && now - r.start > REACTION_MS[r.tier]) this.reaction = undefined;
     this.reactionLandedAt = -Infinity;
   }
 
-  /** A dive carrying a reaction keeps it going through its lead and descent (the reveal's hold takes over on landing). */
-  private sustainedByDive(): boolean {
-    const d = this.dive;
-    return !!d && d.react !== undefined;
-  }
 
   /**
    * What the player's cursor looks like right now, for the HUD's player icon to copy: its form, when its last morph
@@ -819,21 +369,20 @@ export class Scene {
    * glyph's current value. Undefined until the first frame has drawn the cursor.
    */
   cursorLook(): { form: CursorForm; morphStart: number; bit: 0 | 1 } | undefined {
-    if (this.lastForm === undefined) return undefined;
-    return { form: this.lastForm, morphStart: this.morphStart, bit: reducedMotion() ? 1 : bitAt(this.artTime) };
+    return this.cursor.shape(this.artTime, reducedMotion());
   }
+
 
   /** The cursor form shown in a layer (the look can pin one form everywhere). */
   formFor(layerId: LayerId): CursorForm {
-    const override = look('cursor');
-    return override === 'evolving' ? LAYER_ART[layerId].cursor : override;
+    return formFor(layerId);
   }
 
   /** The cursor's brackets exactly as last drawn (at rest before that), in CSS pixels of the (zoomed) page: for lining things up with them. */
   bracketsCss(): { top: number; bottom: number; left: number; right: number } {
     const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-    const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
-    const m = this.mark ?? { ...markCenter(SPRITES[form], Math.round(this.W / 2), Math.round(this.cursorAtY)), rx: MARK_RX, ry: MARK_RY };
+    const form = formFor(this.layerId);
+    const m = this.cursor.mark ?? { ...markCenter(SPRITES[form], Math.round(this.W / 2), Math.round(this.cursorAtY)), rx: MARK_RX, ry: MARK_RY };
     const left = this.canvas.getBoundingClientRect().left;
     return { top: toCss((m.cy - m.ry) * scale), bottom: toCss((m.cy + m.ry) * scale), left: toCss(left + (m.cx - m.rx) * scale), right: toCss(left + (m.cx + m.rx) * scale) };
   }
@@ -841,170 +390,32 @@ export class Scene {
   /** The room the cursor's bracket mark may take at rest, every form, edge and lean included, in CSS pixels of the (zoomed) page: the HUD frames it with the reveal's text. */
   markCss(): { top: number; bottom: number; left: number; right: number } {
     const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-    const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
+    const form = formFor(this.layerId);
     const m = markExtentY(form, this.cursorAtY);
     const x = markExtentX(form, Math.round(this.W / 2));
     const left = this.canvas.getBoundingClientRect().left;
     return { top: toCss(m.top * scale), bottom: toCss(m.bottom * scale), left: toCss(left + x.left * scale), right: toCss(left + x.right * scale) };
   }
 
-  /**
-   * The reveal's backdrop as the frame buffer degrading on purpose: the picture behind the cursor drops to coarser
-   * and coarser blocks (1 → 2 → 4 → 8 over VIGNETTE_MS, and back on release), is quantised to a coarse
-   * palette, and is dimmed by ordered dither (black pixels at a density that deepens toward the middle) instead of
-   * flat bands. The cursor, tier name and answer are drawn after and stay crisp. Reduced motion jumps to the end state.
-   */
-  /** How far the reveal's vignette is in: 0 off, 1 fully up (it eases over VIGNETTE_MS both ways). */
-  private vignetteLevel(now: number, reduced: boolean): number {
-    const v = this.vignette;
-    const k = reduced ? 1 : Math.max(0, Math.min(1, (now - v.at) / VIGNETTE_MS));
-    return v.on ? k : 1 - k;
-  }
 
-  private drawRevealBuffer(now: number, reduced: boolean) {
-    this.revealQuantizedThisFrame = false;
-    const a = this.vignetteLevel(now, reduced);
-    if (a <= 0) return;
-    const v = this.vignette;
-    const { W, H } = this;
-    const ctx = this.ctx;
-    const cfg = this.vignetteCfg;
-    const settled = !cfg.blob && v.on && a >= 1;
-    // Once the reveal vignette has settled, reuse the cached backdrop between 250ms FLICKER_FLOOR_MS ticks
-    // (and indefinitely under reduced motion): 1 drawImage instead of 2 full-screen getImageData/putImageData passes.
-    if (settled && this.revealCacheValid && (!this.backdropOn || this.revealStillArrived) && (reduced || now - this.revealLiveAt < FLICKER_FLOOR_MS)) {
-      ctx.drawImage(this.revealCache, 0, 0);
-      this.revealQuantizedThisFrame = true;
-      return;
-    }
-    const bs = Math.min(cfg.maxBlock, bufferBlock(a));
-    const img = ctx.getImageData(0, 0, W, H);
-    const d = img.data;
-    // Blocks sample copies (the still and the floored live frame) while the buffer is rewritten in place.
-    // A backdrop's picture can be a frame or two behind its camera: the still is taken anew until it shows the place itself.
-    const late = this.backdropOn && this.backdrop !== undefined && !this.revealStillArrived;
-    if (late) {
-      this.revealStill = undefined;
-      this.revealCacheValid = false;
-      this.revealStillArrived = this.backdrop!.arrived;
-    }
-    if (!this.revealStill || this.revealStill.length !== d.length) this.revealStill = new Uint8ClampedArray(d);
-    const still = this.revealStill;
-    // The world behind the reveal updates at most 4 times a second (none under reduced motion: it stays still).
-    if (!this.revealLive || this.revealLive.length !== d.length) {
-      this.revealLive = new Uint8ClampedArray(d);
-      this.revealLiveAt = now;
-    } else if (!reduced && now - this.revealLiveAt >= FLICKER_FLOOR_MS) {
-      this.revealLive.set(d);
-      this.revealLiveAt = now;
-    }
-    const live = this.revealLive;
-    const cx = Math.round(W * cfg.cxFrac);
-    const cy = cfg.cyFrac !== null ? Math.round(H * cfg.cyFrac) : Math.round(this.cursorAtY);
-    // Single moving & morphing SDF shadow blob (Dottybase): travels with her from right -> center -> left,
-    // expanding dynamically to fit the message width in the middle and contracting back as she walks off.
-    const innerW = Math.min(Math.round(W * 0.28), 118);
-    const innerH = Math.round(H * 0.19);
-    // The core reaches at least innerH either side of the cursor, and further where the reveal's content does.
-    const innerUp = cfg.span ? Math.max(innerH, cy - cfg.span.top) : innerH;
-    const innerDown = cfg.span ? Math.max(innerH, cfg.span.bottom - cy) : innerH;
-    const invFeatherX = 1 / Math.max(32, Math.round(W * 0.16));
-    const invFeatherY = 1 / Math.max(26, Math.round(H * 0.15));
-    const blobX = cfg.blobCx * W;
-    const bodyRx = Math.max(22, Math.round(W * cfg.blobHalfW));
-    const bodyRy = Math.max(20, Math.round(H * cfg.blobHalfH));
-    const cornerR = Math.min(bodyRx, bodyRy) * 0.55;
-    const boxX = Math.max(0, bodyRx - cornerR);
-    const boxY = Math.max(0, bodyRy - cornerR);
-    const invBlobFeather = 1 / Math.max(26, Math.round(Math.min(W, H) * 0.14));
-    const outerDim = cfg.blob ? 0.05 : 0.12;
-    const dimScale = 1 - outerDim;
-    const alpha16 = (cfg.blob ? cfg.blobAlpha * a : a) * 16;
-    const halfBs = bs >> 1;
-    for (let y = 0; y < H; y++) {
-      const sy = Math.min(H - 1, y - (y % bs) + halfBs);
-      const syOff = sy * W;
-      const yOff = y * W;
-      const dyRaw = y < cy ? cy - y - innerUp : y - cy - innerDown;
-      const dy = dyRaw > 0 ? dyRaw * invFeatherY : 0;
-      const dy2 = dy * dy;
-      const qy = Math.abs(y - cy) - boxY;
-      const qyPos = qy > 0 ? qy : 0;
-      const qyPos2 = qyPos * qyPos;
-      const bRow = (y & 3) * 4;
-      const shades = cfg.shades.filter((s) => y > s.top - s.feather && y < s.bottom + s.feather);
-      for (let x = 0; x < W; x++) {
-        const sx = Math.min(W - 1, x - (x % bs) + halfBs);
-        const si = (syOff + sx) << 2;
-        const i = (yOff + x) << 2;
-        let smooth: number;
-        if (cfg.blob) {
-          const qx = Math.abs(x - blobX) - boxX;
-          const qxPos = qx > 0 ? qx : 0;
-          const dist = Math.sqrt(qxPos * qxPos + qyPos2) + Math.min(qx > qy ? qx : qy, 0) - cornerR;
-          const bt = dist <= 0 ? 0 : dist * invBlobFeather >= 1 ? 1 : dist * invBlobFeather;
-          smooth = bt * bt * (3 - 2 * bt);
-        } else {
-          const dxRaw = Math.abs(x - cx) - innerW;
-          const dx = dxRaw > 0 ? dxRaw * invFeatherX : 0;
-          if (dx === 0 && dy === 0) {
-            smooth = 0;
-          } else {
-            const t2 = dx * dx + dy2;
-            const t = t2 >= 1 ? 1 : Math.sqrt(t2);
-            smooth = t * t * (3 - 2 * t);
-          }
-        }
-        // The black region (core and the darker half of the feather) shows the still frame; the world flickers on
-        // only outside it.
-        let shade = 0;
-        for (const s of shades) shade = 1 - (1 - shade) * (1 - shadeAt(s, x, y));
-        const from = smooth < 0.5 || shade > 0.5 ? still : live;
-        const step = BAYER16[bRow + (x & 3)]!;
-if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
-          d[i] = 0;
-          d[i + 1] = 0;
-          d[i + 2] = 0;
-        } else {
-          d[i] = from[si]!;
-          d[i + 1] = from[si + 1]!;
-          d[i + 2] = from[si + 2]!;
-        }
-      }
-      quantizeRow(d, yOff << 2, W, y, 'rgb4', true);
-    }
-    ctx.putImageData(img, 0, 0);
-    this.revealQuantizedThisFrame = true;
-    if (settled) {
-      if (this.revealCache.width !== W || this.revealCache.height !== H) {
-        this.revealCache.width = W;
-        this.revealCache.height = H;
-      }
-      this.revealCacheCtx.putImageData(img, 0, 0);
-      this.revealCacheValid = true;
-    }
-  }
 
   get displayDepth() {
-    return this.depth;
+    return this.descent.depth;
+  }
+  /** The layer the cursor is in. */
+  private get layerId(): LayerId {
+    return layerAt(this.descent.depth, this.stackMode).id;
   }
 
   /** The depth the cursor is on its way to. */
   get goal() {
-    return this.target;
+    return this.descent.target;
   }
+
 
   /** Glide to a depth (scroll mode, debug). Cancels any dive or sequence in progress. */
   setTarget(depth: number, immediate = false) {
-    if (this.dive?.sounds?.heard.size) sound.stopReactions();
-    this.dive = undefined;
-    this.queue = [];
-    this.onQueueDone = undefined;
-    this.target = Math.max(0, depth);
-    if (immediate) {
-      this.depth = this.target;
-      this.cam = this.target;
-    }
+    this.descent.setTarget(depth, immediate);
   }
 
   /** Stand at a depth at once, with no dive, crossing or sound of going there (the house of a finished run, src/ui/house). */
@@ -1012,9 +423,8 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     this.setTarget(depth, true);
     this.lastLayer = layerIndexAt(depth, this.stackMode);
     sound.out.setLayer(layerAt(depth, this.stackMode).id);
-    this.cross = undefined;
-    this.tearUntil = 0;
-    this.hoverScene = undefined;
+    this.crossing.stop();
+    this.marks.hover = undefined;
     this.backdrop?.park();
   }
 
@@ -1026,29 +436,26 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     this.setTarget(0, true);
     this.lastLayer = 0;
     sound.out.setLayer(layersFor(this.stackMode)[0]!.id);
-    this.lastForm = undefined;
+    this.cursor.forgetForm();
     this.reaction = undefined;
     this.reactionLandedAt = -Infinity;
     this.paint.release(performance.now());
     this.pendingArrival = null;
-    this.pops = [];
-    this.cross = undefined;
-    this.tearUntil = 0;
-    this.landThudStart = -Infinity;
-    this.mark = undefined;
+    this.cursor.settle();
+    this.crossing.stop();
     this.cursorSink = 0;
   }
 
   /** How far the world has slid up from the top of the stack, in scene px. */
   get sunk(): number {
-    return worldY(this.cam, this.stackMode) - worldY(0, this.stackMode);
+    return worldY(this.descent.cam, this.stackMode) - worldY(0, this.stackMode);
   }
 
   /** Start a tier reaction now. `leakNow: false` defers the leak's screen copies to the landing (mid-dive they'd smear). */
   react(tier: TierId, leakNow = true) {
     const now = performance.now();
     this.reaction = { tier, start: now };
-    sound.answer.tier(tier, layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
+    sound.answer.tier(tier, this.layerId);
     const seed = Math.floor(now);
     this.paint.start(tier, leakNow, seed, this.W, this.cursorAtY);
   }
@@ -1061,7 +468,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     // The ghosts keep off the cursor's bracket and the given screen areas (the HUD's start card), in scene px.
     const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
     const c = this.canvas.getBoundingClientRect();
-    const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
+    const form = formFor(this.layerId);
     const mx = markExtentX(form, Math.round(this.W / 2));
     const my = markExtentY(form, this.cursorY);
     const boxes = [
@@ -1072,7 +479,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
         return { x, y, w: Math.ceil((r.right - c.left) / scale) - x, h: Math.ceil((r.bottom - c.top) / scale) - y };
       }),
     ];
-    if (this.titleGlitches.trigger(ev, this.W, this.H, this.cursorY, boxes)) this.swayAmp = Math.max(this.swayAmp, 0.35);
+    if (this.titleGlitches.trigger(ev, this.W, this.H, this.cursorY, boxes)) this.cursor.rock(0.35);
   }
 
   /** Clear any active title-screen background artifacts (called when diving into round 1 or entering scroll mode). */
@@ -1082,13 +489,25 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
 
   /** Tactile cursor feedback on a rejected guess: fault-red flash and quick horizontal nudge. */
   rejectNudge() {
-    this.rejectStart = performance.now();
+    this.cursor.reject();
   }
 
   /** Watchdog low-time cue on the cursor's corner brackets (tighten + shift to fault-red). */
   setLowTime(on: boolean) {
-    this.lowTime = on;
+    this.cursor.lowTime = on;
   }
+
+
+
+
+
+
+
+
+
+
+
+
 
   /**
    * Title-screen plunge: when the player presses "Unwind the stack", the cursor dips into Application with a
@@ -1097,18 +516,8 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
   introDive() {
     this.clearTitleGlitches();
     if (reducedMotion()) return;
-    this.depth = 0.7;
-    this.cam = 0;
-    this.target = 0;
-    this.swayAmp = 0.9;
-    const cx = Math.round(this.W / 2);
-    for (let i = 0; i < 5; i++) {
-      this.bubbles.push({
-        x: cx + Math.round((hashInt(i * 17 + 3) - 0.5) * 14),
-        y: this.cursorY + Math.round(hashInt(i * 23 + 7) * 10),
-        age: i * 0.08,
-      });
-    }
+    this.descent.dip();
+    this.cursor.dip(this.W, this.cursorY);
   }
 
   /**
@@ -1118,13 +527,8 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
    * A "+N frames" pops off the cursor as it lands.
    */
   diveTo(to: number, tier: TierId, frames: number, react = true, onLand?: () => void) {
-    this.queue = [];
-    this.onQueueDone = undefined;
-    const pop = { text: `+${frames} frame${frames === 1 ? '' : 's'}`, tier };
-    const now = performance.now();
     if (react) this.react(tier);
-    const from = this.depth;
-    this.startDive({ from, to, start: now + (react ? diveLeadMs(tier) : 0), dur: diveMs(frames), react: react ? tier : undefined, pop, onLand });
+    this.descent.diveTo(to, frames, { react: react ? tier : undefined, pop: { text: `+${frames} frame${frames === 1 ? '' : 's'}`, tier }, onLand });
   }
 
   /**
@@ -1132,101 +536,39 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
    * passes. `done` runs after the last stop lands (or at once on skip).
    */
   playSequence(stops: DiveStop[], done: () => void) {
-    this.setTarget(0, true);
-    let from = 0;
-    this.queue = stops.map((s) => {
-      const d: Dive = { from, to: s.depth, start: 0, dur: diveMs(Math.max(1, s.depth - from), true), pop: { text: s.label, tier: s.tier } };
-      from = s.depth;
-      return d;
-    });
-    this.queueAt = performance.now() + 350;
-    this.onQueueDone = done;
-    if (!this.queue.length) this.finishQueue();
+    this.descent.playSequence(stops, done);
   }
 
   /** True while a dive (or a replay sequence) is still moving the cursor. */
   get diving() {
-    return this.dive !== undefined || this.queue.length > 0;
+    return this.descent.diving;
   }
 
   /** Milliseconds until the dive under way lands (0: none is). Known for sure once the cursor has set off, unless it has a room to wait for (Infinity). */
   get diveLeft(): number {
-    const d = this.dive;
-    if (d && (d.waits !== undefined || (d.way && d.way.to < d.to))) return Infinity;
-    return d ? Math.max(0, d.start + d.dur - performance.now()) : 0;
+    return this.descent.left;
   }
 
   get sequencePlaying() {
-    return this.onQueueDone !== undefined;
+    return this.descent.sequencePlaying;
   }
 
   /** Jump to the end of a running sequence. */
   skipSequence() {
-    const last = this.queue[this.queue.length - 1] ?? this.dive;
-    if (!last) return;
-    this.dive = undefined;
-    this.queue = [];
-    this.depth = this.cam = this.target = last.to;
-    this.finishQueue();
+    this.descent.skipSequence();
   }
 
-  private finishQueue() {
-    const done = this.onQueueDone;
-    this.onQueueDone = undefined;
-    done?.();
-  }
-
-  private startDive(d: Dive) {
-    this.dive = d;
-    this.target = d.to;
-  }
-
-  private beginMoving(d: Dive) {
-    d.moving = true;
-    d.least = d.dur;
-    // one layer on is an everyday answer: that dive never keeps anyone
-    d.patient = layerIndexAt(d.to, this.stackMode) - layerIndexAt(this.depth, this.stackMode) > 1;
-    this.wommBound = d.react === 'womm';
-    this.setOff(d);
-  }
-
-  /** Go down as far as the rooms on the way stand, or wait here for the next one. */
-  private setOff(d: Dive) {
-    if (this.backdropOn && this.backdrop && !reducedMotion()) {
-      d.way = this.backdrop.plan(d.to, d.least!, d.patient!);
-      if (!d.way) {
-        d.waits ??= performance.now();
-        return;
-      }
-      d.dur = d.way.ms;
-    }
-    if (d.waits !== undefined) d.start = performance.now() - (d.way ? 0 : d.dur); // with no world to go down any more, it is there
-    d.waits = undefined;
-    if (d.react) {
-      const from = layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id;
-      // from when the dive was due, which a slow frame may have passed already
-      d.sounds = new DiveSounds(sound, d.way?.crossings ?? [], { frames: Math.round(d.to - d.from), tier: d.react, from, dur: d.dur }, performance.now() - d.start);
-    }
-  }
-
-  private land(d: Dive, now: number) {
-    this.dive = undefined;
-    this.depth = d.to;
-    if (d.to - d.from >= 5 && !reducedMotion()) {
-      this.landThudStart = now;
-      this.landThudMag = d.to - d.from >= 10 ? 3 : 2;
-    }
-    const layers = layersFor(this.stackMode);
-    const to = layers[layerIndexAt(d.to, this.stackMode)]!.id;
-    if (d.react && !d.sounds?.heard.has(to)) sound.answer.land(Math.round(d.to - d.from), d.react, to);
+  private landed(d: Dive, now: number) {
+    const frames = d.to - d.from;
+    if (!reducedMotion()) this.cursor.landed(frames, now);
+    const to = layerAt(d.to, this.stackMode).id;
+    if (d.react && !d.sounds?.heard.has(to)) sound.answer.land(Math.round(frames), d.react, to);
     // Landing in a new layer: its arrival flourish waits until the player unwinds back to the world (`arrive`).
-    this.pendingArrival = d.react && to !== layers[layerIndexAt(d.from, this.stackMode)]!.id ? to : null;
+    this.pendingArrival = d.react && to !== layerAt(d.from, this.stackMode).id ? to : null;
     if (d.react === 'leak') this.paint.leakAtLanding();
     if (d.react) this.reactionLandedAt = now;
     d.onLand?.();
-    if (d.pop) this.pops.push({ ...d.pop, start: now });
-    if (this.queue.length) this.queueAt = now + 140;
-    else if (this.onQueueDone) this.finishQueue();
+    if (d.pop) this.cursor.pop(d.pop, now);
   }
 
   /** Mark the scene as running when driven externally from main.ts's unified rAF loop. */
@@ -1257,15 +599,15 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     this.lastNow = now;
     const reduced = reducedMotion();
 
-    const dv = this.moveCursor(now, dt, reduced);
+    const dv = this.descent.move(now, dt, reduced);
     const stack = layersFor(this.stackMode);
-    const layerIdx = layerIndexAt(this.depth, this.stackMode);
+    const layerIdx = layerIndexAt(this.descent.depth, this.stackMode);
     const layer = stack[layerIdx]!;
     const f0 = { now, dt, reduced, W, H, stack, layerIdx, layer, dv };
     this.enterLayer(f0);
     const { act, worldFrozen } = this.stepReaction(now, dt, reduced, layer);
     // Where the cursor sits relative to its resting row: below it while the camera catches up.
-    this.cursorLead = Math.max(-50, Math.min(70, Math.round(worldY(this.depth, this.stackMode) - worldY(this.cam, this.stackMode))));
+    this.cursorLead = Math.max(-50, Math.min(70, Math.round(worldY(this.descent.depth, this.stackMode) - worldY(this.descent.cam, this.stackMode))));
     const ctx = this.ctx;
     resetCtx(ctx);
     const surf: Surface = { canvas: this.canvas, ctx, scratch: this.scratch, scratchCtx: this.scratchCtx, W, H };
@@ -1276,68 +618,15 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     this.postProcess(f);
   }
 
-  /** Move the cursor: a dive (eased, with a small overshoot), or a glide toward the target; the camera follows. */
-  private moveCursor(now: number, dt: number, reduced: boolean): Dive | undefined {
-    if (!this.dive && this.queue.length && now >= this.queueAt) this.startDive({ ...this.queue.shift()!, start: now });
-    const dv = this.dive;
-    if (dv && now < dv.start) {
-      // The lead: the tier's notable part plays where the cursor is, before it sinks.
-    } else if (dv) {
-      if (!dv.moving) this.beginMoving(dv);
-      else if (dv.waits !== undefined) {
-        if (performance.now() - dv.waits > ROOM_WAIT_MS) dv.patient = false; // and no more waiting on this dive
-        this.setOff(dv);
-      } else dv.sounds?.tick(performance.now() - dv.start);
-    }
-    if (dv && now >= dv.start && dv.waits === undefined) {
-      const p = Math.max(0, Math.min(1, (now - dv.start) / dv.dur));
-      // WOMM forces a rigid linear-ish scroll with no playful overshoot.
-      const ease = dv.react === 'womm' || reduced ? easeOutCubic(p) : easeOutBack(p);
-      this.depth = dv.way ? dv.way.depth(p) : Math.max(0, dv.from + (dv.to - dv.from) * ease);
-      if (p >= 1 && dv.way && dv.way.to < dv.to) {
-        this.depth = dv.way.to;
-        dv.way = undefined;
-        dv.waits = performance.now();
-      } else if (p >= 1) this.land(dv, now);
-    } else if (!dv) {
-      this.depth += (this.target - this.depth) * (1 - Math.exp(-dt * 2.5));
-      if (Math.abs(this.target - this.depth) < 0.002) this.depth = this.target;
-    }
-    // The camera follows with a slight lag (none under reduced motion or during WOMM's rigid forced scroll).
-    if (reduced || this.wommBound) this.cam = this.depth;
-    else {
-      this.cam += (this.depth - this.cam) * (1 - Math.exp(-dt * 5));
-      if (Math.abs(this.depth - this.cam) < 0.002) this.cam = this.depth;
-    }
-    return dv;
-  }
 
   /** Crossing a boundary plays its effect and its sound. */
   private enterLayer(f: Pick<Frame, 'now' | 'reduced' | 'stack' | 'layerIdx' | 'layer'>) {
     const { now, reduced, stack, layerIdx, layer } = f;
     if (layerIdx !== this.lastLayer) {
-      // Crossing a boundary plays its effect: tearing at syscall, a mirror shimmer at VM exit, a freeze-frame at
-      // SMI, the drop into 1-bit at ME. Every boundary label must have an entry in CROSS_FX.
-      const crossed = stack[Math.max(layerIdx, this.lastLayer)]!;
-      const fx: CrossFx | undefined = crossed.boundary ? CROSS_FX[crossed.boundary] : undefined;
-      if (crossed.boundary) enforce(fx, `no crossing effect for boundary '${crossed.boundary}'`);
-      if (!reduced && look('tearing') === 'on') {
-        if (fx === 'tear' || fx === undefined) {
-          this.tearStrength = fx ? 1 : 0.5;
-          this.tearUntil = now + CROSS_MS.tear;
-        } else {
-          this.cross = { fx, start: now };
-          if (fx === 'freeze') {
-            if (this.freezeShot.width !== this.W || this.freezeShot.height !== this.H) {
-              this.freezeShot.width = this.W;
-              this.freezeShot.height = this.H;
-            }
-            get2d(this.freezeShot).drawImage(this.tint > 0 ? this.scratch : this.canvas, 0, 0); // it is tinted once more as it is shown
-          }
-        }
-      }
+      // tearing at syscall, a mirror shimmer at VM exit, a freeze-frame at SMI, the drop into 1-bit at ME (a tinted frame is tinted once more as it is shown)
+      if (!reduced && look('tearing') === 'on') this.crossing.begin(stack[Math.max(layerIdx, this.lastLayer)]!, now, this.tint > 0 ? this.scratch : this.canvas);
       this.lastLayer = layerIdx;
-      if (this.dive?.sounds?.heard.has(layer.id)) sound.out.setLayer(layer.id);
+      if (this.descent.heard(layer.id)) sound.out.setLayer(layer.id);
       else sound.game.crossing(layer.id);
     }
   }
@@ -1349,7 +638,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     const rx = this.reaction;
     const rel = rx ? now - rx.start : Infinity;
     // Just landed and waiting for the reveal counts as held, so the screen doesn't drop its loop for a frame.
-    const sustained = this.held || this.sustainedByDive() || now - this.reactionLandedAt <= LANDING_GRACE_MS;
+    const sustained = this.held || this.descent.dive?.react !== undefined || now - this.reactionLandedAt <= LANDING_GRACE_MS;
     const act = rx && reactionAlive(rel, rx.tier, sustained, Infinity) ? rx.tier : undefined;
     // The reaction's timeline (pure, tested in reaction-fx.test.ts): hang, jiggle, inversion or tint, black-out.
     const rf = act ? reactionFrame(act, rel, sustained, reduced) : NO_REACTION;
@@ -1369,8 +658,8 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
 
   /** The world, or the plain ground where there is none yet. */
   private drawWorld(f: Frame) {
-    const { dt, reduced, W, H, ctx } = f;
-    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, react: this.roomReaction, busy: this.diving || (this.reaction !== undefined && !this.vignette.on), waiting: this.dive?.waits !== undefined, covered: this.vignette.on, shift: this.viewShift, dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
+    const { dt, reduced, W, H, ctx } = f, { dive } = this.descent;
+    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.descent.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, react: this.roomReaction, busy: this.diving || (this.reaction !== undefined && !this.reveal.on), waiting: dive?.phase.is === 'waiting', covered: this.reveal.on, shift: this.viewShift, dive: dive?.way && { way: dive.way, p: Math.min(1, (f.now - dive.start) / dive.dur) } }) ?? false;
     this.cursorSink = this.backdropOn ? cursorSinkRows(Math.max(0, H - 1), this.backdrop!.sink?.() ?? 0) : 0;
     this.boxes.set(this.backdropOn ? this.backdrop!.things() : []);
     if (this.backdropOn) return;
@@ -1384,7 +673,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     this.soundCues.draw(this.ctx, reduced, performance.now());
 
     // Speedlines on big dives (>= 5 frames: Race, Heisenbug, Bit Flip).
-    if (dv && dv.moving && dv.to - dv.from >= 5 && !reduced && !worldFrozen) {
+    if (dv && dv.phase.is !== 'lead' && dv.to - dv.from >= 5 && !reduced && !worldFrozen) {
       this.drawSpeedlines(now, dv, layer.id);
     }
 
@@ -1408,49 +697,46 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
 
   /** The cursor: sway, the reveal buffer, bubbles, the cursor itself and its frame pops. */
   private drawCursorPass(f: Frame) {
-    const { now, dt, reduced, layer, dv, worldFrozen } = f;
+    const { now, dt, reduced, W, H, ctx, layer, dv, worldFrozen } = f;
+    const at: CursorFrame = { now, dt, artTime: this.artTime, frozen: worldFrozen, reduced, W, layerId: layer.id, y: this.cursorAtY, lead: this.cursorLead, shift: this.viewShift, heard: this.descent.heard(layer.id) };
     // It sways only once a dive is actually moving (never during the lead or while frozen).
     const leading = dv !== undefined && now < dv.start;
-    const speed = leading ? 0 : Math.abs(this.target - this.depth);
-    const want = reduced || worldFrozen ? 0 : Math.min(1, speed / 2);
-    // Rises quickly, decays slowly, so arriving leaves a couple of fading swings; locks dead still while frozen.
-    if (!worldFrozen) {
-      this.swayAmp += (want - this.swayAmp) * (1 - Math.exp(-dt * (want > this.swayAmp ? 5 : 1.1)));
-    }
-    if (reduced) this.swayAmp = 0;
-    const swayDt = worldFrozen ? 0 : dt;
-    this.swayPhase += swayDt * 3.1;
-    // Lean toward the real mouse: none under reduced motion, held still while time is frozen, eased so it drifts.
-    const p = this.realPointer;
-    const lean = reduced || !p ? { x: 0, y: 0 } : cursorNudge(p.x - this.W / 2, p.y - this.cursorAtY, this.W / 2);
-    if (reduced) this.nudge = { x: 0, y: 0 };
-    else if (!worldFrozen) {
-      const e = 1 - Math.exp(-dt * 4);
-      this.nudge = { x: this.nudge.x + (lean.x - this.nudge.x) * e, y: this.nudge.y + (lean.y - this.nudge.y) * e };
-    }
+    const speed = leading ? 0 : Math.abs(this.descent.target - this.descent.depth);
+    this.cursor.step(at, speed, this.realPointer);
     // The reveal's vignette dims the middle beneath the cursor pass, so the cursor and its reaction play in front of it.
-    this.drawRevealBuffer(now, reduced);
-    if (!this.cursorHidden && this.cursorWarp) {
+    const coarse = this.reveal.draw(ctx, now, { W, H, cursorY: this.cursorAtY, world: this.world, reduced });
+    if (this.cursorHidden) return;
+    if (this.cursorWarp) {
       // The finale has it: the cursor alone, posed where the finale says (no bubbles or pops).
-      const cx = this.W / 2;
+      const cx = W / 2;
       const cy = this.cursorAtY + this.viewShift;
       const pose = this.cursorWarp(this, cx, cy, 0, 0);
       if (pose && pose.alpha > 0.01) {
-        const ctx = this.ctx;
         ctx.save();
         ctx.globalAlpha = pose.alpha;
         ctx.translate(pose.x, pose.y);
         ctx.rotate(pose.rot);
         ctx.scale(pose.scale, pose.scale);
         ctx.translate(-cx, -cy);
-        this.drawCursor(now, layer.id, reduced);
+        this.cursor.draw(ctx, at, this.acting(now, reduced), coarse);
         ctx.restore();
       }
-    } else if (!this.cursorHidden) {
-      this.drawBubbles(swayDt, speed, reduced, layer.id);
-      this.drawCursor(now, layer.id, reduced);
-      this.drawPops(now, layer.id, reduced);
+      return;
     }
+    this.cursor.drawBubbles(ctx, at, speed);
+    this.cursor.draw(ctx, at, this.acting(now, reduced), coarse);
+    // no floating +N frames while the reveal is open (they would collide with .rv-name)
+    if (!this.reveal.on) this.cursor.drawPops(ctx, at);
+  }
+
+  /** What the cursor is acting out; a reaction that has ended is let go of here. */
+  private acting(now: number, reduced: boolean): CursorReaction {
+    const r = this.reaction;
+    const el = r ? now - r.start : Infinity;
+    const sustained = this.held || this.descent.dive?.react !== undefined;
+    const alive = r !== undefined && reactionAlive(el, r.tier, sustained, now - this.reactionLandedAt);
+    if (!alive) this.reaction = undefined;
+    return { active: alive ? r.tier : undefined, el, look: this.rf.cursor, revealed: this.reveal.level(now, reduced) };
   }
 
   /** How far Heisenbug's tint is in, 0..1. */
@@ -1463,7 +749,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     if (this.rf.banner) drawNullionBanner(surf, now, this.rf.banner, reduced);
 
     // Card Catalog marks, pills and catch toasts.
-    this.drawCatalogOverlay(now, reduced);
+    this.marks.draw(ctx, now, reduced);
 
     // Scanlines (softened in 1-bit Ring −3 so crisp white verticals don't zebra-stripe).
     const isOneBit = LAYER_ART[layer.id].palette === 'onebit';
@@ -1478,51 +764,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
       }
     }
 
-    // Tearing on layer crossings.
-    if (now < this.tearUntil) {
-      this.scratchCtx.drawImage(this.canvas, 0, 0);
-      const slices = 3 + Math.floor(this.tearStrength * 4);
-      for (let k = 0; k < slices; k++) {
-        const sy = Math.floor(Math.random() * H);
-        const sh = 3 + Math.floor(Math.random() * 14);
-        const dx = Math.round((Math.random() - 0.5) * 30 * this.tearStrength);
-        ctx.drawImage(this.scratch, 0, sy, W, sh, dx, sy, W, sh);
-      }
-    }
-
-    // Boundary crossing effects (never under reduced motion; set only when motion is full).
-    // a room's own way down is its entrance: no second effect over it
-    if (this.backdropOn && this.backdrop?.entering) this.cross = undefined;
-    const cr = this.cross;
-    if (cr) {
-      const p = (now - cr.start) / CROSS_MS[cr.fx];
-      if (p >= 1 || reduced) this.cross = undefined;
-      else if (cr.fx === 'mirror') {
-        // VM exit: a mirrored guest shimmers over the host and fades.
-        this.scratchCtx.drawImage(this.canvas, 0, 0);
-        ctx.save();
-        ctx.globalAlpha = 0.4 * (1 - p);
-        ctx.translate(W + Math.round(Math.sin(p * 18) * 3), 0);
-        ctx.scale(-1, 1);
-        ctx.drawImage(this.scratch, 0, 0);
-        ctx.restore();
-      } else if (cr.fx === 'freeze') {
-        // SMI: the frame before the crossing holds, a scan line runs down it, then time resumes.
-        ctx.drawImage(this.freezeShot, 0, 0);
-        ctx.fillStyle = '#f0f0f0';
-        ctx.fillRect(0, Math.floor(p * H), W, 1);
-      } else if (cr.fx === 'onebit') {
-        // ME: 1-bit spreads out from the cursor's row and then recedes to the die below.
-        const reach = Math.round(H * Math.sin(p * Math.PI));
-        const y0 = Math.max(0, this.cursorAtY - reach);
-        const y1 = Math.min(H, this.cursorAtY + reach);
-        if (y1 > y0) {
-          const img = ctx.getImageData(0, y0, W, y1 - y0);
-          for (let y = 0; y < y1 - y0; y++) quantizeRow(img.data, y * W * 4, W, y0 + y, 'onebit', true);
-          ctx.putImageData(img, 0, y0);
-        }
-      }
-    }
+    this.crossing.draw(surf, now, { reduced, cursorY: this.cursorAtY, entering: this.world?.entering ?? false });
 
     // Heisenbug's tint, over everything the canvas shows (the panels get theirs from the HUD).
     const by = f.dt / TINT_S;
@@ -1562,27 +804,6 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     ctx.restore();
   }
 
-  /** "+N frames" and replay labels: pop off the cursor, float up and fade (only fade under reduced motion). */
-  private drawPops(now: number, layerId: LayerId, reduced: boolean) {
-    // Suppress the floating +N FRAME pop while the reveal overlay is open (avoids colliding with .rv-name).
-    if (!this.pops.length || this.vignette.on) return;
-    const ctx = this.ctx;
-    const perLayer = look('palette') === 'per-layer';
-    ctx.font = FONT;
-    this.pops = this.pops.filter((p) => now - p.start < 1300);
-    this.pops.forEach((p, i) => {
-      const a = (now - p.start) / 1300;
-      const tw = Math.ceil(ctx.measureText(p.text).width);
-      const x = Math.round(this.W / 2 - tw / 2);
-      const y = Math.round(this.cursorAtY + this.cursorLead - 14 - i * 9 - (reduced ? 0 : a * 26));
-      ctx.globalAlpha = a < 0.7 ? 1 : 1 - (a - 0.7) / 0.3;
-      ctx.fillStyle = '#000';
-      for (const [dx, dy] of [[-1, 0], [1, 0], [0, -1], [0, 1], [1, 1]] as const) ctx.fillText(p.text, x + dx, y + dy);
-      ctx.fillStyle = perLayer ? snapColor(TIER_INK[p.tier], LAYER_ART[layerId].palette) : TIER_INK[p.tier];
-      ctx.fillText(p.text, x, y);
-    });
-    ctx.globalAlpha = 1;
-  }
 
   private getScanlinePattern(oneBit: boolean): CanvasPattern | null {
     if (oneBit) {
@@ -1593,395 +814,9 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     return this.scanlinePat;
   }
 
-  private drawCursor(now: number, layerId: LayerId, reduced: boolean) {
-    const form = this.formFor(layerId);
-    if (form !== this.lastForm) {
-      if (this.lastForm !== undefined) {
-        if (!reduced) this.morphStart = now;
-        if (!this.dive?.sounds?.heard.has(layerId)) sound.answer.morph(layerId);
-      }
-      this.lastForm = form;
-    }
-    const style = FORM_STYLE[form];
-    // The bit is a 0/1 glyph that can't hold its value. It flickers on art time, so Ring −2's frozen time holds it too.
-    let bit = reduced ? 1 : bitAt(this.artTime);
-    const bitGlyph = form === 'bit';
-    let spr: Sprite = bitGlyph ? (bit ? SPRITES.bit1 : SPRITES.bit0) : SPRITES[form];
-    let fill = style.fill;
-    let outline = style.outline;
-    let alpha = style.alpha;
-    let x = Math.round(this.W / 2 + this.swayAmp * 6 * Math.sin(this.swayPhase) + this.nudge.x);
-    let y = Math.round(this.cursorAtY + this.viewShift + this.cursorLead + this.swayAmp * 2 * Math.sin(this.swayPhase * 2) + this.nudge.y);
-    // Landing impact thud after a big dive (>= 5 frames).
-    if (!reduced && now - this.landThudStart < 180) {
-      const tp = (now - this.landThudStart) / 180;
-      y += Math.round(Math.sin(tp * Math.PI) * this.landThudMag * (1 - tp * 0.4));
-    }
-    // Rejected-guess feedback: brief fault-red flash + quick horizontal nudge in sync with the console shake.
-    if (now - this.rejectStart < 220) {
-      const rp = (now - this.rejectStart) / 220;
-      if (!reduced) x += Math.round(Math.sin(rp * Math.PI * 5) * 3 * (1 - rp));
-      fill = CORAL;
-    }
-    let visible = !(style.blink && !reduced && Math.floor((this.artTime * 1000) / 530) % 2 === 1);
-    // A blinking cursor's mark stays put while the glyph blinks, so it never vanishes into the art.
-    let marked = true;
 
-    this.trail.push({ x, y });
-    if (this.trail.length > 40) this.trail.shift();
 
-    const r = this.reaction;
-    const el = r ? now - r.start : Infinity;
-    const sustained = this.held || this.sustainedByDive();
-    const alive = r !== undefined && reactionAlive(el, r.tier, sustained, now - this.reactionLandedAt);
-    if (r && !alive) this.reaction = undefined;
-    const active = alive ? r.tier : undefined;
-    // Past its first play-through and held by the reveal: loop calmly.
-    const looping = active !== undefined && el > REACTION_MS[active];
-    const ctx = this.ctx;
 
-    switch (active) {
-      case 'off-by-one':
-        // Lands one cell off, then snaps back. Held, it keeps stepping between its true spot and one cell off.
-        // A steady two-step: one cell off, back to its true spot, one cell off… (one cell off and still, when reduced).
-        x += reduced || Math.floor(el / 300) % 2 === 0 ? -8 : 0;
-        visible = true;
-        break;
-      case 'npe':
-        // Dereferenced null: jumps to (0,0) for a moment.
-        if (el < 260) {
-          x = 4;
-          y = 4;
-          ctx.fillStyle = CORAL;
-          ctx.fillText('0x0', 12, 12);
-        }
-        visible = true;
-        break;
-      case 'leak':
-        // Leaves copies of itself behind, the frozen-app cursor smear. It fades out as the reveal comes up (the
-        // reveal's own drips tell the leak there; the copies would clutter the dark core between name and details).
-        {
-          const smear = 1 - this.vignetteLevel(now, reduced);
-          for (let k = 0; k < 8 && smear > 0; k++) {
-            const p = this.trail[Math.max(0, this.trail.length - 1 - k * 4)]!;
-            // The smear trails off to the side (not upward, where the reveal puts the tier's name).
-            drawSprite(ctx, spr, p.x - (k + 1) * 6, p.y + (k % 2), fill, outline, alpha * smear * (0.8 - k * 0.08));
-          }
-        }
-        visible = true;
-        break;
-      case 'race': {
-        // Two cursors fight over the same spot.
-        const spread = looping
-          ? reduced
-            ? 4
-            : 6 * Math.abs(Math.sin(el / 140))
-          : (1 - el / REACTION_MS.race) * 14 * (reduced ? 0.5 : Math.abs(Math.sin(el / 40)));
-        drawSprite(ctx, spr, x - spread, y, fill, outline, alpha);
-        x += spread;
-        visible = true;
-        break;
-      }
-      case 'heisenbug':
-        // Only half there: it fades slowly in and out (never a blink, for flash safety).
-        alpha *= reduced ? 0.45 : 0.3 + 0.4 * (Math.sin(el / 380) * 0.5 + 0.5);
-        visible = true;
-        break;
-      case 'womm':
-        // The fake-out: for a moment it flips like a Bit Flip…
-        if (this.rf.cursor === 'flipped') {
-          [fill, outline] = [invert(fill), invert(outline)];
-          if (bitGlyph) {
-            bit = bit ? 0 : 1;
-            spr = bit ? SPRITES.bit1 : SPRITES.bit0;
-          }
-          visible = true;
-          break;
-        }
-        // …then the comic letdown: it turns into the hourglass, thinks about it ("..."), and droops.
-        const hel = el - WOMM.hourglass;
-        spr = SPRITES.hourglass;
-        fill = '#ffcf5a';
-        outline = '#1b1b1b';
-        alpha = 1;
-        visible = true;
-        if (hel > 500) {
-          ctx.fillStyle = '#ffffff';
-          ctx.font = FONT;
-          ctx.fillText('.'.repeat(Math.min(3, 1 + Math.floor((hel - 500) / 250))), x + 9, y + 4);
-        }
-        if (hel > 600) y += 2;
-        if (!reduced && Math.floor(hel / (hel > 1000 ? 600 : 220)) % 2 === 1) {
-          // Spin by flipping vertically.
-          this.drawMark(now, spr, x, y, layerId, reduced);
-          ctx.save();
-          ctx.translate(0, 2 * y);
-          ctx.scale(1, -1);
-          drawSprite(ctx, spr, x, y, fill, outline, alpha);
-          ctx.restore();
-          return;
-        }
-        break;
-      case 'bitflip':
-        // A hard flip: the glyph shows the other value, inverted, for the whole reaction.
-        [fill, outline] = [invert(fill), invert(outline)];
-        if (bitGlyph) {
-          bit = bit ? 0 : 1;
-          spr = bit ? SPRITES.bit1 : SPRITES.bit0;
-        }
-        visible = true;
-        break;
-      case undefined:
-        break;
-      default:
-        unreachable(active, 'scene: a reaction');
-    }
-
-    if (marked) this.drawMark(now, spr, x, y, layerId, reduced);
-    if (visible) {
-      if (this.revealQuantizedThisFrame && look('palette') === 'per-layer') {
-        const pal = LAYER_ART[layerId].palette;
-        fill = snapColor(fill, pal);
-        outline = snapColor(outline, pal);
-      }
-      drawSprite(ctx, spr, x, y, fill, outline, alpha);
-    }
-  }
-
-  /**
-   * The player's mark: a dark backing and four amber corner brackets with a black edge, snapped to the layer's
-   * palette so they read on every layer, including 1-bit Ring −3. Tightens & turns fault-red on low time, and
-   * flashes outward with pixel sparkles when the cursor morphs at a layer boundary.
-   */
-  private drawMark(now: number, spr: Sprite, x: number, y: number, layerId: LayerId, reduced: boolean) {
-    const ctx = this.ctx;
-    // Every cursor form shares one box: centred on the glyph, except a short glyph (the underscore) sits at the
-    // bottom of the box, the way it sits at the bottom of a text cell.
-    const { cx, cy } = markCenter(spr, x, y);
-    const breathe = reduced ? 0 : Math.round((Math.sin((this.artTime * 1000) / 420) + 1) / 2);
-    const morphRel = now - this.morphStart;
-    const morphing = !reduced && morphRel >= 0 && morphRel < 240;
-    const morphBump = morphing ? Math.round(Math.sin((morphRel / 240) * Math.PI) * 2) : 0;
-    const tighten = this.lowTime ? -1 : 0;
-    const rx = MARK_RX + breathe + morphBump + tighten;
-    const ry = MARK_RY + breathe + morphBump + tighten;
-    this.mark = { cx, cy, rx, ry };
-    // Crisp blocked-out dark backing matching the square corner brackets (no round radial halo).
-    ctx.fillStyle = 'rgba(0,0,0,0.45)';
-    ctx.fillRect(cx - rx - 2, cy - ry - 2, (rx + 2) * 2, (ry + 2) * 2);
-    ctx.fillStyle = 'rgba(0,0,0,0.72)';
-    ctx.fillRect(cx - rx, cy - ry, rx * 2, ry * 2);
-    // Amber normally, fault-red on low time, bright white flash during cursor morph.
-    const pal = LAYER_ART[layerId].palette;
-    const perLayer = look('palette') === 'per-layer';
-    const baseHex = morphing ? '#ffffff' : this.lowTime ? CORAL : AMBER;
-    const accent = !perLayer
-      ? baseHex
-      : pal === 'green' || pal === 'ice' || pal === 'sodium' || pal === 'teal' || pal === 'sepia' || pal === 'gray' || pal === 'onebit'
-        ? snapColor('#ffffff', pal)
-        : snapColor(baseHex, pal);
-    for (const [sx, sy] of [[-1, -1], [1, -1], [-1, 1], [1, 1]] as const) {
-      const bx = cx + sx * rx;
-      const by = cy + sy * ry;
-      // Black edge first, then a 2px bracket on top: arms run inward from the corner.
-      const ax = sx > 0 ? bx - 4 : bx;
-      const ay = sy > 0 ? by - 4 : by;
-      const hx = sx > 0 ? bx - 1 : bx;
-      const hy = sy > 0 ? by - 1 : by;
-      ctx.fillStyle = '#000';
-      ctx.fillRect(ax - 1, hy - 1, 7, 4);
-      ctx.fillRect(hx - 1, ay - 1, 4, 7);
-      ctx.fillStyle = accent;
-      ctx.fillRect(ax, hy, 5, 2);
-      ctx.fillRect(hx, ay, 2, 5);
-    }
-    // Cursor morph pixel sparkles radiating from the bracket box.
-    if (morphing) {
-      const mp = morphRel / 240;
-      const reach = Math.round(4 + mp * 8);
-      ctx.fillStyle = accent;
-      for (let k = 0; k < 6; k++) {
-        const ang = (k / 6) * Math.PI * 2 + 0.35;
-        const px = Math.round(cx + Math.cos(ang) * (rx + reach * 0.6));
-        const py = Math.round(cy + Math.sin(ang) * (ry + reach * 0.6));
-        ctx.fillRect(px, py, 1, 1);
-      }
-    }
-  }
-
-  /** Bubbles shed while sinking: they rise past the cursor and fade. None under reduced motion. */
-  private drawBubbles(dt: number, speed: number, reduced: boolean, layerId: LayerId) {
-    if (reduced) {
-      this.bubbles.length = 0;
-      return;
-    }
-    const cx = this.W / 2 + this.swayAmp * 6 * Math.sin(this.swayPhase) + this.nudge.x;
-    if (speed > 0.25 && this.bubbles.length < 24 && Math.random() < dt * (4 + speed * 2)) {
-      this.bubbles.push({ x: cx + (Math.random() - 0.5) * 10, y: this.cursorAtY + this.cursorLead + 4, age: 0 });
-    }
-    const ctx = this.ctx;
-    const ink = look('palette') === 'per-layer' ? snapColor('#ffffff', LAYER_ART[layerId].palette) : '#ffffff';
-    ctx.fillStyle = ink;
-    // Bubbles rise relative to the world, and the world is scrolling up past the cursor: they stream upward.
-    const rise = 14 + speed * 10;
-    this.bubbles = this.bubbles.filter((b) => (b.age += dt) < 1.6);
-    for (const b of this.bubbles) {
-      b.y -= rise * dt;
-      b.x += Math.sin(b.age * 6 + b.y) * dt * 6;
-      const bx = Math.round(b.x);
-      const by = Math.round(b.y);
-      if (b.age < 0.8) {
-        ctx.fillRect(bx - 1, by, 1, 1);
-        ctx.fillRect(bx + 1, by, 1, 1);
-        ctx.fillRect(bx, by - 1, 1, 1);
-        ctx.fillRect(bx, by + 1, 1, 1);
-      } else ctx.fillRect(bx, by, 1, 1);
-    }
-  }
-
-  /**
-   * Card Catalog in-world overlay (drawn post-quantization so rarity pills and hints stay crisp even in 1-bit Ring −3):
-   * - What the pointer is on: the room's own marks (`roomMarks`), or under reduced motion a still reticle and pill.
-   * - Short floating catch toasts after clicking a character.
-   */
-  private drawCatalogOverlay(now: number, reduced: boolean) {
-    const ctx = this.ctx;
-    const W = this.W;
-    const H = this.H;
-
-    const drawPill = (cx: number, y: number, text: string, borderCol: string, textCol: string, ground = 'rgba(12, 10, 18, 0.94)') => {
-      ctx.font = FONT;
-      const tw = Math.ceil(ctx.measureText(text).width);
-      const pw = tw + 8;
-      const ph = 11;
-      const px = Math.max(4, Math.min(W - pw - 4, Math.round(cx - pw / 2)));
-      const py = Math.max(4, Math.min(H - ph - 4, Math.round(y)));
-      ctx.fillStyle = ground;
-      ctx.fillRect(px, py, pw, ph);
-      ctx.fillStyle = borderCol;
-      ctx.fillRect(px, py, pw, 1);
-      ctx.fillRect(px, py + ph - 1, pw, 1);
-      ctx.fillRect(px, py, 1, ph);
-      ctx.fillRect(px + pw - 1, py, 1, ph);
-      ctx.fillStyle = textCol;
-      ctx.fillText(text, px + 4, py + 8);
-    };
-    /** A pill whose outline and every letter take their own colour from `color(i)` (the outline is i = 99). */
-    const drawFlashPill = (cx: number, y: number, label: string, color: (i: number) => string) => {
-      drawPill(cx, y, label, color(99), 'rgba(0,0,0,0)');
-      ctx.font = FONT;
-      const pw = Math.ceil(ctx.measureText(label).width) + 8;
-      const px = Math.max(4, Math.min(W - pw - 4, Math.round(cx - pw / 2)));
-      const py = Math.max(4, Math.min(H - 11 - 4, Math.round(y)));
-      let x = px + 4;
-      [...label].forEach((ch, i) => {
-        ctx.fillStyle = color(i);
-        ctx.fillText(ch, x, py + 8);
-        x += ctx.measureText(ch).width;
-      });
-    };
-
-    const hit = this.hoverScene ? this.specimenAt(this.hoverScene.x, this.hoverScene.y) : undefined;
-    if (this.backdropOn && !reduced) this.roomMarks(hit, now, drawPill);
-    else if (hit) {
-      const entry = catalogEntryById(hit.entryId);
-      if (entry) {
-        const found = catalogStore.isFound(entry.id);
-        const hasLayer = catalogStore.hasLayer(entry.id, hit.layer);
-        // Crisp 3px pixel corner brackets around the hovered specimen
-        const bx = Math.round(hit.x) - 2;
-        const by = Math.round(hit.y) - 2;
-        const bw = Math.round(hit.w) + 4;
-        const bh = Math.round(hit.h) + 4;
-        const flash = unseenColors(hit.layer, now);
-        ctx.fillStyle = hasLayer ? SEEN_GRAY_EDGE : flash(99);
-        ctx.fillRect(bx, by, 4, 1);
-        ctx.fillRect(bx, by, 1, 4);
-        ctx.fillRect(bx + bw - 4, by, 4, 1);
-        ctx.fillRect(bx + bw - 1, by, 1, 4);
-        ctx.fillRect(bx, by + bh - 1, 4, 1);
-        ctx.fillRect(bx, by + bh - 4, 1, 4);
-        ctx.fillRect(bx + bw - 4, by + bh - 1, 4, 1);
-        ctx.fillRect(bx + bw - 1, by + bh - 4, 1, 4);
-
-        // Seen here: its name in a quiet gray (hidden while its "Already seen" is up, so they never stack). Not seen
-        // here: "???" (or, for an entry found in another layer, its name) flashing in the layer's own colours, letter by
-        // letter; no rarity, no "click". The measured rate lives in the Card Catalog (docs/card-catalog.md).
-        const pillY = by > 18 ? by - 13 : by + bh + 3;
-        const key = `${entry.id}|${hit.layer}`;
-        if (hasLayer) {
-          if (!this.catalogToasts.some((t) => t.key === key)) drawPill(bx + bw / 2, pillY, entry.name, SEEN_GRAY_EDGE, SEEN_GRAY_TEXT);
-        } else drawFlashPill(bx + bw / 2, pillY, found ? entry.name : '???', flash);
-      }
-    }
-
-    // Snapshots of first sightings: a white flash inside closing shutter brackets, then the photo (white frame, dark
-    // edge) lifts off toward the top-left Card Catalog book, shrinking as it lands. Reduced motion: brief photo fade.
-    const snapDur = reduced ? 480 : SNAP_MS;
-    const target = this.snapTarget?.() ?? { x: 10, y: 10 };
-    for (let i = this.snaps.length - 1; i >= 0; i--) {
-      const s = this.snaps[i]!;
-      const age = now - s.at;
-      if (age > snapDur) {
-        this.snaps.splice(i, 1);
-        this.onSnapLanded?.(s.entryId);
-        continue;
-      }
-      ctx.save();
-      if (!reduced && age < 160) {
-        const k = age / 160;
-        ctx.globalAlpha = 1 - k;
-        ctx.fillStyle = '#ffffff';
-        ctx.fillRect(s.x, s.y, s.w, s.h);
-        ctx.globalAlpha = 1;
-        const inset = Math.round(k * Math.min(s.w, s.h) * 0.3);
-        ctx.fillStyle = '#ffffff';
-        for (const [cx, cy, dx, dy] of [[s.x + inset, s.y + inset, 1, 1], [s.x + s.w - inset, s.y + inset, -1, 1], [s.x + inset, s.y + s.h - inset, 1, -1], [s.x + s.w - inset, s.y + s.h - inset, -1, -1]] as const) {
-          ctx.fillRect(dx > 0 ? cx : cx - 5, dy > 0 ? cy : cy - 1, 5, 1);
-          ctx.fillRect(dx > 0 ? cx : cx - 1, dy > 0 ? cy : cy - 5, 1, 5);
-        }
-      } else {
-        const t = reduced ? 0 : Math.min(1, (age - 160) / (SNAP_MS - 160));
-        const e = t * t;
-        const scale = 1 - 0.7 * e;
-        const w = Math.max(2, Math.round(s.w * scale));
-        const h = Math.max(2, Math.round(s.h * scale));
-        const destX = target.x - w / 2;
-        const destY = target.y - h / 2;
-        const x = Math.round(s.x + (destX - s.x) * e);
-        const y = Math.round(s.y - 6 + (destY - (s.y - 6)) * e);
-        ctx.globalAlpha = reduced ? Math.max(0, 1 - age / snapDur) : t > 0.8 ? (1 - t) / 0.2 : 1;
-        ctx.fillStyle = '#0c0a12';
-        ctx.fillRect(x - 3, y - 3, w + 6, h + 8);
-        ctx.fillStyle = '#f4f1e8';
-        ctx.fillRect(x - 2, y - 2, w + 4, h + 6);
-        ctx.drawImage(s.img, 0, 0, s.img.width, s.img.height, x, y, w, h);
-      }
-      ctx.restore();
-    }
-
-    // Floating catch toasts
-    for (let i = this.catalogToasts.length - 1; i >= 0; i--) {
-      const toast = this.catalogToasts[i]!;
-      const age = now - toast.at;
-      if (age > 1600) {
-        this.catalogToasts.splice(i, 1);
-        continue;
-      }
-      const lift = reduced ? 0 : Math.round((age / 1600) * 14);
-      // "Already seen" shakes side to side for its first 360 ms, in whole scene pixels, settling.
-      const wobble = toast.repeat && !reduced && age < 360 ? Math.round(Math.sin(age / 28) * 3 * (1 - age / 360)) : 0;
-      ctx.save();
-      ctx.globalAlpha = age > 1100 ? Math.max(0, 1 - (age - 1100) / 500) : 1;
-      drawPill(toast.x + wobble, toast.y - lift, toast.text, toast.color, toast.repeat ? ALREADY_SEEN_RED : '#ffffff');
-      ctx.restore();
-    }
-  }
-}
-
-/** Bit value at art time t: re-rolled every 150 ms, so it holds for a varying 150–600 ms between flips. */
-function bitAt(t: number): 0 | 1 {
-  return hashInt(Math.floor(t / 0.15) * 7 + 3) > 0.5 ? 1 : 0;
 }
 
 function makeScanlinePattern(ctx: CanvasRenderingContext2D, color: string): CanvasPattern | null {
@@ -2003,7 +838,3 @@ function resetCtx(ctx: CanvasRenderingContext2D) {
   ctx.textBaseline = 'alphabetic';
 }
 
-function invert(hex: string): string {
-  const n = parseInt(hex.slice(1), 16) ^ 0xffffff;
-  return `#${n.toString(16).padStart(6, '0')}`;
-}

@@ -9,7 +9,7 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`.
 | File | What it holds |
 |---|---|
 | `mount.ts` | Puts the world behind the game (`mountWorld`); whether this browser can draw 3D; when it is quiet enough to build. |
-| `dive.ts` | `Dive`, a `Backdrop` (`scene.ts`): where the camera is, the fall, which rooms stand, falling back to stills, what is under the pointer. |
+| `dive.ts` | `Dive`, a `Backdrop` (`backdrop.ts`): where the camera is, the fall, which rooms stand, falling back to stills, what is under the pointer. |
 | `room.ts` | `Room`, one living room in its own hidden frame: building, warming up, drawing at a rate the machine can carry. `StillRoom`, its baked picture. |
 | `files.ts`, `rooms.json` | Which packed files make a room. |
 | `crossings.ts` | The one-off ways down, by the room they lead into. |
