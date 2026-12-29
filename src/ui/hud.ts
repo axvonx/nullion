@@ -1,31 +1,23 @@
-import { TIER_BLURBS } from './tier-blurbs';
-import { jiggleClock, jiggleReach, jiggleSlow } from '#src/render/reaction-fx';
-import { VERSION_LABEL } from '#src/version';
-import { PROMPTS_PER_DAY, byLayer } from '#src/core/layers';
-import { layerAt, layerIndexAt, layersFor, rulesFor } from '#src/core/modes';
-import { TIER_IDS, TIERS, type TierId } from '#src/core/tiers';
-import { ANSWER_MS } from '#src/core/modes';
+import { byLayer } from '#src/core/layers';
+import { layerAt, layerIndexAt, layersFor, rulesFor, ANSWER_MS } from '#src/core/modes';
+import { TIERS, type TierId } from '#src/core/tiers';
 import { READ_MS, type Game, type Round, type SubmitResult } from '#src/game/game';
 import type { Stats, StatsOutcome } from '#src/game/stats';
 import { look, reducedMotion } from '#src/looks';
 import type { Scene } from '#src/render/scene';
-import { FORMS } from './forms';
 import type { FormId } from '#src/layers/types';
 import { LAYER_ART } from '#src/layers/index';
-import { playOnHover, tierIcon, tierIconSmall } from './tier-icons';
-import { text, variants } from '#src/text';
-import { $, elementsOf, framesLabel, refLink, replay, setSqText, setText, sqSep } from './dom';
-import { END_CARD_HTML, EndCard, rowsOf, type RecordRow , type EndlessHook } from '#src/ui/end-card/end-card';
-import { REVEAL_HTML, REVEAL_MS, Reveal } from '#src/ui/reveal/reveal';
+import { text } from '#src/text';
+import { $, elementsOf, framesLabel, replay, sqSep } from './dom';
+import { EndCard, rowsOf, type RecordRow, type EndlessHook } from '#src/ui/end-card/end-card';
+import { REVEAL_MS, Reveal } from '#src/ui/reveal/reveal';
 import { TableCheck, type TableCheckOpts } from './table-check';
 import { TUTORIAL_QUESTION, Tutorial } from './tutorial';
 import { Intro } from '#src/ui/intro/intro';
 import { mountPrefsMenu } from './prefs-menu';
 import { GameMenu, type MenuRunActions } from './menu';
-import { createModal, type ModalHandle } from './modal';
+import { type ModalHandle } from './modal';
 import { mountTactileChrome } from './tactile';
-import { TitleLogo } from '#src/ui/title/title-logo';
-import { titlePlace } from '#src/ui/title/title-place';
 import { LayerStack } from './layer-stack';
 import { catalogIconSvg } from './catalog-icon';
 import { Finder, isFinderKey } from '#src/ui/catalog/finder';
@@ -38,48 +30,23 @@ import { missedAnswerUrl } from './issues';
 import { mountVisualViewport } from './viewport';
 import { enforce, unreachable } from '#src/core/enforce';
 import { prefs } from '#src/prefs';
-import { wordmarkCanvas } from '#src/pixel/wordmark';
-import { mountUiScale, toCss } from '#src/pixel/ui-scale';
+import { mountUiScale } from '#src/pixel/ui-scale';
 import { recordMiss } from '#src/game/misses';
 import { House, type HouseRun, type RoomView } from '#src/ui/house/house';
-import { InvalidRecord, store, type Codec } from '#src/storage';
 import { pixelScale } from '#src/render/cursor-geom';
 import { prepareSingularityScore, SingularityFinale } from '#src/render/singularity';
-
-/** The answer being typed, kept across a reload of the same round (`k` is the round's draftScope). */
-interface Draft {
-  k: string;
-  v: string;
-}
-const DRAFT_CODEC: Codec<Draft> = {
-  decode(j) {
-    const d = j as Partial<Draft> | null;
-    if (d && typeof d.k === 'string' && typeof d.v === 'string') return { k: d.k, v: d.v };
-    throw new InvalidRecord('shape', 'the saved draft answer was not readable');
-  },
-};
-const draftRecord = () => store.record('draft', DRAFT_CODEC);
-
-/** Below this share of the answer time left, the watchdog goes into its low-time state. */
-export const LOW_TIME = 0.25;
-/** The reading phase types the call in at this many ms per character. */
-const TYPE_MS = 28;
-const SQ_SEP_HTML = '<span class="sq-sep" aria-hidden="true"></span>';
-
-function escapeHtml(s: string): string {
-  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-}
-
-/** The console's BIOS footer: each line of `console.bios-footer` is a key, a space, then what it does. */
-function biosFooterHtml(): string {
-  return variants('console.bios-footer')
-    .map((line) => {
-      const sp = line.indexOf(' ');
-      enforce(sp > 0, `console.bios-footer: "${line}" is not "<key> <action>"`);
-      return `<b>${escapeHtml(line.slice(0, sp))}</b> ${escapeHtml(line.slice(sp + 1))}`;
-    })
-    .join(SQ_SEP_HTML);
-}
+import { Notice } from './notice';
+import { HUD_ELS, HUD_HTML, type HudEls } from './hud-html';
+import { clearDraft, draftOf, saveDraft } from './draft';
+import { howToPlay } from './how-to-play';
+import { lookOutside } from './outside';
+import { PanelMotion } from './panel-motion';
+import { PromptPanel } from './prompt-panel';
+import { RoundBar } from './round-bar';
+import { ScrollControls } from './scroll-controls';
+import { teleportCard } from './teleport';
+import { TitleScreen } from '#src/ui/title/title-screen';
+import { store } from '#src/storage';
 
 function answerPlaceholder(): string {
   return typeof window !== 'undefined' && window.innerWidth <= 520 ? text('console.placeholder.narrow') : text('console.placeholder');
@@ -88,139 +55,43 @@ function answerPlaceholder(): string {
 /** What each layer is (`LAYER_ART[id].blurb`), for the stack's tooltips. */
 const LAYER_BLURBS = byLayer((id) => LAYER_ART[id].blurb);
 
-/** How long an info notice stays before it fades (errors stay until closed). */
-const NOTICE_INFO_MS = 6000;
-const NOTICE_FADE_MS = 400;
-
-/** Rounds Endless's history bar shows at once. */
-const HISTORY_DESKTOP = 14;
-const HISTORY_PHONE = 7;
-
-/** How long the teleport card into Endless stays up (reduced motion: shorter, no flash). */
-const TELEPORT_MS = 1800;
-const TELEPORT_STILL_MS = 900;
-
-/** 12×8 Pixel RAM Stick (DIMM) SVG for Endless lives (seated stick vs empty dark DIMM socket; docs/ui-style.md §9.4). */
-export function pixelRamSvg(alive: boolean): SVGSVGElement {
-  const ns = 'http://www.w3.org/2000/svg';
-  const svg = document.createElementNS(ns, 'svg');
-  svg.setAttribute('viewBox', '0 0 12 8');
-  svg.setAttribute('width', '24');
-  svg.setAttribute('height', '16');
-  svg.setAttribute('shape-rendering', 'crispEdges');
-  svg.setAttribute('aria-hidden', 'true');
-  svg.classList.add('ram-svg');
-  // 1px black outline with side DIMM retention notches (x=0,11 y=3), edge-connector seam (y=5), and off-center DDR key notch (x=6 y=6..7).
-  const outline =
-    '<path fill="#000" d="M0 0h12v1H0zM0 1h1v2H0zM1 3h1v1H1zM0 4h1v4H0zM11 1h1v2h-1zM10 3h1v1h-1zM11 4h1v4h-1zM1 5h10v1H1zM6 6h1v1H6zM1 7h5v1H1zM7 7h4v1H7z"/>';
-  svg.innerHTML = alive
-    ? outline +
-      '<path fill="#2aa85e" d="M1 1h10v2H1zM2 3h8v1H2zM1 4h10v1H1z"/>' +
-      '<path fill="#6ee89a" d="M1 1h10v1H1z"/>' +
-      '<path fill="#1d7a46" d="M1 4h10v1H1z"/>' +
-      '<path fill="#181622" d="M2 2h2v2H2zM5 2h2v2H5zM8 2h2v2H8z"/>' +
-      '<path fill="#5c6578" d="M2 2h1v1H2zM5 2h1v1H5zM8 2h1v1H8z"/>' +
-      '<path fill="#d98a00" d="M1 6h5v1H1zM7 6h4v1H7z"/>' +
-      '<path fill="#ffd666" d="M1 6h1v1H1zM3 6h1v1H3zM5 6h1v1H5zM7 6h1v1H7zM9 6h1v1H9z"/>'
-    : outline +
-      '<path fill="#2c2838" d="M1 1h10v2H1zM2 3h8v1H2zM1 4h10v1H1z"/>' +
-      '<path fill="#544e66" d="M1 1h10v1H1z"/>' +
-      '<path fill="#1b1824" d="M2 2h2v2H2zM5 2h2v2H5zM8 2h2v2H8z"/>' +
-      '<path fill="#423c54" d="M1 6h5v1H1zM7 6h4v1H7z"/>';
-  return svg;
-}
-
-/** The HUD's `[data-el]` elements, checked when it mounts (src/ui/dom.ts elementsOf). */
-const HUD_ELS = [
-  'bar',
-  'barLeft',
-  'caret',
-  'console',
-  'feedback',
-  'form',
-  'hearts',
-  'helpBtn',
-  'hudCatalog',
-  'hudCatalogBadge',
-  'notice',
-  'noticeClose',
-  'noticeText',
-  'piScope',
-  'plain',
-  'promptChips',
-  'promptInfo',
-  'promptScope',
-  'promptSub',
-  'scrollHint',
-  'secs',
-  'slots',
-  'srcBadge',
-  'srcBook',
-  'titleHead',
-  'titleHowBtn',
-  'titleHowNote',
-  'titleRules',
-  'titleScreen',
-  'titleStart',
-  'titleStartText',
-  'titleTag',
-  'titleTiers',
-  'titleTiersHeading',
-  'watchdog',
-] as const;
-
 export class Hud {
   readonly root: HTMLElement;
   private canvas: HTMLCanvasElement;
-  private els: Readonly<Record<(typeof HUD_ELS)[number], HTMLElement>>;
+  private els: HudEls;
   private promptInfo: PromptInfo;
   private input: HTMLInputElement;
   private game: Game | undefined;
   private scene: Scene | undefined;
   private scrollMode = false;
-  private lastDepth = 0;
-  private lastNow = 0;
-  private lag = 0;
-  private lagStr = '';
-  private floatEls: HTMLElement[] = [];
-  private still: boolean | undefined;
+  private readonly motion: PanelMotion;
   private shownFrames = -1;
-  private form: FormId | undefined;
-  /** The prompt line's identity (text + form); a new one restarts typing. */
-  private promptKey = '';
+  private readonly panel: PromptPanel;
   private barked = -1;
   /** The round whose watchdog buzzer submit has been handled (play). */
   private buzzed = -1;
   private lastReadSec = -1;
-  private lastLowSec = -1;
-  private slotsSig = '';
   /** The game clock (wall-clock ms in production), set by bind(). Used wherever a deadline is read or set. */
   private clock: () => number = () => Date.now();
   private demo = false;
   /** Outside answers (debug prototype, src/game/outside-check.ts): the tier a rejected guess scores if Wikipedia
    *  backs it; null (always, in production) leaves rejected guesses rejected. Set by main.ts on every (re)start. */
   outsideTier: TierId | null = null;
-  private readonly mountEl: HTMLElement;
-  /** A teleport into Endless is playing: the title stays hidden while the game waits to start. */
-  private teleporting = false;
-  private teleportTimer = 0;
-  private noticeTimer = 0;
-  /** Which rounds Endless's history bar shows: the latest, or a page of older ones (picked in its dropdown). */
-  private historyPage: number | 'latest' = 'latest';
+  /** What keeps the title away while the game waits to start: the teleport into Endless, or the first-run intro (from before the day has loaded until it gives way). */
+  private titleHeld: 'teleport' | 'intro' | undefined;
+  private readonly notice: Notice;
+  private readonly rounds: RoundBar;
   /** Endless from the end card (set by main.ts); null where it isn't offered. */
   endless: () => EndlessHook | null = () => null;
   /** Ending the run from the menu (main.ts sets it once a game is up; only pooled runs ask). */
   menuRunActions: MenuRunActions | null = null;
   private readonly menu: GameMenu;
-  private titleLogo: TitleLogo;
+  private readonly title: TitleScreen;
   private layerStack: LayerStack;
   private catalog: CardCatalog;
   private readonly finder: Finder;
-  private titleOpen = false;
-  /** The first-run intro, while its layer is up; and whether it still holds the title screen back. */
+  /** The first-run intro, while its layer is up. */
   private intro: Intro | undefined;
-  private introHoldsTitle = false;
-  private titleTimer = 0;
   private readonly reveal: Reveal;
   private readonly card: EndCard;
   private readonly tableCheck: TableCheck;
@@ -230,7 +101,8 @@ export class Hud {
   /** The way back up a finished run's stack, hanging from the round panel. */
   private readonly house: House;
   private houseShown = false;
-  private singularityTriggered = false;
+  /** The finale has started for this game (it stays true on its victory card, until the next game). */
+  finalePlayed = false;
 
   /**
    * Debug hooks. `watchdogOverride` shows this share of time left instead of the game's (the rail's timer demo);
@@ -242,68 +114,14 @@ export class Hud {
   onPropCollect: (() => void) | undefined;
 
   constructor(mount: HTMLElement) {
-    this.mountEl = mount;
     // The scene is a full-bleed backdrop; every piece of UI floats over it as a panel.
-    mount.innerHTML = `
-      <canvas class="scene" aria-label="Your cursor descending through the software stack"></canvas>
-      <header class="bar" data-el="bar">
-        <span class="bar-left float" data-el="barLeft"><button type="button" class="hud-catalog" data-el="hudCatalog" aria-label="Card Catalog"><span class="hud-catalog-badge" data-el="hudCatalogBadge" hidden></span></button><button type="button" class="ui-key ui-key--icon help-btn" data-el="helpBtn" aria-label="How to play" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">?</button></span>
-        <span class="bar-mid"><span class="chip slots float" data-el="slots" aria-label="Round scores"></span><span class="chip hearts float" data-el="hearts" hidden></span></span>
-      </header>
-      <div class="notice" data-el="notice" role="alert" hidden><span data-el="noticeText"></span><button type="button" class="ui-key ui-key--icon notice-close" data-el="noticeClose" aria-label="Dismiss">×</button></div>
-      <section class="title-screen" data-el="titleScreen" aria-label="Nullion" hidden>
-        <div class="title-head" data-el="titleHead"></div>
-        <div class="title-foot">
-          <p class="title-tag" data-el="titleTag"></p>
-          <button type="button" class="ui-key ui-key--primary title-start" data-el="titleStart"><span data-el="titleStartText"></span><span class="title-arrow" aria-hidden="true">▾</span></button>
-          <button type="button" class="ui-key ui-key--secondary title-how-btn" data-el="titleHowBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">${escapeHtml(text('title.how.button'))}</button>
-          <div class="build-tag title-build" aria-label="Version">${VERSION_LABEL}</div>
-        </div>
-      </section>
-      <section class="console panel float" data-el="console" aria-label="Prompt">
-        <div class="titlebar" data-el="titlebar" aria-hidden="true"><span class="close">x</span></div>
-        <div class="watchdog" data-el="watchdogWrap"><div class="watchdog-fill" data-el="watchdog"></div></div>
-        <div class="prompt-head"><button type="button" class="src-book" data-el="srcBook" aria-expanded="false" aria-controls="prompt-info" hidden></button><div class="prompt-text"><div class="plain" data-el="plain"></div><div class="prompt-scope" data-el="promptScope" hidden><span class="prompt-chips" data-el="promptChips" hidden></span><p class="prompt-sub" data-el="promptSub" hidden></p><span class="src-badge" data-el="srcBadge" role="group" aria-label="${escapeHtml(text('console.sources.label'))}" hidden></span></div></div></div>
-        <div class="prompt-info" id="prompt-info" data-el="promptInfo" data-open="false"><div class="pi-inner"><p class="pi-scope" data-el="piScope"></p></div></div>
-        <form class="prompt-line" data-el="form" autocomplete="off">
-          <label for="guess" class="caret" data-el="caret">&gt;</label>
-          <input id="guess" name="guess" aria-label="Your answer" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" enterkeyhint="send" placeholder="${escapeHtml(text('console.placeholder'))}" /><kbd class="enter-key" aria-hidden="true">⏎</kbd>
-          <span class="wd-secs" data-el="secs" aria-hidden="true"></span>
-          <span class="bracket" aria-hidden="true">]</span>
-          <button type="submit" class="ok-btn">${escapeHtml(text('console.ok'))}</button>
-          <button type="button" class="ui-key ui-key--primary rv-show" data-el="rvShow" hidden aria-label="Show the reveal again">show ▴</button>
-          <button type="button" class="ui-key ui-key--primary rv-next" data-el="rvNext">${escapeHtml(text('console.next'))} ▾</button>
-        </form>
-        <div class="bios-footer" aria-hidden="true">${biosFooterHtml()}</div>
-        <output class="feedback" data-el="feedback" aria-live="polite"></output>
-${END_CARD_HTML}
-        <div class="scroll-hint" data-el="scrollHint" hidden>${variants('console.scroll-hint').map(escapeHtml).join(SQ_SEP_HTML)}</div>
-      </section>
-${REVEAL_HTML}`;
+    mount.innerHTML = HUD_HTML;
     this.root = mount;
     this.canvas = $(mount, 'canvas');
     this.input = $(mount, '#guess');
-    // Unified Windowed Modal for How to Play (accessible from both Title and header `?` key anytime).
-    this.howModal = createModal(mount, {
-      id: 'title-how',
-      title: 'How to play',
-      backdropDataEl: 'titleHow',
-      dialogClass: 'title-how-modal',
-      onOpen: () => {
-        this.els.titleHowBtn.setAttribute('aria-expanded', 'true');
-        this.els.helpBtn.setAttribute('aria-expanded', 'true');
-      },
-      onClose: () => {
-        this.els.titleHowBtn.setAttribute('aria-expanded', 'false');
-        this.els.helpBtn.setAttribute('aria-expanded', 'false');
-      },
-    });
-    this.howModal.body.innerHTML = `
-      <ul class="title-rules" data-el="titleRules"></ul>
-      <div class="title-how-title title-how-sub" data-el="titleTiersHeading"></div>
-      <ol class="title-tiers" data-el="titleTiers"></ol>
-      <p class="title-how-note" data-el="titleHowNote"></p>`;
+    this.howModal = howToPlay(mount, () => [this.els.titleHowBtn, this.els.helpBtn]);
     this.els = elementsOf(mount, HUD_ELS);
+    this.panel = new PromptPanel(this.els);
     this.promptInfo = new PromptInfo({
       book: this.els.srcBook as HTMLButtonElement,
       area: this.els.promptInfo,
@@ -313,8 +131,12 @@ ${REVEAL_HTML}`;
       sub: this.els.promptSub,
       badge: this.els.srcBadge,
     });
-    this.titleLogo = new TitleLogo();
-    this.els.titleHead.append(this.titleLogo.canvas);
+    this.title = new TitleScreen(mount, { screen: this.els.titleScreen, head: this.els.titleHead, start: this.els.titleStart }, () => this.scene, () => {
+      this.scene?.clearTitleGlitches();
+      this.howModal.setOpen(false);
+    });
+    this.notice = new Notice(this.els.notice, this.els.noticeText, this.els.noticeClose);
+    this.rounds = new RoundBar(this.els.slots, this.els.hearts, (round) => Boolean(this.scene?.diving) || this.reveal.shownRound < round);
     this.layerStack = new LayerStack((id) => sound.game.stackCrunch(id), LAYER_BLURBS);
     mount.append(this.layerStack.el);
     this.reveal = new Reveal(mount, {
@@ -356,7 +178,7 @@ ${REVEAL_HTML}`;
       clock: () => this.clock(),
       isTitleReady: () => this.game?.phase.kind === 'ready' && !this.scrollMode,
       startLiveFromTitle: () => this.startFromTitle(this.clock()),
-      showPrompt: (prompt, elapsed) => this.showPrompt(prompt, elapsed),
+      showPrompt: (prompt, elapsed) => this.panel.show(prompt, elapsed),
       setWatchdog: (left, durationMs, timed) => this.setWatchdog(left, durationMs, timed),
       onStart: () => {
         this.demo = true;
@@ -394,10 +216,6 @@ ${REVEAL_HTML}`;
     catalogStore.subscribe(syncCatalogBadges);
     this.els.titleTag.textContent = text('title.tag');
     this.els.titleStartText.textContent = text('title.start');
-    setSqText(this.els.titleTiersHeading, text('title.tiers.heading'));
-    this.els.titleHowNote.textContent = text('title.how.midgame');
-    this.buildTitleRules();
-    this.buildTitleTiers();
     const prefsMenu = mountPrefsMenu(mount, this.els.barLeft);
     this.menu = new GameMenu(mount, this.els.barLeft, {
       game: () => this.game,
@@ -426,52 +244,12 @@ ${REVEAL_HTML}`;
       this.house.show(this.landings()[Number(s.dataset.round)]!);
       s.blur(); // its label stays up while it has the focus, and would hang over the house and the room after it
     });
-    this.floatEls = [...mount.querySelectorAll<HTMLElement>('.float')];
+    this.motion = new PanelMotion(mount, [...mount.querySelectorAll<HTMLElement>('.float')], [this.els.console, this.els.barLeft, this.layerStack.el]);
     mountTactileChrome(); // on document.body: the Card Catalog mounts there, outside #app
     // Lives as long as the page (one Hud per page), so its cleanup is never needed.
     // The zoom first: the viewport tracker converts its pixels with it (and its resize listener runs after).
     mountUiScale();
     mountVisualViewport();
-  }
-
-  /** The rules, with every number read from the game's own constants. */
-  private buildTitleRules() {
-    const frames = TIER_IDS.map((id) => TIERS[id].frames);
-    const lines = [
-      text('title.rule.prompts', { prompts: PROMPTS_PER_DAY, seconds: ANSWER_MS / 1000 }),
-      text('title.rule.answer'),
-      text('title.rule.frames', { min: Math.min(...frames), max: Math.max(...frames) }),
-      text('title.rule.depth'),
-      text('title.rule.bugs'),
-      text('title.rule.same'),
-      text('title.rule.midnight'),
-    ];
-    this.els.titleRules.replaceChildren(
-      ...lines.map((t) => {
-        const li = document.createElement('li');
-        setSqText(li, t);
-        return li;
-      }),
-    );
-  }
-
-  private buildTitleTiers() {
-    const ol = this.els.titleTiers;
-    ol.replaceChildren();
-    for (const id of TIER_IDS) {
-      const t = TIERS[id];
-      const li = document.createElement('li');
-      const name = refLink(t.name, t.wiki, t.name);
-      name.title = TIER_BLURBS[id];
-      name.classList.add('tt-name', `tier-${t.id}`);
-      const frames = document.createElement('span');
-      frames.className = 'tt-frames';
-      frames.textContent = `+${t.frames}`;
-      const icon = tierIcon(t.id);
-      playOnHover(li, icon);
-      li.append(icon, name, frames);
-      ol.append(li);
-    }
   }
 
   get canvasEl() {
@@ -493,7 +271,7 @@ ${REVEAL_HTML}`;
 
   /** Something has the keys to itself: a dialog, How to play or the intro. */
   private isBusy(): boolean {
-    return this.hasOpenOverlay() || this.tutorial.isActive || this.introHoldsTitle || this.intro !== undefined;
+    return this.hasOpenOverlay() || this.tutorial.isActive || this.titleHeld === 'intro' || this.intro !== undefined;
   }
 
   /** The loading screen is up, or about to be: main.ts says. */
@@ -512,7 +290,7 @@ ${REVEAL_HTML}`;
     this.clock = now;
     const submitGuess = () => {
       if (this.tutorial.handleSubmit(this.input.value, now())) return;
-      if (this.singularityTriggered || this.singularity.isActive) return;
+      if (this.finalePlayed) return;
       // Enter while the reveal is up means "Unwind further", once; never a submit behind the reveal.
       if (this.reveal.isOpen) {
         this.reveal.unwind(now());
@@ -542,24 +320,22 @@ ${REVEAL_HTML}`;
     });
     // Editing a correction makes it just a new guess: drop the correction's mark and hint, and persist the draft.
     this.input.addEventListener('input', () => {
-      this.saveDraft();
+      saveDraft(this.draftScope(this.game), this.input.value);
       if (!this.input.classList.contains('corrected')) return;
       this.input.classList.remove('corrected');
       this.els.feedback.textContent = '';
     });
 
-    this.els.noticeClose.addEventListener('click', () => (this.els.notice.hidden = true));
-
     // Title screen: "Unwind the stack" dives into round 1. Hovering or clicking the logo triggers a glitch pulse.
-    this.titleLogo.onBurst = (ev) => {
+    this.title.logo.onBurst = (ev) => {
       const foot = this.els.titleScreen.querySelector('.title-foot');
       enforce(foot, 'hud: the title screen has no start card');
       scene.triggerTitleGlitch(ev, [foot.getBoundingClientRect()]);
       sound.game.titleGlitch(ev.kind);
     };
     this.els.titleStart.addEventListener('click', () => this.startFromTitle(now()));
-    this.els.titleStart.addEventListener('pointerenter', () => this.titleLogo.pulse('bitflip'));
-    this.titleLogo.canvas.addEventListener('click', () => this.titleLogo.pulse());
+    this.els.titleStart.addEventListener('pointerenter', () => this.title.logo.pulse('bitflip'));
+    this.title.logo.canvas.addEventListener('click', () => this.title.logo.pulse());
     this.els.titleHowBtn.addEventListener('click', () => this.openHowToPlay(this.els.titleHowBtn));
     this.els.helpBtn.addEventListener('click', () => this.openHowToPlay(this.els.helpBtn));
 
@@ -577,75 +353,10 @@ ${REVEAL_HTML}`;
     };
     scene.onSnapLanded = (entryId) => this.onPropSnapLanded(entryId);
 
-    // Scroll-only mode: fast, responsive free movement through the entire Daily or Endless stack.
-    let scrollTarget = 0;
-    const nudge = (d: number) => {
-      const rules = rulesFor(this.game?.mode ?? 'daily');
-      const cap = rules.maxDepth + rules.scroll.capExtra;
-      // Accumulate on scrollTarget so rapid wheel/trackpad flicks aren't swallowed by camera smoothing
-      if (Math.abs(scrollTarget - scene.displayDepth) > rules.scroll.snapGap) {
-        scrollTarget = scene.displayDepth;
-      }
-      scrollTarget = Math.min(cap, Math.max(0, scrollTarget + d));
-      scene.setTarget(scrollTarget);
-    };
-    window.addEventListener(
-      'wheel',
-      (ev) => {
-        if (!this.scrollMode || ev.target instanceof HTMLInputElement || ev.target instanceof HTMLSelectElement) return;
-        // Panels scroll themselves, as does anything marked `data-own-scroll` (the debug menu and rail: production code
-        // never names debug classes, which the deploy's leak check enforces).
-        if (ev.target instanceof Element && ev.target.closest('.panel, [data-own-scroll], .cc, .ui-modal-backdrop')) return;
-        ev.preventDefault();
-        const mult = ev.shiftKey ? 3 : 1;
-        nudge((ev.deltaY / rulesFor(this.game?.mode ?? 'daily').scroll.wheelDivisor) * mult);
-      },
-      { passive: false },
-    );
-    // Touch-drag scrolling for scroll-only mode on phones and tablets.
-    let touchY = 0;
-    let touchActive = false;
-    window.addEventListener(
-      'touchstart',
-      (ev) => {
-        if (!this.scrollMode || ev.touches.length !== 1) {
-          touchActive = false;
-          return;
-        }
-        const target = ev.target;
-        if (
-          target instanceof Element &&
-          target.closest('.panel, [data-own-scroll], .cc, .ui-modal-backdrop, .layer-stack, .bar, input, select, button, a')
-        ) {
-          touchActive = false;
-          return;
-        }
-        touchY = ev.touches[0]!.clientY;
-        touchActive = true;
-      },
-      { passive: true },
-    );
-    window.addEventListener(
-      'touchmove',
-      (ev) => {
-        if (!touchActive || !this.scrollMode || ev.touches.length !== 1) return;
-        const y = ev.touches[0]!.clientY;
-        const dy = touchY - y;
-        touchY = y;
-        if (Math.abs(dy) < 0.5) return;
-        ev.preventDefault();
-        nudge(dy / (rulesFor(this.game?.mode ?? 'daily').scroll.wheelDivisor * 0.6));
-      },
-      { passive: false },
-    );
-    const endTouchScroll = () => {
-      touchActive = false;
-    };
-    window.addEventListener('touchend', endTouchScroll, { passive: true });
-    window.addEventListener('touchcancel', endTouchScroll, { passive: true });
+    const scroll = new ScrollControls(scene, () => this.scrollMode, () => rulesFor(this.game?.mode ?? 'daily'));
     window.addEventListener('keydown', (ev) => {
       if (!this.root.isConnected || this.catalog.isOpen || this.finder.isOpen) return; // the Card Catalog and its finder have the keys while they are open
-      if (ev.key === 'Enter' && !ev.defaultPrevented && !ev.metaKey && !ev.ctrlKey && !ev.altKey && this.reveal.isOpen && !this.hasOpenOverlay() && !this.singularityTriggered && !this.singularity.isActive) {
+      if (ev.key === 'Enter' && !ev.defaultPrevented && !ev.metaKey && !ev.ctrlKey && !ev.altKey && this.reveal.isOpen && !this.hasOpenOverlay() && !this.finalePlayed) {
         // Default Enter to "Unwind further" when nothing else is focused (e.g., after clicking the canvas/background).
         const active = document.activeElement;
         const nothingElseFocused =
@@ -656,29 +367,7 @@ ${REVEAL_HTML}`;
           return;
         }
       }
-      if (!this.scrollMode || ev.target instanceof HTMLInputElement || ev.target instanceof HTMLSelectElement) return;
-      const rules = rulesFor(this.game?.mode ?? 'daily');
-      if (ev.key === 'Home') {
-        ev.preventDefault();
-        scrollTarget = 0;
-        scene.setTarget(0);
-        return;
-      }
-      if (ev.key === 'End') {
-        ev.preventDefault();
-        scrollTarget = rules.maxDepth;
-        scene.setTarget(scrollTarget);
-        return;
-      }
-      const step = {
-        ArrowDown: rules.scroll.arrowStep,
-        ArrowUp: -rules.scroll.arrowStep,
-        PageDown: rules.scroll.pageStep,
-        PageUp: -rules.scroll.pageStep,
-      }[ev.key];
-      if (step === undefined) return;
-      ev.preventDefault();
-      nudge(step);
+      scroll.key(ev);
     });
   }
 
@@ -714,201 +403,40 @@ ${REVEAL_HTML}`;
     return `${g.runId}:${g.phase.round}:${r.question.id}`;
   }
 
-  private saveDraft() {
-    const key = this.draftScope(this.game);
-    const val = this.input.value;
-    if (!key || !val) draftRecord().remove();
-    else draftRecord().write({ k: key, v: val }); // unavailable or full: the draft just isn't kept
-  }
-
-  private clearDraft() {
-    draftRecord().remove();
-  }
-
-  private restoreDraft(g: Game) {
-    const key = this.draftScope(g);
-    const r = key ? draftRecord().read() : null;
-    if (r?.kind === 'ok' && r.value.k === key) {
-      this.input.value = r.value.v;
-      return;
-    }
-    this.input.value = '';
-  }
-
   setGame(g: Game, _dateLabel: string, statsSource?: () => StatsOutcome) {
     if (this.tutorial.isActive) this.tutorial.exit(false);
     this.singularity.stop();
-    this.singularityTriggered = false;
+    this.finalePlayed = false;
     this.game = g;
     // A game that arrives already over (a reload of a finished day or run) shows its end card at once, no entrance.
     this.arrivedDone = g.phase.kind === 'done';
     if (g.rules.singularityDepth !== null) prepareSingularityScore();
     this.houseShown = false;
     this.house.offer(undefined);
-    this.historyPage = 'latest';
-    this.restoreDraft(g);
+    this.input.value = draftOf(this.draftScope(g));
     // Match input disabled state to the incoming game's phase immediately so a restored buzzer draft isn't dropped on mode switch.
     this.input.disabled = g.phase.kind !== 'answering';
     // The watchdog submits whatever is typed when it fires (Game.tick).
     g.draft = () => (this.input.disabled ? '' : this.input.value);
-    this.els.notice.hidden = true;
+    this.notice.hide();
     this.endDemo();
     // A restored `between` round already barked/buzzed before reload; skip re-firing those side effects.
     this.barked = g.phase.kind === 'between' ? g.phase.round : -1;
     this.buzzed = g.phase.kind === 'between' ? g.phase.round : -1;
     this.lastReadSec = -1;
-    this.lastLowSec = -1;
-    this.slotsSig = '';
+    this.panel.rewind();
+    this.rounds.reset();
     sound.stopReactions();
     this.reveal.reset(g);
     this.scene?.setVignette(false);
     this.scene?.setHold(false);
-    this.promptKey = '';
+    this.panel.forget();
     this.card.reset(g, statsSource);
     this.els.feedback.textContent = '';
     this.howModal.setOpen(false);
     this.layerStack.flushTo(g.depth, g.mode);
-    this.syncSlots(g);
+    this.rounds.sync(g);
     this.syncTitle();
-  }
-
-  /** Render the 7 round score slots (Daily), or the hearts, the answer history and the round counter (Endless). */
-  private syncSlots(g: Game) {
-    const active = g.phase.kind === 'reading' || g.phase.kind === 'answering' || g.phase.kind === 'between' ? g.phase.round : -1;
-    // Hold the current round's slot at '-' while its dive is still sinking so we never spoil the tier/score early.
-    const pendingSink =
-      g.phase.kind === 'between' && (Boolean(this.scene?.diving) || this.reveal.shownRound < g.phase.round) ? g.phase.round : -1;
-    const state = (i: number): string => {
-      const r = g.rounds[i]!;
-      if (i === pendingSink) return '-';
-      if (r.locked) return `${r.locked.entry.tier}:${r.locked.pushed}`;
-      return r.miss === 'timeout' || g.phase.kind === 'done' || (active > i && !r.locked) ? '0' : '-';
-    };
-    this.els.hearts.hidden = g.rules.roundCounter !== 'hearts';
-    if (g.rules.roundCounter === 'hearts') return this.syncEndlessBar(g, active, state);
-    const sig = `${active}|${pendingSink}|` + g.rounds.map((_, i) => state(i)).join(',');
-    if (sig === this.slotsSig) return;
-    this.slotsSig = sig;
-    const wrap = this.els.slots;
-    wrap.replaceChildren(...g.rounds.map((r, i) => this.roundSlot(r, i, state(i), active)));
-  }
-
-  /**
-   * One round's slot. A played round shows the cursor in its tier's pose; hover, focus or tap expands it to the
-   * answer, the tier and the frames it pushed. Rounds still to come are a dim dash.
-   */
-  private roundSlot(r: Round, i: number, state: string, active: number): HTMLElement {
-    const s = document.createElement('span');
-    s.className = 'slot';
-    s.dataset.round = String(i);
-    const expand = (label: string) => {
-      s.tabIndex = 0;
-      s.setAttribute('aria-label', label);
-      const x = document.createElement('span');
-      x.className = 'slot-x';
-      setSqText(x, label);
-      s.append(x);
-    };
-    if (state !== '-' && r.locked) {
-      const t = TIERS[r.locked.entry.tier];
-      s.dataset.tier = t.id;
-      s.append(tierIconSmall(t.id));
-      expand(`#${i + 1} ${r.locked.entry.name} ▪ ${t.name} ▪ +${r.locked.pushed}`);
-    } else if (state === '0') {
-      s.classList.add('miss');
-      s.append(tierIconSmall('timeout'));
-      expand(`#${i + 1} ${r.miss === 'timeout' ? 'timed out' : 'skipped'} ▪ +0`);
-    } else {
-      s.classList.add('pending');
-      s.textContent = '-';
-      if (i === active) s.classList.add('active');
-      s.title = `Round ${i + 1}`;
-    }
-    return s;
-  }
-
-  /**
-   * Endless's bar: the hearts, then the answer history (the last 14 rounds, 7 at 1000 px and under; once a run is longer, a
-   * dropdown on the left picks older ones by number: "1–14", "15–28", …), then the round counter.
-   */
-  private syncEndlessBar(g: Game, active: number, state: (i: number) => string) {
-    const hearts = g.rules.hearts;
-    enforce(hearts, `mode ${g.mode} counts hearts but has no heart rules`);
-    const per = window.matchMedia('(max-width: 1000px)').matches ? HISTORY_PHONE : HISTORY_DESKTOP;
-    const n = g.rounds.length;
-    const pages = Math.ceil(n / per);
-    if (this.historyPage !== 'latest' && this.historyPage >= pages) this.historyPage = 'latest';
-    const from = this.historyPage === 'latest' ? Math.max(0, n - per) : this.historyPage * per;
-    const to = Math.min(n, from + per);
-    const left = g.hearts;
-    const shown: number[] = [];
-    for (let i = from; i < to; i++) shown.push(i);
-    const sig = `endless|${left}|${n}|${per}|${this.historyPage}|${active}|` + shown.map(state).join(',');
-    if (sig === this.slotsSig) return;
-    this.slotsSig = sig;
-    const wrap = this.els.slots;
-    wrap.replaceChildren();
-    wrap.setAttribute('aria-label', `Rounds ${from + 1} to ${to} of ${n}`);
-    // The RAM sticks sit in their own chip beside the history (12×8 Pixel DIMMs).
-    const heartsEl = this.els.hearts;
-    heartsEl.replaceChildren();
-    heartsEl.setAttribute('aria-label', `${left} of ${hearts.max} RAM sticks`);
-    for (let i = 0; i < hearts.max; i++) {
-      const alive = i < left;
-      const f = document.createElement('span');
-      f.className = alive ? 'slot heart' : 'slot heart lost';
-      f.dataset.alive = String(alive);
-      f.append(pixelRamSvg(alive));
-      f.title = alive ? 'RAM stick: a timeout or skip blows one' : 'Empty DIMM slot: a Bit Flip or more frames reseat it';
-      heartsEl.append(f);
-    }
-    if (n > per) {
-      const pager = document.createElement('span');
-      pager.className = 'history-pager';
-      pager.setAttribute('role', 'group');
-      pager.setAttribute('aria-label', 'Round history pages');
-
-      const prevBtn = document.createElement('button');
-      prevBtn.type = 'button';
-      prevBtn.className = 'ui-key ui-key--quiet history-prev';
-      prevBtn.textContent = '◀';
-      prevBtn.setAttribute('aria-label', 'Earlier rounds');
-      prevBtn.disabled = this.historyPage === 0;
-      prevBtn.addEventListener('click', () => {
-        if (this.historyPage === 'latest') {
-          this.historyPage = Math.max(0, Math.floor((from - 1) / per));
-        } else {
-          this.historyPage = Math.max(0, this.historyPage - 1);
-        }
-        this.syncSlots(g);
-      });
-
-      const range = document.createElement('span');
-      range.className = 'history-range';
-      range.textContent = `${from + 1}–${to}`;
-
-      const nextBtn = document.createElement('button');
-      nextBtn.type = 'button';
-      nextBtn.className = 'ui-key ui-key--quiet history-next';
-      nextBtn.textContent = '▶';
-      nextBtn.setAttribute('aria-label', 'Later rounds');
-      nextBtn.disabled = this.historyPage === 'latest';
-      nextBtn.addEventListener('click', () => {
-        if (this.historyPage === 'latest') return;
-        const nextPage = this.historyPage + 1;
-        this.historyPage = nextPage >= pages - 1 ? 'latest' : nextPage;
-        this.syncSlots(g);
-      });
-
-      pager.append(prevBtn, range, nextBtn);
-      wrap.append(pager);
-    }
-    for (const i of shown) wrap.append(this.roundSlot(g.rounds[i]!, i, state(i), active));
-    const rc = document.createElement('span');
-    rc.className = 'slot endless-round';
-    rc.textContent = `#${n}`;
-    rc.title = `Endless round ${n}`;
-    wrap.append(rc);
   }
 
   /** Whether scrolling moves the camera (scroll-only mode), not answers. */
@@ -933,47 +461,30 @@ ${REVEAL_HTML}`;
   teleportIn(goesOn = false) {
     const g = this.game;
     enforce(g, 'Hud.teleportIn before setGame()');
-    clearTimeout(this.teleportTimer);
-    this.mountEl.querySelector('.teleport')?.remove();
-    // The end card's white-out hands over to the teleport's flash, which starts white.
-    for (const w of document.querySelectorAll('.endless-whiteout')) w.remove();
-    const still = reducedMotion();
-    const card = document.createElement('div');
-    card.className = still ? 'teleport still-tp' : 'teleport';
-    if (goesOn) card.classList.add('goes-on');
-    card.setAttribute('role', 'status');
-    card.setAttribute('aria-label', 'nullion endless');
-    const word = wordmarkCanvas('nullion', 6);
-    word.classList.add('tp-word');
-    const sub = wordmarkCanvas('ENDLESS', 3);
-    sub.classList.add('tp-sub');
-    card.append(word, sub);
-    this.mountEl.append(card);
     const fresh = g.phase.kind === 'ready';
-    this.teleporting = fresh;
-    this.syncTitle();
-    sound.out.unlock();
-    sound.game.diveStart();
-    this.teleportTimer = window.setTimeout(() => {
-      card.remove();
-      this.teleporting = false;
+    teleportCard(this.root, goesOn, () => {
+      if (this.titleHeld === 'teleport') this.titleHeld = undefined;
       if (fresh && this.game === g && g.phase.kind === 'ready') {
         g.start(this.clock());
         this.onPhaseChange();
       }
-    }, still ? TELEPORT_STILL_MS : TELEPORT_MS);
+    });
+    if (fresh) this.titleHeld = 'teleport';
+    this.syncTitle();
+    sound.out.unlock();
+    sound.game.diveStart();
   }
 
   /** The intro is about to play: the UI stays hidden, and out of reach, while the day loads. */
   expectIntro() {
-    this.introHoldsTitle = true;
+    this.titleHeld = 'intro';
     this.root.classList.add('in-intro');
     this.root.inert = true;
   }
 
   /** The loading screen has gone. Into Endless there is no title: `teleportIn` follows. */
   uncover(toTitle: boolean) {
-    this.introHoldsTitle = false;
+    this.titleHeld = undefined;
     this.root.classList.remove('in-intro');
     this.root.inert = false;
     if (toTitle) this.syncTitle();
@@ -981,7 +492,7 @@ ${REVEAL_HTML}`;
 
   /** The intro won't play after all: on to the title. */
   dropIntro() {
-    this.introHoldsTitle = false;
+    this.titleHeld = undefined;
     this.root.classList.remove('in-intro');
     this.root.inert = false;
     this.syncTitle();
@@ -997,11 +508,11 @@ ${REVEAL_HTML}`;
     enforce(g && scene, 'Hud.playIntro before bind() and setGame()');
     enforce(g.phase.kind === 'ready' && g.mode === 'daily' && !this.scrollMode, 'the intro plays over a daily stack that has not started');
     enforce(!this.intro, 'the intro is already playing');
-    this.introHoldsTitle = true;
+    this.titleHeld = 'intro';
     this.demo = true;
     this.demoPrompt = TUTORIAL_QUESTION.prompt;
     this.root.classList.add('demo');
-    if (this.form) this.showPrompt(this.demoPrompt, Infinity); // else the first update() shows it, with the form it picks
+    if (this.panel.form) this.panel.show(this.demoPrompt, Infinity); // else the first update() shows it, with the form it picks
     this.input.disabled = true;
     this.syncTitle();
     this.intro = new Intro({
@@ -1014,18 +525,18 @@ ${REVEAL_HTML}`;
         this.layerStack.flushTo(0, g.mode);
       },
       toTitle: () => {
-        this.introHoldsTitle = false;
+        this.titleHeld = undefined;
         this.syncTitle();
       },
       play: () => {
         if (this.game !== g || g.phase.kind !== 'ready') return; // the day was restarted from the debug menu meanwhile
         g.start(this.clock());
-        this.introHoldsTitle = false;
+        this.titleHeld = undefined;
         this.onPhaseChange();
       },
       done: () => {
         this.intro = undefined;
-        this.introHoldsTitle = false;
+        this.titleHeld = undefined;
       },
     });
   }
@@ -1119,67 +630,32 @@ ${REVEAL_HTML}`;
     if (!g || g.phase.kind !== 'ready') return;
     sound.out.unlock();
     sound.game.diveStart();
-    this.hideTitle();
+    this.title.hide();
     this.scene?.introDive();
     g.start(now);
     this.onPhaseChange();
   }
 
   private syncTitle() {
-    const want = this.game?.phase.kind === 'ready' && !this.scrollMode && !this.demo && !this.teleporting && !this.introHoldsTitle;
-    if (want) this.showTitle();
-    else this.hideTitle();
-  }
-
-  private showTitle() {
-    clearTimeout(this.titleTimer);
-    const el = this.els.titleScreen;
-    this.positionTitle();
-    el.classList.remove('out');
-    el.hidden = false;
-    this.root.classList.add('on-title');
-    if (!this.titleOpen) {
-      this.titleOpen = true;
-      this.titleLogo.start();
-      this.els.titleStart.focus({ preventScroll: true });
-    }
-  }
-
-  private hideTitle() {
-    this.root.classList.remove('on-title');
-    if (!this.titleOpen) {
-      this.els.titleScreen.hidden = true;
-      return;
-    }
-    this.titleOpen = false;
-    this.titleLogo.stop();
-    this.scene?.clearTitleGlitches();
-    this.howModal.setOpen(false);
-    const el = this.els.titleScreen;
-    el.classList.add('out');
-    clearTimeout(this.titleTimer);
-    this.titleTimer = window.setTimeout(() => {
-      el.hidden = true;
-      el.classList.remove('out');
-    }, 220);
-  }
-
-  /** Frame the live cursor's bracket mark between the pixel wordmark above and the CTA below. */
-  private positionTitle() {
-    const scene = this.scene;
-    if (!scene) return;
-    const mark = scene.markCss();
-    const logo = this.els.titleScreen.querySelector<HTMLElement>('.title-logo')!.offsetHeight;
-    const { logoBottom, footTop } = titlePlace(toCss(window.innerWidth || 1280), toCss(window.innerHeight || 800), mark, logo);
-    const st = this.els.titleScreen.style;
-    st.setProperty('--logo-bottom', `${logoBottom}px`);
-    st.setProperty('--foot-top', `${footTop}px`);
+    const want = this.game?.phase.kind === 'ready' && !this.scrollMode && !this.demo && !this.titleHeld;
+    if (want) this.title.show();
+    else this.title.hide();
   }
 
   /** The game's phase changed: the console settles into its new content. */
   /** A run just ended from the menu: drop its open reveal (the end card follows on the next update). */
   runAborted() {
     this.reveal.close();
+  }
+
+  /** A notice bar. Info ("Resumed your run") fades out by itself; an error stays until it is closed. */
+  notify(message: string, kind: 'info' | 'error' = 'error') {
+    this.notice.show(message, kind);
+  }
+
+  /** Dismiss the notice bar if it is still showing `message` (for a wait that has ended). */
+  clearNotice(message: string) {
+    this.notice.clear(message);
   }
 
   onPhaseChange() {
@@ -1194,12 +670,12 @@ ${REVEAL_HTML}`;
     this.syncHouse(now);
     this.intro?.update(now);
     this.menu.update(wall);
-    if (this.titleOpen) this.positionTitle();
+    if (this.title.open) this.title.place();
     const activeMode = this.game?.mode ?? 'daily';
-    this.updateMotion(now, depthShown);
-    this.mirrorReaction(now);
+    this.motion.follow(now, depthShown, this.scene?.fx);
+    if (this.scene) this.motion.react(now, this.scene.fx);
     this.reveal.update(now);
-    this.layerStack.setVisible(!this.titleOpen && look('layerStack') === 'on');
+    this.layerStack.setVisible(!this.title.open && look('layerStack') === 'on');
     // In play the stack follows the dive, but no further than the answer goes: a landing overshoots a little.
     // The tutorial adds its own layer when it comes to explain them, and the intro's fall is only a taste: its stack stays as it is.
     if (!this.tutorial.isActive && !this.intro && (this.scrollMode || this.demo || !this.game || this.game.phase.kind === 'ready')) {
@@ -1215,7 +691,10 @@ ${REVEAL_HTML}`;
       this.layerStack.setFrames(framesLabel(frames));
     }
     const form = this.formOverride ?? LAYER_ART[layerAt(depthShown, activeMode).id].form;
-    if (form !== this.form) this.applyForm(form);
+    if (form !== this.panel.form) {
+      this.panel.setForm(form, Boolean(this.scene?.fx.freeze || this.scene?.fx.hang));
+      if (this.demo) this.panel.show(this.demoPrompt, Infinity);
+    }
 
     const override = this.watchdogOverride?.(now);
     this.root.classList.toggle('wd-demo', override !== undefined);
@@ -1232,7 +711,7 @@ ${REVEAL_HTML}`;
     this.els.console.classList.toggle('reading', p.kind === 'reading');
     if (p.kind === 'reading') {
       // A short boot beat: the question types in while the input is grayed out with a 3s → 2s → 1s countdown.
-      this.showPrompt(r!.question.prompt, wall - (p.until - READ_MS));
+      this.panel.show(r!.question.prompt, wall - (p.until - READ_MS));
       const secs = Math.max(1, Math.ceil((p.until - wall) / 1000));
       if (secs !== this.lastReadSec) {
         this.lastReadSec = secs;
@@ -1243,13 +722,13 @@ ${REVEAL_HTML}`;
       left = 1;
       this.input.disabled = true;
     } else if (p.kind === 'answering') {
-      this.showPrompt(r!.question.prompt, Infinity);
+      this.panel.show(r!.question.prompt, Infinity);
       left = p.until === null ? 1 : Math.max(0, (p.until - wall) / g.answerMs);
       const ph = answerPlaceholder();
       if (this.input.placeholder !== ph) this.input.placeholder = ph;
       if (this.input.disabled) {
         this.lastReadSec = -1;
-        this.lastLowSec = -1;
+        this.panel.rewind();
         sound.game.roundOpen(layerAt(depthShown, g.mode).id);
         this.input.disabled = false;
         this.input.focus({ preventScroll: true });
@@ -1264,7 +743,7 @@ ${REVEAL_HTML}`;
       if (r!.buzzer && this.buzzed !== p.round) {
         this.buzzed = p.round;
         this.input.value = '';
-        this.clearDraft();
+        clearDraft();
         this.input.classList.remove('corrected');
         const lk = r!.locked;
         if (!r!.buzzer.accepted) recordMiss(store, { q: r!.question.id, prompt: r!.question.prompt, guess: r!.buzzer.guess, at: this.clock() });
@@ -1277,13 +756,13 @@ ${REVEAL_HTML}`;
       }
       if (r!.miss === 'timeout' && this.barked !== p.round) {
         this.barked = p.round;
-        this.barkFx();
+        this.panel.bark();
       }
       // In Endless, reaching the center of the Landauer Limit circle triggers the Singularity Finale instead of a normal reveal.
       const finaleAt = g.rules.singularityDepth;
-      if (finaleAt !== null && g.depth >= finaleAt && !this.scene?.diving && !this.singularityTriggered) {
+      if (finaleAt !== null && g.depth >= finaleAt && !this.scene?.diving && !this.finalePlayed) {
         this.playSingularity(rowsOf(g), g.depth, g.puzzle);
-      } else if (!this.singularityTriggered && !this.singularity.isActive && this.reveal.shownRound !== p.round && !this.scene?.diving) {
+      } else if (!this.finalePlayed && this.reveal.shownRound !== p.round && !this.scene?.diving) {
         // The round waits on the reveal's button. Open the reveal once the dive has landed (or at once for a timeout);
         // opening it here rather than from the dive's callback means an interrupted dive can't strand the round.
         this.reveal.showRound(p.round, r!);
@@ -1293,38 +772,13 @@ ${REVEAL_HTML}`;
       left = 0;
       if (!this.card.isShown) this.endOfDay(rowsOf(g), g.depth, g.puzzle, { arrived: this.arrivedDone });
       this.card.updateNextDay(wall);
-      this.showPrompt('', Infinity);
+      this.panel.show('', Infinity);
     } else {
-      this.showPrompt('', Infinity);
+      this.panel.show('', Infinity);
       left = 1;
     }
-    this.syncSlots(g);
+    this.rounds.sync(g);
     if (override === undefined) this.setWatchdog(left, g.answerMs, p.kind === 'answering' && p.until !== null);
-  }
-
-  /** A visible message for things the player should know (a save that could not be restored, a resume). */
-  /** A notice bar. Info ("Resumed your run") fades out by itself; an error stays until it is closed. */
-  notify(message: string, kind: 'info' | 'error' = 'error') {
-    clearTimeout(this.noticeTimer);
-    const el = this.els.notice;
-    el.classList.toggle('info', kind === 'info');
-    el.classList.remove('fading');
-    this.els.noticeText.textContent = message;
-    el.hidden = false;
-    if (kind === 'info') {
-      this.noticeTimer = window.setTimeout(() => {
-        el.classList.add('fading');
-        this.noticeTimer = window.setTimeout(() => (el.hidden = true), reducedMotion() ? 0 : NOTICE_FADE_MS);
-      }, NOTICE_INFO_MS);
-    }
-  }
-
-  /** Dismiss the notice bar if it is still showing `message` (for a wait that has ended). */
-  clearNotice(message: string) {
-    if (this.els.noticeText.textContent !== message) return;
-    clearTimeout(this.noticeTimer);
-    this.els.notice.hidden = true;
-    this.els.notice.classList.remove('fading');
   }
 
   /**
@@ -1348,163 +802,27 @@ ${REVEAL_HTML}`;
     });
   }
 
-  /** Show the question in the current form, typed in over `elapsed` ms (all at once under reduced motion). */
-  private showPrompt(prompt: string, elapsed: number) {
-    const form = this.form;
-    if (!form) throw new Error('Hud.showPrompt before the first update() picked a form');
-    const view = FORMS[form];
-    const key = `${form}|${prompt}`;
-    if (key !== this.promptKey) {
-      this.promptKey = key;
-      setText(this.els.caret, view.caret());
-      replay(this.els.plain, 'settle-in');
-    }
-    const n = reducedMotion() ? prompt.length : Math.max(0, Math.floor(elapsed / TYPE_MS));
-    const typed = n >= prompt.length ? prompt : `${prompt.slice(0, n)}▌`;
-    setText(this.els.plain, typed);
-  }
-
-  private applyForm(form: FormId) {
-    const first = this.form === undefined;
-    this.form = form;
-    this.els.console.dataset.form = form;
-    this.promptKey = '';
-    // While the world is frozen/hung (WOMM's forced scroll), CSS pauses `.float` animations — starting `.morph`
-    // then would freeze `.console` at its 0% `clip-path: inset(0 0 100% 0)` keyframe and hide "Unwind further".
-    if (!first) {
-      if (this.scene?.fx.freeze || this.scene?.fx.hang) this.els.console.classList.remove('morph');
-      else replay(this.els.console, 'morph');
-    }
-    if (this.demo) this.showPrompt(this.demoPrompt, Infinity);
-  }
-
-  /**
-   * Bar fill, low-time state and the seconds readout that only appears when time is short. `left` is the share of
-   * the round's time left and `durationMs` the round's whole answer time.
-   */
   private setWatchdog(left: number, durationMs: number, timed = true) {
-    this.els.watchdog.style.transform = `scaleX(${left})`;
-    const low = timed && left > 0 && left < LOW_TIME;
-    this.els.watchdog.classList.toggle('low', low);
-    this.els.console.classList.toggle('low', low);
+    const low = this.panel.setWatchdog(left, durationMs, timed, layerAt(this.scene?.displayDepth ?? 0, this.game?.mode).id);
     this.scene?.setLowTime(low);
-    const lowSecs = low ? Math.ceil((left * durationMs) / 1000) : -1;
-    if (lowSecs > 0 && lowSecs !== this.lastLowSec) {
-      this.lastLowSec = lowSecs;
-      sound.game.lowTimeTick(layerAt(this.scene?.displayDepth ?? 0, this.game?.mode).id);
-    } else if (!low) {
-      this.lastLowSec = -1;
-    }
-    setText(this.els.secs, low ? `${lowSecs}s` : '');
-  }
-
-  private barkFx() {
-    replay(this.els.console, 'bark');
-    sound.game.bark();
   }
 
   /** Timeout: the watchdog barks: the card jolts and flashes red (only the flash, under reduced motion). */
   bark() {
-    this.barkFx();
+    this.panel.bark();
     this.reveal.showTimeout();
   }
 
-  /**
-   * Panels float: a CSS bob, plus a lag that follows the scene's speed so they drift with the descent
-   * and ease back when it stops. Static under reduced motion.
-   */
-  private updateMotion(now: number, depth: number) {
-    const still = reducedMotion();
-    if (still !== this.still) {
-      this.still = still;
-      this.root.classList.toggle('still', still);
-    }
-    const dt = this.lastNow ? Math.min(0.1, (now - this.lastNow) / 1000) : 0;
-    const v = dt > 0 ? (depth - this.lastDepth) / dt : 0;
-    this.lastNow = now;
-    this.lastDepth = depth;
-    const locked = still || !!this.scene?.fx.freeze || !!this.scene?.fx.hang;
-    const want = locked ? 0 : Math.max(-10, Math.min(10, -v * 0.9));
-    const next = this.lag + (want - this.lag) * (1 - Math.exp(-dt * 4));
-    if (Math.abs(next - this.lag) > 0.05 || (locked && this.lag !== 0)) {
-      this.lag = locked ? 0 : next;
-      const nextStr = Math.abs(this.lag) < 0.05 ? '' : `0 ${this.lag.toFixed(1)}px`;
-      if (nextStr !== this.lagStr) {
-        this.lagStr = nextStr;
-        for (const el of this.floatEls) el.style.translate = nextStr;
-      }
-    }
-  }
-
-  private fxShown = '';
-  /** The floating UI's half of a tier reaction: freeze, hang grey, invert or tint, and racing/shaking panels + screen. */
-  private mirrorReaction(now: number) {
-    const fx = this.scene?.fx;
-    if (!fx) return;
-    const key = `${fx.freeze}|${fx.hang}|${fx.flip}`;
-    if (key !== this.fxShown) {
-      this.fxShown = key;
-      this.root.classList.toggle('freeze', fx.freeze);
-      this.root.classList.toggle('hang', fx.hang);
-      this.root.classList.toggle('flip', fx.flip === 'invert');
-      this.root.classList.toggle('tint', fx.flip === 'tint');
-    }
-    // High-intensity jiggle (WOMM's buildup) shakes the entire viewport so everything trembles right before the freeze.
-    if (fx.jiggle > 1.05) {
-      const amp = (fx.jiggle - 1.05) * 4.5;
-      const sx = Math.round(Math.sin(now / 23) * amp);
-      const sy = Math.round(Math.cos(now / 29) * amp * 0.8);
-      this.root.style.transform = `translate(${sx}px, ${sy}px)`;
-    } else if (this.root.style.transform) {
-      this.root.style.transform = '';
-    }
-    const panels = [this.els.console, this.els.barLeft, this.layerStack.el];
-    panels.forEach((el, i) => {
-      if (fx.jiggle <= 0) {
-        if (el.style.translate !== this.lagStr) el.style.translate = this.lagStr;
-        return;
-      }
-      const slow = jiggleSlow(fx.jiggle);
-      const reach = jiggleReach(fx.jiggle);
-      const t = jiggleClock(now, fx.jiggle);
-      const dx = Math.round(Math.sin(t / (41 * slow) + i * 2.1) * 3 * reach);
-      const dy = Math.round(Math.cos(t / (49 * slow) + i * 1.3) * 2 * reach);
-      el.style.translate = `${dx}px ${(this.lag + dy).toFixed(1)}px`;
-    });
-  }
-
-  /**
-   * Outside answers (debug): look a rejected guess up on Wikipedia. A pass is accepted like a bank answer, if the
-   * round is still open; every verdict is logged to the console and kept in `window.nullionOutside` for counting.
-   * A failed lookup shows in the feedback line (never a silent reject).
-   */
+  /** Outside answers (debug): a rejected guess that Wikipedia backs is accepted like a bank answer, if the round is still open. */
   private lookOutside(guess: string, tier: TierId, scene: Scene, g: Game) {
     const p = g.phase;
     const cur = g.current();
     if (p.kind !== 'answering' || !cur) return;
-    const round = p.round;
-    const prompt = cur.question.prompt;
-    const fb = this.els.feedback;
-    const pending = document.createElement('span');
-    pending.className = 'fb-hint';
-    pending.replaceChildren(sqSep(), 'checking Wikipedia…');
-    requestAnimationFrame(() => fb.append(pending));
-    const log = ((window as unknown as { nullionOutside?: object[] }).nullionOutside ??= []);
-    // Loaded on first use: only the debug build's outside-answers setting gets here, so production never fetches it.
-    import('#src/game/outside-check').then(({ checkOutside, browserFetchJson }) => checkOutside(guess, prompt, browserFetchJson)).then(
-      (v) => {
-        pending.remove();
-        log.push({ prompt, guess, ...v });
-        console.info(`[outside] ${prompt} | ${guess} → ${v.kind === 'accept' ? `ACCEPT "${v.title}" (${v.evidence})` : `reject: ${v.reason}`}`);
-        if (v.kind !== 'accept' || g !== this.game) return;
-        const res = g.acceptOutside(round, guess, v.title, tier, this.clock());
-        if (res.kind === 'accepted') this.onSubmit(res, scene, g);
-      },
-      (err: unknown) => {
-        pending.replaceChildren(sqSep(), `Wikipedia check failed: ${err instanceof Error ? err.message : String(err)}`);
-        console.error('[outside]', err);
-      },
-    );
+    lookOutside(guess, cur.question.prompt, this.els.feedback, (title) => {
+      if (g !== this.game) return;
+      const res = g.acceptOutside(p.round, guess, title, tier, this.clock());
+      if (res.kind === 'accepted') this.onSubmit(res, scene, g);
+    });
   }
 
   private onSubmit(res: SubmitResult, scene: Scene, g: Game) {
@@ -1515,7 +833,7 @@ ${REVEAL_HTML}`;
         return;
       case 'rejected': {
         this.input.value = '';
-        this.clearDraft();
+        clearDraft();
         fb.className = 'feedback fault';
         const cur = g.current();
         const url = missedAnswerUrl({ prompt: cur?.question.prompt, guesses: cur?.rejected, puzzle: g.puzzle });
@@ -1542,7 +860,7 @@ ${REVEAL_HTML}`;
       }
       case 'duplicate':
         this.input.value = '';
-        this.clearDraft();
+        clearDraft();
         fb.className = 'feedback';
         fb.textContent = text('console.duplicate', { name: res.entry.name });
         replay(fb, 'settle-in');
@@ -1557,7 +875,7 @@ ${REVEAL_HTML}`;
         }
         // Ask first: the typo is corrected in place and marked; Enter submits the correction, editing makes a new guess.
         this.input.value = res.entry.name;
-        this.saveDraft();
+        saveDraft(this.draftScope(this.game), this.input.value);
         this.input.classList.add('corrected');
         this.input.focus({ preventScroll: true });
         this.input.setSelectionRange(res.entry.name.length, res.entry.name.length);
@@ -1568,7 +886,7 @@ ${REVEAL_HTML}`;
         return;
       case 'accepted': {
         this.input.value = '';
-        this.clearDraft();
+        clearDraft();
         const t = TIERS[res.entry.tier];
         fb.className = 'feedback ok';
         fb.textContent = res.corrected ? text('console.corrected', { name: res.entry.name }) : '';
@@ -1585,16 +903,11 @@ ${REVEAL_HTML}`;
     }
   }
 
-  /** The finale has started for this game (it stays true on its victory card, until the next game). */
-  get finalePlayed(): boolean {
-    return this.singularityTriggered || this.singularity.isActive;
-  }
-
   /** Play the Landauer limit's finale: the pull, the black, then Endless's last screen with the run's card under it. */
   playSingularity(rows: RecordRow[], depth: number, puzzle: number, onCardRendered?: () => void) {
     if (!this.scene) throw new Error('Hud.playSingularity before bind()');
-    if (this.singularityTriggered || this.singularity.isActive) return;
-    this.singularityTriggered = true;
+    if (this.finalePlayed) return;
+    this.finalePlayed = true;
     this.reveal.close();
     // Whatever is still landing lands now: the finale unwinds the run's whole stack.
     this.layerStack.flushTo(depth, 'endless');
@@ -1653,9 +966,7 @@ ${REVEAL_HTML}`;
     const arrived = opts?.arrived ?? false;
     if (!arrived) sound.game.endOfDay();
     // Clear transient info notices so they never overlap the End Card wordmark.
-    if (!this.els.notice.hidden && this.els.notice.classList.contains('info')) {
-      this.els.notice.hidden = true;
-    }
+    this.notice.hideInfo();
     // The right-hand stack folds into the summary card: note where its blocks are before the card hides it.
     const mode = this.game?.mode ?? 'daily';
     this.layerStack.flushTo(depth, mode);
@@ -1703,8 +1014,8 @@ ${REVEAL_HTML}`;
     this.card.hide();
     this.els.feedback.textContent = '';
     this.input.disabled = true;
-    this.promptKey = '';
-    this.showPrompt(prompt, Infinity);
+    this.panel.forget();
+    this.panel.show(prompt, Infinity);
   }
 
   /**

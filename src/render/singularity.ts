@@ -98,10 +98,6 @@ export class SingularityFinale {
     this.onResizeBound = () => this.resize();
   }
 
-  get isActive(): boolean {
-    return this.active;
-  }
-
   /** The black has come: from here on nothing of the world shows. */
   get hidesWorld(): boolean {
     return this.active && this.blackoutPlayed && !this.asideNow;

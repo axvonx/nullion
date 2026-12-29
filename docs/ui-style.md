@@ -181,7 +181,7 @@ Debugger Chrome bezel, L1 stack shadow and an icon close key. It never overlaps 
 The alarm pulses an outer `outline` (`alarm-ring`), never a border or `box-shadow`: the BIOS, Hyper and Raw forms own
 `box-shadow` and would hide it.
 
-### 9.4 Endless HUD (`src/ui/hud.ts`)
+### 9.4 Endless HUD (`src/ui/round-bar.ts`)
 Lives are **RAM sticks**: `pixelRamSvg`, a 12×8 pixel DIMM, seated when alive and an empty dark socket when lost.
 The round history pages with `◀ ▶` `.ui-key--quiet` buttons around the shown range.
 

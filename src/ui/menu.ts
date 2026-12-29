@@ -39,7 +39,7 @@ export interface MenuHost {
 /** The ≡ glyph: three bars, drawn like the gear. */
 const BARS = ['         ', '#########', '#########', '         ', '#########', '#########', '         ', '#########', '#########'];
 
-/** Below this share of the answer time left, the menu's clock turns red, like the watchdog (hud.ts LOW_TIME). */
+/** Below this share of the answer time left, the menu's clock turns red, like the watchdog (prompt-panel.ts LOW_TIME). */
 const LOW_SHARE = 0.25;
 const CLOCK_SCALE = 9;
 const LOW_FILL = CORAL;
