@@ -198,7 +198,7 @@
   padding: 3px 6px 3px 10px;
   border-bottom: 1px solid #221f2b;
 }
-.dbg-row:hover { background: #1a1722; }
+.dbg-row:hover { background: var(--night-5); }
 .dbg-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .dbg-dot { display: inline-block; width: 6px; height: 6px; margin-right: 6px; vertical-align: middle; }
 .dbg-row.changed .dbg-dot { background: var(--signal); }

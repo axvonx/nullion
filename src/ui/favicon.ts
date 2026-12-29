@@ -1,4 +1,5 @@
 import { reducedMotion } from '#src/looks';
+import { AMBER, CREAM, CYAN, MAGENTA, NIGHT_3, YELLOW } from '#src/palette';
 
 /**
  * Animated transparent pixel-art "0" favicon: a crisp hollow monospace zero (no slash, no box background)
@@ -88,20 +89,20 @@ function renderFavicon(canvas: HTMLCanvasElement, kind: FavGlitch): string {
   const oy = 2;
 
   if (kind === 'split') {
-    drawOutlined(ctx, ZERO, ox - 1, oy, '#ff6ad5');
-    drawOutlined(ctx, ZERO, ox + 1, oy, '#5fd3e0');
-    drawOutlined(ctx, ZERO, ox, oy, '#ebe6d6', '#131118');
+    drawOutlined(ctx, ZERO, ox - 1, oy, MAGENTA);
+    drawOutlined(ctx, ZERO, ox + 1, oy, CYAN);
+    drawOutlined(ctx, ZERO, ox, oy, CREAM, NIGHT_3);
   } else if (kind === 'off-by-one') {
-    drawOutlined(ctx, ZERO, ox + 1, oy - 1, '#ffb000', '#131118');
+    drawOutlined(ctx, ZERO, ox + 1, oy - 1, AMBER, NIGHT_3);
   } else if (kind === 'bitflip') {
-    drawOutlined(ctx, ONE, ox, oy, '#ffe25a', '#131118');
+    drawOutlined(ctx, ONE, ox, oy, YELLOW, NIGHT_3);
   } else if (kind === 'tear') {
-    drawOutlined(ctx, ZERO, ox, oy, '#ebe6d6', '#131118');
+    drawOutlined(ctx, ZERO, ox, oy, CREAM, NIGHT_3);
     const slice = ctx.getImageData(0, 6, S, 3);
     ctx.clearRect(0, 6, S, 3);
     ctx.putImageData(slice, 2, 6);
   } else {
-    drawOutlined(ctx, ZERO, ox, oy, '#ebe6d6', '#131118');
+    drawOutlined(ctx, ZERO, ox, oy, CREAM, NIGHT_3);
   }
 
   return canvas.toDataURL('image/png');

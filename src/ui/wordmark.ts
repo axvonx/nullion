@@ -1,4 +1,5 @@
 import { enforce } from '#src/core/enforce';
+import { CREAM, NIGHT_2 } from '#src/palette';
 
 /**
  * The "nullion" pixel face: uniform 7×9 monospace glyphs, a 1 px dark outline and a 2 px drop shadow. The title screen
@@ -18,8 +19,8 @@ export const GAP = 2;
 /** Width of a space, in font pixels. */
 export const SPACE = 4;
 /** The title's look. */
-export const WORDMARK_FILL = '#ebe6d6';
-export const WORDMARK_OUTLINE = '#0d0b12';
+export const WORDMARK_FILL = CREAM;
+export const WORDMARK_OUTLINE = NIGHT_2;
 export const WORDMARK_SHADOW = 'rgba(0,0,0,0.68)';
 export const WORDMARK_HIGHLIGHT = '#ffffff';
 /** Font pixels the outline (1) and drop shadow (2) need past the glyph box. */

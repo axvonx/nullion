@@ -5,6 +5,7 @@ import type { ReactionBoxes } from './reaction-boxes';
 import { quantizeRow, type PaletteMode } from './palettes';
 import type { Surface } from './surface';
 import { hashInt } from '#src/math/hash';
+import { AMBER, BLUE, CREAM, CYAN, MAGENTA, MINT, NIGHT_2, VIOLET, YELLOW } from '#src/palette';
 
 /** A screen area in scene px. */
 export interface KeepOut {
@@ -64,7 +65,7 @@ export class TitleGlitches {
     // Spawn small drifting "nullion" ghost clones in the sky for mini-ghosts, stack-echo, and occasionally bitflip.
     if (ev.kind === 'mini-ghosts' || ev.kind === 'stack-echo' || (ev.kind === 'bitflip' && hashInt(ev.seed) > 0.45)) {
       const count = ev.kind === 'mini-ghosts' ? 4 : 1;
-      const fills = ['#ebe6d6', '#5fd3e0', '#ffb000', '#c58bff', '#8cff9c', '#ff6ad5'];
+      const fills = [CREAM, CYAN, AMBER, VIOLET, '#8cff9c', MAGENTA];
       for (let k = 0; k < count; k++) {
         const s = ev.seed + k * 29;
         const pxSize: 1 | 2 = hashInt(s + 1) > 0.72 ? 2 : 1;
@@ -90,7 +91,7 @@ export class TitleGlitches {
           vx: (hashInt(s + 5) - 0.5) * 14,
           vy: 5 + hashInt(s + 6) * 12,
           fill: fills[Math.floor(hashInt(s + 7) * fills.length)]!,
-          outline: '#0d0b12',
+          outline: NIGHT_2,
           pxSize,
           flipped: ev.kind === 'bitflip' || hashInt(s + 8) > 0.55,
           start: now,
@@ -101,7 +102,7 @@ export class TitleGlitches {
     }
 
     if (ev.kind === 'pixel-rain') {
-      const colors = ['#ebe6d6', '#5fd3e0', '#ffb000', '#ffffff'];
+      const colors = [CREAM, CYAN, AMBER, '#ffffff'];
       for (let k = 0; k < 14; k++) {
         const s = ev.seed + k * 13;
         const x = Math.round(cx + (hashInt(s + 1) - 0.5) * Math.min(W * 0.7, 160));
@@ -218,7 +219,7 @@ export class TitleGlitches {
           const ry = Math.round(hashInt(tb.seed + 4) * Math.max(1, H - rh));
           ctx.fillStyle = '#000000';
           ctx.fillRect(rx, ry, rw, rh);
-          ctx.fillStyle = '#8fb7ff';
+          ctx.fillStyle = BLUE;
           ctx.fillRect(rx, ry, Math.min(10, rw), 1);
           break;
         }
@@ -237,7 +238,7 @@ export class TitleGlitches {
               d[i + 2] = 255 - d[i + 2]!;
             }
             ctx.putImageData(img, rx, ry);
-            ctx.strokeStyle = '#ffe25a';
+            ctx.strokeStyle = YELLOW;
             ctx.strokeRect(rx + 0.5, ry + 0.5, rw - 1, rh - 1);
           }
           break;
@@ -293,7 +294,7 @@ export class TitleGlitches {
         ctx.globalAlpha = Math.max(0, a);
         ctx.fillStyle = '#000';
         ctx.fillText(h.text, h.x + 1, h.y + 1);
-        ctx.fillStyle = '#7ee0a1';
+        ctx.fillStyle = MINT;
         ctx.fillText(h.text, h.x, h.y);
       }
       ctx.globalAlpha = 1;

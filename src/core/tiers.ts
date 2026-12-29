@@ -46,17 +46,6 @@ export function isTierId(x: unknown): x is TierId {
   return (TIER_IDS as readonly unknown[]).includes(x);
 }
 
-/** Each tier's colour: the one table (the scene, the finale, the icons; style.css's --t-* must match, a test checks). */
-export const TIER_INK: Readonly<Record<TierId, string>> = {
-  'off-by-one': '#c9c4b4',
-  womm: '#ff9f43',
-  npe: '#8fb7ff',
-  leak: '#5fd3e0',
-  race: '#c58bff',
-  heisenbug: '#ff6ad5',
-  bitflip: '#ffe25a',
-};
-
 export const MAX_TIER_FRAMES = Math.max(...TIER_LIST.map((t) => t.frames));
 
 export function tier(id: TierId): Tier {

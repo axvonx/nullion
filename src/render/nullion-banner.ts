@@ -2,6 +2,7 @@ import type { NullionBannerState } from './reaction-fx';
 import type { Surface } from './surface';
 import { CELL_H, CELL_W, layoutWord, wordWidth } from '#src/ui/wordmark';
 import { hashInt } from '#src/math/hash';
+import { CREAM, CYAN, MAGENTA, NIGHT_2, YELLOW } from '#src/palette';
 
 /**
  * Reusable offscreen cache for the stepped ~12Hz banner frame so identical ticks (and the entire locked/frozen
@@ -112,7 +113,7 @@ export function drawNullionBanner(s: Surface, now: number, b: NullionBannerState
     });
     target.fillStyle = 'rgba(0,0,0,0.68)';
     for (const p of lit) target.fillRect(p.px + 2 * scale, p.py + 2 * scale, scale, scale);
-    target.fillStyle = '#0d0b12';
+    target.fillStyle = NIGHT_2;
     for (const p of lit) {
       for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) if (dx || dy) target.fillRect(p.px + dx * scale, p.py + dy * scale, scale, scale);
     }
@@ -120,14 +121,14 @@ export function drawNullionBanner(s: Surface, now: number, b: NullionBannerState
       // Chromatic aberration ghosts during rapid glitch
       if (chromaOff > 0) {
         target.globalAlpha = 0.5;
-        target.fillStyle = '#5fd3e0';
+        target.fillStyle = CYAN;
         target.fillRect(px - chromaOff, py, scale, scale);
-        target.fillStyle = '#ff6ad5';
+        target.fillStyle = MAGENTA;
         target.fillRect(px + chromaOff, py, scale, scale);
         target.globalAlpha = 1;
       }
       // Main pixel (flashes bright white/cyan at birth sparkle)
-      target.fillStyle = fresh ? (pixH > 0.5 ? '#ffffff' : '#5fd3e0') : mainCol;
+      target.fillStyle = fresh ? (pixH > 0.5 ? '#ffffff' : CYAN) : mainCol;
       target.fillRect(px, py, scale, scale);
       if (fresh && !reduced) {
         // Tiny + sparkle glint on newly materialized pixels
@@ -140,8 +141,8 @@ export function drawNullionBanner(s: Surface, now: number, b: NullionBannerState
     }
   };
 
-  drawRow(row1, s1, y1, b.top, 101, b.locked ? '#ffffff' : '#ebe6d6');
-  drawRow(row2, s2, y2, b.bottom, 307, b.locked ? '#ffe25a' : '#ffe25a');
+  drawRow(row1, s1, y1, b.top, 101, b.locked ? '#ffffff' : CREAM);
+  drawRow(row2, s2, y2, b.bottom, 307, b.locked ? YELLOW : YELLOW);
 
   // Ambient sparkle pips around the words during buildup & climax.
   if (!reduced && (b.top > 0 || b.bottom > 0)) {
@@ -151,7 +152,7 @@ export function drawNullionBanner(s: Surface, now: number, b: NullionBannerState
       const h2s = hashInt(tick * 43 + i * 71 + 11);
       const sx = Math.round(W * 0.1 + h1s * W * 0.8);
       const sy = Math.round(y1 - 14 + h2s * (totalH + 28));
-      target.fillStyle = i % 3 === 0 ? '#ffffff' : i % 3 === 1 ? '#ffe25a' : '#5fd3e0';
+      target.fillStyle = i % 3 === 0 ? '#ffffff' : i % 3 === 1 ? YELLOW : CYAN;
       target.fillRect(sx, sy, 1, 1);
       if (i % 4 === 0) {
         target.fillRect(sx - 1, sy, 3, 1);

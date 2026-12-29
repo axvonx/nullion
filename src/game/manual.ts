@@ -24,17 +24,16 @@ export type { ManualEntry, ManualKind, ManualRarity, ManualSighting, ManualStatu
 export interface RarityMeta {
   id: ManualRarity;
   label: string;
-  color: string;
 }
 
 export const MANUAL_RARITIES: Record<ManualRarity, RarityMeta> = {
-  common: { id: 'common', label: 'Common', color: '#8ea8c3' },
-  uncommon: { id: 'uncommon', label: 'Uncommon', color: '#59c08a' },
-  rare: { id: 'rare', label: 'Rare', color: '#b478f0' },
-  epic: { id: 'epic', label: 'Epic', color: '#ff7ab8' },
-  legendary: { id: 'legendary', label: 'Legendary', color: '#ff9b4a' },
-  mythic: { id: 'mythic', label: 'Mythic', color: '#ffe25a' },
-  error: { id: 'error', label: 'Error', color: '#ff5a5a' },
+  common: { id: 'common', label: 'Common' },
+  uncommon: { id: 'uncommon', label: 'Uncommon' },
+  rare: { id: 'rare', label: 'Rare' },
+  epic: { id: 'epic', label: 'Epic' },
+  legendary: { id: 'legendary', label: 'Legendary' },
+  mythic: { id: 'mythic', label: 'Mythic' },
+  error: { id: 'error', label: 'Error' },
 };
 
 export { MANUAL_ENTRIES };

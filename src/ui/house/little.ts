@@ -1,5 +1,6 @@
 import { blocks, sheet } from './canvas';
 import { hashPair } from '#src/math/hash';
+import { AMBER, NIGHT_1 } from '#src/palette';
 
 /** One room as the house shows it: its colour, and its picture once that has loaded. */
 export interface RoomView {
@@ -16,7 +17,7 @@ export interface LittleHouse {
   readonly windows: readonly { x: number; y: number; w: number; h: number }[];
 }
 
-const OUTLINE = '#08070b';
+const OUTLINE = NIGHT_1;
 /** The row its walls start at, and from one pair of windows to the next. */
 const TOP = 15;
 const STEP = 7;
@@ -119,7 +120,7 @@ export function amberEdge(c: HTMLCanvasElement): HTMLCanvasElement {
   const [shape, q] = sheet(c.width, c.height);
   q.drawImage(c, 0, 0);
   q.globalCompositeOperation = 'source-in';
-  q.fillStyle = '#ffb000';
+  q.fillStyle = AMBER;
   q.fillRect(0, 0, c.width, c.height);
   const [out, g] = sheet(c.width, c.height);
   for (const [x, y] of [[1, 0], [-1, 0], [0, 1], [0, -1]] as const) g.drawImage(shape, x, y);

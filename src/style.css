@@ -3,38 +3,68 @@
  * The scene itself owns all the color; the chrome stays quiet so the color-depth drop is the thing you notice.
  */
 :root {
+  /* The shared hues: src/palette.ts, name for name */
+  --amber: #ffb000;
+  --yellow: #ffe25a;
+  --orange: #ff9f43;
+  --coral: #ff5f7a;
+  --magenta: #ff6ad5;
+  --violet: #c58bff;
+  --blue: #8fb7ff;
+  --cyan: #5fd3e0;
+  --mint: #7ee0a1;
+  --cream: #ebe6d6;
+  --bone: #c9c4b4;
+  --gray: #8b8598;
+  --night-1: #08070b;
+  --night-2: #0d0b12;
+  --night-3: #131118;
+  --night-4: #14111a;
+  --night-5: #1a1722;
+  --night-6: #1e1a29;
+  --night-7: #242030;
+  --night-8: #39334a;
+  --night-9: #4f4861;
+
   /* Surfaces & edges (docs/ui-style.md §2) */
   --bezel: #1d1a24;
-  --panel: #131118;
+  --panel: var(--night-3);
   --panel-fill: rgba(16, 14, 22, 0.96);
   --titlebar: #1d1a26;
   --titlebar-hi: #3f3950;
   --rule: #34303f;
-  --rule-hi: #4f4861;
-  --ink: #ebe6d6;
-  --dim: #8b8598;
+  --rule-hi: var(--night-9);
+  --ink: var(--cream);
+  --dim: var(--gray);
 
   /* Semantic signals */
-  --signal: #ffb000;
+  --signal: var(--amber);
   --signal-hi: #ffc433;
   --signal-slice-1: #c98300;
   --signal-slice-2: #6e4600;
-  --fault: #ff5f7a;
-  --ok: #7ee0a1;
-  --sys: #8fb7ff;
+  --fault: var(--coral);
+  --ok: var(--mint);
+  --sys: var(--blue);
 
   /* Stack-frame shadow slices (neutral dark chrome) */
-  --stack-slice-1: #39334a;
-  --stack-slice-2: #242030;
+  --stack-slice-1: var(--night-8);
+  --stack-slice-2: var(--night-7);
   --stack-ink: #000000;
 
-  --t-offbyone: #c9c4b4;
-  --t-womm: #ff9f43;
-  --t-npe: #8fb7ff;
-  --t-leak: #5fd3e0;
-  --t-race: #c58bff;
-  --t-heisenbug: #ff6ad5;
-  --t-bitflip: #ffe25a;
+  --t-offbyone: var(--bone);
+  --t-womm: var(--orange);
+  --t-npe: var(--blue);
+  --t-leak: var(--cyan);
+  --t-race: var(--violet);
+  --t-heisenbug: var(--magenta);
+  --t-bitflip: var(--yellow);
+
+  /* The rarities' inks: RARITY_INK in src/palette.ts */
+  --r-uncommon: #3fae68;
+  --r-rare: #9a5fd0;
+  --r-epic: #3f8fd8;
+  --r-legendary: #1fae9d;
+  --r-mythic: #e0527f;
 
   --display: 'Silkscreen', monospace;
   --body: 'VT323', ui-monospace, monospace;
@@ -150,7 +180,7 @@ body {
   --kw: 44px;
   --kh: 36px;
   display: inline-flex;
-  background: #131118;
+  background: var(--night-3);
   border: 2px solid #000;
   box-shadow:
     inset 0 0 0 1px var(--rule),
@@ -201,7 +231,7 @@ body {
   font-family: var(--display);
   font-size: 8px;
   line-height: 1;
-  color: #14111a;
+  color: var(--night-4);
   background: var(--signal);
   border: 1px solid #000;
   box-shadow: 0 0 6px rgba(255, 176, 0, 0.7);
@@ -520,7 +550,7 @@ body {
 .sd-bar { height: 10px; background: rgba(255, 255, 255, 0.07); }
 .sd-bar i { display: block; height: 100%; background: currentColor; }
 .sd-n { text-align: right; font-size: 20px; color: var(--ink); }
-.stats-warn { margin: 6px 0 0; font-size: 17px; color: var(--fault, #ff5f7a); }
+.stats-warn { margin: 6px 0 0; font-size: 17px; color: var(--fault, var(--coral)); }
 /* The share button is the card's main action: big, full width, with the next-stack countdown right under it. */
 .result-share { margin: 20px 0 0; text-align: center; }
 .share-big { display: flex; width: 100%; min-height: 54px; font-size: 16px; letter-spacing: 0.1em; }
@@ -544,8 +574,8 @@ body {
 /* Mostly still; around 4% of the cycle the label splits colour and a slice shifts, twice, a beat apart. */
 @keyframes endless-glitch {
   0%, 91%, 93.5%, 96%, 100% { text-shadow: 0 0 6px rgba(78, 224, 138, 0.55); }
-  92% { text-shadow: -2px 0 #ff5d73, 2px 0 #5fd3e0; }
-  95% { text-shadow: 2px 0 #9cf0b0, -1px 0 #5fd3e0; }
+  92% { text-shadow: -2px 0 #ff5d73, 2px 0 var(--cyan); }
+  95% { text-shadow: 2px 0 #9cf0b0, -1px 0 var(--cyan); }
 }
 @keyframes endless-slice {
   0%, 91.5%, 93%, 100% { opacity: 0; clip-path: none; transform: none; }
@@ -630,7 +660,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
   font-size: 13px;
   min-height: 46px;
   padding: 9px 20px;
-  color: #14111a;
+  color: var(--night-4);
   background: var(--signal);
   margin-bottom: 10px;
   box-shadow:
@@ -661,7 +691,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
   min-height: 36px;
   padding: 6px 14px;
   color: var(--ink);
-  background: #1e1a29;
+  background: var(--night-6);
   margin-bottom: 6px;
   box-shadow:
     inset 0 0 0 1px var(--rule-hi),
@@ -703,7 +733,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
   height: 32px;
   padding: 0;
   color: var(--ink);
-  background: #1e1a29;
+  background: var(--night-6);
   margin-bottom: 5px;
   box-shadow:
     inset 0 0 0 1px var(--rule-hi),
@@ -777,7 +807,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 }
 
 /* Per-click glitch easter eggs (130ms max, stepped, strictly off under .still; docs/ui-style.md §4.2) */
-.ui-key.ui-gl-chroma { text-shadow: -2px 0 #5fd3e0, 2px 0 #ff6ad5; }
+.ui-key.ui-gl-chroma { text-shadow: -2px 0 var(--cyan), 2px 0 var(--magenta); }
 .ui-key.ui-gl-shear { animation: ui-gl-shear 120ms steps(2, end) 1; }
 .ui-key.ui-gl-invert { animation: ui-gl-invert 90ms steps(1, end) 1; }
 .ui-key.ui-gl-scan::after {
@@ -908,8 +938,8 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 .ui-switch[data-pos='1'] .ks-thumb { transform: translateX(100%); }
 .ui-switch[data-pos='2'] .ks-thumb { transform: translateX(200%); }
 
-.ks-thumb[data-tone='amber'] { background: var(--signal); color: #14111a; box-shadow: inset 0 1px 0 #ffe082, 0 2px 0 #000; }
-.ks-thumb[data-tone='sys']   { background: #4e699e; color: #f4f7ff; box-shadow: inset 0 1px 0 #8fb7ff, 0 2px 0 #000; }
+.ks-thumb[data-tone='amber'] { background: var(--signal); color: var(--night-4); box-shadow: inset 0 1px 0 #ffe082, 0 2px 0 #000; }
+.ks-thumb[data-tone='sys']   { background: #4e699e; color: #f4f7ff; box-shadow: inset 0 1px 0 var(--blue), 0 2px 0 #000; }
 .ks-thumb[data-tone='ok']    { background: #4bc47a; color: #0e1a12; box-shadow: inset 0 1px 0 #a3f2c0, 0 2px 0 #000; }
 .ks-thumb[data-tone='dim']   { background: #3a3448; color: var(--ink); box-shadow: inset 0 1px 0 #625a75, 0 2px 0 #000; }
 .ks-thumb[data-tone='fault'] { background: #b83750; color: #ffffff; box-shadow: inset 0 1px 0 #ff8ca0, 0 2px 0 #000; }
@@ -974,7 +1004,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
   cursor: pointer;
 }
 .multi-key:hover { color: var(--ink); }
-.multi-key[aria-pressed='true'] { background: var(--tone); color: #14111a; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 2px 0 #000; }
+.multi-key[aria-pressed='true'] { background: var(--tone); color: var(--night-4); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 2px 0 #000; }
 
 .settings-misses { align-items: flex-start; }
 .prefs-actions { flex: none; display: inline-flex; align-items: center; gap: 8px; padding-top: 2px; }
@@ -1671,7 +1701,7 @@ html.kb-open .still .console.low { animation: none; }
 /* Landing: one frame of the title glitch's colour split. */
 .tut-corners.tut-land i { animation: tut-land 70ms steps(1, end) 1; }
 @keyframes tut-land {
-  0% { filter: drop-shadow(-2px 0 0 #5fd3e0) drop-shadow(2px 0 0 #ff6ad5); }
+  0% { filter: drop-shadow(-2px 0 0 var(--cyan)) drop-shadow(2px 0 0 var(--magenta)); }
   100% { filter: drop-shadow(2px 0 0 #000) drop-shadow(-2px 0 0 #000) drop-shadow(0 2px 0 #000) drop-shadow(0 -2px 0 #000); }
 }
 .still .tut-corners.tut-land i { animation: none; }
@@ -2464,7 +2494,7 @@ html.kb-open .still .console.low { animation: none; }
   height: 42px;
   padding: 3px;
   box-sizing: content-box;
-  background: #0d0b12;
+  background: var(--night-2);
   border: 3px solid #d8d2c0;
   border-bottom-width: 9px;
   box-shadow: 2px 2px 0 #000;
@@ -2651,7 +2681,7 @@ html.kb-open .still .console.low { animation: none; }
   right: -2px;
   height: 2px;
   background: #d8ffe4;
-  box-shadow: 0 0 5px #5fd3e0;
+  box-shadow: 0 0 5px var(--cyan);
   pointer-events: none;
   animation: tx-gl-scan 550ms steps(6, end) 1;
 }
@@ -2668,7 +2698,7 @@ html.kb-open .still .console.low { animation: none; }
   content: attr(data-text);
   position: absolute;
   inset: 0;
-  color: #5fd3e0;
+  color: var(--cyan);
   opacity: 0.7;
   pointer-events: none;
   clip-path: inset(36% 0 38% 0);
@@ -2687,8 +2717,8 @@ html.kb-open .still .console.low { animation: none; }
   height: 3px;
   pointer-events: none;
   image-rendering: pixelated;
-  background: var(--pop, #5fd3e0);
-  box-shadow: 0 0 4px var(--pop, #5fd3e0);
+  background: var(--pop, var(--cyan));
+  box-shadow: 0 0 4px var(--pop, var(--cyan));
   animation: endless-pop 550ms steps(5, end) forwards;
 }
 @keyframes tx-gl-fade {
@@ -2708,8 +2738,8 @@ html.kb-open .still .console.low { animation: none; }
   100% { transform: translate(0, 0); }
 }
 @keyframes tx-gl-invert {
-  0% { background: var(--t-heisenbug); color: #14111a; box-shadow: 0 0 0 2px var(--t-heisenbug); text-shadow: none; }
-  45% { background: #5fd3e0; color: #14111a; box-shadow: 0 0 0 2px #5fd3e0; text-shadow: none; }
+  0% { background: var(--t-heisenbug); color: var(--night-4); box-shadow: 0 0 0 2px var(--t-heisenbug); text-shadow: none; }
+  45% { background: var(--cyan); color: var(--night-4); box-shadow: 0 0 0 2px var(--cyan); text-shadow: none; }
   80% { background: transparent; color: var(--t-heisenbug); box-shadow: none; }
   100% { background: transparent; color: var(--ink); box-shadow: none; }
 }
@@ -2782,7 +2812,7 @@ html.kb-open .still .console.low { animation: none; }
 }
 .tc-badge[hidden] { display: none; }
 .tc-backdrop[data-outcome='accept'] .tc-badge { background: var(--ok); color: #0e1a12; }
-.tc-backdrop[data-outcome='reject'] .tc-badge { background: var(--fault); color: #14111a; }
+.tc-backdrop[data-outcome='reject'] .tc-badge { background: var(--fault); color: var(--night-4); }
 
 .tc-actor {
   position: relative;

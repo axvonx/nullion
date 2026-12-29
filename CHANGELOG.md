@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Rarities have the Card Catalog's colors everywhere: the words over a find in the world and Settings' "Open catalog for" keys had others (Legendary was orange, now teal). (patch)
+
 ## 0.51.0-alpha — 2026-12-28
 
 - Settings: "Open catalog for" chooses the rarities that open the Card Catalog when found, any number of them. Legendary, Mythic and Error by default; before, every new find opened it. (minor)

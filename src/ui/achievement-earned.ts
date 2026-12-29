@@ -3,7 +3,8 @@ import { TIERS, TIER_IDS } from '#src/core/tiers';
 import { reducedMotion } from '#src/looks';
 import { text } from '#src/text';
 import { plate, type AchievementView } from './achievements-tab';
-import { playTierIcon, TIER_INK, tierIconSmall } from './tier-icons';
+import { playTierIcon, tierIconSmall } from './tier-icons';
+import { TIER_INK } from '#src/palette';
 import './achievement-earned.css';
 
 /**

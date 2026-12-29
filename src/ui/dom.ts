@@ -1,5 +1,6 @@
 /** Small DOM and text helpers shared by the HUD's parts. */
 
+import { CYAN, MAGENTA, YELLOW } from '#src/palette';
 /** The one element matching `sel` under `root`; a missing element is a bug and throws. */
 export const $ = <T extends HTMLElement>(root: ParentNode, sel: string): T => {
   const el = root.querySelector<T>(sel);
@@ -93,7 +94,7 @@ export function setLineWithStackFrames(el: HTMLElement, line: string) {
 
 const GLITCH_RE = /\{gl:([^|{}]*)\|([^{}]*)\}/g;
 const GLITCH_FX = ['scan', 'sparkle', 'slice', 'invert', 'step'] as const;
-const SPARK_COLORS = ['#5fd3e0', '#ff6ad5', '#ffe25a', '#ffffff'];
+const SPARK_COLORS = [CYAN, MAGENTA, YELLOW, '#ffffff'];
 const GLITCH_MS = 550;
 
 /** Strip `{gl:base|glitch}` markers down to their clean `base` text. */

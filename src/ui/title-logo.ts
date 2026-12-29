@@ -1,6 +1,7 @@
 import { reducedMotion } from '#src/looks';
 import { CELL_H, CELL_W, GLYPHS, drawGlyph } from './wordmark';
 import { hashSin } from '#src/math/hash';
+import { AMBER, BLUE, CREAM, CYAN, MAGENTA, MINT, NIGHT_2, NIGHT_3, YELLOW } from '#src/palette';
 
 /**
  * Stylized monospace pixel-art "nullion" wordmark for the title screen.
@@ -275,10 +276,10 @@ export class TitleLogo {
         if (dy <= 0) continue;
         ctx.save();
         ctx.globalAlpha = (layer === 1 ? 0.52 : 0.28) * reach;
-        const echoFill = layer === 1 ? '#ffb000' : '#8fb7ff';
+        const echoFill = layer === 1 ? AMBER : BLUE;
         for (let i = 0; i < WORD.length; i++) {
           const x = PAD_X + i * (CELL_W + GAP);
-          drawGlyph(ctx, GLYPHS[WORD[i]!]!, x, PAD_Y + dy, echoFill, '#0d0b12');
+          drawGlyph(ctx, GLYPHS[WORD[i]!]!, x, PAD_Y + dy, echoFill, NIGHT_2);
         }
         ctx.restore();
       }
@@ -288,13 +289,13 @@ export class TitleLogo {
     if (b && b.kind === 'mini-ghosts') {
       const a = Math.sin(p * Math.PI) * 0.75;
       const dx = Math.round((scatter(b.seed + 1) - 0.5) * 16);
-      drawMiniNullion(ctx, PAD_X + 6 + dx, 1, '#5fd3e0', '#000', a, 1, scatter(b.seed + 2) > 0.5);
-      drawMiniNullion(ctx, PAD_X + 20 - dx, PAD_Y + CELL_H + 1, '#ffb000', '#000', a * 0.85, 1, true);
+      drawMiniNullion(ctx, PAD_X + 6 + dx, 1, CYAN, '#000', a, 1, scatter(b.seed + 2) > 0.5);
+      drawMiniNullion(ctx, PAD_X + 20 - dx, PAD_Y + CELL_H + 1, AMBER, '#000', a * 0.85, 1, true);
     }
 
     // Palette-drop colours (foreshadowing deeper layers)
-    let palFill = '#ebe6d6';
-    let palOutline = '#0d0b12';
+    let palFill = CREAM;
+    let palOutline = NIGHT_2;
     let palHi: string | undefined = '#ffffff';
     if (b && b.kind === 'palette-drop') {
       if (b.palette === 'cga4') {
@@ -330,7 +331,7 @@ export class TitleLogo {
       if (b && b.kind === 'null-zero') {
         const addr = ['0', 'x', '0', '0', '0', '0', '0'] as const;
         ch = addr[i]!;
-        fill = i < 2 ? '#8fb7ff' : '#5fd3e0';
+        fill = i < 2 ? BLUE : CYAN;
         highlight = '#ffffff';
       }
 
@@ -347,10 +348,10 @@ export class TitleLogo {
           case 'bitflip': {
             if (ch === 'o') ch = '0';
             else if (ch === 'l' || ch === 'i') ch = '1';
-            ctx.fillStyle = '#ffe25a';
+            ctx.fillStyle = YELLOW;
             ctx.fillRect(x - 1, y - 1, CELL_W + 2, CELL_H + 2);
-            fill = '#131118';
-            outline = '#ffe25a';
+            fill = NIGHT_3;
+            outline = YELLOW;
             highlight = undefined;
             shadow = undefined;
             break;
@@ -358,7 +359,7 @@ export class TitleLogo {
           case 'hex-corrupt': {
             const hexIdx = Math.floor(scatter(b.seed + i * 13 + Math.floor(p * 3)) * HEX_POOL.length);
             ch = HEX_POOL[hexIdx % HEX_POOL.length]!;
-            fill = '#7ee0a1';
+            fill = MINT;
             highlight = '#d6ffe6';
             break;
           }
@@ -374,7 +375,7 @@ export class TitleLogo {
               if (shift > 0) {
                 ctx.save();
                 ctx.globalAlpha = 0.45;
-                drawGlyph(ctx, GLYPHS[ch]!, x, y, '#ffb000', 'none');
+                drawGlyph(ctx, GLYPHS[ch]!, x, y, AMBER, 'none');
                 ctx.restore();
                 x += shift;
               }
@@ -385,7 +386,7 @@ export class TitleLogo {
             if (i === b.letters[0] && Math.floor(p * 4) % 2 === 0) {
               ctx.fillStyle = '#8cff9c';
               ctx.fillRect(x - 1, y - 1, CELL_W + 2, CELL_H + 2);
-              fill = '#0d0b12';
+              fill = NIGHT_2;
               outline = '#8cff9c';
               highlight = undefined;
               shadow = undefined;
@@ -394,11 +395,11 @@ export class TitleLogo {
           }
           case 'underline-link': {
             if (i === b.letters[0]) {
-              fill = '#8fb7ff';
+              fill = BLUE;
               highlight = '#ffffff';
-              ctx.fillStyle = '#0d0b12';
+              ctx.fillStyle = NIGHT_2;
               ctx.fillRect(x, y + CELL_H + 2, CELL_W + 1, 2);
-              ctx.fillStyle = '#8fb7ff';
+              ctx.fillStyle = BLUE;
               ctx.fillRect(x, y + CELL_H + 1, CELL_W, 1);
             }
             break;
@@ -406,8 +407,8 @@ export class TitleLogo {
           case 'heisenbug': {
             ctx.save();
             ctx.globalAlpha = 0.78;
-            drawGlyph(ctx, GLYPHS[ch]!, x - 2, y, '#ff6ad5', 'none');
-            drawGlyph(ctx, GLYPHS[ch]!, x + 2, y, '#5fd3e0', 'none');
+            drawGlyph(ctx, GLYPHS[ch]!, x - 2, y, MAGENTA, 'none');
+            drawGlyph(ctx, GLYPHS[ch]!, x + 2, y, CYAN, 'none');
             ctx.restore();
             break;
           }
@@ -427,7 +428,7 @@ export class TitleLogo {
           if (py < LOGO_H) {
             ctx.fillStyle = '#000';
             ctx.fillRect(px + 1, py + 1, 1, 1);
-            ctx.fillStyle = k === 0 ? '#5fd3e0' : '#ebe6d6';
+            ctx.fillStyle = k === 0 ? CYAN : CREAM;
             ctx.fillRect(px, py, 1, 1);
           }
         }
@@ -487,7 +488,7 @@ export class TitleLogo {
       const bh = 4 + Math.floor(scatter(b.seed + 7) * 4);
       ctx.fillStyle = '#000000';
       ctx.fillRect(bx, by, bw, bh);
-      ctx.fillStyle = '#8fb7ff';
+      ctx.fillStyle = BLUE;
       ctx.fillRect(bx, by, 3, 1);
     }
 
@@ -504,7 +505,7 @@ export class TitleLogo {
       const i = b.letters[0] ?? 0;
       const bx = PAD_X + i * (CELL_W + GAP) - 2;
       const by = PAD_Y - 2;
-      ctx.fillStyle = '#ffb000';
+      ctx.fillStyle = AMBER;
       ctx.fillRect(bx, by, 2, 1);
       ctx.fillRect(bx, by, 1, 2);
       ctx.fillRect(bx + CELL_W + 2, by + CELL_H + 3, 2, 1);

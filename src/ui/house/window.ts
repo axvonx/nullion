@@ -2,14 +2,14 @@ import { blocks, sheet, type Block, type Pen } from './canvas';
 import type { RoomView } from './little';
 import { hashPair } from '#src/math/hash';
 import { clamp, clamp01, lerp, softstep } from '#src/math/scalar';
+import { AMBER, CREAM, NIGHT_1 } from '#src/palette';
 
 /**
  * Endless's little house (owner, 2026-12-28: "One window"). At rest its one window shows the room you are in, over a
  * sign with the layer's number out of them all; pointed at, it grows into a slightly larger house whose floors scroll.
  * Sizes are in art pixels, two screen pixels each; it draws on a sheet two pixels to one.
  */
-const OUTLINE = '#08070b';
-const AMBER = '#ffb000';
+const OUTLINE = NIGHT_1;
 /** The sheet, in its own pixels. */
 export const SHEET = { w: 240, h: 420 } as const;
 const MID = SHEET.w / 4;
@@ -350,7 +350,7 @@ export class WindowHouse {
     if (o.blink) {
       g.fillStyle = '#000';
       g.fillRect(mx + 36, my + 16, 14, 20);
-      g.fillStyle = '#ebe6d6';
+      g.fillStyle = CREAM;
       g.fillRect(mx + 40, my + 19, 6, 14);
     }
     if (o.hover !== undefined) ring(o.hover, '#ffe2a0', 4);

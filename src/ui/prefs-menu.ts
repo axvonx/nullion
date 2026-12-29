@@ -1,3 +1,4 @@
+import { rarityOnDark } from '#src/palette';
 import { text } from '#src/text';
 import { BANK_LABEL, BANK_URL, VERSION_LABEL } from '#src/version';
 import { enforce } from '#src/core/enforce';
@@ -298,7 +299,7 @@ function buildCatalogRow(): HTMLElement {
     b.type = 'button';
     b.className = 'multi-key';
     b.dataset.value = id;
-    b.style.setProperty('--tone', MANUAL_RARITIES[id].color);
+    b.style.setProperty('--tone', rarityOnDark(id));
     b.textContent = MANUAL_RARITIES[id].label;
     b.addEventListener('click', () => {
       const on = prefs.get().catalogOpens;

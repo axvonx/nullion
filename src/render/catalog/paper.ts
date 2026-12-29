@@ -1,3 +1,4 @@
+import { RARITY_INK, YELLOW } from '#src/palette';
 import type { ManualRarity } from '#src/game/manual';
 import { type Dice, type Pen2D, sheet } from './kit';
 import { rng } from '#src/math/hash';
@@ -7,16 +8,8 @@ import { rng } from '#src/math/hash';
 export const SERIF = '"TeX Gyre Termes"', TYPED = '"Courier Prime"', PIXEL = '"VT323"';
 export const INK = '#1c130a', RED = '#b0302a', BLUE = 'rgb(44,58,112)', LABEL = '#efe3c4';
 
-/** The rarities' colours, as everywhere in the game, and the letter each has on its key. */
-export const RARITY: Readonly<Record<ManualRarity, { colour: string; pale: string; letter: string }>> = {
-  common: { colour: '#8c96a3', pale: '#c3ced9', letter: 'C' },
-  uncommon: { colour: '#3fae68', pale: '#9fe0b4', letter: 'U' },
-  rare: { colour: '#9a5fd0', pale: '#d3b5ef', letter: 'R' },
-  epic: { colour: '#3f8fd8', pale: '#abd2f5', letter: 'E' },
-  legendary: { colour: '#1fae9d', pale: '#92e2d6', letter: 'L' },
-  mythic: { colour: '#e0527f', pale: '#f6b2cb', letter: 'M' },
-  error: { colour: '#1b1c22', pale: '#d9d4e4', letter: '' },
-};
+/** The letter each rarity has on its key. */
+export const LETTER: Readonly<Record<ManualRarity, string>> = { common: 'C', uncommon: 'U', rare: 'R', epic: 'E', legendary: 'L', mythic: 'M', error: '' };
 export const SLABS = ['#12b5c4', '#e8246c', '#23242c'] as const;
 
 /** Fibres, a few specks, and edges browned by handling. */
@@ -106,7 +99,7 @@ export function mess(g: Pen2D, w: number, h: number, n: number): void {
       y += tall;
     }
   for (let i = 0; i < 15; i++) {
-    g.fillStyle = ['#19d3e0', '#ff2f7d', '#fff6dc', '#1b1c22', '#ffe25a'][Math.floor(roll() * 5)]!;
+    g.fillStyle = ['#19d3e0', '#ff2f7d', '#fff6dc', '#1b1c22', YELLOW][Math.floor(roll() * 5)]!;
     g.fillRect(Math.floor((roll() * w) / unit) * unit, Math.floor(roll() * 16) * unit, unit * (1 + Math.floor(roll() * 4)), unit * (1 + Math.floor(roll() * 1.6)));
   }
 }
@@ -129,7 +122,7 @@ export function badge(g: Pen2D, rarity: ManualRarity, x: number, y: number, h: n
     g.imageSmoothingEnabled = false;
     g.drawImage(scrap, -h * 0.8, -h * 0.64, h * 1.6, h * 1.28);
   } else {
-    g.fillStyle = RARITY[rarity].colour;
+    g.fillStyle = RARITY_INK[rarity].color;
     g.beginPath();
     g.roundRect(-h * 0.6, -h / 2, h * 1.2, h, h * 0.14);
     g.fill();
@@ -137,7 +130,7 @@ export function badge(g: Pen2D, rarity: ManualRarity, x: number, y: number, h: n
     g.font = `${h * 1.12}px ${PIXEL}`;
     g.textAlign = 'center';
     g.textBaseline = 'alphabetic';
-    g.fillText(RARITY[rarity].letter, 0, h * 0.33);
+    g.fillText(LETTER[rarity], 0, h * 0.33);
   }
   g.restore();
 }

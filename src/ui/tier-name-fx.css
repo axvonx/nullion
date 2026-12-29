@@ -64,7 +64,7 @@
 
 /* Heisenbug: ghost copies drift apart and back, then freeze just off the name. */
 .nf-heis::before, .nf-heis::after { content: attr(data-text); position: absolute; inset: 0; pointer-events: none; text-shadow: none; }
-.nf-heis::before { color: #5fd3e0; opacity: 0.38; animation: nf-ghost-a 1.3s steps(6) 2; }
+.nf-heis::before { color: var(--cyan); opacity: 0.38; animation: nf-ghost-a 1.3s steps(6) 2; }
 .nf-heis::after { color: var(--t-heisenbug); opacity: 0.3; animation: nf-ghost-b 1.3s steps(6) 2; }
 .nf-heis.is-still::before { animation: none; translate: -4px -1px; }
 .nf-heis.is-still::after { animation: none; translate: 4px 1px; }

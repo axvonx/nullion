@@ -1,5 +1,6 @@
 import { enforce } from '#src/core/enforce';
-import { TIERS, TIER_INK, type TierId } from '#src/core/tiers';
+import { TIERS, type TierId } from '#src/core/tiers';
+import { TIER_INK } from '#src/palette';
 import { LINE_TAIL, type LineLayout, type LineRow } from './reveal-layout';
 import type { Shade } from '#src/render/scene';
 import { tierIconSmall } from './tier-icons';

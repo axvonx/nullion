@@ -15,6 +15,7 @@ import { Plume } from './plume';
 import { SHEET, SHUT_FOLD, SHUT_HEIGHT, WindowHouse } from './window';
 import { weave } from '#src/math/noise';
 import { clamp, clamp01, lerp, softRamp, softstep } from '#src/math/scalar';
+import { AMBER, CREAM, NIGHT_1, NIGHT_3 } from '#src/palette';
 
 /**
  * The way back up the stack once a run is over (owner, 2026-12-27/28): a little house hangs from the round panel;
@@ -60,8 +61,7 @@ export interface HouseHost {
   keysFree(): boolean;
 }
 
-const AMBER = '#ffb000';
-const OUTLINE = '#08070b';
+const OUTLINE = NIGHT_1;
 const LINK = '#a89fb6';
 const LINK_DARK = '#4a4458';
 /** Seconds from a room out to the whole house, and back. */
@@ -837,7 +837,7 @@ export class House {
       r(cx * 20, cy * 26, 8, 2, AMBER);
       r(cx * 26, cy * 20, 2, 8, AMBER);
     }
-    if (reducedMotion() || Math.sin(this.t * 6) > -0.3) r(11, 7, 6, 14, '#ebe6d6');
+    if (reducedMotion() || Math.sin(this.t * 6) > -0.3) r(11, 7, 6, 14, CREAM);
   }
 
   private drawHang(run: HouseRun) {
@@ -878,7 +878,7 @@ export class House {
     g.fillRect(cx - w / 2 - 2, 0, w + 4, h + 8);
     g.fillStyle = '#34303f';
     g.fillRect(cx - w / 2, 0, w, h);
-    g.fillStyle = '#131118';
+    g.fillStyle = NIGHT_3;
     g.fillRect(cx - w / 2 + 1, 0, w - 2, h - 1);
     g.globalAlpha = 1;
   }

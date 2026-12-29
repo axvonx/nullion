@@ -161,7 +161,7 @@
 .console.is-ending .end-top[hidden] ~ .eod-body { padding-top: calc(var(--card-top, 60px) + 6px); }
 
 /* Its panel is the only thing between the picture and the words on it. */
-.result.is-bottom .eod-summary { background: #131118; }
+.result.is-bottom .eod-summary { background: var(--night-3); }
 
 .result.is-bottom .result-share {
   display: flex;

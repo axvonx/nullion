@@ -7,6 +7,7 @@
  * file names that are gone. Reloading gets the new page, so that is done instead of showing the error.
  */
 import { didNotLoad } from '#src/data/chunk-load';
+import { CORAL } from '#src/palette';
 
 const RELOADED_AT = 'nullion.reloaded-at';
 /** A load that fails again this soon after a reload wasn't fixed by it. */
@@ -39,7 +40,7 @@ export function renderFatal(err: unknown, doc: Document = document): void {
   doc.body.dataset.fatal = '1';
   if (doc.defaultView && reloadFor(err, doc.defaultView)) return;
   const pre = doc.createElement('pre');
-  pre.style.cssText = 'color:#ff5f7a;padding:16px;white-space:pre-wrap';
+  pre.style.cssText = `color:${CORAL};padding:16px;white-space:pre-wrap`;
   pre.textContent = `nullion failed:\n${String(err instanceof Error ? (err.stack ?? err.message) : err)}`;
   for (const el of doc.querySelectorAll('.loading, .ld-late')) el.remove(); // the loading screen lies beside the body, over it
   doc.body.replaceChildren(pre);

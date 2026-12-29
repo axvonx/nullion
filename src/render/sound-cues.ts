@@ -1,4 +1,5 @@
 import { enforce } from '#src/core/enforce';
+import { AMBER, MINT } from '#src/palette';
 
 /**
  * Sound cues (docs/sound.md, "Seeing sound"): the flourish that greets you in a new layer is seen as well as heard. A
@@ -12,7 +13,7 @@ import { enforce } from '#src/core/enforce';
 
 export type CueKind = 'critter' | 'foley' | 'setpiece';
 
-const COL: Record<CueKind, string> = { critter: '#9ce0ff', foley: '#ffb000', setpiece: '#7ee0a1' };
+const COL: Record<CueKind, string> = { critter: '#9ce0ff', foley: AMBER, setpiece: MINT };
 const OUTLINE = '#000000';
 
 const GLYPH: Record<CueKind, readonly string[]> = {

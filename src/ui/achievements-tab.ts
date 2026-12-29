@@ -4,9 +4,10 @@ import { TIERS, TIER_IDS, type TierId } from '#src/core/tiers';
 import type { AchievementGroup } from '#src/game/achievements';
 import { reducedMotion } from '#src/looks';
 import { text } from '#src/text';
-import { playTierIcon, stopTierIcon, TIER_INK, tierIcon, tierIconSmall } from './tier-icons';
+import { playTierIcon, stopTierIcon, tierIcon, tierIconSmall } from './tier-icons';
 import './achievements-tab.css';
 import { shade } from '#src/math/color';
+import { AMBER, NIGHT_5, NIGHT_6, NIGHT_7, NIGHT_8, TIER_INK } from '#src/palette';
 
 /**
  * The player menu's Achievements tab, as settled in the achievements design session (2026-12-03):
@@ -80,7 +81,7 @@ function plateCanvas(tier: TierId, state: PlateState): { canvas: HTMLCanvasEleme
   for (let i = 0; i < rung(tier); i++) {
     x.fillStyle = '#000';
     x.fillRect(2, y - SLICE, FACE - 4, SLICE + 1);
-    x.fillStyle = lit ? (i % 2 ? '#242030' : '#39334a') : i % 2 ? '#1a1722' : '#221e2c';
+    x.fillStyle = lit ? (i % 2 ? NIGHT_7 : NIGHT_8) : i % 2 ? NIGHT_5 : '#221e2c';
     x.fillRect(3, y - SLICE + 1, FACE - 6, SLICE - 1);
     if (lit && i === rung(tier) - 1) {
       x.fillStyle = shade(ink, 0.55);
@@ -91,7 +92,7 @@ function plateCanvas(tier: TierId, state: PlateState): { canvas: HTMLCanvasEleme
   const top = y - FACE + 1;
   x.fillStyle = '#000';
   x.fillRect(0, top, FACE, FACE);
-  x.fillStyle = state === 'hidden' ? '#17141e' : lit ? '#1e1a29' : '#15131b';
+  x.fillStyle = state === 'hidden' ? '#17141e' : lit ? NIGHT_6 : '#15131b';
   x.fillRect(1, top + 1, FACE - 2, FACE - 2);
   if (lit) {
     x.fillStyle = ink;
@@ -111,8 +112,8 @@ function plateCanvas(tier: TierId, state: PlateState): { canvas: HTMLCanvasEleme
 
 // The padlock, 14×19: a shackle (raised when open) over a body with a keyhole.
 const LOCK_PAL = {
-  gold: { k: '#000', s: '#d9d2c0', b: '#ffb000', h: '#ffd866', d: '#a86a00' },
-  dark: { k: '#000', s: '#2f2b3b', b: '#262231', h: '#2f2a3d', d: '#1a1722' },
+  gold: { k: '#000', s: '#d9d2c0', b: AMBER, h: '#ffd866', d: '#a86a00' },
+  dark: { k: '#000', s: '#2f2b3b', b: '#262231', h: '#2f2a3d', d: NIGHT_5 },
 } as const;
 const LOCK_BODY = ['kkkkkkkkkkkkkk', 'khbbbbbbbbbbdk', 'khbbbbbbbbbbdk', 'khbbbbkkbbbbdk', 'khbbbkkkkbbbdk', 'khbbbbkkbbbbdk', 'khbbbbkkbbbbdk', 'kbbbbbbbbbbbdk', 'kddddddddddddk', 'kkkkkkkkkkkkkk'];
 const SHACKLE_SHUT = ['....kkkkkk....', '...kssssssk...', '..ksk....ksk..', '..ksk....ksk..', '..ksk....ksk..'];

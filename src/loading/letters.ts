@@ -1,5 +1,6 @@
 import { CELL_H, CELL_W, GAP, GLYPHS, WORDMARK_FILL, WORDMARK_HIGHLIGHT, WORDMARK_OUTLINE, WORDMARK_SHADOW, drawGlyph } from '#src/ui/wordmark';
 import { hashSin } from '#src/math/hash';
+import { AMBER, YELLOW } from '#src/palette';
 
 /**
  * The game's name coming down letter by letter while it loads, the last one when everything is there. Drawn in the
@@ -76,6 +77,6 @@ export class Letters {
       row = y - (since > 40 && since < 130 ? 1 : 0); // one small bounce
     }
     const hot = since < 90;
-    drawGlyph(this.g, GLYPHS[WORD[i]!]!, x, row, hot ? '#ffb000' : since < 200 ? '#ffe25a' : WORDMARK_FILL, WORDMARK_OUTLINE, since < 0 ? undefined : WORDMARK_SHADOW, hot ? '#ffe9a8' : WORDMARK_HIGHLIGHT);
+    drawGlyph(this.g, GLYPHS[WORD[i]!]!, x, row, hot ? AMBER : since < 200 ? YELLOW : WORDMARK_FILL, WORDMARK_OUTLINE, since < 0 ? undefined : WORDMARK_SHADOW, hot ? '#ffe9a8' : WORDMARK_HIGHLIGHT);
   }
 }

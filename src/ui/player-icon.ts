@@ -4,6 +4,7 @@ import { FORM_STYLE } from '#src/render/scene';
 import { SPRITES, type Sprite } from '#src/render/sprites';
 import { reducedMotion } from '#src/looks';
 import './player-icon.css';
+import { AMBER, CYAN, MAGENTA, YELLOW } from '#src/palette';
 
 /**
  * The player icon: a small copy of the scene's cursor and its corner-bracket mark, sitting in the top-left dock
@@ -21,7 +22,7 @@ const RY = 9;
 const ARM = 3;
 const MORPH_MS = 240;
 /** Bracket colour. A future cosmetic slot (owner, 2026-11-29); amber like the scene until then. */
-export const DEFAULT_BRACKET = '#ffb000';
+export const DEFAULT_BRACKET = AMBER;
 
 /** Cosmetic hats (debug prototype art). 'k' outline, then one letter per colour in HAT_INK; ' ' is empty. */
 export const HATS = {
@@ -29,7 +30,7 @@ export const HATS = {
   party: ['  Y  ', ' kCk ', ' kPk ', 'kCPCk', 'kPCPk', ' kkk '],
 } as const;
 export type HatId = keyof typeof HATS;
-const HAT_INK: Record<string, string> = { k: '#000000', W: '#ffffff', R: '#e0303a', Y: '#ffe25a', C: '#5fd3e0', P: '#ff6ad5' };
+const HAT_INK: Record<string, string> = { k: '#000000', W: '#ffffff', R: '#e0303a', Y: YELLOW, C: CYAN, P: MAGENTA };
 
 export interface IconState {
   form: CursorForm;

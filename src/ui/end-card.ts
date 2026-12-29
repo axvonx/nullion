@@ -28,6 +28,7 @@ import { wordmarkCanvas } from './wordmark';
 import { endingRooms } from './ending-rooms';
 import { toCss } from './ui-scale';
 import { clamp01 } from '#src/math/scalar';
+import { CREAM } from '#src/palette';
 
 /** How long the card takes to fold into its "show" bar (matches the CSS). */
 const FOLD_MS = 180;
@@ -70,7 +71,7 @@ const MANUAL_PHOTOS = 5;
 /** The end card's markup: it sits inside the console panel and replaces the prompt when the game is done. */
 export const END_CARD_HTML = `
         <div class="result" data-el="result" hidden>
-          <section class="end-top" data-el="endTop" tabindex="-1" hidden><h1 class="end-say" data-el="endSay"></h1><button type="button" class="end-more" data-el="endMore" aria-label="Scroll down to your run"><svg viewBox="0 0 10 10" aria-hidden="true"><path fill="#000" d="M0 1h3v1h1v1h2V2h1V1h3v4H9v1H8v1H7v1H6v1H4V8H3V7H2V6H1V5H0z"/><path fill="#ebe6d6" d="M1 2h1v1h1v1h1v1h2V4h1V3h1V2h1v2H8v1H7v1H6v1H4V6H3V5H2V4H1z"/></svg></button></section>
+          <section class="end-top" data-el="endTop" tabindex="-1" hidden><h1 class="end-say" data-el="endSay"></h1><button type="button" class="end-more" data-el="endMore" aria-label="Scroll down to your run"><svg viewBox="0 0 10 10" aria-hidden="true"><path fill="#000" d="M0 1h3v1h1v1h2V2h1V1h3v4H9v1H8v1H7v1H6v1H4V8H3V7H2V6H1V5H0z"/><path fill="${CREAM}" d="M1 2h1v1h1v1h1v1h2V4h1V3h1V2h1v2H8v1H7v1H6v1H4V6H3V5H2V4H1z"/></svg></button></section>
           <div class="eod-body" data-el="eodBody">
           <section class="eod-summary" aria-label="Your stack">
             <div class="wordmark" data-el="wordmark"><span class="wm-word" data-wm="nullion">nullion</span> <span class="wm-no" data-el="puzzleNo"></span></div>

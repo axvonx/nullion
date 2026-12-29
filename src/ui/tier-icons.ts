@@ -1,5 +1,6 @@
 import { enforce } from '#src/core/enforce';
-import { TIER_INK, type TierId } from '#src/core/tiers';
+import { type TierId } from '#src/core/tiers';
+import { BONE, CORAL, GRAY, NIGHT_4, TIER_INK } from '#src/palette';
 import { reducedMotion } from '#src/looks';
 import { shade } from '#src/math/color';
 
@@ -22,7 +23,7 @@ export type IconId = TierId | 'timeout';
 /** Tier colours: the one table is core/tiers.ts's. */
 export { TIER_INK };
 
-const TIMEOUT_INK = '#8b8598';
+const TIMEOUT_INK = GRAY;
 const N = 32;
 const SMALL_N = 16;
 
@@ -117,12 +118,15 @@ const L = (ink: string) => shade(ink, 1.5);
 const D = (ink: string) => shade(ink, 0.5);
 const DD = (ink: string) => shade(ink, 0.3);
 const WH = '#ffffff';
-const GREY = '#8b8598';
 const DGREY = '#3a3546';
 const MGREY = '#585068';
-const FAULT = '#ff5f7a';
+const LGREY = '#6b6580';
+const GLASS = '#2a2636';
+const SHEEN = '#d9d3e8';
+const BOARD = '#1f5a4e', BOARD_EDGE = '#2f7a68', CONTACTS = '#c9952a', CONTACT = '#f2cf6a';
+const FAULT = CORAL;
 const SCREEN = '#1a1626';
-const PIT = '#14111a';
+const PIT = NIGHT_4;
 
 const ARROW = ['X         ', 'XX        ', 'X.X       ', 'X..X      ', 'X...X     ', 'X....X    ', 'X.....X   ', 'X......X  ', 'X.......X ', 'X....XXXXX', 'X..X..X   ', 'X.X X..X  ', 'XX  X..X  ', '     XX   '];
 function arrow(B: Buf, x: number, y: number, fill: string) {
@@ -159,7 +163,7 @@ function sheen(B: Buf, s: number, x0: number, y0: number, w: number, h: number) 
       const v = B.get(x, y);
       if (!v || v === '#000' || v === '~#000') continue;
       if (d >= 0 && d < 1.5) B.px(x, y, WH);
-      else if (d >= 1.5 && d < 3) B.px(x, y, '#d9d3e8');
+      else if (d >= 1.5 && d < 3) B.px(x, y, SHEEN);
     }
 }
 
@@ -181,7 +185,7 @@ function npeScene(B: Buf, ink: string, dy: readonly [number, number, number], ho
   B.px(16, 16 + a, WH);
   B.px(15, 13 + a, WH);
   B.px(15, 17 + a, WH);
-  B.rect(19, 10 + z, 11, 11, hot ? FAULT : GREY);
+  B.rect(19, 10 + z, 11, 11, hot ? FAULT : GRAY);
   B.rect(20, 11 + z, 9, 9, PIT);
   big0(B, 22, 12 + z, hot ? FAULT : shade(ink, 0.85));
 }
@@ -214,11 +218,11 @@ function lensClear(B: Buf, gx: number, gy: number) {
   for (let y = -5; y <= 5; y++) for (let x = -5; x <= 5; x++) if (x * x + y * y <= 20) B.px(gx + x, gy + y, null);
 }
 function glass(B: Buf, gx: number, gy: number) {
-  B.ring(gx, gy, 6, '#c9c4b4', 2);
+  B.ring(gx, gy, 6, BONE, 2);
   B.line(gx + 5, gy + 5, gx + 10, gy + 12, MGREY, 2);
-  B.line(gx + 5, gy + 6, gx + 9, gy + 12, GREY, 1);
-  B.px(gx - 3, gy - 3, '~#ffffff');
-  B.px(gx - 2, gy - 4, '~#ffffff');
+  B.line(gx + 5, gy + 6, gx + 9, gy + 12, GRAY, 1);
+  B.px(gx - 3, gy - 3, '~' + WH);
+  B.px(gx - 2, gy - 4, '~' + WH);
 }
 const HEIS_REST = { bx: 11, by: 19, gx: 19, gy: 13 };
 /** Eight memory cells, all 0, centred; `flip` inverts the third of the top row to a 1. */
@@ -230,7 +234,7 @@ function memCells(B: Buf, ink: string, flip: boolean) {
       const on = flip && r === 0 && c === 2;
       B.rect(x, y, 5, 8, on ? ink : DGREY);
       B.rect(x, y, 5, 1, on ? L(ink) : MGREY);
-      glyph(B, on ? '1' : '0', x + 1, y + 2, on ? '~#000' : '~#6b6580');
+      glyph(B, on ? '1' : '0', x + 1, y + 2, on ? '~#000' : '~' + LGREY);
     }
 }
 
@@ -256,11 +260,11 @@ const ANIMS: Record<IconId, Anim> = {
         B.rect(x, 15, 6, 7, DGREY);
         B.rect(x + 1, 16, 4, 5, ink);
         B.rect(x + 1, 16, 4, 1, L(ink));
-        glyph(B, String(i), x + 1, 24, '~' + GREY);
+        glyph(B, String(i), x + 1, 24, '~' + GRAY);
       });
       const pos = Math.min(3, Math.floor(f / 4));
       const past = pos === 3;
-      const dc = past && f % 2 ? FAULT : GREY;
+      const dc = past && f % 2 ? FAULT : GRAY;
       for (let k = 0; k < 6; k += 2) {
         B.px(23 + k, 15, dc);
         B.px(24 + k, 21, dc);
@@ -343,14 +347,14 @@ const ANIMS: Record<IconId, Anim> = {
     fps: 10,
     still: 7,
     draw(B, ink, f) {
-      B.rect(2, 4, 28, 10, '#1f5a4e');
-      B.rect(2, 4, 28, 1, '#2f7a68');
+      B.rect(2, 4, 28, 10, BOARD);
+      B.rect(2, 4, 28, 1, BOARD_EDGE);
       for (let i = 0; i < 4; i++) {
         B.rect(4 + i * 7, 6, 5, 5, PIT);
         B.rect(4 + i * 7, 6, 5, 1, DGREY);
       }
-      B.rect(3, 14, 26, 1, '#c9952a');
-      for (let i = 0; i < 13; i++) B.px(3 + i * 2, 14, '#f2cf6a');
+      B.rect(3, 14, 26, 1, CONTACTS);
+      for (let i = 0; i < 13; i++) B.px(3 + i * 2, 14, CONTACT);
       const pw = 6 + Math.floor((f / 30) * 12);
       B.disc(16, 27, pw, 2, ink);
       B.rect(16 - pw + 3, 27, Math.max(2, pw - 2), 1, L(ink));
@@ -469,17 +473,17 @@ const ANIMS: Record<IconId, Anim> = {
       H.forEach((r, j) =>
         [...r].forEach((ch, i) => {
           if (ch === ' ') return;
-          let c = ch === 'X' ? '~#000' : '#2a2636';
+          let c = ch === 'X' ? '~#000' : GLASS;
           if (ch !== 'X') {
-            if (j < 7 && j >= 1 + lvl) c = '#6b6580';
-            if (j > 7 && j >= 14 - lvl) c = '#6b6580';
+            if (j < 7 && j >= 1 + lvl) c = LGREY;
+            if (j > 7 && j >= 14 - lvl) c = LGREY;
           }
           B.px(9 + i, 8 + j, c);
         }),
       );
       B.rect(8, 6, 15, 2, MGREY);
       B.rect(8, 23, 15, 2, MGREY);
-      if (f < 14 && f % 2 === 0) B.px(15, 16, '#6b6580');
+      if (f < 14 && f % 2 === 0) B.px(15, 16, LGREY);
     },
   },
 };
@@ -506,7 +510,7 @@ const SMALL: Record<IconId, (B: Buf, ink: string) => void> = {
     B.rect(6, 7, 3, 1, WH);
     B.px(8, 6, WH);
     B.px(8, 8, WH);
-    B.rect(10, 4, 5, 8, GREY);
+    B.rect(10, 4, 5, 8, GRAY);
     B.rect(11, 5, 3, 6, PIT);
     const z = shade(ink, 0.85);
     B.rect(11, 5, 1, 6, z);
@@ -515,9 +519,9 @@ const SMALL: Record<IconId, (B: Buf, ink: string) => void> = {
     B.px(12, 10, z);
   },
   leak(B, ink) {
-    B.rect(1, 2, 14, 4, '#1f5a4e');
+    B.rect(1, 2, 14, 4, BOARD);
     for (const x of [3, 7, 11]) B.rect(x, 3, 2, 2, PIT);
-    B.rect(2, 6, 12, 1, '#c9952a');
+    B.rect(2, 6, 12, 1, CONTACTS);
     B.px(5, 8, ink);
     B.rect(10, 8, 1, 2, ink);
     B.px(10, 11, ink);
@@ -535,7 +539,7 @@ const SMALL: Record<IconId, (B: Buf, ink: string) => void> = {
     B.rect(6, 6, 1, 7, D(ink));
     for (const [x, y] of [[5, 5], [7, 5], [4, 4], [8, 4], [2, 8], [10, 8], [2, 11], [10, 11]] as const) B.px(x, y, D(ink));
     for (let y = -3; y <= 3; y++) for (let x = -3; x <= 3; x++) if (x * x + y * y <= 6) B.px(11 + x, 6 + y, null);
-    B.ring(11, 6, 3, '#c9c4b4', 1);
+    B.ring(11, 6, 3, BONE, 1);
     B.line(13, 8, 15, 11, MGREY);
   },
   bitflip(B, ink) {
@@ -551,7 +555,7 @@ const SMALL: Record<IconId, (B: Buf, ink: string) => void> = {
   },
   timeout(B) {
     const H = ['XXXXXXXXX', 'X.......X', ' X.....X ', '  X...X  ', '   X.X   ', '    X    ', '   X.X   ', '  X...X  ', ' X..o..X ', 'X..ooo..X', 'XXXXXXXXX'];
-    H.forEach((r, j) => [...r].forEach((ch, i) => ch !== ' ' && B.px(3 + i, 2 + j, ch === 'X' ? '~#000' : ch === 'o' ? '#6b6580' : '#2a2636')));
+    H.forEach((r, j) => [...r].forEach((ch, i) => ch !== ' ' && B.px(3 + i, 2 + j, ch === 'X' ? '~#000' : ch === 'o' ? LGREY : GLASS)));
     B.rect(2, 1, 11, 1, MGREY);
     B.rect(2, 13, 11, 1, MGREY);
   },

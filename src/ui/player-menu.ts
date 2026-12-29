@@ -11,6 +11,7 @@ import { text } from '#src/text';
 import { tierIconSmall } from './tier-icons';
 import { AchievementsTab, type AchievementView } from './achievements-tab';
 import './player-menu.css';
+import { CREAM, NIGHT_4 } from '#src/palette';
 
 /**
  * The player menu (debug prototype): six tabs styled after /proc/self. The style is flavour only (a dim `$ cat`
@@ -128,9 +129,9 @@ function tapeIcon(ink: string): HTMLCanvasElement {
   x.fillRect(1, 3, 12, 8);
   x.fillStyle = ink;
   x.fillRect(2, 4, 10, 2);
-  x.fillStyle = '#14111a';
+  x.fillStyle = NIGHT_4;
   x.fillRect(3, 7, 8, 3);
-  x.fillStyle = '#ebe6d6';
+  x.fillStyle = CREAM;
   x.fillRect(4, 8, 2, 1);
   x.fillRect(8, 8, 2, 1);
   return c;

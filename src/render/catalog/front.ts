@@ -3,7 +3,7 @@ import { enforce } from '#src/core/enforce';
 import type { LayerId } from '#src/core/layers';
 import type { ManualRarity } from '#src/game/manual';
 import { attribute, block, holder, type Pen2D, placed, sheet, texture, thing, weld } from './kit';
-import { badge, BLUE, fitted, garbled, INK, inTwo, mess, paper, type Picture, PIXEL, RARITY, SERIF, torn, TYPED } from './paper';
+import { badge, BLUE, fitted, garbled, INK, inTwo, LETTER, mess, paper, type Picture, PIXEL, SERIF, torn, TYPED } from './paper';
 import { write } from './pen';
 import type { Stuff } from './stuff';
 import { misprint, ownWear, reseed, scuff } from './wear';
@@ -143,7 +143,7 @@ export class Fronts {
   key(id: string, rarity: ManualRarity | null, shape: BufferGeometry = ownWear(this.cap)): Key {
     const group = new Group(), n = Math.floor(hashString(`${id}key`) * 900);
     if (rarity !== 'error') {
-      group.add(thing(reseed(shape, n + 1), rarity ? this.s.keys[rarity] : this.s.trim), thing(this.mark, this.letter(rarity ? RARITY[rarity].letter : '?'), 0, 0.02, 0.495, false));
+      group.add(thing(reseed(shape, n + 1), rarity ? this.s.keys[rarity] : this.s.trim), thing(this.mark, this.letter(rarity ? LETTER[rarity] : '?'), 0, 0.02, 0.495, false));
       return { group, shift: null };
     }
     const slabs = this.slab.map((g, i) => thing(ownWear(g, n + i + 1), this.s.slabs[(i + n) % 3]!, 0, (1 - i) * 0.39, 0)), scraps = thing(this.messOn, this.messes[n % 4]!.m, 0, 0, 0.6, false);

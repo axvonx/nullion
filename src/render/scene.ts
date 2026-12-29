@@ -1,11 +1,12 @@
+import { AMBER, CORAL, CREAM, TIER_INK, rarityOnDark } from '#src/palette';
 import { ENDLESS_LAYERS, type Layer, type LayerId, type StackMode } from '#src/core/layers';
 import { MODE_RULES, layerAt, layersFor, layerIndexAt, rulesFor } from '#src/core/modes';
-import { TIER_INK, type TierId } from '#src/core/tiers';
+import { type TierId } from '#src/core/tiers';
 import { look, reducedMotion } from '#src/looks';
 import { enforce } from '#src/core/enforce';
 import { FONT } from './art-common';
 import { type Box, ReactionBoxes } from './reaction-boxes';
-import { MANUAL_RARITIES, entryForCast, manualEntryById, manualStore, type ManualRarity } from '#src/game/manual';
+import { entryForCast, manualEntryById, manualStore, type ManualRarity } from '#src/game/manual';
 import { quantizeRow, snapColor } from './palettes';
 import { LAYER_ART } from '#src/layers/index';
 import { SPRITES, drawSprite, type Sprite } from './sprites';
@@ -544,7 +545,6 @@ export class Scene {
       this.toastAckAt.set(key, now);
       enforce(this.collect, 'Scene.collect is not wired (main.ts sets it to the Field Manual)');
       const res = this.collect(hit.entryId, hit.layer);
-      const meta = MANUAL_RARITIES[entry.rarity];
       const fresh = res.isNewEntry || res.isNewLayer;
       // Already logged here: a red, wobbling "Already seen" (no name: the hover pill names it), in place of any toast of
       // this prop still on screen rather than one more on top.
@@ -567,7 +567,7 @@ export class Scene {
         // Keep clear of the top HUD bar even at peak float lift (14 scene px).
         y: Math.max(36, hit.y - 4),
         text: msg,
-        color: fresh ? meta.color : repeat ? ALREADY_SEEN_RED : '#cfcbd8',
+        color: fresh ? rarityOnDark(entry.rarity) : repeat ? ALREADY_SEEN_RED : '#cfcbd8',
         at: now,
         repeat,
       });
@@ -595,7 +595,7 @@ export class Scene {
       const entry = manualEntryById(hit.entryId);
       enforce(entry, `${hit.entryId} has no Field Manual entry`);
       if (manualStore.isFound(entry.id) && !world.cheering && !this.manualToasts.some((t) => t.key === `${entry.id}|${hit.layer}`)) {
-        pill(hit.x + hit.w / 2, hit.y > 18 ? hit.y - 15 : hit.y + hit.h + 5, entry.name, 'rgba(235, 230, 214, 0.3)', '#ebe6d6', 'rgba(12, 11, 18, 0.55)');
+        pill(hit.x + hit.w / 2, hit.y > 18 ? hit.y - 15 : hit.y + hit.h + 5, entry.name, 'rgba(235, 230, 214, 0.3)', CREAM, 'rgba(12, 11, 18, 0.55)');
       }
       return;
     }
@@ -1619,7 +1619,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     if (now - this.rejectStart < 220) {
       const rp = (now - this.rejectStart) / 220;
       if (!reduced) x += Math.round(Math.sin(rp * Math.PI * 5) * 3 * (1 - rp));
-      fill = '#ff5f7a';
+      fill = CORAL;
     }
     let visible = !(style.blink && !reduced && Math.floor((this.artTime * 1000) / 530) % 2 === 1);
     // A blinking cursor's mark stays put while the glyph blinks, so it never vanishes into the art.
@@ -1650,7 +1650,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
         if (el < 260) {
           x = 4;
           y = 4;
-          ctx.fillStyle = '#ff5f7a';
+          ctx.fillStyle = CORAL;
           ctx.fillText('0x0', 12, 12);
         }
         visible = true;
@@ -1770,7 +1770,7 @@ if (step < (1 - smooth * dimScale * (1 - shade)) * alpha16) {
     // Amber normally, fault-red on low time, bright white flash during cursor morph.
     const pal = LAYER_ART[layerId].palette;
     const perLayer = look('palette') === 'per-layer';
-    const baseHex = morphing ? '#ffffff' : this.lowTime ? '#ff5f7a' : '#ffb000';
+    const baseHex = morphing ? '#ffffff' : this.lowTime ? CORAL : AMBER;
     const accent = !perLayer
       ? baseHex
       : pal === 'green' || pal === 'ice' || pal === 'sodium' || pal === 'teal' || pal === 'sepia' || pal === 'gray' || pal === 'onebit'

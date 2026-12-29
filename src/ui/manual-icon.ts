@@ -2,6 +2,7 @@
  * The Card Catalog's button, 16×16 pixels: one of its drawers from the front, a little way out, so that the edges of its cards show (docs/ui-style.md §7.2).
  * Shown at 32 px, two to a pixel.
  */
+import { NIGHT_2 } from '#src/palette';
 export function manualIconSvg(size = 32): SVGSVGElement {
   const ns = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(ns, 'svg');
@@ -12,7 +13,7 @@ export function manualIconSvg(size = 32): SVGSVGElement {
   svg.setAttribute('aria-hidden', 'true');
   svg.classList.add('hud-book-svg');
   svg.innerHTML =
-    '<path fill="#0d0b12" d="M4 1h3v1h-3zM3 2h1v1h-1zM7 2h5v1h-5zM1 3h2v1h-2zM12 3h3v1h-3zM0 4h1v1h-1zM15 4h1v1h-1zM0 5h1v1h-1zM15 5h1v1h-1zM0 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM15 8h1v1h-1zM0 9h1v1h-1zM15 9h1v1h-1zM0 10h1v1h-1zM15 10h1v1h-1zM0 11h1v1h-1zM15 11h1v1h-1zM0 12h1v1h-1zM15 12h1v1h-1zM0 13h1v1h-1zM15 13h1v1h-1zM0 14h1v1h-1zM15 14h1v1h-1zM1 15h14v1h-14z"/>' +
+    `<path fill="${NIGHT_2}" d="M4 1h3v1h-3zM3 2h1v1h-1zM7 2h5v1h-5zM1 3h2v1h-2zM12 3h3v1h-3zM0 4h1v1h-1zM15 4h1v1h-1zM0 5h1v1h-1zM15 5h1v1h-1zM0 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM15 8h1v1h-1zM0 9h1v1h-1zM15 9h1v1h-1zM0 10h1v1h-1zM15 10h1v1h-1zM0 11h1v1h-1zM15 11h1v1h-1zM0 12h1v1h-1zM15 12h1v1h-1zM0 13h1v1h-1zM15 13h1v1h-1zM0 14h1v1h-1zM15 14h1v1h-1zM1 15h14v1h-14z"/>` +
     '<path fill="#f6ecd0" d="M4 2h3v1h-3zM3 3h1v1h-1zM6 3h1v1h-1zM6 4h6v1h-6zM5 8h6v1h-6zM5 9h1v1h-1zM10 9h1v1h-1z"/>' +
     '<path fill="#c23a30" d="M4 3h2v1h-2z"/>' +
     '<path fill="#9c8558" d="M7 3h5v1h-5zM3 4h3v1h-3zM12 4h1v1h-1z"/>' +

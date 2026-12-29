@@ -1,6 +1,7 @@
 import type { NameBeat } from '#src/audio/sound';
 import type { TierId } from '#src/core/tiers';
 import './tier-name-fx.css';
+import { CORAL, CYAN, VIOLET, YELLOW } from '#src/palette';
 
 /**
  * The reveal's tier name acts out its bug, like its rarity icon (the achievements design session, 2026-12-03):
@@ -101,11 +102,11 @@ function chip(layer: HTMLElement, x: number, y: number, o: { color: string; text
   ).onfinish = () => c.remove();
 }
 
-const FAULT = '#ff5f7a';
+const FAULT = CORAL;
 
 /** The RAM stick's drop: an outlined teardrop with a highlight. */
 const TEAR = ['..k..', '.kck.', '.kck.', 'klcck', 'klcck', 'kccck', '.kkk.'];
-const TEAR_INK: Record<string, string> = { k: '#000', c: '#5fd3e0', l: '#c8f4f8' };
+const TEAR_INK: Record<string, string> = { k: '#000', c: CYAN, l: '#c8f4f8' };
 function tear(): HTMLCanvasElement {
   const c = document.createElement('canvas');
   c.width = 5;
@@ -362,7 +363,7 @@ const FX: Record<TierId, Fx> = {
         const r = at(name, layer);
         shake(name, 3, 200);
         for (let i = 0; i < 6; i++)
-          chip(layer, r.x + r.w / 2 + (i - 2.5) * 14, r.y + r.h / 2, { color: i % 2 ? '#ffffff' : '#c58bff', dx: (i - 2.5) * 14, dy: -18 - (i % 3) * 6, dur: 650 });
+          chip(layer, r.x + r.w / 2 + (i - 2.5) * 14, r.y + r.h / 2, { color: i % 2 ? '#ffffff' : VIOLET, dx: (i - 2.5) * 14, dy: -18 - (i % 3) * 6, dur: 650 });
       }, 1100);
     },
   },
@@ -405,9 +406,9 @@ const FX: Record<TierId, Fx> = {
         [
           { transform: 'translate(-60px,-20px)', textShadow: trail },
           { transform: 'translate(0,0)', textShadow: trail, offset: 0.45 },
-          { transform: 'translate(0,0)', textShadow: 'none', backgroundColor: '#ffe25a', color: '#000', offset: 0.5 },
-          { backgroundColor: '#ffe25a', color: '#000', offset: 0.62 },
-          { backgroundColor: 'transparent', color: '#ffe25a' },
+          { transform: 'translate(0,0)', textShadow: 'none', backgroundColor: YELLOW, color: '#000', offset: 0.5 },
+          { backgroundColor: YELLOW, color: '#000', offset: 0.62 },
+          { backgroundColor: 'transparent', color: YELLOW },
         ],
         { duration: 1300, easing: 'steps(10)' },
       );
@@ -417,7 +418,7 @@ const FX: Record<TierId, Fx> = {
         shake(name, 3, 220);
         for (let i = 0; i < 10; i++) {
           const a = (i / 10) * Math.PI * 2;
-          chip(layer, r.x + r.w / 2, r.y + r.h / 2 - 6, { color: i % 3 ? '#ffe25a' : '#ffffff', text: i % 2 ? '1' : '0', dx: Math.cos(a) * r.w * 0.55, dy: Math.sin(a) * 26 - 10, dur: 800, delay: i * 15 });
+          chip(layer, r.x + r.w / 2, r.y + r.h / 2 - 6, { color: i % 3 ? YELLOW : '#ffffff', text: i % 2 ? '1' : '0', dx: Math.cos(a) * r.w * 0.55, dy: Math.sin(a) * 26 - 10, dur: 800, delay: i * 15 });
         }
       }, 600);
     },

@@ -2,6 +2,7 @@ import { reducedMotion } from '#src/looks';
 import type { Scene } from '#src/render/scene';
 import { renderGlitchLine } from './dom';
 import { clamp, clamp01, smoothstep } from '#src/math/scalar';
+import { AMBER, BLUE, CREAM, CYAN, GRAY, MAGENTA, MINT, NIGHT_3, NIGHT_6, NIGHT_7, NIGHT_8, NIGHT_9, YELLOW } from '#src/palette';
 
 export type TableCheckAnim = 'squint' | 'ledger' | 'wiretap';
 export type TableCheckOutcome = 'accept' | 'reject';
@@ -30,8 +31,8 @@ function hourglassSvg(): SVGSVGElement {
   svg.innerHTML =
     '<path fill="#000" d="M0 0h9v2H8v2H7v1H6v1h1v1h1v2h1v2H0V9h1V7h1V6h1V5H2V4H1V2H0z"/>' +
     '<path fill="#ffcf5a" d="M1 1h7v1H1zm0 8h7v1H1z"/>' +
-    '<path fill="#ebe6d6" d="M2 2h5v1H6v1H5v1H4V4H3V3H2zm2 4h1v1h1v1h1v1H2V8h1V7h1z"/>' +
-    '<path fill="#ffb000" d="M3 3h3v1H5v1H4V4H3zm1 4h1v1h1v1H3V8h1z"/>';
+    `<path fill="${CREAM}" d="M2 2h5v1H6v1H5v1H4V4H3V3H2zm2 4h1v1h1v1h1v1H2V8h1V7h1z"/>` +
+    `<path fill="${AMBER}" d="M3 3h3v1H5v1H4V4H3zm1 4h1v1h1v1H3V8h1z"/>`;
   return svg;
 }
 
@@ -55,37 +56,37 @@ function dottybaseSvg(anim: TableCheckAnim): SVGSVGElement {
       ? `<g class="tc-prop tc-prop-ledger">
           <rect x="29" y="24" width="17" height="14" fill="#000"/>
           <rect x="30" y="25" width="15" height="12" fill="#3a2f52"/>
-          <rect x="31" y="26" width="6" height="10" fill="#ebe6d6"/>
+          <rect x="31" y="26" width="6" height="10" fill="${CREAM}"/>
           <rect x="38" y="26" width="6" height="10" fill="#dcd6c4"/>
           <rect x="37" y="26" width="1" height="10" fill="#594d75"/>
-          <rect x="32" y="28" width="4" height="1" fill="#4f4861"/>
-          <rect x="32" y="30" width="3" height="1" fill="#8fb7ff"/>
-          <rect x="32" y="32" width="4" height="1" fill="#4f4861"/>
-          <rect x="39" y="28" width="4" height="1" fill="#4f4861"/>
-          <rect x="39" y="30" width="3" height="1" fill="#ffb000"/>
-          <rect x="39" y="32" width="4" height="1" fill="#4f4861"/>
+          <rect x="32" y="28" width="4" height="1" fill="${NIGHT_9}"/>
+          <rect x="32" y="30" width="3" height="1" fill="${BLUE}"/>
+          <rect x="32" y="32" width="4" height="1" fill="${NIGHT_9}"/>
+          <rect x="39" y="28" width="4" height="1" fill="${NIGHT_9}"/>
+          <rect x="39" y="30" width="3" height="1" fill="${AMBER}"/>
+          <rect x="39" y="32" width="4" height="1" fill="${NIGHT_9}"/>
         </g>`
       : anim === 'wiretap'
         ? `<g class="tc-prop tc-prop-wiretap">
             <rect x="32" y="30" width="3" height="2" fill="#000"/>
-            <rect x="34" y="29" width="3" height="2" fill="#5fd3e0"/>
+            <rect x="34" y="29" width="3" height="2" fill="${CYAN}"/>
             <rect x="36" y="22" width="4" height="9" fill="#000"/>
-            <rect x="37" y="23" width="2" height="7" fill="#4f4861"/>
-            <rect x="37" y="24" width="2" height="2" fill="#ffb000"/>
+            <rect x="37" y="23" width="2" height="7" fill="${NIGHT_9}"/>
+            <rect x="37" y="24" width="2" height="2" fill="${AMBER}"/>
             <rect x="37" y="16" width="2" height="6" fill="#000"/>
-            <rect x="38" y="15" width="1" height="7" fill="#ebe6d6"/>
-            <rect class="tc-spark-tip" x="36" y="13" width="5" height="2" fill="#5fd3e0"/>
+            <rect x="38" y="15" width="1" height="7" fill="${CREAM}"/>
+            <rect class="tc-spark-tip" x="36" y="13" width="5" height="2" fill="${CYAN}"/>
             <rect class="tc-spark-tip" x="38" y="11" width="1" height="6" fill="#d8ffe4"/>
           </g>`
         : `<g class="tc-prop tc-prop-loupe">
             <rect x="24" y="11" width="11" height="11" fill="#000"/>
-            <rect x="25" y="12" width="9" height="9" fill="#ffb000"/>
+            <rect x="25" y="12" width="9" height="9" fill="${AMBER}"/>
             <rect x="26" y="13" width="7" height="7" fill="#0b0a12"/>
-            <rect x="27" y="14" width="5" height="5" fill="#5fd3e0"/>
+            <rect x="27" y="14" width="5" height="5" fill="${CYAN}"/>
             <rect x="29" y="15" width="2" height="3" fill="#0b0a12"/>
             <rect x="27" y="14" width="1" height="1" fill="#ffffff"/>
             <rect x="33" y="21" width="3" height="7" fill="#000"/>
-            <rect x="34" y="21" width="1" height="6" fill="#8b8598"/>
+            <rect x="34" y="21" width="1" height="6" fill="${GRAY}"/>
           </g>`;
 
   svg.innerHTML = `
@@ -98,18 +99,18 @@ function dottybaseSvg(anim: TableCheckAnim): SVGSVGElement {
     <!-- SIDE-PROFILE POSE (facing left; used for clunky cartoony skipping in and out) -->
     <g class="tc-pose-side">
       <g class="tc-dust">
-        <rect x="36" y="41" width="5" height="3" fill="#8b8598"/>
+        <rect x="36" y="41" width="5" height="3" fill="${GRAY}"/>
         <rect x="40" y="39" width="3" height="2" fill="#cfcbd8"/>
         <rect x="33" y="43" width="3" height="2" fill="#544e66"/>
       </g>
 
       <g class="tc-tail">
         <rect x="31" y="33" width="6" height="2" fill="#000"/>
-        <rect x="32" y="33" width="5" height="1" fill="#4f4861"/>
+        <rect x="32" y="33" width="5" height="1" fill="${NIGHT_9}"/>
         <rect x="36" y="31" width="5" height="3" fill="#000"/>
-        <rect x="37" y="32" width="3" height="1" fill="#8b8598"/>
+        <rect x="37" y="32" width="3" height="1" fill="${GRAY}"/>
         <rect x="40" y="29" width="3" height="3" fill="#000"/>
-        <rect x="41" y="30" width="1" height="1" fill="#ffb000"/>
+        <rect x="41" y="30" width="1" height="1" fill="${AMBER}"/>
       </g>
 
       <!-- Extended far leg (behind; shares hip axis with near leg for clean 3D passing gait) -->
@@ -118,25 +119,25 @@ function dottybaseSvg(anim: TableCheckAnim): SVGSVGElement {
         <rect x="23" y="35" width="3" height="8" fill="#322d40"/>
         <rect x="24" y="38" width="1" height="1" fill="#544e66"/>
         <rect x="18" y="42" width="9" height="4" fill="#000"/>
-        <rect x="19" y="43" width="7" height="2" fill="#1e1a29"/>
+        <rect x="19" y="43" width="7" height="2" fill="${NIGHT_6}"/>
         <rect x="19" y="43" width="2" height="1" fill="#b87600"/>
       </g>
 
       <!-- Extended near leg (front) -->
       <g class="tc-sleg-f">
         <rect x="20" y="34" width="5" height="10" fill="#000"/>
-        <rect x="21" y="35" width="3" height="8" fill="#4f4861"/>
-        <rect x="22" y="38" width="1" height="1" fill="#8b8598"/>
+        <rect x="21" y="35" width="3" height="8" fill="${NIGHT_9}"/>
+        <rect x="22" y="38" width="1" height="1" fill="${GRAY}"/>
         <rect x="16" y="42" width="9" height="4" fill="#000"/>
         <rect x="17" y="43" width="7" height="2" fill="#2a2538"/>
-        <rect x="17" y="43" width="2" height="1" fill="#ffb000"/>
+        <rect x="17" y="43" width="2" height="1" fill="${AMBER}"/>
       </g>
 
       <g class="tc-side-upper">
         <!-- Extended far arm (seated at shoulder height y=28 behind torso) -->
         <g class="tc-sarm-b">
           <rect x="20" y="28" width="5" height="10" fill="#000"/>
-          <rect x="21" y="29" width="3" height="7" fill="#39334a"/>
+          <rect x="21" y="29" width="3" height="7" fill="${NIGHT_8}"/>
           <rect x="20" y="35" width="5" height="3" fill="#000"/>
           <rect x="21" y="36" width="3" height="2" fill="#cfcbd8"/>
         </g>
@@ -145,10 +146,10 @@ function dottybaseSvg(anim: TableCheckAnim): SVGSVGElement {
         <g class="tc-side-torso">
           <rect x="17" y="25" width="14" height="11" fill="#000"/>
           <rect x="18" y="26" width="12" height="9" fill="#2a2538"/>
-          <rect x="18" y="26" width="12" height="1" fill="#4f4861"/>
+          <rect x="18" y="26" width="12" height="1" fill="${NIGHT_9}"/>
           <rect x="18" y="28" width="2" height="6" fill="#181522"/>
-          <rect x="19" y="29" width="1" height="1" fill="#ffb000"/>
-          <rect x="19" y="32" width="1" height="1" fill="#8fb7ff"/>
+          <rect x="19" y="29" width="1" height="1" fill="${AMBER}"/>
+          <rect x="19" y="32" width="1" height="1" fill="${BLUE}"/>
         </g>
 
         <!-- Side-profile CRT Head (no eyes visible; multi-color phosphor glow spill in front) -->
@@ -156,40 +157,40 @@ function dottybaseSvg(anim: TableCheckAnim): SVGSVGElement {
           <g class="tc-ant tc-ant-l">
             <rect x="26" y="3" width="2" height="5" fill="#000"/>
             <rect x="28" y="1" width="3" height="3" fill="#000"/>
-            <rect x="27" y="4" width="1" height="4" fill="#8b8598"/>
-            <rect x="29" y="2" width="2" height="1" fill="#ffb000"/>
+            <rect x="27" y="4" width="1" height="4" fill="${GRAY}"/>
+            <rect x="29" y="2" width="2" height="1" fill="${AMBER}"/>
           </g>
           <g class="tc-ant tc-ant-r">
             <rect x="22" y="4" width="2" height="4" fill="#000"/>
             <rect x="24" y="2" width="3" height="3" fill="#000"/>
-            <rect x="23" y="5" width="1" height="3" fill="#8b8598"/>
-            <rect x="25" y="3" width="2" height="1" fill="#5fd3e0"/>
+            <rect x="23" y="5" width="1" height="3" fill="${GRAY}"/>
+            <rect x="25" y="3" width="2" height="1" fill="${CYAN}"/>
           </g>
 
           <rect x="11" y="7" width="17" height="19" fill="#000"/>
           <rect x="27" y="10" width="8" height="13" fill="#000"/>
-          <rect x="12" y="8" width="15" height="17" fill="#39334a"/>
+          <rect x="12" y="8" width="15" height="17" fill="${NIGHT_8}"/>
           <rect x="12" y="8" width="15" height="2" fill="#544e66"/>
           <rect x="27" y="11" width="7" height="11" fill="#2a2538"/>
-          <rect x="29" y="13" width="3" height="1" fill="#131118"/>
-          <rect x="29" y="15" width="3" height="1" fill="#131118"/>
-          <rect x="29" y="17" width="3" height="1" fill="#131118"/>
-          <rect x="29" y="19" width="3" height="1" fill="#131118"/>
+          <rect x="29" y="13" width="3" height="1" fill="${NIGHT_3}"/>
+          <rect x="29" y="15" width="3" height="1" fill="${NIGHT_3}"/>
+          <rect x="29" y="17" width="3" height="1" fill="${NIGHT_3}"/>
+          <rect x="29" y="19" width="3" height="1" fill="${NIGHT_3}"/>
           <rect x="20" y="14" width="4" height="4" fill="#181522"/>
-          <rect x="21" y="15" width="2" height="2" fill="#8b8598"/>
-          <rect class="tc-led" x="14" y="23" width="2" height="1" fill="#ffb000"/>
+          <rect x="21" y="15" width="2" height="2" fill="${GRAY}"/>
+          <rect class="tc-led" x="14" y="23" width="2" height="1" fill="${AMBER}"/>
 
           <!-- Curved front CRT glass edge + multi-color phosphor glow spill -->
           <rect x="10" y="10" width="3" height="12" fill="#000"/>
           <rect x="10" y="11" width="2" height="10" fill="#182230"/>
-          <rect x="10" y="12" width="1" height="8" fill="#5fd3e0"/>
+          <rect x="10" y="12" width="1" height="8" fill="${CYAN}"/>
           <g class="tc-side-glow">
-            <rect x="8" y="11" width="2" height="3" fill="#5fd3e0" opacity="0.55"/>
-            <rect x="7" y="14" width="3" height="3" fill="#ffb000" opacity="0.45"/>
-            <rect x="8" y="17" width="2" height="3" fill="#ff6ad5" opacity="0.45"/>
-            <rect x="5" y="13" width="2" height="2" fill="#7ee0a1" opacity="0.32"/>
-            <rect x="5" y="16" width="2" height="2" fill="#5fd3e0" opacity="0.28"/>
-            <rect x="3" y="14" width="2" height="3" fill="#ffe25a" opacity="0.18"/>
+            <rect x="8" y="11" width="2" height="3" fill="${CYAN}" opacity="0.55"/>
+            <rect x="7" y="14" width="3" height="3" fill="${AMBER}" opacity="0.45"/>
+            <rect x="8" y="17" width="2" height="3" fill="${MAGENTA}" opacity="0.45"/>
+            <rect x="5" y="13" width="2" height="2" fill="${MINT}" opacity="0.32"/>
+            <rect x="5" y="16" width="2" height="2" fill="${CYAN}" opacity="0.28"/>
+            <rect x="3" y="14" width="2" height="3" fill="${YELLOW}" opacity="0.18"/>
           </g>
         </g>
 
@@ -199,7 +200,7 @@ function dottybaseSvg(anim: TableCheckAnim): SVGSVGElement {
           <rect x="22" y="29" width="4" height="7" fill="#544e66"/>
           <rect x="23" y="30" width="2" height="2" fill="#78708f"/>
           <rect x="21" y="35" width="5" height="3" fill="#000"/>
-          <rect x="22" y="36" width="3" height="2" fill="#ebe6d6"/>
+          <rect x="22" y="36" width="3" height="2" fill="${CREAM}"/>
         </g>
       </g>
     </g>
@@ -208,59 +209,59 @@ function dottybaseSvg(anim: TableCheckAnim): SVGSVGElement {
     <g class="tc-pose-front">
       <g class="tc-tail">
         <rect x="9" y="34" width="5" height="2" fill="#000"/>
-        <rect x="10" y="34" width="4" height="1" fill="#4f4861"/>
+        <rect x="10" y="34" width="4" height="1" fill="${NIGHT_9}"/>
         <rect x="6" y="32" width="4" height="3" fill="#000"/>
-        <rect x="7" y="33" width="2" height="1" fill="#8b8598"/>
+        <rect x="7" y="33" width="2" height="1" fill="${GRAY}"/>
         <rect x="4" y="30" width="3" height="3" fill="#000"/>
-        <rect x="5" y="31" width="1" height="1" fill="#ffb000"/>
+        <rect x="5" y="31" width="1" height="1" fill="${AMBER}"/>
       </g>
 
       <!-- Extended front legs -->
       <g class="tc-leg tc-leg-l">
         <rect x="16" y="34" width="5" height="9" fill="#000"/>
-        <rect x="17" y="35" width="3" height="7" fill="#4f4861"/>
-        <rect x="18" y="38" width="1" height="1" fill="#8b8598"/>
+        <rect x="17" y="35" width="3" height="7" fill="${NIGHT_9}"/>
+        <rect x="18" y="38" width="1" height="1" fill="${GRAY}"/>
         <rect x="14" y="42" width="8" height="4" fill="#000"/>
         <rect x="15" y="43" width="6" height="2" fill="#2a2538"/>
-        <rect x="15" y="43" width="2" height="1" fill="#ffb000"/>
+        <rect x="15" y="43" width="2" height="1" fill="${AMBER}"/>
       </g>
       <g class="tc-leg tc-leg-r">
         <rect x="27" y="34" width="5" height="9" fill="#000"/>
-        <rect x="28" y="35" width="3" height="7" fill="#4f4861"/>
-        <rect x="29" y="38" width="1" height="1" fill="#8b8598"/>
+        <rect x="28" y="35" width="3" height="7" fill="${NIGHT_9}"/>
+        <rect x="29" y="38" width="1" height="1" fill="${GRAY}"/>
         <rect x="26" y="42" width="8" height="4" fill="#000"/>
         <rect x="27" y="43" width="6" height="2" fill="#2a2538"/>
-        <rect x="31" y="43" width="2" height="1" fill="#ffb000"/>
+        <rect x="31" y="43" width="2" height="1" fill="${AMBER}"/>
       </g>
 
       <g class="tc-upper">
         <g class="tc-arm tc-arm-l">
           <rect x="8" y="27" width="6" height="10" fill="#000"/>
-          <rect x="9" y="28" width="4" height="7" fill="#39334a"/>
+          <rect x="9" y="28" width="4" height="7" fill="${NIGHT_8}"/>
           <rect x="10" y="29" width="2" height="2" fill="#544e66"/>
           <rect x="8" y="34" width="5" height="3" fill="#000"/>
-          <rect x="9" y="35" width="3" height="2" fill="#ebe6d6"/>
+          <rect x="9" y="35" width="3" height="2" fill="${CREAM}"/>
         </g>
 
         <g class="tc-torso">
           <rect x="14" y="26" width="20" height="10" fill="#000"/>
           <rect x="15" y="27" width="18" height="8" fill="#2a2538"/>
-          <rect x="15" y="27" width="18" height="1" fill="#4f4861"/>
+          <rect x="15" y="27" width="18" height="1" fill="${NIGHT_9}"/>
           <rect x="19" y="27" width="10" height="2" fill="#181522"/>
-          <rect x="23" y="28" width="2" height="1" fill="#ffb000"/>
+          <rect x="23" y="28" width="2" height="1" fill="${AMBER}"/>
           <rect x="18" y="30" width="12" height="5" fill="#0b0a12"/>
-          <rect class="tc-bar tc-bar-1" x="19" y="31" width="10" height="1" fill="#8fb7ff"/>
-          <rect class="tc-bar tc-bar-2" x="19" y="32" width="8" height="1" fill="#7ee0a1"/>
-          <rect class="tc-bar tc-bar-3" x="19" y="33" width="10" height="1" fill="#ffb000"/>
-          <rect class="tc-bar tc-bar-4" x="19" y="34" width="6" height="1" fill="#ff6ad5"/>
+          <rect class="tc-bar tc-bar-1" x="19" y="31" width="10" height="1" fill="${BLUE}"/>
+          <rect class="tc-bar tc-bar-2" x="19" y="32" width="8" height="1" fill="${MINT}"/>
+          <rect class="tc-bar tc-bar-3" x="19" y="33" width="10" height="1" fill="${AMBER}"/>
+          <rect class="tc-bar tc-bar-4" x="19" y="34" width="6" height="1" fill="${MAGENTA}"/>
         </g>
 
         <g class="tc-arm tc-arm-r">
           <rect x="34" y="27" width="6" height="10" fill="#000"/>
-          <rect x="35" y="28" width="4" height="7" fill="#39334a"/>
+          <rect x="35" y="28" width="4" height="7" fill="${NIGHT_8}"/>
           <rect x="36" y="29" width="2" height="2" fill="#544e66"/>
           <rect x="35" y="34" width="5" height="3" fill="#000"/>
-          <rect x="36" y="35" width="3" height="2" fill="#ebe6d6"/>
+          <rect x="36" y="35" width="3" height="2" fill="${CREAM}"/>
         </g>
 
         <!-- High-res CRT Head -->
@@ -268,30 +269,30 @@ function dottybaseSvg(anim: TableCheckAnim): SVGSVGElement {
           <g class="tc-ant tc-ant-l">
             <rect x="14" y="2" width="2" height="4" fill="#000"/>
             <rect x="16" y="4" width="2" height="4" fill="#000"/>
-            <rect x="15" y="3" width="1" height="2" fill="#8b8598"/>
-            <rect x="17" y="5" width="1" height="3" fill="#8b8598"/>
-            <rect class="tc-ant-tip" x="13" y="1" width="3" height="2" fill="#ffb000"/>
+            <rect x="15" y="3" width="1" height="2" fill="${GRAY}"/>
+            <rect x="17" y="5" width="1" height="3" fill="${GRAY}"/>
+            <rect class="tc-ant-tip" x="13" y="1" width="3" height="2" fill="${AMBER}"/>
           </g>
           <g class="tc-ant tc-ant-r">
             <rect x="32" y="2" width="2" height="4" fill="#000"/>
             <rect x="30" y="4" width="2" height="4" fill="#000"/>
-            <rect x="32" y="3" width="1" height="2" fill="#8b8598"/>
-            <rect x="30" y="5" width="1" height="3" fill="#8b8598"/>
-            <rect class="tc-ant-tip" x="32" y="1" width="3" height="2" fill="#5fd3e0"/>
+            <rect x="32" y="3" width="1" height="2" fill="${GRAY}"/>
+            <rect x="30" y="5" width="1" height="3" fill="${GRAY}"/>
+            <rect class="tc-ant-tip" x="32" y="1" width="3" height="2" fill="${CYAN}"/>
           </g>
 
           <rect x="10" y="7" width="28" height="20" fill="#000"/>
-          <rect x="11" y="8" width="26" height="18" fill="#39334a"/>
+          <rect x="11" y="8" width="26" height="18" fill="${NIGHT_8}"/>
           <rect x="11" y="8" width="26" height="2" fill="#544e66"/>
-          <rect x="11" y="24" width="26" height="2" fill="#242030"/>
+          <rect x="11" y="24" width="26" height="2" fill="${NIGHT_7}"/>
           <rect x="15" y="8" width="2" height="1" fill="#181522"/>
           <rect x="19" y="8" width="2" height="1" fill="#181522"/>
           <rect x="23" y="8" width="2" height="1" fill="#181522"/>
           <rect x="27" y="8" width="2" height="1" fill="#181522"/>
           <rect x="31" y="8" width="2" height="1" fill="#181522"/>
           <rect x="38" y="13" width="2" height="5" fill="#000"/>
-          <rect x="38" y="14" width="1" height="3" fill="#8b8598"/>
-          <rect class="tc-led" x="33" y="24" width="2" height="1" fill="#ffb000"/>
+          <rect x="38" y="14" width="1" height="3" fill="${GRAY}"/>
+          <rect class="tc-led" x="33" y="24" width="2" height="1" fill="${AMBER}"/>
           <rect x="13" y="24" width="6" height="1" fill="#181522"/>
 
           <rect x="13" y="10" width="22" height="13" fill="#000"/>
@@ -305,13 +306,13 @@ function dottybaseSvg(anim: TableCheckAnim): SVGSVGElement {
           <g class="tc-eyes">
             <g class="tc-eye tc-eye-l">
               <rect class="tc-eye-rim" x="15" y="12" width="8" height="8" fill="#000"/>
-              <rect class="tc-eye-bg" x="16" y="13" width="6" height="6" fill="#5fd3e0"/>
+              <rect class="tc-eye-bg" x="16" y="13" width="6" height="6" fill="${CYAN}"/>
               <rect class="tc-pupil" x="18" y="14" width="2" height="4" fill="#0b0a12"/>
               <rect class="tc-glint" x="17" y="14" width="1" height="1" fill="#ffffff"/>
             </g>
             <g class="tc-eye tc-eye-r">
               <rect class="tc-eye-rim" x="25" y="12" width="8" height="8" fill="#000"/>
-              <rect class="tc-eye-bg" x="26" y="13" width="6" height="6" fill="#5fd3e0"/>
+              <rect class="tc-eye-bg" x="26" y="13" width="6" height="6" fill="${CYAN}"/>
               <rect class="tc-pupil" x="28" y="14" width="2" height="4" fill="#0b0a12"/>
               <rect class="tc-glint" x="27" y="14" width="1" height="1" fill="#ffffff"/>
             </g>

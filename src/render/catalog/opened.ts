@@ -1,3 +1,4 @@
+import { RARITY_INK } from '#src/palette';
 import {
   BoxGeometry, ClampToEdgeWrapping, CylinderGeometry, Euler, ExtrudeGeometry, Group, Matrix4, Mesh, MeshBasicMaterial, MeshStandardMaterial, type Object3D, PlaneGeometry, Quaternion, Shape, type Texture,
   Vector3,
@@ -10,7 +11,7 @@ import { Missing } from '#src/render/models/missing';
 import castPlates from '#src/render/models/cast-plates.json';
 import { CARD, type Figure, FRONT, type Front, type Fronts, type Key, need, plainTexture, soul, STAGE, type Tab } from './front';
 import { block, type Pen2D, sheet, texture, thing } from './kit';
-import { badge, fitted, INK, inTwo, paper, type Picture, RARITY, RED, run, SERIF, torn, TYPED } from './paper';
+import { badge, fitted, INK, inTwo, paper, type Picture, RED, run, SERIF, torn, TYPED } from './paper';
 import { penWidth, write, writeLines } from './pen';
 import { picture, type Stuff } from './stuff';
 import { ownWear, reseed, scuff } from './wear';
@@ -531,7 +532,7 @@ export class Opened {
     }
     if (page.rarity) {
       const word = page.rarity, seed = Math.floor(hashString(`${page.key}h`) * 5), size = U * 1.75, from = U * 2.3, long = from + penWidth(g, word, size, seed);
-      g.fillStyle = RARITY[word].pale;
+      g.fillStyle = RARITY_INK[word].pale;
       g.beginPath();
       for (const [px, py] of [[-0.3 * U, -1.15 * U], [long + 0.6 * U, -1.3 * U], [long + 0.5 * U, 0.45 * U], [-0.2 * U, 0.6 * U]] as const) g.lineTo(x + px, y + py);
       g.fill();

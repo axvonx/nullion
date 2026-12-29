@@ -4,6 +4,7 @@ import { text } from '#src/text';
 import { pixelIcon } from './pixel-icon';
 import { wordmarkCanvas } from './wordmark';
 import './menu.css';
+import { CORAL } from '#src/palette';
 
 /**
  * The menu (owner, 2026-12-07; docs/gameplay-ui.md): a ≡ icon key at the left of the top bar, or Esc, opens a
@@ -41,7 +42,7 @@ const BARS = ['         ', '#########', '#########', '         ', '#########', '
 /** Below this share of the answer time left, the menu's clock turns red, like the watchdog (hud.ts LOW_TIME). */
 const LOW_SHARE = 0.25;
 const CLOCK_SCALE = 9;
-const LOW_FILL = '#ff5f7a';
+const LOW_FILL = CORAL;
 
 type Armed = 'restart' | 'abort' | 'back' | null;
 

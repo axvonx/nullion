@@ -4,6 +4,7 @@ import { cssOf, mixRgb, rgbOf } from '#src/math/color';
 import { easeOutQuart, heave, spring } from '#src/math/ease';
 import { hashSin } from '#src/math/hash';
 import { clamp01, lerp, ramp } from '#src/math/scalar';
+import { AMBER, GRAY, VIOLET } from '#src/palette';
 
 /**
  * How the intro moves (docs/intro.md): text as cells (the fonts' own pixels), and the Beam style, where letters are
@@ -12,9 +13,7 @@ import { clamp01, lerp, ramp } from '#src/math/scalar';
  */
 
 export const INK = WORDMARK_FILL;
-export const DIM = '#8b8598';
-export const AMBER = '#ffb000';
-export const VIOLET = '#c58bff';
+export const DIM = GRAY;
 
 export type Box = readonly [x: number, y: number, w: number, h: number];
 export type Ctx = CanvasRenderingContext2D;

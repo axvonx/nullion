@@ -7,6 +7,7 @@ import { placeholderViews } from './achievement-placeholders';
 import type { HatId } from '#src/ui/player-icon';
 import { DEFAULT_BRACKET } from '#src/ui/player-icon';
 import { rng } from '#src/math/hash';
+import { YELLOW } from '#src/palette';
 
 /**
  * Made-up profile content for the debug player menu. Cosmetics, consumables and tapes have no real system yet, so
@@ -73,7 +74,7 @@ const HAT_ITEMS: CosmeticItem<HatId | null>[] = [
 const BRACKET_ITEMS: CosmeticItem<string>[] = [
   { id: 'amber', name: 'Amber', value: DEFAULT_BRACKET, status: 'owned' },
   { id: 'phosphor', name: 'Phosphor', value: '#4cd97b', status: 'owned', note: 'From Hypervisor' },
-  { id: 'bitflip', name: 'Bit Flip', value: '#ffe25a', status: 'owned', note: 'From Cosmic ray' },
+  { id: 'bitflip', name: 'Bit Flip', value: YELLOW, status: 'owned', note: 'From Cosmic ray' },
   { id: 'locked-bracket', name: 'locked', value: '#3e384b', status: 'locked' },
 ];
 

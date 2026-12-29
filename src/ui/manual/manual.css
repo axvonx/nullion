@@ -49,7 +49,7 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
   font: 14px/1.08 var(--serif); text-align: center; cursor: pointer; box-shadow: 0 1px 0 #cdb98f, 1px 3px 5px rgba(15, 5, 0, 0.65); touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .mn .mn-it.is-common { --mark: transparent; }
 /* Its rarity in ink: the highlighter's colours (.mn-hl) are too pale for a line this thin. */
-.mn .mn-it.is-uncommon { --mark: #3fae68; } .mn .mn-it.is-rare { --mark: #9a5fd0; } .mn .mn-it.is-epic { --mark: #3f8fd8; } .mn .mn-it.is-legendary { --mark: #1fae9d; } .mn .mn-it.is-mythic { --mark: #e0527f; }
+.mn .mn-it.is-uncommon { --mark: var(--r-uncommon); } .mn .mn-it.is-rare { --mark: var(--r-rare); } .mn .mn-it.is-epic { --mark: var(--r-epic); } .mn .mn-it.is-legendary { --mark: var(--r-legendary); } .mn .mn-it.is-mythic { --mark: var(--r-mythic); }
 .mn-it-pic { flex: none; display: grid; place-items: center; width: 100%; height: 72px; }
 .mn-it-pic > :is(img, canvas) { display: block; image-rendering: pixelated; }
 .mn-it-name { flex: 1; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; max-height: 31px; overflow: hidden; overflow-wrap: anywhere; }

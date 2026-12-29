@@ -67,7 +67,7 @@
   border-bottom: 1px solid #221f2b;
   cursor: pointer;
 }
-.desk-hit:hover, .desk-hit:focus-visible { background: #1a1722; color: var(--signal); }
+.desk-hit:hover, .desk-hit:focus-visible { background: var(--night-5); color: var(--signal); }
 
 .desk-prompt {
   flex: none;
