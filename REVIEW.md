@@ -1,6 +1,6 @@
 # Owner review queue
 
-Updated 2026-12-28 (0.50.2-alpha). Only what is open and yours to decide, most important first. Open the sheets with
+Updated 2026-12-28 (0.51.0-alpha). Only what is open and yours to decide, most important first. Open the sheets with
 `npm run review` (http://127.0.0.1:4871) or edit them by hand, then tell Claude to apply them. Claude keeps this file
 short: one line or two per item, and settled items leave it (`docs/review-sheets.md`). The long version as it stood
 before the 2026-12-28 trim, with every "veto any line" log, is `docs/archive/review-queue-2026-12-28.md`.
