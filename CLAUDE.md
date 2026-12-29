@@ -67,6 +67,8 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 
 - Invariants use `enforce()` from `src/core/enforce.ts` and throw loudly. Expected conditions are handled explicitly, never with silent defaults. Missing localStorage is an expected condition.
 - Keep game rules in `src/core` and `src/game`, free of DOM code, and test them.
+- **Group by context, sort by behavior** (owner, 2026-12-28): a folder is a part of the game, a file one job in it, with its test and stylesheet beside it. A file is worth having if it hides something or changes for its own reason; `src/style.css` only lists the sheets.
+- Imports: `./` in the same folder, else `#src/…`, never `../`. Sums, easings, hashes: `src/math/`. Shared colors: `src/palette.ts`. Look there before writing one; tests fail on a copy.
 - There is no hand-written answer set: the game, the debug build (its Events demos and `?endcard=1` play real answers from the live day's prompts) and the tests (`src/test-support/bank-set.ts`: seven approved categories loaded from `bank/`) all use the real answer bank. A test that names an answer names a real one.
 
 ## Research

@@ -43,6 +43,7 @@ Everything below was checked at a phone's size on a computer only.
 
 ## Feel checks on a computer
 
+- **The re-encoded sounds** (2026-12-29, FLAC to AAC): with headphones, do the critters, props and ways down still sound right? Sharp hits would show it first.
 - **First-run intro:** in a private window. Listen above all: its small sounds were levelled by measurement, not by ear.
 - **Long dives:** about 0.2 s in each room between. Long enough? The longest take 10 s in the daily, 20 to 25 s in deep Endless, with no way to skip.
 - **Endless:** do the first prompts feel easy enough, does each stretch's topic fit its layer, and is 55% home topics right? Also its pacing, the teleport card, the history bar past 14 rounds, and hearts.
