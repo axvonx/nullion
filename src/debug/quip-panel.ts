@@ -1,5 +1,5 @@
 import { TIERS } from '#src/core/tiers';
-import type { QuipDecision, QuipKind, QuipTier } from '#src/game/quip-engine';
+import type { DimDebugRow, DimKey, OneOffKey, QuipDecision, QuipKey, QuipKind, QuipTier, StakesKey } from '#src/game/quip-engine';
 import type { DynamicQuipsController } from '#src/ui/dynamic-quips';
 import type { DebugHooks } from './menu';
 
@@ -12,7 +12,8 @@ const KIND_LABELS: Record<QuipKind, string> = {
   'one-off': 'One-Off',
 };
 
-const KEY_LABELS: Record<string, string> = {
+type SingleKey = DimKey | StakesKey | OneOffKey | DimDebugRow['pole'];
+const KEY_LABELS: Record<SingleKey, string> = {
   shallow: 'Shallow',
   deep: 'Deep',
   'break-up': 'Break Up',
@@ -33,7 +34,6 @@ const KEY_LABELS: Record<string, string> = {
   'milestone-uarch': 'Microarchitecture Milestone',
   'milestone-landauer': 'Landauer Limit Milestone',
   'deleted-better': 'Deleted Better Draft',
-  'hint-baiter': 'Hint-Baiter',
   'autocorrect-rescue': 'Fuzzy Rescue',
   'duplicate-freeze': 'Duplicate Freeze',
   'sub-2s-sniper': 'Sub-2s Sniper',
@@ -49,7 +49,7 @@ function tierLabel(tier: QuipTier): string {
   return tier === 'timeout' ? 'Timeout' : TIERS[tier].name;
 }
 
-function keyLabel(key: string): string {
+function keyLabel(key: QuipKey | DimDebugRow['pole']): string {
   if (key.startsWith('neutral:')) {
     const t = key.slice('neutral:'.length) as QuipTier;
     return `Neutral (${tierLabel(t)})`;
@@ -57,10 +57,10 @@ function keyLabel(key: string): string {
   if (key.includes('+')) {
     return key
       .split('+')
-      .map((part) => KEY_LABELS[part] ?? part)
+      .map((part) => KEY_LABELS[part as DimKey])
       .join(' + ');
   }
-  return KEY_LABELS[key] ?? key;
+  return KEY_LABELS[key as SingleKey];
 }
 
 function esc(s: string): string {
