@@ -255,7 +255,7 @@
 | video-game-console-1990s | Name a video game console from the 1990s | hardware-security-history | approved | 48 | 44 | 1 |
 | web-attack | Name an attack on web applications | hardware-security-history | approved | 202 | 200 | 0 |
 | win32-api-function | Name a Windows API function | hardware-security-history | approved | 3424 | 3423 | 63 |
-| woman-in-computing | Name a woman in computing | hardware-security-history | approved | 1770 | 1769 | 2 |
+| woman-in-computing | Name a woman in computing | hardware-security-history | approved | 1958 | 1957 | 2 |
 | x86-cpu-feature-flag | Name an x86 CPU feature flag | hardware-security-history | approved | 277 | 276 | 1 |
 | x86-instruction | Name an x86 instruction | hardware-security-history | approved | 1072 | 1070 | 0 |
 | apache-project | Name an Apache Software Foundation project | languages-tools | approved | 331 | 330 | 0 |

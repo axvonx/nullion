@@ -17,7 +17,6 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - Ruth Leach Amonette (suggested: heisenbug) — IBM HR executive, not computing work
-- Safra Catz (suggested: leak) — Finance executive; article classifies her only as businesswoman
 - Angela Beesley Starling (suggested: heisenbug) — No own article; Wikia co-founder, not a computing role
 - Clare Adamson (suggested: heisenbug) — Scottish politician, MSP, not computing
 - Arati Prabhakar (suggested: race) — Applied physicist and policy leader; not classified in computing
@@ -72,7 +71,6 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 ## 2026-12-25
 
-- Suki Lee (suggested: heisenbug) — the precision check: Listed only as a women video game designer category entry; unsure she is classified in computing/programming, and may be a namesake. Not confident.
 
 ## 2026-12-31
 
@@ -82,7 +80,6 @@ From Wikipedia's categories of women in computing and Wikidata occupations (`scr
 - Abibatou Traoré (suggested: heisenbug) — Writer and UN official, not known for computing
 - Adriana de Souza e Silva (suggested: heisenbug) — Communication professor and writer, not computing
 - Agnes Meyer Driscoll (suggested: heisenbug) — Cryptographer; article places her in codebreaking, not computing
-- Aicha Evans (suggested: heisenbug) — Business executive; article classifies her as businessperson
 - Ailsa Maxwell (suggested: heisenbug) — Bletchley code breaker and historian, not computing
 - Aimee Van Wynsberghe (suggested: heisenbug) — AI ethicist and philosopher, not computing work
 - Akiko Gono (suggested: heisenbug) — Trade unionist, not known for computing
@@ -160,7 +157,6 @@ From Wikipedia's categories of women in computing and Wikidata occupations (`scr
 - Caroline Litzenberger (suggested: heisenbug) — Historian, not known for computing.
 - Carolyn Beck (suggested: heisenbug) — Industrial and systems engineer on control; not placed in computing.
 - Carolyn Taylor (suggested: heisenbug) — Television presenter, not computing.
-- Caterina Fake (suggested: heisenbug) — Entrepreneur; Flickr cofounder, classified as businesswoman.
 - Catherine Caughey (suggested: heisenbug) — Bletchley codebreaker and diarist, not computing.
 - Catherine Dufour (suggested: heisenbug) — Science fiction writer.
 - Catherine E. Delahodde (suggested: heisenbug) — Astronomer.
@@ -173,7 +169,6 @@ From Wikipedia's categories of women in computing and Wikidata occupations (`scr
 - Cecilia Clementi (suggested: heisenbug) — Biophysicist and computational biologist, not computing proper.
 - Cecilia D'Anastasio (suggested: heisenbug) — Video game journalist.
 - Chelsea Manning (suggested: heisenbug) — Known as whistleblower and activist, article places her outside computing.
-- Cher Wang (suggested: heisenbug) — Entrepreneur and HTC founder, article classes her as businesswoman.
 - Cherprang Areekul (suggested: heisenbug) — Thai idol singer, not in computing.
 - Cheryl L. Shavers (suggested: heisenbug) — Chemist and government official, known outside computing.
 - Ching-chih Chen (suggested: heisenbug) — Librarian and information scientist, not computing per article.
@@ -291,7 +286,6 @@ From Wikipedia's categories of women in computing and Wikidata occupations (`scr
 - Jascha Franklin-Hodge (suggested: heisenbug) — Civil servant and CTO; not a computer scientist per article.
 - Jasia Reichardt (suggested: heisenbug) — Art critic and curator; not computing.
 - Jean Argles (suggested: heisenbug) — WWII code breaker; cryptography, not computing.
-- Jean Armour Polly (suggested: heisenbug) — Librarian and technology writer; internet pioneer but not computing role.
 - Jean Barker, Baroness Trumpington (suggested: heisenbug) — Politician.
 - Jean Briggs Watters (suggested: heisenbug) — WWII codebreaker and librarian; not computing.
 - Jean Pedersen (suggested: heisenbug) — Mathematician known for polyhedra; not computing.
@@ -538,7 +532,6 @@ From Wikipedia's categories of women in computing and Wikidata occupations (`scr
 - Seo Ji-soo (suggested: heisenbug) — Esports player, not computing.
 - Serene (suggested: heisenbug) — Pianist; article places her in music.
 - Sher Machado (suggested: heisenbug) — Esports organizer and streamer, not computing.
-- Sheryl Sandberg (suggested: heisenbug) — Business executive, not a computing practitioner.
 - Shili Lin (suggested: heisenbug) — Statistician, not classed in computing.
 - Shohini Ghose (suggested: heisenbug) — Quantum physicist, not classed in computing.
 - Shohreh Aghdashloo (suggested: heisenbug) — Actress.
@@ -612,3 +605,1055 @@ From Wikipedia's categories of women in computing and Wikidata occupations (`scr
 - Zeynep Tufekci (suggested: heisenbug) — Sociologist and writer, not a computing practitioner.
 - Zineb Hattab (suggested: heisenbug) — Chef, not computing.
 - Zooey Zephyr (suggested: heisenbug) — Politician and esports player, not computing.
+
+## 2026-12-31, executives
+
+Read for women who ran big technology companies.
+
+- Abbie E. Krebs-Wilkins (suggested: heisenbug) — Philanthropist; no computing work.
+- Abi Tierney (suggested: heisenbug) — Civil servant; no computing.
+- Abigail Seldin (suggested: heisenbug) — Small startup founder; no computing work of her own.
+- Abimbola Alale (suggested: heisenbug) — Businesswoman at non-technology company; no computing work.
+- Adema Sangale (suggested: heisenbug) — Consumer-goods and general executive; not a big technology company.
+- Adena Friedman (suggested: heisenbug) — Nasdaq is an exchange operator, not clearly a technology company; financial exec.
+- Aditi Avasthi (suggested: heisenbug) — Founder of small edtech startup Embibe; no computing work of her own.
+- Adriana Gascoigne (suggested: heisenbug) — Girls in Tech nonprofit founder; small, no computing work.
+- Ailie MacAdam (suggested: heisenbug) — Civil engineer in infrastructure projects.
+- Alanoud bint Hamad Al Thani (suggested: heisenbug) — Finance and royal; not computing.
+- Alex Depledge (suggested: heisenbug) — Small startup founder; no computing work of her own.
+- Alex Hanna (suggested: heisenbug) — Sociologist, classified outside computing.
+- Alexa Hirschfeld (suggested: heisenbug) — Co-founder of small startup Paperless Post; no computing work.
+- Alexa von Tobel (suggested: heisenbug) — LearnVest is small fintech; not a big technology company.
+- Alexandra Chong (suggested: heisenbug) — Small startup founder.
+- Alexandra Wilkis Wilson (suggested: heisenbug) — Small startup founder and investor.
+- Alice Bentinck (suggested: heisenbug) — Entrepreneur First co-founder; small, no own computing work.
+- Alice Huang (suggested: heisenbug) — Not known to be a big technology company; journalist background.
+- Alice M. Hoffman (suggested: heisenbug) — Civil and structural engineer.
+- Alice Taylor (suggested: heisenbug) — Small-company entrepreneur; no computing work.
+- Alicia Chong Rodriguez (suggested: heisenbug) — Bioengineer and inventor with a small startup; not computing.
+- Alisa Chumachenko (suggested: heisenbug) — Startup entrepreneur; small company, no computing work.
+- Aliza Sherman (suggested: heisenbug) — Small web startup founder and author; no computing work.
+- Allison Kirkby (suggested: heisenbug) — runs a phone network, not a technology company
+- Allison Kopf (suggested: heisenbug) — Founder of small agtech startup Artemis.
+- Alma Asay (suggested: heisenbug) — Small legal-tech startup; not known to be big.
+- Amal Hassan (suggested: heisenbug) — Small Nigerian startup founder; company not big.
+- Amanda Hesser (suggested: heisenbug) — Food writer; Food52 is not a big technology company.
+- Amanda Khozi Mukwashi (suggested: heisenbug) — UN official, not computing.
+- Amanda McKenzie (suggested: heisenbug) — Climate advocate, not computing.
+- Amanda Pritchard (suggested: heisenbug) — NHS chief executive, not computing.
+- Ambika Bumb (suggested: heisenbug) — Nanomedicine businesswoman, not computing.
+- Amina Al Rustamani (suggested: heisenbug) — Businesswoman with no computing work.
+- Amparo Moraleda Martínez (suggested: heisenbug) — Board director and regional IBM head; not a top officer of IBM.
+- Amy Banse (suggested: heisenbug) — Comcast Ventures investor and executive; not a top technology officer.
+- Amy Finnerty (suggested: heisenbug) — Media executive; not computing.
+- Amy Gleason (suggested: heisenbug) — Healthcare executive; no big technology company role known.
+- Ana Maiques (suggested: heisenbug) — CEO of small neurotech firm; no computing work.
+- Ana Mayer Kansky (suggested: heisenbug) — Chemist and chemical engineer.
+- Anamita Guha (suggested: heisenbug) — Product role at Meta, not a top officer.
+- Andra Samoa (suggested: heisenbug) — Small company, no known computing work.
+- Andrea L. Taylor (suggested: heisenbug) — Academic and HR figure, not a top technology officer.
+- Andrea Lo (suggested: heisenbug) — Small startup founder, no computing work of her own.
+- Aneva J. Yazzie (suggested: heisenbug) — Industrial engineer and politician; not computing.
+- Angela Benton (suggested: heisenbug) — Small startup founder.
+- Angela Kerins (suggested: heisenbug) — Businesswoman, not computing.
+- Angelica Ross (suggested: heisenbug) — actress who founded a small tech nonprofit
+- Anika Collier Navaroli (suggested: heisenbug) — Policy researcher and lawyer, not computing.
+- Anika Goss-Foster (suggested: heisenbug) — Nonprofit leader, no computing work.
+- Anita Schjøll Abildgaard (suggested: heisenbug) — Co-founder/CEO of Iris.ai, a small startup; not a big company.
+- Anjimile Oponyo (suggested: heisenbug) — Development worker and education administrator, not computing.
+- Ann Bowers (suggested: heisenbug) — Apple HR head, Intel; staff head, not top technology officer.
+- Ann E. Elsner (suggested: heisenbug) — Vision researcher, not computing.
+- Ann Marie Sastry (suggested: heisenbug) — Battery engineer and CEO of Amprius-type battery firm; not computing.
+- Ann Winblad (suggested: heisenbug) — Venture capitalist; her software company was small.
+- Anna Makanju (suggested: heisenbug) — Policy leader; not a top officer of a big tech company.
+- Anna Manning (suggested: heisenbug) — Financial executive, not computing.
+- Anna Stewart (suggested: heisenbug) — Business executive, no computing work.
+- Anna Tumadóttir (suggested: heisenbug) — Nonprofit CEO of Creative Commons; not a big technology company.
+- Annastasia Seebohm (suggested: heisenbug) — Small business founder, no computing work.
+- Anne Boden (suggested: heisenbug) — Starling Bank is a bank, not a big tech company; unsure of scope.
+- Anne Chow (suggested: heisenbug) — runs a phone network, not a technology company
+- Anne G. Robinson (suggested: heisenbug) — Operations researcher and executive; not computing.
+- Anne Gillespie Shaw (suggested: heisenbug) — Electrical engineer and founder; not computing.
+- Anne Jessopp (suggested: heisenbug) — Business executive, no computing work.
+- Anne L. Stevens (suggested: heisenbug) — Automotive and aerospace engineer; not computing.
+- Anne Neuberger (suggested: heisenbug) — Government cybersecurity official, not a company executive or computing worker.
+- Anne O'Leary (suggested: heisenbug) — Meta executive; not a known top officer of a big part.
+- Anne Toth (suggested: heisenbug) — Corporate director; staff roles at Google and Yahoo.
+- Annette Clayton (suggested: heisenbug) — Industrial and energy executive; not a computing role.
+- Annette Presley (suggested: heisenbug) — Founder of small NZ ISP Slingshot; no computing work.
+- Annie Turnbo Malone (suggested: heisenbug) — Cosmetics businesswoman; not computing.
+- Annie Wang (suggested: heisenbug) — Founder of small startup and magazine; not known to be big, no computing work.
+- Anousheh Ansari (suggested: heisenbug) — Space tourist and engineer; Telecom Technologies co-founder, not clearly big; no computing work.
+- Antonia Albert (suggested: heisenbug) — Economist and businesswoman; not computing.
+- Anucha Browne Sanders (suggested: heisenbug) — Basketball player and sports executive; IBM only employer.
+- April Underwood (suggested: heisenbug) — Product and business staff at Google/Twitter; no top-officer role or computing work.
+- Aracely Quispe Neira (suggested: heisenbug) — Aerospace engineer, not classified in computing; unknown small company role.
+- Arianna Huffington (suggested: heisenbug) — Founder of Huffington Post and Thrive Global; media and wellness, not big tech.
+- Arikana Chihombori-Quao (suggested: heisenbug) — Physician and diplomat; not computing.
+- Aruna Jayanthi (suggested: heisenbug) — Businesswoman; no known big technology company role or computing work.
+- Asmau Ahmed (suggested: heisenbug) — Small startup founder; no big company or computing work.
+- Audrey Cheng (suggested: heisenbug) — Entrepreneur; company not known to be big, no computing work.
+- Aura Salla (suggested: heisenbug) — Finnish politician with Meta staff job; junior technology role.
+- Ava Easton (suggested: heisenbug) — Medical researcher and charity chief executive; not computing.
+- Avid Larizadeh Duggan (suggested: heisenbug) — Founder of small startups; not known to be big, no computing work.
+- Avni Shah (suggested: heisenbug) — Google businesswoman; no known top officer role or computing work.
+- Aya Mouallem (suggested: heisenbug) — Electrical engineer and researcher; not clearly computing.
+- Aya Murakami (suggested: heisenbug) — Investor; not computing.
+- Ayah Bdeir (suggested: heisenbug) — Founder of small startup littleBits; not a big company.
+- Azita Shariati (suggested: heisenbug) — Business executive; not known to head a big technology company.
+- B. Jill Carroll (suggested: heisenbug) — Academic and businesswoman; not computing.
+- Bar Refaeli (suggested: heisenbug) — Model and actress; not computing.
+- Barbara A. Garcia (suggested: heisenbug) — Public health leader; not computing.
+- Barbara A. Jones (suggested: heisenbug) — Physicist at IBM; article places her in physics, not computing.
+- Barbara Ann DeBuono (suggested: heisenbug) — Health executive; not computing.
+- Barbara Barrett (suggested: heisenbug) — Lawyer, diplomat, politician; not computing.
+- Barbara Barungi (suggested: heisenbug) — Economist and corporate executive; not computing.
+- Barbara Birungi (suggested: heisenbug) — Ugandan technologist and executive; company not known to be big, unclear computing work.
+- Barbara Corcoran (suggested: heisenbug) — Real estate businesswoman; not computing.
+- Barbara Franklin (suggested: heisenbug) — Politician and commerce secretary; not computing.
+- Barbara Frost (suggested: heisenbug) — Charity executive; not computing.
+- Barbara Grant (suggested: heisenbug) — IBM business executive; role unclear, not known as a top officer.
+- Barbara L. Nichols (suggested: heisenbug) — Nurse and administrator; not computing.
+- Barbara Lynch (suggested: heisenbug) — Restaurateur; not computing.
+- Barbara Oliwiecka (suggested: heisenbug) — Polish politician and lawyer; not computing.
+- Barbara Paldus (suggested: heisenbug) — Biotechnologist and laser entrepreneur; not computing.
+- Barbara Ulichny (suggested: heisenbug) — Wisconsin politician; not computing.
+- Barbara Walden (suggested: heisenbug) — Actress and cosmetics businesswoman, not computing.
+- Bari Weiss (suggested: heisenbug) — Journalist; The Free Press is small media, no computing work.
+- Beatrice Weder di Mauro (suggested: heisenbug) — Economist and banker; no computing work.
+- Becca Bloom (suggested: heisenbug) — Influencer; small startup, no computing work known.
+- Bekeme Masade (suggested: heisenbug) — Social entrepreneur, no known big tech role or computing work.
+- Bel Pesce (suggested: heisenbug) — Writer and entrepreneur; no big tech company or computing work.
+- Bernadette Meehan (suggested: heisenbug) — Diplomat; Wikimedia Foundation CEO is a nonprofit, not a big tech company.
+- Beth Koigi (suggested: heisenbug) — Water access entrepreneur, not computing.
+- Bethany Koby (suggested: heisenbug) — Kano Computing co-founder; small company, no known big status.
+- Betsy Atkins (suggested: heisenbug) — Board director and entrepreneur; not a top officer of a big tech company.
+- Betti Alisjahbana (suggested: heisenbug) — Indonesian executive; not known as head of a big tech company.
+- Bilikiss Adebiyi-Abiola (suggested: heisenbug) — Recycling startup founder, not big tech.
+- Biola Alabi (suggested: heisenbug) — Media and investing executive, not big tech.
+- Blessing Abeng (suggested: heisenbug) — Entrepreneur and media personality; no big tech company or computing work.
+- Blythe Masters (suggested: heisenbug) — Banker and economist; blockchain startup Digital Asset is small.
+- Bonnie McElveen-Hunter (suggested: heisenbug) — Diplomat and businesswoman, not computing.
+- Boryana Straubel (suggested: heisenbug) — Jewelry retailer and Tesla staff; no computing work.
+- Brenda Bailey (suggested: heisenbug) — Politician; founded small game studio Kano-type startup, not big.
+- Brenda Katwesigye (suggested: heisenbug) — Telecom engineer, but small firm; unclear computing work of her own.
+- Bridgit Mendler (suggested: heisenbug) — Actress and singer; Northwood Space is a small startup.
+- Brit Morin (suggested: heisenbug) — Founder of small startup Brit + Co; not big tech.
+- Brooke Roberts (suggested: heisenbug) — Small business entrepreneur; no big tech company.
+- Caitlin Kalinowski (suggested: heisenbug) — Classified as mechanical engineer and product designer, not computing.
+- Calista Redmond (suggested: heisenbug) — Stub; no evidence of big tech role.
+- Camille Hearst (suggested: heisenbug) — Founder of a small startup, no computing work of her own.
+- Camille Stewart (suggested: heisenbug) — Attorney, not a computing role.
+- Candace Bond (suggested: heisenbug) — Businesswoman and diplomat in entertainment, not computing.
+- Cara Cowan Watts (suggested: heisenbug) — Politician and engineer; no computing work.
+- Carina Lepore (suggested: heisenbug) — Apprentice winner; not computing.
+- Carina Leveriza-Franz (suggested: heisenbug) — Chemist and drug trafficker, not computing.
+- Carla Vernón (suggested: heisenbug) — Consumer goods executive, not computing.
+- Carla Walker-Miller (suggested: heisenbug) — Utility and energy entrepreneur, not a big technology company.
+- Carlota Pi (suggested: heisenbug) — Industrial engineer and executive; no known computing work or big tech role.
+- Carme Artigas (suggested: heisenbug) — Executive and politician; no known big tech top role.
+- Carmen Busquets (suggested: heisenbug) — Investor and entrepreneur; no computing work of her own.
+- Carmen Hermosillo (suggested: heisenbug) — Poet and essayist, not computing work.
+- Carmen Ortiz (suggested: heisenbug) — Classified as physicist, not computing.
+- Carmen Radu (suggested: heisenbug) — Romanian businesswoman, not a big technology company.
+- Carol Kane (suggested: heisenbug) — Small online retailer founder, no computing work.
+- Carol Stephenson (suggested: heisenbug) — Led Lucent Canada, a subsidiary; not clearly a major part of a big tech company.
+- Carola Gräfin von Schmettow (suggested: heisenbug) — Banking executive, not computing.
+- Carole Baskin (suggested: heisenbug) — Conservationist, not computing.
+- Carole Black (suggested: heisenbug) — Media and consumer business executive, not computing.
+- Carole Hübscher (suggested: heisenbug) — Swiss executive; no known big tech role.
+- Carole Kariuki (suggested: heisenbug) — Kenyan business executive, not a big technology company.
+- Caroline Corby (suggested: heisenbug) — Parole Board chair, not computing.
+- Caroline Ellison (suggested: heisenbug) — Alameda Research CEO, a crypto trading firm, not a big technology company.
+- Caroline Gardner (suggested: heisenbug) — Auditor General, not computing.
+- Caroline Ghosn (suggested: heisenbug) — Founder of a small startup, no computing work of her own.
+- Caroline Plumb (suggested: heisenbug) — Founder of small startup Firefly Learning; not big tech.
+- Caroline Winnett (suggested: heisenbug) — Venture capitalist, not computing.
+- Carolyn Aronson (suggested: heisenbug) — Cosmetics entrepreneur, not computing.
+- Carolyn Miles (suggested: heisenbug) — Charity executive, not computing.
+- Carrie Rose (suggested: heisenbug) — Small marketing company founder, no computing work.
+- Caryl M. Stern (suggested: heisenbug) — Philanthropy executive, not computing.
+- Caryn Wagner (suggested: heisenbug) — Government and defence finance officer, not computing.
+- Cashmere Nicole (suggested: heisenbug) — Nurse and entrepreneur; not computing.
+- Cassandra Grey (suggested: heisenbug) — Small entrepreneur; no computing work.
+- Catherine Ball (suggested: heisenbug) — Scientist and businesswoman; drone entrepreneur, not big tech.
+- Catherine Barba (suggested: heisenbug) — Entrepreneur in retail and e-commerce; not big tech.
+- Catherine Clark (suggested: heisenbug) — Sports administrator, not computing.
+- Catherine F. Corrigan (suggested: heisenbug) — Engineer in bioengineering and business, not computing.
+- Catherine Hoke (suggested: heisenbug) — Nonprofit founder, not computing.
+- Catherine Igathe (suggested: heisenbug) — Kenyan business executive, not a big technology company.
+- Cathie Wood (suggested: heisenbug) — Investor and money manager, not computing.
+- Cathleen H. Nash (suggested: heisenbug) — Banker, not computing.
+- Cathriona Hallahan (suggested: heisenbug) — Head of Microsoft Ireland, a national subsidiary, not a major part of Microsoft.
+- Cathy Hackl (suggested: heisenbug) — Futurist and speaker; no computing work of her own.
+- Cathy O'Connor (suggested: heisenbug) — Media executive, not computing.
+- Catriona Wallace (suggested: heisenbug) — Founder of small AI firm Ethical AI Advisory; not big tech.
+- Cecilia Eckelmann Battistello (suggested: heisenbug) — Businesswoman; not known as big tech head.
+- Cecilia Harvey (suggested: heisenbug) — Founder of a small company; no computing work shown.
+- Cecilia Robinson (suggested: heisenbug) — Small entrepreneur; no computing work.
+- Celestine Maddy (suggested: heisenbug) — Publisher and writer, not computing.
+- Chai Ling (suggested: heisenbug) — Activist and entrepreneur; not computing.
+- Chandrika Tandon (suggested: heisenbug) — Businesswoman and musician, not computing.
+- Chanin Kelly-Rae (suggested: heisenbug) — Diversity practitioner at Amazon, not a top officer.
+- Chantelle Bell (suggested: heisenbug) — Biotechnologist; not computing.
+- Charlie Javice (suggested: heisenbug) — Fraud convict; founded small startup Frank, no computing work.
+- Charlotte Cho (suggested: heisenbug) — Cosmetics entrepreneur; not computing.
+- Chebet Lesan (suggested: heisenbug) — Entrepreneur; no known big tech or computing work.
+- Chelsea Saunders (suggested: heisenbug) — Game artist, not a programmer; Google link is incidental.
+- Chelsea Sexton (suggested: heisenbug) — Electric vehicle professional; not computing.
+- Chelsey Glasson (suggested: heisenbug) — User researcher and whistleblower, not computing work.
+- Cheryl Contee (suggested: heisenbug) — Founder of a small tech firm; no computing work of her own.
+- Cheryl McKissack Daniel (suggested: heisenbug) — Civil engineer in construction.
+- Cheryl Sew Hoy (suggested: heisenbug) — Angel investor and speaker; no computing work.
+- Chichi Eburu (suggested: heisenbug) — Cosmetics entrepreneur; not computing.
+- Christel Heydemann (suggested: heisenbug) — runs a phone network, not a technology company
+- Christina Lewis (suggested: heisenbug) — Entrepreneur and investor, not computing.
+- Christine Dawood (suggested: heisenbug) — Author and entrepreneur; Dawood family, not computing.
+- Christine Jones (suggested: heisenbug) — Lawyer, politician and business executive; not computing.
+- Christine Liang (suggested: heisenbug) — Founder of small firms; no known big tech or computing work.
+- Christine Maxwell (suggested: heisenbug) — Businessperson; Excite adviser, early search work but not clearly big tech head.
+- Chua Sock Koong (suggested: heisenbug) — Singtel CEO; telecom, not computing work, and not clearly a technology company.
+- Chun Ning Lau (suggested: heisenbug) — Physicist; HP only a categorized affiliation, no computing work of her own.
+- Cinda Hallman (suggested: heisenbug) — Cinda Hallman: no evidence of a big technology company or computing work.
+- Cindy Mi (suggested: heisenbug) — Educator and founder of a small tutoring company; no computing work.
+- Cindy Rose (suggested: heisenbug) — Cindy Rose: Microsoft UK and Vodafone roles are regional, not top officer of a major part.
+- Clare Phillipson (suggested: heisenbug) — Nonprofit chief executive; no computing work.
+- Clare Sutcliffe (suggested: heisenbug) — Co-founder of Code Club, small nonprofit; graphic designer, no computing work of her own.
+- Claudia Brind-Woody (suggested: heisenbug) — IBM executive and lawyer; not top officer of a major part.
+- Claudia Olsson (suggested: heisenbug) — Tech expert and business leader; small firms, not big tech.
+- Clemens Mendonca (suggested: heisenbug) — Theologian and corporate director; not computing.
+- Colleen Barros (suggested: heisenbug) — Government CFO at HHS; not computing.
+- Corinne Vigreux (suggested: heisenbug) — Automotive industry executive; not computing.
+- Courtney Fukuda (suggested: heisenbug) — Small tech startup founder; not a big company, no computing work.
+- Cris Morena (suggested: heisenbug) — Music and TV producer; not computing.
+- Cristina Fonseca (suggested: heisenbug) — Co-founder of Unbabel, small startup; I don't know it as big.
+- Cristina Junqueira (suggested: heisenbug) — Nubank co-founder; fintech bank, but I can't confirm her as top officer qualifying.
+- Cristina Stenbeck (suggested: heisenbug) — Investor and heir; not computing work.
+- Crystal Díaz Rojas (suggested: heisenbug) — Small startup founder; not a big company, no computing work known.
+- Cyan Banister (suggested: heisenbug) — Venture investor; no computing work of her own.
+- Cynthia Ann Humes (suggested: heisenbug) — Religious studies scholar; not computing.
+- Cynthia Johnson (suggested: heisenbug) — Author and influencer; not computing.
+- Cynthia Wandia (suggested: heisenbug) — Engineer-entrepreneur; no clear computing work of her own.
+- Cynthia Wu (suggested: heisenbug) — Finance executive and politician, not computing.
+- Dalia Mogahed (suggested: heisenbug) — Scholar and pollster; not computing.
+- Dallas Ducar (suggested: heisenbug) — Nurse practitioner, healthcare executive; not computing.
+- Daniela Blanco (suggested: heisenbug) — Chemical engineer; small startup founder, no computing work.
+- Danielle Fong (suggested: heisenbug) — Energy storage entrepreneur, not computing.
+- Dannette Smith (suggested: heisenbug) — State social services official; not computing.
+- Darcy Antonellis (suggested: heisenbug) — Darcy Antonellis: Technicolor/Vubiquity media technology executive; I can't confirm big technology, so reject.
+- Darcy Burner (suggested: heisenbug) — Politician with only a junior Microsoft job.
+- Darienne Driver (suggested: heisenbug) — Education official; not computing.
+- Darlene Schuster (suggested: heisenbug) — Chemical engineer and nonprofit executive; not computing.
+- Davia Temin (suggested: heisenbug) — Crisis communications consultant and columnist; not computing.
+- Dawn Bonfield (suggested: heisenbug) — Materials engineer and Women's Engineering Society president; not computing work.
+- Dawn Dickson (suggested: heisenbug) — Small startup founder, no computing work.
+- Deana Haggag (suggested: heisenbug) — Art curator; not computing.
+- Debbie Abono (suggested: heisenbug) — Band manager and banker; not computing.
+- Debbie Crosbie (suggested: heisenbug) — Banker; not computing.
+- Debbie Hewitt (suggested: heisenbug) — Football Association chair, businesswoman; not computing.
+- Debbie Sterling (suggested: heisenbug) — GoldieBlox toy startup founder; small company, no computing work.
+- Debbie Weinstein (suggested: heisenbug) — Google finance/business executive, not a top officer of Google or a major part.
+- Debbie Wosskow (suggested: heisenbug) — Home-rental entrepreneur; small company, no computing work.
+- Deborah Bronk (suggested: heisenbug) — Oceanographer; not computing.
+- Deborah Chase Hopkins (suggested: heisenbug) — Financial services executive; not computing.
+- Deborah Kenny (suggested: heisenbug) — Educator; not computing.
+- Deborah Rathjen (suggested: heisenbug) — Biotech scientist and CEO; not computing.
+- Deborah Wright (suggested: heisenbug) — Banker; not computing.
+- Debra Cleaver (suggested: heisenbug) — Nonprofit executive, not computing.
+- Debra L. Ness (suggested: heisenbug) — Feminist nonprofit leader; not computing.
+- Debra Ruh (suggested: heisenbug) — Small accessibility consultancy founder; no computing work of her own.
+- Debra Saunders-White (suggested: heisenbug) — Academic and education official; former IBM employee only.
+- Deena Varshavskaya (suggested: heisenbug) — Founder of Polyvore-like retail startup Hollar; small, no computing work.
+- Deirdre Breakenridge (suggested: heisenbug) — Public relations author; not computing.
+- Delphine Ernotte (suggested: heisenbug) — Television executive; France Télévisions is media, not tech.
+- Deming Chen (suggested: heisenbug) — Business executive, no computing work identified.
+- Denise Coates (suggested: heisenbug) — runs a betting company
+- Denise Drace-Brownell (suggested: heisenbug) — Author and businessperson; not a big technology company.
+- Denise Moriguchi (suggested: heisenbug) — Seattle businesswoman; no known computing work or big tech company.
+- Deryl McKissack (suggested: heisenbug) — Civil engineer and architecture firm CEO; not computing.
+- Devaki Raj (suggested: heisenbug) — Google employee with no evident computing work or top role.
+- Devika Bulchandani (suggested: heisenbug) — Advertising executive at Ogilvy; marketing, not computing.
+- Devita Saraf (suggested: heisenbug) — Founder of Viaan Industries, small hardware firm; no computing work of her own.
+- Diana Fortuna (suggested: heisenbug) — CFO of Pitney Bowes? Unsure of company's size as tech; reject.
+- Diane Gilpin (suggested: heisenbug) — Founder of small shipping technology company Smart Green Shipping; not big.
+- Diane Karusisi (suggested: heisenbug) — Economist and banker; not computing.
+- Diane Wang (suggested: heisenbug) — DHgate founder; not known to be a big tech company.
+- Dido Harding (suggested: heisenbug) — TalkTalk telecom CEO and politician; not a big tech company.
+- Diezani Alison-Madueke (suggested: heisenbug) — Nigerian politician and oil minister; not computing.
+- Dina Dublon (suggested: heisenbug) — Banker and CFO at JPMorgan/PepsiCo; Microsoft board director only.
+- Dina H. Sherif (suggested: heisenbug) — Academic and small-startup founder; no computing work.
+- Dina Powell (suggested: heisenbug) — Financial and political advisor; Meta board member only.
+- Ding-Wen Hsu (suggested: heisenbug) — Community businesswoman, not computing.
+- Divya Dhar (suggested: heisenbug) — Doctor and businesswoman; no computing work.
+- Dominique Leroy (suggested: heisenbug) — Telecom (Proximus) executive; not a big tech company.
+- Donna Hilley (suggested: heisenbug) — Music publishing executive; not computing.
+- Donna Lopiano (suggested: heisenbug) — Athletic director; not computing.
+- Donna Orender (suggested: heisenbug) — Sports executive; not computing.
+- Donna Redel (suggested: heisenbug) — no big technology company found
+- Donna Rice Hughes (suggested: heisenbug) — Anti-pornography activist; not computing.
+- Dorcas Makgato-Malesu (suggested: heisenbug) — Botswana executive and politician; no computing work evident.
+- Doreen Granpeesheh (suggested: heisenbug) — Psychologist; not computing.
+- Doris Akol (suggested: heisenbug) — Lawyer and administrator; not computing.
+- Dorothy Cann Hamilton (suggested: heisenbug) — Chef; not computing.
+- Dorothy Horrell (suggested: heisenbug) — Educator and university administrator; not computing.
+- Dorothy Kisaka (suggested: heisenbug) — Lawyer and corporate executive; no computing work.
+- Dorothy Martin Simon (suggested: heisenbug) — Physical chemist; not computing.
+- Dorothée Pullinger (suggested: heisenbug) — Automobile engineer.
+- Dottie Berger MacKinnon (suggested: heisenbug) — Children's advocate; not computing.
+- Doyin Abiola (suggested: heisenbug) — Media personality and publisher; not computing.
+- Duan Weihong (suggested: heisenbug) — Billionaire, not known to run a big tech company.
+- Duda Kertész (suggested: heisenbug) — Johnson & Johnson executive, not tech.
+- Dupe Olusola (suggested: heisenbug) — Nigerian business executive; not known as a big technology company.
+- Durreen Shahnaz (suggested: heisenbug) — Social-impact businessperson, not computing.
+- Edigold Monday (suggested: heisenbug) — Banker and accountant; not computing.
+- Edith Jiya (suggested: heisenbug) — Malawian executive; company not known to be big tech.
+- Effa Manley (suggested: heisenbug) — Baseball executive; not computing.
+- Eiko Tanaka (suggested: heisenbug) — Anime producer; not computing.
+- Eileen Kraus (suggested: heisenbug) — Banker; not computing.
+- Eileen Melvin (suggested: heisenbug) — Businesswoman and Republican chair; not computing.
+- Ela Darling (suggested: heisenbug) — Actress and VR startup founder, small company.
+- Elaine Chao (suggested: heisenbug) — Politician and government official; not computing.
+- Elaine Ullian (suggested: heisenbug) — Health care administrator; not computing.
+- Elena Favilli (suggested: heisenbug) — Author; co-founded Rebel Girls, a small publisher, no computing work.
+- Elfrieda "Freddy" Hiebert (suggested: heisenbug) — Education researcher; not computing.
+- Elina Björklund (suggested: heisenbug) — Business executive, no computing work shown.
+- Elisabeth DeMarse (suggested: heisenbug) — Businessperson and civil servant, not computing.
+- Elisabeth Mason (suggested: heisenbug) — Lawyer and philanthropist; not computing.
+- Elise Smith (suggested: heisenbug) — Small startup founder.
+- Elissa Freiha (suggested: heisenbug) — Small startup businesswoman.
+- Eliza Dushku (suggested: heisenbug) — Actress and therapist; not computing.
+- Elizabeth Gitau (suggested: heisenbug) — Physician and healthcare manager, no computing work.
+- Elizabeth Hausler (suggested: heisenbug) — Civil engineer; founder of small nonprofit Build Change, no computing.
+- Elizabeth Jane Smith (suggested: heisenbug) — Engineer outside computing.
+- Elizabeth Littlefield (suggested: heisenbug) — Finance and government executive, no computing.
+- Elizabeth M. Kennedy (suggested: heisenbug) — Mechanical engineer.
+- Elizabeth McCaul (suggested: heisenbug) — Banker and investor, not computing.
+- Elizabeth Mojisola Hunponu-Wusu (suggested: heisenbug) — Investment banker, not computing.
+- Elizabeth Monroe Boggs (suggested: heisenbug) — Chemist and disability advocate, not computing.
+- Elizabeth Nesta Ross (suggested: heisenbug) — Bletchley Park woman, no computing role in article.
+- Elizabeth Ntege (suggested: heisenbug) — Engineer-entrepreneur; no clear computing work.
+- Elizabeth Richter (suggested: heisenbug) — Health-care civil servant, not computing.
+- Elizabeth Tennet (suggested: heisenbug) — Politician, no computing.
+- Elizabeth Xu (suggested: heisenbug) — Technical leader; company and role unclear, not known to be big.
+- Ella Hudson Gasking (suggested: heisenbug) — Industrialist and engineer, not computing.
+- Elle Kaplan (suggested: heisenbug) — Financial services founder, not computing.
+- Ellen Alemany (suggested: heisenbug) — Banker (CIT, Citizens); IBM was only an early job.
+- Ellen Frankel (suggested: heisenbug) — Writer and publishing executive, not computing.
+- Ellen Hagan (suggested: heisenbug) — Small-scale entrepreneur; no computing work or big company known.
+- Ellen Petry Leanse (suggested: heisenbug) — Apple employee and author, not a top officer.
+- Ellen Siminoff (suggested: heisenbug) — Founded small startup Efficient Frontier; not a big company, no computing work.
+- Ellie Dylan (suggested: heisenbug) — Unspecified executive, no computing.
+- Elspeth Finch (suggested: heisenbug) — CEO of unknown size; no computing work identified.
+- Elvina Beck (suggested: heisenbug) — Entrepreneur, no computing work identified.
+- Emily Chamlee-Wright (suggested: heisenbug) — Economist and academic dean, no computing.
+- Emily Cummins (suggested: heisenbug) — Inventor, not computing.
+- Emily Cunningham (suggested: heisenbug) — UX designer and activist at Amazon, no computing work of note.
+- Emma Grede (suggested: heisenbug) — Fashion and brand businesswoman, not computing.
+- Emma Obanye (suggested: heisenbug) — Small business founder, no big tech company known.
+- Emma Walmsley (suggested: heisenbug) — GSK pharma CEO; Microsoft board member only.
+- Emma Watkinson (suggested: heisenbug) — Fashion entrepreneur, not computing.
+- Emon Shakoor (suggested: heisenbug) — Neuroscientist and small startup founder.
+- Eno Essien (suggested: heisenbug) — Small tech startup founder.
+- Eren Özmen (suggested: heisenbug) — Sierra Nevada Corporation is aerospace and defence, not a big tech company.
+- Erica Berchtold (suggested: heisenbug) — Business executive, no computing.
+- Erie Meyer (suggested: heisenbug) — Government technologist; no big-company role or computing work shown.
+- Erika Karp (suggested: heisenbug) — Investment banker, not computing.
+- Erika Kirk (suggested: heisenbug) — Nonprofit head and podcaster, not computing.
+- Estelle Akofio-Sowah (suggested: heisenbug) — Businesswoman; not known to head a big tech company.
+- Estelle Brachlianoff (suggested: heisenbug) — Veolia is a utilities company; civil engineer.
+- Esther Dyson (suggested: heisenbug) — Journalist and investor; not a top officer of a big tech company.
+- Ethel Maude Wilson (suggested: heisenbug) — Advertising businesswoman, not computing.
+- Eva Berneke (suggested: heisenbug) — Engineer-executive; KMD is not a known big technology company.
+- Eva Kwok (suggested: heisenbug) — Academic and corporate director, not computing.
+- Eva Pascoe (suggested: heisenbug) — Founded small Cyberia internet café; no computing work of her own.
+- Eva Warigia (suggested: heisenbug) — Business executive; no known big tech role or computing work.
+- Evalyn France (suggested: heisenbug) — Banker, not computing.
+- Evelyn Handler (suggested: heisenbug) — University administrator, not computing.
+- Evelyn Lauder (suggested: heisenbug) — Cosmetics executive and philanthropist, not computing.
+- Evelyn Namara (suggested: heisenbug) — Ugandan executive; no known big technology company or computing work.
+- Evelyn Oputu (suggested: heisenbug) — Banker, not computing.
+- Fatoumata Bâ (suggested: heisenbug) — VC and small startup founder; no big-company top role.
+- Fiona Balfour (suggested: heisenbug) — Executive; no known big technology company top role.
+- Flavia Tata Nardini (suggested: heisenbug) — Aerospace startup founder; small company, no computing work.
+- Florence Maude Warner (suggested: heisenbug) — Photography and colour inventor, not computing.
+- Florence Nsubuga (suggested: heisenbug) — Ugandan executive; no known big technology company.
+- Frances Valintine (suggested: heisenbug) — Small education and tech ventures; not a big company.
+- Francoise LeGoues (suggested: heisenbug) — IBM materials scientist, not computing work.
+- Frehiwot Tamiru (suggested: heisenbug) — runs a phone network, not a technology company
+- Fru Hazlitt (suggested: heisenbug) — Broadcasting executive; only a Yahoo UK role.
+- Funke Opeke (suggested: heisenbug) — MainOne is a telecom company that is not big; no computing work of her own.
+- Geills Turner (suggested: heisenbug) — Political spouse with a junior IBM role.
+- Gemma Galdón-Clavell (suggested: heisenbug) — Tech policy analyst; small audit firm.
+- Gena C. Lovett (suggested: heisenbug) — Business executive; no known big tech top role.
+- Geraldine MacDonald (suggested: heisenbug) — AOL pioneer, but not known as a top officer or computing worker.
+- Gerri Sinclair (suggested: heisenbug) — Corporate executive; not known to be a top officer of a big tech company.
+- Ghita Mezzour (suggested: heisenbug) — Politician; article places her outside computing.
+- Giadha DeCarcer (suggested: heisenbug) — Small-company entrepreneur; not known to be big technology.
+- Gina R. Boswell (suggested: heisenbug) — Executive in a non-technology field.
+- Giovonnae Anderson (suggested: heisenbug) — HP engineer with no notable computing work.
+- Gisela Eckhardt (suggested: heisenbug) — Physicist and laser entrepreneur, not computing.
+- Goretti Masadde (suggested: heisenbug) — Ugandan executive; no known computing work or big technology company.
+- Grace Alele-Williams (suggested: heisenbug) — Mathematician and educator; no computing work.
+- Grace Ofure Ibhakhomu (suggested: heisenbug) — Businesswoman and philanthropist, not computing.
+- Gretchen W. McClain (suggested: heisenbug) — Xylem is a water company; mechanical engineer, no computing work.
+- Grete Faremo (suggested: heisenbug) — Politician; junior Microsoft role only.
+- Gudula Naiga Basaza (suggested: heisenbug) — Small Ugandan company founder; no computing work.
+- Hala Fadel (suggested: heisenbug) — Business executive; no big tech role known.
+- Halima Dangote (suggested: heisenbug) — Businesswoman, not computing.
+- Halle Tecco (suggested: heisenbug) — Founder of small health startups; I don't know them to be big.
+- Hayaatun Sillem (suggested: heisenbug) — Biochemist; heads engineering academy.
+- Hayley Parsons (suggested: heisenbug) — Price comparison founder; I don't know it to be a big technology company.
+- Heather H. Lavallee (suggested: heisenbug) — Executive with no computing link.
+- Heidi Messer (suggested: heisenbug) — Startup founder; I don't know her companies to be big.
+- Heidi Roizen (suggested: heisenbug) — Venture capitalist, not a top officer of a big tech company.
+- Helena Rubinstein (suggested: heisenbug) — Cosmetics businesswoman, not computing.
+- Hilary Rosen (suggested: heisenbug) — Lobbyist, not a computing role.
+- Hilde Britt Mellbye (suggested: heisenbug) — Businessperson; no known big tech top role.
+- Hina Shah (suggested: heisenbug) — No evidence of a big technology company or computing work.
+- Hourieh Peramaa (suggested: heisenbug) — Billionaire businessperson, not computing.
+- Ifeoma Ozoma (suggested: heisenbug) — Policy specialist and advocate, not computing work.
+- Iman Mutlaq (suggested: heisenbug) — Small entrepreneur; no computing work.
+- Inge Geerdens (suggested: heisenbug) — Business executive, not shown to be technology.
+- Ingeborg Hochmair (suggested: heisenbug) — Cochlear implant engineer, not computing.
+- Ingrid Wu (suggested: heisenbug) — Company and role unknown; cannot confirm a big technology company.
+- Inna Kuznetsova (suggested: heisenbug) — IBM manager; not a top officer.
+- Irene Sewankambo (suggested: heisenbug) — Electrical engineer and utility executive, not computing.
+- Isabel Maxwell (suggested: heisenbug) — Founder of small tech startups; none known to be big.
+- Isabelle Olsson (suggested: heisenbug) — Industrial designer, no computing work.
+- Ivy Ross (suggested: heisenbug) — Designer and Google hardware/product executive, not a top officer of Google; no computing work.
+- J'Ada Finch-Sheen (suggested: heisenbug) — Lawyer and executive; no computing work, no big tech company.
+- Jackie Jenkins-Scott (suggested: heisenbug) — College president, not computing.
+- Jacky Wright (suggested: heisenbug) — Microsoft executive (CTO of a unit, CIO roles) but not a top officer of a major part; unsure, reject.
+- Jacqueline Asiimwe (suggested: heisenbug) — Ugandan lawyer and businessperson, not computing.
+- Jacqueline Novogratz (suggested: heisenbug) — Impact investor, Acumen founder, not computing.
+- Jacqueline Reses (suggested: heisenbug) — Investor and board director, no computing work.
+- Jacqueline de Rojas (suggested: heisenbug) — Tech industry body chair and Sage executive; not a top officer of a big tech company known to me.
+- Jalynn Bennett (suggested: heisenbug) — Corporate board director, not computing work.
+- Jamie Gorelick (suggested: heisenbug) — Lawyer, Amazon board member.
+- Jamie Rappaport Clark (suggested: heisenbug) — Conservationist, not computing.
+- Jan Brandt (suggested: heisenbug) — AOL chief marketing officer; marketing head, no computing work.
+- Jana Tepe (suggested: heisenbug) — Small startup founder; no computing work.
+- Jane Chen (suggested: heisenbug) — Founder of small social enterprise Embrace; no computing work.
+- Jane Ellen Usher (suggested: heisenbug) — Belizean politician, not computing.
+- Jane Fawcett (suggested: heisenbug) — Code-breaker, singer, preservationist; Bletchley woman, not computing.
+- Jane Garcia (suggested: heisenbug) — Health care executive, not computing.
+- Jane Harman (suggested: heisenbug) — Politician, not computing.
+- Jane King (suggested: heisenbug) — Journalist, not computing.
+- Jane Lawton (suggested: heisenbug) — Politician with only an IBM job.
+- Jane Lu (suggested: heisenbug) — Fashion founder, not computing.
+- Jane Mendillo (suggested: heisenbug) — Endowment investment executive, not computing.
+- Jane Tranter (suggested: heisenbug) — Television executive, not computing.
+- Janet Yale (suggested: heisenbug) — Lawyer and telecom executive, not computing work.
+- Jani Macari Pallis (suggested: heisenbug) — aerospace engineer, not computing
+- Janice Nevin (suggested: heisenbug) — Hospital executive, not computing.
+- Jasandra Nyker (suggested: heisenbug) — Entrepreneur, no known big tech company.
+- Jayne Spain (suggested: heisenbug) — Disability rights businesswoman, not computing.
+- Jean Battersby (suggested: heisenbug) — Arts and publishing figure, not computing.
+- Jean Buttner (suggested: heisenbug) — Finance executive, not computing.
+- Jean Case (suggested: heisenbug) — AOL executive and philanthropist, not a top officer; not computing work.
+- Jean L. Hoffman (suggested: heisenbug) — Chess player and nonprofit executive, not computing.
+- Jean Yokum (suggested: heisenbug) — Banker, not computing.
+- Jeanie Dicks (suggested: heisenbug) — Electrical engineer, not computing.
+- Jeannette Garcia (suggested: heisenbug) — Chemist at IBM; article classifies her as a chemist.
+- Jeannette H. Lee (suggested: heisenbug) — Businesswoman; no known big tech company or computing work.
+- Jeanny Yao (suggested: heisenbug) — Biochemist; small company, no computing work.
+- Jehan Ara (suggested: heisenbug) — Small-company founder and association head, no computing work of her own
+- Jen Consalvo (suggested: heisenbug) — COO, but company not known to be a big technology company
+- Jenifer Bamuturaki (suggested: heisenbug) — Ugandan executive, no computing work.
+- Jennica Pounds (suggested: heisenbug) — Known as activist, not for computing work.
+- Jennie Hwang (suggested: heisenbug) — Materials scientist in electronics soldering, not computing.
+- Jennifer Davidson (suggested: heisenbug) — Television executive, not computing
+- Jennifer Dulski (suggested: heisenbug) — Change.org COO and Google staff, not a top officer of a big tech company
+- Jennifer Fleiss (suggested: heisenbug) — Fashion rental company cofounder, not big technology.
+- Jennifer Hyman (suggested: heisenbug) — Rent the Runway is fashion retail, not big technology.
+- Jennifer Pahlka (suggested: heisenbug) — Founded nonprofit Code for America; political advisor, not big tech.
+- Jenny Campbell (suggested: heisenbug) — Entrepreneur, not big technology.
+- Jess Mah (suggested: heisenbug) — Small startup founder, no computing work.
+- Jesse Genet (suggested: heisenbug) — Small startup founder.
+- Jessica Butcher (suggested: heisenbug) — Small startup founder, now human rights commissioner.
+- Jessica Ewing (suggested: heisenbug) — Small entrepreneur, no computing work.
+- Jessica Jackley (suggested: heisenbug) — Kiva nonprofit cofounder, not big technology.
+- Jessica Livingston (suggested: heisenbug) — Investor and Y Combinator co-founder; investing is not computing work.
+- Jessica Mindich (suggested: heisenbug) — Lawyer and businesswoman, no computing work.
+- Jessica Rolph (suggested: heisenbug) — Toy and food company founder; not a big technology company.
+- Jessica Weber (suggested: heisenbug) — Graphic designer; no computing work.
+- Jessie Woolley-Wilson (suggested: heisenbug) — CEO of Amplify/Western Governors-type education company; not a big technology company I know.
+- Jewel Burks Solomon (suggested: heisenbug) — Founded small startup GoodHire-type company; venture capitalist, no computing work.
+- Jill Whalen (suggested: heisenbug) — SEO consultant; small business, no computing work of her own.
+- Jinqing Caroline Cai (suggested: heisenbug) — Auctioneer and communications, not computing
+- Joan Blades (suggested: heisenbug) — Small software firm co-founder and activist, no own computing work
+- Joan Palmiter Bajorek (suggested: heisenbug) — Linguist and influencer, small startup
+- Joanna Griffiths (suggested: heisenbug) — Founder of small apparel startup; no computing work.
+- Joanna Shields, Baroness Shields (suggested: heisenbug) — Politician; held executive roles but I can't confirm top officer of big tech company.
+- Jody Allen (suggested: heisenbug) — Sports team owner and Vulcan executive; no computing work of her own.
+- Jolie Hodson (suggested: heisenbug) — Telecom and media CEO, not known to be a big technology company
+- Jolly Kaguhangire (suggested: heisenbug) — Ugandan executive; not known as big technology company.
+- Jordana Cutler (suggested: heisenbug) — Public policy staff at Meta.
+- Josephine Goube (suggested: heisenbug) — Small startup founder with no computing work
+- Josephine Wapakabulo (suggested: heisenbug) — Electrical engineer, energy executive; not computing.
+- Joyce Bender (suggested: heisenbug) — Small business owner; no computing work.
+- Joyce Hunter (suggested: heisenbug) — Technology CEO but company not known to be big.
+- Judith Adem Owigar (suggested: heisenbug) — Small tech entrepreneur and activist
+- Judith Clegg (suggested: heisenbug) — Management consultant and investor; no big tech company role known.
+- Judith Richards Hope (suggested: heisenbug) — Lawyer, not computing.
+- Judith Rose Munro (suggested: heisenbug) — Public administrator, not computing.
+- Judith Tobin (suggested: heisenbug) — Medical examiner, not computing.
+- Judy Erola (suggested: heisenbug) — Politician, not computing.
+- Judy Smith (suggested: heisenbug) — Crisis manager and TV producer, not computing.
+- Julia Carvalho (suggested: heisenbug) — IBM executive/engineer; no clear computing work or top officer role known.
+- Julia Chang Bloch (suggested: heisenbug) — Diplomat; not computing.
+- Julia Clare Oyet (suggested: heisenbug) — Accountant and executive, not computing.
+- Julia Collins (suggested: heisenbug) — Food tech startup founder, small, no computing work.
+- Julia Hu (suggested: heisenbug) — Health startup founder, small company
+- Julia Liuson (suggested: heisenbug) — Microsoft corporate vice president, not top officer; no clear computing work shown.
+- Julia Pimsleur (suggested: heisenbug) — Language-learning startup founder and author, small company.
+- Juliana Kagwa (suggested: heisenbug) — Ugandan executive, not computing.
+- Julie Austin (suggested: heisenbug) — Technology CEO but company not known to be big.
+- Julie Inman Grant (suggested: heisenbug) — Public servant, eSafety Commissioner; not computing work.
+- Julie Meyer (suggested: heisenbug) — Investor and entrepreneur, no computing work
+- Julie Payette (suggested: heisenbug) — Astronaut and governor general; not computing.
+- Julie Uhrman (suggested: heisenbug) — Ouya founder, small; no computing work of her own.
+- Julie Wainwright (suggested: heisenbug) — CEO of The RealReal and Pets.com; not big technology company by scope.
+- Julie Won (suggested: heisenbug) — Politician with only a junior IBM job.
+- Juliet Ehimuan (suggested: heisenbug) — Google country head, not a top officer of the company
+- Juliet Nyaga (suggested: heisenbug) — Epidemiologist and executive, not computing.
+- Juliette Brindak (suggested: heisenbug) — Founder of small teen site; no computing work.
+- Jumoke Dada (suggested: heisenbug) — Small Nigerian tech entrepreneur
+- June O'Sullivan (suggested: heisenbug) — Nursery chief executive, not computing.
+- Justine Roberts (suggested: heisenbug) — Mumsnet is not a big technology company
+- Jyoti Gogte (suggested: heisenbug) — Author and academic, not computing.
+- Kabale Tache Arero (suggested: heisenbug) — Kenyan executive, not computing.
+- Kagure Wamunyu (suggested: heisenbug) — Civil engineer, not computing
+- Kaila Colbin (suggested: heisenbug) — Entrepreneur and speaker, not computing.
+- Kanjun Qiu (suggested: heisenbug) — Imbue CEO, small AI startup; AI researcher but company not known to be big.
+- Kanwal Ahmed (suggested: heisenbug) — Entrepreneur and blogger, no computing work
+- Kara Swisher (suggested: heisenbug) — Journalist; Recode founder, not computing work.
+- Karen Arnold (suggested: heisenbug) — Business founder/director; company unknown, not shown to be big tech.
+- Karen Dobson (suggested: heisenbug) — Chemical engineer, not computing.
+- Karen Dolva (suggested: heisenbug) — Small startup CEO, designer
+- Karen Hanrahan (suggested: heisenbug) — No description; company unknown, cannot confirm big tech.
+- Karen Hanton (suggested: heisenbug) — Online retailer founder, small
+- Karen Kandie (suggested: heisenbug) — Accountant and executive; not known to be big tech.
+- Karen Kavanagh (suggested: heisenbug) — Semiconductor physicist, not computing work.
+- Karoli Hindriks (suggested: heisenbug) — Small startup founder and politician
+- Kate Brandt (suggested: heisenbug) — Sustainability officer at Google; not a top officer or computing work.
+- Kate Gleason (suggested: heisenbug) — Mechanical engineer and banker, not computing
+- Kate Ryder (suggested: heisenbug) — Healthcare startup founder and investor
+- Kate Vitasek (suggested: heisenbug) — Author and educator, procurement; not computing.
+- Katharine Zaleski (suggested: heisenbug) — Small company co-founder, no computing work
+- Kathleen Hogan (suggested: heisenbug) — Microsoft HR chief (chief people officer); staff head, not top operating officer.
+- Kathleen Mazzarella (suggested: heisenbug) — Graybar Electric president; electrical distributor, not tech.
+- Kathleen Taylor (suggested: heisenbug) — Business executive and corporate director, not tech.
+- Kathryn Minshew (suggested: heisenbug) — The Muse founder, small startup, no computing work.
+- Kathryn Parsons (suggested: heisenbug) — Founder of Decoded, small coding education startup; not big company.
+- Kathryn Petralia (suggested: heisenbug) — Kabbage co-founder, fintech not known to be big
+- Kathryn V. Marinello (suggested: heisenbug) — CEO of Xtreme One/Sitel-type firms, not clearly big tech; reject.
+- Kathryn West (suggested: heisenbug) — Engineer and architect, not computing
+- Kathy Kemper (suggested: heisenbug) — Tennis player and philanthropist; no computing work.
+- Kathy Warden (suggested: heisenbug) — runs a defence company
+- Katie Britt (suggested: heisenbug) — Politician and lawyer; no computing work.
+- Katie Couric (suggested: heisenbug) — Journalist; Yahoo role was news anchor, not computing.
+- Katrina Lake (suggested: heisenbug) — Stitch Fix founder and CEO; online retailer, not a big tech company I can confirm.
+- Katy Digovich (suggested: heisenbug) — Healthcare nonprofit/company CEO; no computing work.
+- Keily Blair (suggested: heisenbug) — Lawyer; OnlyFans chief strategy officer, not a known big tech company.
+- Kelli Valade (suggested: heisenbug) — CEO of Roadie/other non-big-tech firm; no known big tech role.
+- Kellyanne Conway (suggested: heisenbug) — Political consultant; no computing.
+- Kemba Walden (suggested: heisenbug) — Lawyer and government official; Microsoft role was legal/security policy.
+- Kemi Adeosun (suggested: heisenbug) — Accountant and politician; no computing.
+- Kendi Ntwiga (suggested: heisenbug) — Meta Africa public policy executive; not a top officer.
+- Kerry Rupp (suggested: heisenbug) — Businesswoman; no known big technology company role.
+- Kim Jones (suggested: heisenbug) — no top role at a big technology company found
+- Kim Keon Hee (suggested: heisenbug) — First lady; not computing.
+- Kim Perell (suggested: heisenbug) — Serial entrepreneur of adtech startups; not a known big company.
+- Kim Schatzel (suggested: heisenbug) — University president; no computing work.
+- Kimberly Pressler (suggested: heisenbug) — Beauty pageant titleholder and sports reporter; no computing.
+- Kirsten Bodley (suggested: heisenbug) — British chief executive of unknown small company; no computing work known.
+- Kirsten Moselund (suggested: heisenbug) — nanoelectronics physicist, not computing
+- Kofo Akinkugbe (suggested: heisenbug) — Small Nigerian tech company founder
+- Kong Dongmei (suggested: heisenbug) — Publisher, not computing
+- Kris Sarri (suggested: heisenbug) — Public official; no computing.
+- Krista Donaldson (suggested: heisenbug) — Engineer and nonprofit CEO (D-Rev); small company, no computing work.
+- Kristie Canegallo (suggested: heisenbug) — Government official; Google role was in trust and safety, not top officer.
+- Kristina Arriaga (suggested: heisenbug) — Human rights advocate; Meta oversight role only.
+- Kristina M. Johnson (suggested: heisenbug) — optics engineer and university president, not computing
+- Kristina Romanova (suggested: heisenbug) — Fashion model and CEO of unclear company; no computing work
+- Krisztina Holly (suggested: heisenbug) — Mechanical engineer and founder; no computing work of her own
+- Laila Alawa (suggested: heisenbug) — Entrepreneur and scholar, no computing work
+- Lam Wai Ying (suggested: heisenbug) — Smoore co-founder, vaping hardware, not computing
+- Lan Xuezhao (suggested: heisenbug) — Venture capitalist; no computing work of her own
+- Lara Setrakian (suggested: heisenbug) — Journalist and entrepreneur; no computing work
+- Laura Fitton (suggested: heisenbug) — Founder of small startup (OneForty); no big-company role or computing work
+- Laura Gao (suggested: heisenbug) — Comics artist who worked at Twitter; no computing work
+- Laura Weidman Powers (suggested: heisenbug) — Nonprofit founder and civil servant; no computing work
+- Laurel van der Wal (suggested: heisenbug) — Aeronautical engineer, not computing
+- Lauren W. Wilson (suggested: heisenbug) — Small entrepreneur and communicator; no computing work
+- Leah Solivan (suggested: heisenbug) — Founder of TaskRabbit, a small startup, with no computing work of her own.
+- Leanne Kemp (suggested: heisenbug) — Small blockchain startup CEO (Everledger); not a big company, no known computing work
+- Leanne Pittsford (suggested: heisenbug) — Founder of Los Angeles LGBT nonprofit/startup; small, no computing work
+- Lee Boo-jin (suggested: heisenbug) — Samsung heir, hotel executive; no computing role stated
+- Leila Janah (suggested: heisenbug) — Social entrepreneur; Samasource small, no computing work of her own
+- Leora Kornfeld (suggested: heisenbug) — Radio host and digital marketing academic; no big tech role
+- Lesieli Taviri (suggested: heisenbug) — Papua New Guinean businesswoman; no computing work
+- Lesley Cowley (suggested: heisenbug) — Nominet CEO, domain registry; not known as big tech, no computing work
+- Leslie Dewan (suggested: heisenbug) — Nuclear engineer; not computing
+- Leslie Feinzaig (suggested: heisenbug) — Venture capitalist and small startup founder
+- Li Dang (suggested: heisenbug) — Chinese businesswoman; company not known to be big technology
+- Li Xia (suggested: heisenbug) — Solar energy entrepreneur; not computing
+- Lia Krusin-Elbaum (suggested: heisenbug) — Condensed matter physicist at IBM; classified outside computing
+- Ligia Bonetti (suggested: heisenbug) — Dominican business executive; no big tech company known.
+- Lilia Ann Abron (suggested: heisenbug) — Chemical engineer; small environmental firm, no computing work.
+- Lilian Bennett (suggested: heisenbug) — No known big technology company or computing work.
+- Lina Higiro (suggested: heisenbug) — Banker and businesswoman; not a big technology company.
+- Linda Avey (suggested: heisenbug) — Biologist; 23andMe is genetics, her work is not computing.
+- Linda Findley (suggested: heisenbug) — Business executive; no known big technology company.
+- Linda Ikeji (suggested: heisenbug) — Blogger; media business, not computing
+- Linda Stone (suggested: heisenbug) — Technology writer and consultant; no top officer role.
+- Linda Y. Cureton (suggested: heisenbug) — NASA CIO; government IT executive, not big-company top officer, no clear computing work
+- Linda Zecher (suggested: heisenbug) — Executive at Digital River/Cumberland; not known to be big tech top officer
+- Ling Zihan (suggested: heisenbug) — Chinese business executive; no known big technology company.
+- Lisa Brummel (suggested: heisenbug) — Microsoft head of human resources; staff head, not top officer.
+- Lisa Davis (suggested: heisenbug) — No known big technology company or computing work.
+- Lisa Dyson (suggested: heisenbug) — Physicist; Kiverdi is a small startup, no computing work.
+- Lisa Falzone (suggested: heisenbug) — Revel Systems is not a big company
+- Lisa Hershman (suggested: heisenbug) — Defense official; Chief Management Officer, not tech company.
+- Lisa P. Jackson (suggested: heisenbug) — Politician and EPA head; Apple environmental VP, not top officer.
+- Liz Aluvanze (suggested: heisenbug) — Aviation engineer and executive; not computing.
+- Liz Wiseman (suggested: heisenbug) — Researcher and author; Oracle staff, no computing work.
+- Lizanne Falsetto (suggested: heisenbug) — Entrepreneur and model; no big technology company.
+- Lola Masha (suggested: heisenbug) — Nigerian executive; no known big technology company.
+- Loretta Marron (suggested: heisenbug) — Public health advocate, no computing work.
+- Lori Greiner (suggested: heisenbug) — TV personality and inventor of household products, not computing.
+- Lorraine Hariton (suggested: heisenbug) — Nonprofit executive, no computing work of her own.
+- Lorraine Twohill (suggested: heisenbug) — Google CMO is marketing, which is out of scope.
+- Lorraine Williams (suggested: heisenbug) — TSR/Dungeons & Dragons CEO; game publisher, not big tech
+- Lou Leon Guerrero (suggested: heisenbug) — Governor and banker, not computing.
+- Louise Adams (suggested: heisenbug) — Civil engineer and business executive; not computing
+- Loulwa bint Yazeed Al Saud (suggested: heisenbug) — Saudi royal in fashion business, not computing.
+- Loveleen Kacker (suggested: heisenbug) — Stub, no computing work evident; company unknown and not known to be big.
+- Luana Lopes Lara (suggested: heisenbug) — Kalshi co-founder; prediction market, ballet background, not known to be big tech with own computing work
+- Lucie Moncion (suggested: heisenbug) — Banker and senator, not computing.
+- Lucie Salhany (suggested: heisenbug) — Television executive, not computing.
+- Lucy Danziger (suggested: heisenbug) — Magazine editor and writer, not computing.
+- Lucy Hood (suggested: heisenbug) — Media executive; company not known to be big technology.
+- Lucy Quist (suggested: heisenbug) — Banking executive (Monzo CEO-level role, small); not big tech
+- Luisa Gándara (suggested: heisenbug) — Politician and former First Lady, only an IBM staff job.
+- Lulu Rasebotsa (suggested: heisenbug) — Botswana corporate executive, no big technology company known.
+- Lydia Meredith (suggested: heisenbug) — Author and advocate, not a big technology company.
+- Lynda Marie Jordan (suggested: heisenbug) — Biochemist, not computing.
+- Lynette Spano (suggested: heisenbug) — Small company; not known to be big technology.
+- Lynn D. Salvage (suggested: heisenbug) — Banker, not computing.
+- Lynn Fordham (suggested: heisenbug) — No evidence of computing or big technology company.
+- Lynn Mabry (suggested: heisenbug) — Singer, not computing.
+- Lynn Tilton (suggested: heisenbug) — Investor and entrepreneur, not computing.
+- Léa Steinacker (suggested: heisenbug) — Journalist and entrepreneur; no big tech role
+- Maarit Toivanen (suggested: heisenbug) — Executive and investor; no clear big tech top role
+- MacKenzie Scott (suggested: heisenbug) — Early Amazon staff, novelist and philanthropist, not a top officer.
+- Madhavi Vuppalapati (suggested: heisenbug) — No evidence of big tech role or computing work
+- Madison Campbell (suggested: heisenbug) — Health care founder, not computing.
+- Madison Guy (suggested: heisenbug) — Footballer, small startup founder.
+- Madison Maxey (suggested: heisenbug) — Small startup founder and fashion designer, no big company.
+- Maggie Anderson (suggested: heisenbug) — Activist, not computing.
+- Maggie Hassan (suggested: heisenbug) — Politician, not computing.
+- Maggie Wilderotter (suggested: heisenbug) — Frontier Communications CEO is telecom, not a big technology company.
+- Maisie Williams (suggested: heisenbug) — Actress; small app startup.
+- Makana Risser Chai (suggested: heisenbug) — Motivational speaker, not computing.
+- Makiko Ono (suggested: heisenbug) — No computing work or big technology company shown.
+- Mallika Chopra (suggested: heisenbug) — Self-help writer, not computing.
+- Mama Shu (suggested: heisenbug) — Activist and mayor, not computing.
+- Mandy Cohen (suggested: heisenbug) — Physician and health official; not computing.
+- Mandy Price (suggested: heisenbug) — Attorney; small startup, no computing work of her own.
+- Marcela Sapone (suggested: heisenbug) — Founder of small startup Hello Alfred; not a big company.
+- Marci Harris (suggested: heisenbug) — Founder of small startup Popvox; no computing work known, not big.
+- Marcia G. Taylor (suggested: heisenbug) — Businesswoman; no known big technology company or computing work.
+- Marcia J. Lipetz (suggested: heisenbug) — Nonprofit executive and sociologist; not computing.
+- Marcia McNutt (suggested: heisenbug) — Geophysicist; heads institutions, not computing.
+- Margaret Heffernan (suggested: heisenbug) — Author and CEO of small internet firms; no big company or computing work
+- Margaret Jean Anderson (suggested: heisenbug) — Businesswoman and senator; not computing.
+- Margaret Mwanakatwe (suggested: heisenbug) — Accountant, banker, politician; not computing.
+- Margarete Schramböck (suggested: heisenbug) — Politician; A1 Telekom Austria CEO is a telecom, minister mainly politician
+- Marge Schott (suggested: heisenbug) — Baseball team owner; not computing.
+- Margherita Della Valle (suggested: heisenbug) — runs a phone network, not a technology company
+- Margot Raggett (suggested: heisenbug) — Wildlife photographer and PR; not computing.
+- Maria Azua (suggested: heisenbug) — IBM executive; no known top officer role or computing work confirmed.
+- Maria Hinojosa (suggested: heisenbug) — Journalist; not computing.
+- Maria Korsnick (suggested: heisenbug) — Nuclear engineer and lobbyist; CEO of Nuclear Energy Institute, not computing.
+- Maria Patrizia Grieco (suggested: heisenbug) — Chair of STMicroelectronics supervisory board; board member, not executive
+- Marian Salzman (suggested: heisenbug) — Public relations executive; not computing.
+- Mariana Durleșteanu (suggested: heisenbug) — Moldovan politician and economist; not computing.
+- Mariann Byerwalter (suggested: heisenbug) — Banking executive and director; not a computing role.
+- Marianne Markowitz (suggested: heisenbug) — Government official; not computing.
+- Marie Ehrling (suggested: heisenbug) — Executive in Posten, Telia board; not clear top officer of big tech
+- Marie Johns (suggested: heisenbug) — Verizon regional president and politician; not a top officer of big tech.
+- Marie-Hélène Peugeot-Roncoroni (suggested: heisenbug) — Heiress and corporate director at automaker; not computing.
+- Marie-Laure Sauty de Chalon (suggested: heisenbug) — Advertising and marketing executive; no computing work
+- Marilyn Comrie (suggested: heisenbug) — Small technology entrepreneur and TV producer; no big company
+- Marilyn Ware (suggested: heisenbug) — Diplomat and publishing; not computing.
+- Marion Sandler (suggested: heisenbug) — Banker and philanthropist; not computing.
+- Marisa Chearavanont (suggested: heisenbug) — Philanthropist; founder of small StarTrail; no computing work.
+- Marissa Goldberg (suggested: heisenbug) — Healthcare executive; not computing.
+- Mariéme Jamme (suggested: heisenbug) — Founder of small startups and activist; not a big company.
+- Marjorie Magner (suggested: heisenbug) — Finance and media executive; not a big tech top officer.
+- Marla Malcolm Beck (suggested: heisenbug) — Entrepreneur of small business; no computing work.
+- Marr Chang-chi (suggested: heisenbug) — Chemist and politician; not a big tech company known.
+- Marry de Gaay Fortman (suggested: heisenbug) — Lawyer and corporate director; not computing.
+- Martha M. Walz (suggested: heisenbug) — Politician and lawyer; not computing.
+- Martha Samuelson (suggested: heisenbug) — Economic consulting executive; not computing.
+- Martha Stewart (suggested: heisenbug) — Lifestyle businesswoman and TV personality; not computing.
+- Martha de la Torre (suggested: heisenbug) — Publisher; not computing.
+- Martina Castro (suggested: heisenbug) — Journalist and podcast founder; small company, no computing work.
+- Martina Kisková (suggested: heisenbug) — Engineer, first lady of Slovakia; no computing work
+- Martine Rothblatt (suggested: heisenbug) — Lawyer/biotech founder (United Therapeutics, SiriusXM co-founder role); not computing work of her own.
+- Mary Ann Davidson (suggested: heisenbug) — Oracle chief security officer, a security head role, not top officer or computing builder.
+- Mary Hegeler Carus (suggested: heisenbug) — Publisher and engineer of 19th century; not computing
+- Mary Jesse (suggested: heisenbug) — Unisys executive and electrical engineer; not clearly a top officer of a major part of big tech
+- Mary L. Gray (suggested: heisenbug) — Anthropologist at Microsoft Research; not computing work of her own.
+- Mary Lou Song (suggested: heisenbug) — eBay employee and small startup founder.
+- Mary M'Mukindia (suggested: heisenbug) — Kenyan executive; no known big tech company.
+- Mary Maxwell-Channell (suggested: heisenbug) — Engineer, not computing
+- Mary Quin (suggested: heisenbug) — Executive, kidnapped in Yemen; no known big tech company.
+- Mary Spio (suggested: heisenbug) — Satellite engineer and small startup founder; no computing work
+- Mary T. McDowell (suggested: heisenbug) — Mitel CEO; I don't know it as a big company, small-cap telecom.
+- Mary Uduma (suggested: heisenbug) — Telecom regulator executive (NCC commissioner), not big tech company head; no computing work.
+- Mary Zappone (suggested: heisenbug) — Unclear small-company executive; no known computing work.
+- Maryana Iskander (suggested: heisenbug) — Wikimedia Foundation CEO; nonprofit, not a big tech company.
+- Maryse Liburdi (suggested: heisenbug) — Small software firm CEO convicted of fraud; no computing work.
+- María Eugenia Girón (suggested: heisenbug) — Spanish executive; no known big tech company.
+- María Ángeles Martín Prats (suggested: heisenbug) — aerospace electrical engineer, not computing
+- Maureen Murphy (suggested: heisenbug) — Olympic swimmer who worked at IBM; no computing work.
+- Mausam Narang (suggested: heisenbug) — Entrepreneur with no known big company or computing work.
+- Maya Horgan Famodu (suggested: heisenbug) — Founder of small startup/accelerator; no computing work of her own.
+- Meghan Athavale (suggested: heisenbug) — Small-company entrepreneur; no known big tech company.
+- Melinda French Gates (suggested: heisenbug) — Philanthropist; Microsoft product manager, not a top officer.
+- Melinda Hildebrand (suggested: heisenbug) — Businesswoman and diplomat; no computing work.
+- Melissa Clark-Reynolds (suggested: heisenbug) — Entrepreneur and director; no big tech company or computing work.
+- Melissa Dyrdahl (suggested: heisenbug) — Health-care CEO per categories; not known as big tech company head
+- Melissa Mbile Sánchez (suggested: heisenbug) — Equatoguinean businesswoman; no computing work or big tech role
+- Mellody Hobson (suggested: heisenbug) — Investor and board director (Starbucks); not computing
+- Melonie Parker (suggested: heisenbug) — Google executive known only as Google employee; role not top officer of a major part
+- Meredith Attwell Baker (suggested: heisenbug) — Lawyer and regulator; telecom trade association CEO, not a tech company
+- Merle Hoffman (suggested: heisenbug) — Journalist and activist, health care clinics; not computing
+- Merle Nethercutt Norman (suggested: heisenbug) — Cosmetics entrepreneur; not computing
+- Merry Ann Thompson Wright (suggested: heisenbug) — Daughters of the American Revolution head; not computing
+- Merryn York (suggested: heisenbug) — Electrical engineer; article places her in engineering, not computing
+- Metasebia Yoseph (suggested: heisenbug) — Entrepreneur and writer; no computing work.
+- Mette Lykke (suggested: heisenbug) — Danish executive and founder; not known big tech company, no computing work
+- Mia Bonta (suggested: heisenbug) — Politician; not computing
+- Mica Endsley (suggested: heisenbug) — Human factors engineer, situation awareness; Air Force chief scientist, not computing per se
+- Mich Mathews (suggested: heisenbug) — Small IT business; not known to be big, no computing work.
+- Michaella Rugwizangoga (suggested: heisenbug) — Engineer and media executive at Volkswagen Rwanda; automotive, not computing
+- Michela Magas (suggested: heisenbug) — Designer and entrepreneur of small firm; no computing work established.
+- Michele Kang (suggested: heisenbug) — Founder of Cognosante, small health IT firm; not known big tech company
+- Michele Romanow (suggested: heisenbug) — Entrepreneur and TV personality; small startups, not big tech.
+- Michelle Guthrie (suggested: heisenbug) — Lawyer and media executive; Google regional role, not top tech officer
+- Michelle Howard (suggested: heisenbug) — Navy admiral and corporate director; not computing
+- Michelle Lemmons-Poscente (suggested: heisenbug) — Speaker/entrepreneur CEO; small company, no computing work
+- Michelle Madhok (suggested: heisenbug) — Fashion blogger and founder of small media company; not computing
+- Michelle McMurry-Heath (suggested: heisenbug) — Immunologist and medical executive; not computing
+- Michelle Mitchell (suggested: heisenbug) — Charity activist; not computing
+- Michelle Nunn (suggested: heisenbug) — Nonprofit executive; not computing
+- Michelle Whitten (suggested: heisenbug) — Nonprofit executive; not computing
+- Michèle Bellon (suggested: heisenbug) — Engineer and business leader (Bull/Sema?); not known as big tech head.
+- Michèle Flournoy (suggested: heisenbug) — Defense policy advisor; not computing
+- Mikaila Ulmer (suggested: heisenbug) — Lemonade company founder; food business, not computing
+- Mikayla Raines (suggested: heisenbug) — Wildlife rehabilitator and YouTuber; not computing
+- Mina Guli (suggested: heisenbug) — Lawyer and environmental activist; not computing
+- Mina Radhakrishnan (suggested: heisenbug) — Google employee, Goldman Sachs; no top-officer role evident
+- Mindy Finn (suggested: heisenbug) — Political consultant and digital media expert; small firm, not computing
+- Miranda Wang (suggested: heisenbug) — Co-founder of Plastic-recycling startup Novoloop; small, not computing
+- Mireille Gillings (suggested: heisenbug) — Neurobiologist, founder of clinical research firm; not computing
+- Misa Chien (suggested: heisenbug) — Entrepreneur of small company; no computing work.
+- Miwako Date (suggested: heisenbug) — Japanese businesswoman; not known as big tech head, unclear
+- Moj Mahdara (suggested: heisenbug) — Media entrepreneur; Revolt/Folio, not big technology company
+- Molly Morse (suggested: heisenbug) — Civil engineer, small startup CEO; not computing
+- Mona Anita K. Olsen (suggested: heisenbug) — No computing work evident.
+- Mona Scott-Young (suggested: heisenbug) — Music and media executive; not computing
+- Monica C. Lozano (suggested: heisenbug) — Newspaper editor and corporate director; not computing
+- Monica Harding (suggested: heisenbug) — Politician, no computing work.
+- Moran Zer Katzenstein (suggested: heisenbug) — Activist; not a top officer at Google.
+- Morgan DeBaun (suggested: heisenbug) — Founder of small media company Blavity; no computing work.
+- Mridul Wadhwa (suggested: heisenbug) — Campaigner; small startup, no computing work.
+- Muna Al Hashemi (suggested: heisenbug) — Businesswoman, not computing.
+- Mursal Hedayat (suggested: heisenbug) — Small startup founder; not known to be big.
+- Nabomita Mazumdar (suggested: heisenbug) — Business executive; no big tech company known.
+- Nafisa Kamal (suggested: heisenbug) — Cricket franchise owner; no computing work.
+- Nana Gecaga (suggested: heisenbug) — Kenyan business executive; company not known to be big tech.
+- Nancy Cruickshank (suggested: heisenbug) — Small internet company head; not known to be big.
+- Nancy Lublin (suggested: heisenbug) — Nonprofit executive (DoSomething, Crisis Text Line); not big tech company.
+- Nancy McKinstry (suggested: heisenbug) — Wolters Kluwer publishing and information services, not big tech.
+- Nancy R. Heinen (suggested: heisenbug) — Apple lawyer and executive, not computing.
+- Nancy Teeters (suggested: heisenbug) — Economist and IBM board member.
+- Nancy Tellem (suggested: heisenbug) — Television executive at Microsoft, not computing.
+- Naneen Neubohn (suggested: heisenbug) — Corporate executive; no known big tech role.
+- Nasra Agil (suggested: heisenbug) — Civil engineer and politician; no computing work.
+- Natalia Rodríguez Núñez-Milara (suggested: heisenbug) — Small telecom entrepreneur; no notable computing work.
+- Natalie Villalobos (suggested: heisenbug) — Diversity advocate at Google, not computing.
+- Nataliey Bitature (suggested: heisenbug) — Entrepreneur at small firm; no computing work.
+- Nathalie Beatrice Chinje (suggested: heisenbug) — Entrepreneur; no big tech company or computing work.
+- Neema Iyer (suggested: heisenbug) — Statistician, small research firm founder; not computing per article.
+- Nichole Mustard (suggested: heisenbug) — Stub, tech businessperson; no known big company or computing work.
+- Nicola Hodson (suggested: heisenbug) — Technology executive, but I cannot confirm a top role at a big company.
+- Nicola Mendelsohn (suggested: heisenbug) — Advertising executive and Meta regional head, not a top officer.
+- Nicole Joseph-Chin (suggested: heisenbug) — Small-company founder, no computing work.
+- Nicole Junkermann (suggested: heisenbug) — Investor and entrepreneur, not computing.
+- Nicole Shanahan (suggested: heisenbug) — Attorney and politician; startup founder, no computing work.
+- Nike Akande (suggested: heisenbug) — Economist and industrialist, not computing.
+- Nikki Hemming (suggested: heisenbug) — Australian businessperson; Standard Media/ Sky? small company, no computing work.
+- Nina Tandon (suggested: heisenbug) — Tissue engineering researcher, not computing.
+- Nina Vaca (suggested: heisenbug) — IT staffing founder, not a big technology company.
+- Njeri Rionge (suggested: heisenbug) — Founded Wananchi Group/ Insite ISP; small regional, not big tech.
+- Njideka Harry (suggested: heisenbug) — Social entrepreneur; no computing work.
+- Nkem Okocha (suggested: heisenbug) — Social entrepreneur; no computing work.
+- Nneka Abulokwe (suggested: heisenbug) — Small tech entrepreneur; not known big company.
+- Nneka Egbujiobi (suggested: heisenbug) — Lawyer, small startup founder.
+- Noora Fagerström (suggested: heisenbug) — Entrepreneur and politician; no computing work.
+- Noosheen Hashemi (suggested: heisenbug) — Executive and philanthropist; not known as top officer of big tech.
+- Nthabiseng Mosia (suggested: heisenbug) — Entrepreneur; no big tech company or computing work.
+- Nthanda Manduwi (suggested: heisenbug) — Entrepreneur and author; no computing work.
+- Nuala O'Connor (suggested: heisenbug) — Government and corporate executive (DHS privacy officer); not computing work of her own.
+- Odunayo Eweniyi (suggested: heisenbug) — Founder of PiggyVest, a small fintech, not a big company.
+- Olga Cavalli (suggested: heisenbug) — Internet governance figure, no computing work of her own.
+- Olgica Bakajin (suggested: heisenbug) — Physicist and nanotech scientist; not computing.
+- Oluremi Odunsi (suggested: heisenbug) — Entrepreneur and director, not computing.
+- Omolabake Adenle (suggested: heisenbug) — Engineer-founder of small company; not computing work established.
+- Onorina Tomasin-Brion (suggested: heisenbug) — Co-founder of Brionvega, electronics maker; not computing.
+- Onyeche Tifase (suggested: heisenbug) — Executive in other industry, not computing.
+- Pam Henderson (suggested: heisenbug) — Small business founder, no computing work.
+- Pam Patsley (suggested: heisenbug) — Former MoneyGram CEO; payments firm, not clearly big tech.
+- Pamela Carter (suggested: heisenbug) — Politician with only a junior technology job.
+- Pamela Thomas-Graham (suggested: heisenbug) — Banker, novelist, not computing.
+- Pari Esfandiari (suggested: heisenbug) — Businesswoman; no computing work.
+- Parminder Vir (suggested: heisenbug) — Chief executive of unclear company, no computing work.
+- Patricia A. Gabow (suggested: heisenbug) — Physician and healthcare executive, not computing.
+- Patricia McKay (suggested: heisenbug) — CFO of unspecified company; not known to be big technology.
+- Patricia Moreira (suggested: heisenbug) — Management consultant and activist, not computing.
+- Patricia Obo-Nai (suggested: heisenbug) — runs a phone network, not a technology company
+- Patricia Roberts Harris (suggested: heisenbug) — Politician and diplomat; only IBM board link.
+- Patricia Wasley (suggested: heisenbug) — Education leader, not computing.
+- Patty Stonesifer (suggested: heisenbug) — Microsoft executive and foundation head; not a top officer of a major part.
+- Pava LaPere (suggested: heisenbug) — Founder of small startup Greenspace; no computing work of her own.
+- Pavitra Shankar (suggested: heisenbug) — Small-startup entrepreneur, no known computing work or big company.
+- Pearl Esua-Mensah (suggested: heisenbug) — Ghanaian businesswoman, not known big technology company.
+- Penny Power (suggested: heisenbug) — Motivational author and businesswoman; no computing.
+- Phaedra Ellis-Lamkins (suggested: heisenbug) — Labor leader and CEO of small startup Promise; no computing work.
+- Phoebe Gates (suggested: heisenbug) — Founder of small startup Phia, no computing work.
+- Phuti Mahanyele (suggested: heisenbug) — South African business executive, not known big technology.
+- Pip Jamieson (suggested: heisenbug) — Founder of The Dots, a small professional network; no computing work.
+- Pooja Sharma (suggested: heisenbug) — Baker and food entrepreneur; not computing.
+- Prerna Gupta (suggested: heisenbug) — Co-founded Smule, a small app company; investor; no big tech role.
+- Priya Guha (suggested: heisenbug) — Diplomat and investor; no computing work.
+- Priya Prakash (suggested: heisenbug) — Small-company founder, no computing work.
+- Priyanka Bakaya (suggested: heisenbug) — Founder of small recycling startup, not big technology.
+- Queenie Chong (suggested: heisenbug) — Bruneian politician and educator; not computing.
+- Quyen T. Nguyen (suggested: heisenbug) — Surgeon-scientist, biotech not computing.
+- Rachael Chong (suggested: heisenbug) — Nonprofit founder and finance background; not a big tech firm.
+- Racheal Njoroge (suggested: heisenbug) — Kenyan corporate executive; not known as a big technology company head.
+- Rachel Haot (suggested: heisenbug) — Chief digital officer of NYC, academic; no big tech company role.
+- Rachel Haurwitz (suggested: heisenbug) — biotechnology, not computing
+- Rachel Jacobs (suggested: heisenbug) — CEO of small edtech startup Trinity Health-era Rachel Jacobs; not big, no computing work.
+- Rachel Storch (suggested: heisenbug) — Politician; not computing.
+- Rachel Whetstone (suggested: heisenbug) — Public relations executive; communications head, not computing.
+- Rachel de Souza (suggested: heisenbug) — Children's Commissioner; education, not computing.
+- Rachelle Hruska (suggested: heisenbug) — New media entrepreneur of small sites; no computing work.
+- Radhika Aggarwal (suggested: heisenbug) — ShopClues founder; e-commerce unicorn but she has no computing work; unsure big enough.
+- Rashmi Sinha (suggested: heisenbug) — SlideShare co-founder; small startup, no big-company top role.
+- Ray Allensworth (suggested: heisenbug) — Spacecraft business executive; not computing.
+- Rebeca Minguela (suggested: heisenbug) — Startup advisor; no big company or computing work.
+- Rebecca Enonchong (suggested: heisenbug) — Founded AppsTech, a small software firm; not a big company.
+- Rebecka Belldegrun (suggested: heisenbug) — Physician and investor, not computing.
+- Rebekah Neumann (suggested: heisenbug) — WeWork co-founder's wife; not a big tech top officer.
+- Regina E. Dugan (suggested: heisenbug) — DARPA director and Google ATAP head; engineer outside computing.
+- Reisha Raney (suggested: heisenbug) — Small business executive and podcaster; no big tech role.
+- Renu Sukheja (suggested: heisenbug) — Businesswoman; no known big tech role.
+- Rhiannon Prideaux (suggested: heisenbug) — Activist; no computing.
+- Rhonda Dibachi (suggested: heisenbug) — Small company executive; no computing work known.
+- Riana Lynn (suggested: heisenbug) — Founder of small startup; no big company.
+- Rita Paulsen (suggested: heisenbug) — TV personality; not computing.
+- Ritika Dutt (suggested: heisenbug) — Small startup founder.
+- Rizza Maniego-Eala (suggested: heisenbug) — Globe Telecom CFO; telecom, not clearly computing, and swimmer.
+- Robin Wolaner (suggested: heisenbug) — Magazine publisher and entrepreneur; not computing.
+- Robyn Scott (suggested: heisenbug) — Journalist and founder of Apolitical; not computing.
+- Roni Savage (suggested: heisenbug) — Civil engineer and small firm founder; not computing.
+- Rosalind Resnick (suggested: heisenbug) — Founder of small internet firm; not big.
+- Rose Ogega (suggested: heisenbug) — Accountant and executive; not a big technology company.
+- Rosemary Oduor (suggested: heisenbug) — Electrical engineer and Kenyan executive; not known as big tech head.
+- Roshanak Motman (suggested: heisenbug) — CEO of Tigo Ghana, a telecom subsidiary; not big technology company.
+- Roxanne Varza (suggested: heisenbug) — Station F director; Microsoft staff, not a top officer.
+- Royan Engel (suggested: heisenbug) — Singer and actress; no known big tech company.
+- Rue Mapp (suggested: heisenbug) — Outdoor nonprofit founder, not computing.
+- Ruja Ignatova (suggested: heisenbug) — OneCoin fraudster; not computing work.
+- Ruth Amos (suggested: heisenbug) — Inventor of StairSteady, a mobility aid; not computing.
+- Ruth Chapman (suggested: heisenbug) — Fashion retailer (Net-a-Porter co-founder); not a big technology company, no computing work.
+- Ruth Liloqula (suggested: heisenbug) — Civil servant, phytopathologist; not computing.
+- Ruth Messinger (suggested: heisenbug) — Politician, not computing.
+- Ruth Parasol (suggested: heisenbug) — Online gambling entrepreneur and attorney; no computing work.
+- Ruth Richardson (suggested: heisenbug) — Politician, not computing.
+- Ruzwana Bashir (suggested: heisenbug) — Founder of small travel startup Peek; no computing work.
+- Sabine Herlitschka (suggested: heisenbug) — Infineon CEO is a semiconductor head; I am not sure of this, so reject.
+- Sachiko Muto (suggested: heisenbug) — Swedish academic; no computing work.
+- Sadiqa Reynolds (suggested: heisenbug) — Attorney, not computing.
+- Sall Grover (suggested: heisenbug) — Founder of small app Giggle; no big tech role.
+- Salli Setta (suggested: heisenbug) — Restaurateur, not computing.
+- Sally Hogshead (suggested: heisenbug) — Writer and copywriter, not computing.
+- Sally Kohn (suggested: heisenbug) — Political commentator, not computing.
+- Sally R. Osberg (suggested: heisenbug) — Nonprofit executive, not computing.
+- Saloni Malhotra (suggested: heisenbug) — Small company founder; no known computing work.
+- Samantha Skey (suggested: heisenbug) — Media business executive; not computing.
+- Sandhya Devanathan (suggested: heisenbug) — Meta India executive; not known as top officer of a major part.
+- Sandra Appiah (suggested: heisenbug) — Small company founder, no computing work.
+- Sandra Brant (suggested: heisenbug) — Media and arts executive, not computing.
+- Sandra Bullock (suggested: heisenbug) — Actress, not computing.
+- Sandra Liu Huang (suggested: heisenbug) — Education head at a foundation; marketing background, no computing work.
+- Sandra Navidi (suggested: heisenbug) — Lawyer, not computing.
+- Sandra Nieuwveen (suggested: heisenbug) — Softball player; not computing.
+- Sandrine Dixson-Declève (suggested: heisenbug) — Energy policy expert, not computing.
+- Sara Akbar (suggested: heisenbug) — Petroleum engineer and oil company founder.
+- Sara Berkai (suggested: heisenbug) — Small social enterprise founder, no known computing work.
+- Sara K. Gould (suggested: heisenbug) — Nonprofit executive, not computing.
+- Sara Kirke (suggested: heisenbug) — 17th-century Newfoundland merchant; not computing.
+- Sara Menker (suggested: heisenbug) — Founder of Gro Intelligence, a small startup; not known to be big.
+- Sara Murray (suggested: heisenbug) — Small business entrepreneur; no computing work.
+- Sara Murray (suggested: heisenbug) — Journalist, not computing.
+- Sarah Arapta (suggested: heisenbug) — Banker, not computing.
+- Sarah D. Goode (suggested: heisenbug) — Sociologist and writer, not computing.
+- Sarah F. Wood (suggested: heisenbug) — Co-founded Unruly, a small ad-tech firm; not big.
+- Sarah Feinberg (suggested: heisenbug) — Communications operative and transport executive; no computing work.
+- Sarah Irving (suggested: heisenbug) — Businesswoman outside technology.
+- Sarah Kunst (suggested: heisenbug) — Investor and entrepreneur; no big tech role.
+- Sarah McSwiney (suggested: heisenbug) — Aerospace engineer; not computing.
+- Sarah Paiji Yoo (suggested: heisenbug) — Founder of a small cleaning-products company, no computing work.
+- Sarah Wynn-Williams (suggested: heisenbug) — Diplomat and policy director, not computing.
+- Sasha Bezuhanova (suggested: heisenbug) — Activist and executive; I can't confirm a top role at a big technology company.
+- Serpil Timuray (suggested: heisenbug) — Telecom executive at Vodafone and P&G; not computing.
+- Sharmadean Reid (suggested: heisenbug) — Beauty startup founder; not computing.
+- Sheelagh Whittaker (suggested: heisenbug) — Executive; I can't confirm a role at a big technology company.
+- Sheila Lirio Marcelo (suggested: heisenbug) — Care.com founder; I can't confirm it is a big technology company, and she has no computing work.
+- Shelli Taylor (suggested: heisenbug) — Business executive with no computing work.
+- Shellye Archambeau (suggested: heisenbug) — CEO of MetricStream, a small software company; not a big technology company.
+- Sherry Chris (suggested: heisenbug) — Businessperson and activist; no computing work.
+- Sheyene Gerardi (suggested: heisenbug) — Actress; no known big company or computing work.
+- Shirley McBay (suggested: heisenbug) — Mathematician and nonprofit head, no computing work.
+- Shivani Siroya (suggested: heisenbug) — Founder of fintech Tala; not known to be big.
+- Shivon Zilis (suggested: heisenbug) — Venture capitalist and Neuralink/OpenAI staff, no top-officer role at a big technology company.
+- Sidney C. Wolff (suggested: heisenbug) — Astronomer, not computing.
+- Sigrid van Aken (suggested: heisenbug) — Businesswoman, no computing work.
+- Silvina Moschini (suggested: heisenbug) — Marketing entrepreneur and speaker; not computing.
+- Sinead Bovell (suggested: heisenbug) — Futurist and small startup founder; no computing work.
+- Siobhan Freegard (suggested: heisenbug) — Founder of Mumsnet-like small site Netmums; no computing work of her own.
+- Sofie Quidenus-Wahlforss (suggested: heisenbug) — Small startup founder; not known to be big.
+- Sonia Aggarwal (suggested: heisenbug) — Energy engineer and policy advisor; no computing work.
+- Sonia Bashir Kabir (suggested: heisenbug) — Businessperson; no known computing work or big tech role.
+- Sonia Kastner (suggested: heisenbug) — small startup, no computing work found
+- Sonya Barlow (suggested: heisenbug) — Small startup entrepreneur and presenter; no computing work.
+- Sonya Williams (suggested: heisenbug) — Entrepreneur, no known big tech company or computing work.
+- Sophia Bekele (suggested: heisenbug) — Small IT consultancy and domain businesswoman; not a big tech company.
+- Sophie Schmidt (suggested: heisenbug) — Media executive and publisher; not computing.
+- Specioza Kimera Ndagire (suggested: heisenbug) — Ugandan executive, no computing work.
+- Sramana Mitra (suggested: heisenbug) — Writer and small startup entrepreneur; no big company or computing work.
+- Srinija Srinivasan (suggested: heisenbug) — Yahoo employee (editor); not a top officer.
+- Stacey Ferreira (suggested: heisenbug) — Small startup founder; not known to be big.
+- Stacy Brown-Philpot (suggested: heisenbug) — TaskRabbit CEO; small company; not a big tech company.
+- Stella Li (suggested: heisenbug) — BYD is a carmaker; her role is not computing.
+- Stephanie Eckman (suggested: heisenbug) — Statistician and data scientist; article not placing her in computing.
+- Stephanie Hilborne (suggested: heisenbug) — Conservationist, not computing.
+- Stephanie Stuckey (suggested: heisenbug) — Politician and businesswoman, not computing.
+- Stephenie Landry (suggested: heisenbug) — Amazon executive, not a top officer of Amazon or a major part of it per article.
+- Sue Gardner (suggested: heisenbug) — Journalist, Wikimedia Foundation nonprofit head; not a big tech company.
+- Sue James (suggested: heisenbug) — Yahoo board member, accountant.
+- Sue Murphy (suggested: heisenbug) — Civil engineer and executive in water/infrastructure; not computing.
+- Sukhinder Singh Cassidy (suggested: heisenbug) — Google executive and startup founder; not top officer of big company; small firms.
+- Sumathi Srinivas (suggested: heisenbug) — Founder of small Twilite group, publishing; no computing.
+- Sumaya Kazi (suggested: heisenbug) — Founder of small startup, no computing work of her own.
+- Susan Bonds (suggested: heisenbug) — Head of 42 Entertainment, an entertainment marketing firm; not big tech.
+- Susan Estes (suggested: heisenbug) — Businesswoman, no computing or big tech role.
+- Susan Houde-Walter (suggested: heisenbug) — Optical physicist; CEO of small optics firm, not computing.
+- Susan Lyne (suggested: heisenbug) — Media executive; CEO of small Gilt Groupe retailer, not big tech.
+- Susan Molinari (suggested: heisenbug) — Politician and lobbyist, Google policy role only.
+- Susan Prescott (suggested: heisenbug) — Apple executive, but role unclear; not known to be a top officer.
+- Susan Wu (suggested: heisenbug) — Tech entrepreneur and venture capitalist; small startups, no big company.
+- Susanna Dinnage (suggested: heisenbug) — Sports business executive, not computing.
+- Susannah Fox (suggested: heisenbug) — Health researcher; government CTO role, not big tech company.
+- Susie Ma (suggested: heisenbug) — Entrepreneur of small businesses; no computing work.
+- Susil Nelson-Kongoi (suggested: heisenbug) — Corporate leader in Papua New Guinea; no known big tech role.
+- Susmita Mohanty (suggested: heisenbug) — Spaceship designer and aerospace entrepreneur, not computing.
+- Suzan DelBene (suggested: heisenbug) — Politician; former Microsoft executive in a junior role.
+- Suzan Mweheire Kitariko (suggested: heisenbug) — Ugandan business executive, not computing.
+- Suzanne Iroche (suggested: heisenbug) — Banker, not computing.
+- Svitlana Paveletska (suggested: heisenbug) — Communications specialist and publisher; not computing.
+- Sydney Biddle Barrows (suggested: heisenbug) — Consultant and madam; no computing
+- Sylvia Acevedo (suggested: heisenbug) — Girl Scouts CEO; no clear computing work of her own
+- Sylvia Jagwe Owachi (suggested: heisenbug) — Banker, not computing
+- Sylvia Mulinge (suggested: heisenbug) — runs a phone network, not a technology company
+- Talia Goldstein (suggested: heisenbug) — Founder of JSwipe/JMatch dating company; small, not big tech.
+- Tammy Brook (suggested: heisenbug) — Businesswoman, no computing work
+- Tania Imani (suggested: heisenbug) — Entrepreneur and TV presenter, not computing
+- Tanya Van Court (suggested: heisenbug) — Small fintech founder, no computing work of her own
+- Tara Lemmey (suggested: heisenbug) — Small startup founder; company not known to be big
+- Tatsiana Zaretskaya (suggested: heisenbug) — Software executive and politician; company not known to be big.
+- Temie Giwa-Tubosun (suggested: heisenbug) — Founder of small health logistics startup; not big tech.
+- Tendai Moyo (suggested: heisenbug) — Business founder; not known to be big technology
+- Terry Ramadhani Kiunge (suggested: heisenbug) — Corporate executive, not known to be big technology
+- Theresa Gattung (suggested: heisenbug) — Telecom CEO; not computing or a big tech company
+- Therese Walsh (suggested: heisenbug) — Businesswoman, not known as technology
+- Tiffany Montague (suggested: heisenbug) — Manager at Google, not a top officer
+- Tiffany Pham (suggested: heisenbug) — Small startup founder, no computing work of her own
+- Tina Roth-Eisenberg (suggested: heisenbug) — Designer; founder of small Tattly and CreativeMornings; not computing.
+- Tina Sharkey (suggested: heisenbug) — Founder of small consumer startups; not big technology
+- Ting Shih (suggested: heisenbug) — Entrepreneur; no computing work evident
+- Tinuade Sanda (suggested: heisenbug) — Business leader, not computing
+- Tonya Matthews (suggested: heisenbug) — Biomedical engineer and museum director; no computing work.
+- Toyin Ajayi (suggested: heisenbug) — Physician and health-care CEO; not computing.
+- Toyin Sanni (suggested: heisenbug) — Nigerian businessperson and lawyer; no computing work.
+- Tracey D. Brown (suggested: heisenbug) — Chemical engineer; diabetes nonprofit and Walgreens roles, not computing.
+- Tracey McDermott (suggested: heisenbug) — Financial regulator; not computing.
+- Tracy Britt Cool (suggested: heisenbug) — Berkshire Hathaway food-industry executive; not computing.
+- Trish Costello (suggested: heisenbug) — Entrepreneur and investor; no computing work of her own.
+- Trish Karter (suggested: heisenbug) — Food industry executive; not computing.
+- Tristia Harrison (suggested: heisenbug) — runs a phone network, not a technology company
+- Tucka Healy (suggested: heisenbug) — Soccer player who later worked at Google; no computing work noted.
+- Ulrika Francke (suggested: heisenbug) — Politician and standards-body CEO; not computing.
+- Upasana Makati (suggested: heisenbug) — Magazine founder; not computing.
+- Usha Ananthasubramanian (suggested: heisenbug) — Banker; not computing.
+- Valeisha Butterfield (suggested: heisenbug) — Google marketing and diversity executive; not a top officer.
+- Valerie Fox (suggested: heisenbug) — Not known to be a top officer of a big technology company.
+- Valerie Jarrett (suggested: heisenbug) — Government official and businesswoman; not computing.
+- Valerie Stark (suggested: heisenbug) — No evidence of computing.
+- Vanessa Alfaro (suggested: heisenbug) — Designer and model; not computing.
+- Vanitha Narayanan (suggested: heisenbug) — IBM and Capgemini executive; not known as top officer of a big tech company.
+- Varvara Melnikova (suggested: heisenbug) — Urban planner and architect; not computing.
+- Vera Mulyani (suggested: heisenbug) — Indonesian CEO; company not known to be big technology.
+- Verena Hubertz (suggested: heisenbug) — Politician; founder of Kitchen Stories recipe app; junior tech work.
+- Vibeke Hammer Madsen (suggested: heisenbug) — Norwegian business executive; not computing.
+- Vicki Brady (suggested: heisenbug) — runs a phone network, not a technology company
+- Victoria Ransom (suggested: heisenbug) — Founder of Kiwi/Wasi startups; small, no computing work of her own, uncertain.
+- Vidhya Ramalingam (suggested: heisenbug) — Founder of small startup Moonshot; no computing work.
+- Vijaya Gadde (suggested: heisenbug) — Twitter legal and policy head; lawyer, not a top technology officer.
+- Virginia Beardshaw (suggested: heisenbug) — Non-technology chief executive.
+- Virginia Howlett (suggested: heisenbug) — Graphic designer at Microsoft; no programming role.
+- Virginie Courtin (suggested: heisenbug) — French businesswoman; not computing.
+- Vivian Chan (suggested: heisenbug) — Businesswoman; no big tech company or computing work known
+- Vivian Rosenthal (suggested: heisenbug) — Small startup founder; no big company, no known computing work
+- Vivy Yusof (suggested: heisenbug) — Founder of fashion brand and fintech; not big tech, no computing work.
+- Wallapa Traisorat (suggested: heisenbug) — Executive in Thai family beverage conglomerate; not tech.
+- Wan Ling Martello (suggested: heisenbug) — Executive at Nestlé, Alibaba, Uber; no top-officer role at a big tech company known.
+- Wanda Andreoni (suggested: heisenbug) — Physical chemist, not classified in computing
+- Wanda Austin (suggested: heisenbug) — Aerospace Corporation CEO; nonprofit, not a big tech company
+- Wangari Muchiri (suggested: heisenbug) — Renewable energy engineer, not computing
+- Wanjuhi Njoroge (suggested: heisenbug) — Entrepreneur and climate activist; not computing.
+- Wenda Harris Millard (suggested: heisenbug) — Advertising and media executive; not big tech top officer.
+- Wendy Aylsworth (suggested: heisenbug) — Animation and broadcast industry executive, not big tech
+- Whitney Keyes (suggested: heisenbug) — Writer, Microsoft staff only
+- Xiaofei Yao (suggested: heisenbug) — Chinese businesswoman; no known big tech role or computing work.
+- Xin Guo (suggested: heisenbug) — Operations researcher and financial engineer, not computing
+- Xyla Foxlin (suggested: heisenbug) — Maker YouTuber and engineer; small company, no computing work.
+- Yasmin Belo-Osagie (suggested: heisenbug) — Co-founder of She Leads Africa and small startups; not big tech.
+- Yasmin Green (suggested: heisenbug) — Heads Jigsaw, small Google unit; not a top officer
+- Yasmin Lukatz (suggested: heisenbug) — Businessperson with no computing work and no big tech role.
+- Yasmine Mustafa (suggested: heisenbug) — Founder of small startup; no computing work known
+- Yolanda Zoleka Cuba (suggested: heisenbug) — Telecom businesswoman; not known as top officer of big tech
+- Yvette Tetteh (suggested: heisenbug) — Ghanaian environmental entrepreneur and activist; no computing work, no big tech company.
+- Zarin Patel (suggested: heisenbug) — Accountant and CFO at non-tech companies
+- Zella McBerty (suggested: heisenbug) — Electrical engineer running welding machine maker; not computing or a tech company.
+- Ziria Tibalwa Waako (suggested: heisenbug) — Electricity regulator CEO, not computing
+- Zita Cobb (suggested: heisenbug) — Social entrepreneur and innkeeper; no computing work.
+- Zoe Cunningham (suggested: heisenbug) — Business executive and backgammon player; not known to head a big tech company.
+- Áine Brazil (suggested: heisenbug) — Engineer and architect; no computing work, no big tech company known.
