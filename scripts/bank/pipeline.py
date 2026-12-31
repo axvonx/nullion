@@ -603,9 +603,14 @@ def wiki_suggestions(cid: str, prompt: str) -> str:
 # Chair-making and Fire making, 2026-12-02; round 3's first plans each got one usable category and failed recall).
 # The scope spec already lists real examples per sub-kind: the categories their articles sit in are real sources.
 # Buckets every product falls into: they hold examples by accident, not by kind.
+# "American inventions" is a bucket; "American technology company founders" is the source itself: people are filed by
+# nationality first, so dropping every "American ..." hid the main categories of the people prompts (2026-12-30).
+PEOPLE_NOUNS = (r"founders|executives|businesspeople|scientists|programmers|engineers|developers|designers|inventors|"
+                r"researchers|cryptographers|mathematicians|hackers|cybercriminals")
 EXAMPLE_BUCKETS = re.compile(r"^(Software using |Cross-platform|Free software programmed in|Products (introduced|and services)|"
-                             r"\d{4}s? (software|introductions|establishments)|Internet properties|American |British |"
-                             r"Japanese |Multilingual|Companies|Discontinued)", re.I)
+                             r"\d{4}s? (software|introductions|establishments)|Internet properties|"
+                             r"(American|British|Japanese) (?!.*\b(" + PEOPLE_NOUNS + r")\b)|"
+                             r"Multilingual|Companies|Discontinued)", re.I)
 EXAMPLE_SUFFIXES = (""," (software)", " (programming language)", " (video game)", " (company)", " (computing)")
 
 

@@ -125,6 +125,7 @@ export class Desk {
           c.strip,
           [],
           c.lead,
+          c.people,
         );
         const inbox = new Map<string, InboxHit[]>();
         for (const e of c.inbox) {

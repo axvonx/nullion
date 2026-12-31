@@ -191,6 +191,7 @@ export function categoryTerms(c: BankCategory): Term[] {
 const ACCEPTS_BY_ID = new Map<string, string>();
 const STRIP_BY_ID = new Map<string, readonly string[]>();
 const LEAD_BY_ID = new Map<string, readonly string[]>();
+const PEOPLE_IDS = new Set<string>();
 
 /**
  * Questions with their categories' `strip:` nouns and `lead:` words, for buildAnswerSet. Questions are made from bank/index.md before
@@ -202,7 +203,7 @@ export function withBankStrip(qs: readonly Question[]): Question[] {
     enforce(strip, `bank: ${q.id} is not loaded (call loadBankTerms first)`);
     const lead = LEAD_BY_ID.get(q.id)!;
     const refuse = NEAR?.[q.id];
-    return { ...q, ...(strip.length ? { strip } : {}), ...(lead.length ? { lead } : {}), ...(refuse ? { refuse } : {}) };
+    return { ...q, ...(strip.length ? { strip } : {}), ...(lead.length ? { lead } : {}), ...(PEOPLE_IDS.has(q.id) ? { people: true } : {}), ...(refuse ? { refuse } : {}) };
   });
 }
 
@@ -295,6 +296,7 @@ export async function loadBankTerms(ids: readonly string[], onPart?: (share: num
     }
     STRIP_BY_ID.set(c.id, c.strip);
     LEAD_BY_ID.set(c.id, c.lead);
+    if (c.people) PEOPLE_IDS.add(c.id);
   }
   await Promise.all(
     unique.map(async (id) => {

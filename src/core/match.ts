@@ -52,6 +52,28 @@ export function editDistance(a: string, b: string): number {
   return d[a.length * w + b.length]!;
 }
 
+/** Which letters a normalized string has, as bits (others share bits, which only makes two strings look closer). */
+function letterSet(s: string): number {
+  let bits = 0;
+  for (let i = 0; i < s.length; i++) bits |= 1 << (s.charCodeAt(i) & 31);
+  return bits;
+}
+
+function bitCount(x: number): number {
+  x -= (x >>> 1) & 0x55555555;
+  x = (x & 0x33333333) + ((x >>> 2) & 0x33333333);
+  return Math.imul((x + (x >>> 4)) & 0x0f0f0f0f, 0x01010101) >>> 24;
+}
+
+/** This many people with one surname make it a common one: the first name then has to be right. */
+const SHARED_SURNAME = 3;
+
+/** The first and last word of a name of two or more words, normalized. */
+function personName(form: string): { first: string; last: string } | undefined {
+  const ws = form.trim().split(/\s+/).map(normalize).filter(Boolean);
+  return ws.length >= 2 ? { first: ws[0]!, last: ws[ws.length - 1]! } : undefined;
+}
+
 /** How many typos we forgive, by normalized length. Short words get none: "mcs" vs "cna" must not collide. */
 export function typoBudget(len: number): number {
   if (len >= 9) return 2;
@@ -376,6 +398,11 @@ export class CategoryIndex {
   private byLead: Map<string, CategoryEntry | null>[] = [];
   /** The `lead:` words, split, for a guess that adds them ("CONFIG_BPF", "java.lang.Error"). */
   private readonly leads: readonly string[][];
+  /** Each typo candidate's letterSet, to skip a key no typo can reach before measuring it. */
+  private readonly letters = new Map<string, number>();
+  /** In a category of people: every first name, and every surname with the people who have it. */
+  private readonly firstNames = new Set<string>();
+  private readonly surnames = new Map<string, Set<CategoryEntry>>();
   /** Each name's word multiset (wordBag) -> the one entry that has it (null: two entries do, so order matters). */
   private byBag = new Map<string, CategoryEntry | null>();
 
@@ -392,12 +419,15 @@ export class CategoryIndex {
     refuse: readonly string[] = [],
     /** Words a player may leave off, or put on, the front of this category's answers (the bank file's `lead:` line). */
     lead: readonly string[] = [],
+    /** The answers are people (the bank file's `names: people` line): see `anotherPerson`. */
+    private readonly people = false,
   ) {
     this.refuse = new Set(refuse);
     this.leads = lead.map((l) => l.split(' '));
     const own = subjectTails(prompt);
     // Longest first, so "memory allocator" is tried before "allocator".
-    this.tails = [...new Set([...own, ...GENERIC_TAILS, ...strip])].sort((a, b) => b.length - a.length);
+    // A person's name has no noun to leave off: "lang" is a generic tail, and "Richard" scored as Richard Lang.
+    this.tails = people ? [] : [...new Set([...own, ...GENERIC_TAILS, ...strip])].sort((a, b) => b.length - a.length);
     for (const e of entries) {
       enforce(e.keys.length > 0, `entry ${e.name} has no keys`);
       for (const k of e.keys) {
@@ -411,7 +441,7 @@ export class CategoryIndex {
     // A category whose answers are letters (RISC-V's M, V, Q) takes a one-letter short form ("P" for "P extension");
     // elsewhere a single letter is no answer ("v" for the V operating system, "z" for Z shell).
     const letterNamed = entries.filter((e) => normalize(e.name).length === 1).length >= 2;
-    for (const e of entries) {
+    for (const e of people ? [] : entries) {
       for (const form of e.forms ?? []) {
         // A multi-word name ending in a plural also answers to its singular ("Wieferich prime" for "Wieferich primes",
         // "natural number"): the mirror of a plural guess made singular. Not one-word names: "stack" is not the
@@ -479,6 +509,34 @@ export class CategoryIndex {
         }
       }
     }
+    for (const [k] of this.candidates()) this.letters.set(k, letterSet(k));
+    if (people) {
+      for (const e of entries) {
+        for (const form of e.forms ?? []) {
+          const p = personName(form);
+          if (!p) continue;
+          this.firstNames.add(p.first);
+          (this.surnames.get(p.last) ?? this.surnames.set(p.last, new Set()).get(p.last)!).add(e);
+        }
+      }
+    }
+  }
+
+  /**
+   * In a category of people, a guess made of a first name and a surname the category knows is another person, not a
+   * typo of `e`: Ken Thompson is not Ben Thompson (2026-12-30: with 12,000 founders listed, 18% of made-up names were
+   * corrected into one). Unless the surname is right and nearly `e`'s alone: Jon Collison is John Collison.
+   */
+  private anotherPerson(guess: string, e: CategoryEntry): boolean {
+    if (!this.people) return false;
+    const typed = personName(guess);
+    const n = normalize(guess);
+    // Typed without a space, every way to split it into a known first name and a known surname counts.
+    const readings = typed ? [typed] : Array.from({ length: Math.max(0, n.length - 1) }, (_, i) => ({ first: n.slice(0, i + 1), last: n.slice(i + 1) }));
+    return readings.some(({ first, last }) => {
+      const holders = this.surnames.get(last);
+      return !!holders && this.firstNames.has(first) && (!holders.has(e) || holders.size >= SHARED_SURNAME);
+    });
   }
 
   /** The short-form entry for a normalized key, or undefined when there is none or it is ambiguous. */
@@ -510,7 +568,9 @@ export class CategoryIndex {
 
     // Same answer, other phrasing (article, plural, then the prompt's noun on the end): exact, if a round names
     // exactly one entry. Two entries in a round is ambiguous: rejected rather than guessed.
-    for (const round of phrasings(guess, this.tails)) {
+    // Not in a category of people: John Moore and John Moores are two men, not one and a plural.
+    const [light, heavy] = this.people ? [[], []] : phrasings(guess, this.tails);
+    for (const round of [light, heavy]) {
       const hits = new Set<CategoryEntry>();
       for (const f of round) {
         const e = this.byKey.get(f);
@@ -523,7 +583,6 @@ export class CategoryIndex {
     // An answer's name without the prompt's noun ("Lorenz" for "Lorenz cipher"), after every phrasing of an answer's
     // own name, so "MVS system" stays MVS rather than the short form of "MVS System Extension". A short form two
     // answers share is rejected, not guessed.
-    const [light, heavy] = phrasings(guess, this.tails);
     for (const round of [[n], light, heavy]) {
       const hits = new Set<CategoryEntry>();
       let shared = false;
@@ -570,7 +629,7 @@ export class CategoryIndex {
     // them blocked right answers (measured 2026-12-08); about 165 known names now reorder into an answer.
     const bag = wordBag(guess);
     const reordered = bag === undefined ? undefined : this.byBag.get(bag);
-    if (reordered) return { kind: 'accepted', entry: reordered, corrected: true };
+    if (reordered && !this.anotherPerson(guess, reordered)) return { kind: 'accepted', entry: reordered, corrected: true };
 
     if (n.length === 4) {
       // Four letters: only an adjacent swap, and only if it names one entry. Digits are part of the name (#7):
@@ -584,8 +643,10 @@ export class CategoryIndex {
     if (budget === 0) return { kind: 'rejected', normalized: n };
     let best: { entry: CategoryEntry; d: number } | undefined;
     let tie = false;
+    const have = letterSet(n);
     for (const [k, e] of this.candidates()) {
       if (Math.abs(k.length - n.length) > budget) continue;
+      if (bitCount(have ^ this.letters.get(k)!) > 2 * budget) continue; // each edit changes at most two letters
       if (namesAnotherModel(n, k)) continue;
       const d = guardedEditDistance(n, k, this.guards.get(k));
       if (d > budget) continue;
@@ -597,7 +658,7 @@ export class CategoryIndex {
       }
     }
     // An ambiguous typo is rejected rather than guessed: better a retry than a wrong answer.
-    if (best && !tie) return correctedTo(best.entry, n, best.d === 1 && n.length >= SURE_CORRECTION_LEN);
+    if (best && !tie && !this.anotherPerson(guess, best.entry)) return correctedTo(best.entry, n, best.d === 1 && n.length >= SURE_CORRECTION_LEN);
     return { kind: 'rejected', normalized: n };
   }
 }

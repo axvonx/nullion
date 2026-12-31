@@ -13,6 +13,8 @@ import { TIERS, TIER_IDS, isTierId, type TierId } from '#src/core/tiers';
  *                                      the prompt's own noun and the matcher's generic list (src/core/match.ts)
  *   lead: windows nt, windows          (optional, after strip:) words a player may leave off, or add to, the front of this
  *                                      category's answers ("Vista", "3.5"); see CategoryIndex in src/core/match.ts
+ *   names: people                      (optional, after lead:) the answers are people, so another real person's name is
+ *                                      never corrected into one of them; see CategoryIndex
  *
  *   ## Off-by-one                      one section per tier, in the canonical order, each at most once
  *   - mutex
@@ -63,6 +65,8 @@ export interface BankCategory {
   strip: string[];
   /** Words a guess may drop off the front in this category (`lead:` header line), lowercase. */
   lead: string[];
+  /** The answers are people's names (`names: people` header line). */
+  people: boolean;
   entries: BankEntry[];
   inbox: InboxEntry[];
 }
@@ -127,6 +131,13 @@ export function parseBankFile(path: string, text: string): BankCategory {
       enforce(!lead.includes(s), `${at()}: lead words "${s}" listed twice`);
       lead.push(s);
     }
+    i++;
+  }
+
+  let people = false;
+  if (next()?.startsWith('names: ')) {
+    enforce(lines[i] === 'names: people', `${at()}: the only names: line is "names: people"`);
+    people = true;
     i++;
   }
 
@@ -196,7 +207,7 @@ export function parseBankFile(path: string, text: string): BankCategory {
     // Works on my machine is optional (krillion leaves it out too): only the clever pick earns it (owner, 2026-11-29).
   }
 
-  return { id, prompt, domain: domain as Domain, status: status as Status, accepts: accepts.join(' '), strip, lead, entries, inbox };
+  return { id, prompt, domain: domain as Domain, status: status as Status, accepts: accepts.join(' '), strip, lead, people, entries, inbox };
 }
 
 /** Serialise a category back to the canonical layout (used for generated drafts and round-trip tests). */
@@ -205,6 +216,7 @@ export function formatBankFile(c: BankCategory): string {
   if (c.accepts) out.push(`> ${c.accepts}`);
   if (c.strip.length) out.push(`strip: ${c.strip.join(', ')}`);
   if (c.lead.length) out.push(`lead: ${c.lead.join(', ')}`);
+  if (c.people) out.push('names: people');
   for (const t of TIER_IDS) {
     const es = c.entries.filter((e) => e.tier === t);
     if (!es.length) continue;

@@ -166,6 +166,14 @@ describe('bank file grammar', () => {
     expect(parseBankFile('t.md', formatBankFile(c)).lead).toEqual(['windows nt', 'windows']);
   });
 
+  it('reads a names: people line, refuses any other, and writes it back', () => {
+    const text = '# Name an x\nid: x · domain: os-systems · status: draft\n> An x.\nnames: people\n\n## Off-by-one\n- Ann Example\n';
+    const c = parseBankFile('x.md', text);
+    expect(c.people).toBe(true);
+    expect(formatBankFile(c)).toContain('\nnames: people\n');
+    expect(() => parseBankFile('x.md', text.replace('names: people', 'names: places'))).toThrow(/names: people/);
+  });
+
   it('ignores comments and blank lines; keeps names that contain # or parentheses', () => {
     const c = parse('<!-- hi -->\n\n## Off-by-one\n\n- C# lock (old)\n');
     expect(c.entries[0]!.name).toBe('C# lock (old)');

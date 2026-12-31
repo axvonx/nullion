@@ -27,6 +27,8 @@ export interface Question {
   strip?: readonly string[];
   /** Words a guess may drop off the front (the bank file's `lead:` line); see CategoryIndex. */
   lead?: readonly string[];
+  /** The answers are people's names (the bank file's `names: people` line); see CategoryIndex. */
+  people?: boolean;
   /** Known names never corrected into this category's answers (bank/near/<id>.json); see CategoryIndex. */
   refuse?: readonly string[];
   /** What pooled runs (Endless) draw by (src/core/topics.ts). */
@@ -72,7 +74,7 @@ function indexOf(q: Question, entries: readonly CategoryEntry[] | undefined): Ca
   enforce(entries && entries.length > 0, `question ${q.id} queries tag ${q.tag} with no terms`);
   const bitflips = entries.filter((e) => e.tier === 'bitflip');
   enforce(bitflips.length === 1, `question ${q.id} must have exactly one Bit Flip answer, has ${bitflips.length}`);
-  return new CategoryIndex(entries, q.prompt, q.strip, q.refuse, q.lead);
+  return new CategoryIndex(entries, q.prompt, q.strip, q.refuse, q.lead, q.people);
 }
 
 function entriesByTag(terms: readonly Term[]): Map<string, CategoryEntry[]> {

@@ -530,3 +530,35 @@ describe('next puzzle countdown', () => {
     expect(formatCountdown(0)).toBe('0:00:00');
   });
 });
+
+describe('a category of people (names: people)', () => {
+  const person = (...forms: string[]) => ({ name: forms[0]!, tier: 'heisenbug' as const, keys: forms.map(normalize), forms });
+  const folk = [person('Ben Thompson'), person('Ken Smith'), person('Ann Thompson'), person('Raj Thompson'),
+    person('John Collison'), person('Patrick Collison'), person('Jon Wu'), person('William Bryk', 'Will Bryk')];
+  const at = (i: CategoryIndex, g: string) => {
+    const r = i.check(g);
+    return r.kind === 'accepted' ? r.entry.name : r.kind;
+  };
+  const people = new CategoryIndex(folk, 'Name a founder', [], [], [], true);
+
+  it('never corrects one real-looking name into another person (2026-12-30: Ken Thompson scored as Ben Thompson)', () => {
+    expect(at(new CategoryIndex(folk, 'Name a founder'), 'Ken Thompson')).toBe('Ben Thompson'); // without the line
+    expect(at(people, 'Ken Thompson')).toBe('rejected');
+  });
+
+  it('reads a surname as a name, not a noun or a plural, and guards every step that corrects', () => {
+    const more = new CategoryIndex([person('Richard Lang'), person('Adam Williams'), person('William Smith'), person('Ann Adams'),
+      person('John Moores'), person('Ben Thompson'), person('Ann Thompson'), person('Raj Thompson'), person('Jen Wu')], 'Name a founder', [], [], [], true);
+    expect(at(more, 'Richard')).toBe('rejected'); // "lang" is a generic noun elsewhere
+    expect(at(more, 'William Adams')).toBe('rejected'); // had been Adam Williams, reordered
+    expect(more.check('John Moore')).toMatchObject({ corrected: true }); // one letter off: shown corrected, never exact
+    expect(at(more, 'jenthompson')).toBe('rejected');
+    expect(at(more, 'Lang Richard')).toBe('Richard Lang');
+  });
+
+  it('still corrects a typo, and a first name misspelt before a surname hardly anyone shares', () => {
+    expect(at(people, 'Ben Thompsno')).toBe('Ben Thompson');
+    expect(at(people, 'Jon Collison')).toBe('John Collison');
+    expect(at(people, 'Wil Bryk')).toBe('William Bryk');
+  });
+});

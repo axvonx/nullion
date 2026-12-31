@@ -64,6 +64,10 @@ A guess is tried in this order. Ambiguity is always rejected, never guessed. The
    fall in (`keyGuards`, `guardedEditDistance`): the short words (4 characters or fewer) take one edit between them,
    and a short word in capitals takes only an adjacent swap.
 
+   In a category of people (a `names: people` header line, after `lead:`), a guess made of a first name and a surname
+   the category knows is another person, never a typo (Ken Thompson is not Ben Thompson), unless the surname is right
+   and fewer than three answers share it (Jon Collison is John Collison). Added 2026-12-30 with 13,000 founders.
+
 9. **Short guesses never reach rare answers by a typo (owner, 2026-12-27):** steps 7 and 8 turn away a guess under 7
    letters whose answer is a Race condition or deeper (`SHORT_GUESS`), and the game says "Check your spelling". Exact
    names, aliases and word order are untouched.

@@ -1223,6 +1223,39 @@ class DraftLinks(unittest.TestCase):
                     DL.rebuild()
 
 
+class FounderDirectories(unittest.TestCase):
+    """2026-12-30: tech-business-person had no source for founders without a Wikipedia article (Will Bryk)."""
+
+    def test_names_and_short_forms(self):
+        sys.path[:0] = [str(ROOT / "scripts" / "sources"), str(ROOT / "scripts" / "bank")]
+        F = load("founders_import", "scripts/sources/founders_import.py")
+        for raw, want in {"Tony (Shi) Li": ("Tony Li", ["Shi Li"]), "Owen Phillips, PhD": ("Owen Phillips", []),
+                          "Pete Finlay (né Smith)": ("Pete Finlay", []), "Max Sky (CEO, Vault12)": ("Max Sky", []),
+                          "Quanting xie": ("Quanting Xie", []), "matthew smith": ("Matthew Smith", []),
+                          "Florian Stappenbeck (Bauer)": ("Florian Stappenbeck", ["Florian Bauer"]),
+                          "Ajinkya Malasane (AJ)": ("Ajinkya Malasane", ["AJ Malasane"]), "Jose de la Luz": ("Jose de la Luz", []),
+                          "Sunny Tsang 🌞": ("Sunny Tsang", [])}.items():
+            self.assertEqual(F.clean(raw), want, raw)
+        self.assertIn("will", F.FORMS["william"])
+        self.assertEqual(F.FORMS["alex"], {"alexander"})
+        self.assertNotIn("sam", F.FORMS)  # Samantha Bankman-Fried
+        self.assertEqual([F.fame(49, "American businesswoman"), F.fame(40, "American rapper"), F.fame(1, "")],
+                         ["Null pointer exception", "Race condition", "Heisenbug"])
+        row = {"slug": "exa", "company": "Exa", "batch": "", "status": "Active", "top": "0", "title": "Founder/CEO"}
+        got, left = F.people([{**row, "name": "William Bryk"}, {**row, "name": "Sandeep"},
+                              {**row, "slug": "charity", "name": "Ann Example"}], {"charity"})
+        self.assertEqual([p["name"] for p in got.values()], ["William Bryk"])
+        self.assertEqual(dict(left), {"one word": 1, "nonprofit": 1})
+
+    def test_unicorn_table(self):
+        sys.path[:0] = [str(ROOT / "scripts" / "sources")]
+        U = load("unicorn_founders", "scripts/sources/unicorn_founders.py")
+        table = ("{| class=\"wikitable\"\n!Company\n!Valuation\n!Industry\n!Founder(s)\n|-\n|[[Exa|Exa Labs]]\n|2<ref name=\"F 1/2\"/><ref name=a>x</ref>\n"
+                 "|AI\n|[[Will Bryk]], Jeff Wang<br />Ann Example\n|-\n|Short\n|1\n|AI\n|}")
+        self.assertEqual(U.parse(table), ([("Exa Labs", "AI", "Will Bryk"), ("Exa Labs", "AI", "Jeff Wang"),
+                                           ("Exa Labs", "AI", "Ann Example")], ["Short"], 2))
+
+
 class ExampleCategories(unittest.TestCase):
     """2026-12-02: the plan prompt's title search found Chair-making and Fire making for "music-making program", so
     round 3's first plans each had one usable Wikipedia category and failed head recall. The scope spec's own example
@@ -1239,6 +1272,12 @@ class ExampleCategories(unittest.TestCase):
                        "Products introduced in 1995", "American inventions"]:
             self.assertTrue(P.EXAMPLE_BUCKETS.search(bucket), bucket)
         self.assertFalse(P.EXAMPLE_BUCKETS.search("Scorewriters"))
+        # 2026-12-30: tech-business-person never saw its main source, because people are filed by nationality first.
+        for source in ["American technology company founders", "American chief executives in technology",
+                       "British computer scientists", "Japanese video game designers"]:
+            self.assertFalse(P.EXAMPLE_BUCKETS.search(source), source)
+        for bucket in ["American brands", "British inventions", "Japanese brands"]:
+            self.assertTrue(P.EXAMPLE_BUCKETS.search(bucket), bucket)
 
 
 class Restart(unittest.TestCase):
