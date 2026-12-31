@@ -5,3 +5,501 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Phillip Ragon (suggested: heisenbug) — Philanthropist, founder of insurance/Ragon Institute funding; not tech company founder
+
+## 2026-12-30
+
+From Wikipedia's founder and chief executive categories and Wikidata (`scripts/sources/directories/wikipedia-people.tsv`).
+
+- 2018 Google walkouts (suggested: heisenbug) — Protest event, not a person
+- ASAP Ferg (suggested: heisenbug) — Rapper; Traplord is a music/fashion label, not tech
+- Abdul Mannan (suggested: heisenbug) — Politician; wireless ISP founder link is noisy, weak
+- Abner Doble (suggested: heisenbug) — Steam car maker, not a technology company
+- Adobe FrameMaker (suggested: heisenbug) — Software product, not a person
+- Adolf Bühler (suggested: heisenbug) — Industrial machinery firm, not a tech company
+- Alan Paller (suggested: heisenbug) — Cybersecurity training org; founded as non-company institute
+- Alexander Graham Bell (suggested: heisenbug) — Bell founded Bell Telephone; Bell Labs not founded by him as tech CEO... inventor
+- Alexander I of Russia (suggested: heisenbug) — Emperor, not tech founder
+- Alexander Mamut (suggested: heisenbug) — Media company, not technology
+- Alexander Y. Malcomson (suggested: heisenbug) — Coal dealer, carmaker investor, not tech
+- Alexey Miller (suggested: heisenbug) — Energy company CEO, not tech
+- Alfred Fleishman (suggested: heisenbug) — No evidence of tech company or role
+- Alfred Loewenstein (suggested: heisenbug) — Financier, rayon company, not tech
+- Altair Engineering (suggested: heisenbug) — A company, not a person
+- Alvin Eicoff (suggested: heisenbug) — Advertising agency, not tech
+- Andrei Broder (suggested: heisenbug) — Computer scientist; categorized CEO but not clearly one
+- Andrew McNally (suggested: heisenbug) — Publisher and mapmaker, not tech
+- Andrew Weir, 1st Baron Inverforth (suggested: heisenbug) — Shipowner, chairman-era; not a tech founder/CEO per se
+- André Berthelot (suggested: heisenbug) — Politician founding a bank, not tech
+- Anselm Salomon von Rothschild (suggested: heisenbug) — Banker founding a bank, not tech
+- Anubis (suggested: heisenbug) — Software, not a person
+- Arthur C. Newby (suggested: heisenbug) — Carmaker founder, not tech
+- Arthur D. Collins Jr. (suggested: heisenbug) — Medical device, aerospace executive; not tech company
+- Arthur Davidson (suggested: heisenbug) — Motorcycle maker, not a technology company
+- Arthur J. Schmitt (suggested: heisenbug) — Founded Amphenol (connectors); unclear, not sold as tech company, no evidence
+- Arthur Monty M. Ahalt (suggested: heisenbug) — Judge; not shown as tech founder or CEO
+- August Duesenberg (suggested: heisenbug) — Automobile manufacturer, not technology company
+- August Thyssen (suggested: heisenbug) — Bank founder, not tech
+- Aurelio Rodriguez (suggested: heisenbug) — Nightclub founder; tech link unclear
+- B-Method (suggested: heisenbug) — Software method, not a person
+- Bari Weiss (suggested: heisenbug) — Journalist; media company, not tech
+- Benjamin M. Rosen (suggested: heisenbug) — Chairman and venture investor, not founder or CEO
+- Bennett S. LeBow (suggested: heisenbug) — Tobacco and conglomerate executive, not a tech company
+- Bernard Tapie (suggested: heisenbug) — Businessman and politician, no tech company
+- Bill Devin (suggested: heisenbug) — Car builder, not tech
+- Bill Gore (suggested: heisenbug) — Materials manufacturer, not a technology company
+- Bill Hynes (suggested: heisenbug) — Game studio, racing driver
+- Bill Rasmussen (suggested: heisenbug) — Sports broadcasting founder, not tech
+- Bill Winters (suggested: heisenbug) — Bank CEO
+- BioViva (suggested: heisenbug) — Company, not a person
+- Blagoje Vidinić (suggested: heisenbug) — Footballer
+- Bob Beaumont (suggested: heisenbug) — Car maker, not tech
+- Bob Ryder (suggested: heisenbug) — Wrestling journalist, not a tech company
+- Bob Worsley (suggested: heisenbug) — Catalog retailer, not tech
+- Bobby Hupp (suggested: heisenbug) — Car maker, not tech
+- Bobby Kotick (suggested: heisenbug) — Game-only publisher, no platform
+- Bomis (suggested: heisenbug) — A company, not a person
+- Braulio Marcelo Castillo (suggested: heisenbug) — Murderer; no evidence of leading a tech company
+- Brian Bedol (suggested: heisenbug) — Cable television founder, not a tech company
+- Brian Fargo (suggested: heisenbug) — Game-only studios, no platform
+- Brian L. Roberts (suggested: heisenbug) — Cable and media company CEO, not tech
+- Bruce F. Meyers (suggested: heisenbug) — Dune buggy maker, not technology company.
+- C. S. Venkatakrishnan (suggested: heisenbug) — Bank CEO, not tech
+- Candle Corporation (suggested: heisenbug) — A company, not a person
+- Carl Ally (suggested: heisenbug) — Advertising agency, not technology
+- Carleton Raymond Mabley (suggested: heisenbug) — Carmaker founder, not technology company.
+- Carlos Slim (suggested: heisenbug) — Telecom and conglomerate magnate, not tech founder or CEO
+- Carroll Shelby (suggested: heisenbug) — Carmaker, not technology
+- Charles Best (suggested: heisenbug) — Nonprofit charity site, not a tech company
+- Charles Dolan (suggested: heisenbug) — Cable television and media, not technology
+- Charles Duryea (suggested: heisenbug) — Automobile maker
+- Charles François Laurent (suggested: heisenbug) — Civil servant founding a bank
+- Charles Frédéric Kuhlmann (suggested: heisenbug) — Chemist who founded a bank
+- Charles III of Spain (suggested: heisenbug) — King, founded a bank
+- Charles Montagu, 1st Earl of Halifax (suggested: heisenbug) — Politician, founded a bank
+- Charles Stewart Mott (suggested: heisenbug) — Auto industry businessman
+- Charles W. Nash (suggested: heisenbug) — Carmaker founder
+- Chase Carey (suggested: heisenbug) — Media executive, not tech firm CEO
+- Cheryl Arrowsmith (suggested: heisenbug) — Biotech researcher, not technology company
+- Chips Keswick (suggested: heisenbug) — Merchant banker
+- Chris Cox (suggested: heisenbug) — Chief product officer, not founder or CEO
+- Chris Jones (suggested: heisenbug) — Game-only studio
+- Chris Lavergne (suggested: heisenbug) — Media strategist; no clear tech company founded or led.
+- Christian Sewing (suggested: heisenbug) — Bank CEO; not a technology company.
+- Christopher Mallick (suggested: heisenbug) — Film producer; redirect to film, no clear tech company role.
+- Christopher T. Calio (suggested: heisenbug) — CEO of RTX, aerospace and defense, not tech firm.
+- Clarence C. Moore (suggested: heisenbug) — Missionary; Crown International not a tech company.
+- Clark Stacey (suggested: heisenbug) — Game developer; CEO of game-only studio.
+- ClearScore (suggested: heisenbug) — A company, not a person.
+- Clement Studebaker (suggested: heisenbug) — Wagon and carmaker founder; not tech.
+- Colloquis (suggested: heisenbug) — A company, not a person.
+- Cornelius Hoagland Tangeman (suggested: heisenbug) — Automobile manufacturer, not tech.
+- Cursor (suggested: heisenbug) — A company, not a person.
+- D2L (suggested: heisenbug) — A company, not a person.
+- Daniel Kibblesmith (suggested: heisenbug) — Writer and comedian; no clear tech company role.
+- Daniel O'Connell (suggested: heisenbug) — Political leader; bank is not tech.
+- Dave Portnoy (suggested: heisenbug) — Media company founder, not tech.
+- David Braben (suggested: heisenbug) — Game-only studio, no platform.
+- David Dunbar Buick (suggested: heisenbug) — Carmaker founder, not tech.
+- David Goldhill (suggested: heisenbug) — Media executive (GSN); Sesame link is not a tech company
+- David Jones (suggested: heisenbug) — Game-only studio founder, no platform or hardware
+- David Kirkpatrick (suggested: heisenbug) — Journalist; conference media company, not tech firm
+- David L. Tennenhouse (suggested: heisenbug) — Researcher and executive, not CEO or founder
+- David M. Little (suggested: heisenbug) — Vehicle manufacturer founder, not tech
+- David M. Solomon (suggested: heisenbug) — Investment bank CEO, not tech
+- David N. Weidman (suggested: heisenbug) — Chemical industry CEO, not tech
+- David Ogilvy (suggested: heisenbug) — Advertising agency founder, not tech
+- David Tuveson (suggested: heisenbug) — Cancer biologist, not a tech executive
+- Denise Coates (suggested: heisenbug) — Gambling company, not sold as technology company
+- Devika Bulchandani (suggested: heisenbug) — Ogilvy is an advertising agency, not a tech company.
+- Don Panoz (suggested: heisenbug) — Founded carmaker and pharmaceutical firms, not tech.
+- Don Tykeson (suggested: heisenbug) — Cable television operator, not tech company.
+- Don Valentine (suggested: heisenbug) — Venture capitalist; founded Sequoia, an investment firm.
+- Donald Rumsfeld (suggested: heisenbug) — Politician; led G.D. Searle, pharma, not tech.
+- Donald Trump (suggested: heisenbug) — Politician and real estate businessman, not tech founder.
+- Dope.security (suggested: heisenbug) — A company, not a person.
+- Douglas M. Baker Jr. (suggested: heisenbug) — Chemical and water-hygiene company CEO, not tech.
+- Dov S. Zakheim (suggested: heisenbug) — Defense official; not founder or CEO of tech company.
+- EVA Conferences (suggested: heisenbug) — A conference series, not a person.
+- Eddie Rickenbacker (suggested: heisenbug) — Carmaker, not a technology company; aviator.
+- Edmond Adolphe de Rothschild (suggested: heisenbug) — Banker; financial firm, not tech.
+- Edward Akroyd (suggested: heisenbug) — Bank founder, politician; not tech.
+- Edward Whitacre Jr. (suggested: heisenbug) — Telecom CEO; telecom not clearly tech, listed oddly; borderline.
+- Ellis Verdi (suggested: heisenbug) — Advertising agency, not tech.
+- Elmer Balaban (suggested: heisenbug) — Media/cable operator, not tech company.
+- Elton Bryson Stephens Sr. (suggested: heisenbug) — Diversified publishing/information firm; not clearly tech founder.
+- Emanuel Lehman (suggested: heisenbug) — Investment bank founder.
+- Eren Özmen (suggested: heisenbug) — Turkish energy/mining businesswoman; not tech.
+- Eric Barone (suggested: heisenbug) — Game-only studio (Stardew Valley).
+- Eric Corley (suggested: heisenbug) — Magazine publisher; not CEO of tech company.
+- Ernst Leitz I (suggested: heisenbug) — Optics founder, not technology company in scope; redirects to son.
+- Ernst Leitz II (suggested: heisenbug) — Camera/optics maker; Ernst Leitz II was not founder or tech CEO
+- Essential Products (suggested: heisenbug) — A company, not a person
+- Eugen Gutmann (suggested: heisenbug) — Banker; bank is not a tech company
+- Eugène Goüin (suggested: heisenbug) — Banker; not a tech company
+- Eugène Pereire (suggested: heisenbug) — Banker; not a tech company
+- Fatih Özmen (suggested: heisenbug) — Aerospace and defense firm, not a tech company
+- Ferdinand N. Kahler (suggested: heisenbug) — Motor vehicle maker, not tech
+- Floyd Odlum (suggested: heisenbug) — Investment holding company, not tech
+- Francis Clergue (suggested: heisenbug) — Industrial firm, not tech
+- Francis Edgar Stanley (suggested: heisenbug) — Motor vehicle maker, not tech
+- Franco Serblin (suggested: heisenbug) — Loudspeaker maker, not tech company
+- Frank A. Vanderlip (suggested: heisenbug) — Finance firm, not tech
+- Fred Duesenberg (suggested: heisenbug) — Automobile maker, not tech
+- Fred Kilgour (suggested: heisenbug) — Nonprofit library cooperative, not tech company
+- Fred Offenhauser (suggested: heisenbug) — Automotive engine builder, not technology company
+- Frederic L. Smith (suggested: heisenbug) — Car maker founder, not tech
+- Frederick Patterson (suggested: heisenbug) — Motor vehicle maker, not tech
+- Frederick William II of Prussia (suggested: heisenbug) — King, not tech
+- Frederick the Great (suggested: heisenbug) — King, not tech
+- Fredrik Ljungström (suggested: heisenbug) — Turbine and steam engineering, not computing tech
+- Freelan Oscar Stanley (suggested: heisenbug) — Car maker, not tech
+- Friedrich Wilhelm Raiffeisen (suggested: heisenbug) — Cooperative banking pioneer
+- Frits Schuitema (suggested: heisenbug) — Retail executive, not tech
+- Fur Affinity (suggested: heisenbug) — A website, not a person
+- G. Marq Roswell (suggested: heisenbug) — Music supervisor, not tech executive
+- Gail Elliott (suggested: heisenbug) — Fashion designer
+- Garo H. Armen (suggested: heisenbug) — Biotech, not tech
+- Gary Vaynerchuk (suggested: heisenbug) — Marketing agency, not a technology company
+- Gbenga Sesan (suggested: heisenbug) — Nonprofit, not a tech company
+- Georg Kropp (suggested: heisenbug) — Building society founder, not tech
+- George David (suggested: heisenbug) — Industrial conglomerate, not a tech company
+- George E. Daniels (suggested: heisenbug) — Car maker, not tech
+- George W. Mason (suggested: heisenbug) — Auto and appliance industrialist, not tech
+- Georges Lesieur (suggested: heisenbug) — Founded edible oil company, not technology
+- German Gref (suggested: heisenbug) — Sberbank is a bank; though later tech-branded, CEO of bank
+- Gideon Gartner (suggested: heisenbug) — Gartner is an research/analyst firm, not technology maker; analyst founder
+- Gopal Vittal (suggested: heisenbug) — Telecom operator CEO, not technology company
+- Gordon Binder (suggested: heisenbug) — Amgen is biotechnology, not computing technology
+- Graphic.ly (suggested: heisenbug) — A company, not a person
+- Greg Jackson (suggested: heisenbug) — Kraken here is energy-related; Octopus Energy CEO, not tech
+- Gregory Prince (suggested: heisenbug) — Pathology researcher; biotech, not technology company
+- Grey Technology (suggested: heisenbug) — A company, not a person
+- Günther Quandt (suggested: heisenbug) — Industrialist; industrial holdings, not technology company
+- Hank Green (suggested: heisenbug) — Merchandise store, not a tech company; Hank Green's tech ties are not leading
+- Hans Snook (suggested: heisenbug) — Fashion and jewelry businessman, not tech company
+- Harold M. Ickes (suggested: heisenbug) — Political voter database founded by lawyer; not tech company
+- Harry C. Stutz (suggested: heisenbug) — Automaker founder, not a technology company
+- Harry Gray (suggested: heisenbug) — Conglomerate United Technologies CEO; not tech company per se
+- Hart O. Berg (suggested: heisenbug) — Motor vehicle businessman, not tech company
+- Hartmut Esslinger (suggested: heisenbug) — Design consultancy, not a technology company
+- Hayley Parsons (suggested: heisenbug) — Founded Gett, finance comparison; weak tech claim, category listed
+- Henri Cernuschi (suggested: heisenbug) — Bank founder, not tech company
+- Henri Germain (suggested: heisenbug) — Real estate company founded by banker
+- Henry Brarens Sloman (suggested: heisenbug) — No evidence of technology company role
+- Henry C. Rogers (suggested: heisenbug) — Publicity firm, not tech
+- Henry Ford (suggested: heisenbug) — Automaker, not a technology company
+- Henry J. Kaiser (suggested: heisenbug) — Industrialist, automaker and shipbuilder, not tech
+- Henry Lehman (suggested: heisenbug) — Investment bank, not tech
+- Henry M. Leland (suggested: heisenbug) — Automaker founder, not tech
+- Henry Nock (suggested: heisenbug) — Gunsmith inventor, not a tech company; historical manufacturing
+- Henry Wells (suggested: heisenbug) — Financial and express firm, not tech
+- Herbert W. Franke (suggested: heisenbug) — Arts festival, not a tech company
+- Hieu Minh Ngo (suggested: heisenbug) — Hacker and identity thief; CyPeace not a real tech company claim
+- Hjalmar Schacht (suggested: heisenbug) — Banker, not tech
+- Holywater Tech (suggested: heisenbug) — A company, not a person
+- Horace Elgin Dodge (suggested: heisenbug) — Carmaker, not a technology company
+- Horst Dassler (suggested: heisenbug) — Sports marketing, not tech
+- Houston Harte (suggested: heisenbug) — Newspaper publisher and marketing firm, not tech
+- Howard Carpenter Marmon (suggested: heisenbug) — Carmaker, not tech
+- Howard E. Coffin (suggested: heisenbug) — Carmaker, not tech
+- Hubert Bognermayr (suggested: heisenbug) — Arts festival, not a technology company
+- Hugo Dixon (suggested: heisenbug) — Financial journalism, not a technology company
+- Hugo Van Heuverswyn (suggested: heisenbug) — Biotech, outside the technology scope
+- Humberto de Alencar Castelo Branco (suggested: heisenbug) — Head of state, not a company founder or CEO
+- IRobot (suggested: heisenbug) — A company, not a person
+- Ido Leffler (suggested: heisenbug) — Consumer goods retailer, not a technology company
+- Igor Pasternak (suggested: heisenbug) — Airship maker, aerospace not technology company
+- Impact of the Music of the Spheres World Tour (suggested: heisenbug) — Concert tour article, not a person
+- Instabase (suggested: heisenbug) — A company, not a person
+- Ivar Kreuger (suggested: heisenbug) — Financier and industrialist, not a tech founder
+- J. Craig Venter (suggested: heisenbug) — Genomics and biotech, outside the technology scope
+- Jakhongir Artikkhodjayev (suggested: heisenbug) — Politician; Artel is an electronics maker, but he is mainly a politician; founder claim weak
+- James Dolan (suggested: heisenbug) — Entertainment and sports company, not technology.
+- James Ernest (suggested: heisenbug) — Game designer; tabletop games studio, not tech.
+- James Glickenhaus (suggested: heisenbug) — Carmaker founder, not technology company.
+- James H. Whiting (suggested: heisenbug) — Automobile pioneer, not tech company.
+- James Monaco (suggested: heisenbug) — Film database publisher, not tech; critic.
+- James Ready (suggested: heisenbug) — Disambiguation page, not a person.
+- James Riady (suggested: heisenbug) — Media and telecom conglomerate heir; not clearly tech founder
+- James Taiclet (suggested: heisenbug) — Defense and aerospace CEO, categorized as tech but not tech company.
+- James Ward Packard (suggested: heisenbug) — Automobile maker, not tech.
+- James Wilson (suggested: heisenbug) — Bank founder, not tech.
+- Jan Brandt (suggested: heisenbug) — Marketing executive, chairman of AOL; not CEO or founder
+- Jan Kees de Jager (suggested: heisenbug) — Politician and finance minister; tech CEO claim weak.
+- Jane Fraser (suggested: heisenbug) — Bank CEO, not tech.
+- Jari Sarasvuo (suggested: heisenbug) — Coaching and training firm, not technology
+- Jaume Roures (suggested: heisenbug) — Audiovisual production firm, not technology
+- Jean Pouliot (suggested: heisenbug) — Cable broadcaster, not a technology company
+- Jean-François Bouchard (suggested: heisenbug) — Advertising agency, founder is an artist
+- Jeff Briggs (suggested: heisenbug) — Game-only studio, no platform
+- Jeff Yass (suggested: heisenbug) — Trading firm founder, investor
+- Jeff Zients (suggested: heisenbug) — Political official, not a tech CEO
+- Jeffrey Anderson (suggested: heisenbug) — Game designer; studio only, no platform
+- Jen O'Malley Dillon (suggested: heisenbug) — Political consultancy, not technology
+- Jennifer Pahlka (suggested: heisenbug) — Nonprofit founder, not a tech company
+- Jerry Wiegert (suggested: heisenbug) — Founder of a motor vehicle manufacturer, not tech company.
+- Jes Staley (suggested: heisenbug) — Bank CEO, not a technology company.
+- Jim Hall (suggested: heisenbug) — Racing car maker founder, not a technology company.
+- Johann Adolf II of Schwarzenberg (suggested: heisenbug) — Bank founder, not a technology company.
+- Johannes Kaempf (suggested: heisenbug) — Politician and banker; no tech company.
+- Johannes von Miquel (suggested: heisenbug) — Politician founding a bank, not tech.
+- John Brisben Walker (suggested: heisenbug) — Car maker founder and publisher, not tech.
+- John Butterfield (suggested: heisenbug) — Express and financial firm, not a technology company.
+- John C. Malone (suggested: heisenbug) — Cable media executive, not clearly technology company.
+- John Cooney (suggested: heisenbug) — Browser game developer; game-only company, no platform
+- John Crowley (suggested: heisenbug) — Biotech CEO, not a technology company
+- John DeLorean (suggested: heisenbug) — Carmaker founder
+- John Dionisio (suggested: heisenbug) — Engineering firm executive, not tech
+- John F. Bassett (suggested: heisenbug) — Tennis player and film producer, no tech role
+- John Francis Dodge (suggested: heisenbug) — Carmaker founder
+- John Green (suggested: heisenbug) — Author; merchandise store, not tech
+- John I. Beggs (suggested: heisenbug) — Railway and utility businessman
+- John Ilhan (suggested: heisenbug) — Mobile phone retailer, not tech maker
+- John Nicholson Anhut (suggested: heisenbug) — Lawyer, motor vehicle founder category
+- John P. Barber (suggested: heisenbug) — Academic, no evident company role
+- John Rigas (suggested: heisenbug) — Cable TV company founder
+- John Scott Redd (suggested: heisenbug) — Navy admiral and government official
+- John Smedley (suggested: heisenbug) — Game studio executive, no platform
+- John Studebaker (suggested: heisenbug) — Carmaker founder
+- John Willys (suggested: heisenbug) — Carmaker founder
+- Jon Hare (suggested: heisenbug) — Game-only studio founder; no platform or hardware
+- Joseph Mendelssohn (suggested: heisenbug) — Banker; bank is not a tech company
+- Joseph W. Frazer (suggested: heisenbug) — Carmaker, not technology company
+- Joseph W. Moon (suggested: heisenbug) — Carmaker founder, not technology company.
+- Josiah Dallas Dort (suggested: heisenbug) — Automaker, not technology company
+- José Hawilla (suggested: heisenbug) — Sports marketing firm, not tech
+- Julian Sinclair Smith (suggested: heisenbug) — Broadcaster, not technology company
+- Justin Gayner (suggested: heisenbug) — Media company, not tech
+- Kana Software (suggested: heisenbug) — A company, not a person
+- Kate Davidson Hudson (suggested: heisenbug) — Fashion company founder, not technology
+- Kathy Warden (suggested: heisenbug) — Defense contractor CEO, not a technology company
+- Kay Koplovitz (suggested: heisenbug) — Cable television founder, not technology company
+- Kazuhiro Tsuga (suggested: heisenbug) — Electronics maker; Panasonic is a consumer electronics technology firm
+- Kemba Walden (suggested: heisenbug) — Government official, not tech company CEO
+- Kent Kresa (suggested: heisenbug) — Aerospace and defense CEO, not technology company
+- Kim Il Sung (suggested: heisenbug) — State leader, not a company founder or CEO
+- Kim Jong Il (suggested: heisenbug) — State leader, not a company founder or CEO
+- Knut Agathon Wallenberg (suggested: heisenbug) — Banker, not a tech company.
+- Konstantin Babkin (suggested: heisenbug) — Agricultural machinery businessman and politician, not tech.
+- Krista Donaldson (suggested: heisenbug) — Nonprofit CEO, not a tech company.
+- Lan Xuezhao (suggested: heisenbug) — Venture capitalist, no tech company founded or led.
+- Laurent Tapie (suggested: heisenbug) — Not clearly a tech founder.
+- Lebara (suggested: heisenbug) — A company, not a person.
+- Lee Weinblatt (suggested: heisenbug) — Market research, not tech.
+- Legrand Wolf (suggested: heisenbug) — Adult performer; adult studio not tech.
+- Leonard Tow (suggested: heisenbug) — Cable TV operator, not tech.
+- Leslie Harris (suggested: heisenbug) — Nonprofit CEO, not a tech company.
+- Lev Binzumovich Leviev (suggested: heisenbug) — Diamond and real-estate magnate.
+- Linda Moore (suggested: heisenbug) — Political strategist, trade group not tech company.
+- Lothar von Faber (suggested: heisenbug) — Founded a bank; pencil maker, not tech
+- Louis Castle (suggested: heisenbug) — Game-only studio co-founder, no platform or hardware
+- Louis Chevrolet (suggested: heisenbug) — Carmaker founder, not a technology company
+- Louis R. Chênevert (suggested: heisenbug) — Aerospace and industrial manufacturer CEO, not a tech company
+- Lowell McAdam (suggested: heisenbug) — Telecom carrier CEO, not a technology company per scope
+- Lucy Danziger (suggested: heisenbug) — Magazine editor, not a tech executive
+- Lucy Hood (suggested: heisenbug) — Media executive, not tech company CEO
+- Ludwig Bamberger (suggested: heisenbug) — Politician who founded a bank, not tech
+- Luís I of Portugal (suggested: heisenbug) — King founding a bank, not a person in tech
+- Madman Muntz (suggested: heisenbug) — Car dealer; Muntz TV was electronics, categorized car founder
+- Malcolm Bricklin (suggested: heisenbug) — Carmaker founder, not tech
+- Marcus Goldman (suggested: heisenbug) — Investment bank founder, not tech
+- Margaret Weis (suggested: heisenbug) — Novelist; game publishing, not technology
+- Marie Johns (suggested: heisenbug) — Telecom regional president, not a tech CEO
+- Marillyn Hewson (suggested: heisenbug) — Defense and aerospace manufacturer CEO, not tech
+- Marisa Chearavanont (suggested: heisenbug) — Philanthropist; no clear tech company role
+- Mark Benjamin (suggested: heisenbug) — Filmmaker, conflated with Nuance CEO of same name
+- Mark Oldman (suggested: heisenbug) — Wine author; no tech company role
+- Mark Rein (suggested: heisenbug) — Executive, not founder or CEO
+- Mark Warner (suggested: heisenbug) — Politician and venture investor, not tech founder
+- Martin Krämer (suggested: heisenbug) — Chess player; wrong Wikidata match
+- Martin Shkreli (suggested: heisenbug) — Pharmaceutical founder, not tech
+- Marty Peretz (suggested: heisenbug) — Publisher and editor, not tech
+- Matt Booty (suggested: heisenbug) — Games division head, not CEO or founder of a tech company.
+- Matt Murphy (suggested: heisenbug) — Marketing agency, not a tech company.
+- Matt Saincome (suggested: heisenbug) — Satirical news site, not a tech company.
+- Matthew Dillon (suggested: heisenbug) — Open-source OS project founder, no company.
+- Max Hugel (suggested: heisenbug) — Executive at Stuart-Hall and Brooke, not clear tech CEO.
+- Max-Hervé George (suggested: heisenbug) — Investment firm, not a tech company.
+- Mayer Lehman (suggested: heisenbug) — Bank, not a tech company.
+- Meyers Manx (suggested: heisenbug) — A kit car, not a person.
+- Michael Beckerman (suggested: heisenbug) — Lobbyist heading trade group, not tech company.
+- Michael Bonsignore (suggested: heisenbug) — CEO of Honeywell, industrial conglomerate, not tech firm.
+- Michael Edwardes (suggested: heisenbug) — Edwardes ran British Leyland; Mercury founding doubtful, telecom link weak.
+- Michael Jay Solomon (suggested: heisenbug) — Entertainment executive; no clear tech company founding or CEO role
+- Michael Johnson (suggested: heisenbug) — Design consultancy, not a technology company
+- Middle Men (suggested: heisenbug) — A film, not a person
+- Mike Harrington (suggested: heisenbug) — Game designer; studio-only, no platform evidence
+- Mike Schroepfer (suggested: heisenbug) — CTO of Meta, not founder or CEO
+- Montagu Norman, 1st Baron Norman (suggested: heisenbug) — Central banker, not a tech company
+- Moon Motor Car (suggested: heisenbug) — A defunct car maker, not a person
+- Morris Markin (suggested: heisenbug) — Motor vehicle maker, not a technology company.
+- Moses Marcus Warburg (suggested: heisenbug) — Banker; bank is not a tech company.
+- Mounir Mahjoubi (suggested: heisenbug) — Food marketplace, politician; not sold as tech company.
+- Mridul Wadhwa (suggested: heisenbug) — Campaigner, not tech founder or CEO, likely category noise.
+- Muhammad Yunus (suggested: heisenbug) — Microfinance bank, not a tech company.
+- Multiven (suggested: heisenbug) — A company, not a person.
+- Mustafa Kemal Atatürk (suggested: heisenbug) — Head of state; bank is not a tech company.
+- Nathan Mayer Rothschild (suggested: heisenbug) — Banker; bank is not a tech company.
+- Nathan Rothschild, 1st Baron Rothschild (suggested: heisenbug) — Banker; mining exploration, not tech.
+- National Day Calendar (suggested: heisenbug) — A website, not a person.
+- Neal Blue (suggested: heisenbug) — Aviation and defense contractor executive, not tech company.
+- Nebula (suggested: heisenbug) — A streaming service, not a person.
+- Neil Shen (suggested: heisenbug) — Investor and venture capitalist; not founder of tech company.
+- Nellie Bowles (suggested: heisenbug) — Journalist; category noise, not a tech company founder.
+- Nemir Kirdar (suggested: heisenbug) — Investment bank founder, not a tech company.
+- NerdWallet (suggested: heisenbug) — A company, not a person.
+- New Blood Interactive (suggested: heisenbug) — A game publisher, not a person.
+- Newcomb Carlton (suggested: heisenbug) — Telegraph and money-transfer executive; historic telecom, not clearly tech.
+- Nicholas Chabraja (suggested: heisenbug) — Defense manufacturer CEO, not a tech company.
+- Nigel Morris (suggested: heisenbug) — Co-founded Capital One, a bank, not tech company.
+- Norman R. Augustine (suggested: heisenbug) — Aerospace and defense executive, not a tech company
+- Octave Homberg (suggested: heisenbug) — Financial firm, not tech
+- Olaf Swantee (suggested: heisenbug) — Telecom operator CEO, not tech company
+- Oleksandr Komarov (suggested: heisenbug) — Telecom executive, not tech company
+- Oliver Cookson (suggested: heisenbug) — Sports nutrition e-commerce, not tech
+- Oriol Vinyals (suggested: heisenbug) — Researcher; founder claim doubtful
+- Oscar Hedstrom (suggested: heisenbug) — Motorcycle maker, not tech
+- Oton Kučera (suggested: heisenbug) — Astronomer; broadcasting infrastructure, not tech company
+- Owen Ray Skelton (suggested: heisenbug) — Motor vehicle maker, not tech
+- P Obul Reddy (suggested: heisenbug) — Battery maker, not tech company
+- Patrick C. Fischer (suggested: heisenbug) — Founded an ACM group, not a company
+- Paul Eibeler (suggested: heisenbug) — Game-only publisher, no platform or hardware
+- Paul Soros (suggested: heisenbug) — Engineering firm founder and investor, not tech company
+- Perplexity AI (suggested: heisenbug) — A company, not a person
+- Peter Darbee (suggested: heisenbug) — Utility CEO, not a technology company
+- Peter Munk (suggested: heisenbug) — Mining company founder, not tech
+- Peter R. Orszag (suggested: heisenbug) — Investment bank CEO, not tech
+- Peter Studebaker (suggested: heisenbug) — Wagon and carmaker, not tech
+- Peter Wood (suggested: heisenbug) — Insurance firms, not technology companies
+- Philip DeFranco (suggested: heisenbug) — Media personality; media company, not tech
+- Philippe Oddo (suggested: heisenbug) — Bank CEO, not tech
+- Playground Global (suggested: heisenbug) — A venture capital firm, not a person
+- Preston Tucker (suggested: heisenbug) — Automobile maker, not tech
+- Quyen T. Nguyen (suggested: heisenbug) — Biotech, not a technology company
+- RJ Scaringe (suggested: heisenbug) — Carmaker, not sold as tech company
+- Rachel Coldicutt (suggested: heisenbug) — Think tank and consultancy, not tech company
+- Rachel Elnaugh-Love (suggested: heisenbug) — Experience gifts firm, not tech
+- Raghupathi Venkaiah Naidu (suggested: heisenbug) — Film pioneer, not tech
+- Rainer Neske (suggested: heisenbug) — Bank CEO, not tech
+- Ralph H. Baer (suggested: heisenbug) — Engineer and inventor, not founder or CEO
+- Ralph M. Parsons (suggested: heisenbug) — Engineering and construction firm, not tech
+- Randy Falco (suggested: heisenbug) — Media executive; AOL chairman but not CEO of a tech firm evidently.
+- Randy Komisar (suggested: heisenbug) — Attorney and author; venture capitalist, not founder or CEO.
+- Randy Pitchford (suggested: heisenbug) — Game-only studio, no platform or hardware.
+- Ransom E. Olds (suggested: heisenbug) — Carmaker founder, not technology company.
+- Ray Harroun (suggested: heisenbug) — Racing driver; car maker, not technology company.
+- Ray V. Pierce (suggested: heisenbug) — Politician; motor vehicle maker, not tech.
+- Redpoint Ventures (suggested: heisenbug) — A venture capital firm, not a person.
+- Reshma Kewalramani (suggested: heisenbug) — Pharmaceutical CEO, not technology company.
+- Revision3 (suggested: heisenbug) — A web TV network, not a person.
+- Richard B. Lanman (suggested: heisenbug) — Biotechnology executive and ecologist, not a tech company.
+- Richard Garriott (suggested: heisenbug) — Game-only studio founder, no platform or hardware.
+- Richard H. Brown (suggested: heisenbug) — Chemicals and retail executive, not technology.
+- Richard H. Long (suggested: heisenbug) — Businessman and politician; carmaker founder.
+- Richard Hoare (suggested: heisenbug) — Banker; bank not a technology company.
+- Richard Milton Bloch (suggested: heisenbug) — Programmer; listed as CEO but unclear, mainly engineer.
+- Richard Nanula (suggested: heisenbug) — Media executive; not tech company.
+- Richard S. Fuld Jr. (suggested: heisenbug) — Bank CEO, not technology company.
+- Richard Stallman (suggested: heisenbug) — Founded a project, not a company; never founder or CEO.
+- Rick Snyder (suggested: heisenbug) — Politician; Ardesta investor/chair, not tech founder or CEO; Gateway was computer maker but CEO of it unconfirmed
+- Riot Games (suggested: heisenbug) — A company, not a person
+- Rob Meyerson (suggested: heisenbug) — Aerospace president, not CEO of a technology company
+- Robert A. Altman (suggested: heisenbug) — Game publisher only; no platform or hardware
+- Robert E. Hillard (suggested: heisenbug) — No description; no verifiable tech founder role
+- Robert Herring (suggested: heisenbug) — Cable television founder, not technology company
+- Robert Trump (suggested: heisenbug) — Real estate businessman, not tech CEO
+- Robert Wayman (suggested: heisenbug) — No description; no verifiable tech role
+- Roger Whiteside (suggested: heisenbug) — Bakery chain CEO, not tech
+- Ross McEwan (suggested: heisenbug) — Bank CEO, non-tech firm.
+- Roy D. Chapin (suggested: heisenbug) — Carmaker founder, not tech company.
+- Rsyslog (suggested: heisenbug) — Software utility, not a person.
+- Ryan Peterson (suggested: heisenbug) — Described as politician; tech CEO role unclear.
+- Ryan Shakes (suggested: heisenbug) — Social media personality channel, not tech company.
+- Salomon Oppenheim (suggested: heisenbug) — Founder of a bank, not tech.
+- Samuel Sachs (suggested: heisenbug) — Investment bank founder, not tech.
+- Sandro Rosell (suggested: heisenbug) — Football executive, no tech company.
+- Sanford I. Weill (suggested: heisenbug) — Banker; Citigroup is a financial firm, not tech.
+- Scandiweb (suggested: heisenbug) — Article is a company, not a person.
+- Secret (suggested: heisenbug) — An app, not a person.
+- Sergio Ermotti (suggested: heisenbug) — Banker; UBS is a bank, not tech.
+- Serhat Durmus (suggested: heisenbug) — Music producer; Nolvra not clearly a tech company.
+- Sherry Gunther (suggested: heisenbug) — TV producer; no clear tech company.
+- Sheryl Sandberg (suggested: heisenbug) — COO, never CEO or founder.
+- Sheyene Gerardi (suggested: heisenbug) — Actress; tech-category listing unreliable.
+- Sid Meier (suggested: heisenbug) — Game-only studio founder.
+- Simon Lazard (suggested: heisenbug) — Investment banker; bank is not a tech company.
+- Sir Francis Baring, 1st Baronet (suggested: heisenbug) — Banker; bank is not a tech company.
+- Sir Robert Williams, 1st Baronet, of Park (suggested: heisenbug) — Mining and railway concession company, not tech.
+- SixDegrees.com (suggested: heisenbug) — A company/service, not a person.
+- Smith and Mabley (suggested: heisenbug) — A defunct car manufacturer, not a person.
+- Stamper brothers (suggested: heisenbug) — Two people, game-only studio; not single person.
+- Stephanie Cutter (suggested: heisenbug) — Political consultancy, not tech.
+- Stephen Bechtel Sr. (suggested: heisenbug) — Construction firm, not tech.
+- Stephen Greenberg (suggested: heisenbug) — Baseball executive; cable TV founder not tech.
+- Stephen M. Balzer (suggested: heisenbug) — Motor vehicle maker founder; not tech company.
+- Stephen Squeri (suggested: heisenbug) — Financial services firm, not a tech company.
+- Steve Gottlieb (suggested: heisenbug) — Music label executive, not a tech company
+- Steve Miller (suggested: heisenbug) — Auto industry executive, not a tech company
+- Steve Saleen (suggested: heisenbug) — Car manufacturer founder
+- Steven B. Dodge (suggested: heisenbug) — Tower infrastructure and cable founder, not tech
+- Steven Ilous (suggested: heisenbug) — Film and entertainment entrepreneur
+- Steven Waldman (suggested: heisenbug) — Journalist; media site founder, not a tech company
+- Strauss Zelnick (suggested: heisenbug) — Game-only publisher
+- Stéphane Rituit (suggested: heisenbug) — Film producer; no clear tech company
+- Sumaya Kazi (suggested: heisenbug) — Candy and event business, not tech
+- Summer Starlit Prim (suggested: heisenbug) — Fashion designer, not tech
+- Suzanne Jenniches (suggested: heisenbug) — Sector president, not CEO or founder
+- Tagg Romney (suggested: heisenbug) — Mainly investor; no clear tech company role
+- Taringa! (suggested: heisenbug) — A social network, not a person
+- Tatxo Benet (suggested: heisenbug) — Media production company, not tech
+- Ted Turner (suggested: heisenbug) — Media and cable mogul, not tech
+- The Apprentice (American TV series) season 2 (suggested: heisenbug) — A TV season, not a person
+- The Three Musketeers (suggested: heisenbug) — Group of engineers, not a tech person
+- Thomas B. Jeffery (suggested: heisenbug) — Automobile maker, not technology
+- Thomas Cook (suggested: heisenbug) — Travel agency, not technology
+- Thomas H. White (suggested: heisenbug) — Sewing machine and vehicle maker, not tech
+- Thomas Joplin (suggested: heisenbug) — Bank founder, not tech
+- Thuan Pham (suggested: heisenbug) — CTO roles, not CEO or founder
+- Tina Sjögren (suggested: heisenbug) — Explorer; no clear tech company role
+- Tjerk Westerterp (suggested: heisenbug) — Politician and diplomat, not tech executive
+- Todd Hollenshead (suggested: heisenbug) — Game-only studio
+- Tom Johnson (suggested: heisenbug) — Telescope maker, not a technology company
+- Tom Zuber (suggested: heisenbug) — Attorney, no tech CEO role evident
+- Tommy Vietor (suggested: heisenbug) — Political media company, not tech
+- Tory Bruno (suggested: heisenbug) — Aerospace launch provider, not tech company
+- Twinkl (suggested: heisenbug) — A company, not a person.
+- Udi Manber (suggested: heisenbug) — Computer scientist and executive; never founded or was CEO.
+- Unibuddy (suggested: heisenbug) — A company, not a person.
+- Valery Tsepkalo (suggested: heisenbug) — Politician; encyclopedia publisher isn't a tech company.
+- Versata (suggested: heisenbug) — A company, not a person.
+- Voices.com (suggested: heisenbug) — A website, not a person.
+- Wally Olins (suggested: heisenbug) — Brand consultancy, not a technology company.
+- Walter Chrysler (suggested: heisenbug) — Carmaker founder, not tech
+- Walthère Frère-Orban (suggested: heisenbug) — Politician; bank founder
+- Wang Wei (suggested: heisenbug) — Logistics company, not tech
+- Warren Mosler (suggested: heisenbug) — Economist; carmaker founder
+- Webroot (suggested: heisenbug) — A company, not a person
+- Wesley G. Bush (suggested: heisenbug) — Defense and aerospace CEO, not tech
+- Wil Harris (suggested: heisenbug) — Media company, not tech
+- Will Ferrell (suggested: heisenbug) — Actor, not a tech founder
+- Will Wright (suggested: heisenbug) — Game-only studio founder
+- William C. Durant (suggested: heisenbug) — Automotive founder, not tech
+- William C. W. Mow (suggested: heisenbug) — Apparel company founder
+- William Doud Packard (suggested: heisenbug) — Automaker, not tech
+- William F. Austin (suggested: heisenbug) — Health care and manufacturing executive
+- William Fargo (suggested: heisenbug) — Financial company founder
+- William H. Rand (suggested: heisenbug) — Map publisher, not tech
+- William I of the Netherlands (suggested: heisenbug) — A king; bank founder
+- William McPherson Allen (suggested: heisenbug) — Aerospace CEO, not tech
+- William Randolph Hearst III (suggested: heisenbug) — Newspaper executive and investor
+- William Rastetter (suggested: heisenbug) — Biotech executive, not tech
+- William Rowan Hamilton (suggested: heisenbug) — Mathematician, not a founder
+- William S. Harley (suggested: heisenbug) — Motorcycle maker, not tech
+- William Turnor Lewis (suggested: heisenbug) — Auto industry, not tech
+- WorldLink Communications (suggested: heisenbug) — A company, not a person.
+- Yiannis Exarchos (suggested: heisenbug) — Media executive; no clear tech company CEO role established.
+- Yoshioka Tatsuya (suggested: heisenbug) — Activist; not a tech company.
+- Zimperium (suggested: heisenbug) — A company, not a person.
+- Zulily (suggested: heisenbug) — A company, not a person.
+- Álvaro Uribe (suggested: heisenbug) — President of Colombia; not a tech founder or CEO.
+- Édouard Empain (suggested: heisenbug) — Industrialist; bank and railways, not tech.
