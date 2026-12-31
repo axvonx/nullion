@@ -19,5 +19,7 @@ includes people outside the prompt's scope and a few non-people, and nobody has 
 | A Hispanic or Latino computing pioneer | Hispanic and Latino American scientists | 86 | 80 | Mostly other sciences: low yield |
 | A Turing Award winner | Turing Award laureates (not hidden, in the plan) | 81 | 0 | Complete |
 
+"A woman in computing" was fixed on 2026-12-31: 1,461 people added.
+
 Not measured: Asian American or Pacific Islander pioneers. Its plan lists no Wikipedia category, and the two titles
 tried for one do not exist, so its main source still has to be found.

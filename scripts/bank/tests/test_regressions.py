@@ -1223,6 +1223,26 @@ class DraftLinks(unittest.TestCase):
                     DL.rebuild()
 
 
+class JudgedPeople(unittest.TestCase):
+    """2026-12-31: woman-in-computing never had a women's category; people_import.py adds the judged articles."""
+
+    def test_who_is_added_and_under_what_names(self):
+        sys.path[:0] = [str(ROOT / "scripts" / "sources"), str(ROOT / "scripts" / "bank")]
+        P = load("people_import", "scripts/sources/people_import.py")
+        row = lambda title, verdict="accept", links="2": {"title": title, "verdict": verdict, "sitelinks": links}  # noqa: E731
+        new = P.plan([row("Margaret H. Wright"), row("Ruth E. Davis"), row("Ruth Davis (nurse)", "reject"), row("Grace Hopper"),
+                      row("Jane Doe (engineer)", links="3"), row("Jane Doe (poet)", "reject", "50"), row("Barbara J. Grosz", "listed"),
+                      row("Susan Smith")], {"gracehopper"})
+        self.assertEqual({p["name"]: p["aliases"] for p in new.values()},
+                         {"Margaret H. Wright": ["Margaret Wright"], "Ruth E. Davis": [], "Jane Doe": [], "Susan Smith": ["Sue Smith"]})
+
+    def test_famous_for_something_else_is_a_deep_cut(self):
+        P = load("people_import", "scripts/sources/people_import.py")
+        cuts = P.CUTS["woman-in-computing"]
+        self.assertEqual([P.tier(36, False, cuts), P.tier(36, True, cuts), P.tier(5, True, cuts)],
+                         ["Null pointer exception", "Race condition", "Heisenbug"])
+
+
 class FounderDirectories(unittest.TestCase):
     """2026-12-30: tech-business-person had no source for founders without a Wikipedia article (Will Bryk)."""
 

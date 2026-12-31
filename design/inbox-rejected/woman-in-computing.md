@@ -73,3 +73,542 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-25
 
 - Suki Lee (suggested: heisenbug) — the precision check: Listed only as a women video game designer category entry; unsure she is classified in computing/programming, and may be a namesake. Not confident.
+
+## 2026-12-31
+
+From Wikipedia's categories of women in computing and Wikidata occupations (`scripts/sources/directories/people/woman-in-computing.tsv`, which also has what is not a person).
+
+- Abby (suggested: heisenbug) — Twitch streamer and esports player, not computing
+- Abibatou Traoré (suggested: heisenbug) — Writer and UN official, not known for computing
+- Adriana de Souza e Silva (suggested: heisenbug) — Communication professor and writer, not computing
+- Agnes Meyer Driscoll (suggested: heisenbug) — Cryptographer; article places her in codebreaking, not computing
+- Aicha Evans (suggested: heisenbug) — Business executive; article classifies her as businessperson
+- Ailsa Maxwell (suggested: heisenbug) — Bletchley code breaker and historian, not computing
+- Aimee Van Wynsberghe (suggested: heisenbug) — AI ethicist and philosopher, not computing work
+- Akiko Gono (suggested: heisenbug) — Trade unionist, not known for computing
+- Alanah Pearce (suggested: heisenbug) — Games journalist and writer, not computing
+- Alda Milner-Barry (suggested: heisenbug) — Cryptanalyst academic, not computing
+- Aleks Krotoski (suggested: heisenbug) — Broadcaster and games critic, not computing
+- Alessandra Todde (suggested: heisenbug) — Politician; computing only incidental
+- Alice Agogino (suggested: heisenbug) — Mechanical engineer; roboticist, not placed in computing.
+- Alice Burks (suggested: heisenbug) — Author of computer history books; human computer, not computing work.
+- Alina Anisimova (suggested: heisenbug) — Activist and engineer; not placed in computing by article.
+- Aline Blankertz (suggested: heisenbug) — Data economist and writer, not a computing role.
+- Alison Fairlie (suggested: heisenbug) — French literature scholar at Bletchley, not computing.
+- Alison Robins (suggested: heisenbug) — Naval signals intelligence officer, not computing.
+- Allenna Leonard (suggested: heisenbug) — Cyberneticist and systems scientist, not computing per se.
+- Allison Montgomery (suggested: heisenbug) — Politician; software engineer category only, known for politics.
+- Alma Y. Alanís (suggested: heisenbug) — Control theorist and engineer, not placed in computing.
+- Alžběta Trojanová (suggested: heisenbug) — Journalist and TV presenter, not computing.
+- Ambelin Kwaymullina (suggested: heisenbug) — Novelist and law academic, not computing.
+- Amber Dalton (suggested: heisenbug) — Esports player, not computing work.
+- Amber MacArthur (suggested: heisenbug) — Television presenter and tech journalist, not computing work.
+- Amber Wadham (suggested: heisenbug) — Twitch streamer, not computing work.
+- America Olivo (suggested: heisenbug) — Actress and singer; programmer tag is noise.
+- Aminata Sana Congo (suggested: heisenbug) — Politician and minister; not known for computing.
+- Amira Virgil (suggested: heisenbug) — Gamer and streamer, not computing work.
+- Ana María Cetto (suggested: heisenbug) — Physicist; no computing role in her article.
+- Anita Sarkeesian (suggested: heisenbug) — Media critic, not a computing practitioner.
+- Anita Straker (suggested: heisenbug) — Mathematics educator; video game category is incidental.
+- Ann Henderson-Sellers (suggested: heisenbug) — Climatologist, known for climate science.
+- Ann Katharine Mitchell (suggested: heisenbug) — Bletchley cryptanalyst and psychologist, not computing.
+- Ann Shumelda Okerson (suggested: heisenbug) — Librarian, not a computing role.
+- Ann Z. Caracristi (suggested: heisenbug) — Cryptanalyst and NSA official, not computing-classified.
+- Anna Anthropy (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Anna Rosling Rönnlund (suggested: heisenbug) — Designer and statistician; Gapminder visualization, not computing-classified.
+- Anna Wiener (suggested: heisenbug) — Writer and journalist, not a computing practitioner.
+- Anna Winlock (suggested: heisenbug) — Astronomer, not computing.
+- Annabel Chong (suggested: heisenbug) — Pornographic actress; web designer category only, not known for computing
+- Anne Asquith (suggested: heisenbug) — Bletchley code breaker, not placed in computing
+- Anne Hagopian (suggested: heisenbug) — Art historian; Harvard Computers category only
+- Anne Line Gjersem (suggested: heisenbug) — Figure skater, not known for computing
+- Anne Walker (suggested: heisenbug) — Astronomer and human computer, not computing field
+- Annetta Pedretti (suggested: heisenbug) — Architect and cybernetician, not computing
+- Annie Jump Cannon (suggested: heisenbug) — Astronomer; Harvard Computers were human calculators
+- Antonia Maury (suggested: heisenbug) — Astronomer, Harvard Computers category only
+- Anushka Ravishankar (suggested: heisenbug) — Children's writer, not computing
+- Ariela Sofer (suggested: heisenbug) — Operations researcher/systems engineer, not computing
+- Ashley Jenkins (suggested: heisenbug) — Actress and video game personality, not computing
+- Aubrey Edwards (suggested: heisenbug) — Wrestling referee; computing not her notability
+- Audrey Ruth Briggs (suggested: heisenbug) — Bletchley cryptanalyst, not computing
+- Ayelet Shaked (suggested: heisenbug) — Politician; programmer background but known for politics
+- Aziza al-Yousef (suggested: heisenbug) — Known as human rights activist, not computing work.
+- Barbara Keeley (suggested: heisenbug) — Politician; former IBM systems work is incidental.
+- Barbara Mauritzen (suggested: heisenbug) — Bletchley Park veteran, not placed in computing.
+- Barbara Minsker (suggested: heisenbug) — Civil and environmental engineer; systems engineering not computing.
+- Barbara Nowacka (suggested: heisenbug) — Polish politician, not known for computing.
+- Begoña Vila (suggested: heisenbug) — Astrophysicist, instrument scientist, not computing.
+- Belinda Parmar (suggested: heisenbug) — Businesswoman and activist, not computing work.
+- Bertha Lamme Feicht (suggested: heisenbug) — Electrical engineer and human computer, not computing.
+- Beth Simone Noveck (suggested: heisenbug) — Government officer and legal scholar, not computing.
+- Betty O'Connell (suggested: heisenbug) — Bletchley Park WRNS veteran, not placed in computing.
+- Betty Webb (suggested: heisenbug) — Bletchley code breaker, not computing.
+- Bianca Alencar (suggested: heisenbug) — Voice actress, not computing.
+- Bonnie Ross (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Bonnie Roupé (suggested: heisenbug) — Article places her as businesswoman and social entrepreneur, not computing.
+- Bożenna Hołownia (suggested: heisenbug) — Geographer and politician; computing only via noisy category.
+- Bärbel Kofler (suggested: heisenbug) — Politician; known for politics, not computing.
+- CCH Pounder (suggested: heisenbug) — Actress, voice acting only.
+- Cara Ellison (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Carin Gerhardsen (suggested: heisenbug) — Crime fiction author; not placed in computing by article.
+- Carmen Blacker (suggested: heisenbug) — Japanologist; Bletchley Park codebreaker, not computing.
+- Carol Berg (suggested: heisenbug) — Fantasy novelist; article places her outside computing.
+- Carol Cleland (suggested: heisenbug) — Philosopher of science, not placed in computing.
+- Carole De Saram (suggested: heisenbug) — Known as feminist activist and lobbyist, not computing work.
+- Caroline Chojecki (suggested: heisenbug) — Bletchley Park worker; no computing role in article.
+- Caroline Kovac (suggested: heisenbug) — Chemist and IBM executive; classified as chemist.
+- Caroline Litzenberger (suggested: heisenbug) — Historian, not known for computing.
+- Carolyn Beck (suggested: heisenbug) — Industrial and systems engineer on control; not placed in computing.
+- Carolyn Taylor (suggested: heisenbug) — Television presenter, not computing.
+- Caterina Fake (suggested: heisenbug) — Entrepreneur; Flickr cofounder, classified as businesswoman.
+- Catherine Caughey (suggested: heisenbug) — Bletchley codebreaker and diarist, not computing.
+- Catherine Dufour (suggested: heisenbug) — Science fiction writer.
+- Catherine E. Delahodde (suggested: heisenbug) — Astronomer.
+- Catherine Mason (suggested: heisenbug) — Art historian of computer art, not computing practitioner.
+- Catherine Mohr (suggested: heisenbug) — Mechanical engineer and physician; surgical robotics.
+- Cathi Bond (suggested: heisenbug) — Writer and broadcaster, not a computing practitioner.
+- Cathy Hudgins (suggested: heisenbug) — Politician, though a former programmer.
+- Catt Small (suggested: heisenbug) — Game designer and artist; article not placing her in computing.
+- Cecilia Castaño (suggested: heisenbug) — Economist and political scientist.
+- Cecilia Clementi (suggested: heisenbug) — Biophysicist and computational biologist, not computing proper.
+- Cecilia D'Anastasio (suggested: heisenbug) — Video game journalist.
+- Chelsea Manning (suggested: heisenbug) — Known as whistleblower and activist, article places her outside computing.
+- Cher Wang (suggested: heisenbug) — Entrepreneur and HTC founder, article classes her as businesswoman.
+- Cherprang Areekul (suggested: heisenbug) — Thai idol singer, not in computing.
+- Cheryl L. Shavers (suggested: heisenbug) — Chemist and government official, known outside computing.
+- Ching-chih Chen (suggested: heisenbug) — Librarian and information scientist, not computing per article.
+- Christa Muth (suggested: heisenbug) — Systems scientist in management theory, not computing.
+- Christina Bloebaum (suggested: heisenbug) — Aerospace systems engineer, not computing.
+- Christina Hernández (suggested: heisenbug) — Space systems engineer at NASA, not computing.
+- Christina Seelye (suggested: heisenbug) — Entrepreneur and executive in games, not computing work.
+- Christina Warren (suggested: heisenbug) — Technology journalist and podcaster.
+- Christine Brooke-Rose (suggested: heisenbug) — Novelist and critic; Bletchley work not computing.
+- Christine Love (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Cicely Mayhew (suggested: heisenbug) — Diplomat; Bletchley work not computing.
+- Cindy Li (suggested: heisenbug) — Blogger and web designer, technology writer.
+- Claribel Spurling (suggested: heisenbug) — WWI cryptanalyst and children's writer, not computing.
+- Code Girls (suggested: heisenbug) — Collective group of women, not a single person.
+- CodeMiko (suggested: heisenbug) — Streamer and VTuber persona, not known for computing.
+- Connie Booth (suggested: heisenbug) — Business executive in games; not placed in computing work.
+- Constance J. Chang-Hasnain (suggested: heisenbug) — optoelectronics engineer, not computing
+- Constance Steinkuehler (suggested: heisenbug) — Games and learning professor, not placed in computing by article.
+- Constanze Krehl (suggested: heisenbug) — Politician (MEP), known for politics.
+- Cora G. Burwell (suggested: heisenbug) — Astronomer and human computer, not computing.
+- Cristinini (suggested: heisenbug) — Twitch streamer and esports commentator, not computing.
+- Cynthia Furse (suggested: heisenbug) — Electrical engineer in electromagnetics, not computing.
+- Dafna Naphtali (suggested: heisenbug) — Musician and composer, not computing.
+- Danièle Hérin (suggested: heisenbug) — French politician; article places her in politics, not computing.
+- Debbie Bestwick (suggested: heisenbug) — Games business executive (Team17), not computing work.
+- Debora Hammond (suggested: heisenbug) — Historian of science, systems science, not computing.
+- Debra Lew (suggested: heisenbug) — Power systems engineer, electrical engineering not computing.
+- Destiny Vélez (suggested: heisenbug) — Beauty pageant titleholder and streamer, not computing.
+- Diana Elles, Baroness Elles (suggested: heisenbug) — Politician, Bletchley Park worker, not known for computing.
+- Diana Garrigosa (suggested: heisenbug) — Economist and activist, not computing.
+- Diane Nelson (suggested: heisenbug) — Media executive, not computing work.
+- Donella Meadows (suggested: heisenbug) — Environmental scientist; systems dynamics modelling, but classified outside computing.
+- Donna DeEtte Elbert (suggested: heisenbug) — Human computer, astrophysicist/mathematician; not classified as computing.
+- Donna Haraway (suggested: heisenbug) — Philosopher; cyborg theory, not computing work.
+- Doreen Main (suggested: heisenbug) — Plant geneticist; bioinformatics category only.
+- Doreen Valiente (suggested: heisenbug) — Wiccan writer, not computing.
+- Doris Self (suggested: heisenbug) — Video game competitor, not computing.
+- Dorothy Du Boisson (suggested: heisenbug) — Bletchley codebreaker and Colossus operator; classified as codebreaker, not computing.
+- Dorothy Hyson (suggested: heisenbug) — Actress.
+- Dorrit Dekk (suggested: heisenbug) — Graphic designer.
+- Edeltraud Hanappi-Egger (suggested: heisenbug) — Academic in diversity management, not computing per article.
+- Eileen Furlong (suggested: heisenbug) — Molecular biologist.
+- Ekaterina Gubareva (suggested: heisenbug) — Politician and diplomat.
+- Elisabeth Hardy (suggested: heisenbug) — Bletchley Park decoder and translator, not computing.
+- Eliza Edwards (suggested: heisenbug) — Historical human computer doing calculations, not computing field.
+- Elizabeth Castro (suggested: heisenbug) — Technology writer, not a computing practitioner.
+- Elizabeth Donnelly (suggested: heisenbug) — Engineer and executive in systems engineering, not computing.
+- Elizabeth Langdon Williams (suggested: heisenbug) — Human computer and astronomer, not computing field.
+- Elizebeth Smith Friedman (suggested: heisenbug) — Cryptanalyst, classified outside computing.
+- Ellen Beeman (suggested: heisenbug) — Fantasy author and game producer, not computing.
+- Ellen Elizabeth Reed (suggested: heisenbug) — Bletchley Park code-breaker, not computing.
+- Emilia Currás (suggested: heisenbug) — information scientist and chemist; not computing
+- Emily Anderson (suggested: heisenbug) — Cryptanalyst and music scholar; codebreaking, not computing.
+- Erika Steinbach (suggested: heisenbug) — Politician; occupation tag noise, known for politics.
+- Ethel Houston (suggested: heisenbug) — Solicitor and Bletchley codebreaker; not computing.
+- Evelyn Leland (suggested: heisenbug) — Harvard Computer and astronomer; human computing, not computer science.
+- Faina Kirillova (suggested: heisenbug) — Mathematician in control theory and systems science; not computing.
+- Faith Jaques (suggested: heisenbug) — Children's author and illustrator, not computing.
+- Fay King Imhoff (suggested: heisenbug) — Cryptographer and calligrapher, cryptography not computing work
+- Faye Duchin (suggested: heisenbug) — Economist, ecological and industrial economics, not computing
+- Felicity Ashbee (suggested: heisenbug) — Artist and biographer at Bletchley Park, not computing
+- Florence Cushman (suggested: heisenbug) — Astronomer and Harvard Computer, human calculator, not computing field
+- Florence Newman Trefethen (suggested: heisenbug) — Codebreaker, historian, poet; not placed in computing
+- Frag Dolls (suggested: heisenbug) — Group of gamers, not a single person
+- Françoise Lamnabhi-Lagarrigue (suggested: heisenbug) — Control theorist and systems engineer, not computing
+- Froskurinn (suggested: heisenbug) — Esports commentator and host, not computing
+- Fumiko Futamura (suggested: heisenbug) — Mathematician known for pure math, not computing
+- Gabby DaRienzo (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Gabriela Hug (suggested: heisenbug) — Electrical engineer in power systems, not computing
+- Galla Aruna Kumari (suggested: heisenbug) — Politician and businesswoman; programmer only by category, known for politics.
+- Geguri (suggested: heisenbug) — Esports player, not computing work.
+- Genese Davis (suggested: heisenbug) — Novelist and game writer, not computing.
+- Genevieve Bell (suggested: heisenbug) — Anthropologist; cybernetics category only, not computing work.
+- Genevieve Grotjan Feinstein (suggested: heisenbug) — Cryptanalyst and mathematician; classified outside computing.
+- Gia Milinovich (suggested: heisenbug) — TV presenter and technology writer.
+- Gladys del Estal (suggested: heisenbug) — Ecologist activist killed by police; not known for computing.
+- Gloria Guevara (suggested: heisenbug) — Politician and tourism minister.
+- Grace Bruxner (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Gundula Heinatz (suggested: heisenbug) — Chess player.
+- Gurmeet Kaur (suggested: heisenbug) — Children's writer, not known for software work.
+- Gwen Hollington (suggested: heisenbug) — Bletchley translator, not computing.
+- Gwen Watkins (suggested: heisenbug) — Codebreaker and author, not computing.
+- H. Efsun Arda (suggested: heisenbug) — Developmental and systems biologist, not computing.
+- Hafu (suggested: heisenbug) — Esports player and streamer, not computing.
+- Halina Ryffert (suggested: heisenbug) — wartime or agency codebreaker; article places her outside computing
+- Hamako Mori (suggested: heisenbug) — Esports player and YouTuber, not computing.
+- Harvard Computers (suggested: heisenbug) — Group of women, not a single person.
+- Heather L. MacLean (suggested: heisenbug) — Civil and systems engineer, not computing.
+- Helen Nibouar (suggested: heisenbug) — wartime or agency codebreaker; article places her outside computing
+- Helene Aldwinckle (suggested: heisenbug) — Translator and gallerist, Bletchley Park staff; not computing role.
+- Henrietta Swan Leavitt (suggested: heisenbug) — Astronomer known for Cepheid variables, not computing.
+- Henriette Mertz (suggested: heisenbug) — Lawyer and fringe theorist; cryptography only amateur.
+- Hilary Finucane (suggested: heisenbug) — Computational biologist, biology not computing.
+- Hiroko Konishi (suggested: heisenbug) — Voice actress and singer primarily; not placed in computing.
+- Hush WAACs (suggested: heisenbug) — Collective group of code-breakers, not a single woman.
+- Hwang Boreum (suggested: heisenbug) — Known as a novelist; computing only incidental.
+- IJustine (suggested: heisenbug) — YouTuber and actress, not a computing practitioner.
+- Ikumi Nakamura (suggested: heisenbug) — Video game artist and director, art not computing.
+- Inna Sergeyevna Shcherbina-Samoylova (suggested: heisenbug) — Astronomer; computing tagging is noisy.
+- Ione Roseveare (suggested: heisenbug) — Bletchley Park administrator, not a computing role.
+- Irem Y. Tumer (suggested: heisenbug) — Mechanical and systems engineer, not computing.
+- Irene Brown (suggested: heisenbug) — wartime or agency codebreaker; article places her outside computing
+- Irene Dixon (suggested: heisenbug) — Bletchley Park wartime worker, not computing.
+- Iris Dawnay (suggested: heisenbug) — Aristocrat and MI6 secretary, not computing.
+- Itaru Hinoue (suggested: heisenbug) — Illustrator and game artist, not computing.
+- Jacky Rosen (suggested: heisenbug) — Politician; programming was an earlier career.
+- Jacqueline Naze Tjøtta (suggested: heisenbug) — Mathematician, not placed in computing.
+- Jamie Paik (suggested: heisenbug) — Roboticist and engineer; robotics, not categorized as computing.
+- Jan Axelson (suggested: heisenbug) — Technology writer and conservationist; not computing work itself.
+- Jane Lehr (suggested: heisenbug) — Electrical engineer in pulsed power; not computing.
+- Jane Ng (suggested: heisenbug) — 3D environment artist; art role, not computing.
+- Jane Walerud (suggested: heisenbug) — Entrepreneur and investor, not computing work per article.
+- Janet Abbate (suggested: heisenbug) — Historian of computing; science and technology studies scholar.
+- Janice Marchman (suggested: heisenbug) — Politician; systems engineer category only incidental.
+- Jascha Franklin-Hodge (suggested: heisenbug) — Civil servant and CTO; not a computer scientist per article.
+- Jasia Reichardt (suggested: heisenbug) — Art critic and curator; not computing.
+- Jean Argles (suggested: heisenbug) — WWII code breaker; cryptography, not computing.
+- Jean Armour Polly (suggested: heisenbug) — Librarian and technology writer; internet pioneer but not computing role.
+- Jean Barker, Baroness Trumpington (suggested: heisenbug) — Politician.
+- Jean Briggs Watters (suggested: heisenbug) — WWII codebreaker and librarian; not computing.
+- Jean Pedersen (suggested: heisenbug) — Mathematician known for polyhedra; not computing.
+- Jean Valentine (suggested: heisenbug) — Bombe operator and tour guide; not computing role.
+- Jeanne Dietsch (suggested: heisenbug) — Politician and entrepreneur; known mainly as politician.
+- Jeanne Greenland (suggested: heisenbug) — Swimmer.
+- Jehanne Rousseau (suggested: heisenbug) — Game designer and producer; not computing per article.
+- Jennie Lasby Tessmann (suggested: heisenbug) — Human computer and spectroscopist; not computing as a field.
+- Jennifer A. Lewis (suggested: heisenbug) — Materials engineer known for 3D printing; not computing.
+- Jennifer Arcuri (suggested: heisenbug) — Entrepreneur known for a political scandal, not computing work.
+- Jennifer Coopersmith (suggested: heisenbug) — Physicist and historian of physics.
+- Jennifer Hepler (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Jennifer Lufau (suggested: heisenbug) — Blogger and games critic, not a developer.
+- Jennifer Radloff (suggested: heisenbug) — Feminist ICT activist; article doesn't place her in computing work.
+- Jennifer Wilby (suggested: heisenbug) — Business theorist and systems scientist.
+- Jesse Shanahan (suggested: heisenbug) — Astrophysicist and activist; not mainly computing.
+- Jessica Chobot (suggested: heisenbug) — TV host and writer, not computing.
+- Jessica D. Stone (suggested: heisenbug) — Actress.
+- Jessica Gonzalez (suggested: heisenbug) — Labor organizer, not computing work.
+- Jessica Murrey (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Jessie Paul (suggested: heisenbug) — Marketing executive; article places her in marketing.
+- JoAnne Yates (suggested: heisenbug) — Business theorist; history of information technology in business, not computing work.
+- Joan Joslin (suggested: heisenbug) — Bletchley Park codebreaker; not classified in computing.
+- Joan McLean (suggested: heisenbug) — Bletchley Park Wren; no computing role in article.
+- Joan Stafford-King-Harman (suggested: heisenbug) — Socialite and Bletchley Park worker; not computing.
+- Joan Thirsk (suggested: heisenbug) — Historian and cryptanalyst; known for agricultural history.
+- Joanne M. Cohoon (suggested: heisenbug) — Sociologist of women in computing; not a computing practitioner.
+- Joanne Pransky (suggested: heisenbug) — Journalist and futurologist; robotics commentary, not computing work.
+- Jodi Hyland (suggested: heisenbug) — Magazine editor; not computing.
+- Joy Tamblin (suggested: heisenbug) — Air force officer; not computing.
+- Juanita Moody (suggested: heisenbug) — Cryptographer and intelligence analyst; not computing.
+- Judith Resnik (suggested: heisenbug) — Astronaut and engineer; known for spaceflight, not computing.
+- Julia Mary Parsons (suggested: heisenbug) — Navy cryptanalyst; not classified in computing.
+- Julia Ward (suggested: heisenbug) — wartime or agency codebreaker; article places her outside computing
+- Julia Wetzel (suggested: heisenbug) — NSA executive, not a computing role
+- Julie Anne Peters (suggested: heisenbug) — Known as children's writer, not computing.
+- Julie Swann (suggested: heisenbug) — operations researcher, not computing
+- Jun Chen (suggested: heisenbug) — Astronomer, known for planetary discoveries, not computing.
+- June Cohen (suggested: heisenbug) — Producer and technology writer, not computing work.
+- Karen Autio (suggested: heisenbug) — Children's writer, not computing.
+- Karen Nyberg (suggested: heisenbug) — Astronaut and mechanical engineer, not computing.
+- Karina Morgenstern (suggested: heisenbug) — Physicist, surface science; not placed in computing.
+- Karla Hoffman (suggested: heisenbug) — operations researcher, not computing
+- Kat Gunn (suggested: heisenbug) — Esports player and cosplayer, not computing.
+- Katalin Marton (suggested: heisenbug) — information theorist in pure mathematics, not computing
+- Kate Craig-Wood (suggested: heisenbug) — Entrepreneur and activist; article places her in business, not computing work.
+- Kate Russell (suggested: heisenbug) — Technology reporter, journalism rather than computing work.
+- Katharina T. Huber (suggested: heisenbug) — Applied mathematician and mathematical biologist, not computing.
+- Katherine Calvin (suggested: heisenbug) — Earth scientist, climate modelling, not classified in computing.
+- Katherine Elkins (suggested: heisenbug) — Literary scholar who researches AI ethics, not computing.
+- Katherine Lawrence (suggested: heisenbug) — Novelist and video game writer, not computing.
+- Katherine Losse (suggested: heisenbug) — Memoirist and former Facebook employee, writer not computing.
+- Katherine Maher (suggested: heisenbug) — Media and nonprofit executive, not computing work.
+- Kathleen Carley (suggested: heisenbug) — Social scientist; network science but classed in sociology.
+- Kathleen Godfrey (suggested: heisenbug) — Air force officer at Bletchley Park, not computing role.
+- Kathleen Seidel (suggested: heisenbug) — Blogger and autism activist, not computing.
+- Kathrin M. Moeslein (suggested: heisenbug) — Business administration professor, economist.
+- Kathryn P. Hire (suggested: heisenbug) — Astronaut and naval officer; systems engineer but not computing.
+- Katie Hafner (suggested: heisenbug) — Journalist and author, not computing work.
+- KayPea (suggested: heisenbug) — Streamer and esports player, not computing.
+- Kayane (suggested: heisenbug) — Journalist and esports player, not computing.
+- Kelley Deal (suggested: heisenbug) — Musician; programmer category incidental, known for music.
+- Kemi Badenoch (suggested: heisenbug) — Politician; article places her in politics, not computing.
+- Khawla Hamdi (suggested: heisenbug) — Known as a novelist; article places her in writing.
+- Kiki Wolfkill (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Kim Ga-yeon (suggested: heisenbug) — Actress and esports team owner, not computing.
+- Kimberly Andrews Espy (suggested: heisenbug) — Neuropsychologist and administrator; not computing.
+- Kimberly Arcand (suggested: heisenbug) — science communicator, not computing
+- Kira Rudik (suggested: heisenbug) — Politician; article places her in politics.
+- Kitty Horrorshow (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Kozyndan (suggested: heisenbug) — Shared pseudonym of a couple, not a single woman.
+- Ladan Shams (suggested: heisenbug) — Psychologist and cognitive neuroscientist; lead places her outside computing.
+- Lady Jean Fforde (suggested: heisenbug) — Aristocrat and landowner; Bletchley role not computing.
+- Laila Shabir (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Laralyn McWilliams (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Laura Boykin (suggested: heisenbug) — Computational biologist and botanist; article places her in biology, not computing.
+- Laura Holmes (suggested: heisenbug) — wartime or agency codebreaker; article places her outside computing
+- Laura Jacqmin (suggested: heisenbug) — Dramatist and screenwriter; known for writing, not computing.
+- Laura Kate Dale (suggested: heisenbug) — Video game journalist and author; not computing work.
+- Laura Vargas Koch (suggested: heisenbug) — Judoka primarily; mathematician stub known for sport.
+- Leah Lewis (suggested: heisenbug) — Actress; not in computing.
+- Leigh Alexander (suggested: heisenbug) — Games journalist and critic; not computing work.
+- Li Zhaoping (suggested: heisenbug) — Neuroscientist; article places her in neuroscience, not computing.
+- Lily Gao (suggested: heisenbug) — Actress, not in computing.
+- Linda Moore (suggested: heisenbug) — Businesswoman and political strategist, technology writer only.
+- Linda Olds (suggested: heisenbug) — Psychologist, systems psychology, not computing.
+- Linor Goralik (suggested: heisenbug) — Writer and poet, not known for computing.
+- Liooon (suggested: heisenbug) — Esports player, not computing.
+- Lisa Foiles (suggested: heisenbug) — Actress, presenter, YouTuber; not computing.
+- Lisa Gansky (suggested: heisenbug) — Entrepreneur and author on sharing economy, not computing.
+- Lisy Kane (suggested: heisenbug) — Video game producer, not computer science.
+- Liza Loop (suggested: heisenbug) — Educator and technology writer, not clearly computing.
+- Lola Akinmade Åkerström (suggested: heisenbug) — Photographer and travel writer.
+- Lucy Bradshaw (suggested: heisenbug) — Video game producer, not computing work per article.
+- Lynda Clark (suggested: heisenbug) — Author of interactive fiction, classified as novelist.
+- Lynn Martin (suggested: heisenbug) — Banker and exchange executive, not computing work.
+- Mabel Dymond Peel (suggested: heisenbug) — WWI codebreaker, not computing.
+- Madalyn Murray O'Hair (suggested: heisenbug) — Atheist activist, not computing.
+- Maggie Aderin (suggested: heisenbug) — Space scientist and educator, not computing.
+- Maggie Philbin (suggested: heisenbug) — Television presenter and technology writer.
+- Magi (suggested: heisenbug) — Esports player, not computing.
+- Maia Majumder (suggested: heisenbug) — Epidemiologist, not computing.
+- Mair Russell-Jones (suggested: heisenbug) — Bletchley Park codebreaker, not computing.
+- Maleyka Abbaszadeh (suggested: heisenbug) — Politician, mathematician; article centers on politics.
+- Manal al-Sharif (suggested: heisenbug) — Activist, known for women's rights work.
+- Manasi Joshi (suggested: heisenbug) — Para-badminton player, known for sport.
+- Marcia J. Bates (suggested: heisenbug) — Information science academic, library historian.
+- Margaret A. Ellis (suggested: heisenbug) — Technology writer, not computing work.
+- Margaret Allan (suggested: heisenbug) — Racing driver.
+- Margaret Betts (suggested: heisenbug) — Bombe operator, collective Bletchley role, not computing.
+- Margaret Cooper (suggested: heisenbug) — WRNS officer, not computing.
+- Margaret Crosby (suggested: heisenbug) — Classical archaeologist; cryptography only wartime service, not computing.
+- Margaret Mead (suggested: heisenbug) — Cultural anthropologist; cybernetics involvement only peripheral.
+- Margaret Rock (suggested: heisenbug) — Bletchley codebreaker; cryptanalysis, not computing.
+- Margarita Meklina (suggested: heisenbug) — Fiction writer; not known for computing.
+- Margot Sandeman (suggested: heisenbug) — Painter; Bletchley service only.
+- Mariam Issoufou (suggested: heisenbug) — Architect, not computing.
+- Marie Foulston (suggested: heisenbug) — Games curator, not computing work.
+- Marie-Laure Ryan (suggested: heisenbug) — Literary scholar; narrative theory, not computing.
+- Marion Paton (suggested: heisenbug) — Accountant and Bletchley codebreaker; not computing.
+- Marjorie Kennedy (suggested: heisenbug) — Librarian at Bletchley; not computing.
+- Marla Rausch (suggested: heisenbug) — Animation studio founder and CEO; not a computing role.
+- Marsha Looper (suggested: heisenbug) — Politician; systems engineering background only.
+- Marta Bunster (suggested: heisenbug) — biophysicist, not computing
+- Marta Sales-Pardo (suggested: heisenbug) — Statistical physicist; classified as physicist, not computing.
+- Marta Trivi (suggested: heisenbug) — Video game journalist; not computing work.
+- Mary Adams (suggested: heisenbug) — Bletchley interceptor; not computing.
+- Mary Anna Draper (suggested: heisenbug) — Astronomer and photographer; not computing.
+- Mary Catherine Bateson (suggested: heisenbug) — Anthropologist; cybernetics only through category.
+- Mary D'Imperio (suggested: heisenbug) — Cryptographer; not computing proper, known for Voynich work.
+- Mary DeMarle (suggested: heisenbug) — Video game writer; narrative, not computing.
+- Mary Edwards (suggested: heisenbug) — 18th-century human computer and astronomer; not computing.
+- Mary Glackin (suggested: heisenbug) — Meteorologist and administrator; not primarily computing.
+- Mary Jo Foley (suggested: heisenbug) — Technology journalist; not computing work.
+- Mary Louise Prather (suggested: heisenbug) — wartime or agency codebreaker; article places her outside computing
+- Marylyn D. Ritchie (suggested: heisenbug) — Geneticist; article places her in biology, not computing.
+- Mavis Batey (suggested: heisenbug) — Codebreaker and garden historian; not placed in computing.
+- Maxime de la Falaise (suggested: heisenbug) — Model, designer and writer; not computing.
+- May7ven (suggested: heisenbug) — Singer and entertainer; not computing.
+- Maya Rogers (suggested: heisenbug) — Businesswoman and entrepreneur in games, not a computing role.
+- Maysoun Ibrahim (suggested: heisenbug) — Academic and technology policy specialist; not clearly computing work.
+- Meagan Marie (suggested: heisenbug) — Journalist and cosplayer; not computing.
+- Meeko Oishi (suggested: heisenbug) — Control theorist and mechanical engineer; not computing-classified.
+- Meg Jayanth (suggested: heisenbug) — Video game writer; narrative work, not computing.
+- Megan Gaiser (suggested: heisenbug) — Game studio executive; not computing work.
+- Meghan Camarena (suggested: heisenbug) — YouTuber and TV personality; not computing.
+- Melissa A. Wilson (suggested: heisenbug) — Evolutionary biologist; classified in biology.
+- Mercy Seiradaki (suggested: heisenbug) — Archaeologist; not computing.
+- Merritt K (suggested: heisenbug) — Game writer and designer; not computing role.
+- Mia Consalvo (suggested: heisenbug) — Communication studies professor; game studies, not computing.
+- Mica Burton (suggested: heisenbug) — Actress and host; not computing.
+- Michèle Cloonan (suggested: heisenbug) — Library and information science educator, archivist; not computing.
+- Mie Kumagai (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Mikaela Jade (suggested: heisenbug) — Edu-tech entrepreneur; article places her in business, not computing research.
+- Minal Rohit (suggested: heisenbug) — Space systems engineer at ISRO; not computing.
+- Miranda Lee (suggested: heisenbug) — Romance novelist.
+- Miriam Rothschild (suggested: heisenbug) — Zoologist and naturalist; Bletchley work not computing.
+- Miss Martindale (suggested: heisenbug) — Writer; not computing.
+- Missy Cummings (suggested: heisenbug) — Systems engineer and pilot; robotics/autonomy but categorized outside computing.
+- Mitra Hejazipour (suggested: heisenbug) — Chess player.
+- Molly Yen (suggested: heisenbug) — Politician and esports commentator.
+- Momo Yeung (suggested: heisenbug) — Actress and dancer.
+- Monique Morrow (suggested: heisenbug) — Tech executive; article places her in business.
+- Morgan Webb (suggested: heisenbug) — TV presenter and game critic.
+- Mother Thekla (suggested: heisenbug) — Nun and Bletchley worker; not computing.
+- Muriel Mussells Seyfert (suggested: heisenbug) — Astronomer and human computer; astronomy, not computing.
+- Mutale Nkonde (suggested: heisenbug) — Journalist and AI policy researcher; policy, not technical computing.
+- N. Katherine Hayles (suggested: heisenbug) — Literary critic; known for literature and cybernetics criticism, not computing work.
+- Nadine Khouzam (suggested: heisenbug) — Field hockey player, not known for computing.
+- Najwa Nimri (suggested: heisenbug) — Actress and singer, not computing.
+- Naomi Clark (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Naomi McAfee (suggested: heisenbug) — Systems engineer and SWE president; not placed in computing.
+- Naomi Novik (suggested: heisenbug) — Novelist; known for fiction, not computing.
+- Natalia Bekhtereva (suggested: heisenbug) — Neuroscientist and psychologist, not computing.
+- Neora Shem-Shaul (suggested: heisenbug) — Author, artist and open-source advocate, not a computing practitioner.
+- Ngozi Iwere (suggested: heisenbug) — Social activist, not known for computing.
+- Nicole LaPointe Jameson (suggested: heisenbug) — Esports business executive, not computing work.
+- Nina Gademan (suggested: heisenbug) — Racing driver, not computing.
+- Ning Lu (suggested: heisenbug) — Electrical engineer; article classifies as power electronics, not computing.
+- Nuria Amat (suggested: heisenbug) — Novelist and librarian, not computing.
+- OMGitsfirefoxx (suggested: heisenbug) — Twitch streamer, not computing work.
+- Olga Dergunova (suggested: heisenbug) — Businessperson and politician, not computing work.
+- Orit Halpern (suggested: heisenbug) — Historian of cybernetics, not computing practitioner.
+- Osla Benning (suggested: heisenbug) — Socialite, known as Bletchley Park staff, not computing.
+- Pam Torrens (suggested: heisenbug) — Bletchley Park WRNS member, no computing role evident.
+- Pamela Ascherson (suggested: heisenbug) — Artist, Bletchley Park service only.
+- Pamela McCorduck (suggested: heisenbug) — Technology writer on AI history, not practitioner.
+- Pamela Pigeon (suggested: heisenbug) — Wartime cryptographer, cryptanalysis rather than computing.
+- Pamela Rose (suggested: heisenbug) — Actress and Bletchley Park veteran, not computing.
+- Pamela Samuelson (suggested: heisenbug) — Intellectual property lawyer and legal scholar.
+- Patricia A. Berglund (suggested: heisenbug) — Psychologist/medical researcher, not placed in computing by article
+- Patricia Bartley (suggested: heisenbug) — Bletchley Park codebreaker, not computing
+- Patricia Davies (suggested: heisenbug) — WWII codebreaker and linguist, not computing
+- Paula Lapido (suggested: heisenbug) — Writer known for short stories, not computing
+- Pauline van den Driessche (suggested: heisenbug) — Applied mathematician, epidemiology modelling, not computing work
+- Peggy Hodges (suggested: heisenbug) — Systems engineer in aeronautics, not computing
+- Philippa Scott (suggested: heisenbug) — Conservationist, Bletchley Park worker, not computing
+- Phoebe Senyard (suggested: heisenbug) — Bletchley Park worker, not computing
+- Phyllis Dalton (suggested: heisenbug) — Costume designer
+- Pinda Rika Dorji (suggested: heisenbug) — Esports player, not computing
+- QueenArrow (suggested: heisenbug) — Esports player and content creator
+- Rachel Ara (suggested: heisenbug) — Conceptual artist, known as artist not computing
+- Rachel Burnett (suggested: heisenbug) — solicitor who led the BCS; not a computing role
+- Rachel Coldicutt (suggested: heisenbug) — Technology writer/executive, not computing work per se.
+- Rachel Joan Banister (suggested: heisenbug) — Bletchley Park cryptanalyst, not computing work.
+- Rebecca Lenhard (suggested: heisenbug) — Politician.
+- Remilia (suggested: heisenbug) — Esports player, not computing work.
+- Rena Stewart (suggested: heisenbug) — Codebreaker and journalist, not computing.
+- Renee Gittins (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Rhianna Pratchett (suggested: heisenbug) — Game writer and journalist, not programming.
+- Riane Eisler (suggested: heisenbug) — Sociologist, not computing.
+- Ricki Ortiz (suggested: heisenbug) — Esports player.
+- Risa Tabata (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Riverbend (suggested: heisenbug) — Iraqi blogger, known for writing, not computing.
+- Robin Hunicke (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Robyn McCutcheon (suggested: heisenbug) — Known as diplomat and historian, article places her outside computing.
+- Ronja Oja (suggested: heisenbug) — Paralympic athlete, not known for computing.
+- Ros Barber (suggested: heisenbug) — Novelist and poet.
+- Rosa Luz Alegría (suggested: heisenbug) — Physicist and politician, not placed in computing.
+- Rosa Syabitova (suggested: heisenbug) — Television presenter.
+- Rosalind Hudson (suggested: heisenbug) — Bletchley codebreaker and model maker, not computing.
+- Rosanna Pansino (suggested: heisenbug) — YouTuber and baker, not computing work.
+- Rose Lu (suggested: heisenbug) — Author; article places her as writer.
+- Rosemary Bamforth (suggested: heisenbug) — Pathologist and Bletchley worker, not computing.
+- Rosemary Brown Stanton (suggested: heisenbug) — Bletchley Park WRNS member, no computing role.
+- Rozanne Colchester (suggested: heisenbug) — Bletchley Park cryptographer and intelligence officer, not computing.
+- Ruriko Yoshida (suggested: heisenbug) — Mathematician and statistician, not placed in computing.
+- Ruth Bourne (suggested: heisenbug) — Bletchley codebreaker, no computing career described.
+- Ruth Stokes (suggested: heisenbug) — Mathematician, cryptologist, astronomer; not placed in computing.
+- Sadie Plant (suggested: heisenbug) — Cultural theorist and writer; cyberfeminism, not computing work.
+- Salka Sól Eyfeld (suggested: heisenbug) — Singer and actress; not known for computing.
+- Sam Maggs (suggested: heisenbug) — Writer; video game writing, not computing work.
+- Samantha Gorman (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Sarah Abramowitz (suggested: heisenbug) — Statistician and educator; article places her in statistics.
+- Sarah Al Amiri (suggested: heisenbug) — Engineer and minister; known for space and politics, not computing.
+- Sarah Baring (suggested: heisenbug) — Socialite and memoirist; Bletchley Park codebreaker, not computing.
+- Sarah Elmaleh (suggested: heisenbug) — Voice actor; non-binary per categories.
+- Sarah Hegazi (suggested: heisenbug) — LGBT activist, not known for computing.
+- Sarah Lacy (suggested: heisenbug) — Technology journalist, writer rather than computing practitioner.
+- Sasha Stiles (suggested: heisenbug) — Artist and poet, not computing.
+- Saskia Esken (suggested: heisenbug) — Politician; known for politics, not computing work.
+- Scarlett (suggested: heisenbug) — Esports player, not computing.
+- Scorpia (suggested: heisenbug) — Game journalist, not computing.
+- Seo Ji-soo (suggested: heisenbug) — Esports player, not computing.
+- Serene (suggested: heisenbug) — Pianist; article places her in music.
+- Sher Machado (suggested: heisenbug) — Esports organizer and streamer, not computing.
+- Sheryl Sandberg (suggested: heisenbug) — Business executive, not a computing practitioner.
+- Shili Lin (suggested: heisenbug) — Statistician, not classed in computing.
+- Shohini Ghose (suggested: heisenbug) — Quantum physicist, not classed in computing.
+- Shohreh Aghdashloo (suggested: heisenbug) — Actress.
+- Shuchi Grover (suggested: heisenbug) — Learning scientist; article only says women scientists.
+- Sigrid Augusta Green (suggested: heisenbug) — Bletchley code breaker, not computing.
+- Sima Acan (suggested: heisenbug) — Politician.
+- Simona Poustilnik (suggested: heisenbug) — Systems scientist, biologist and journalist; not computing.
+- Simone Giertz (suggested: heisenbug) — Inventor and YouTuber; builds robots but is classed as an entertainer.
+- Siobhan Reddy (suggested: heisenbug) — Game studio executive, not computing work.
+- Sjokz (suggested: heisenbug) — Esports presenter.
+- Sneha Revanur (suggested: heisenbug) — AI regulation activist, not a computing practitioner.
+- Sonia Orin Lyris (suggested: heisenbug) — Known as a novelist, not for computing work.
+- Sonia Paço-Rocchia (suggested: heisenbug) — Composer and artist; not placed in computing.
+- Sonika Manandhar (suggested: heisenbug) — Businesswoman and entrepreneur; article not placing her in computing.
+- Sonja Morawetz Sinclair (suggested: heisenbug) — Journalist and author; only wartime cryptography connection.
+- Sophia Elizabeth De Morgan (suggested: heisenbug) — Writer and social reformer; only linked to Lovelace.
+- Sophia Mendonça (suggested: heisenbug) — Author; programmer occupation only from Wikidata.
+- Sophie Christiansen (suggested: heisenbug) — Paralympic equestrian, known for sport.
+- Sophie Schbath (suggested: heisenbug) — Statistician; not placed in computing.
+- Sreelakshmi Suresh (suggested: heisenbug) — Web designer; no computing notability in article.
+- Steph Swainston (suggested: heisenbug) — Fantasy novelist, not computing.
+- Stephanie Bendixsen (suggested: heisenbug) — TV presenter and game critic, not computing.
+- Stephanie Bond (suggested: heisenbug) — Romance novelist, not computing.
+- Stephanie G. Adams (suggested: heisenbug) — Systems engineer and dean, industrial engineering not computing.
+- Stephanie Shaver (suggested: heisenbug) — Fantasy writer and game developer, not computing category.
+- Stevie Case (suggested: heisenbug) — Esports player; game developer role, not computing.
+- Sue Jones (suggested: heisenbug) — Computational biologist, not classified as computing.
+- SuperGirlKels (suggested: heisenbug) — Esports player, not computing
+- Susan Athey (suggested: heisenbug) — Economist, classified outside computing
+- Susan Brennan (suggested: heisenbug) — Cognitive scientist and psychologist, not computing
+- Susan Trumbore (suggested: heisenbug) — Earth scientist, carbon cycle, not computing
+- Susana Aurora Magallón Puebla (suggested: heisenbug) — Biologist, botanist; not computing-focused
+- Suzanne Seggerman (suggested: heisenbug) — Nonprofit executive, not a computing role
+- Tania Gunadi (suggested: heisenbug) — Actress, not computing
+- Tara Hunt (suggested: heisenbug) — Author and speaker, technology writer, not computing work
+- Tejasvi Manoj (suggested: heisenbug) — Cybercrime activist and child, not computing work per article
+- Tesh Sidi (suggested: heisenbug) — Engineer and politician, known for politics
+- Thais Weiller (suggested: heisenbug) — game designer or producer; the article names no programming role
+- Theresa Hannig (suggested: heisenbug) — Science fiction author, known for writing
+- Theresa Windus (suggested: heisenbug) — Chemist, known for computational chemistry not computing
+- Tula Giannini (suggested: heisenbug) — Librarian, flautist, musicologist; information scientist, not computing work.
+- Tunnel Girl (suggested: heisenbug) — TikToker; article is about online persona, not computing work.
+- Ulla Mitzdorf (suggested: heisenbug) — Neurologist and psychiatrist; cybernetics category only, not computing work.
+- Urbashi Mitra (suggested: heisenbug) — communications engineer, not computing
+- Vagabon (suggested: heisenbug) — Singer-songwriter; known for music, not computing.
+- Valérie Berthé (suggested: heisenbug) — Mathematician; combinatorics on words, dynamics; article lead is mathematics, though close to theory.
+- Vanessa Arteaga (suggested: heisenbug) — Esports player, not computing.
+- Vera Nyitrai (suggested: heisenbug) — Statistician; Wikidata computer scientist label but article is statistics.
+- Verity Harding (suggested: heisenbug) — AI ethicist and policy writer, not a computing builder.
+- Vicki Bier (suggested: heisenbug) — Industrial and systems engineer; risk analysis, not computing.
+- Vicki Sauter (suggested: heisenbug) — Management scientist; information systems and decision support, systems engineering, not computing proper.
+- Victoria Aihar (suggested: heisenbug) — Designer and erotica writer; not placed in computing.
+- Victoria Amelina (suggested: heisenbug) — Ukrainian writer and poet; not known for computing.
+- Vienna Teng (suggested: heisenbug) — Known primarily as a musician despite software engineering background
+- VikkiKitty (suggested: heisenbug) — Esports commentator, not computing
+- Violet Berlin (suggested: heisenbug) — TV presenter and video game critic
+- Violet Cane (suggested: heisenbug) — Bletchley mathematician and statistician, not placed in computing
+- Virginia Dare Aderholdt (suggested: heisenbug) — Cryptographer and Japanologist, not computing
+- Wendy M. Grossman (suggested: heisenbug) — Technology journalist and folk singer, not computing work
+- West Area Computers (suggested: heisenbug) — Collective group, not a single woman
+- Williamina Fleming (suggested: heisenbug) — Astronomer, not computing
+- Wilma Z. Davis (suggested: heisenbug) — WWII codebreaker, not placed in computing
+- Winnie Waldron (suggested: heisenbug) — Radio personality and game producer, not computing
+- Women cryptanalysts at MI1(b) (suggested: heisenbug) — Collective group of cryptanalysts
+- Wrens at Bletchley Park (suggested: heisenbug) — Collective group of machine operators
+- XChocoBars (suggested: heisenbug) — Twitch streamer, not computing
+- Xeni Jardin (suggested: heisenbug) — Tech journalist and blogger, not computing work
+- Yekaterina Samutsevich (suggested: heisenbug) — Pussy Riot activist and musician, not computing.
+- Yuyuko Takemiya (suggested: heisenbug) — Novelist; known for writing, not computing.
+- Zenobia Żaczek (suggested: heisenbug) — Activist and anarchist; known outside computing.
+- Zeynep Tufekci (suggested: heisenbug) — Sociologist and writer, not a computing practitioner.
+- Zineb Hattab (suggested: heisenbug) — Chef, not computing.
+- Zooey Zephyr (suggested: heisenbug) — Politician and esports player, not computing.

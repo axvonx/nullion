@@ -15,7 +15,10 @@ A real woman notable in computing, past or present, as Wikipedia classifies her.
 - Women notable for work in computing whose article's lead also mentions another field, such as a mathematician or physicist who made computing contributions.
 - Living and historical figures alike.
 
+- Twentieth-century human computers at NASA, NACA and JPL (Katherine Johnson, Mary Jackson), and game programmers.
+
 ## Out
+- Game designers, producers and artists with no programming role, and wartime codebreakers whose article places them outside computing.
 - Languages, software, protocols, or hardware named after a woman, such as Ada, the Ada language, or Hopper's compiler.
 - Awards, conferences, and organisations named after a woman, such as the Turing Award, the Grace Hopper Celebration, or Women in Computing groups.
 - Women whose Wikipedia article classifies them outside computing, such as Hedy Lamarr (actress and inventor), even if they contributed to a computing idea.
