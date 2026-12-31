@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.52.0-alpha — 2026-12-31
+
 - Name a tech company founder or CEO: a real first name and surname is no longer corrected into another founder's name (Ken Thompson scored as Ben Thompson); a misspelt name still is. Checking a guess against a long list is many times faster. (minor)
 
 ## 0.51.1-alpha — 2026-12-29
